@@ -13,6 +13,7 @@ import styles from "@/components/exam-prep/examPrep.module.css";
 import sales from "@/components/exam-prep/sales.module.css";
 import { LearningHub } from "@/components/workspace/LearningHub";
 import { ExamStudyLoader } from "@/components/exam-prep/ExamStudyLoader";
+import { ExamQuestionPreview } from "@/components/exam-prep/ExamQuestionPreview";
 import { StudySignIn } from "@/components/exam-prep/StudySignIn";
 import { PremiumCta } from "@/components/premium/PremiumCta";
 
@@ -33,7 +34,6 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
   if ((await params).locale !== "en") notFound();
   const levels = boards.reduce((sum, board) => sum + board.levels.length, 0);
   const topics = courses.reduce((sum, course) => sum + getSyllabus(course).length, 0);
-  const withLab = courses.reduce((sum, course) => sum + getSyllabus(course).filter((topic) => topic.lab).length, 0);
   const published = courses.filter(isVerified).length;
   const paperCourses = courses.filter((course) => getPapers(course)).length;
   const freeMocks = mockExams.filter((exam) => !exam.premium).length, premiumMocks = mockExams.length - freeMocks;
@@ -62,53 +62,43 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
     },
   };
 
-  const publicContent = <main className={`container ${styles.page}`}>
+  const publicContent = <main className={`container ${styles.page} ${sales.bluePage}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(collection)} />
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd("en", [...examPrepSeo.faqs]))} />
     <Breadcrumbs items={[{ name: "Exam Prep", path: "/exam-prep" }]} />
 
     <section className={sales.hero} aria-labelledby="exam-prep-title">
       <div>
-        <span className="eyebrow">Exam prep · Cambridge, Edexcel, AQA and IB</span>
-        <h1 id="exam-prep-title">Revise the exact topic on your syllabus. Then prove you know it.</h1>
-        <p className={sales.lead}>Choose your board, level and subject, and every syllabus topic becomes a short lesson: the idea explained simply, a simulation to test it, a worked example, and a five-question topic test that shows how well it has stuck.</p>
+        <span className="eyebrow">Cambridge · Edexcel · AQA · IB</span>
+        <h1 id="exam-prep-title">Find the marks <em>you’re missing.</em></h1>
+        <p className={sales.lead}>Try three physics questions and see where you lost marks. Then choose your exam board to practise the topics on your syllabus.</p>
         <div className={sales.ctaRow}><StudySignIn label="Start free with Google" /><Link className="button" href="/en/mock-exams">Try a free mock exam</Link></div>
         <ul className={sales.reassure}><li>Free account</li><li>2 full lessons free in every course</li><li>No card needed</li></ul>
+        <details className={sales.parentNote}><summary>Choosing for your child?</summary><p>Open one of the two free lessons together. Ask your child to explain the worked example, then use their topic test score to decide what to revisit. <a href="#plans-heading">Compare free and Premium</a>.</p></details>
       </div>
-      <figure className={sales.preview} aria-label="What a topic lesson contains">
-        <div className={sales.previewTop}><span>Cambridge · AS Level · Physics 9702</span><span>Topic 2</span></div>
-        <p className={sales.previewTitle}>Kinematics</p>
-        <ol className={sales.previewList}>
-          <li><span>Explained simply</span><small>3-minute read</small></li>
-          <li><span>Try it in a mini simulation</span><small>Free lab</small></li>
-          <li><span>Key relationship: <code>v = u + at</code></span><small>Worked example</small></li>
-          <li><span>Topic test</span><small>5 questions</small></li>
-          <li><span>Ask the AI tutor</span><small>Premium ✦</small></li>
-        </ol>
-        <div className={sales.meter}><div className={sales.meterRow}><span>Your understanding</span><span>4 / 5</span></div><div className={sales.meterTrack}><span style={{ width: "80%" }} /></div></div>
-        <figcaption className={sales.caption}>The parts of every topic lesson. The score shown is an example.</figcaption>
-      </figure>
+      <ExamQuestionPreview />
     </section>
 
+    <nav aria-label="Exam prep sections" className={sales.shortcuts}><a href="#inside-heading">Revision plan</a><a href="#exam-boards">Find my board</a><a href="#plans-heading">Compare plans</a><a href="#faq-heading">Questions</a></nav>
     <dl className={sales.stats} aria-label="Exam Prep in numbers">
       <div><dt>exam boards</dt><dd>{boards.length}</dd></div>
       <div><dt>qualifications, IGCSE to A Level and IB</dt><dd>{levels}</dd></div>
       <div><dt>courses across Physics, Chemistry, Biology and Maths</dt><dd>{courses.length}</dd></div>
       <div><dt>topic lessons</dt><dd>{topics}</dd></div>
-      <div><dt>topics with a linked simulation</dt><dd>{withLab}</dd></div>
+      <div><dt>free timed mock exams</dt><dd>{freeMocks}</dd></div>
     </dl>
     <p className={sales.statNote}>{published} courses follow a board’s published specification topic by topic; the others are labelled illustrative previews until their mapping has been checked.</p>
 
     <section className={sales.section} aria-labelledby="inside-heading">
-      <div className={sales.head}><span className="eyebrow">Inside every lesson</span><h2 id="inside-heading">Less rereading. More checking that you understand.</h2><p>Each topic lesson is built around one idea from your specification and moves you from reading about it to using it.</p></div>
-      <div className={sales.features}>
-        <article className={sales.feature}><b aria-hidden="true">01</b><h3>The idea, explained simply</h3><p>A three-minute explanation in plain language, the key points broken into steps, and the mistake students most often make on that topic.</p></article>
-        <article className={sales.feature}><b aria-hidden="true">02</b><h3>A simulation to test it</h3><p>Where a lab fits the topic, a mini simulation sits inside the lesson and the full LearnerKits lab is one click away, so you change a variable and read the result instead of taking the rule on trust.</p></article>
-        <article className={sales.feature}><b aria-hidden="true">03</b><h3>A worked example</h3><p>The key relationship written out, then one problem solved step by step with units, in the form an exam question usually takes.</p></article>
-        <article className={sales.feature}><b aria-hidden="true">04</b><h3>A topic test that changes each time</h3><p>Five questions drawn from that topic’s bank in a new order on every attempt. Your best score is kept, so you can see at a glance which topics need another pass.</p></article>
-        <article className={sales.feature}><b aria-hidden="true">05</b><h3>An AI tutor that knows the topic <span className={sales.tag}>Premium</span></h3><p>Ask a follow-up question in your own words. The tutor is told which course and topic you are revising, so it answers at the right level.</p></article>
-        <article className={sales.feature}><b aria-hidden="true">06</b><h3>Practicals and paper guides</h3><p>Two virtual practicals mark your measurements, graph and evaluation out of 12, and {paperCourses} courses have a guide to each exam paper’s format, length and marks.</p></article>
-      </div>
+      <div className={sales.head}><span className="eyebrow">Your revision plan</span><h2 id="inside-heading">Build up to exam day, one question at a time.</h2><p>Each topic lesson is built around one idea from your specification and moves you from reading about it to using it.</p></div>
+      <ol className={sales.revisionPath}>
+        <li><h3>Learn the idea</h3><p>Start with a three-minute explanation and the mistake to watch for. Follow a worked example to see how the relationship and units fit together.</p>
+          <details><summary>Get help with a topic</summary><p>The Premium AI tutor uses your course and topic to answer follow-up questions.</p></details></li>
+        <li><h3>Check your understanding</h3><p>Answer five questions from the topic bank. Each attempt changes the order, and your best score shows which topics to revisit.</p>
+          <details><summary>Practise your lab skills</summary><p>Two virtual practicals mark your measurements, graph and evaluation out of 12.</p></details></li>
+        <li><h3>Rehearse exam day</h3><p>Take a timed starter mock. Review your marks and choose what to practise before your next attempt.</p>
+          <details><summary>Explore paper guides</summary><p>Guides for {paperCourses} courses cover each paper’s format, length and marks.</p></details></li>
+      </ol>
     </section>
 
     <section className={sales.section} id="exam-boards" aria-labelledby="boards-heading">
@@ -117,8 +107,8 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
         const verified = verifiedBoardCourses(board.id);
         return <article key={board.id} className={sales.board} style={{ "--tint": board.color } as React.CSSProperties}>
           <div className={sales.boardTop}><span aria-hidden="true">{board.icon}</span><div><h3>{board.name}</h3><p>{board.sub}</p></div></div>
-          <ul className={sales.levels}>{board.levels.map((level) => <li key={level.id}>{level.name.replace(" · ", " ")}</li>)}</ul>
-          <p className={sales.published}>{verified.length ? <><strong>Published syllabus:</strong> {verified.map(readableCourseName).join(", ")}.</> : "All courses are illustrative previews for now."}</p>
+          <details className={sales.boardDetails}><summary>Explore qualifications</summary><ul className={sales.levels}>{board.levels.map((level) => <li key={level.id}>{level.name.replace(" · ", " ")}</li>)}</ul>
+          <p className={sales.published}>{verified.length ? <><strong>Published syllabus:</strong> {verified.map(readableCourseName).join(", ")}.</> : "All courses are illustrative previews for now."}</p></details>
         </article>;
       })}</div>
       <p className={sales.statNote}>Studying with a different board? <Link href="/en/exam-prep/any-board">Use the guide for any exam board →</Link></p>

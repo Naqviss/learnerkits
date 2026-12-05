@@ -2,6 +2,7 @@ import { useEffect, useSyncExternalStore } from "react";
 import { authEnabled, getAuthClient } from "@/lib/auth/client";
 import { getAccessToken, useAuth } from "@/lib/auth/session";
 import { isEntitled } from "./entitlement";
+import { readUserCache, writeUserCache } from "@/lib/cache/user-cache";
 
 export { premiumEnabled } from "./flags";
 import { premiumEnabled } from "./flags";
@@ -51,6 +52,7 @@ export async function refreshPremium(userId: string): Promise<boolean> {
     premium = (data ?? []).some((row) => isEntitled(row));
   } catch { /* table missing or offline: treat as free */ }
   if (inflight === userId) {
+    writeUserCache(userId, "premium", premium);
     current = { userId, status: premium ? "premium" : "free" };
     for (const listener of listeners) listener();
   }
@@ -62,7 +64,11 @@ export function usePremium(): PremiumStatus {
   const cached = useSyncExternalStore(subscribe, () => current, () => serverCurrent);
   const userId = auth.session?.user.id ?? null;
   useEffect(() => {
-    if (auth.status === "signedIn" && userId && current.userId !== userId && inflight !== userId) void refreshPremium(userId);
+    if (auth.status !== "signedIn" || !userId || current.userId === userId || inflight === userId) return;
+    // Show the status from the last day at once; the lookup below corrects it in the background.
+    const remembered = readUserCache<boolean>(userId, "premium", 24 * 3600_000);
+    if (remembered !== null) { current = { userId, status: remembered ? "premium" : "free" }; for (const listener of listeners) listener(); }
+    void refreshPremium(userId);
   }, [auth.status, userId]);
   if (auth.status === "loading") return "unknown";
   if (auth.status === "signedOut") return "free";

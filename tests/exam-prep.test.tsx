@@ -168,7 +168,7 @@ describe("exam prep study addresses", () => {
 describe("exam prep pages", () => {
   it("keeps courses and lessons out of the public hub HTML", async () => {
     const html = renderToStaticMarkup(await ExamPrepPage({ params: Promise.resolve({ locale: "en" }) }));
-    expect(html).toContain("Revise the exact topic on your syllabus.");
+    expect(html).toContain("Find the marks <em>you’re missing.</em>");
     expect(html).not.toContain(lessonContent.kinematics.brief);
     expect(html).not.toContain(lessonDetail.kinematics.explain[0]);
     expect(html).not.toMatch(/href="\/en\/exam-prep\/(cambridge|pearson|aqa|ib|practicals)/);
@@ -249,5 +249,21 @@ describe("exam prep pages", () => {
     expect(metadata).toMatchObject({ title: "Exam Prep for Any Exam Board", robots: { index: true } });
     expect(String(metadata.description).length).toBeGreaterThanOrEqual(100);
     expect(String(metadata.description).length).toBeLessThanOrEqual(160);
+  });
+});
+
+describe("exam prep for a student with a chosen board", () => {
+  it("shows only the chosen board, even when the address names another", () => {
+    const html = renderToStaticMarkup(<StudyView target={{ board: "aqa" }} preferredBoard="cambridge" lockBoard />);
+    expect(html).toContain("Showing Cambridge International, the exam board you chose");
+    expect(html).toContain(amp(studyHref({ board: "cambridge", level: "igcse" })));
+    expect(html).not.toContain(amp(studyHref({ board: "aqa", level: "gcse" })));
+    const levels = renderToStaticMarkup(<StudyView target={{ board: "cambridge", level: "as" }} preferredBoard="cambridge" lockBoard />);
+    expect(levels).toContain(amp(studyHref({ board: "cambridge", level: "as", subject: "physics" })));
+  });
+
+  it("lets teachers and undecided students see every board", () => {
+    expect(renderToStaticMarkup(<StudyView target={{}} preferredBoard="undecided" lockBoard />)).toContain("Another exam board");
+    expect(renderToStaticMarkup(<StudyView target={{}} preferredBoard="aqa" />)).toContain("See all exam boards");
   });
 });

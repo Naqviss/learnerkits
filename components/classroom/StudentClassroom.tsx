@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { readUserCache, writeUserCache } from "@/lib/cache/user-cache";
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/lib/auth/session";
 import { classroom } from "@/lib/classroom/client";
@@ -54,19 +55,21 @@ function AssignmentView({ assignment, submit, close }: { assignment: StudentAssi
 function Classroom() {
   const { session } = useAuth();
   const { notify, toast } = useToast();
-  const [state, setState] = useState<StudentState | null>(null);
-  const [attempts, setAttempts] = useState<MockAttempt[]>([]);
+  const userId = session?.user.id;
+  // Last visit's classes, assignments and mock history show at once; the requests below refresh them.
+  const [state, setState] = useState<StudentState | null>(() => readUserCache<StudentState>(userId, "studentState"));
+  const [attempts, setAttempts] = useState<MockAttempt[]>(() => readUserCache<MockAttempt[]>(userId, "mockAttempts") ?? []);
   const [error, setError] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
 
   const reload = useCallback(async () => {
     const result = await classroom<StudentState>("studentState");
-    if (result.ok) { setState(result.data); setError(""); } else setError(result.error);
-  }, []);
+    if (result.ok) { setState(result.data); setError(""); writeUserCache(userId, "studentState", result.data); } else setError(result.error);
+  }, [userId]);
   useEffect(() => {
     void reload();
-    void classroom<{ attempts: MockAttempt[] }>("mockAttempts").then((result) => { if (result.ok) setAttempts(result.data.attempts); });
-  }, [reload]);
+    void classroom<{ attempts: MockAttempt[] }>("mockAttempts").then((result) => { if (result.ok) { setAttempts(result.data.attempts); writeUserCache(userId, "mockAttempts", result.data.attempts); } });
+  }, [reload, userId]);
 
   const act = async (action: string, payload: Record<string, unknown>, success: string) => {
     const result = await classroom(action, payload);
@@ -83,7 +86,6 @@ function Classroom() {
   const average = graded.length ? Math.round(graded.reduce((sum, assignment) => sum + assignment.submission!.score! / assignment.submission!.total, 0) / graded.length * 100) : null;
 
   return <>
-    <header className={styles.head}><div><span className="eyebrow">My classroom</span><h1>Your classes and assignments</h1><p>Open work from your teacher, submit your answers and see your results and feedback.</p></div><Link className={styles.btn} href="/en/progress">My progress →</Link></header>
     {open ? <AssignmentView assignment={open} close={() => setOpenId(null)} submit={(payload) => act("submitAssignment", payload, "Submitted.")} /> : <>
       <div className={styles.grid4} style={{ marginBottom: 16 }}>
         <div className={styles.stat}><span>Classes</span><strong>{state.classes.length}</strong></div>

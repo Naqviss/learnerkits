@@ -11,6 +11,8 @@ import { isPracticalKind, practicalKinds, type PracticalKind } from "@/lib/exam-
 import { questionBank } from "@/lib/exam-prep/question-bank";
 import { getBoardSeo } from "@/lib/exam-prep/seo";
 import { readStudyTarget, studyHref, type StudyTarget } from "@/lib/exam-prep/study";
+import { useAuth } from "@/lib/auth/session";
+import { useProfile } from "@/lib/profile/client";
 import { MiniSim } from "./MiniSim";
 import { IllustrativeNotice, IndependenceNotice, Notice } from "./Notices";
 import { PracticalStation } from "./PracticalStation";
@@ -26,7 +28,7 @@ import styles from "./examPrep.module.css";
 type Crumb = { name: string; target?: StudyTarget };
 
 function Trail({ items }: { items: Crumb[] }) {
-  const all: Crumb[] = [{ name: "Exam boards", target: {} }, ...items];
+  const all: Crumb[] = [{ name: "Exam boards", target: { board: "all" } }, ...items];
   return <nav className={styles.breadcrumbs} aria-label="Exam prep steps">
     {all.map((item, index) => index === all.length - 1
       ? <span key={item.name} aria-current="page">{item.name}</span>
@@ -220,8 +222,24 @@ function PracticalView({ kind }: { kind: PracticalKind }) {
 }
 
 /** Picks the deepest valid step for a study target; unknown parts fall back to the step above. */
-export function StudyView({ target }: { target: StudyTarget }) {
-  if (target.practical && isPracticalKind(target.practical)) return <PracticalView kind={target.practical} />;
+export function StudyView({ target: requested, preferredBoard, lockBoard = false }: { target: StudyTarget; preferredBoard?: string; lockBoard?: boolean }) {
+  if (requested.practical && isPracticalKind(requested.practical)) return <PracticalView kind={requested.practical} />;
+  const preferred = preferredBoard ? getBoard(preferredBoard) : undefined;
+  // Students and parents who chose a board at registration only see that board's levels and subjects;
+  // any other board in the address is replaced with theirs (they change it in Settings).
+  const target = lockBoard && preferred && requested.board !== preferred.id ? { board: preferred.id } : requested;
+  const note = preferred && lockBoard
+    ? <p className={styles.disclosure}>Showing {preferred.name}, the exam board you chose. To study a different board, change it in <Link href="/en/settings">Settings</Link>.</p>
+    : null;
+  // Others with a chosen board open on it by default; ?board=all shows every board.
+  if (!lockBoard && preferred && !target.board) return <>
+    <p className={styles.disclosure}>Showing {preferred.name}, the board you chose when you registered. <Link href={studyHref({ board: "all" })}>See all exam boards →</Link></p>
+    <BoardView board={preferred} />
+  </>;
+  return <>{note}<StudyStep target={target} /></>;
+}
+
+function StudyStep({ target }: { target: StudyTarget }) {
   const board = target.board ? getBoard(target.board) : undefined;
   if (!board) return <BoardList />;
   const level = target.level ? getLevel(board.id, target.level) : undefined;
@@ -236,12 +254,15 @@ export function StudyView({ target }: { target: StudyTarget }) {
 export default function ExamStudy() {
   const params = useSearchParams();
   const target = readStudyTarget(params);
+  const { status, session } = useAuth();
+  const profile = useProfile(status === "signedIn" ? session?.user.id : null).profile;
+  const lockBoard = profile?.role === "student" || profile?.role === "parent";
   const key = studyHref(target);
   const top = useRef<HTMLDivElement>(null);
   // Moving to another step keeps the student at the top of the study area, not deep in the old page.
   useEffect(() => { if (key !== "/en/exam-prep") top.current?.scrollIntoView({ block: "start" }); }, [key]);
   return <div ref={top} className={`${styles.page} ${styles.study}`}>
-    <StudyView target={target} />
+    <StudyView target={target} preferredBoard={profile?.examBoard} lockBoard={lockBoard} />
     <IndependenceNotice />
   </div>;
 }

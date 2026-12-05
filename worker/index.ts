@@ -47,7 +47,7 @@ export default {
 
     // Retired pages (molecule pages, lab worksheets, public exam-prep lessons) point to their new home.
     const moved = legacyRedirect(pathname);
-    if (moved) return new Response(null, { status: 301, headers: { location: new URL(moved, url).toString() } });
+    if (moved) return new Response(null, { status: 301, headers: { location: new URL(moved, url).toString(), "cache-control": "public, max-age=86400" } });
 
     const hasLocale = locales.some((locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`));
     if (!hasLocale && !pathname.startsWith("/_next") && !pathname.startsWith("/api/") && !pathname.includes(".")) {

@@ -12,7 +12,7 @@ export function LanguageSelector({ locale, label, inWorkspace = false }: { local
     segments[1] = next;
     localStorage.setItem("science-sim-locale", next);
     document.cookie = `science-sim-locale=${next}; path=/; max-age=31536000; samesite=lax`;
-    const englishOnly = ["articles", "guides", "classroom", "teacher-kit", "exam-prep", "mock-exams"].includes(segments[2]);
+    const englishOnly = ["articles", "guides", "classroom", "teacher-kit", "exam-prep", "mock-exams", "help"].includes(segments[2]);
     const fallback = inWorkspace ? `/${next}/simulations` : `/${next}`;
     router.push(englishOnly && next !== "en" ? fallback : segments.join("/") || `/${next}`);
   }}>{locales.map((code) => <option value={code} key={code}>{localeNames[code]}</option>)}</select></span>;

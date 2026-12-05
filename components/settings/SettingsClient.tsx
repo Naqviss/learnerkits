@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Messages } from "@/lib/i18n/getMessages";
+import { ProfileSettings } from "@/components/onboarding/ProfileSettings";
 import { applyMotion, applyTheme, defaultSettings, loadSettings, saveSettings, subscribeSettings, type AppSettings, type MotionPreference, type RenderQuality, type ThemePreference } from "@/lib/settings/storage";
 
 export function SettingsClient({ m }: { m: Messages }) {
@@ -22,6 +23,7 @@ export function SettingsClient({ m }: { m: Messages }) {
     <span className="eyebrow">{m.navigation.settings}</span>
     <h1>{m.settings.title}</h1>
     <p className="lead">{m.settings.lead}</p>
+    <ProfileSettings />
     <div className="grid3 sectionCompact">
       <section className="card">
         <h2>{m.settings.theme}</h2><p className="muted">{m.settings.themeHelp}</p>

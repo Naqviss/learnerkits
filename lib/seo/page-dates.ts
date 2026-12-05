@@ -18,4 +18,5 @@ export const pageUpdatedAt: Partial<Record<string, string>> = {
   "/exam-prep/any-board": "2026-11-28",
   "/mock-exams": "2026-11-28",
   "/teacher-kit": "2026-11-28",
+  "/help": "2026-12-05",
 };

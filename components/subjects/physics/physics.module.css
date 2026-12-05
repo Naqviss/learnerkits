@@ -6,3 +6,13 @@
 /* Physics-specific guidance and evidence belong to the universal page tabs. */
 .inlinePanel{margin-top:20px;padding:22px;border:1px solid #dce5f1;border-radius:14px;background:#f6f9fe;color:#17263f;box-shadow:0 14px 35px #1730570d}.inlinePanelHeading{margin-bottom:16px}.inlinePanelHeading span,.kicker{display:block;margin-bottom:5px;color:#4669e8;font-size:.61rem;font-weight:850;letter-spacing:.12em}.inlinePanelHeading h3{margin:0;font-size:1.1rem}.inlinePanel :is(p,li){color:#5c6f89;font-size:.8rem;line-height:1.7}.inlinePanel>h3{margin:22px 0 8px;font-size:.96rem}.inlinePanel>a{display:block;margin:10px 0;color:#4669e8;font-size:.8rem;text-decoration:underline;text-underline-offset:3px}.measurementList{margin:18px 0}.measurementList>div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #dce5f1;font-size:.8rem}.measurementList dt{color:#5c6f89}.measurementList dd{margin:0;text-align:end;font-variant-numeric:tabular-nums;font-weight:750}.measurementActions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}.measurementActions button,.measurementActions a{display:inline-flex;align-items:center;min-height:38px;padding:8px 12px;border:1px solid #d5dfec;border-radius:8px;background:#fff;color:#31558f;font:inherit;font-size:.74rem;font-weight:700;text-decoration:none}.measurementActions button{cursor:pointer}
 @media(max-width:560px){.inlinePanel{margin-top:12px;padding:16px}.measurementList>div{align-items:start}.measurementActions>*{width:100%;justify-content:center}}
+
+.prompt { margin:0 0 14px; padding:10px 12px; border:1px solid #dbe7fb; border-radius:10px; background:#f1f6ff; color:#31527e; font-size:.78rem; line-height:1.5; }
+.page :global(.physicsThree), .page :global(.physicsBench) { background:radial-gradient(ellipse at 50% 20%,#294564 0%,#111d2c 62%,#0a111c 100%); }
+.page :global(.physicsOrbit button) { min-height:38px; font-weight:700; }
+.switches button { min-height:42px; font-weight:650; }
+@media(min-width:851px) {
+  .page > div:has(> section) { height:auto; align-items:start; }
+  .page > div:has(> section) > section { height:auto; min-height:480px; }
+  .page > div:has(> aside) > aside { height:auto; overflow:visible; }
+}

@@ -1,7 +1,8 @@
 // POST /api/classroom — every Teacher Kit, classroom and mock-history request from a signed-in user.
 // The tables are server-key only (see the classroom migration), so each action checks ownership here.
 import { runModel, type TutorEnv } from "../ai/tutor";
-import { countRows, DbError, deleteRows, inList, insertRow, isUniqueViolation, isUuid, selectRows, updateRows } from "../server/db";
+import { countRows, DbError, deleteRows, inList, insertRow, isUniqueViolation, isUuid, selectRows, updateRows, upsertRow } from "../server/db";
+import { cleanProfile, type UserProfile } from "../profile/fields";
 import { isSameOrigin, json, readJsonBody, rpc, supabaseAdmin, userFromRequest, type Admin, type SignedInUser } from "../server/supabase";
 import { plans, seatsUsed } from "./plans";
 import type { Assignment, ClassMember, ClassRow, ItemKind, KitModule, LessonData, MockAttempt, PaperData, PaperQuestion, StudentAssignment, StudentState, Submission, TeacherProfile, TeacherState, TeachingItem } from "./types";
@@ -170,8 +171,25 @@ async function lessonDraft(env: ClassroomEnv, admin: Admin, user: SignedInUser, 
   return outline ? { outline: outline.slice(0, 6000) } : fail(502, "The AI did not return a draft. Please try again.");
 }
 
+type ProfileRow = { full_name: string; role: UserProfile["role"]; country: string; city: string; language: string; level: string | null; institution: string | null; exam_board: UserProfile["examBoard"]; exam_board_other: string | null; newsletter: boolean };
+const profileFromRow = (row: ProfileRow): UserProfile => ({ fullName: row.full_name, role: row.role, country: row.country, city: row.city, language: row.language, level: row.level, institution: row.institution, examBoard: row.exam_board, examBoardOther: row.exam_board_other, newsletter: row.newsletter });
+
 async function run(action: string, body: Body, user: SignedInUser, admin: Admin, env: ClassroomEnv): Promise<Record<string, unknown>> {
   switch (action) {
+    case "profile": {
+      const [row] = await selectRows<ProfileRow>(admin, "user_profiles", { user_id: `eq.${user.id}` });
+      return { profile: row ? profileFromRow(row) : null };
+    }
+    case "saveProfile": {
+      const result = cleanProfile(body.profile);
+      if ("error" in result) fail(400, result.error);
+      const p = (result as { profile: UserProfile }).profile;
+      const row = await upsertRow<ProfileRow>(admin, "user_profiles", "user_id", {
+        user_id: user.id, email: user.email ?? null, full_name: p.fullName, role: p.role, country: p.country, city: p.city, language: p.language,
+        level: p.level, institution: p.institution, exam_board: p.examBoard, exam_board_other: p.examBoardOther, newsletter: p.newsletter, updated_at: new Date().toISOString(),
+      });
+      return { profile: profileFromRow(row) };
+    }
     case "me": {
       const [[profile], membership] = await Promise.all([
         selectRows<TeacherProfile>(admin, "teacher_profiles", { user_id: `eq.${user.id}` }),

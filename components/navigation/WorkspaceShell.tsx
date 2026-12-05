@@ -11,6 +11,10 @@ import { locales } from "@/lib/i18n/config";
 import { SearchBar } from "./SearchBar";
 import { ThemeToggle } from "./ThemeToggle";
 import { WorkspaceProfile } from "./WorkspaceProfile";
+import { OnboardingDialog } from "@/components/onboarding/OnboardingDialog";
+import { useProfile } from "@/lib/profile/client";
+import { canSwitchWorkspace, roles, workspaceForRole } from "@/lib/profile/fields";
+import { useAccountPlan } from "@/lib/profile/plan";
 import styles from "./workspace.module.css";
 
 const teacherHome = workspaceHome("teacher");
@@ -38,8 +42,16 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
   const [clientReady, setClientReady] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
+  const profileState = useProfile(userId);
+  const role = profileState.status === "ready" ? profileState.profile?.role : undefined;
+  // Students and parents only ever see the student workspace; teachers and institute owners can switch.
+  const lockedToStudent = role ? !canSwitchWorkspace(role) : false;
   const routeMode = workspaceModeForPath(pathname);
-  const mode = routeMode ?? (preference && preference.userId === userId ? preference.mode : undefined);
+  const preferred = preference && preference.userId === userId ? preference.mode : undefined;
+  const mode = lockedToStudent ? "student" : routeMode ?? preferred;
+  const plan = useAccountPlan(userId, mode);
+  const displayName = profileState.profile?.fullName || [user?.user_metadata?.full_name, user?.user_metadata?.name].find((value): value is string => typeof value === "string" && Boolean(value.trim())) || user?.email || "";
+  const avatarUrl = [user?.user_metadata?.avatar_url, user?.user_metadata?.picture].find((value): value is string => typeof value === "string" && value.startsWith("https://"));
   // Production serves the canonical English homepage at `/`, while local development and
   // alternate locales use `/{locale}`. Both are public landing URLs and should open the
   // remembered workspace after a browser session is restored.
@@ -65,12 +77,24 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
     if (mode) return;
     let stored: string | null = null;
     try { stored = localStorage.getItem(`learnerkits-workspace:${userId}`); } catch { /* optional preference */ }
-    const initialMode = stored === "teacher" || stored === "student" ? stored : workspaceModeForPath(pathname) ?? "student";
+    const initialMode = stored === "teacher" || stored === "student" ? stored : role ? workspaceForRole(role) : workspaceModeForPath(pathname) ?? "student";
     setPreference({ userId, mode: initialMode });
     if (initialMode !== stored) {
       try { localStorage.setItem(`learnerkits-workspace:${userId}`, initialMode); } catch { /* optional preference */ }
     }
-  }, [userId, mode, pathname, routeMode]);
+  }, [userId, mode, pathname, routeMode, role]);
+
+  // A student or parent who opens a teacher page (an old link, a bookmark) goes to their own workspace.
+  useEffect(() => {
+    if (lockedToStudent && routeMode === "teacher") router.replace(workspaceHome("student"));
+  }, [lockedToStudent, routeMode, router]);
+
+  function finishOnboarding(next: WorkspaceMode) {
+    if (!userId) return;
+    setPreference({ userId, mode: next });
+    try { localStorage.setItem(`learnerkits-workspace:${userId}`, next); } catch { /* optional preference */ }
+    router.push(next === "student" && locale !== "en" ? `/${locale}/progress` : workspaceHome(next));
+  }
 
   useEffect(() => {
     if (!userId) return;
@@ -128,7 +152,7 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
     : [["My classroom", workspaceHome("student")], [m.navigation.progress, `/${locale}/progress`]];
   const resources = [[m.navigation.simulations, `/${locale}/simulations`], ...(mode === "teacher"
     ? []
-    : [["Exam preparation", "/en/exam-prep"], ["Mock exams", "/en/mock-exams"]])];
+    : [["Exam preparation", "/en/exam-prep"], ["Mock exams", "/en/mock-exams"]]), ["Help", "/en/help"]];
 
   function navigationLink([label, href]: string[]) {
     const teacherSection = href.startsWith(teacherHome);
@@ -174,7 +198,7 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
           </nav>
         </div>}
         <div className={styles.sidebarFooter}>
-          {mode && <WorkspaceProfile key={user.id} user={user} mode={mode} setMode={changeMode} locale={locale} signOutLabel={m.auth.signOut} />}
+          {mode && <WorkspaceProfile key={user.id} user={user} mode={mode} setMode={changeMode} canSwitch={!lockedToStudent} locale={locale} signOutLabel={m.auth.signOut} />}
           <div className={styles.preferences}>
             <Link href={`/${locale}/settings`} onClick={open ? closeDrawer : undefined}>{m.navigation.settings}</Link>
             {locales.length > 1 && <LanguageSelector locale={locale} label={m.common.languageLabel} inWorkspace />}
@@ -197,7 +221,11 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
         <p className={styles.appStatus}>{m.auth.launchNotice}</p>
         <div className={styles.appBarActions}>
           <Link href={`/${locale}/simulations`}>Explore simulations</Link>
-          <Link className={styles.helpLink} href={`/${locale}/contact`}>Help</Link>
+          <Link className={styles.helpLink} href="/en/help">Help</Link>
+          <Link className={styles.accountChip} href={`/${locale}/settings`} title="Your details and settings" data-clarity-mask="true">
+            <span className={styles.avatar} aria-hidden="true">{avatarUrl ? <img src={avatarUrl} alt="" width={30} height={30} referrerPolicy="no-referrer" /> : displayName.charAt(0).toUpperCase()}</span>
+            <span className={styles.accountText}><strong>{displayName}</strong><small>{role ? roles.find((item) => item.id === role)?.label : mode === "teacher" ? "Teacher" : "Student"}{plan ? ` · ${plan.label}` : ""}</small></span>
+          </Link>
         </div>
       </header>}
       {!checkingLandingSession && (user && (!mode || redirectingWorkspaceLanding) ? <p className={styles.loading} role="status">Opening your dashboard…</p> : children)}
@@ -205,5 +233,6 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
           crawlers read (its policy and editorial links are part of the site's trust signals). */}
       {!user && !checkingLandingSession && guestFooter}
     </div>
+    {user && profileState.status === "missing" && <OnboardingDialog user={user} onSaved={(profile) => finishOnboarding(workspaceForRole(profile.role))} />}
   </div>;
 }

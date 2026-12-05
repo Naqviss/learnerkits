@@ -32,8 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const articlePaths = ["/articles", ...articleSummaries.map((article) => `/articles/${article.slug}`)];
   // One VSEPR chart page; every molecule opens inside it (/molecules#<slug>).
   const moleculePaths = ["/molecules"];
-  const learningToolPaths = [...examPrepIndexablePaths, ...mockExamIndexablePaths, "/teacher-kit", "/pricing"];
-  const isEnglishOnly = (path: string) => ["/guides", "/articles", "/molecules", "/exam-prep", "/mock-exams", "/teacher-kit", "/pricing"].some((prefix) => path.startsWith(prefix));
+  const learningToolPaths = [...examPrepIndexablePaths, ...mockExamIndexablePaths, "/teacher-kit", "/pricing", "/help"];
+  const isEnglishOnly = (path: string) => ["/guides", "/articles", "/molecules", "/exam-prep", "/mock-exams", "/teacher-kit", "/pricing", "/help"].some((prefix) => path.startsWith(prefix));
   const lastModified = process.env.NEXT_PUBLIC_CONTENT_UPDATED_AT ?? "2026-09-19";
   // Languages that are published but not yet open to search engines are left out entirely.
   return indexedLocales.flatMap((locale) => {

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { readUserCache, writeUserCache } from "@/lib/cache/user-cache";
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/lib/auth/session";
 import { classroom } from "@/lib/classroom/client";
@@ -152,16 +153,18 @@ export function TeacherWorkspace({ state, act, notify, readOnly }: TeacherContex
 function Workspace() {
   const { session } = useAuth();
   const { notify, toast } = useToast();
-  const [profile, setProfile] = useState<TeacherProfile | null | undefined>(undefined);
-  const [state, setState] = useState<TeacherState | null>(null);
+  const userId = session?.user.id;
+  // Last visit's classes, items and results show at once; reload() refreshes them in the background.
+  const [state, setState] = useState<TeacherState | null>(() => readUserCache<TeacherState>(userId, "teacherState"));
+  const [profile, setProfile] = useState<TeacherProfile | null | undefined>(() => state?.profile ?? undefined);
   const [error, setError] = useState("");
 
   const reload = useCallback(async () => {
     const result = await classroom<TeacherState>("teacherState");
-    if (result.ok) { setState(result.data); setProfile(result.data.profile); setError(""); }
+    if (result.ok) { setState(result.data); setProfile(result.data.profile); setError(""); writeUserCache(userId, "teacherState", result.data); }
     else if (result.status === 403) setProfile(null);
     else setError(result.error);
-  }, []);
+  }, [userId]);
   useEffect(() => { void reload(); }, [reload]);
 
   const act = useCallback<Act>(async (action, payload = {}, success) => {
@@ -185,7 +188,6 @@ function Workspace() {
     {toast}
   </section>;
   return <>
-    <header className={styles.head}><div><span className="eyebrow">Teacher Kit · {plans[profile.plan].name} plan</span><h1>Welcome, {profile.display_name.split(" ")[0]}</h1><p>Plan lessons, build papers, assign work and see how your classes are doing.</p></div><Link className={styles.btn} href="/en/teacher-kit">About Teacher Kit</Link></header>
     {state ? <TeacherWorkspace state={state} act={act} notify={notify} /> : <p role="status" className={styles.empty}>Loading…</p>}
     {toast}
   </>;

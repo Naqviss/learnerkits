@@ -6,12 +6,17 @@ import { signOut } from "@/lib/auth/session";
 import type { WorkspaceMode } from "@/lib/auth/workspace";
 import { openPremium, postWithSession, premiumEnabled, usePremium } from "@/lib/billing/premium";
 import { getPremiumCopy } from "@/lib/premium/copy";
+import { useProfile } from "@/lib/profile/client";
+import { roles } from "@/lib/profile/fields";
+import { useAccountPlan } from "@/lib/profile/plan";
 import styles from "./workspace.module.css";
 
-export function WorkspaceProfile({ user, mode, setMode, locale, signOutLabel }: {
+export function WorkspaceProfile({ user, mode, setMode, canSwitch = true, locale, signOutLabel }: {
   user: User;
   mode: WorkspaceMode;
   setMode: (mode: WorkspaceMode) => void;
+  /** False for students and parents, who only have the student workspace. */
+  canSwitch?: boolean;
   locale: string;
   signOutLabel: string;
 }) {
@@ -24,6 +29,9 @@ export function WorkspaceProfile({ user, mode, setMode, locale, signOutLabel }: 
   const name = [metadata?.full_name, metadata?.name].find((value): value is string => typeof value === "string" && Boolean(value.trim()));
   const avatar = [metadata?.avatar_url, metadata?.picture].find((value): value is string => typeof value === "string" && value.startsWith("https://"));
   const initial = (name || user.email || "?").trim().charAt(0).toUpperCase();
+  const profile = useProfile(user.id).profile;
+  const plan = useAccountPlan(user.id, mode);
+  const roleLabel = profile ? roles.find((item) => item.id === profile.role)?.label : undefined;
 
   async function manageSubscription() {
     setBusy(true);
@@ -47,17 +55,19 @@ export function WorkspaceProfile({ user, mode, setMode, locale, signOutLabel }: 
         {avatar && !avatarFailed ? <img src={avatar} alt="" width={36} height={36} referrerPolicy="no-referrer" onError={() => setAvatarFailed(true)} /> : initial}
       </span>
       <div>
-        {name && <strong>{name}</strong>}
+        {(profile?.fullName || name) && <strong>{profile?.fullName || name}</strong>}
         {user.email && <span>{user.email}</span>}
+        {(roleLabel || plan) && <span className={styles.planLine}>{roleLabel}{roleLabel && plan ? " · " : ""}{plan && <b className={plan.premium ? styles.planPremium : styles.planBadge}>{plan.label}</b>}</span>}
+        {plan?.detail && <span>{plan.detail}</span>}
       </div>
     </div>
-    <fieldset className={styles.mode}>
+    {canSwitch && <fieldset className={styles.mode}>
       <legend>Workspace mode</legend>
       {(["student", "teacher"] as const).map((option) => <label key={option}>
         <input type="radio" name="workspace-mode" checked={option === mode} onChange={() => setMode(option)} />
         <span>{option === "student" ? "Student" : "Teacher"}</span>
       </label>)}
-    </fieldset>
+    </fieldset>}
     <div className={styles.accountActions}>
       <button type="button" className={styles.accountAction} disabled={busy} onClick={async () => {
         setBusy(true);

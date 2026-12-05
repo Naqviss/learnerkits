@@ -242,3 +242,16 @@
   .appBarActions .helpLink { display: none; }
   .appBarActions a { padding-inline: 10px; }
 }
+
+/* Plan and user details in the sidebar profile and the top bar. */
+.planLine { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.planBadge, .planPremium { display: inline-block; padding: 1px 7px; border-radius: 99px; font-size: .68rem; font-weight: 850; letter-spacing: .02em; }
+.planBadge { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
+.planPremium { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent); }
+.accountChip { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px 4px 4px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--text); text-decoration: none; max-width: 240px; }
+.accountChip .avatar { width: 30px; height: 30px; font-size: .8rem; }
+.accountText { display: grid; min-width: 0; line-height: 1.2; }
+.accountText strong, .accountText small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.accountText strong { font-size: .8rem; }
+.accountText small { color: var(--muted); font-size: .7rem; font-weight: 700; }
+@media (max-width: 760px) { .accountText { display: none; } .accountChip { padding: 2px; } }

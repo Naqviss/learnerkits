@@ -1,7 +1,48 @@
-# Cloudflare static asset headers. Next.js fingerprints everything under /_next/static.
+# Cloudflare static asset headers. Rules must not overlap: Cloudflare joins the values of every
+# matching rule, so each path below is covered by exactly one Cache-Control line.
+#
+# HTML pages and the __next.*.txt navigation payloads keep Cloudflare's default (revalidate on every
+# visit, answered with 304 when unchanged). Caching them longer could serve a page that points at
+# script chunks a newer deploy has removed.
+
+# Next.js fingerprints everything here, so a changed file always gets a new name.
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Pictures, textures, 3D models and map data keep their names across deploys. A week fresh, then up to
+# 30 days served from cache while the browser fetches the new copy in the background.
+/images/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/textures/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/models/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/maps/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/draco/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Logos, icon and the default share picture change rarely.
+/favicon.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/learnerkits-logo.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/learnerkits-logo-dark.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/learnerkits-mark.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/og-default.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Feeds read by search engines and AI crawlers: an hour is fresh enough after a deploy.
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+/sitemap-bing.xml
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Cache-Control: public, max-age=3600
 
 # Route handlers become plain files in a static export; keep the type the handler used to send.
 /llms.txt
   Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
