@@ -24,7 +24,7 @@ describe("link previews", () => {
       const svg = shareCardSvg(card);
       expect(svg, card.key).toMatch(/^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="1200" height="630"/);
       expect(svg.replace(/<[^>]+>/g, ""), card.key).not.toMatch(/[<>]/);
-      expect(svg).toContain("Learner</tspan><tspan fill=\"#315bd6\">Kits");
+      expect(svg).toContain("/learnerkits-logo.svg");
     }
     expect(new Set(shareCards().map((card) => card.key)).size).toBe(shareCards().length);
     expect(getShareCard("simulation-balance-equation")?.title).toBe("Balancing Chemical Equations");

@@ -100,14 +100,14 @@ export default function AlgebraBalanceScaleLab({ locale, simulation }: { locale:
   const where = target === "both" ? "both sides" : `the ${target} side only`;
 
   const stage = <Stage label={`Balance scale showing ${equationLabel(state)}`}>
-    <text x="325" y="50" textAnchor="middle" fill={diff === 0 ? colors.white : colors.pink} fontSize="28" fontWeight="700">{equationLabel(state).replace(" = ", diff === 0 ? " = " : " ≠ ")}</text>
+    <text x="325" y="50" textAnchor="middle" fill={diff === 0 ? colors.ink : colors.pink} fontSize="28" fontWeight="700">{equationLabel(state).replace(" = ", diff === 0 ? " = " : " ≠ ")}</text>
     {value !== null && <g><rect x="250" y="66" width="150" height="34" rx="17" fill="#245c45" /><text x="325" y="89" textAnchor="middle" fill={colors.green} fontSize="17" fontWeight="800">x = {value} ✓</text></g>}
     {diff !== 0 && <text x="325" y="88" textAnchor="middle" fill={colors.pink} fontSize="14">Not balanced: the equation is no longer true</text>}
     <rect x={pivot.x - 6} y={pivot.y} width="12" height="262" fill="#6d7d96" />
     <path d={`M${pivot.x - 60} 412H${pivot.x + 60}L${pivot.x + 36} 396H${pivot.x - 36}Z`} fill="#6d7d96" />
     <Pan side={state.left} end={leftEnd} />
     <Pan side={state.right} end={rightEnd} />
-    <line x1={leftEnd.x} y1={leftEnd.y} x2={rightEnd.x} y2={rightEnd.y} stroke="#c5d2e6" strokeWidth="8" strokeLinecap="round" />
+    <line x1={leftEnd.x} y1={leftEnd.y} x2={rightEnd.x} y2={rightEnd.y} stroke="#647994" strokeWidth="8" strokeLinecap="round" />
     <path d={`M${pivot.x} ${pivot.y - 14}L${pivot.x - 13} ${pivot.y + 8}H${pivot.x + 13}Z`} fill={colors.amber} />
     <text x="30" y="430" fontSize="13">Each gold box weighs the same mystery number x. Each blue weight is 1.</text>
   </Stage>;

@@ -13,9 +13,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function HelpPage({ params }: { params: Promise<{ locale: string }> }) {
   if ((await params).locale !== "en") notFound();
-  return <main className="container">
+  return <main className="container sitePage">
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbJsonLd("en", [{ name: "Home", path: "/" }, { name: "Help", path: "/help" }]))} />
-    <header className={styles.hero}>
+    <header className={`sitePageIntro ${styles.hero}`}>
       <span className="eyebrow">Help centre</span>
       <h1>How to use LearnerKits</h1>
       <p>Step-by-step guides for students, parents, teachers and institute owners: signing in, your workspace, classes, exam prep, mock exams, the Teacher Kit and fixes for common problems. Search below, or pick who you are to see only what applies to you.</p>

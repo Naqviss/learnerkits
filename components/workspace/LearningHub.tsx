@@ -95,10 +95,9 @@ export function LearningHub({ kind, title, description, total, totalLabel, secon
   if (status !== "signedIn") return <>{publicContent}</>;
 
   const percent = progress.average === null ? "—" : `${progress.average}%`;
-  return <main className={styles.page}>
-    <header className={styles.header}>
-      <div><span className={styles.eyebrow}>Learning workspace</span><h1>{title}</h1><p>{description}</p></div>
-    </header>
+  return <main className="container sitePage">
+    {/* No intro card: the page opens straight on the tabs. The title stays for screen readers. */}
+    <h1 className={styles.srOnly}>{title}</h1>
     <div className={styles.tabs} role="tablist" aria-label={`${title} sections`}>
       <button type="button" role="tab" aria-selected={tab === "overview"} onClick={() => setTab("overview")}>Overview</button>
       <button type="button" role="tab" aria-selected={tab === "progress"} onClick={() => setTab("progress")}>My progress</button>

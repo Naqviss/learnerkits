@@ -113,7 +113,7 @@ export default async function AnyBoardPage({ params }: { params: Promise<{ local
       <ol className={styles.stepGrid}>{workflow.map(([number, heading, copy]) => <li key={number}><span>{number}</span><h3>{heading}</h3><p>{copy}</p></li>)}</ol>
     </section>
 
-    <section className={`${styles.contentSection} ${styles.faqSection}`} aria-labelledby="any-board-faq">
+    <section className={styles.contentSection} aria-labelledby="any-board-faq">
       <div className={styles.sectionHead}><span className="eyebrow">Questions from students</span><h2 id="any-board-faq">Using LearnerKits with another board</h2></div>
       <div className={styles.faqList}>{faqs.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
     </section>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { LessonPreview } from "./LessonPreview";
+import sales from "../exam-prep/sales.module.css";
 import s from "./teacherSales.module.css";
 
 const questions = [
@@ -78,7 +79,7 @@ export function TeacherWorkbench() {
   }
   const score = paper.filter(id => answers[id] === questions[id].correct).length;
   return <section className={s.bench} id="sample-workspace" aria-labelledby="tools-heading">
-    <header><span className="eyebrow">Interactive preview</span><h2 id="tools-heading">From lesson plan to class results in three steps.</h2><p>Plan a lesson, build a paper, and see who needs more practice. Try all three in one sample workspace.</p></header>
+    <header className={sales.head}><span className="eyebrow">Interactive preview</span><h2 id="tools-heading">From lesson plan to class results in three steps.</h2><p>Plan a lesson, build a paper, and see who needs more practice. Try all three in one sample workspace.</p></header>
     <div className={s.workspace}>
       <div className={s.stageNav} role="group" aria-label="Sample workspace stages" ref={navigation}>
         {stages.map((item, index) => <button key={item.title} type="button" aria-controls="workspace-content" aria-pressed={stage === index} onClick={() => setStage(index)}>

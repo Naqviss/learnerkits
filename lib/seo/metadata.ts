@@ -4,7 +4,8 @@ import { brandShareCard, shareCardAlt, shareCardForPath, shareCardPath } from "@
 
 // Keep production URLs canonical even when the deployment has not supplied the env var yet.
 // Local development can still override this with NEXT_PUBLIC_SITE_URL=http://localhost:3000.
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://www.learnerkits.com")).replace(/\/$/, "");
+export const publicSiteUrl = "https://www.learnerkits.com";
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "development" ? "https://www.learnerkits.com" : publicSiteUrl)).replace(/\/$/, "");
 export const siteName = "LearnerKits";
 export const siteSlogan = "Predict. Experiment. Explain.";
 // Branded 1200×630 JPEG link preview (see lib/seo/share-card.ts); pages with their own picture override it.

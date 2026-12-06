@@ -112,12 +112,12 @@ export default function TriangleAngleSumLab({ locale, simulation }: { locale: st
       <line x1={S.C.x} y1={S.C.y} x2={E.x} y2={E.y} stroke={colors.green} strokeWidth="2.5" strokeDasharray="8 6" />
       <path d={wedgePath(S.C.x, S.C.y, extR, ext.from, ext.span)} fill={colors.green} fillOpacity=".35" stroke={colors.green} strokeWidth="2" />
     </PlotClip>}
-    <polygon points={`${S.A.x},${S.A.y} ${S.B.x},${S.B.y} ${S.C.x},${S.C.y}`} fill="#4b658b" fillOpacity=".35" stroke={colors.white} strokeWidth="2.5" strokeLinejoin="round" />
+    <polygon points={`${S.A.x},${S.A.y} ${S.B.x},${S.B.y} ${S.C.x},${S.C.y}`} fill="#4b658b" fillOpacity=".35" stroke={colors.ink} strokeWidth="2.5" strokeLinejoin="round" />
     {t > 0 && wedges.map((w) => <path key={`ghost${w.k}`} d={wedgePath(w.v.x, w.v.y, w.r0, w.w.from, w.w.span)} fill="none" stroke={wedgeColor[w.k]} strokeWidth="1.5" strokeDasharray="3 4" opacity=".7" />)}
     {t > 0 && <g>
-      <line x1={lineCenter.x - 120} x2={lineCenter.x + 120} y1={lineCenter.y} y2={lineCenter.y} stroke={colors.white} strokeWidth="2.5" opacity={0.4 + 0.6 * ease} />
-      {t === 1 && <text x={lineCenter.x + 128} y={lineCenter.y - 8} fill={colors.white} fontSize="14" fontWeight="700">= 180°</text>}
-      {t === 1 && <text x={lineCenter.x - 128} y={lineCenter.y - 8} textAnchor="end" fill={colors.white} fontSize="13">a straight line</text>}
+      <line x1={lineCenter.x - 120} x2={lineCenter.x + 120} y1={lineCenter.y} y2={lineCenter.y} stroke={colors.ink} strokeWidth="2.5" opacity={0.4 + 0.6 * ease} />
+      {t === 1 && <text x={lineCenter.x + 128} y={lineCenter.y - 8} fill={colors.ink} fontSize="14" fontWeight="700">= 180°</text>}
+      {t === 1 && <text x={lineCenter.x - 128} y={lineCenter.y - 8} textAnchor="end" fill={colors.ink} fontSize="13">a straight line</text>}
     </g>}
     {wedges.map((w) => <g key={w.k}>
       <path d={wedgePath(w.cx, w.cy, w.r, w.from, w.span)} fill={wedgeColor[w.k]} fillOpacity=".55" stroke={wedgeColor[w.k]} strokeWidth="2" />
@@ -129,7 +129,7 @@ export default function TriangleAngleSumLab({ locale, simulation }: { locale: st
     {(["A", "B", "C"] as Key[]).map((k) => {
       const v = S[k], dx = v.x - centroid.x, dy = v.y - centroid.y, d = Math.hypot(dx, dy) || 1;
       return <g key={`v${k}`}>
-        <text x={v.x + (dx / d) * 26} y={v.y + (dy / d) * 26 + 6} textAnchor="middle" fill={colors.white} fontSize="18" fontWeight="800">{k}</text>
+        <text x={v.x + (dx / d) * 26} y={v.y + (dy / d) * 26 + 6} textAnchor="middle" fill={colors.ink} fontSize="18" fontWeight="800">{k}</text>
         <Handle x={v.x} y={v.y} color={wedgeColor[k]} onPointerDown={drag.start(k)} label={`Vertex ${k}`} />
       </g>;
     })}

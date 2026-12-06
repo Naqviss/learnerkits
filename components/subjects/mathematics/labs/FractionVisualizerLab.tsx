@@ -25,8 +25,8 @@ function FractionPicture({ name, f, mode, onPick }: { name: Key; f: Fraction; mo
   for (let whole = 0; whole < 2; whole++) {
     for (let j = 0; j < f.d; j++) {
       const index = whole * f.d + j, shaded = index < f.n, pick = () => onPick(index + 1 === f.n ? index : index + 1);
-      const fill = shaded ? row.color : "#2a3646", opacity = whole === 1 && f.n <= f.d ? 0.45 : 1;
-      const common = { fill, opacity, stroke: "#141c26", strokeWidth: 2, style: { cursor: "pointer" }, onClick: pick };
+      const fill = shaded ? row.color : "#dce9f9", opacity = whole === 1 && f.n <= f.d ? 0.45 : 1;
+      const common = { fill, opacity, stroke: "#647994", strokeWidth: 2, style: { cursor: "pointer" }, onClick: pick };
       if (mode === "bars") parts.push(<rect key={index} x={xOf(whole) + (j * UNIT) / f.d} y={row.bar} width={UNIT / f.d} height={BAR_H} {...common}><title>{`Shade ${index + 1}/${f.d}`}</title></rect>);
       else {
         const cx = xOf(whole + 0.5), from = -Math.PI / 2 + (j * 2 * Math.PI) / f.d, to = from + (2 * Math.PI) / f.d;
@@ -42,7 +42,7 @@ function FractionPicture({ name, f, mode, onPick }: { name: Key; f: Fraction; mo
     {parts}
     {/* Mark where the first whole ends so "more than 1" is visible at a glance. */}
     {mode === "bars" && <g pointerEvents="none">
-      <line x1={xOf(1)} x2={xOf(1)} y1={row.bar - 6} y2={row.bar + BAR_H + 6} stroke={colors.white} strokeWidth="3" />
+      <line x1={xOf(1)} x2={xOf(1)} y1={row.bar - 6} y2={row.bar + BAR_H + 6} stroke={colors.ink} strokeWidth="3" />
       <text x={xOf(0.5)} y={row.bar + BAR_H + 18} textAnchor="middle" fill={colors.muted} fontSize="12">1st whole</text>
       <text x={xOf(1.5)} y={row.bar + BAR_H + 18} textAnchor="middle" fill={colors.muted} fontSize="12">2nd whole</text>
     </g>}
@@ -87,15 +87,15 @@ export default function FractionVisualizerLab({ locale, simulation }: { locale: 
       <line x1={xOf(value(a))} x2={xOf(value(a))} y1={rows.A.bar + BAR_H} y2={LINE_Y - 16} stroke={colors.blue} strokeDasharray="3 5" opacity=".7" />
       <line x1={xOf(value(b))} x2={xOf(value(b))} y1={rows.B.bar + BAR_H} y2={LINE_Y + 16} stroke={colors.amber} strokeDasharray="3 5" opacity=".7" />
     </>}
-    <line x1={xOf(0)} x2={xOf(2)} y1={LINE_Y} y2={LINE_Y} stroke={colors.white} strokeWidth="2" />
+    <line x1={xOf(0)} x2={xOf(2)} y1={LINE_Y} y2={LINE_Y} stroke={colors.ink} strokeWidth="2" />
     {ticks(a, true, colors.blue)}
     {ticks(b, false, colors.amber)}
-    {[0, 1, 2].map((n) => <text key={n} x={xOf(n)} y={LINE_Y + 36} textAnchor="middle" fill={colors.white} fontSize="16" fontWeight="700">{n}</text>)}
+    {[0, 1, 2].map((n) => <text key={n} x={xOf(n)} y={LINE_Y + 36} textAnchor="middle" fill={colors.ink} fontSize="16" fontWeight="700">{n}</text>)}
     <path d={`M${xOf(value(a))} ${LINE_Y - 20}l-8 -14h16z`} fill={colors.blue} />
     <text x={xOf(value(a))} y={LINE_Y - 40} textAnchor="middle" fill={colors.blue} fontSize="14" fontWeight="700">A</text>
     <path d={`M${xOf(value(b))} ${LINE_Y + 20}l-8 14h16z`} fill={colors.amber} />
     <text x={xOf(value(b)) + (cmp === 0 ? 14 : 0)} y={LINE_Y + 66} textAnchor="middle" fill={colors.amber} fontSize="14" fontWeight="700">B</text>
-    <text x="325" y="425" textAnchor="middle" fill={colors.white} fontSize="16" fontWeight="700">{label(a)} {sign} {label(b)}</text>
+    <text x="325" y="425" textAnchor="middle" fill={colors.ink} fontSize="16" fontWeight="700">{label(a)} {sign} {label(b)}</text>
   </Stage>;
 
   const panel = <div className={lab.panel}>

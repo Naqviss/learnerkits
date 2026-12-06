@@ -33,7 +33,7 @@ export function Nav({ locale, m }: { locale: string; m: Messages }) {
     <MobileNav>
       <SearchBar locale={locale} search={m.search} id="nav-search-mobile"/>
       <NavDropdown label={m.navigation.simulations} items={subjectLinks}/>
-      {locale === "en" && <><Link href="/en/exam-prep">Exam Preparation</Link><Link href="/en/mock-exams">Mock Exams</Link><Link href="/en/teacher-kit">Teacher Kit</Link><Link href="/en/pricing">Pricing</Link><Link href="/en/classroom">My classroom</Link><Link href="/en/articles">News &amp; Articles</Link></>}
+      {locale === "en" && <><Link href="/en/exam-prep">Exam Preparation</Link><Link href="/en/mock-exams">Mock Exams</Link><Link href="/en/teacher-kit">Teacher Kit</Link><Link href="/en/pricing">Pricing</Link><Link href="/en/articles">News &amp; Articles</Link></>}
     </MobileNav>
   </div></nav>;
 }

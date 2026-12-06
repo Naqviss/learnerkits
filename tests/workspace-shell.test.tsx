@@ -25,7 +25,9 @@ describe("workspace layout", () => {
     const html = render();
     expect(html).toContain("<nav>Public navigation</nav>");
     expect(html).toContain("<footer>Public footer</footer>");
-    expect(html).toContain("<main>Classroom content</main>");
+    // The classroom is built on the user's own data, so a guest gets the sign-in lock screen instead.
+    expect(html).not.toContain("<main>Classroom content</main>");
+    expect(html).toContain("Sign in to open your classroom");
   });
 
   it("renders the public footer while the session is loading, so the static HTML crawlers read includes it", () => {

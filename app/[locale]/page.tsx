@@ -78,10 +78,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       </div>}
     </section>
 
-    <nav className={`container ${styles.subjectStrip}`} aria-label={c.subjectLabel}>
-      <span>{c.subjectLabel}</span><div>{visibleSubjectSlugs.map((slug) => <Link key={slug} href={`/${locale}/subjects/${slug}`}>{getLocalizedSubjectName(locale, slug)}<span aria-hidden="true">↗</span></Link>)}</div>
-    </nav>
-
     <section id="our-reach" className={`container ${styles.reach}`} aria-labelledby="reach-heading">
       <h2 id="reach-heading">{c.reachHeading}</h2>
       <ul>
@@ -95,6 +91,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         ))}
       </ul>
     </section>
+
+    <nav className="srOnly" aria-label={c.subjectLabel}>
+      {visibleSubjectSlugs.map((slug) => <Link key={slug} href={`/${locale}/subjects/${slug}`}>{getLocalizedSubjectName(locale, slug)}</Link>)}
+    </nav>
 
     <section className={`container ${styles.section}`} aria-labelledby="lab-heading" data-home-reveal>
       <header className={styles.head}><div><span className="eyebrow">{c.labEyebrow}</span><h2 id="lab-heading">{c.labHeading}</h2></div><Link className={styles.arrowLink} href={`/${locale}/simulations`}>{c.browseLabs} →</Link></header>

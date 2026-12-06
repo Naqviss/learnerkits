@@ -42,11 +42,11 @@ export default async function MockExamsPage({ params }: { params: Promise<{ loca
   const minutes = mockExams.map((exam) => exam.minutes);
   const papers = new Set(mockExams.map((exam) => exam.code)).size;
 
-  const publicContent = <main className={`container ${page.page}`}>
+  const publicContent = <main className="container sitePage">
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(list)} />
     <Breadcrumbs items={[{ name: "Mock Exams", path: "/mock-exams" }]} />
 
-    <section className={sales.hero} aria-labelledby="mock-title">
+    <section className={`sitePageIntro ${sales.hero}`} aria-labelledby="mock-title">
       <div>
         <span className="eyebrow">Mock exams · Cambridge 9702 and 0620</span>
         <h1 id="mock-title">Practise like it’s exam day.</h1>

@@ -139,7 +139,7 @@ export function moleculeImageAlt(m: MoleculeReference) {
   return `Ball-and-stick model of ${plainFormula(m)} (${lower}): ${m.shape.toLowerCase()} molecular geometry, with ${m.bondingPairs} ${m.outer} atom${m.bondingPairs === 1 ? "" : "s"} around the central ${m.center} atom and ${pairs(m.lonePairs).toLowerCase()}`;
 }
 
-export function moleculeImageSvg(m: MoleculeReference, size: { width: number; height: number } = moleculeImageSize.page) {
+export function moleculeImageSvg(m: MoleculeReference, size: { width: number; height: number } = moleculeImageSize.page, logo = "/learnerkits-logo-dark.svg") {
   const { width, height } = size;
   const shapes = moleculeShapes(m);
   // Fit the projected model into the drawing area below the heading and above the facts line.
@@ -204,7 +204,7 @@ export function moleculeImageSvg(m: MoleculeReference, size: { width: number; he
     + `<rect width="${width}" height="${height}" fill="url(#glow)"/>`
     + `<g font-family="Arial, Helvetica, sans-serif">`
     + `<text x="56" y="62" font-size="20" font-weight="700" letter-spacing="3" fill="#8fb4ff">MOLECULAR GEOMETRY</text>`
-    + `<text x="${width - 56}" y="62" text-anchor="end" font-size="24" font-weight="700" fill="#8fb4ff">LearnerKits</text>`
+    + `<image href="${logo}" x="${width - 270}" y="36" width="214" height="30"/>`
     + `<text x="56" y="122" font-size="58" font-weight="700" fill="#ffffff">${chemicalText(m.formula, 58)}</text>`
     + `<text x="56" y="162" font-size="28" fill="#c3cfea">${escapeXml(m.name)}</text>`
     + `</g>`

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type * as THREE from "three";
+import sales from "../exam-prep/sales.module.css";
 import styles from "./teacherSales.module.css";
 
 const stages = [
@@ -220,7 +221,7 @@ export function ClassroomTour() {
     return () => window.clearInterval(timer);
   }, [paused]);
   const current=stages[stage];
-  return <section className={styles.tour} aria-label="Sample classroom tour" onMouseEnter={() => setPaused(true)} onMouseLeave={event => setPaused(event.currentTarget.contains(document.activeElement))} onFocus={() => setPaused(true)} onBlur={event => setPaused(event.currentTarget.matches(":hover") || event.currentTarget.contains(event.relatedTarget))}>
+  return <section className={`${sales.preview} ${styles.tour}`} aria-label="Sample classroom tour" onMouseEnter={() => setPaused(true)} onMouseLeave={event => setPaused(event.currentTarget.contains(document.activeElement))} onFocus={() => setPaused(true)} onBlur={event => setPaused(event.currentTarget.matches(":hover") || event.currentTarget.contains(event.relatedTarget))}>
     <div className={styles.model} ref={host} aria-hidden="true">{!ready && <div className={styles.chalk}><b>{current.heading}</b>{current.lines.map(line=><span key={line}>{line}</span>)}</div>}</div>
     <div className={styles.switcher} aria-label="Explore a sample class" role="group">{stages.map((s,i)=><button type="button" key={s.label} aria-pressed={stage===i} onClick={()=>setStage(i)}>{s.label}</button>)}</div>
     <div aria-live={paused ? "polite" : "off"} className={styles.detail}><small>Sample classroom</small><h2>{current.heading}</h2><p>{current.copy}</p></div>

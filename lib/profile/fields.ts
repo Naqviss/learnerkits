@@ -25,6 +25,8 @@ export type ExamBoard = (typeof examBoards)[number]["id"];
 
 export const levels = ["Primary / elementary", "Middle school (grades 6–8)", "GCSE / IGCSE / O Level", "AS / A Level", "IB Diploma", "High school (grades 9–12)", "University", "Other"] as const;
 
+export const teachingSubjects = ["Physics", "Chemistry", "Biology", "Mathematics", "Environmental science", "Geography / Earth science", "Space science", "General science", "Other"] as const;
+
 export const languages = ["English", "Arabic", "Bengali", "Chinese", "French", "German", "Hindi", "Indonesian", "Japanese", "Korean", "Malay", "Portuguese", "Russian", "Spanish", "Swahili", "Turkish", "Urdu", "Vietnamese", "Other"] as const;
 
 // ISO 3166-1 alpha-2 codes; the dialog shows each as a country name with Intl.DisplayNames.
@@ -38,6 +40,10 @@ export type UserProfile = {
   language: string;
   level: string | null;
   institution: string | null;
+  phone: string | null;
+  subjects: string[];
+  studentCount: number | null;
+  teacherCount: number | null;
   examBoard: ExamBoard;
   examBoardOther: string | null;
   newsletter: boolean;
@@ -58,6 +64,11 @@ export function cleanProfile(raw: unknown): { profile: UserProfile } | { error: 
   const examBoardOther = text(body.examBoardOther, 80);
   const level = oneOf(body.level, levels) ?? null;
   const institution = text(body.institution, 120);
+  const phone = text(body.phone, 24);
+  const subjects = Array.isArray(body.subjects) ? [...new Set(body.subjects.filter((item): item is string => (teachingSubjects as readonly string[]).includes(item as string)))] : [];
+  const count = (value: unknown, max: number) => { const n = typeof value === "number" ? value : Number.parseInt(String(value ?? ""), 10); return Number.isInteger(n) && n >= 0 && n <= max ? n : null; };
+  const studentCount = count(body.studentCount, 1000000);
+  const teacherCount = count(body.teacherCount, 100000);
   if (!fullName) return { error: "Please enter your name." };
   if (!role) return { error: "Please choose whether you are a student, parent, teacher or institute owner." };
   if (!country) return { error: "Please choose your country." };
@@ -65,13 +76,20 @@ export function cleanProfile(raw: unknown): { profile: UserProfile } | { error: 
   if (!language) return { error: "Please choose your preferred language." };
   if ((role === "student" || role === "parent") && !level) return { error: role === "student" ? "Please choose your level of study." : "Please choose your child’s level of study." };
   if (role === "institute" && !institution) return { error: "Please enter the name of your institute." };
+  if (phone && !/^\+?[0-9 ()-]{6,24}$/.test(phone)) return { error: "Please enter a valid phone number, for example +92 300 1234567." };
+  if (role === "teacher" && !subjects.length) return { error: "Please choose at least one subject you teach." };
+  if (role === "institute" && (studentCount === null || teacherCount === null)) return { error: "Please enter how many students and teachers your institute has." };
   if (!examBoard) return { error: "Please choose the exam board you want to prepare for." };
   if (examBoard === "other" && !examBoardOther) return { error: "Please type the name of your exam board." };
   return {
     profile: {
       fullName, role, country, city, language,
       level: role === "student" || role === "parent" ? level : null,
-      institution: role === "teacher" || role === "institute" ? institution || null : null,
+      institution: role === "parent" ? null : institution || null,
+      phone: phone || null,
+      subjects: role === "teacher" ? subjects : [],
+      studentCount: role === "institute" ? studentCount : null,
+      teacherCount: role === "institute" ? teacherCount : null,
       examBoard, examBoardOther: examBoard === "other" ? examBoardOther : null,
       newsletter: body.newsletter !== false,
     },

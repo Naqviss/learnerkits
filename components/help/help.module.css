@@ -1,7 +1,7 @@
-.hero{max-width:760px;padding:30px 0 22px}
+.hero{max-width:760px}
 .hero h1{margin:12px 0 12px;font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:-.05em;line-height:1.06}
 .hero p{margin:0;color:var(--muted);font-size:1.05rem;line-height:1.7}
-.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}
 .toc{position:sticky;top:90px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 .toc strong{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .toc ol{display:grid;gap:4px;margin:10px 0 0;padding:0;list-style:none}

@@ -31,7 +31,16 @@ export function SimulationLibrary({ groups, upcoming = [], items, labels, childr
       if (slug === "") setSubject("");
       else if (groups.some((group) => group.slug === slug)) { setSubject(slug); setScrollToToolbar(true); }
     };
-    const fromHash = () => { const hash = decodeURIComponent(window.location.hash.slice(1)); if (hash) apply(hash); };
+    const fromHash = () => {
+      const hash = window.location.hash.slice(1);
+      let slug = "";
+      try {
+        slug = decodeURIComponent(hash);
+      } catch {
+        // An invalid fragment leaves all subjects visible.
+      }
+      apply(groups.some((group) => group.slug === slug) ? slug : "");
+    };
     const fromMenu = (event: Event) => apply(String((event as CustomEvent).detail ?? ""));
     fromHash();
     window.addEventListener("hashchange", fromHash);
@@ -50,11 +59,17 @@ export function SimulationLibrary({ groups, upcoming = [], items, labels, childr
   // A subject the search has emptied is disabled, so a chip never promises results it can't show.
   const subjectHasMatches = (slug: string) => items.some((item, index) => (!slug || item.subject === slug) && matchesText(index));
   const filtering = terms.length > 0 || subject !== "";
-  const reset = () => { setQuery(""); setSubject(""); };
+  const selectSubject = (slug: string) => {
+    const url = new URL(window.location.href);
+    url.hash = slug;
+    if (url.href !== window.location.href) window.history.pushState(null, "", url);
+    setSubject(slug);
+  };
+  const reset = () => { setQuery(""); selectSubject(""); };
 
   const chip = (slug: string, label: string, className = "") => {
     const active = subject === slug;
-    return <button type="button" className={`libChip ${className}`} aria-pressed={active} onClick={() => setSubject(active ? "" : slug)} disabled={!active && !subjectHasMatches(slug)}>{label}</button>;
+    return <button type="button" className={`libChip ${className}`} aria-pressed={active} onClick={() => selectSubject(active ? "" : slug)} disabled={!active && !subjectHasMatches(slug)}>{label}</button>;
   };
 
   return <>

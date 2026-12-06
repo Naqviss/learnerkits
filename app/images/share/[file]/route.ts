@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { brandImageData } from "@/lib/seo/brand-image";
 import path from "node:path";
 import { articleImages } from "@/lib/articles/images";
 import { articleShareImagePath, getShareCard, shareCardSvg, shareCards } from "@/lib/seo/share-card";
@@ -21,7 +22,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ fil
   const article = articleFiles().find((entry) => entry.file === file);
   const card = getShareCard(file.replace(/\.jpg$/, ""));
   if (!article && !card) return new Response("Not found", { status: 404 });
-  const input = article ? await readFile(path.join(process.cwd(), "public", article.source)) : Buffer.from(shareCardSvg(card!));
+  const input = article ? await readFile(path.join(process.cwd(), "public", article.source)) : Buffer.from(shareCardSvg(card!, await brandImageData()));
   const jpeg = await sharp(input).resize(1200, 630, { fit: "cover" }).flatten({ background: "#ffffff" }).jpeg({ quality: 86, mozjpeg: true }).toBuffer();
   return new Response(new Uint8Array(jpeg), { headers: { "content-type": "image/jpeg" } });
 }

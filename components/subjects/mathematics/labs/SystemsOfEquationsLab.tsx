@@ -47,10 +47,10 @@ export default function SystemsOfEquationsLab({ locale, simulation }: { locale: 
       <path d={segment(lines.a)} stroke={colors.blue} strokeWidth="3.5" />
       <path d={segment(lines.b)} stroke={colors.amber} strokeWidth="3.5" strokeDasharray={s.kind === "infinite" ? "10 8" : undefined} />
     </PlotClip>
-    {inView && s.kind === "one" && <g><line x1={px(plot, s.x)} x2={px(plot, s.x)} y1={py(plot, 0)} y2={py(plot, s.y)} stroke={colors.white} strokeDasharray="4 5" opacity=".6" /><line y1={py(plot, s.y)} y2={py(plot, s.y)} x1={px(plot, 0)} x2={px(plot, s.x)} stroke={colors.white} strokeDasharray="4 5" opacity=".6" /><circle cx={px(plot, s.x)} cy={py(plot, s.y)} r="8" fill={colors.green} stroke="#13202a" strokeWidth="3" /><text x={px(plot, s.x) + 12} y={py(plot, s.y) - 12} fill={colors.white} fontSize="15" fontWeight="700">{solution}</text></g>}
+    {inView && s.kind === "one" && <g><line x1={px(plot, s.x)} x2={px(plot, s.x)} y1={py(plot, 0)} y2={py(plot, s.y)} stroke={colors.ink} strokeDasharray="4 5" opacity=".6" /><line y1={py(plot, s.y)} y2={py(plot, s.y)} x1={px(plot, 0)} x2={px(plot, s.x)} stroke={colors.ink} strokeDasharray="4 5" opacity=".6" /><circle cx={px(plot, s.x)} cy={py(plot, s.y)} r="8" fill={colors.green} stroke="#13202a" strokeWidth="3" /><text x={px(plot, s.x) + 12} y={py(plot, s.y) - 12} fill={colors.ink} fontSize="15" fontWeight="700">{solution}</text></g>}
     {s.kind === "none" && <text x="325" y="40" textAnchor="middle" fill={colors.pink} fontSize="16" fontWeight="700">Parallel lines never meet: no solution</text>}
     {s.kind === "infinite" && <text x="325" y="40" textAnchor="middle" fill={colors.green} fontSize="16" fontWeight="700">Same line: every point is a solution</text>}
-    {s.kind === "one" && !inView && <text x="325" y="40" textAnchor="middle" fill={colors.white} fontSize="14">The lines cross off the grid at {solution}</text>}
+    {s.kind === "one" && !inView && <text x="325" y="40" textAnchor="middle" fill={colors.ink} fontSize="14">The lines cross off the grid at {solution}</text>}
     {(["a", "b"] as const).map((k) => <g key={k}>
       <Handle x={px(plot, 0)} y={py(plot, lines[k].b)} color={k === "a" ? colors.blue : colors.amber} onPointerDown={drag.start(`${k}b`)} label={`Line ${k === "a" ? 1 : 2} y-intercept`} />
       <Handle x={px(plot, 2)} y={py(plot, lines[k].m * 2 + lines[k].b)} color={k === "a" ? colors.blue : colors.amber} onPointerDown={drag.start(`${k}m`)} label={`Line ${k === "a" ? 1 : 2} slope`} />

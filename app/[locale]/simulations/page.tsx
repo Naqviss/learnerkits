@@ -31,8 +31,8 @@ export default async function Simulations({params}:{params:Promise<{locale:strin
       <p>{sim.outcome}</p>
       <div className="libCardMeta"><b aria-hidden="true">→</b></div>
     </Link>)}</SimulationLibrary>;
-  const publicContent=<main className="container educationLibrary simLibrary">
-    <header className="pageHeader generalPageHeader libHeader"><div className="eyebrow">{copy.library.eyebrow}</div><h1 className="pageTitle">{copy.library.title}</h1><p className="lede">{copy.library.body(simulationCountLabel(all.length),visibleSubjectSlugs.length)}</p></header>
+  const publicContent=<main className="container sitePage educationLibrary simLibrary">
+    <header className="sitePageIntro pageHeader generalPageHeader libHeader"><div className="eyebrow">{copy.library.eyebrow}</div><h1 className="pageTitle">{copy.library.title}</h1><p className="lede">{copy.library.body(simulationCountLabel(all.length),visibleSubjectSlugs.length)}</p></header>
     {library}
     {raw==="en"&&<SimulationLibraryGuide/>}
   </main>;

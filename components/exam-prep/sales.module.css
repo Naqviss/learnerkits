@@ -40,7 +40,7 @@
 .stats dd{margin:0 0 4px;font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:900;letter-spacing:-.04em;color:var(--text)}
 .statNote{margin:10px 0 0;color:var(--muted);font-size:.8rem}
 
-.section{padding-top:56px;scroll-margin-top:90px}
+.section{padding-block-start:var(--site-page-section-gap);scroll-margin-top:90px}
 .head{max-width:720px;margin-bottom:20px}
 .head h2{font-size:clamp(1.7rem,3vw,2.45rem);line-height:1.08;letter-spacing:-.045em;margin:10px 0 10px;text-wrap:balance}
 .head p{color:var(--muted);line-height:1.7;margin:0}
@@ -83,7 +83,7 @@
 .steps h3{margin:14px 0 6px;font-size:1.05rem}
 .steps p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
 
-.band{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin:60px 0 24px;padding:34px;border-radius:28px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--surface)),color-mix(in srgb,var(--accent2) 12%,var(--surface)));border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
+.band{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin:var(--site-page-section-gap) 0 24px;padding:34px;border-radius:28px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--surface)),color-mix(in srgb,var(--accent2) 12%,var(--surface)));border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
 .band h2{margin:0 0 8px;font-size:clamp(1.5rem,2.8vw,2.1rem);letter-spacing:-.04em;line-height:1.1}
 .band p{margin:0;color:var(--muted);line-height:1.6}
 .band .ctaRow{margin-top:0}

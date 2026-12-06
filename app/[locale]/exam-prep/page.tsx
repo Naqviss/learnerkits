@@ -62,12 +62,12 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
     },
   };
 
-  const publicContent = <main className={`container ${styles.page} ${sales.bluePage}`}>
+  const publicContent = <main className={`container sitePage ${sales.bluePage}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(collection)} />
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd("en", [...examPrepSeo.faqs]))} />
     <Breadcrumbs items={[{ name: "Exam Prep", path: "/exam-prep" }]} />
 
-    <section className={sales.hero} aria-labelledby="exam-prep-title">
+    <section className={`sitePageIntro ${sales.hero}`} aria-labelledby="exam-prep-title">
       <div>
         <span className="eyebrow">Cambridge · Edexcel · AQA · IB</span>
         <h1 id="exam-prep-title">Find the marks <em>you’re missing.</em></h1>
@@ -154,7 +154,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
       </ol>
     </section>
 
-    <section className={`${sales.section} ${styles.faqSection}`} aria-labelledby="faq-heading">
+    <section className={sales.section} aria-labelledby="faq-heading">
       <div className={sales.head}><span className="eyebrow">Before you sign in</span><h2 id="faq-heading">Questions students ask first</h2></div>
       <div className={styles.faqList}>{examPrepSeo.faqs.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
     </section>

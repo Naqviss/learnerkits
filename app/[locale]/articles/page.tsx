@@ -3,12 +3,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { articles } from "@/lib/articles";
 import { articleCategories, articleKind } from "@/lib/articles/catalog";
-import { articleImages } from "@/lib/articles/images";
 import { ArticleCard } from "@/components/articles/ArticleCard";
 import { ArticleFilter } from "@/components/articles/ArticleFilter";
 import { ManagedArticleList } from "@/components/articles/ManagedArticleContent";
-import { breadcrumbJsonLd, jsonLd, localizedMetadata, localizedUrl, siteUrl } from "@/lib/seo/metadata";
-import { articleShareImagePath } from "@/lib/seo/share-card";
+import { breadcrumbJsonLd, jsonLd, localizedMetadata, localizedUrl } from "@/lib/seo/metadata";
 import styles from "@/components/articles/articles.module.css";
 import { ArticlesGuide } from "@/components/seo/HubGuides";
 
@@ -16,9 +14,8 @@ export function generateStaticParams() { return [{ locale: "en" }]; }
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (locale !== "en") return {};
-  const metadata = localizedMetadata("en", "/articles", "Science News & Articles: Concepts, Virtual Labs & AI", "Science concepts explained with experiments, plus guides to virtual labs, AI in education, self-study, and digital science notebooks for students and teachers.", { englishOnly: true });
-  const image = articleImages[articles[0].slug];
-  return { ...metadata, openGraph: { ...metadata.openGraph, images: [{ url: `${siteUrl}${articleShareImagePath(image.socialSrc)}`, width: 1200, height: 630, type: "image/jpeg", alt: image.alt }] }, twitter: { ...metadata.twitter, card: "summary_large_image", images: [{ url: `${siteUrl}${image.socialSrc}`, alt: image.alt }] } };
+  return localizedMetadata("en", "/articles", "Science News & Articles: Concepts, Virtual Labs & AI", "Science concepts explained with experiments, plus guides to virtual labs, AI in education, self-study, and digital science notebooks for students and teachers.", { englishOnly: true });
+
 }
 
 export default async function ArticlesPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -27,11 +24,11 @@ export default async function ArticlesPage({ params }: { params: Promise<{ local
     "@context": "https://schema.org", "@type": "CollectionPage", name: "Science news and learning articles", url: localizedUrl("en", "/articles"), inLanguage: "en",
     mainEntity: { "@type": "ItemList", numberOfItems: articles.length, itemListElement: articles.map((article, index) => ({ "@type": "ListItem", position: index + 1, name: article.title, url: localizedUrl("en", `/articles/${article.slug}`) })) },
   };
-  return <main className={`container ${styles.page}`}>
+  return <main className="container sitePage">
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(collection)} />
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbJsonLd("en", [{ name: "Home", path: "/" }, { name: "News & Articles", path: "/articles" }]))} />
     <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">News &amp; Articles</span></nav>
-    <header className={styles.indexHero}>
+    <header className={`sitePageIntro ${styles.indexHero}`}>
       <span className="eyebrow">News &amp; Articles · Students &amp; teachers</span>
       <h1>Better questions.<br />Deeper science learning.</h1>
       <p>Science concepts explained with experiments, plus practical articles on educational technology and AI in education. Explore virtual labs, build better study habits, and turn an idea into an experiment. Read, make a prediction, then put it to the test.</p>

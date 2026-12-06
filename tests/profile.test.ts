@@ -6,7 +6,7 @@ const base = { fullName: "Ayesha Khan", role: "student", country: "PK", city: "L
 describe("registration profile", () => {
   it("accepts a complete student form and ticks the newsletter by default", () => {
     const result = cleanProfile(base);
-    expect(result).toEqual({ profile: { ...base, institution: null, examBoardOther: null, newsletter: true } });
+    expect(result).toEqual({ profile: { ...base, institution: null, phone: null, subjects: [], studentCount: null, teacherCount: null, examBoardOther: null, newsletter: true } });
   });
 
   it("keeps an unticked newsletter box", () => {
@@ -21,7 +21,13 @@ describe("registration profile", () => {
   it("checks the fields each role needs", () => {
     expect(cleanProfile({ ...base, role: "parent", level: "" })).toEqual({ error: "Please choose your child’s level of study." });
     expect(cleanProfile({ ...base, role: "institute", level: "" })).toEqual({ error: "Please enter the name of your institute." });
-    expect(cleanProfile({ ...base, role: "teacher", level: "" })).toMatchObject({ profile: { role: "teacher", level: null } });
+    expect(cleanProfile({ ...base, role: "teacher", level: "" })).toEqual({ error: "Please choose at least one subject you teach." });
+    expect(cleanProfile({ ...base, role: "teacher", level: "", subjects: ["Physics", "Physics", "Chemistry", "Hacking"] })).toMatchObject({ profile: { role: "teacher", level: null, subjects: ["Physics", "Chemistry"] } });
+    expect(cleanProfile({ ...base, role: "institute", level: "", institution: "City Academy" })).toEqual({ error: "Please enter how many students and teachers your institute has." });
+    expect(cleanProfile({ ...base, role: "institute", level: "", institution: "City Academy", studentCount: "450", teacherCount: 32 })).toMatchObject({ profile: { institution: "City Academy", studentCount: 450, teacherCount: 32 } });
+    expect(cleanProfile({ ...base, institution: "Lahore Grammar School" })).toMatchObject({ profile: { institution: "Lahore Grammar School" } });
+    expect(cleanProfile({ ...base, phone: "+92 300 1234567" })).toMatchObject({ profile: { phone: "+92 300 1234567" } });
+    expect(cleanProfile({ ...base, phone: "call me" })).toMatchObject({ error: expect.stringContaining("phone number") });
     expect(cleanProfile({ ...base, country: "XX" })).toEqual({ error: "Please choose your country." });
     expect(cleanProfile({ ...base, role: "admin" })).toMatchObject({ error: expect.stringContaining("student, parent, teacher") });
   });

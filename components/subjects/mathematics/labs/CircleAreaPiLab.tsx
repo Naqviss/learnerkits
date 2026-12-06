@@ -79,14 +79,14 @@ export default function CircleAreaPiLab({ locale, simulation }: { locale: string
       <line x1={U.x0 + C * s} x2={U.x0 + C * s} y1={U.base - 10} y2={U.base + 44} stroke={colors.green} strokeWidth="2" strokeDasharray="4 4" />
       <text x={U.x0 + C * s} y={U.base + 62} textAnchor="middle" fill={colors.green} fontSize="14" fontWeight="700">C = π × d ≈ 3.14d</text>
       <line x1={U.x0} x2={U.x0 + laid} y1={U.base} y2={U.base} stroke={colors.amber} strokeWidth="6" strokeLinecap="round" />
-      <circle cx={cx} cy={cy} r={R} fill="#2b3a52" fillOpacity=".55" stroke="#55657e" strokeWidth="2" />
+      <circle cx={cx} cy={cy} r={R} fill="#cbdcf1" fillOpacity=".55" stroke="#55657e" strokeWidth="2" />
       {remaining >= 0.999
         ? <circle cx={cx} cy={cy} r={R} fill="none" stroke={colors.amber} strokeWidth="6" />
         : remaining > 0.001 && <path d={`M${P[0]} ${P[1]}A${R} ${R} 0 ${remaining > 0.5 ? 1 : 0} 1 ${contact[0]} ${contact[1]}`} fill="none" stroke={colors.amber} strokeWidth="6" />}
       <line x1={diameterEnds[0][0]} y1={diameterEnds[0][1]} x2={diameterEnds[1][0]} y2={diameterEnds[1][1]} stroke={colors.blue} strokeWidth="3" />
       <text x={cx} y={cy - R - 10} textAnchor="middle" fill={colors.blue} fontSize="14" fontWeight="700">d = {fmt(d, 1)}</text>
       <circle cx={P[0]} cy={P[1]} r="6" fill={colors.pink} stroke="#141c26" strokeWidth="2" />
-      <text x="325" y="40" textAnchor="middle" fill={colors.white} fontSize="16" fontWeight="700">Unrolled {fmt(roll * C)} of {fmt(C)} units = {fmt((roll * C) / d)} diameters</text>
+      <text x="325" y="40" textAnchor="middle" fill={colors.ink} fontSize="16" fontWeight="700">Unrolled {fmt(roll * C)} of {fmt(C)} units = {fmt((roll * C) / d)} diameters</text>
     </>;
   };
 
@@ -94,15 +94,15 @@ export default function CircleAreaPiLab({ locale, simulation }: { locale: string
     const R = r * A.scale, spread = (2 * Math.PI) / sectors, poses = sectorPoses(sectors, rearrange), done = rearrange >= 0.999;
     const halfWidth = (stripWidth(sectors) / 2) * R, halfArc = (Math.PI / 2) * R;
     return <>
-      {poses.map((p, i) => <path key={i} d={sector(A.cx + p.x * R, A.cy - p.y * R, R, p.angle, spread)} fill={p.half === "top" ? colors.blue : colors.amber} fillOpacity=".85" stroke="#141c26" strokeWidth="1.5" />)}
-      {rearrange === 0 && <><line x1={A.cx} y1={A.cy} x2={A.cx + R} y2={A.cy} stroke={colors.white} strokeWidth="2.5" /><text x={A.cx + R / 2} y={A.cy - 8} textAnchor="middle" fill={colors.white} fontSize="15" fontWeight="700">r = {fmt(r, 1)}</text></>}
+      {poses.map((p, i) => <path key={i} d={sector(A.cx + p.x * R, A.cy - p.y * R, R, p.angle, spread)} fill={p.half === "top" ? colors.blue : colors.amber} fillOpacity=".35" stroke="#141c26" strokeWidth="1.5" />)}
+      {rearrange === 0 && <><line x1={A.cx} y1={A.cy} x2={A.cx + R} y2={A.cy} stroke={colors.ink} strokeWidth="2.5" /><text x={A.cx + R / 2} y={A.cy - 8} textAnchor="middle" fill={colors.ink} fontSize="15" fontWeight="700">r = {fmt(r, 1)}</text></>}
       {done && <>
         <line x1={A.cx - halfArc} x2={A.cx + halfArc} y1={A.cy + R / 2 + 16} y2={A.cy + R / 2 + 16} stroke={colors.amber} strokeWidth="2" markerStart="url(#lab-arrow-amber)" markerEnd="url(#lab-arrow-amber)" />
         <text x={A.cx} y={A.cy + R / 2 + 38} textAnchor="middle" fill={colors.amber} fontSize="15" fontWeight="700">πr ≈ {fmt(Math.PI * r)} (half the circumference)</text>
-        <line x1={A.cx - halfWidth - 14} x2={A.cx - halfWidth - 14} y1={A.cy - R / 2} y2={A.cy + R / 2} stroke={colors.white} strokeWidth="2" markerStart="url(#lab-arrow-white)" markerEnd="url(#lab-arrow-white)" />
-        <text x={A.cx - halfWidth - 22} y={A.cy + 5} textAnchor="end" fill={colors.white} fontSize="15" fontWeight="700">r</text>
+        <line x1={A.cx - halfWidth - 14} x2={A.cx - halfWidth - 14} y1={A.cy - R / 2} y2={A.cy + R / 2} stroke={colors.ink} strokeWidth="2" markerStart="url(#lab-arrow-ink)" markerEnd="url(#lab-arrow-ink)" />
+        <text x={A.cx - halfWidth - 22} y={A.cy + 5} textAnchor="end" fill={colors.ink} fontSize="15" fontWeight="700">r</text>
       </>}
-      <text x="325" y="36" textAnchor="middle" fill={colors.white} fontSize="16" fontWeight="700">{done ? `Area ≈ πr × r = πr² = ${fmt(area(r))} square units` : `${sectors} equal sectors · rearranged ${Math.round(rearrange * 100)}%`}</text>
+      <text x="325" y="36" textAnchor="middle" fill={colors.ink} fontSize="16" fontWeight="700">{done ? `Area ≈ πr × r = πr² = ${fmt(area(r))} square units` : `${sectors} equal sectors · rearranged ${Math.round(rearrange * 100)}%`}</text>
     </>;
   };
 

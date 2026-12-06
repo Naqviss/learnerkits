@@ -9,7 +9,7 @@ const englishOnly=new Set(["pricing"]);
 const footerHref=(locale:string,path:string)=>`/${englishOnly.has(path)?"en":locale}/${path}`;
 type FooterGroup={title:string;links:readonly (readonly [string,string])[];enOnly?:boolean};
 const groups:readonly FooterGroup[]=[
-  {title:'Learn',enOnly:true,links:[['exam-prep','Exam Prep'],['mock-exams','Mock Exams'],['teacher-kit','Teacher Kit'],['classroom','My classroom'],['articles','News & Articles'],['help','Help']]},
+  {title:'Learn',enOnly:true,links:[['exam-prep','Exam Prep'],['mock-exams','Mock Exams'],['teacher-kit','Teacher Kit'],['articles','News & Articles'],['help','Help']]},
   {title:'About',links:[['about','About'],['pricing','Plans & pricing'],['faq','FAQ'],['accessibility','Accessibility'],['contact','Contact'],['editorial-policy','Editorial policy']]},
   {title:'Legal',links:[['privacy','Privacy'],['cookies','Cookies'],['terms','Terms'],['refunds','Refunds'],['disclaimer','Disclaimer']]},
 ];

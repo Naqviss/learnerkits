@@ -40,7 +40,7 @@ export function articleJsonLd(article: Article) {
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     author: { "@type": "Organization", name: siteName, url: localizedUrl("en", "/about") },
-    publisher: { "@type": "Organization", name: siteName, url: siteUrl, logo: { "@type": "ImageObject", url: `${siteUrl}/learnerkits-logo.svg` } },
+    publisher: { "@type": "Organization", name: siteName, url: siteUrl, logo: { "@type": "ImageObject", url: `${siteUrl}/learnerkits-mark.svg`, width: 622, height: 622 } },
     image: [{
       "@type": "ImageObject", "@id": `${url}#image`,
       name: article.title, url: `${siteUrl}${image.src}`, contentUrl: `${siteUrl}${image.src}`,

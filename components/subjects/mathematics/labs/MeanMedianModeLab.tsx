@@ -61,8 +61,8 @@ export default function MeanMedianModeLab({ locale, simulation }: { locale: stri
       const top = lineY - 15 - (tallest - 1) * spacing - 14;
       return <g key={`mode${v}`}><rect x={px(plot, v) - 16} y={top} width="32" height={lineY - top - 1} rx="10" fill="rgba(198,168,245,.14)" stroke={colors.violet} strokeWidth="1.5" /><text x={px(plot, v)} y={top - 6} textAnchor="middle" fill={colors.violet} fontSize="13" fontWeight="700">mode</text></g>;
     })}
-    <line x1={medianX} x2={medianX} y1="84" y2={lineY} stroke={colors.white} strokeWidth="2" strokeDasharray="6 5" />
-    <text x={medianX + (meanX <= medianX ? 6 : -6)} y="78" textAnchor={meanX <= medianX ? "start" : "end"} fill={colors.white} fontSize="14" fontWeight="700">median {show(md)}</text>
+    <line x1={medianX} x2={medianX} y1="84" y2={lineY} stroke={colors.ink} strokeWidth="2" strokeDasharray="6 5" />
+    <text x={medianX + (meanX <= medianX ? 6 : -6)} y="78" textAnchor={meanX <= medianX ? "start" : "end"} fill={colors.ink} fontSize="14" fontWeight="700">median {show(md)}</text>
     <line x1={meanX} x2={meanX} y1="108" y2={lineY} stroke={colors.amber} strokeWidth="2.5" />
     <text x={meanX + (meanX <= medianX ? -6 : 6)} y="102" textAnchor={meanX <= medianX ? "end" : "start"} fill={colors.amber} fontSize="14" fontWeight="700">mean {fmt(m)}</text>
     {distances === "on" && values.map((v, i) => v === m ? null : <line key={`dev${i}`} x1={px(plot, v)} x2={meanX} y1={dotY(i)} y2={dotY(i)} stroke={v < m ? colors.pink : colors.green} strokeWidth="3" opacity=".75" />)}
@@ -71,9 +71,9 @@ export default function MeanMedianModeLab({ locale, simulation }: { locale: stri
     <path d={`M${meanX} ${lineY + 3}L${meanX - 15} ${lineY + 30}H${meanX + 15}Z`} fill={colors.amber} />
     {values.map((v, i) => <g key={`dot${i}`} style={{ cursor: "grab" }} onPointerDown={drag.start(`d${i}`)} role="slider" aria-label={`Value ${i + 1}`} aria-valuenow={v} aria-valuemin={statMin} aria-valuemax={statMax}>
       <circle cx={px(plot, v)} cy={dotY(i)} r="16" fill="transparent" />
-      <circle cx={px(plot, v)} cy={dotY(i)} r={dotR} fill={colors.blue} stroke={middle.has(i) ? colors.white : "#1b2a40"} strokeWidth={middle.has(i) ? 3.5 : 2} />
+      <circle cx={px(plot, v)} cy={dotY(i)} r={dotR} fill={middle.has(i) ? "#91b5ec" : colors.blue} stroke={middle.has(i) ? colors.ink : "#fff"} strokeWidth={middle.has(i) ? 3.5 : 2} />
     </g>)}
-    {distances === "on" && <text x="325" y="388" textAnchor="middle" fontSize="15" fontWeight="700"><tspan fill={colors.pink}>distances below the mean {fmt(totals.left, 1)}</tspan><tspan fill={colors.white}>  =  </tspan><tspan fill={colors.green}>distances above {fmt(totals.right, 1)}</tspan></text>}
+    {distances === "on" && <text x="325" y="388" textAnchor="middle" fontSize="15" fontWeight="700"><tspan fill={colors.pink}>distances below the mean {fmt(totals.left, 1)}</tspan><tspan fill={colors.ink}>  =  </tspan><tspan fill={colors.green}>distances above {fmt(totals.right, 1)}</tspan></text>}
     <text x="325" y="420" textAnchor="middle" fontSize="13">The amber triangle is the balance point. White-ringed dots are the middle values.</text>
   </Stage>;
 

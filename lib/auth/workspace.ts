@@ -22,3 +22,9 @@ export function workspaceRedirect(pathname: string, mode: WorkspaceMode) {
   if (mode === "teacher" && pathname.split("/")[2] === "progress") return `${workspaceHome(mode)}#insights`;
   return workspaceHome(mode);
 }
+
+/** Screens built on the signed-in user's own data: signed-out visitors see a sign-in lock screen instead. */
+export function isPrivatePath(pathname: string) {
+  const [, , section, page] = pathname.replace(/\/$/, "").split("/");
+  return section === "settings" || section === "progress" || section === "classroom" || (section === "teacher-kit" && page === "dashboard");
+}

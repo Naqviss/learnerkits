@@ -1,16 +1,18 @@
 "use client";
 
+import { BrandLoader } from "./BrandLoader";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
-import { useAuth } from "@/lib/auth/session";
-import { isWorkspaceLandingPath, workspaceHome, workspaceModeForPath, type WorkspaceMode } from "@/lib/auth/workspace";
+import { signOut, useAuth } from "@/lib/auth/session";
+import { isPrivatePath, isWorkspaceLandingPath, workspaceHome, workspaceModeForPath, type WorkspaceMode } from "@/lib/auth/workspace";
+import { LockScreen } from "./LockScreen";
 import type { Messages } from "@/lib/i18n/getMessages";
 import { LanguageSelector } from "./LanguageSelector";
 import { locales } from "@/lib/i18n/config";
 import { SearchBar } from "./SearchBar";
 import { ThemeToggle } from "./ThemeToggle";
-import { WorkspaceProfile } from "./WorkspaceProfile";
+import { NavIcon, navIconFor } from "./NavIcon";
 import { OnboardingDialog } from "@/components/onboarding/OnboardingDialog";
 import { useProfile } from "@/lib/profile/client";
 import { canSwitchWorkspace, roles, workspaceForRole } from "@/lib/profile/fields";
@@ -38,6 +40,7 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
   const router = useRouter();
   const [preference, setPreference] = useState<{ userId: string; mode: WorkspaceMode }>();
   const [open, setOpen] = useState(false);
+  const [signingOut, setSigningOut] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const [clientReady, setClientReady] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
@@ -158,8 +161,7 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
     const teacherSection = href.startsWith(teacherHome);
     const active = teacherSection ? `${pathname}${hash}` === href : pathname === href || pathname.startsWith(`${href}/`);
     const onClick = open ? closeDrawer : undefined;
-    const icon = href.includes("#classes") ? "◎" : href.includes("#lessons") ? "▤" : href.includes("#kits") ? "◇" : href.includes("#papers") ? "▣" : href.includes("#assignments") ? "✓" : href.includes("#submissions") ? "↗" : href.includes("#insights") || href.endsWith("/progress") ? "◔" : href.includes("#plan") ? "☆" : href.includes("simulations") ? "◇" : href.includes("exam") ? "▣" : href.includes("teacher-kit") ? "▦" : "⌂";
-    const content = <><span className={styles.navIcon} aria-hidden="true">{icon}</span><span className={styles.linkText}>{label}</span></>;
+    const content = <><span className={styles.navIcon} aria-hidden="true"><NavIcon name={navIconFor(href)} /></span><span className={styles.linkText}>{label}</span></>;
     return teacherSection
       ? <a key={href} href={href} title={collapsed ? label : undefined} aria-label={collapsed ? label : undefined} aria-current={active ? "page" : undefined} onClick={onClick}>{content}</a>
       : <Link key={href} href={href} title={collapsed ? label : undefined} aria-label={collapsed ? label : undefined} aria-current={active ? "page" : undefined} onClick={onClick}>{content}</Link>;
@@ -172,13 +174,15 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
         <button type="button" ref={toggle} className={styles.drawerToggle} aria-expanded={open} aria-controls="workspace-sidebar" onClick={() => setOpen(true)}>
           <span className={styles.menuIcon} aria-hidden="true" /> Menu
         </button>
-        <img src="/learnerkits-mark.svg" width="30" height="30" alt="LearnerKits" />
+        <Link href={workspaceHome(mode ?? "student")} className={styles.mobileBrand} aria-label="LearnerKits home"><img className={styles.brandWordmark} src="/learnerkits-logo.svg" width="150" height="32" alt="LearnerKits" /></Link>
       </div>
       {open && <div className={styles.scrim} aria-hidden="true" onClick={closeDrawer} />}
       <aside id="workspace-sidebar" className={styles.sidebar} data-open={open} aria-label="Workspace navigation" role={open ? "dialog" : undefined} aria-modal={open || undefined}>
         <div className={styles.brand}>
-          <img className={styles.brandWordmark} src="/learnerkits-logo.svg" width="178" height="38" alt="LearnerKits" />
-          <img className={styles.brandSymbol} src="/learnerkits-mark.svg" width="30" height="30" alt="LearnerKits" />
+          <Link href={workspaceHome(mode ?? "student")} className={styles.brandLink} aria-label="LearnerKits home">
+            <img className={styles.brandWordmark} src="/learnerkits-logo.svg" width="178" height="38" alt="LearnerKits" />
+            <img className={styles.brandSymbol} src="/learnerkits-mark.svg" width="30" height="30" alt="LearnerKits" />
+          </Link>
           <button className={styles.collapseButton} type="button" onClick={toggleSidebar} aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"} title={collapsed ? "Expand sidebar" : "Collapse sidebar"}>
             <span aria-hidden="true">{collapsed ? "›" : "‹"}</span>
           </button>
@@ -198,9 +202,8 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
           </nav>
         </div>}
         <div className={styles.sidebarFooter}>
-          {mode && <WorkspaceProfile key={user.id} user={user} mode={mode} setMode={changeMode} canSwitch={!lockedToStudent} locale={locale} signOutLabel={m.auth.signOut} />}
           <div className={styles.preferences}>
-            <Link href={`/${locale}/settings`} onClick={open ? closeDrawer : undefined}>{m.navigation.settings}</Link>
+            <Link className={styles.settingsLink} href={`/${locale}/settings`} onClick={open ? closeDrawer : undefined}><span className={styles.navIcon} aria-hidden="true"><NavIcon name="settings" /></span>{m.navigation.settings}</Link>
             {locales.length > 1 && <LanguageSelector locale={locale} label={m.common.languageLabel} inWorkspace />}
             <ThemeToggle labels={{ toLight: `${m.settings.theme}: ${m.settings.light}`, toDark: `${m.settings.theme}: ${m.settings.dark}` }} />
           </div>
@@ -208,10 +211,8 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
       </aside>
     </div>}
     <div className={user ? styles.content : undefined} inert={Boolean(user && open)}>
-      {checkingLandingSession && <main className={styles.authLoading} role="status" aria-live="polite">
-        <img src="/learnerkits-mark.svg" width="42" height="42" alt="" />
-        <span className={styles.authSpinner} aria-hidden="true" />
-        <p>Opening LearnerKits…</p>
+      {checkingLandingSession && <main className={styles.authLoading} >
+        <BrandLoader label="Opening LearnerKits…" />
       </main>}
       {user && mode && <header className={styles.appBar}>
         <div>
@@ -220,15 +221,18 @@ export function WorkspaceShell({ locale, m, guestNav, guestFooter, children }: {
         </div>
         <p className={styles.appStatus}>{m.auth.launchNotice}</p>
         <div className={styles.appBarActions}>
-          <Link href={`/${locale}/simulations`}>Explore simulations</Link>
+          {!lockedToStudent && <button type="button" className={styles.modeSwitch} onClick={() => changeMode(mode === "teacher" ? "student" : "teacher")}>{mode === "teacher" ? "Student view" : "Teacher view"}</button>}
           <Link className={styles.helpLink} href="/en/help">Help</Link>
           <Link className={styles.accountChip} href={`/${locale}/settings`} title="Your details and settings" data-clarity-mask="true">
             <span className={styles.avatar} aria-hidden="true">{avatarUrl ? <img src={avatarUrl} alt="" width={30} height={30} referrerPolicy="no-referrer" /> : displayName.charAt(0).toUpperCase()}</span>
             <span className={styles.accountText}><strong>{displayName}</strong><small>{role ? roles.find((item) => item.id === role)?.label : mode === "teacher" ? "Teacher" : "Student"}{plan ? ` · ${plan.label}` : ""}</small></span>
           </Link>
+          <button type="button" className={styles.logout} disabled={signingOut} aria-busy={signingOut} onClick={async () => { setSigningOut(true); try { await signOut(); } finally { setSigningOut(false); } }}>{m.auth.signOut}</button>
         </div>
       </header>}
-      {!checkingLandingSession && (user && (!mode || redirectingWorkspaceLanding) ? <p className={styles.loading} role="status">Opening your dashboard…</p> : children)}
+      {!checkingLandingSession && (!user && isPrivatePath(pathname)
+        ? <LockScreen pathname={pathname} checking={status === "loading"} />
+        : user && (!mode || redirectingWorkspaceLanding) ? <p className={styles.loading} role="status">Opening your dashboard…</p> : children)}
       {/* Like guestNav, render the footer until a session is known, so it is in the static HTML that
           crawlers read (its policy and editorial links are part of the site's trust signals). */}
       {!user && !checkingLandingSession && guestFooter}

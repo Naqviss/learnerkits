@@ -4,7 +4,7 @@ import { useCallback, useRef, type PointerEvent as ReactPointerEvent, type React
 // Shared drawing helpers for the interactive mathematics labs. Every stage is a 650 × 440 SVG
 // so the labs line up with the original MathDisplay diagrams.
 export const W = 650, H = 440;
-export const colors = { blue: "#9fc2fa", amber: "#f0bd7e", pink: "#f29bb6", green: "#8fdcb4", violet: "#c6a8f5", muted: "#a8b5c8", grid: "#33425a", axis: "#7d8ea8", white: "#f4f8ff" };
+export const colors = { blue: "#2858ab", amber: "#875010", pink: "#a33360", green: "#236d50", violet: "#624594", muted: "#465b75", grid: "#cbdcf1", axis: "#647994", ink: "#182e4b" };
 
 export type Plot = { x0: number; x1: number; y0: number; y1: number; left: number; right: number; top: number; bottom: number };
 /** Maps math coordinates onto the stage. Equal scale on both axes when `equal` is true. */
@@ -36,11 +36,11 @@ export function Grid({ plot, step = 1, labelEvery = 1 }: { plot: Plot; step?: nu
   </g>;
 }
 
-/** Stage frame: dark radial background, arrow markers (url(#lab-arrow-blue) etc.) and a clip. */
+/** Stage frame: pale blue background, arrow markers (url(#lab-arrow-blue) etc.) and a clip. */
 export function Stage({ children, label, svgRef, onPointerMove, onPointerUp }: { children: ReactNode; label: string; svgRef?: React.Ref<SVGSVGElement>; onPointerMove?: (e: ReactPointerEvent<SVGSVGElement>) => void; onPointerUp?: () => void }) {
   return <div className="mathDiagram"><svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerLeave={onPointerUp} style={{ touchAction: "none", userSelect: "none" }}>
     <defs>
-      <radialGradient id="lab-bg"><stop stopColor="#344258" /><stop offset="1" stopColor="#1b242f" /></radialGradient>
+      <radialGradient id="lab-bg"><stop stopColor="#f8fbff" /><stop offset="1" stopColor="#e5effc" /></radialGradient>
       {Object.entries(colors).map(([name, color]) => <marker key={name} id={`lab-arrow-${name}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill={color} /></marker>)}
     </defs>
     <rect width={W} height={H} fill="url(#lab-bg)" />
@@ -70,7 +70,7 @@ export function useDrag<T extends string>(onDrag: (id: T, x: number, y: number) 
 export function Handle({ x, y, color = colors.amber, onPointerDown, label }: { x: number; y: number; color?: string; onPointerDown: (e: ReactPointerEvent<SVGElement>) => void; label: string }) {
   return <g style={{ cursor: "grab" }} onPointerDown={onPointerDown} role="slider" aria-label={label} tabIndex={-1}>
     <circle cx={x} cy={y} r="20" fill="transparent" />
-    <circle cx={x} cy={y} r="9" fill={color} stroke="#18202b" strokeWidth="3" />
+    <circle cx={x} cy={y} r="9" fill={color} stroke="#fff" strokeWidth="3" />
   </g>;
 }
 

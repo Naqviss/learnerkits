@@ -31,7 +31,7 @@ export default async function DonatePage({ params }: { params: Promise<{ locale:
   };
   return <main className="donatePage">
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)}/>
-    <section className="container donateHero">
+    <section className="container">
       <div className="donateIntro"><span className="eyebrow">{copy.donate.eyebrow}</span><h1>{copy.donate.title}</h1><p>{copy.donate.intro}</p></div>
     </section>
     <section className="container donateGrid">

@@ -59,8 +59,8 @@ export default function TrigonometryRatiosLab({ locale, simulation }: { locale: 
   const stage = <Stage label="A right triangle with its opposite, adjacent and hypotenuse sides labelled" svgRef={drag.svgRef} onPointerMove={drag.move} onPointerUp={drag.end}>
     <Grid plot={plot} step={1} labelEvery={2} />
     {hyp >= 4 && <g opacity=".75">
-      <polygon points={`${P.x},${P.y} ${Rh.x},${Rh.y} ${Th.x},${Th.y}`} fill="none" stroke={colors.white} strokeWidth="1.5" strokeDasharray="5 5" />
-      <text x={Th.x + 8} y={Th.y + 4} fill={colors.white} fontSize="13">½ size, same θ</text>
+      <polygon points={`${P.x},${P.y} ${Rh.x},${Rh.y} ${Th.x},${Th.y}`} fill="none" stroke={colors.ink} strokeWidth="1.5" strokeDasharray="5 5" />
+      <text x={Th.x + 8} y={Th.y + 4} fill={colors.ink} fontSize="13">½ size, same θ</text>
     </g>}
     <polygon points={`${P.x},${P.y} ${R.x},${R.y} ${T.x},${T.y}`} fill="#4b658b" fillOpacity=".3" />
     <path d={thetaWedge.path} fill={colors.green} fillOpacity=".4" stroke={colors.green} strokeWidth="2" />
@@ -68,7 +68,7 @@ export default function TrigonometryRatiosLab({ locale, simulation }: { locale: 
     <line x1={P.x} y1={P.y} x2={R.x} y2={R.y} stroke={role[bottomRole]} strokeWidth="5" strokeLinecap="round" />
     <line x1={R.x} y1={R.y} x2={T.x} y2={T.y} stroke={role[verticalRole]} strokeWidth="5" strokeLinecap="round" />
     <line x1={P.x} y1={P.y} x2={T.x} y2={T.y} stroke={role.hyp} strokeWidth="5" strokeLinecap="round" />
-    <path d={`M${R.x - sq} ${R.y}V${R.y - sq}H${R.x}`} fill="none" stroke={colors.white} strokeWidth="1.5" />
+    <path d={`M${R.x - sq} ${R.y}V${R.y - sq}H${R.x}`} fill="none" stroke={colors.ink} strokeWidth="1.5" />
     <text x={(P.x + R.x) / 2} y={P.y + 34} textAnchor="middle" fill={role[bottomRole]} fontSize="15" fontWeight="700">{name[bottomRole]} {fmt(tri.horizontal)}</text>
     <text x={R.x + 12} y={(R.y + T.y) / 2 + 5} fill={role[verticalRole]} fontSize="15" fontWeight="700">{name[verticalRole]} {fmt(tri.vertical)}</text>
     <text x={(P.x + T.x) / 2 + hypNormal.x * 18} y={(P.y + T.y) / 2 + hypNormal.y * 18} textAnchor="end" fill={role.hyp} fontSize="15" fontWeight="700">Hypotenuse {fmt(hyp)}</text>

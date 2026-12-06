@@ -141,14 +141,14 @@ export default function ExponentialGrowthLab({ locale, simulation }: { locale: s
     })()}
 
     {/* Cursor with the two balances for the current year. */}
-    <line x1={px(plot, cursor)} x2={px(plot, cursor)} y1={plot.top} y2={plot.bottom} stroke={colors.white} strokeWidth="1.5" opacity=".75" />
+    <line x1={px(plot, cursor)} x2={px(plot, cursor)} y1={plot.top} y2={plot.bottom} stroke={colors.ink} strokeWidth="1.5" opacity=".75" />
     <rect x={px(plot, cursor) - 14} y={plot.top} width="28" height={plot.bottom - plot.top} fill="transparent" style={{ cursor: "ew-resize" }} onPointerDown={drag.start("cursor")} />
-    <Handle x={px(plot, cursor)} y={plot.bottom} color={colors.white} onPointerDown={drag.start("cursor")} label="Year cursor" />
+    <Handle x={px(plot, cursor)} y={plot.bottom} color={colors.ink} onPointerDown={drag.start("cursor")} label="Year cursor" />
 
     {/* Legend and status */}
     <text x={box.left} y="24" fill={colors.amber} fontSize="15" fontWeight="700">Plan L: + {money(deposit)} every year</text>
     <text x={box.left} y="45" fill={colors.blue} fontSize="15" fontWeight="700">Plan E: × {(1 + r).toFixed(3).replace(/0+$/, "").replace(/\.$/, "")} every year ({rate}%)</text>
-    <text x={plot.right} y="24" textAnchor="end" fill={colors.white} fontSize="15" fontWeight="700">Year {year}</text>
+    <text x={plot.right} y="24" textAnchor="end" fill={colors.ink} fontSize="15" fontWeight="700">Year {year}</text>
     {message && <text x={plot.right} y="45" textAnchor="end" fill={colors.pink} fontSize="13">{message}</text>}
   </Stage>;
 
@@ -165,7 +165,7 @@ export default function ExponentialGrowthLab({ locale, simulation }: { locale: s
       </tr></thead>
       <tbody>{rows.map((t, i) => {
         const gapRow = i > 0 && t - rows[i - 1] > 1;
-        return <tr key={t} style={{ borderTop: gapRow ? "1px dashed #4a5a70" : undefined }}>
+        return <tr key={t} style={{ borderTop: gapRow ? "1px dashed #8196b1" : undefined }}>
           <td style={{ ...cell, textAlign: "left" }}>{t}</td>
           <td style={{ ...cell, color: colors.amber }}>{money(L(t))}</td>
           <td style={{ ...cell, color: colors.amber }}>{t === 0 ? "—" : `+ ${money(deposit)}`}</td>

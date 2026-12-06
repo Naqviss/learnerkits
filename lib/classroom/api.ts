@@ -171,8 +171,8 @@ async function lessonDraft(env: ClassroomEnv, admin: Admin, user: SignedInUser, 
   return outline ? { outline: outline.slice(0, 6000) } : fail(502, "The AI did not return a draft. Please try again.");
 }
 
-type ProfileRow = { full_name: string; role: UserProfile["role"]; country: string; city: string; language: string; level: string | null; institution: string | null; exam_board: UserProfile["examBoard"]; exam_board_other: string | null; newsletter: boolean };
-const profileFromRow = (row: ProfileRow): UserProfile => ({ fullName: row.full_name, role: row.role, country: row.country, city: row.city, language: row.language, level: row.level, institution: row.institution, examBoard: row.exam_board, examBoardOther: row.exam_board_other, newsletter: row.newsletter });
+type ProfileRow = { full_name: string; role: UserProfile["role"]; country: string; city: string; language: string; level: string | null; institution: string | null; phone: string | null; subjects: string[] | null; student_count: number | null; teacher_count: number | null; exam_board: UserProfile["examBoard"]; exam_board_other: string | null; newsletter: boolean };
+const profileFromRow = (row: ProfileRow): UserProfile => ({ fullName: row.full_name, role: row.role, country: row.country, city: row.city, language: row.language, level: row.level, institution: row.institution, phone: row.phone ?? null, subjects: row.subjects ?? [], studentCount: row.student_count ?? null, teacherCount: row.teacher_count ?? null, examBoard: row.exam_board, examBoardOther: row.exam_board_other, newsletter: row.newsletter });
 
 async function run(action: string, body: Body, user: SignedInUser, admin: Admin, env: ClassroomEnv): Promise<Record<string, unknown>> {
   switch (action) {
@@ -184,11 +184,16 @@ async function run(action: string, body: Body, user: SignedInUser, admin: Admin,
       const result = cleanProfile(body.profile);
       if ("error" in result) fail(400, result.error);
       const p = (result as { profile: UserProfile }).profile;
-      const row = await upsertRow<ProfileRow>(admin, "user_profiles", "user_id", {
-        user_id: user.id, email: user.email ?? null, full_name: p.fullName, role: p.role, country: p.country, city: p.city, language: p.language,
-        level: p.level, institution: p.institution, exam_board: p.examBoard, exam_board_other: p.examBoardOther, newsletter: p.newsletter, updated_at: new Date().toISOString(),
-      });
-      return { profile: profileFromRow(row) };
+      const base = { user_id: user.id, email: user.email ?? null, full_name: p.fullName, role: p.role, country: p.country, city: p.city, language: p.language, level: p.level, institution: p.institution, exam_board: p.examBoard, exam_board_other: p.examBoardOther, newsletter: p.newsletter, updated_at: new Date().toISOString() };
+      const details = { phone: p.phone, subjects: p.subjects, student_count: p.studentCount, teacher_count: p.teacherCount };
+      try {
+        return { profile: profileFromRow(await upsertRow<ProfileRow>(admin, "user_profiles", "user_id", { ...base, ...details })) };
+      } catch (error) {
+        // Before migration 202612050002 adds phone, subjects and institute size, PostgREST rejects
+        // those columns (PGRST204 / 42703). Save everything else so registration still works.
+        if (!(error instanceof DbError) || (error.code !== "PGRST204" && error.code !== "42703")) throw error;
+        return { profile: { ...profileFromRow(await upsertRow<ProfileRow>(admin, "user_profiles", "user_id", base)), ...{ phone: p.phone, subjects: p.subjects, studentCount: p.studentCount, teacherCount: p.teacherCount } } };
+      }
     }
     case "me": {
       const [[profile], membership] = await Promise.all([

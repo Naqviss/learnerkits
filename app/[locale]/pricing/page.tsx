@@ -26,8 +26,8 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
   const { locale } = await params;
   if (locale !== "en" || !isLocale(locale)) notFound();
 
-  return <main className={`container ${styles.page}`}>
-    <header className={styles.hero}>
+  return <main className="container sitePage">
+    <header className={`sitePageIntro ${styles.hero}`}>
       <span className="eyebrow">LearnerKits plans</span>
       <h1>Choose how you learn or teach.</h1>
       <p>{studentPlanEnabled ? "Explore science for free, add more study support with Student Plus, or bring your classes together with Teacher Kit." : "Explore science for free or bring your classes together with Teacher Kit."}</p>

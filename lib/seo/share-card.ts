@@ -15,6 +15,11 @@ const brandCard: ShareCard = {
 };
 
 const sectionCards: ShareCard[] = [
+  { key: "simulations", eyebrow: "Simulation library", title: "Explore interactive science simulations", subtitle: "Choose a lab, change a variable and compare your results." },
+  { key: "subjects", eyebrow: "Subjects", title: "Find a lab by subject", subtitle: "Explore physics, chemistry, biology, mathematics, space, geography and environmental science." },
+  { key: "articles", eyebrow: "Science articles", title: "Science concepts and classroom experiments", subtitle: "Read worked examples and teaching guides, then try the linked simulations." },
+  { key: "molecule-kit", eyebrow: "Chemistry", title: "Explore the 3D Molecule Kit", subtitle: "Investigate bonding and molecular shape with interactive models." },
+  { key: "help", eyebrow: "Help center", title: "Help using LearnerKits", subtitle: "Find guidance for learning, teaching and using your workspace." },
   { key: "exam-prep", eyebrow: "Exam prep", title: "Science exam prep by exam board", subtitle: "Cambridge, Edexcel, AQA and IB topics with short lessons, interactive labs and practice questions." },
   { key: "mock-exams", eyebrow: "Mock exams", title: "Timed science mock exams", subtitle: "Original exam-style multiple-choice questions with instant marking and worked explanations." },
   { key: "teacher-kit", eyebrow: "Teacher kit", title: "Science lesson planning and classroom tools", subtitle: "Plan lessons, build question papers and set interactive labs for your class." },
@@ -42,6 +47,7 @@ export const brandShareCard = brandCard;
 // Picks the card for an English page path, or undefined to use the default brand card.
 export function shareCardForPath(path: string): ShareCard | undefined {
   const [first, second] = path.split("/").filter(Boolean);
+  if (path === "/guides/environmental-city-builder") return getShareCard("simulation-climate-resilience-city-builder");
   if ((first === "simulations" || first === "guides") && second) return getShareCard(`simulation-${second}`);
   if (!second || first === "exam-prep") return sectionCards.find((card) => card.key === first);
   return undefined;
@@ -70,37 +76,25 @@ function wrap(text: string, size: number, maxWidth: number, maxLines: number, bo
   return lines;
 }
 
-// The LearnerKits mark from public/learnerkits-mark.svg, drawn at 64×64 units.
-const mark = `<defs><linearGradient id="mark" x1="5" y1="4" x2="59" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#315bd6"/><stop offset="1" stop-color="#5c6ac4"/></linearGradient></defs>`
-  + `<rect x="4" y="4" width="56" height="56" rx="17" fill="url(#mark)"/>`
-  + `<path d="M12 20.2c6.9-4.3 13.6-4.1 20 .5v24.1c-6.4-4.6-13.1-4.8-20-.5V20.2Z" fill="#fff"/>`
-  + `<path d="M44 20.2c-6.9-4.3-13.6-4.1-20 .5v24.1c6.4-4.6 13.1-4.8 20-.5V20.2Z" fill="#e6edff"/>`
-  + `<path d="M32 20.7v24.1" fill="none" stroke="#315bd6" stroke-width="2" stroke-linecap="round"/>`
-  + `<path d="M16.5 28c4-1.5 7.8-1.3 11.2.8M16.5 34.2c4-1.5 7.8-1.3 11.2.8M39.5 28c-2-.7-3.9-.9-5.7-.6M39.5 34.2c-2-.7-3.9-.9-5.7-.6" fill="none" stroke="#87a2ff" stroke-width="1.7" stroke-linecap="round"/>`
-  + `<path d="m28 10.2 1.5 3.7 3.7 1.5-3.7 1.5-1.5 3.7-1.5-3.7-3.7-1.5 3.7-1.5 1.5-3.7Z" fill="#f4b942"/>`
-  + `<circle cx="49.5" cy="49.5" r="2.3" fill="#f4b942"/>`;
-
-export function shareCardSvg(card: ShareCard) {
+export function shareCardSvg(card: ShareCard, logo = "/learnerkits-logo.svg") {
   const { width, height } = shareCardSize;
   const left = 80, textWidth = width - left * 2;
   const titleSize = card.title.length > 48 ? 58 : card.title.length > 30 ? 66 : 76;
   const titleLines = wrap(card.title, titleSize, textWidth, 3, true);
   const subtitleLines = wrap(card.subtitle, 30, textWidth, titleLines.length > 2 ? 1 : 2, false);
   let y = 278;
-  const title = titleLines.map((line, i) => `<text x="${left}" y="${y + i * titleSize * 1.12}" font-size="${titleSize}" font-weight="700" fill="#172033">${escapeXml(line)}</text>`).join("");
+  const title = titleLines.map((line, i) => `<text x="${left}" y="${y + i * titleSize * 1.12}" font-size="${titleSize}" font-weight="700" fill="#191b26">${escapeXml(line)}</text>`).join("");
   y += (titleLines.length - 1) * titleSize * 1.12 + 62;
   const subtitle = subtitleLines.map((line, i) => `<text x="${left}" y="${y + i * 42}" font-size="30" fill="#4b5873">${escapeXml(line)}</text>`).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">`
-    + `<rect width="${width}" height="${height}" fill="#f5f7fd"/>`
-    + `<rect x="0" y="0" width="${width}" height="10" fill="#315bd6"/>`
-    + `<circle cx="${width - 70}" cy="${height + 40}" r="250" fill="#e6edff"/>`
-    + `<circle cx="${width - 150}" cy="120" r="7" fill="#f4b942"/>`
+    + `<rect width="${width}" height="${height}" fill="#fafbff"/>`
+    + `<rect x="0" y="0" width="${width}" height="10" fill="#3352dc"/>`
+    + `<path d="M905 630 1200 335V465L1035 630Z" fill="#e9edff"/>`
+    + `<path d="m1090 630 110-110v46l-64 64Z" fill="#cbd4ff"/>`
     + `<g font-family="Arial, Helvetica, sans-serif">`
-    + `<g transform="translate(${left - 4} 56)">${mark}</g>`
-    + `<text x="${left + 78}" y="102" font-size="38" font-weight="700" letter-spacing="-1"><tspan fill="#172033">Learner</tspan><tspan fill="#315bd6">Kits</tspan></text>`
-    + `<text x="${left}" y="196" font-size="24" font-weight="700" letter-spacing="2.5" fill="#315bd6">${escapeXml(card.eyebrow.toUpperCase())}</text>`
+    + `<image href="${logo}" x="${left}" y="56" width="368" height="50"/>`
+    + `<text x="${left}" y="196" font-size="24" font-weight="700" letter-spacing="2.5" fill="#3352dc">${escapeXml(card.eyebrow.toUpperCase())}</text>`
     + title + subtitle
-    + `<text x="${left}" y="${height - 52}" font-size="26" font-weight="700" fill="#315bd6">learnerkits.com</text>`
-    + `<text x="${left + 236}" y="${height - 52}" font-size="26" fill="#4b5873">· Free · No sign-up · Runs in the browser</text>`
+    + `<text x="${left}" y="${height - 52}" font-size="26" font-weight="700" fill="#3352dc">learnerkits.com</text>`
     + `</g></svg>`;
 }
