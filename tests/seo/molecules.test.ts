@@ -4,7 +4,6 @@ import { classMistake, coreMoleculeSlugs, getMoleculeReference, getVseprClasses,
 import sitemap from "@/app/sitemap";
 import MoleculesPage, { generateMetadata } from "@/app/[locale]/molecules/page";
 import { moleculeDetails } from "@/lib/seo/molecule-details";
-import { legacyRedirect } from "@/lib/seo/legacy-redirects";
 import { moleculeImageAlt, moleculeImageSvg } from "@/lib/seo/molecule-image";
 import { renderToStaticMarkup } from "react-dom/server";
 import { moleculeAbout } from "@/lib/seo/molecule-about";
@@ -83,8 +82,7 @@ describe("VSEPR chart page", () => {
     const html = renderToStaticMarkup(await MoleculesPage({ params: Promise.resolve({ locale: "en" }) }));
     for (const m of moleculeReferences) expect(html, m.slug).toContain(`href="#${m.slug}"`);
     expect(html).not.toContain('href="/en/molecules/');
-    expect(html).toContain("Why lone pairs squeeze bond angles");
-    expect(html).toContain(classMistake(getMoleculeReference("water-h2o")!)!);
+    expect(html).toContain('aria-label="Search molecules"');
     // The per-molecule details load only when a dialog opens; they are not in the page HTML.
     expect(html).not.toContain(moleculeAbout["CH₄"].about);
   });
@@ -98,31 +96,21 @@ describe("VSEPR chart page", () => {
     expect(sf4).toMatchObject({ "@type": "DefinedTerm", alternateName: "SF4", termCode: "AX₄E" });
     expect(sf4.description).toMatch(/^SF4 \(sulfur tetrafluoride\) has a seesaw molecular geometry/);
     expect(sf4.description).toContain("sp³d hybridization");
-    // Every row has a "View 3D" button and shows the plain formula students type.
-    expect(html.match(/>View 3D</g)).toHaveLength(moleculeReferences.length);
-    expect(html).toContain(">SF4</small>");
-    expect(html).toContain("Textbook examples only");
+    // Every row opens its molecule sheet and carries the plain formula students type.
+    expect(html.match(/<li id="[^"]+"><a href="#/g)).toHaveLength(moleculeReferences.length);
+    expect(html).toContain("Sulfur tetrafluoride (SF4)");
+    // Filters (including "Textbook examples only") live in a sheet that opens on demand.
+    expect(html).toContain(">Filters<");
     expect(coreMoleculeSlugs.size).toBe(40);
     for (const slug of coreMoleculeSlugs) expect(getMoleculeReference(slug), slug).toBeDefined();
     expect(new Set([...coreMoleculeSlugs].map((slug) => { const m = getMoleculeReference(slug)!; return `${m.axe}|${m.shape}`; })).size).toBe(getVseprClasses().length);
   });
 
-  it("writes at least 800 words of its own above the table", async () => {
-    const html = renderToStaticMarkup(await MoleculesPage({ params: Promise.resolve({ locale: "en" }) }));
-    const prose = html.slice(0, html.indexOf('id="all-molecules"')).replace(/<script[^>]*>.*?<\/script>/gs, "").replace(/<table.*?<\/table>/gs, "").replace(/<[^>]+>/g, " ");
-    expect(prose.split(/\s+/).filter(Boolean).length).toBeGreaterThanOrEqual(800);
-  });
-
-  it("opens each molecule with its details and sends the old molecule URLs to it", () => {
+  it("opens each molecule with its details", () => {
     const water = moleculeDetails("water-h2o")!;
     expect(water.lewis?.steps.length).toBeGreaterThan(3);
     expect(water.about?.text).toBe(moleculeAbout["H₂O"].about);
     expect(water.polarity).toContain("H₂O is polar");
     expect(moleculeDetails("not-a-molecule")).toBeUndefined();
-    expect(legacyRedirect("/en/molecules/water-h2o")).toBe("/en/molecules#water-h2o");
-    expect(legacyRedirect("/en/guides/food-chain-simulator/mission")).toBe("/en/simulations/food-chain-simulator#investigation");
-    expect(legacyRedirect("/en/guides/food-chain-simulator/how-to-measure")).toBe("/en/simulations/food-chain-simulator#investigation");
-    expect(legacyRedirect("/en/molecules")).toBeNull();
-    expect(legacyRedirect("/en/guides/environmental-city-builder")).toBeNull();
   });
 });

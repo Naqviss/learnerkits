@@ -2,6 +2,21 @@ import type { Locale } from "@/lib/i18n/config";
 
 export const moleculeKitSimSlugs = ["molecule-builder-3d", "molecular-geometry-3d"] as const;
 
+export const moleculeKitLabs = {
+  "molecule-builder-3d": {
+    title: "Molecule Builder 3D",
+    kind: "3D builder",
+    outcome: "Build and edit 3D structures with all 118 elements, multiple bonds, and live valence guidance.",
+    concepts: "Atoms · valence · bonds · molecular models",
+  },
+  "molecular-geometry-3d": {
+    title: "Molecular Geometry 3D",
+    kind: "3D explorer",
+    outcome: "Compare molecular shapes, bond angles, and lone pairs in interactive 3D models.",
+    concepts: "VSEPR · bond angles · lone pairs · molecular shape",
+  },
+};
+
 export type MoleculeKitCopy = {
   title: string;
   metaTitle: string;

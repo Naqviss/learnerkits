@@ -2,13 +2,14 @@
 
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { saveKitFile } from '@/lib/save-kit-file';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { elementBySymbol } from '@/lib/simulations/chemistry/elements';
 import type { Position, Structure } from '@/lib/simulations/chemistry/builder';
 import { loadSettings, prefersReducedMotion, renderProfile } from '@/lib/settings/storage';
 import styles from './builder.module.css';
 
-export type SceneActions = { fit:()=>void; zoom:(factor:number)=>void; snapshot:()=>void };
+export type SceneActions = { fit:()=>void; zoom:(factor:number)=>void; snapshot:()=>Promise<void> };
 export type Representation = 'Ball & stick' | 'Sticks' | 'Space filling';
 type Props = { fitKey:number; structure:Structure; selected:number|null; measured:number[]; representation:Representation; labels:boolean; rotate:boolean; moveAtoms:boolean; onMove:(id:number,position:Position)=>void; onPick:(id:number)=>void; onBond:(a:number,b:number)=>void };
 function dispose(group:THREE.Group) {
@@ -18,7 +19,7 @@ function dispose(group:THREE.Group) {
 }
 export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(props, ref) {
   const host=useRef<HTMLDivElement>(null), live=useRef(props); live.current=props;
-  const runtime=useRef<{renderer:THREE.WebGLRenderer;scene:THREE.Scene;camera:THREE.PerspectiveCamera;controls:OrbitControls;group:THREE.Group}|null>(null);
+  const runtime=useRef<{renderer:THREE.WebGLRenderer;scene:THREE.Scene;camera:THREE.PerspectiveCamera;controls:OrbitControls;group:THREE.Group;invalidate:()=>void}|null>(null);
   const [failed,setFailed]=useState(false);
   function fit(preserveOrientation=false) {
     const r=runtime.current; if(!r) return;
@@ -36,7 +37,14 @@ export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(p
     r.controls.target.copy(center);r.camera.position.copy(center).add(direction.normalize().multiplyScalar(distance));r.controls.update();
     r.controls.enableDamping=damping;r.controls.autoRotate=autoRotate;
   }
-  useImperativeHandle(ref,()=>({fit,zoom(factor){const r=runtime.current;if(!r)return;const offset=r.camera.position.clone().sub(r.controls.target);offset.setLength(THREE.MathUtils.clamp(offset.length()*factor,r.controls.minDistance,r.controls.maxDistance));r.camera.position.copy(r.controls.target).add(offset);r.controls.update();},snapshot(){const r=runtime.current;if(!r)return;r.renderer.render(r.scene,r.camera);r.renderer.domElement.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='molecular-structure.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});}}));
+  useImperativeHandle(ref,()=>({fit,zoom(factor){const r=runtime.current;if(!r)return;const offset=r.camera.position.clone().sub(r.controls.target);offset.setLength(THREE.MathUtils.clamp(offset.length()*factor,r.controls.minDistance,r.controls.maxDistance));r.camera.position.copy(r.controls.target).add(offset);r.controls.update();},async snapshot() {
+    const r = runtime.current;
+    if (!r) return;
+    r.renderer.render(r.scene, r.camera);
+    const blob = await new Promise<Blob | null>(resolve => r.renderer.domElement.toBlob(resolve));
+    if (!blob) throw new Error('Could not capture the model image.');
+    await saveKitFile(blob, 'molecular-structure.png');
+  }}));
   useEffect(()=>{
     const container=host.current; if(!container)return;
     let renderer:THREE.WebGLRenderer;
@@ -51,8 +59,16 @@ export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(p
     const key=new THREE.DirectionalLight(0xffffff,4);key.position.set(-4,6,8);scene.add(key);
     const rim=new THREE.DirectionalLight(0x84b5ff,3);rim.position.set(4,1,-4);scene.add(rim);
     const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=!reduced;controls.dampingFactor=.12;controls.enableZoom=true;controls.zoomToCursor=true;controls.zoomSpeed=.7;controls.rotateSpeed=.65;controls.panSpeed=.8;controls.screenSpacePanning=true;controls.minDistance=2;controls.maxDistance=3000;controls.autoRotateSpeed=1;
-    runtime.current={renderer,scene,camera,controls,group};
-    const resize=()=>{const w=container.clientWidth,h=container.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/Math.max(1,h);camera.updateProjectionMatrix();};
+    let dirty = true;
+    let visible = true;
+    const invalidate = () => { dirty = true; };
+    const visibilityObserver = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+    });
+    visibilityObserver.observe(container);
+    controls.addEventListener('change', invalidate);
+    runtime.current={renderer,scene,camera,controls,group,invalidate};
+    const resize=()=>{const w=container.clientWidth,h=container.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/Math.max(1,h);camera.updateProjectionMatrix();invalidate();};
     const observer=new ResizeObserver(resize);observer.observe(container);resize();
     const canvas=renderer.domElement;
     const pointers=new Set<number>();
@@ -68,6 +84,7 @@ export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(p
     const previewAtom=(id:number,position:THREE.Vector3)=>{
       const original=live.current.structure.atoms.find(a=>a.id===id);
       if(!original)return;
+      invalidate();
       const delta=position.clone().sub(new THREE.Vector3(...original.position));
       for(const object of group.children){
         if(object.userData.atom===id || object.userData.owner===id){object.position.copy(new THREE.Vector3(...original.position)).add(delta);if(object.userData.labelOffset)object.position.y+=object.userData.labelOffset;}
@@ -131,8 +148,19 @@ export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(p
     canvas.addEventListener('pointerdown',down,true);canvas.addEventListener('pointermove',move,true);canvas.addEventListener('pointerup',up,true);canvas.addEventListener('pointercancel',cancel);canvas.addEventListener('lostpointercapture',cancel);
     window.addEventListener('keydown',escape);window.addEventListener('blur',blur);
     let frame=0;
-    const render=()=>{if(!document.hidden){controls.autoRotate=live.current.rotate&&!reduced&&!drag&&!pointers.size;controls.update();renderer.render(scene,camera);}frame=requestAnimationFrame(render);};render();
-    return()=>{cancelAnimationFrame(frame);observer.disconnect();canvas.removeEventListener('pointerdown',down,true);canvas.removeEventListener('pointermove',move,true);canvas.removeEventListener('pointerup',up,true);canvas.removeEventListener('pointercancel',cancel);canvas.removeEventListener('lostpointercapture',cancel);window.removeEventListener('keydown',escape);window.removeEventListener('blur',blur);controls.dispose();dispose(group);renderer.dispose();renderer.domElement.remove();runtime.current=null;fittedKey.current=null;knownAtoms.current.clear();};
+    const render = () => {
+      if (visible && !document.hidden) {
+        controls.autoRotate = live.current.rotate && !reduced && !drag && !pointers.size;
+        controls.update();
+        if (dirty) {
+          renderer.render(scene, camera);
+          dirty = false;
+        }
+      }
+      frame = requestAnimationFrame(render);
+    };
+    render();
+    return()=>{cancelAnimationFrame(frame);observer.disconnect();visibilityObserver.disconnect();controls.removeEventListener('change',invalidate);canvas.removeEventListener('pointerdown',down,true);canvas.removeEventListener('pointermove',move,true);canvas.removeEventListener('pointerup',up,true);canvas.removeEventListener('pointercancel',cancel);canvas.removeEventListener('lostpointercapture',cancel);window.removeEventListener('keydown',escape);window.removeEventListener('blur',blur);controls.dispose();dispose(group);renderer.dispose();renderer.domElement.remove();runtime.current=null;fittedKey.current=null;knownAtoms.current.clear();};
   },[]);
   const fittedKey=useRef<number|null>(null);
   const knownAtoms=useRef(new Set<number>());
@@ -160,6 +188,7 @@ export const BuilderScene=forwardRef<SceneActions,Props>(function BuilderScene(p
     // Runs after new geometry exists, including attachments, separate atoms, hydrogen fill,
     // and atoms restored with undo/redo. Ordinary selection and bond edits keep the user's zoom.
     else if(addedAtoms)fit(true);
+    r.invalidate();
   },[props.structure,props.selected,props.measured,props.labels,props.representation,props.fitKey]);
   return <div className={styles.canvas} data-move={props.moveAtoms} ref={host} role="img" aria-label={`Interactive 3D structure with ${props.structure.atoms.length} atoms. Use the atom list for keyboard editing.`}>{failed&&<div className={styles.fallback}><strong>3D rendering is unavailable</strong><p>You can still build and edit using the atom list, inspect bonds, and export your structure.</p></div>}</div>;
 });

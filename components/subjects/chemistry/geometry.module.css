@@ -1,0 +1,29 @@
+/* Molecular Geometry: same phone layout and theme as the Molecule Builder. */
+.page { display: grid; gap: 10px; padding: 8px 12px 16px; color: var(--text); -webkit-tap-highlight-color: transparent; }
+.page button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+.page button:active { transform: scale(.97); }
+.page button:focus-visible { outline: 3px solid #95a8ff; outline-offset: 2px; }
+
+.appBar { display: flex; align-items: center; justify-content: space-between; min-height: 52px; }
+.appBar h1 { margin: 0; font-size: 1.65rem; letter-spacing: -.04em; }
+.textButton { min-height: 48px; padding: 0 16px; border: 0; border-radius: 24px; background: transparent; color: var(--accent) !important; font-weight: 750 !important; }
+
+.switcher {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 60px; padding: 8px 8px 8px 18px;
+  border: 1px solid var(--line); border-radius: 30px; background: var(--surface); text-align: start;
+}
+.switcher > span:first-child { display: grid; min-width: 0; }
+.switcher strong { font-size: 1.15rem; }
+.switcher small { color: var(--muted); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.change { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--surface-2); color: var(--accent); font-weight: 750; font-size: .875rem; }
+
+.stage { height: clamp(300px, 52svh, 480px); }
+/* The model's own name card duplicates the switcher above it. */
+.stage :global(.chemMoleculeCard) { display: none; }
+
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.facts div { padding: 12px 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); min-width: 0; }
+.facts dt { font-size: .72rem; font-weight: 700; color: var(--muted); }
+.facts dd { margin: 3px 0 0; font-weight: 750; overflow-wrap: anywhere; }
+.colours { margin: 0; padding-inline: 4px; color: var(--muted); font-size: .8rem; }

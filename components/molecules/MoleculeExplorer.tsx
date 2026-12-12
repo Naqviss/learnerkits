@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { AppSheet } from "@/components/app/AppSheet";
 import { MoleculeViewer } from "@/components/seo/MoleculeViewer";
 import type { MoleculeDetails } from "@/lib/seo/molecule-details";
 import styles from "./moleculeExplorer.module.css";
@@ -19,16 +20,14 @@ type Filters = { query: string; shape: string; polarity: string; lone: string; c
 const noFilters: Filters = { query: "", shape: "", polarity: "", lone: "", core: false };
 
 /**
- * Every molecule and ion in one searchable, filterable table. "View 3D" opens it in a dialog with its
- * model and details, addressed as /en/molecules#<slug> so it can be shared (the old per-molecule URLs
- * 301 there). The table itself is server-rendered, so each molecule's key facts are in the page HTML;
- * the longer details load on first open.
+ * Every molecule and ion as a searchable list. Tapping a row opens its 3D model and details in a
+ * bottom sheet, addressed as #<slug> so back/forward work. Longer details load on first open.
  */
 export function MoleculeExplorer({ rows }: { rows: MoleculeRow[] }) {
   const [filters, setFilters] = useState<Filters>(noFilters);
+  const [filtering, setFiltering] = useState(false);
   const [slug, setSlug] = useState<string | null>(null);
   const [details, setDetails] = useState<Record<string, MoleculeDetails | null>>({});
-  const dialog = useRef<HTMLDialogElement>(null);
   const bySlug = useMemo(() => new Map(rows.map((row) => [row.slug, row])), [rows]);
   const selected = slug ? bySlug.get(slug) : undefined;
   const shapes = useMemo(() => [...new Map(rows.map((row) => [`${row.shape}|${row.axe}`, row])).values()], [rows]);
@@ -43,10 +42,6 @@ export function MoleculeExplorer({ rows }: { rows: MoleculeRow[] }) {
   }, [bySlug]);
 
   useEffect(() => {
-    const element = dialog.current;
-    if (!element) return;
-    if (selected && !element.open) element.showModal();
-    if (!selected && element.open) element.close();
     if (selected && !(selected.slug in details)) {
       void import("@/lib/seo/molecule-details").then(({ moleculeDetails }) => setDetails((current) => ({ ...current, [selected.slug]: moleculeDetails(selected.slug) ?? null })));
     }
@@ -65,83 +60,73 @@ export function MoleculeExplorer({ rows }: { rows: MoleculeRow[] }) {
     (!filters.polarity || row.polarity === filters.polarity) &&
     (filters.lone === "" || row.lonePairs === Number(filters.lone)) &&
     (!filters.core || row.core));
-  const filtered = visible.length !== rows.length;
+  const active = [filters.shape, filters.polarity, filters.lone].filter(Boolean).length + (filters.core ? 1 : 0);
   const info = selected ? details[selected.slug] : undefined;
 
-  return <>
-    <form className={styles.filters} role="search" aria-label="Filter molecules" onSubmit={(event) => event.preventDefault()}>
-      <label className={styles.search}><span>Search</span>
-        <input type="search" value={filters.query} onChange={(event) => set({ query: event.target.value })} placeholder="Formula, name or shape: H2O, ammonia, seesaw" />
-      </label>
-      <label><span>Molecular shape</span>
-        <select value={filters.shape} onChange={(event) => set({ shape: event.target.value })}>
-          <option value="">All 13 shapes</option>
-          {shapes.map((row) => <option key={`${row.shape}|${row.axe}`} value={`${row.shape}|${row.axe}`}>{row.shape} ({row.axe})</option>)}
-        </select>
-      </label>
-      <label><span>Polarity</span>
-        <select value={filters.polarity} onChange={(event) => set({ polarity: event.target.value })}>
-          <option value="">Polar, nonpolar and ions</option><option value="Polar">Polar molecules</option><option value="Nonpolar">Nonpolar molecules</option><option value="Ion">Polyatomic ions</option>
-        </select>
-      </label>
-      <label><span>Lone pairs on the central atom</span>
-        <select value={filters.lone} onChange={(event) => set({ lone: event.target.value })}>
-          <option value="">Any number</option>{loneCounts.map((count) => <option key={count} value={count}>{count === 0 ? "None (shape = electron geometry)" : `${count} lone pair${count > 1 ? "s" : ""}`}</option>)}
-        </select>
-      </label>
-      <label className={styles.toggle}><input type="checkbox" checked={filters.core} onChange={(event) => set({ core: event.target.checked })} /><span>Textbook examples only</span></label>
-    </form>
-    <div className={styles.countRow}>
-      <p className={styles.count} aria-live="polite">{filtered ? `${visible.length} of ${rows.length} match` : `${rows.length} molecules and ions`}</p>
-      {filtered && <button type="button" className={styles.reset} onClick={() => setFilters(noFilters)}>Clear filters</button>}
+  return <div className={styles.explorer}>
+    <div className={styles.searchRow} role="search">
+      <input type="search" value={filters.query} onChange={(event) => set({ query: event.target.value })} placeholder="Search molecules" aria-label="Search molecules" />
+      <button type="button" className={styles.filterButton} onClick={() => setFiltering(true)} aria-haspopup="dialog">Filters{active > 0 && <b>{active}</b>}</button>
     </div>
-    <div className="vseprTableWrap">
-      <table className={`vseprTable ${styles.table}`}>
-        <caption className={styles.caption}>Molecular geometry, bond angle, hybridization and polarity of each molecule and ion</caption>
-        <thead><tr><th scope="col">Formula</th><th scope="col">Name</th><th scope="col">Molecular shape</th><th scope="col">Electron geometry</th><th scope="col">Bond angle</th><th scope="col">Polarity</th><th scope="col"><span className={styles.srOnly}>3D model</span></th></tr></thead>
-        <tbody>{visible.map((row) => <tr key={row.slug} id={row.slug}>
-          <th scope="row"><a href={`#${row.slug}`}>{row.formula}</a></th>
-          <td>{row.name}<small className={styles.ascii}>{row.asciiFormula}</small></td>
-          <td>{row.shape}<small className={styles.ascii}>{row.axe} · {row.lonePairs === 0 ? "no lone pairs" : `${row.lonePairs} lone pair${row.lonePairs > 1 ? "s" : ""}`}</small></td>
-          <td>{row.electronGeometry}{row.hybridization && <small className={styles.ascii}>{row.hybridization} hybridized</small>}</td>
-          <td>{row.angle}</td>
-          <td>{polarityLabel(row)}</td>
-          <td><a className={styles.view} href={`#${row.slug}`} aria-label={`View ${row.name} (${row.asciiFormula}) in 3D`}>View 3D</a></td>
-        </tr>)}</tbody>
-      </table>
-      {!visible.length && <p className={styles.empty}>No molecule matches these filters. <button type="button" className={styles.reset} onClick={() => setFilters(noFilters)}>Clear filters</button></p>}
-    </div>
+    <p className={styles.count} aria-live="polite">{visible.length === rows.length ? `${rows.length} molecules and ions` : `${visible.length} of ${rows.length}`}</p>
 
-    <dialog ref={dialog} className={styles.dialog} aria-labelledby="molecule-dialog-title" onClose={close} onClick={(event) => { if (event.target === event.currentTarget) close(); }}>
-      {selected && <article>
-        <header className={styles.dialogHead}>
-          <div><span className="eyebrow">{selected.axe} · {selected.shape}</span><h2 id="molecule-dialog-title">{selected.name} ({selected.formula})</h2></div>
-          <button type="button" className={styles.close} onClick={close} aria-label="Close">×</button>
-        </header>
-        <MoleculeViewer key={selected.slug} index={selected.index} label={`Interactive 3D model of ${selected.name} (${selected.formula})`} />
-        <dl className="moleculeFacts">
-          <div><dt>Molecular geometry</dt><dd>{selected.shape}</dd></div>
+    <ul className={styles.list}>
+      {visible.map((row) => <li key={row.slug} id={row.slug}>
+        <a href={`#${row.slug}`} aria-label={`${row.name} (${row.asciiFormula}), ${row.shape}`}>
+          <b>{row.formula}</b>
+          <span><strong>{row.name}</strong><small>{row.shape} · {row.angle}</small></span>
+          <i aria-hidden="true">›</i>
+        </a>
+      </li>)}
+    </ul>
+    {!visible.length && <p className={styles.empty}>No match. <button type="button" className={styles.link} onClick={() => setFilters(noFilters)}>Clear filters</button></p>}
+
+    <AppSheet open={filtering} title="Filters" onClose={() => setFiltering(false)}>
+      <div className={styles.filters}>
+        <label><span>Shape</span>
+          <select value={filters.shape} onChange={(event) => set({ shape: event.target.value })}>
+            <option value="">All shapes</option>
+            {shapes.map((row) => <option key={`${row.shape}|${row.axe}`} value={`${row.shape}|${row.axe}`}>{row.shape} ({row.axe})</option>)}
+          </select>
+        </label>
+        <span className={styles.label}>Polarity</span>
+        <div className={styles.chips} role="group" aria-label="Polarity">
+          {[["", "All"], ["Polar", "Polar"], ["Nonpolar", "Nonpolar"], ["Ion", "Ions"]].map(([value, label]) => <button key={label} type="button" aria-pressed={filters.polarity === value} onClick={() => set({ polarity: value })}>{label}</button>)}
+        </div>
+        <span className={styles.label}>Lone pairs</span>
+        <div className={styles.chips} role="group" aria-label="Lone pairs on the central atom">
+          <button type="button" aria-pressed={filters.lone === ""} onClick={() => set({ lone: "" })}>Any</button>
+          {loneCounts.map((count) => <button key={count} type="button" aria-pressed={filters.lone === String(count)} onClick={() => set({ lone: String(count) })}>{count}</button>)}
+        </div>
+        <button type="button" role="switch" aria-checked={filters.core} className={styles.switch} onClick={() => set({ core: !filters.core })}><span>Textbook examples only</span><i aria-hidden="true" /></button>
+        <div className={styles.sheetActions}>
+          <button type="button" className={styles.secondary} onClick={() => setFilters({ ...noFilters, query: filters.query })}>Clear</button>
+          <button type="button" className={styles.primary} onClick={() => setFiltering(false)}>Show {visible.length}</button>
+        </div>
+      </div>
+    </AppSheet>
+
+    <AppSheet open={!!selected} title={selected ? `${selected.formula} · ${selected.name}` : ""} onClose={close} tall>
+      {selected && <div className={styles.detail}>
+        <MoleculeViewer key={selected.slug} index={selected.index} label={`3D model of ${selected.name}`} />
+        <dl className={styles.facts}>
+          <div><dt>Shape</dt><dd>{selected.shape}</dd></div>
           <div><dt>Electron geometry</dt><dd>{selected.electronGeometry}</dd></div>
           <div><dt>Bond angle</dt><dd>{selected.bondAngle}</dd></div>
-          {info?.bondLength && <div><dt>{selected.center}–{selected.outer} bond length</dt><dd>{info.bondLength.text}</dd></div>}
-          <div><dt>Bonding domains</dt><dd>{selected.bondingPairs}</dd></div>
+          <div><dt>AXE</dt><dd>{selected.axe}</dd></div>
           <div><dt>Lone pairs on {selected.center}</dt><dd>{selected.lonePairs}</dd></div>
+          <div><dt>Polarity</dt><dd>{polarityLabel(selected)}</dd></div>
           {selected.hybridization && <div><dt>Hybridization</dt><dd>{selected.hybridization}</dd></div>}
-          <div><dt>Polarity</dt><dd>{selected.polarity === "Ion" ? "Polyatomic ion (net charge)" : selected.polarity}</dd></div>
+          {info?.bondLength && <div><dt>{selected.center}–{selected.outer} bond</dt><dd>{info.bondLength.text}</dd></div>}
         </dl>
-        {info === undefined ? <p role="status">Loading details…</p> : info && <>
-          <p>{info.lead}</p>
-          <h3>Why is {selected.formula} {selected.shape.toLowerCase()}?</h3><p>{info.why}</p>
-          {info.lewis && <><h3>Lewis structure, step by step</h3><ol>{info.lewis.steps.map((step) => <li key={step}>{step}</li>)}</ol>{info.lewis.resonance && <p>{info.lewis.resonance}</p>}</>}
-          <h3>Polar or nonpolar?</h3><p>{info.polarity}</p>
-          {info.about && <><h3>About {selected.name.toLowerCase()}</h3><p>{info.about.text}</p><p className="moleculeSource">{info.about.state} Source: <a href={info.about.source} rel="noopener">{host(info.about.source)}</a></p></>}
-          {info.bondLength && <p className="moleculeSource">Bond length source: <a href={info.bondLength.source} rel="noopener">{host(info.bondLength.source)}</a></p>}
-        </>}
-        <div className={styles.actions}>
-          <Link className="button primary" href={`/en/simulations/molecular-geometry-3d#molecule=${selected.slug}`}>Test yourself in the 3D lab</Link>
-          <button type="button" className="button" onClick={close}>Back to the chart</button>
-        </div>
-      </article>}
-    </dialog>
-  </>;
+        {info === undefined ? <p className={styles.muted} role="status">Loading…</p> : info && <details className={styles.notes}><summary>More details</summary>
+          <h3>Why {selected.shape.toLowerCase()}?</h3><p>{info.why}</p>
+          {info.lewis && <><h3>Lewis structure</h3><ol>{info.lewis.steps.map((step) => <li key={step}>{step}</li>)}</ol></>}
+          <h3>Polarity</h3><p>{info.polarity}</p>
+          {info.about?.source && <p className={styles.source}>Source: <a href={info.about.source} rel="noopener">{host(info.about.source)}</a></p>}
+        </details>}
+        <Link className={styles.primary} href={`/en/simulations/molecular-geometry-3d#molecule=${selected.slug}`}>Open in Geometry</Link>
+      </div>}
+    </AppSheet>
+  </div>;
 }

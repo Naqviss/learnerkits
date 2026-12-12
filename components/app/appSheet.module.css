@@ -1,0 +1,19 @@
+.sheet {
+  width: 100%; max-width: 560px; max-height: 88dvh;
+  margin: auto auto 0; padding: 0;
+  border: 0; border-radius: 26px 26px 0 0;
+  background: var(--surface); color: var(--text);
+  box-shadow: 0 -12px 40px rgb(0 0 0 / 22%);
+}
+.tall { height: 88dvh; }
+.sheet::backdrop { background: rgb(8 10 20 / 45%); }
+.sheet[open] { animation: sheetUp .22s ease-out; }
+@keyframes sheetUp { from { transform: translateY(40px); opacity: .4; } }
+.body { display: grid; gap: 12px; align-content: start; height: 100%; padding: 8px 16px calc(20px + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))); }
+.body::before { content: ''; justify-self: center; width: 40px; height: 4px; margin-top: 4px; border-radius: 2px; background: var(--line); }
+.head { display: flex; align-items: center; justify-content: space-between; }
+.head h2 { margin: 0; font-size: 1.2rem; letter-spacing: -.02em; }
+.close { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--surface-2); cursor: pointer; touch-action: manipulation; }
+.close :global(svg) { width: 20px; height: 22px; }
+@media (prefers-reduced-motion: reduce) { .sheet[open] { animation: none; } }
+.tall .body { grid-template-rows: auto auto minmax(0, 1fr); }

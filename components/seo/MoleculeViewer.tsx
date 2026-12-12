@@ -11,7 +11,7 @@ const MolecularScene = dynamic(() => import("@/components/subjects/chemistry/Mol
 });
 
 export function MoleculeViewer({ index, label }: { index: number; label: string }) {
-  return <figure className={styles.viewer} aria-label={label}>
+  return <figure className={`kitStage ${styles.viewer}`} aria-label={label}>
     <MolecularScene molecule={index} paused={false} resetKey={0} />
   </figure>;
 }

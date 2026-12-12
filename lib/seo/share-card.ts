@@ -1,56 +1,34 @@
-import { subjectsCatalog, visibleSubjectSlugs } from "@/lib/subjects/catalog";
+import { moleculeKitLabs, moleculeKitSimSlugs } from "@/lib/seo/molecule-kit-content";
 
-// Link-preview images (og:image / twitter:image) for pages that have no picture of their own.
-// Each card is a 1200×630 JPEG rendered at build time by app/images/share/[file]/route.ts. JPEG,
-// not WebP or SVG, because WhatsApp, LinkedIn and some chat apps do not show other formats.
 export const shareCardSize = { width: 1200, height: 630 } as const;
 
 export type ShareCard = { key: string; eyebrow: string; title: string; subtitle: string };
 
-const brandCard: ShareCard = {
-  key: "learnerkits",
-  eyebrow: "Free interactive science",
-  title: "Science simulations, virtual labs and exam prep",
-  subtitle: "Predict, experiment and explain with free browser labs for space, physics, Earth science, chemistry and more.",
+export const brandShareCard: ShareCard = {
+  key: "molecule-kit",
+  eyebrow: "Chemistry",
+  title: "Explore the 3D Molecule Kit",
+  subtitle: "Build molecules and investigate bonding and molecular shape with interactive models.",
 };
 
-const sectionCards: ShareCard[] = [
-  { key: "simulations", eyebrow: "Simulation library", title: "Explore interactive science simulations", subtitle: "Choose a lab, change a variable and compare your results." },
-  { key: "subjects", eyebrow: "Subjects", title: "Find a lab by subject", subtitle: "Explore physics, chemistry, biology, mathematics, space, geography and environmental science." },
-  { key: "articles", eyebrow: "Science articles", title: "Science concepts and classroom experiments", subtitle: "Read worked examples and teaching guides, then try the linked simulations." },
-  { key: "molecule-kit", eyebrow: "Chemistry", title: "Explore the 3D Molecule Kit", subtitle: "Investigate bonding and molecular shape with interactive models." },
-  { key: "help", eyebrow: "Help center", title: "Help using LearnerKits", subtitle: "Find guidance for learning, teaching and using your workspace." },
-  { key: "exam-prep", eyebrow: "Exam prep", title: "Science exam prep by exam board", subtitle: "Cambridge, Edexcel, AQA and IB topics with short lessons, interactive labs and practice questions." },
-  { key: "mock-exams", eyebrow: "Mock exams", title: "Timed science mock exams", subtitle: "Original exam-style multiple-choice questions with instant marking and worked explanations." },
-  { key: "teacher-kit", eyebrow: "Teacher kit", title: "Science lesson planning and classroom tools", subtitle: "Plan lessons, build question papers and set interactive labs for your class." },
-  { key: "pricing", eyebrow: "Plans", title: "LearnerKits plans and pricing", subtitle: "Free science simulations for everyone, with Premium tools for learners and teachers." },
-  { key: "molecules", eyebrow: "Chemistry reference", title: "VSEPR shapes chart with 3D molecules", subtitle: "Molecular geometry, bond angles, hybridization and polarity, each with a model you can rotate." },
+export const shareCards = (): ShareCard[] => [
+  brandShareCard,
+  { key: "molecules", eyebrow: "Chemistry reference", title: "VSEPR shapes chart with 3D molecules", subtitle: "Compare molecular geometry, bond angles, hybridization, and polarity." },
+  ...moleculeKitSimSlugs.map((slug) => ({
+    key: `simulation-${slug}`,
+    eyebrow: moleculeKitLabs[slug].kind,
+    title: moleculeKitLabs[slug].title,
+    subtitle: moleculeKitLabs[slug].outcome,
+  })),
 ];
 
-const simulationCards = (): ShareCard[] => visibleSubjectSlugs.flatMap((slug) => subjectsCatalog[slug].simulations.map((simulation) => ({
-  key: `simulation-${simulation.slug}`,
-  eyebrow: `${subjectsCatalog[slug].eyebrow} · ${simulation.kind}`,
-  title: simulation.title,
-  subtitle: simulation.outcome,
-})));
-
-export const shareCards = (): ShareCard[] => [brandCard, ...sectionCards, ...simulationCards()];
 export const getShareCard = (key: string) => shareCards().find((card) => card.key === key);
-// Article previews: the existing 1200×630 WebP social image, re-encoded as JPEG at build time.
-export const articleShareImagePath = (socialSrc: string) => `/images/share/article-${socialSrc.split("/").pop()!.replace(/-social\.webp$/, "")}.jpg`;
-
-// Site-relative paths; lib/seo/metadata.ts adds the origin.
 export const shareCardPath = (key: string) => `/images/share/${key}.jpg`;
 export const shareCardAlt = (card: ShareCard) => `${card.title}: ${card.subtitle}`;
-export const brandShareCard = brandCard;
 
-// Picks the card for an English page path, or undefined to use the default brand card.
 export function shareCardForPath(path: string): ShareCard | undefined {
-  const [first, second] = path.split("/").filter(Boolean);
-  if (path === "/guides/environmental-city-builder") return getShareCard("simulation-climate-resilience-city-builder");
-  if ((first === "simulations" || first === "guides") && second) return getShareCard(`simulation-${second}`);
-  if (!second || first === "exam-prep") return sectionCards.find((card) => card.key === first);
-  return undefined;
+  const [section, slug] = path.split("/").filter(Boolean);
+  return getShareCard(section === "simulations" && slug ? `simulation-${slug}` : section);
 }
 
 const escapeXml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
