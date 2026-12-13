@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "android:sync": "NEXT_PUBLIC_APP_TARGET=android npm run build && cap sync android",
-    "android:apk": "npm run android:sync && cd android && ./gradlew :app:assembleDebug"
+    "android:apk": "npm run android:sync && cd android && ./gradlew :app:assembleOptimized",
+    "android:bundle": "npm run android:sync && cd android && ./gradlew :app:bundleRelease"
   },
   "dependencies": {
     "@capacitor/android": "^8.7.1",

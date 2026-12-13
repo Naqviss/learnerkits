@@ -1,13 +1,13 @@
 :root,[data-theme="light"]{
   --bg:#f6f7f3;--surface:#ffffff;--surface-2:#eef1ec;--panel:rgba(255,255,255,.9);--panel-solid:#fff;
   --text:#142019;--muted:#667168;--line:rgba(20,32,25,.13);--soft-line:rgba(20,32,25,.08);
-  --accent:#3459ff;--accent2:#6f45d8;--success:#18784b;--danger:#ba3e48;--button-bg:#fff;--button-text:#142019;
+  --accent:#526ce1;--accent2:#6f45d8;--success:#18784b;--danger:#ba3e48;--button-bg:#fff;--button-text:#142019;
   --nav-bg:rgba(246,247,243,.88);--shadow:0 18px 60px rgba(28,41,32,.09);--radius:22px;--input:#fff;
 }
 html[data-theme="dark"]{
   --bg:#0c100e;--surface:#141b17;--surface-2:#19221d;--panel:rgba(20,27,23,.9);--panel-solid:#141b17;
   --text:#f3f7f3;--muted:#aab6ae;--line:rgba(255,255,255,.14);--soft-line:rgba(255,255,255,.08);
-  --accent:#99abff;--accent2:#b69af8;--success:#78e6ad;--danger:#ff8c96;--button-bg:#18201c;--button-text:#f3f7f3;
+  --accent:#99acff;--accent2:#b69af8;--success:#78e6ad;--danger:#ff8c96;--button-bg:#18201c;--button-text:#f3f7f3;
   --nav-bg:rgba(12,16,14,.88);--shadow:0 18px 60px rgba(0,0,0,.24);--input:#111914;
 }
 *{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(circle at 8% 8%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 28%),radial-gradient(circle at 92% 4%,color-mix(in srgb,var(--accent2) 4%,transparent),transparent 24%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background .2s ease,color .2s ease}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.container{width:min(1180px,calc(100% - 32px));margin:0 auto}
@@ -18,21 +18,21 @@ html[data-theme="dark"]{
 :root,[data-theme="light"]{
   --bg:#f7f8fb;
   --surface:#ffffff;
-  --surface-2:#f2f4f9;
+  --surface-2:#f2f3f9;
   --panel:rgba(255,255,255,.96);
   --panel-solid:#ffffff;
-  --text:#191f38;
+  --text:#0c1645;
   --muted:#686e89;
   --line:#e1e3ed;
-  --soft-line:#eef0f5;
-  --accent:#3c59d8;
+  --soft-line:#eeeff5;
+  --accent:#3756dd;
   --accent2:#586bc2;
   --success:#2c7a5a;
   --danger:#b64b55;
   --button-bg:#ffffff;
-  --button-text:#191f38;
+  --button-text:#0c1645;
   --nav-bg:rgba(247,248,251,.95);
-  --shadow:0 8px 24px rgba(32,40,75,.06);
+  --shadow:0 8px 24px rgba(16,30,91,.06);
   --radius:16px;
   --input:#ffffff;
 }
@@ -42,14 +42,14 @@ html[data-theme="dark"]{
   --surface-2:#202436;
   --panel:rgba(25,28,42,.96);
   --panel-solid:#191c2a;
-  --text:#f0f1f9;
-  --muted:#abb0c3;
+  --text:#f0f2f9;
+  --muted:#abafc3;
   --line:#2e3349;
   --soft-line:#25293d;
-  --accent:#90a5ff;
+  --accent:#a0afef;
   --accent2:#a6b6ff;
   --button-bg:#191c2a;
-  --button-text:#f0f1f9;
+  --button-text:#f0f2f9;
   --nav-bg:rgba(17,19,30,.95);
   --shadow:0 8px 24px rgba(0,0,0,.18);
   --input:#191c2a;
@@ -70,22 +70,22 @@ body{background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-syste
   --line: #cdd2e8;
   --soft-line: #e1e4f3;
   --accent: #3352dc;
-  --accent2: #414d84;
+  --accent2: #1d36a8;
   --nav-bg: rgb(245 246 252 / 96%);
-  --shadow: 0 4px 16px rgb(28 39 87 / 6%);
+  --shadow: 0 4px 16px rgb(17 32 98 / 6%);
   --radius: 4px;
-  --ink-button: #304ac1;
+  --ink-button: var(--accent);
   --display-font: Georgia, "Times New Roman", serif;
 }
 html[data-theme="dark"] {
   --bg: #10121c;
   --surface: #1a1d2b;
   --surface-2: #24283a;
-  --text: #edf1ff;
-  --muted: #bfc5e3;
-  --line: #404975;
-  --soft-line: #303a67;
-  --accent: #a7b8ff;
+  --text: #edf0ff;
+  --muted: #bfc6e3;
+  --line: #404a75;
+  --soft-line: #162a81;
+  --accent: #a7b7ff;
   --accent2: #bcc6f1;
   --nav-bg: rgb(16 18 28 / 96%);
 }
@@ -98,7 +98,7 @@ html[data-theme] {
 }
 body { background: var(--bg); }
 .container{width:min(1200px,calc(100% - 40px))}
-.button{border-radius:14px;min-height:46px;padding:0 19px;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}.button:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(65,83,163,.13)}.button.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));border:0}.eyebrow{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 9%,var(--surface));letter-spacing:.1em}.eyebrow:before{content:"✦";font-size:.62rem}.pill{border-radius:999px}.priorityLabCard{border-radius:22px}
+.button{border-radius:14px;min-height:46px;padding:0 19px;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}.button:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(33,63,195,.13)}.button.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));border:0}.eyebrow{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 9%,var(--surface));letter-spacing:.1em}.eyebrow:before{content:"✦";font-size:.62rem}.pill{border-radius:999px}.priorityLabCard{border-radius:22px}
 @media(max-width:560px){.container{width:min(100% - 22px,1200px)}}
 .priorityLabGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .priorityLabCard{border:1px solid color-mix(in srgb,var(--subject) 28%,var(--line));border-top:4px solid var(--subject);background:var(--surface);padding:20px;border-radius:12px;display:flex;flex-direction:column;min-height:290px}
@@ -175,7 +175,7 @@ body {
   margin-inline: auto;
   border-top: 1px solid var(--line);
   background: var(--surface);
-  box-shadow: 0 -4px 16px rgb(28 39 87 / 8%);
+  box-shadow: 0 -4px 16px rgb(17 32 98 / 8%);
   padding-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
 }
 .kitNav nav { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -204,35 +204,57 @@ body {
 
 /* One look for every Molecule Kit screen: the Builder's navy 3D stage and round glass controls. */
 :root {
-  --stage-bg: radial-gradient(ellipse at 50% 42%, #2a3878 0%, #1e2857 52%, #141c3e 92%);
+  /* 3D stages: deep navy in the logo's hue. */
+  --stage-bg: radial-gradient(ellipse at 50% 42%, #182d8a 0%, #112064 52%, #0c1746 92%);
   --stage-ink: #eef1ff;
   --stage-muted: #c3cae9;
-  --stage-control: rgb(34 45 98 / 88%);
-  --stage-control-line: #4b5893;
-  --stage-control-on: #3c4fa6;
+  --stage-control: rgb(19 36 113 / 88%);
+  --stage-control-line: #213dbd;
+  --stage-control-on: #213ec1;
+  /* Cards and badges: the logo blue itself (#3352dc), lighter in the middle. */
+  --card-bg: radial-gradient(ellipse at 50% 40%, #4a68e6 0%, #3352dc 55%, #2b49cf 100%);
 }
 /* Shared styling for MolecularScene (Home preview, Reference sheet, Geometry): toggles become a
    scrolling chip row, zoom buttons become round controls, and the hint line is hidden. */
 .kitStage { position: relative; overflow: hidden; border-radius: 22px; background: var(--stage-bg); color: var(--stage-ink); }
-.kitStage::before { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .12; background-image: radial-gradient(#a5aed3 .6px, transparent .6px); background-size: 20px 20px; }
-.kitStage .chemMolecular { position: relative; height: 100%; }
-.kitStage .chemWebgl { position: absolute; inset: 0 0 64px; }
-.kitStage .chemWebgl canvas { display: block; max-width: 100%; touch-action: none; }
-.kitStage .chemMoleculeCard { position: absolute; top: 14px; left: 16px; z-index: 1; display: grid; gap: 2px; pointer-events: none; text-shadow: 0 1px 8px rgb(0 0 0 / 45%); }
+.kitStage::before { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .12; background-image: radial-gradient(#a5add3 .6px, transparent .6px); background-size: 20px 20px; }
+.kitStage .chemMolecular { position: relative; display: flex; flex-direction: column; height: 100%; }
+.kitStage .chemWebgl { position: relative; flex: 1; min-height: 0; }
+.kitStage .chemWebgl canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.kitStage .chemMoleculeCard { position: absolute; top: 14px; left: 16px; right: 72px; z-index: 1; display: grid; gap: 2px; pointer-events: none; text-shadow: 0 1px 8px rgb(0 0 0 / 45%); }
 .kitStage .chemMoleculeCard strong { font-size: 1.6rem; line-height: 1.1; }
 .kitStage .chemMoleculeCard span { font-size: .85rem; color: var(--stage-muted); }
 .kitStage .chemMoleculeCard small { font-size: .7rem; color: var(--stage-muted); max-width: 280px; }
-.kitStage .chemOrbitBar { position: absolute; left: 0; right: 0; bottom: 8px; z-index: 1; }
+/* Toggles sit in flow under the model and wrap, so every one stays on screen. */
+.kitStage .chemOrbitBar { position: static; z-index: 1; padding: 4px 10px 12px; }
 .kitStage .chemOrbitBar > span { display: none; }
-.kitStage .chemZoomGroup { display: flex; gap: 6px; overflow-x: auto; padding: 0 10px; scrollbar-width: none; }
-.kitStage .chemZoomGroup::-webkit-scrollbar { display: none; }
+.kitStage .chemZoomGroup { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .kitStage .chemZoomGroup button {
-  flex: none; min-height: 44px; padding: 0 14px;
-  border: 1px solid var(--stage-control-line); border-radius: 22px;
-  background: var(--stage-control); color: var(--stage-ink);
+  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 13px 0 10px;
+  border: 1px solid var(--stage-control-line); border-radius: 20px;
+  background: rgb(255 255 255 / 6%); color: var(--stage-ink);
   font: inherit; font-size: .8125rem; font-weight: 650; white-space: nowrap; touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent; transition: background .15s, color .15s;
 }
-.kitStage .chemZoomGroup button[aria-pressed="true"] { background: var(--stage-control-on); border-color: #8a9cea; }
-.kitStage .chemZoomGroup button[aria-label="Zoom in"], .kitStage .chemZoomGroup button[aria-label="Zoom out"] { width: 44px; padding: 0; font-size: 1.2rem; }
-.kitStage .chemZoomGroup button:active { transform: scale(.96); }
-.kitStage .chemRenderFallback { position: absolute; inset: 35% 16px auto; padding: 16px; border-radius: 14px; background: #141c3e; border: 1px solid #515b89; color: #e9c58f; font-size: .85rem; line-height: 1.5; }
+.kitStage .chemZoomGroup button[aria-pressed]::before {
+  content: ''; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--stage-muted); box-sizing: border-box;
+}
+.kitStage .chemZoomGroup button[aria-pressed="true"] { background: #e8ecff; border-color: #e8ecff; color: #101e5d; }
+.kitStage .chemZoomGroup button[aria-pressed="true"]::before {
+  content: '✓'; display: grid; place-items: center; border: 0; background: #3957dd; color: #fff; font-size: .62rem; font-weight: 900;
+}
+.kitStage .chemZoomGroup button:active { transform: scale(.94); }
+.kitStage .chemRenderFallback { position: absolute; inset: 35% 16px auto; padding: 16px; border-radius: 14px; background: #0c1746; border: 1px solid #515b89; color: #e9c58f; font-size: .85rem; line-height: 1.5; }
+
+/* Shared camera buttons (zoom in, zoom out, fit) for every 3D stage: Builder, Geometry, Home, Reference. */
+.stageFabs { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; gap: 8px; }
+.stageFab {
+  display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid #213dbd; border-radius: 50%;
+  background: rgb(19 36 113 / 88%); box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  color: #fff; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  transition: transform .1s;
+}
+.stageFab svg { width: 24px; height: 26px; }
+.stageFab:active { transform: scale(.92); }
+.stageFab:focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }

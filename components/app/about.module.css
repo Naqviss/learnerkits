@@ -1,0 +1,28 @@
+/* Home header info button and the About sheet's contents. */
+.trigger { display: grid; place-items: center; flex: none; width: 48px; height: 48px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--accent); cursor: pointer; touch-action: manipulation; }
+a.trigger { color: var(--accent); text-decoration: none; }
+.trigger svg { width: 22px; height: 22px; }
+.trigger:active { transform: scale(.96); }
+.trigger:focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
+
+.about { display: grid; gap: 14px; overflow-y: auto; }
+.about p { margin: 0; color: var(--muted); line-height: 1.55; }
+.identity { display: flex; align-items: center; gap: 14px; }
+.identity img { border-radius: 24%; }
+.identity div { display: grid; gap: 2px; }
+.identity strong { font-size: 1.15rem; letter-spacing: -.02em; }
+.identity span { color: var(--muted); font-size: .85rem; }
+
+.links { display: grid; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.links a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 0 16px; color: var(--text); font-weight: 650; }
+.links a + a { border-top: 1px solid var(--line); }
+.links a:active { background: var(--surface-2); }
+/* The "back" arrow, turned to point forward. */
+.links svg { width: 14px; height: 14px; color: var(--muted); transform: scaleX(-1); }
+:global([dir="rtl"]) .links svg { transform: none; }
+.links small { color: var(--muted); font-size: .8rem; font-weight: 500; overflow-wrap: anywhere; }
+
+.sources { display: grid; gap: 4px; }
+.sources h3 { margin: 0; font-size: .95rem; }
+.sources p { font-size: .85rem; }
+.copyright { font-size: .78rem; }

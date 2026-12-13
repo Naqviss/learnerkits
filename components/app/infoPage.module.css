@@ -1,0 +1,20 @@
+/* Text screens (privacy policy, licences): readable prose inside the app frame. */
+.page { display: grid; gap: 18px; padding-bottom: 32px; color: var(--text); line-height: 1.6; }
+.back { display: inline-flex; align-items: center; gap: 8px; justify-self: start; min-height: 44px; color: var(--accent); font-weight: 700; }
+.back svg { width: 16px; height: 16px; }
+.page header { display: grid; gap: 6px; }
+.page h1 { margin: 0; font-size: clamp(1.6rem, 6vw, 2rem); letter-spacing: -.04em; line-height: 1.1; }
+.updated { margin: 0; color: var(--muted); font-size: .85rem; }
+.lead { margin: 0; font-size: 1.02rem; }
+.page section { display: grid; gap: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.page h2 { margin: 0; font-size: 1.1rem; letter-spacing: -.02em; }
+.page p, .page ul { margin: 0; }
+.page ul { display: grid; gap: 6px; padding-inline-start: 1.2rem; }
+.page a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.page code { font-size: .85em; }
+.licence { display: grid; gap: 6px; }
+.licence h3 { margin: 0; font-size: 1rem; }
+.licence small { color: var(--muted); }
+.licence details { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.licence summary { min-height: 44px; display: flex; align-items: center; padding: 0 14px; cursor: pointer; color: var(--accent); font-weight: 650; }
+.licence pre { margin: 0; padding: 0 14px 14px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .72rem; line-height: 1.5; color: var(--muted); }

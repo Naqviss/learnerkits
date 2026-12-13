@@ -4,7 +4,9 @@ import { saveKitFile } from '@/lib/save-kit-file';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { AppSheet } from '@/components/app/AppSheet';
 import { elements, elementBySymbol, familyColors, neutralValences } from '@/lib/simulations/chemistry/elements';
-import { addAtom, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
+import { addAtom, atomGuide, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
+import { getMoleculeReference } from '@/lib/seo/molecules';
+import { structureFromMolecule } from '../moleculeToStructure';
 import { BuilderScene, type Representation, type SceneActions } from './BuilderScene';
 import { BuilderIcon, ElementOrb, MoleculeThumbnail, type BuilderIconName } from './BuilderIcon';
 import styles from './builder.module.css';
@@ -39,6 +41,9 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
   const scene = useRef<SceneActions>(null), file = useRef<HTMLInputElement>(null), lastBondAtom = useRef<number | null>(null);
 
   const current = structure.atoms.find((a) => a.id === selected), chosen = elementBySymbol[element], notes = valenceNotes(structure);
+  // "Next step" card: what the selected atom (or else the first unfinished atom) still needs.
+  const guideTarget = current ?? structure.atoms.find((a) => atomGuide(structure, a.id)?.state === 'needs');
+  const guide = guideTarget ? atomGuide(structure, guideTarget.id) : null;
   const needle = query.toLowerCase().trim();
   const matches = elements.filter((e) => (family === 'All' || e.family === family) && (!needle || `${e.symbol} ${e.name} ${e.number}`.toLowerCase().includes(needle)));
 
@@ -51,18 +56,32 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
   function undo() { setHistory((h) => h.past.length ? { past: h.past.slice(0, -1), present: h.past[h.past.length - 1], future: [h.present, ...h.future] } : h); setMeasured([]); lastBondAtom.current = null; }
   function redo() { setHistory((h) => h.future.length ? { past: [...h.past, h.present], present: h.future[0], future: h.future.slice(1) } : h); setMeasured([]); lastBondAtom.current = null; }
 
+  const restoredOnce = useRef(false);
   useEffect(() => {
+    if (restoredOnce.current) return; // development double-run: the link is consumed on the first pass
+    restoredOnce.current = true;
     try {
       const draft = localStorage.getItem(STORAGE);
       const restored = draft ? parseStructure(draft) : null;
       // A starter link from Home (#preset=Ethanol) opens that molecule; Undo returns to the saved work.
-      const presetName = new URLSearchParams(window.location.hash.slice(1)).get('preset');
-      const preset = builderPresets.find((p) => p.name === presetName);
-      if (preset) {
+      const hash = new URLSearchParams(window.location.hash.slice(1));
+      const preset = builderPresets.find((p) => p.name === hash.get('preset'));
+      // "Edit in Builder" from the Molecule screen (#molecule=water-h2o) opens that molecule to play with.
+      const fromRef = getMoleculeReference(hash.get('molecule') ?? '');
+      const fromMolecule = fromRef ? structureFromMolecule(fromRef.index) : undefined;
+      const loaded = preset ? { structure: preset.structure, name: preset.name } : fromMolecule && fromRef ? { structure: fromMolecule, name: fromRef.name } : null;
+      if (loaded) {
         window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
-        setHistory({ past: restored ? [restored] : [], present: preset.structure, future: [] });
-        setSelected(preset.structure.atoms[0]?.id ?? null); setFitKey((k) => k + 1); setMessage(`${preset.name} loaded.`);
+        setHistory({ past: restored ? [restored] : [], present: loaded.structure, future: [] });
+        setSelected(loaded.structure.atoms[0]?.id ?? null); setFitKey((k) => k + 1);
+        setMessage(fromMolecule && !preset ? `${loaded.name} loaded. Drag atoms, add or delete, then Undo to go back.` : `${loaded.name} loaded.`);
       } else if (restored) { setHistory({ past: [], present: restored, future: [] }); setSelected(restored.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+      // "Build with X" from the periodic table (#element=Fe) picks that element in the Elements panel.
+      const linked = elementBySymbol[new URLSearchParams(window.location.hash.slice(1)).get('element') ?? ''];
+      if (linked) {
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
+        setElement(linked.symbol); setPanel('Elements'); setMessage(`${linked.name} selected. Tap Add or Attach.`);
+      }
     } catch { setMessage('Saved work could not be restored.'); }
     setReady(true);
   }, []);
@@ -141,7 +160,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
 
     <section className={styles.viewport} aria-label="Molecule model">
       <BuilderScene ref={scene} fitKey={fitKey} structure={structure} selected={selected} measured={measured} representation={representation} labels={labels} rotate={rotate} moveAtoms={tool === 'Move'}
-        onMove={(id, position) => { edit({ ...structure, atoms: structure.atoms.map((a) => a.id === id ? { ...a, position } : a) }, 'Atom moved.'); setSelected(id); }}
+        onMove={(moves) => { edit({ ...structure, atoms: structure.atoms.map((a) => { const move = moves.find((m) => m.id === a.id); return move ? { ...a, position: move.position } : a; }) }, 'Atom moved.'); setSelected(moves[0].id); }}
         onPick={pick}
         onBond={(a, b) => { if (tool === 'Delete') edit({ ...structure, bonds: structure.bonds.filter((x) => !(x.a === a && x.b === b)) }, 'Bond deleted.'); else { setSelected(a); setPanel('Atom'); } }} />
       <div className={styles.formula}>
@@ -150,10 +169,10 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
       </div>
       {!structure.atoms.length && <p className={styles.empty}>Add an atom to start</p>}
       {tool === 'Measure' && measurement && <div className={styles.measurement}>{measurement}</div>}
-      <div className={styles.camera}>
-        <button className={styles.fab} onClick={() => scene.current?.zoom(.8)} aria-label="Zoom in"><BuilderIcon name="zoomIn" /></button>
-        <button className={styles.fab} onClick={() => scene.current?.zoom(1.25)} aria-label="Zoom out"><BuilderIcon name="zoomOut" /></button>
-        <button className={styles.fab} onClick={() => scene.current?.fit()} aria-label="Fit to screen"><BuilderIcon name="fit" /></button>
+      <div className="stageFabs">
+        <button className="stageFab" onClick={() => scene.current?.zoom(.8)} aria-label="Zoom in"><BuilderIcon name="zoomIn" /></button>
+        <button className="stageFab" onClick={() => scene.current?.zoom(1.25)} aria-label="Zoom out"><BuilderIcon name="zoomOut" /></button>
+        <button className="stageFab" onClick={() => scene.current?.fit()} aria-label="Fit to screen"><BuilderIcon name="fit" /></button>
       </div>
     </section>
 
@@ -161,6 +180,25 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
       {tools.map((t) => <button key={t} aria-pressed={tool === t} onClick={() => chooseTool(t)}><BuilderIcon name={toolIcons[t]} /><span>{t}</span></button>)}
     </div>
     <p className={styles.status} role="status">{message}</p>
+
+    <div className={styles.guide} data-state={!structure.atoms.length ? 'start' : guide?.state ?? 'complete'} aria-live="polite">
+      {!structure.atoms.length ? <p><strong>Start here</strong>Choose an element below, then tap <b>Add</b>. Select the atom and use <b>Attach</b> to build outward from it.</p>
+      : guideTarget && guide ? (() => {
+        const sym = guideTarget.element, name = elementBySymbol[sym].name, lead = current ? sym : `${sym} (atom ${guideTarget.id})`;
+        const usual = guide.usual.length > 1 ? `${guide.usual.slice(0, -1).join(', ')} or ${guide.usual.at(-1)}` : String(guide.usual[0] ?? '');
+        if (guide.state === 'needs') return <>
+          <p><strong>{lead} needs {guide.missing} more {guide.missing === 1 ? 'bond' : 'bonds'}</strong>
+            {name} forms {usual} {usual === '1' ? 'bond' : 'bonds'} (shared electron pairs) and has {guide.sum}.
+            {' '}{guide.missing === 1 ? 'Attach 1 atom, such as H.' : `Attach ${guide.missing} atoms, such as ${guide.missing} H, or use double or triple bonds.`}</p>
+          <button className={styles.secondary} disabled={structure.atoms.length + guide.missing > MAX_ATOMS}
+            onClick={() => { let next = structure; for (let i = 0; i < guide.missing; i++) next = addAtom(next, 'H', guideTarget.id, 1); edit(next, `${guide.missing} H added to ${sym}.`); setSelected(guideTarget.id); }}>
+            <BuilderIcon name="attach" />Add {guide.missing} H to {sym}</button>
+        </>;
+        if (guide.state === 'over') return <p><strong>{lead} has too many bonds</strong>{name} has {guide.sum} bonds; its usual maximum is {Math.max(...guide.usual)}. Remove a bond or lower a bond order.</p>;
+        if (guide.state === 'unchecked') return <p><strong>{lead}: not checked</strong>{guide.charged ? `${name} is charged, so the usual-bond check does not apply.` : `The app has no simple bond rule for ${name}. Bond it as you like.`}</p>;
+        return <p><strong>{lead} is complete</strong>{name} has {guide.sum} {guide.sum === 1 ? 'bond' : 'bonds'}, which is usual for it{guide.usual.length > 1 ? ` (${usual})` : ''}.{structure.atoms.some((a) => atomGuide(structure, a.id)?.state === 'needs') ? ' Other atoms still need bonds: tap one to see.' : ''}</p>;
+      })() : <p><strong>All atoms are complete</strong>Every atom has its usual number of bonds. Select an atom to check it, or attach more atoms to keep building.</p>}
+    </div>
 
     <div className={styles.tabs} role="tablist" aria-label="Builder panels">
       {panels.map((p) => <button key={p} role="tab" aria-selected={panel === p} onClick={() => setPanel(p)}>{p}</button>)}
@@ -175,12 +213,12 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         <div className={styles.chips} role="group" aria-label="Element family">
           {['All', ...Object.keys(familyColors)].map((f) => <button key={f} aria-pressed={family === f} onClick={() => setFamily(f)}>{f}</button>)}
         </div>
-        <div className={styles.elementGrid}>
+        <div className={styles.gridBox}><div className={styles.elementGrid}>
           {matches.map((e) => <button key={e.symbol} aria-label={`${e.name} (${e.symbol})`} aria-pressed={element === e.symbol} style={{ '--element-color': e.color } as CSSProperties} onClick={() => setElement(e.symbol)}>
             <small>{e.number}</small><b>{e.symbol}</b>
           </button>)}
           {!matches.length && <p className={styles.muted}>No match</p>}
-        </div>
+        </div></div>
         <div className={styles.segmented} role="group" aria-label="Bond order">
           {bondOrders.map((b) => <button key={b.value} aria-pressed={order === b.value} onClick={() => setOrder(b.value)}><span aria-hidden="true">{b.mark}</span> {b.label}</button>)}
         </div>

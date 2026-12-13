@@ -181,14 +181,6 @@ export const moleculeNames: Record<string, string> = {
 };
 export const moleculeName = (formula: string) => moleculeNames[formula] ?? formula;
 const moleculeFormulas = [...molecules.map(m => m.formula), ...solidStructures.map(m => `${m.name} (${m.formula})`)];
-// Word-only color descriptions for the legend (matches MolecularScene's hex swatches).
-export const elementColorNames: Record<string, string> = {
-  H: "white", O: "red", C: "slate", N: "blue", F: "green", B: "tan",
-  Al: "lavender", Si: "sand", P: "orange", S: "yellow", Cl: "jade", Ga: "rose", Ge: "teal-gray",
-  As: "purple", Se: "amber", Br: "brick", Sn: "pewter", Sb: "mauve", Te: "gold", I: "violet", Xe: "cyan",
-  Be: "sage", Mg: "moss", Ti: "steel", Zn: "periwinkle", Cd: "cream", Hg: "silver", Pb: "gray",
-  Mo: "teal", W: "azure", U: "sky", Nb: "aqua", Mn: "plum", Cr: "cobalt", Na: "amber", Cu: "copper", Cs: "violet",
-};
 export const activities: Activity[] = [
   { slug: "gas-law-lab", instrument: "Pressure chamber", mission: "Tune the chamber to 150 ± 3 kPa.", hint: "Compress the gas or warm it to increase pressure. Try 1 mol at 300 K in about 16.6 L.", science: "PV = nRT. Ideal gas; R = 8.314 kPa·L·mol⁻¹·K⁻¹. Particle count is illustrative.", controls: [slider("volume", "Chamber volume", 5, 40, .1, 25, "L"), slider("temperature", "Temperature", 200, 600, 1, 300, "K"), slider("moles", "Gas amount", .2, 2, .1, 1, "mol")] },
   { slug: "reaction-rate-lab", instrument: "Kinetics reactor", mission: "Reach at least 80% conversion within 20 simulated seconds.", hint: "Increase temperature or use a catalyst, then restart the reaction. Conditions are locked during a run.", science: "A → B, first-order model: [A] = [A]₀e⁻ᵏᵗ. Arrhenius kinetics with a fixed prefactor calibrated to k = 0.035 s⁻¹ at 298 K and Eₐ = 40 kJ/mol. A catalyst lowers the barrier by 2.72 kJ/mol. The optional surface-controlled model scales the observed rate by exposed area; it is illustrative.", controls: [slider("temperature", "Reactor temperature", 280, 340, 1, 298, "K"), slider("concentration", "Initial A concentration", .1, 2, .1, 1, "mol/L"), choice("catalyst", "Catalyst", ["Absent", "Present"]), slider("activation", "Activation energy", 20, 60, 1, 40, "kJ/mol"), choice("rateMode", "Reaction model", ["Homogeneous", "Surface-controlled"]), slider("area", "Relative exposed area", .5, 4, .1, 1, "×")] },

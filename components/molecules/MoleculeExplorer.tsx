@@ -13,7 +13,6 @@ export type MoleculeRow = {
   hybridization?: string; polarity: "Polar" | "Nonpolar" | "Ion"; core: boolean;
 };
 
-const host = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 const polarityLabel = (row: MoleculeRow) => (row.polarity === "Ion" ? "Ion (charged)" : row.polarity);
 
 type Filters = { query: string; shape: string; polarity: string; lone: string; core: boolean };
@@ -123,9 +122,8 @@ export function MoleculeExplorer({ rows }: { rows: MoleculeRow[] }) {
           <h3>Why {selected.shape.toLowerCase()}?</h3><p>{info.why}</p>
           {info.lewis && <><h3>Lewis structure</h3><ol>{info.lewis.steps.map((step) => <li key={step}>{step}</li>)}</ol></>}
           <h3>Polarity</h3><p>{info.polarity}</p>
-          {info.about?.source && <p className={styles.source}>Source: <a href={info.about.source} rel="noopener">{host(info.about.source)}</a></p>}
         </details>}
-        <Link className={styles.primary} href={`/en/simulations/molecular-geometry-3d#molecule=${selected.slug}`}>Open in Geometry</Link>
+        <Link className={styles.primary} href={`/en/simulations/molecular-geometry-3d#molecule=${selected.slug}`}>Open in Molecule view</Link>
       </div>}
     </AppSheet>
   </div>;

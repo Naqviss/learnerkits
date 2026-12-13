@@ -6,7 +6,7 @@
   box-shadow: 0 -12px 40px rgb(0 0 0 / 22%);
 }
 .tall { height: 88dvh; }
-.sheet::backdrop { background: rgb(8 10 20 / 45%); }
+.sheet::backdrop { background: rgb(4 8 24 / 45%); }
 .sheet[open] { animation: sheetUp .22s ease-out; }
 @keyframes sheetUp { from { transform: translateY(40px); opacity: .4; } }
 .body { display: grid; gap: 12px; align-content: start; height: 100%; padding: 8px 16px calc(20px + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))); }

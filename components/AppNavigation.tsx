@@ -24,10 +24,10 @@ export function AppNavigation({ locale }: { locale: string }) {
     return () => { void listener.then((handle) => handle.remove()); };
   }, []);
   const tabs = [
-    { href: `/${locale}/molecule-kit`, label: "Home", icon: "molecule" },
+    { href: `/${locale}/molecule-kit`, label: "Home", icon: "home" },
     { href: `/${locale}/simulations/molecule-builder-3d`, label: "Builder", icon: "attach" },
-    { href: `/${locale}/simulations/molecular-geometry-3d`, label: "Geometry", icon: "rotate" },
-    { href: "/en/molecules", label: "Reference", icon: "table" },
+    { href: `/${locale}/simulations/molecular-geometry-3d`, label: "Molecule", icon: "molecule" },
+    { href: `/${locale}/periodic-table`, label: "Periodic table", icon: "table" },
   ] as const;
 
   return (

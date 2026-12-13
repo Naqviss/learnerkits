@@ -13,7 +13,7 @@
 .page button, .sheetContent button, .page select, .sheetContent select, .page input, .sheetContent input { font: inherit; color: inherit; }
 .page button, .sheetContent button { touch-action: manipulation; cursor: pointer; }
 .page button:disabled, .sheetContent button:disabled { opacity: .38; cursor: default; }
-.page :is(button, input, select, summary):focus-visible, .sheetContent :is(button, input, select, summary):focus-visible { outline: 3px solid #95a8ff; outline-offset: 2px; }
+.page :is(button, input, select, summary):focus-visible, .sheetContent :is(button, input, select, summary):focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
 .page button:not(:disabled):active, .sheetContent button:not(:disabled):active { transform: scale(.96); }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .muted { margin: 0; color: var(--muted); font-size: .875rem; }
@@ -36,23 +36,16 @@
   height: clamp(280px, 46svh, 460px);
   border-radius: 22px; background: var(--stage-bg); color: #eef1ff;
 }
-.viewport::before { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .12; background-image: radial-gradient(#a5aed3 .6px, transparent .6px); background-size: 20px 20px; }
+.viewport::before { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .12; background-image: radial-gradient(#a5add3 .6px, transparent .6px); background-size: 20px 20px; }
 .canvas { position: absolute; inset: 0; }
 .canvas canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-.fallback { position: absolute; inset: 35% 16px auto; z-index: 2; padding: 16px; border-radius: 14px; background: #141c3e; border: 1px solid #515b89; font-size: .85rem; }
-.fallback p { margin: 6px 0 0; color: #c0c5de; font-size: .8rem; line-height: 1.5; }
+.fallback { position: absolute; inset: 35% 16px auto; z-index: 2; padding: 16px; border-radius: 14px; background: #0c1746; border: 1px solid #515b89; font-size: .85rem; }
+.fallback p { margin: 6px 0 0; color: #c0c6de; font-size: .8rem; line-height: 1.5; }
 .formula { position: absolute; top: 14px; left: 16px; z-index: 1; display: grid; gap: 2px; pointer-events: none; text-shadow: 0 1px 8px rgb(0 0 0 / 45%); }
 .formula strong { font-size: 1.6rem; line-height: 1.1; letter-spacing: -.01em; }
 .formula small { font-size: .78rem; color: #c3cae9; }
 .empty { position: absolute; inset: 45% 0 auto; margin: 0; text-align: center; color: #c3cae9; pointer-events: none; }
-.measurement { position: absolute; left: 16px; bottom: 14px; z-index: 1; padding: 8px 14px; border-radius: 20px; background: rgb(20 28 62 / 85%); border: 1px solid #5c6aa8; font-weight: 750; font-variant-numeric: tabular-nums; }
-.camera { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: grid; gap: 8px; }
-.fab {
-  display: grid; place-items: center;
-  width: var(--tap); height: var(--tap); padding: 0;
-  border: 1px solid #4b5893; border-radius: 50%;
-  background: rgb(34 45 98 / 88%); box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
-}
+.measurement { position: absolute; left: 16px; bottom: 14px; z-index: 1; padding: 8px 14px; border-radius: 20px; background: rgb(12 23 70 / 85%); border: 1px solid #5c6aa8; font-weight: 750; font-variant-numeric: tabular-nums; }
 
 /* Tool bar */
 .toolbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
@@ -68,7 +61,7 @@
 /* Tabs and panel */
 .tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 4px; border-radius: 999px; background: var(--surface-2); }
 .tabs button { min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 750; }
-.tabs button[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(28 39 87 / 12%); }
+.tabs button[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
 .panel { display: grid; gap: 10px; padding: 12px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
 
 .searchRow { display: flex; gap: 6px; align-items: center; }
@@ -82,24 +75,29 @@
 .chips button { flex: none; min-height: var(--chip); padding: 0 14px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); font-size: .8125rem; font-weight: 650; white-space: nowrap; }
 .chips button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
 
+.gridBox { container-type: inline-size; }
 .elementGrid {
-  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px;
-  max-height: 228px; overflow-y: auto; overscroll-behavior: contain; padding: 2px;
+  /* Exactly four full rows are visible; the rest scroll in whole-row steps. Padding leaves room for the selection ring. */
+  --cell: calc((100cqw - 5 * 6px) / 6);
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: var(--cell); gap: 6px;
+  max-height: calc(4 * var(--cell) + 3 * 6px + 16px); overflow-y: auto; overscroll-behavior: contain;
+  padding: 8px; margin: -8px; scroll-snap-type: y mandatory; scroll-padding-block: 8px; scrollbar-width: thin;
 }
+.elementGrid > button { scroll-snap-align: start; }
 .elementGrid button, .periodicGrid button {
   position: relative; display: grid; place-items: center;
-  aspect-ratio: 1; min-height: var(--tap); padding: 0;
+  min-height: var(--tap); padding: 0;
   border: 1px solid color-mix(in srgb, var(--element-color) 45%, var(--line));
   border-radius: 14px;
   background: color-mix(in srgb, var(--element-color) 16%, var(--surface));
 }
 .elementGrid button small, .periodicGrid button small { position: absolute; top: 3px; left: 5px; font-size: .58rem; color: var(--muted); }
-.elementGrid button b { font-size: 1rem; }
+.elementGrid button b { font-size: 1rem; margin-top: 8px; }
 .elementGrid button[aria-pressed='true'], .periodicGrid button[aria-pressed='true'] { outline: 3px solid var(--accent); outline-offset: 1px; }
 
 .segmented { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); padding: 4px; border-radius: 999px; background: var(--surface-2); }
 .segmented button { min-height: 40px; padding: 0 6px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 700; white-space: nowrap; }
-.segmented button[aria-pressed='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(28 39 87 / 12%); }
+.segmented button[aria-pressed='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
 
 .addRow { display: flex; gap: 8px; }
 .primary, .secondary, .danger {
@@ -155,10 +153,10 @@
 .switches [aria-checked='true'] i { background: var(--accent); }
 .switches [aria-checked='true'] i::after { transform: translateX(18px); }
 
-.periodicScroll { overflow-x: auto; margin-inline: -16px; padding: 2px 16px; overscroll-behavior: contain; }
+.periodicScroll { overflow-x: auto; margin-inline: -16px; padding: 5px 16px; overscroll-behavior: contain; }
 .periodicGrid { display: grid; grid-template-columns: repeat(18, 44px); gap: 4px; width: max-content; }
 .periodicGrid button { min-height: 44px; border-radius: 10px; }
-.periodicGrid strong { font-size: .9rem; }
+.periodicGrid strong { font-size: .9rem; margin-top: 8px; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .72rem; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 5px; }
 .legend i { width: 10px; height: 10px; border-radius: 50%; }
@@ -167,7 +165,6 @@
 .icon { display: inline-block; flex-shrink: 0; width: 24px; height: 26px; vertical-align: middle; filter: drop-shadow(0 2px 1px #0e227830); pointer-events: none; }
 .orb { display: inline-block; flex-shrink: 0; width: 24px; height: 26px; vertical-align: middle; pointer-events: none; }
 .thumbnail { display: block; width: 100%; height: 64px; flex-shrink: 0; pointer-events: none; filter: drop-shadow(0 3px 2px #3e51a720); }
-.fab .icon { width: 24px; height: 26px; }
 .iconButton .icon { width: 22px; height: 24px; }
 .toolbar .icon { width: 26px; height: 28px; }
 .primary .icon, .secondary .icon, .danger .icon, .menuList .icon, .switches .icon { width: 20px; height: 22px; }
@@ -180,3 +177,14 @@
 .page .primary, .sheetContent .primary { color: #fff; }
 .page .danger { color: var(--danger); }
 .page .chips button[aria-pressed='true'] { color: #fff; }
+
+/* Next-step guide under the tools: what the selected atom still needs. */
+.guide { display: grid; gap: 8px; padding: 10px 14px; border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 16px; background: var(--surface); }
+.guide[data-state='complete'] { border-inline-start-color: var(--success); }
+.guide[data-state='over'] { border-inline-start-color: var(--danger); }
+.guide[data-state='unchecked'] { border-inline-start-color: var(--muted); }
+.guide p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.5; }
+.guide strong { display: block; margin-bottom: 2px; color: var(--text); font-size: .98rem; }
+.guide p b { color: var(--text); }
+.guide button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border-radius: 14px; font-weight: 700; }
+.guide p { font-size: .84rem; line-height: 1.45; }

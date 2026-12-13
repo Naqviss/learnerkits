@@ -11,7 +11,7 @@ npm ci
 npm run android:apk
 ```
 
-Install `android/app/build/outputs/apk/debug/app-debug.apk` on an Android device, or run it from Android Studio. The app bundles its models locally. The builder saves work on the device and uses Android's share sheet for file exports.
+Install `android/app/build/outputs/apk/optimized/app-optimized.apk` on an Android device, or run it from Android Studio. This optimized APK uses the local debug signing key for sideloading. The app bundles its models locally. The builder saves work on the device and uses Android's share sheet for file exports.
 
 ## Development
 

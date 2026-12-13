@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useMemo, useState } from "react";
+import { AboutButton, HelpButton } from "@/components/app/AboutButton";
 import { MoleculeViewer } from "@/components/seo/MoleculeViewer";
 import { BuilderIcon, MoleculeThumbnail } from "@/components/subjects/chemistry/builder/BuilderIcon";
 import { builderPresets, formula, parseStructure, type Structure } from "@/lib/simulations/chemistry/builder";
@@ -59,19 +60,21 @@ function HomeSplash() {
     if (document.documentElement.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     try {
       if (sessionStorage.getItem("kit-intro-seen")) return;
-      sessionStorage.setItem("kit-intro-seen", "1");
     } catch { /* The intro also works when storage is unavailable. */ }
     setVisible(true);
-    const timeout = window.setTimeout(() => setVisible(false), 1250);
+    const timeout = window.setTimeout(() => {
+      try { sessionStorage.setItem("kit-intro-seen", "1"); } catch { /* Storage is optional. */ }
+      setVisible(false);
+    }, 2000);
     return () => window.clearTimeout(timeout);
   }, []);
   return visible && <div className={styles.splash} aria-hidden="true">
-    <div className={styles.emblem}><BuilderIcon name="molecule" /></div>
+    <div className={styles.emblem}><img src="/favicon.svg" alt="" width="100" height="100" /></div>
     <strong>Molecule Kit</strong>
   </div>;
 }
 
-export function HomePreview({ locale }: { locale: string }) {
+export function HomePreview({ locale, title }: { locale: string; title: string }) {
   const [day, setDay] = useState(0);
   const [molecule, setMolecule] = useState(core[0]);
   const [practice, setPractice] = useState(false);
@@ -125,28 +128,40 @@ export function HomePreview({ locale }: { locale: string }) {
 
   return <div className={styles.home}>
     <HomeSplash />
-    <div className={styles.stats} aria-label="Your progress">
-      <span title="Days in a row"><b><HomeIcon name="flame" /> {log.streak}</b> day streak</span>
-      <span><b><HomeIcon name="target" /> {log.correct}/{log.answered}</b> correct</span>
-      <span><b><HomeIcon name="trophy" /> {log.best}</b> best</span>
-    </div>
-
+    <header className={styles.header}>
+      <div className={styles.titleRow}>
+        <h1><img src="/favicon.svg" width="46" height="46" alt="" />{title}</h1>
+        <div className={styles.headerActions}>
+          <HelpButton locale={locale} />
+          <AboutButton locale={locale} />
+        </div>
+      </div>
+      <div className={styles.lookup}>
     <label className={styles.search}>
       <span className={styles.srOnly}>Search molecules</span>
       <HomeIcon name="search" />
       <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search molecules" />
     </label>
     {needle && <ul className={styles.results}>
-      {results.map((m) => <li key={m.slug}><Link href={`/en/molecules#${m.slug}`}><b>{m.formula}</b><span>{m.name}</span><small>{m.shape}</small></Link></li>)}
+      {results.map((m) => <li key={m.slug}><Link href={`/en/simulations/molecular-geometry-3d#molecule=${m.slug}`}><b>{m.formula}</b><span>{m.name}</span><small>{m.shape}</small></Link></li>)}
       {!results.length && <li className={styles.noResult}>No molecule matches “{query}”.</li>}
     </ul>}
 
+      </div>
+    </header>
+    <div className={styles.stats} aria-label="Your progress">
+      <span title="Days in a row"><b><HomeIcon name="flame" /> {log.streak}</b> day streak</span>
+      <span><b><HomeIcon name="target" /> {log.correct}/{log.answered}</b> correct</span>
+      <span><b><HomeIcon name="trophy" /> {log.best}</b> best</span>
+    </div>
+
     <section className={styles.hero} aria-labelledby="challenge-title">
+      <MoleculeViewer index={molecule.index} label={`${molecule.name} in 3D`} />
+      <div className={styles.quiz}>
       <div className={styles.heroHead}>
         <span className={styles.tag}>{practice ? "Practice" : "Daily challenge"}</span>
         {answeredToday && !practice && <span className={styles.heroFact}>Done for today <HomeIcon name="check" /></span>}
       </div>
-      <MoleculeViewer index={molecule.index} label={`${molecule.name} in 3D`} />
       <h2 id="challenge-title" className={styles.question}>What shape is <Formula text={molecule.formula} />?</h2>
       {!revealed && <div className={styles.hint}>
         <button type="button" aria-expanded={hintOpen} aria-controls="shape-hint" onClick={() => setHintOpen(!hintOpen)}>
@@ -168,6 +183,7 @@ export function HomePreview({ locale }: { locale: string }) {
         <button type="button" className={styles.secondary} onClick={another}>{revealed ? "Practice another" : "Skip"}</button>
         <Link className={styles.primary} href={`/${locale}/simulations/molecular-geometry-3d/#molecule=${molecule.slug}`}>Explore in 3D <HomeIcon name="arrow" /></Link>
       </div>
+      </div>
     </section>
 
     <Link className={styles.continue} href={`/${locale}/simulations/molecule-builder-3d`}>
@@ -180,13 +196,14 @@ export function HomePreview({ locale }: { locale: string }) {
       <span className={styles.go} aria-hidden="true"><HomeIcon name="arrow" /></span>
     </Link>
 
+    <div className={styles.library}>
     <section className={styles.section} aria-labelledby="shapes-title">
       <div className={styles.sectionHead}><h2 id="shapes-title">Explore by shape</h2><span>{shapeGroup.molecules.length} molecules</span></div>
       <div className={styles.chipRow} role="group" aria-label="Shape">
         {shapes.map((s) => <button key={s.shape} type="button" aria-pressed={shape === s.shape} onClick={() => setShape(s.shape)}>{s.shape}</button>)}
       </div>
       <div key={shape} className={styles.cardRow}>
-        {shapeGroup.molecules.map((m) => <Link key={m.slug} href={`/en/molecules#${m.slug}`}>
+        {shapeGroup.molecules.map((m) => <Link key={m.slug} href={`/en/simulations/molecular-geometry-3d#molecule=${m.slug}`}>
           <b>{m.formula}</b><span>{m.name}</span><small>{angleShort(m)}</small>
         </Link>)}
       </div>
@@ -201,5 +218,6 @@ export function HomePreview({ locale }: { locale: string }) {
         </Link>)}
       </div>
     </section>
+    </div>
   </div>;
 }

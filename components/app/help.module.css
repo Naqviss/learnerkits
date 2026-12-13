@@ -1,0 +1,24 @@
+/* Help screen: search box, grouped topics that expand in place. */
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.search { position: sticky; top: 8px; z-index: 2; display: flex; align-items: center; gap: 10px; min-height: 52px; padding-inline: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--muted); }
+.search:focus-within { border-color: var(--accent); }
+.search svg { flex: none; }
+.search input { flex: 1; min-width: 0; height: 50px; border: 0; background: none; color: var(--text); font: inherit; outline: none; }
+.count { margin: -8px 0 0; color: var(--muted); font-size: .85rem; }
+.count:empty { display: none; }
+
+.group { display: grid; gap: 8px; }
+.group .groupTitle { margin: 0 0 2px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+.topic { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.topic summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 0 16px; cursor: pointer; font-weight: 650; list-style: none; }
+.topic summary::-webkit-details-marker { display: none; }
+.topic summary::after { content: ""; flex: none; width: 8px; height: 8px; border-inline-end: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+.topic[open] summary::after { transform: rotate(-135deg); }
+.topic summary:focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; border-radius: 14px; }
+.topic .steps { display: grid; gap: 8px; margin: 0; padding-block: 0 16px; padding-inline: 2.2rem 16px; color: var(--text); line-height: 1.55; }
+.topic mark { border-radius: 3px; background: color-mix(in srgb, var(--accent) 22%, transparent); color: inherit; }
+
+.empty { display: grid; justify-items: start; gap: 10px; padding: 16px; border: 1px dashed var(--line); border-radius: 14px; }
+.empty p { margin: 0; color: var(--muted); }
+.empty button { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--accent); font: inherit; font-weight: 650; cursor: pointer; }

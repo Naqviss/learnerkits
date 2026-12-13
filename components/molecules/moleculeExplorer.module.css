@@ -1,7 +1,7 @@
 /* Reference: same phone layout and theme as the Molecule Builder. */
 .explorer { display: grid; gap: 10px; -webkit-tap-highlight-color: transparent; }
 .explorer button, .filters button, .detail button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
-.explorer :is(a, button, input):focus-visible, .filters :is(button, select):focus-visible, .detail a:focus-visible { outline: 3px solid #95a8ff; outline-offset: 2px; }
+.explorer :is(a, button, input):focus-visible, .filters :is(button, select):focus-visible, .detail a:focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
 
 .searchRow { display: flex; gap: 8px; }
 .searchRow input, .filters select {
@@ -20,7 +20,7 @@
   border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--text);
 }
 .list a:active { background: var(--surface-2); }
-.list b { display: grid; place-items: center; height: 46px; border-radius: 14px; background: var(--stage-bg); color: var(--stage-ink); font-size: .95rem; }
+.list b { display: grid; place-items: center; height: 46px; border-radius: 14px; background: var(--card-bg); color: var(--stage-ink); font-size: .95rem; }
 .list span { display: grid; min-width: 0; }
 .list strong { font-size: .9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .list small { color: var(--muted); font-size: .8rem; }

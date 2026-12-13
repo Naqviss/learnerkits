@@ -1,3 +1,4 @@
+import styles from "./kit.module.css";
 import { HomePreview } from "./HomePreview";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -44,12 +45,11 @@ export default async function MoleculeKitPage({ params }: { params: Promise<{ lo
   });
 
   return (
-    <main className="appScreen subject-chemistry">
+    <main className={`appScreen subject-chemistry ${styles.screen}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumb)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(collection)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(kitApp)} />
-      <h1 className="screenTitle">{copy.title}</h1>
-      <HomePreview locale={locale} />
+      <HomePreview title={copy.title} locale={locale} />
     </main>
   );
 }
