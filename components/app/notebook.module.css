@@ -1,0 +1,49 @@
+/* Missions and measurements under a simulation. */
+.notebook { display: grid; gap: 12px; margin: 14px 12px 20px; }
+.notebook :is(button, input, textarea) { font: inherit; color: inherit; }
+.notebook button { cursor: pointer; touch-action: manipulation; }
+.notebook :is(button, input, textarea):focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 22px; background: var(--surface-2); }
+.tabs button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border: 0; border-radius: 18px; background: none; color: var(--muted); font-weight: 700; }
+.tabs button b { min-width: 26px; padding: 1px 8px; border-radius: 999px; background: var(--surface); color: var(--text); font-size: .78rem; }
+.tabs button[aria-selected="true"] { background: var(--surface); color: var(--accent); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
+
+.missions, .measure { display: grid; gap: 12px; }
+.summary { display: grid; gap: 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.summary strong { display: block; font-size: 1.05rem; }
+.summary small, .goal small, .method small, .formHead small { display: block; color: var(--muted); font-size: .7rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.summary progress { width: 100%; height: 8px; accent-color: var(--success); }
+.goal { margin: 0; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--accent) 8%, var(--surface)); font-weight: 650; line-height: 1.45; }
+.mission { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--line); border-inline-start: 5px solid var(--line); border-radius: 16px; background: var(--surface); }
+.mission[data-complete="true"] { border-inline-start-color: var(--success); }
+.mission header { display: flex; align-items: center; gap: 12px; }
+.mission header > span { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--surface-2); color: var(--accent); font-weight: 800; font-variant-numeric: tabular-nums; }
+.mission header small { color: var(--muted); font-size: .68rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.mission[data-complete="true"] header small { color: var(--success); }
+.mission h3 { margin: 0; font-size: 1.02rem; }
+.mission p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.notebook label { display: grid; gap: 6px; color: var(--muted); font-size: .82rem; font-weight: 650; }
+.notebook :is(input:not([type="checkbox"]), textarea) { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); font-size: .95rem; line-height: 1.45; resize: vertical; }
+.check { display: flex !important; align-items: center; gap: 10px; min-height: 44px; color: var(--text) !important; }
+.check input { width: 22px; height: 22px; accent-color: var(--success); }
+
+.method { display: grid; gap: 4px; padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); border-radius: 16px; background: color-mix(in srgb, var(--accent) 6%, var(--surface)); }
+.method strong { font-size: 1rem; }
+.method p { margin: 4px 0 0; color: var(--text); font-size: .88rem; line-height: 1.5; }
+.caution b { color: var(--danger); }
+.measure form, .history { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.formHead { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+.formHead h3 { margin: 0; font-size: 1.05rem; }
+.formHead > span { color: var(--muted); font-size: .8rem; }
+.primary, .secondary { min-height: 46px; padding: 0 18px; border-radius: 23px; font-weight: 750; }
+.primary { border: 0; background: var(--accent); color: #fff; }
+.secondary { min-height: 40px; border: 1px solid var(--line); background: var(--surface-2); }
+.history ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.history li { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--soft-line, var(--line)); border-radius: 12px; background: var(--surface-2); }
+.history li header { display: flex; justify-content: space-between; color: var(--muted); font-size: .75rem; font-weight: 700; }
+.history h4 { margin: 0; font-size: .98rem; }
+.history li p { margin: 0; font-size: .88rem; line-height: 1.5; overflow-wrap: anywhere; }
+.history li p b { display: block; color: var(--muted); font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; }
+.history li button { justify-self: start; min-height: 40px; padding: 0 14px; border: 1px solid color-mix(in srgb, var(--danger) 40%, var(--line)); border-radius: 20px; background: none; color: var(--danger); font-weight: 650; }
+.empty { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.saved { margin: 0; color: var(--muted); font-size: .78rem; text-align: center; }

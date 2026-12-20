@@ -1,40 +1,17 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { LibraryScreen } from "@/components/app/LibraryScreen";
 import { isLocale } from "@/lib/i18n/config";
-import { getEducationCopy, getLocalizedSubject, getLocalizedSubjectName } from "@/lib/i18n/content";
 import { localizedMetadata } from "@/lib/seo/metadata";
-import { hiddenSubjectSlugs, simulationCountLabel, subjectSlugs, subjectsCatalog, visibleSubjectSlugs } from "@/lib/subjects/catalog";
-import { SimulationLibrary } from "@/components/simulation/SimulationLibrary";
-import { LearningHub } from "@/components/workspace/LearningHub";
-import { SimulationLibraryGuide } from "@/components/seo/HubGuides";
 
-export async function generateMetadata({params}:{params:Promise<{locale:string}>}):Promise<Metadata>{
-  const {locale:raw}=await params,locale=isLocale(raw)?raw:"en",copy=getEducationCopy(locale);
-  return localizedMetadata(locale,"/simulations",copy.seo.libraryTitle,copy.seo.libraryDescription,{});
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  return localizedMetadata(locale, "/simulations", "Library", "Every simulation in LearnerKits, by subject.", { unlisted: true });
 }
 
-export default async function Simulations({params}:{params:Promise<{locale:string}>}){
-  const {locale:raw}=await params;if(!isLocale(raw))notFound();
-  const copy=getEducationCopy(raw);
-  const subjects=visibleSubjectSlugs.map(slug=>({slug,name:getLocalizedSubjectName(raw,slug),data:getLocalizedSubject(raw,slug)}));
-  const all=subjects.flatMap(({data})=>data.simulations);
-  const labs=subjects.flatMap(({slug,name,data})=>data.simulations.map((sim,index)=>({slug,name,sim,base:subjectsCatalog[slug].simulations[index]})));
-  const library=<SimulationLibrary
-      groups={subjects.map(({slug,name})=>({slug,name,href:`/${raw}/subjects/${slug}`,viewLabel:copy.library.viewSubject}))}
-      upcoming={subjectSlugs.filter(slug=>hiddenSubjectSlugs.has(slug)).map(slug=>({slug,name:getLocalizedSubjectName(raw,slug)}))}
-      items={labs.map(({slug,name,sim,base})=>({subject:slug,text:[sim.title,sim.kind,sim.concepts,sim.outcome,name,base.title,base.concepts,sim.slug.replace(/-/g," ")].filter(Boolean).join(" ")}))}
-      labels={{comingSoon:copy.home.comingSoon,comingSoonBody:copy.home.comingSoonBody,search:copy.library.searchLabel,placeholder:copy.library.searchPlaceholder,allSubjects:copy.library.allSubjects,subjectFilter:copy.library.subjectFilter,count:copy.subject.labSearchCount("{shown}","{total}"),empty:copy.subject.labSearchEmpty,clear:copy.subject.labSearchClear}}
-    >{labs.map(({slug,sim})=><Link href={`/${raw}/simulations/${sim.slug}`} className={`libCard subject-${slug}`} key={sim.slug}>
-      <div className="libCardTop"><span className="libKind">{sim.kind}</span>{sim.featured&&<span className="priorityBadge">{copy.library.priorityBadge}</span>}</div>
-      <h3>{sim.title}</h3>
-      <p>{sim.outcome}</p>
-      <div className="libCardMeta"><b aria-hidden="true">→</b></div>
-    </Link>)}</SimulationLibrary>;
-  const publicContent=<main className="container sitePage educationLibrary simLibrary">
-    <header className="sitePageIntro pageHeader generalPageHeader libHeader"><div className="eyebrow">{copy.library.eyebrow}</div><h1 className="pageTitle">{copy.library.title}</h1><p className="lede">{copy.library.body(simulationCountLabel(all.length),visibleSubjectSlugs.length)}</p></header>
-    {library}
-    {raw==="en"&&<SimulationLibraryGuide/>}
-  </main>;
-  return <LearningHub kind="simulations" title="Simulations" description="Explore interactive labs, continue missions and track the activities you complete." total={all.length} totalLabel={simulationCountLabel(all.length)} secondaryCount={visibleSubjectSlugs.length} secondaryLabel="Subjects" publicContent={publicContent}>{library}</LearningHub>;
+export default async function Library({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  return <main className="appScreen" style={{ width: "min(100% - 24px, 1120px)" }}><LibraryScreen locale={locale} /></main>;
 }

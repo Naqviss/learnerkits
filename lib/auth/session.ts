@@ -1,9 +1,10 @@
 import { useSyncExternalStore } from "react";
 import type { Session } from "@supabase/supabase-js";
+import { Capacitor } from "@capacitor/core";
 import { authEnabled, authStorageKey, getAuthClient, hasStoredAuthState } from "./client";
-import { clearUserCaches } from "@/lib/cache/user-cache";
+import { clearNotebook } from "@/lib/app/notebook";
 
-// One shared sign-in state for every client component (header button, Premium dialog, AI tutor).
+// One shared sign-in state for every component.
 export type AuthState = { status: "loading" | "signedOut" | "signedIn"; session: Session | null; failed: boolean };
 
 const serverState: AuthState = { status: "loading", session: null, failed: false };
@@ -12,32 +13,20 @@ const listeners = new Set<() => void>();
 let started = false;
 let connecting: Promise<void> | undefined;
 
+// Google refuses to sign in inside an embedded WebView, so the app opens the system browser and
+// Google/Supabase send the person back through this link (an intent filter in AndroidManifest.xml
+// maps it to the app). The same address must be in Supabase → Authentication → Redirect URLs.
+export const appRedirect = "com.learnerkits.app://auth";
+const isNative = () => typeof window !== "undefined" && Capacitor.isNativePlatform();
+
 function update(next: Partial<AuthState>) {
   state = { ...state, ...next };
   for (const listener of listeners) listener();
 }
 
-// Parameters Supabase adds when it sends the browser back from Google.
-const oauthParams = ["code", "sb_flow_id", "error", "error_code", "error_description"];
-
-/** Removes leftover OAuth parameters from the address bar. Returns true if any were present. */
-function clearOAuthParams() {
-  const url = new URL(window.location.href);
-  const hash = new URLSearchParams(url.hash.slice(1));
-  if (!oauthParams.some((name) => url.searchParams.has(name) || hash.has(name))) return false;
-  for (const name of oauthParams) url.searchParams.delete(name);
-  if (oauthParams.some((name) => hash.has(name))) url.hash = "";
-  window.history.replaceState(window.history.state, "", url.toString());
-  return true;
-}
-
 function connect() {
   connecting ??= getAuthClient().then((client) => {
-    client.auth.onAuthStateChange((event, session) => {
-      update({ status: session ? "signedIn" : "signedOut", session });
-      // A cancelled or failed Google sign-in returns with error (or unusable code) parameters.
-      if (event === "INITIAL_SESSION" && !session && clearOAuthParams()) update({ failed: true });
-    });
+    client.auth.onAuthStateChange((_event, session) => update({ status: session ? "signedIn" : "signedOut", session }));
   }).catch(() => {
     connecting = undefined;
     update({ status: "signedOut", session: null });
@@ -45,7 +34,7 @@ function connect() {
   return connecting;
 }
 
-/** The session supabase-js saved in localStorage, if it can still be refreshed. */
+/** The session supabase-js saved on this device, if it can still be refreshed. */
 function storedSession(): Session | null {
   try {
     const raw = localStorage.getItem(authStorageKey);
@@ -55,21 +44,32 @@ function storedSession(): Session | null {
   } catch { return null; }
 }
 
+/** Finishes a Google sign-in when Android hands the app its redirect link. */
+async function finishSignIn(link: string) {
+  if (!link.startsWith(appRedirect)) return;
+  try { await (await import("@capacitor/browser")).Browser.close(); } catch { /* already closed */ }
+  const params = new URL(link).searchParams;
+  const code = params.get("code");
+  if (!code) { update({ failed: true }); return; }
+  try {
+    await connect();
+    const { error } = await (await getAuthClient()).auth.exchangeCodeForSession(code);
+    if (error) throw error;
+  } catch { update({ failed: true }); }
+}
+
 function start() {
   if (started || typeof window === "undefined") return;
   started = true;
   if (!authEnabled) { update({ status: "signedOut" }); return; }
-  // Only download supabase-js when this browser has a session or a sign-in in progress. A session
-  // saved by supabase-js on this device counts as signed in straight away, so the workspace opens
-  // without waiting for the library to download; connect() then confirms it (or signs out).
+  if (isNative()) void import("@capacitor/app").then(({ App }) => App.addListener("appUrlOpen", ({ url }) => { void finishSignIn(url); }));
+  // Only load supabase-js when this device has a session or a sign-in in progress. A saved session
+  // counts as signed in straight away, so the notebook opens without waiting; connect() confirms it.
   if (hasStoredAuthState()) {
     const saved = storedSession();
     if (saved) update({ status: "signedIn", session: saved });
     void connect();
-  }
-  else update({ status: "signedOut" });
-  // Signing in or out in another tab.
-  window.addEventListener("storage", (event) => { if (event.key?.startsWith(authStorageKey)) void connect(); });
+  } else update({ status: "signedOut" });
 }
 
 function subscribe(listener: () => void) {
@@ -84,16 +84,22 @@ export function useAuth(): AuthState {
 
 export function clearAuthFailure() { update({ failed: false }); }
 
-/** Sends the browser to Google. Resolves only if the redirect could not start. */
+/** Opens Google sign-in: the system browser in the app, the same tab on the web. */
 export async function signInWithGoogle() {
   update({ failed: false });
   try {
     const client = await getAuthClient();
-    const returnTo = new URL(window.location.href);
-    for (const name of oauthParams) returnTo.searchParams.delete(name);
-    returnTo.hash = "";
-    const { error } = await client.auth.signInWithOAuth({ provider: "google", options: { redirectTo: returnTo.toString() } });
-    if (error) throw error;
+    await connect();
+    if (isNative()) {
+      const { data, error } = await client.auth.signInWithOAuth({ provider: "google", options: { redirectTo: appRedirect, skipBrowserRedirect: true } });
+      if (error || !data.url) throw error ?? new Error("no sign-in address");
+      await (await import("@capacitor/browser")).Browser.open({ url: data.url });
+    } else {
+      const returnTo = new URL(window.location.href);
+      returnTo.search = ""; returnTo.hash = "";
+      const { error } = await client.auth.signInWithOAuth({ provider: "google", options: { redirectTo: returnTo.toString() } });
+      if (error) throw error;
+    }
   } catch {
     update({ failed: true });
     throw new Error("sign-in failed");
@@ -107,18 +113,10 @@ export async function signOut() {
     // Offline or the server rejected the request: still forget the session on this device.
     if (error) await client.auth.signOut({ scope: "local" });
   } catch {
-    // The local UI is cleared below even if Supabase cannot be reached.
+    // The local state is cleared below even if Supabase cannot be reached.
   } finally {
-    // Forget every cached copy of this user's data on the device, then leave the signed-in state,
-    // including when the network is offline.
-    clearUserCaches();
+    // The notebook on this device belongs to the account, so it leaves with the session.
+    clearNotebook();
     update({ status: "signedOut", session: null, failed: false });
   }
-}
-
-/** A current access token for calling our own /api routes, refreshed by supabase-js if needed. */
-export async function getAccessToken(): Promise<string | null> {
-  if (state.status !== "signedIn") return null;
-  const client = await getAuthClient();
-  return (await client.auth.getSession()).data.session?.access_token ?? null;
 }

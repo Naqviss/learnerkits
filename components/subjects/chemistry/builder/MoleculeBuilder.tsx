@@ -1,82 +1,316 @@
 'use client';
 
-import Link from 'next/link';
-import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
+import { saveKitFile } from '@/lib/save-kit-file';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { AppSheet } from '@/components/app/AppSheet';
 import { elements, elementBySymbol, familyColors, neutralValences } from '@/lib/simulations/chemistry/elements';
-import { addAtom, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, fragments, MAX_ATOMS, parseStructure, removeAtom, toMol, toXYZ, valenceNotes, type Structure } from '@/lib/simulations/chemistry/builder';
+import { addAtom, atomGuide, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
+import { getMoleculeReference } from '@/lib/seo/molecules';
+import { structureFromMolecule } from '../moleculeToStructure';
 import { BuilderScene, type Representation, type SceneActions } from './BuilderScene';
 import { BuilderIcon, ElementOrb, MoleculeThumbnail, type BuilderIconName } from './BuilderIcon';
 import styles from './builder.module.css';
 
-const STORAGE='learnerkits-molecular-workspace-v1';
-type Tool='Select'|'Move'|'Bond'|'Measure'|'Delete';
-const toolIcons: Record<Tool, BuilderIconName> = { Select:'select', Move:'move', Bond:'bond', Measure:'measure', Delete:'delete' };
-type History={past:Structure[];present:Structure;future:Structure[]};
-export function MoleculeBuilder({locale}:{locale:string}) {
-  const [history,setHistory]=useState<History>({past:[],present:builderPresets[5].structure,future:[]});
-  const structure=history.present;
-  const [selected,setSelected]=useState<number|null>(2),[element,setElement]=useState('C'),[order,setOrder]=useState<1|2|3>(1),[tool,setTool]=useState<Tool>('Select');
-  const [query,setQuery]=useState(''),[family,setFamily]=useState('All families'),[periodic,setPeriodic]=useState(false),[measured,setMeasured]=useState<number[]>([]);
-  const [representation,setRepresentation]=useState<Representation>('Ball & stick'),[labels,setLabels]=useState(true),[rotate,setRotate]=useState(false),[message,setMessage]=useState('Select an atom, choose an element, then attach it to grow your structure.');
-  const [fitKey,setFitKey]=useState(0);
-  const [ready,setReady]=useState(false),[saved,setSaved]=useState('Local workspace'),[fromKit,setFromKit]=useState(false),[exportFormat,setExportFormat]=useState('JSON');
-  const scene=useRef<SceneActions>(null),file=useRef<HTMLInputElement>(null),lastBondAtom=useRef<number|null>(null);
-  const periodicDialog=useRef<HTMLDialogElement>(null),periodicTrigger=useRef<HTMLButtonElement>(null);
-  const periodicHeading=useId(),periodicDialogId=useId();
-  useEffect(()=>{
-    if(!periodic)return;
-    const dialog=periodicDialog.current;
-    if(!dialog)return;
-    const previousOverflow=document.body.style.overflow;
-    dialog.showModal();
-    document.body.style.overflow='hidden';
-    return()=>{dialog.close();document.body.style.overflow=previousOverflow;periodicTrigger.current?.focus({preventScroll:true});};
-  },[periodic]);
-  const current=structure.atoms.find(a=>a.id===selected),chosen=elementBySymbol[element],notes=valenceNotes(structure),partCount=fragments(structure);
-  const matches=elements.filter(e=>(family==='All families'||e.family===family)&&`${e.symbol} ${e.name} ${e.number}`.toLowerCase().includes(query.toLowerCase().trim()));
-  function edit(next:Structure, text?:string) {
-    if(next===structure)return;
-    setHistory(h=>({past:[...h.past.slice(-59),h.present],present:next,future:[]}));
-    setMeasured([]);lastBondAtom.current=null;
-    if(text)setMessage(text);
+const STORAGE = 'learnerkits-molecular-workspace-v1';
+type Tool = 'Select' | 'Move' | 'Bond' | 'Measure' | 'Delete';
+type Panel = 'Elements' | 'Atom' | 'Library' | 'Atoms';
+const tools: Tool[] = ['Select', 'Move', 'Bond', 'Measure', 'Delete'];
+const panels: Panel[] = ['Elements', 'Atom', 'Library', 'Atoms'];
+const toolIcons: Record<Tool, BuilderIconName> = { Select: 'select', Move: 'move', Bond: 'bond', Measure: 'measure', Delete: 'delete' };
+const toolHints: Record<Tool, string> = {
+  Select: 'Tap an atom to select it.',
+  Move: 'Drag an atom to move it.',
+  Bond: 'Tap two atoms to bond them.',
+  Measure: 'Tap 2 atoms for distance, 3 for angle.',
+  Delete: 'Tap an atom or bond to delete it.',
+};
+const bondOrders = [{ value: 1, label: 'Single', mark: '—' }, { value: 2, label: 'Double', mark: '═' }, { value: 3, label: 'Triple', mark: '≡' }] as const;
+type History = { past: Structure[]; present: Structure; future: Structure[] };
+
+export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
+  const [history, setHistory] = useState<History>({ past: [], present: builderPresets[5].structure, future: [] });
+  const structure = history.present;
+  const [selected, setSelected] = useState<number | null>(2), [element, setElement] = useState('C'), [order, setOrder] = useState<1 | 2 | 3>(1), [tool, setTool] = useState<Tool>('Select');
+  const [query, setQuery] = useState(''), [family, setFamily] = useState('All'), [measured, setMeasured] = useState<number[]>([]);
+  const [representation, setRepresentation] = useState<Representation>('Ball & stick'), [labels, setLabels] = useState(true), [rotate, setRotate] = useState(false);
+  const [message, setMessage] = useState(toolHints.Select);
+  const [panel, setPanel] = useState<Panel>('Elements');
+  const [sheet, setSheet] = useState<'menu' | 'periodic' | null>(null);
+  const [fitKey, setFitKey] = useState(0);
+  const [ready, setReady] = useState(false), [saved, setSaved] = useState('Saved on this device'), [exportFormat, setExportFormat] = useState('JSON');
+  const scene = useRef<SceneActions>(null), file = useRef<HTMLInputElement>(null), lastBondAtom = useRef<number | null>(null);
+
+  const current = structure.atoms.find((a) => a.id === selected), chosen = elementBySymbol[element], notes = valenceNotes(structure);
+  // "Next step" card: what the selected atom (or else the first unfinished atom) still needs.
+  const guideTarget = current ?? structure.atoms.find((a) => atomGuide(structure, a.id)?.state === 'needs');
+  const guide = guideTarget ? atomGuide(structure, guideTarget.id) : null;
+  const needle = query.toLowerCase().trim();
+  const matches = elements.filter((e) => (family === 'All' || e.family === family) && (!needle || `${e.symbol} ${e.name} ${e.number}`.toLowerCase().includes(needle)));
+
+  function edit(next: Structure, text?: string) {
+    if (next === structure) return;
+    setHistory((h) => ({ past: [...h.past.slice(-59), h.present], present: next, future: [] }));
+    setMeasured([]); lastBondAtom.current = null;
+    if (text) setMessage(text);
   }
-  function undo(){setHistory(h=>h.past.length?{past:h.past.slice(0,-1),present:h.past[h.past.length-1],future:[h.present,...h.future]}:h);setMeasured([]);lastBondAtom.current=null;}
-  function redo(){setHistory(h=>h.future.length?{past:[...h.past,h.present],present:h.future[0],future:h.future.slice(1)}:h);setMeasured([]);lastBondAtom.current=null;}
-  useEffect(()=>{try{const draft=localStorage.getItem(STORAGE);if(draft){const restored=parseStructure(draft);setHistory({past:[],present:restored,future:[]});setSelected(restored.atoms[0]?.id??null);setFitKey(k=>k+1);setMessage('Your last workspace has been restored.');}}catch{setMessage('The saved workspace could not be restored. A fresh example is ready.');}setFromKit(new URLSearchParams(window.location.search).get('from')==='molecule-kit');setReady(true);},[]);
-  useEffect(()=>{if(!ready)return;try{localStorage.setItem(STORAGE,JSON.stringify(structure));setSaved('Saved on this device');}catch{setSaved('Storage unavailable · export to save');}},[structure,ready]);
-  useEffect(()=>{if(selected!==null&&!structure.atoms.some(a=>a.id===selected))setSelected(null);},[structure,selected]);
-  useEffect(()=>{const key=(e:KeyboardEvent)=>{if(periodic)return;if((e.target as HTMLElement)?.closest('input,textarea,select,[contenteditable="true"]'))return;if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();if(e.shiftKey)redo();else undo();}if(e.key==='Escape'){setTool('Select');setMeasured([]);lastBondAtom.current=null;}if((e.key==='Delete'||e.key==='Backspace')&&current){e.preventDefault();edit(removeAtom(structure,current.id),`Removed ${current.element}.`);}};window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key);});
-  function pick(id:number){
-    if(tool==='Delete'){edit(removeAtom(structure,id),'Atom and its bonds removed. Undo is available.');return;}
-    if(tool==='Measure'){setMeasured(ids=>ids.includes(id)?ids.filter(x=>x!==id):ids.length===3?[id]:[...ids,id]);setSelected(id);return;}
-    if(tool==='Bond'){
-      const first=lastBondAtom.current;
-      if(first===null){lastBondAtom.current=id;setSelected(id);setMessage('Now select a second atom to create or change the bond.');}
-      else if(first!==id){edit(connect(structure,first,id,order),`${['','Single','Double','Triple'][order]} bond applied between atoms ${first} and ${id}.`);setSelected(id);}
+  function undo() { setHistory((h) => h.past.length ? { past: h.past.slice(0, -1), present: h.past[h.past.length - 1], future: [h.present, ...h.future] } : h); setMeasured([]); lastBondAtom.current = null; }
+  function redo() { setHistory((h) => h.future.length ? { past: [...h.past, h.present], present: h.future[0], future: h.future.slice(1) } : h); setMeasured([]); lastBondAtom.current = null; }
+
+  const restoredOnce = useRef(false);
+  useEffect(() => {
+    if (restoredOnce.current) return; // development double-run: the link is consumed on the first pass
+    restoredOnce.current = true;
+    try {
+      const draft = localStorage.getItem(STORAGE);
+      const restored = draft ? parseStructure(draft) : null;
+      // A starter link from Home (#preset=Ethanol) opens that molecule; Undo returns to the saved work.
+      const hash = new URLSearchParams(window.location.hash.slice(1));
+      const preset = builderPresets.find((p) => p.name === hash.get('preset'));
+      // "Edit in Builder" from the Molecule screen (#molecule=water-h2o) opens that molecule to play with.
+      const fromRef = getMoleculeReference(hash.get('molecule') ?? '');
+      const fromMolecule = fromRef ? structureFromMolecule(fromRef.index) : undefined;
+      const loaded = preset ? { structure: preset.structure, name: preset.name } : fromMolecule && fromRef ? { structure: fromMolecule, name: fromRef.name } : null;
+      if (loaded) {
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
+        setHistory({ past: restored ? [restored] : [], present: loaded.structure, future: [] });
+        setSelected(loaded.structure.atoms[0]?.id ?? null); setFitKey((k) => k + 1);
+        setMessage(fromMolecule && !preset ? `${loaded.name} loaded. Drag atoms, add or delete, then Undo to go back.` : `${loaded.name} loaded.`);
+      } else if (restored) { setHistory({ past: [], present: restored, future: [] }); setSelected(restored.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+      // "Build with X" from the periodic table (#element=Fe) picks that element in the Elements panel.
+      const linked = elementBySymbol[new URLSearchParams(window.location.hash.slice(1)).get('element') ?? ''];
+      if (linked) {
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
+        setElement(linked.symbol); setPanel('Elements'); setMessage(`${linked.name} selected. Tap Add or Attach.`);
+      }
+    } catch { setMessage('Saved work could not be restored.'); }
+    setReady(true);
+  }, []);
+  useEffect(() => { if (!ready) return; try { localStorage.setItem(STORAGE, JSON.stringify(structure)); setSaved('Saved on this device'); } catch { setSaved('Not saved · export to keep'); } }, [structure, ready]);
+  useEffect(() => { if (selected !== null && !structure.atoms.some((a) => a.id === selected)) setSelected(null); }, [structure, selected]);
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      if (sheet) return;
+      if ((e.target as HTMLElement)?.closest('input,textarea,select,[contenteditable="true"]')) return;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); }
+      if (e.key === 'Escape') { setTool('Select'); setMeasured([]); lastBondAtom.current = null; }
+      if ((e.key === 'Delete' || e.key === 'Backspace') && current) { e.preventDefault(); edit(removeAtom(structure, current.id), `Removed ${current.element}.`); }
+    };
+    window.addEventListener('keydown', key);
+    return () => window.removeEventListener('keydown', key);
+  });
+
+  function chooseTool(t: Tool) { setTool(t); lastBondAtom.current = null; setMeasured([]); setMessage(toolHints[t]); }
+  function pick(id: number) {
+    if (tool === 'Delete') { edit(removeAtom(structure, id), 'Atom deleted.'); return; }
+    if (tool === 'Measure') { setMeasured((ids) => ids.includes(id) ? ids.filter((x) => x !== id) : ids.length === 3 ? [id] : [...ids, id]); setSelected(id); return; }
+    if (tool === 'Bond') {
+      const first = lastBondAtom.current;
+      if (first === null) { lastBondAtom.current = id; setSelected(id); setMessage('Now tap a second atom.'); }
+      else if (first !== id) { edit(connect(structure, first, id, order), `${bondOrders[order - 1].label} bond added.`); setSelected(id); }
       return;
     }
     setSelected(id);
   }
-  function add(attach:boolean){const next=addAtom(structure,element,attach?current?.id??null:null,order);edit(next,`${chosen.name} added${attach&&current?` to ${current.element}`:' as a separate atom'}.`);if(!attach)setSelected(next.atoms.at(-1)?.id??null);}
-  function loadPreset(index:number){edit(builderPresets[index].structure,`${builderPresets[index].name} loaded. Previous work is available with Undo.`);setSelected(builderPresets[index].structure.atoms[0].id);setFitKey(k=>k+1);}
-  function download(){const content=exportFormat==='JSON'?JSON.stringify({version:1,...structure},null,2):exportFormat==='XYZ'?toXYZ(structure):toMol(structure);const blob=new Blob([content],{type:exportFormat==='JSON'?'application/json':'text/plain'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${formula(structure)}.${exportFormat.toLowerCase()}`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);setMessage(`${exportFormat} exported${exportFormat==='XYZ'?' (coordinates only; bond orders and charges are not included)':''}.`);}
-  const points=measured.map(id=>structure.atoms.find(a=>a.id===id)?.position).filter((p):p is [number,number,number]=>!!p);
-  let measurement='Select two atoms for distance; three for an angle.';
-  if(points.length===2)measurement=`Distance: ${Math.hypot(...points[0].map((p,i)=>p-points[1][i])).toFixed(3)} Å`;
-  if(points.length===3){const a=points[0].map((p,i)=>p-points[1][i]),b=points[2].map((p,i)=>p-points[1][i]),norm=Math.hypot(...a)*Math.hypot(...b);measurement=norm?`Angle at atom ${measured[1]}: ${(Math.acos(Math.max(-1,Math.min(1,a.reduce((sum,p,i)=>sum+p*b[i],0)/norm)))*180/Math.PI).toFixed(1)}°`:'Angle undefined for overlapping atoms.';}
-  const charge=structure.atoms.reduce((sum,a)=>sum+a.charge,0);
-  return <div className={`${styles.page} moleculeBuilderShell`}>
-    <header className={styles.header}><div><Link className={styles.back} href={fromKit?`/${locale}/molecule-kit`:`/${locale}/subjects/chemistry`}><BuilderIcon name="back"/> {fromKit?'Molecule Kit':'Chemistry labs'}</Link><div className={styles.eyebrow}>CHEMISTRY / MOLECULAR WORKSPACE</div><h2>Molecule Builder <span>3D</span></h2><p>From a single atom to a structure of your own.</p></div><span className={styles.badge}><i/> 118 elements. Endless exploration.</span></header>
-    <div className={styles.topbar}><div className={styles.document}><span className={styles.documentIcon}><BuilderIcon name="molecule"/></span><div><strong>Your molecular workspace</strong><small>{saved}</small></div></div><div className={styles.actions}><button disabled={!history.past.length} onClick={undo} title="Undo (Ctrl / ⌘ Z)"><BuilderIcon name="undo"/>Undo</button><button disabled={!history.future.length} onClick={redo} title="Redo (Ctrl / ⌘ Shift Z)"><BuilderIcon name="redo"/>Redo</button><span className={styles.divider}/><button onClick={()=>file.current?.click()}><BuilderIcon name="import"/>Import</button><label className={styles.srOnly} htmlFor="export-format">Export format</label><select id="export-format" value={exportFormat} onChange={e=>setExportFormat(e.target.value)}><option>JSON</option><option>MOL</option><option>XYZ</option></select><button className={styles.primary} onClick={download} disabled={!structure.atoms.length}><BuilderIcon name="export"/>Export</button><button onClick={()=>{edit(emptyStructure,'Empty workspace ready. Undo restores your previous structure.');setSelected(null);}}><BuilderIcon name="new"/>New</button></div></div>
-    <input className={styles.srOnly} type="file" accept=".json,application/json" ref={file} aria-label="Import molecular structure JSON" onChange={async e=>{const f=e.target.files?.[0];e.target.value='';if(!f)return;try{if(f.size>1_000_000)throw new Error('File exceeds the 1 MB import limit.');const next=parseStructure(await f.text());edit(next,'Structure imported.');setSelected(next.atoms[0]?.id??null);setFitKey(k=>k+1);}catch(error){setMessage(error instanceof Error?error.message:'Import failed.');}}}/>
-    <div className={styles.workspace}>
-      <aside className={styles.palette} aria-label="Element palette"><div className={styles.panelHeading}><h2>Elements</h2><span>118</span></div><label className={styles.search}><span className={styles.srOnly}>Search elements by name, symbol or atomic number</span><input placeholder="Search name, symbol, number…" value={query} onChange={e=>setQuery(e.target.value)}/></label><label className={styles.srOnly} htmlFor="element-family">Element family</label><select id="element-family" value={family} onChange={e=>setFamily(e.target.value)}><option>All families</option>{Object.keys(familyColors).map(f=><option key={f}>{f}</option>)}</select><div className={styles.elementGrid}>{matches.map(e=><button key={e.symbol} aria-label={`${e.name}, ${e.symbol}, atomic number ${e.number}`} aria-pressed={element===e.symbol} style={{'--element-color':e.color} as CSSProperties} onClick={()=>setElement(e.symbol)}><small>{e.number}</small><ElementOrb color={e.color}/><b>{e.symbol}</b><span>{e.name}</span></button>)}{!matches.length&&<p className={styles.emptySearch}>No elements match.</p>}</div><button ref={periodicTrigger} className={styles.tableButton} onClick={()=>setPeriodic(true)} aria-haspopup="dialog" aria-controls={periodicDialogId} aria-expanded={periodic}><BuilderIcon name="table"/>Open periodic table</button><div className={styles.elementDetail}><span style={{background:chosen.color}}>{chosen.symbol}</span><div><strong>{chosen.name}</strong><small>No. {chosen.number} · {chosen.family}</small></div></div><label className={styles.field}>New bond order<select value={order} onChange={e=>setOrder(Number(e.target.value) as 1|2|3)}><option value={1}>Single —</option><option value={2}>Double ═</option><option value={3}>Triple ≡</option></select></label><button className={styles.primary} disabled={!current||structure.atoms.length>=MAX_ATOMS} onClick={()=>add(true)}><BuilderIcon name="attach"/>Attach {element}{current?` to ${current.element}`:''}</button><button disabled={structure.atoms.length>=MAX_ATOMS} onClick={()=>add(false)}><BuilderIcon name="atom"/>Add separate atom</button><p className={styles.help}>Select an atom in the model or atom list, then attach your chosen element.</p></aside>
-      <section className={styles.stage} aria-label="Molecular model"><div className={styles.stageToolbar}><div className={styles.tools} role="group" aria-label="Editing tool">{(['Select','Move','Bond','Measure','Delete'] as Tool[]).map((t)=><button key={t} aria-pressed={tool===t} onClick={()=>{setTool(t);lastBondAtom.current=null;setMeasured([]);setMessage(t==='Move'?'Drag an atom to reposition it. Scroll to zoom; right-drag to pan.':t==='Bond'?'Select two atoms to connect them. Choose the bond order in Elements.':t==='Delete'?'Select an atom or bond to remove it.':t==='Measure'?'Select two atoms for distance or three for an angle.':'Select an atom to inspect or extend it. Drag the background to rotate; scroll to zoom.');}}><BuilderIcon name={toolIcons[t]}/>{t}</button>)}</div><span className={styles.live}><i/> LIVE 3D</span></div><div className={styles.viewport}><BuilderScene ref={scene} fitKey={fitKey} structure={structure} selected={selected} measured={measured} representation={representation} labels={labels} rotate={rotate} moveAtoms={tool==='Move'} onMove={(id,position)=>{edit({...structure,atoms:structure.atoms.map(a=>a.id===id?{...a,position}:a)},'Atom moved. Undo restores its previous position.');setSelected(id);}} onPick={pick} onBond={(a,b)=>{if(tool==='Delete')edit({...structure,bonds:structure.bonds.filter(x=>!(x.a===a&&x.b===b))},'Bond removed.');else{setSelected(a);setMessage(`Bond ${a}–${b} selected. Change or remove it in the inspector.`);}}}/><div className={styles.formulaCard}><span>YOUR STRUCTURE</span><strong>{formula(structure).split(/(\d+)/).map((part,i)=>/^\d+$/.test(part)?<sub key={i}>{part}</sub>:part)}{charge!==0&&<sup>{charge>0?'+':''}{charge}</sup>}</strong><small>{structure.atoms.length} atoms · {structure.bonds.length} bonds</small></div>{!structure.atoms.length&&<div className={styles.empty}><BuilderIcon name="molecule"/><h2>A new idea starts with an atom.</h2><p>Choose an element and add your first atom,<br/>or load a molecule from the library.</p></div>}<div className={styles.camera}><button onClick={()=>scene.current?.zoom(.8)} aria-label="Zoom in" title="Zoom in"><BuilderIcon name="zoomIn"/></button><button onClick={()=>scene.current?.zoom(1.25)} aria-label="Zoom out" title="Zoom out"><BuilderIcon name="zoomOut"/></button><button onClick={()=>scene.current?.fit()} aria-label="Fit molecule to view" title="Fit molecule to view"><BuilderIcon name="fit"/></button><button onClick={()=>scene.current?.snapshot()} aria-label="Save model image" title="Save model image"><BuilderIcon name="camera"/></button></div><span className={styles.orbitHint}>{tool==='Move'?'Drag atoms to move · scroll to zoom':'Drag to rotate · scroll to zoom · right-drag to pan'}</span>{tool==='Measure'&&<div className={styles.measurement}>{measurement}<small>Measured from illustrative coordinates</small></div>}</div><div className={styles.viewbar}><label><span className={styles.srOnly}>Model representation</span><select value={representation} onChange={e=>setRepresentation(e.target.value as Representation)}><option>Ball &amp; stick</option><option>Sticks</option><option>Space filling</option></select></label><button aria-pressed={labels} onClick={()=>setLabels(!labels)}><BuilderIcon name="labels"/>Labels</button><button aria-pressed={rotate} onClick={()=>setRotate(!rotate)}><BuilderIcon name="rotate"/>Auto-rotate</button></div><div className={styles.metrics}><div><span>ATOMS</span><strong>{structure.atoms.length}<small> / {MAX_ATOMS}</small></strong></div><div><span>BONDS</span><strong>{structure.bonds.length}</strong></div><div><span>FRAGMENTS</span><strong>{partCount}</strong></div><div><span>NET CHARGE</span><strong>{charge>0?'+':''}{charge}</strong></div></div></section>
-      <aside className={styles.inspector} aria-label="Experiment controls"><div className={styles.panelHeading}><h2>Inspector</h2><span>Experiment controls</span></div>{current?<><div className={styles.selectedAtom}><span style={{background:elementBySymbol[current.element].color}}>{current.element}</span><div><h3>{elementBySymbol[current.element].name}<small>Atom {current.id}</small></h3><p>Bond-order sum <b>{bondSum(structure,current.id)}</b></p></div></div><label className={styles.field}>Replace element<select value={current.element} onChange={e=>edit({...structure,atoms:structure.atoms.map(a=>a.id===current.id?{...a,element:e.target.value}:a)},'Element replaced.')} >{elements.map(e=><option key={e.symbol} value={e.symbol}>{e.symbol} · {e.name}</option>)}</select></label><label className={styles.field}>Formal charge<select value={current.charge} onChange={e=>edit({...structure,atoms:structure.atoms.map(a=>a.id===current.id?{...a,charge:Number(e.target.value)}:a)})}>{Array.from({length:17},(_,i)=>i-8).map(n=><option key={n} value={n}>{n>0?'+':''}{n}{n===0?' (neutral)':''}</option>)}</select></label><p className={styles.help}>Common neutral bond order: {neutralValences[current.element]?.join(' or ')??'not checked'}</p><details className={styles.coordinates}><summary>Coordinates (Å)</summary><div>{current.position.map((p,i)=><label key={i}>{['X','Y','Z'][i]}<input type="number" step="0.1" min="-1000" max="1000" value={Number(p.toFixed(4))} onChange={e=>{const value=e.target.valueAsNumber;if(!Number.isFinite(value)||Math.abs(value)>1000)return;edit({...structure,atoms:structure.atoms.map(a=>a.id===current.id?{...a,position:a.position.map((v,j)=>i===j?value:v) as [number,number,number]}:a)});}}/></label>)}</div></details><div className={styles.bonds}><h3>Connected bonds</h3>{structure.bonds.filter(b=>b.a===current.id||b.b===current.id).map(b=>{const other=structure.atoms.find(a=>a.id===(b.a===current.id?b.b:b.a))!;return <div key={`${b.a}-${b.b}`}><button onClick={()=>setSelected(other.id)} title={`Select ${elementBySymbol[other.element].name}`}><ElementOrb color={elementBySymbol[other.element].color}/>{other.element}</button><select aria-label={`Bond ${b.a} to ${b.b} order`} value={b.order} onChange={e=>edit(connect(structure,b.a,b.b,Number(e.target.value) as 1|2|3))}><option value={1}>Single</option><option value={2}>Double</option><option value={3}>Triple</option></select><button aria-label={`Remove bond ${b.a} to ${b.b}`} onClick={()=>edit({...structure,bonds:structure.bonds.filter(x=>x!==b)})}><BuilderIcon name="close"/></button></div>})}{!structure.bonds.some(b=>b.a===current.id||b.b===current.id)&&<p>No bonds yet.</p>}</div><button className={styles.danger} onClick={()=>edit(removeAtom(structure,current.id),'Atom removed. Undo is available.')}><BuilderIcon name="delete"/>Remove atom</button></>:<p className={styles.help}>Select an atom to inspect its element, bonds, charge and coordinates.</p>}<div className={styles.validation}><h3>Structure check <span>{notes.length?`${notes.length} notes`:<BuilderIcon name="check"/>}</span></h3><p>{!structure.atoms.length?'Add atoms to begin.':notes.length?'Review bonding against common neutral valences.':'All checked atoms match a common neutral valence.'}</p>{notes.length>0&&<details><summary>View notes</summary><ul>{notes.map(note=><li key={note}>{note}</li>)}</ul></details>}<button disabled={!structure.atoms.length||structure.atoms.length>=MAX_ATOMS} onClick={()=>edit(fillHydrogens(structure),'Added hydrogens where the supported neutral valence rules allow.')}><BuilderIcon name="attach"/>Fill with hydrogen</button><small>Valence guidance is limited to common covalent atoms. It does not predict stability or validate metal coordination.</small></div></aside>
+  function add(attach: boolean) {
+    const next = addAtom(structure, element, attach ? current?.id ?? null : null, order);
+    edit(next, `${chosen.symbol} added.`);
+    if (!attach) setSelected(next.atoms.at(-1)?.id ?? null);
+  }
+  function loadPreset(index: number) {
+    const preset = builderPresets[index];
+    edit(preset.structure, `${preset.name} loaded.`);
+    setSelected(preset.structure.atoms[0].id); setFitKey((k) => k + 1); setPanel('Elements');
+  }
+  async function download() {
+    const content = exportFormat === 'JSON' ? JSON.stringify({ version: 1, ...structure }, null, 2) : exportFormat === 'XYZ' ? toXYZ(structure) : toMol(structure);
+    const blob = new Blob([content], { type: exportFormat === 'JSON' ? 'application/json' : 'text/plain' });
+    try { await saveKitFile(blob, `${formula(structure)}.${exportFormat.toLowerCase()}`); setSheet(null); }
+    catch { setMessage('Export failed. Try again.'); }
+  }
+  async function snapshot() {
+    try { await scene.current?.snapshot(); setSheet(null); }
+    catch { setMessage('Could not save the image.'); }
+  }
+
+  const points = measured.map((id) => structure.atoms.find((a) => a.id === id)?.position).filter((p): p is [number, number, number] => !!p);
+  let measurement = '';
+  if (points.length === 2) measurement = `${Math.hypot(...points[0].map((p, i) => p - points[1][i])).toFixed(3)} Å`;
+  if (points.length === 3) {
+    const a = points[0].map((p, i) => p - points[1][i]), b = points[2].map((p, i) => p - points[1][i]), norm = Math.hypot(...a) * Math.hypot(...b);
+    measurement = norm ? `${(Math.acos(Math.max(-1, Math.min(1, a.reduce((sum, p, i) => sum + p * b[i], 0) / norm))) * 180 / Math.PI).toFixed(1)}°` : '—';
+  }
+  const charge = structure.atoms.reduce((sum, a) => sum + a.charge, 0);
+  const full = structure.atoms.length >= MAX_ATOMS;
+
+  return <div className={styles.page}>
+    <header className={styles.appBar}>
+      <h1>Builder</h1>
+      <div className={styles.appActions}>
+        <button className={styles.iconButton} disabled={!history.past.length} onClick={undo} aria-label="Undo"><BuilderIcon name="undo" /></button>
+        <button className={styles.iconButton} disabled={!history.future.length} onClick={redo} aria-label="Redo"><BuilderIcon name="redo" /></button>
+        <button className={styles.iconButton} onClick={() => setSheet('menu')} aria-label="More options" aria-haspopup="dialog"><span className={styles.dots} aria-hidden="true">⋮</span></button>
+      </div>
+    </header>
+    <input className={styles.srOnly} type="file" accept=".json,application/json" ref={file} aria-label="Import structure"
+      onChange={async (e) => {
+        const f = e.target.files?.[0]; e.target.value = ''; if (!f) return;
+        try { if (f.size > 1_000_000) throw new Error('File is over 1 MB.'); const next = parseStructure(await f.text()); edit(next, 'Structure imported.'); setSelected(next.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+        catch (error) { setMessage(error instanceof Error ? error.message : 'Import failed.'); }
+      }} />
+
+    <section className={styles.viewport} aria-label="Molecule model">
+      <BuilderScene ref={scene} fitKey={fitKey} structure={structure} selected={selected} measured={measured} representation={representation} labels={labels} rotate={rotate} moveAtoms={tool === 'Move'}
+        onMove={(moves) => { edit({ ...structure, atoms: structure.atoms.map((a) => { const move = moves.find((m) => m.id === a.id); return move ? { ...a, position: move.position } : a; }) }, 'Atom moved.'); setSelected(moves[0].id); }}
+        onPick={pick}
+        onBond={(a, b) => { if (tool === 'Delete') edit({ ...structure, bonds: structure.bonds.filter((x) => !(x.a === a && x.b === b)) }, 'Bond deleted.'); else { setSelected(a); setPanel('Atom'); } }} />
+      <div className={styles.formula}>
+        <strong>{formula(structure).split(/(\d+)/).map((part, i) => /^\d+$/.test(part) ? <sub key={i}>{part}</sub> : part)}{charge !== 0 && <sup>{charge > 0 ? '+' : ''}{charge}</sup>}</strong>
+        <small>{structure.atoms.length} atoms · {structure.bonds.length} bonds</small>
+      </div>
+      {!structure.atoms.length && <p className={styles.empty}>Add an atom to start</p>}
+      {tool === 'Measure' && measurement && <div className={styles.measurement}>{measurement}</div>}
+      <div className="stageFabs">
+        <button className="stageFab" onClick={() => scene.current?.zoom(.8)} aria-label="Zoom in"><BuilderIcon name="zoomIn" /></button>
+        <button className="stageFab" onClick={() => scene.current?.zoom(1.25)} aria-label="Zoom out"><BuilderIcon name="zoomOut" /></button>
+        <button className="stageFab" onClick={() => scene.current?.fit()} aria-label="Fit to screen"><BuilderIcon name="fit" /></button>
+      </div>
+    </section>
+
+    <div className={styles.toolbar} role="group" aria-label="Tool">
+      {tools.map((t) => <button key={t} aria-pressed={tool === t} onClick={() => chooseTool(t)}><BuilderIcon name={toolIcons[t]} /><span>{t}</span></button>)}
     </div>
-    <div className={styles.status} role="status"><BuilderIcon name="info"/>{message}</div>
-    {periodic&&<dialog ref={periodicDialog} id={periodicDialogId} className={styles.periodicModal} aria-labelledby={periodicHeading} onCancel={e=>{e.preventDefault();setPeriodic(false);}} onClick={e=>{if(e.target!==e.currentTarget)return;const bounds=e.currentTarget.getBoundingClientRect();if(e.clientX<bounds.left||e.clientX>bounds.right||e.clientY<bounds.top||e.clientY>bounds.bottom)setPeriodic(false);}}><section className={styles.periodicPanel}><div className={styles.sectionHeading}><div><span className={styles.eyebrow}>THE COMPLETE PALETTE</span><h2 id={periodicHeading}>Periodic table of elements</h2></div><button autoFocus aria-label="Close periodic table" onClick={()=>setPeriodic(false)}><BuilderIcon name="close"/>Close</button></div><div className={styles.periodicScroll}><div className={styles.periodicGrid}>{Array.from({length:18},(_,i)=><small key={i} style={{gridColumn:i+1,gridRow:1}}>{i+1}</small>)}{elements.map(e=><button key={e.symbol} style={{gridColumn:e.column,gridRow:e.row+1,'--element-color':familyColors[e.family]} as CSSProperties} aria-label={`${e.name}, atomic number ${e.number}`} aria-pressed={element===e.symbol} onClick={()=>{setElement(e.symbol);setPeriodic(false);setMessage(`${e.name} selected. Use Attach or Add separate atom in the element palette.`);}}><small>{e.number}</small><ElementOrb color={e.color}/><strong>{e.symbol}</strong><span>{e.name}</span></button>)}<span className={styles.series} style={{gridColumn:3,gridRow:7}}>57–71</span><span className={styles.series} style={{gridColumn:3,gridRow:8}}>89–103</span></div></div><div className={styles.legend}>{Object.entries(familyColors).map(([name,color])=><span key={name}><i style={{background:color}}/>{name}</span>)}</div><p className={styles.help}>Element names and atomic numbers follow the <a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noreferrer">IUPAC periodic table</a>. All elements can be placed; bonding guidance covers a limited subset.</p></section></dialog>}
-    <section className={styles.bottomGrid}><div className={styles.library}><div className={styles.sectionHeading}><div><span className={styles.eyebrow}>A STARTING POINT</span><h2>Molecule library</h2></div><span>{builderPresets.length} structures</span></div><div className={styles.presetGrid}>{builderPresets.map((p,i)=><button key={p.name} onClick={()=>loadPreset(i)}><MoleculeThumbnail structure={p.structure}/><span>{formula(p.structure)}</span><strong>{p.name}</strong><small>{p.group}<BuilderIcon name="export"/></small></button>)}</div></div><div className={styles.atomList}><div className={styles.sectionHeading}><div><span className={styles.eyebrow}>YOUR BUILD</span><h2>Atom list</h2></div><span>{structure.atoms.length} atoms</span></div><p>Use the list to select, connect, measure or delete atoms with the active tool.</p><div>{structure.atoms.map(a=><button key={a.id} aria-pressed={selected===a.id} onClick={()=>pick(a.id)}><ElementOrb color={elementBySymbol[a.element].color}/><b>{a.element}</b><span>{elementBySymbol[a.element].name}</span><small>{bondSum(structure,a.id)} bonds*</small></button>)}{!structure.atoms.length&&<p>Your atoms will appear here.</p>}</div><small>* Sum of bond orders, including double and triple bonds.</small></div></section>
-    <p className={styles.modelNote}>An open structure editor for learning and exploration. Coordinates and atom sizes are illustrative; structures are not energy minimized. Use Measure to inspect the drawn geometry. JSON preserves your workspace, MOL includes bonds and charges, and XYZ exports coordinates only.</p>
+    <p className={styles.status} role="status">{message}</p>
+
+    <div className={styles.guide} data-state={!structure.atoms.length ? 'start' : guide?.state ?? 'complete'} aria-live="polite">
+      {!structure.atoms.length ? <p><strong>Start here</strong>Choose an element below, then tap <b>Add</b>. Select the atom and use <b>Attach</b> to build outward from it.</p>
+      : guideTarget && guide ? (() => {
+        const sym = guideTarget.element, name = elementBySymbol[sym].name, lead = current ? sym : `${sym} (atom ${guideTarget.id})`;
+        const usual = guide.usual.length > 1 ? `${guide.usual.slice(0, -1).join(', ')} or ${guide.usual.at(-1)}` : String(guide.usual[0] ?? '');
+        if (guide.state === 'needs') return <>
+          <p><strong>{lead} needs {guide.missing} more {guide.missing === 1 ? 'bond' : 'bonds'}</strong>
+            {name} forms {usual} {usual === '1' ? 'bond' : 'bonds'} (shared electron pairs) and has {guide.sum}.
+            {' '}{guide.missing === 1 ? 'Attach 1 atom, such as H.' : `Attach ${guide.missing} atoms, such as ${guide.missing} H, or use double or triple bonds.`}</p>
+          <button className={styles.secondary} disabled={structure.atoms.length + guide.missing > MAX_ATOMS}
+            onClick={() => { let next = structure; for (let i = 0; i < guide.missing; i++) next = addAtom(next, 'H', guideTarget.id, 1); edit(next, `${guide.missing} H added to ${sym}.`); setSelected(guideTarget.id); }}>
+            <BuilderIcon name="attach" />Add {guide.missing} H to {sym}</button>
+        </>;
+        if (guide.state === 'over') return <p><strong>{lead} has too many bonds</strong>{name} has {guide.sum} bonds; its usual maximum is {Math.max(...guide.usual)}. Remove a bond or lower a bond order.</p>;
+        if (guide.state === 'unchecked') return <p><strong>{lead}: not checked</strong>{guide.charged ? `${name} is charged, so the usual-bond check does not apply.` : `The app has no simple bond rule for ${name}. Bond it as you like.`}</p>;
+        return <p><strong>{lead} is complete</strong>{name} has {guide.sum} {guide.sum === 1 ? 'bond' : 'bonds'}, which is usual for it{guide.usual.length > 1 ? ` (${usual})` : ''}.{structure.atoms.some((a) => atomGuide(structure, a.id)?.state === 'needs') ? ' Other atoms still need bonds: tap one to see.' : ''}</p>;
+      })() : <p><strong>All atoms are complete</strong>Every atom has its usual number of bonds. Select an atom to check it, or attach more atoms to keep building.</p>}
+    </div>
+
+    <div className={styles.tabs} role="tablist" aria-label="Builder panels">
+      {panels.map((p) => <button key={p} role="tab" aria-selected={panel === p} onClick={() => setPanel(p)}>{p}</button>)}
+    </div>
+
+    <section className={styles.panel} role="tabpanel" aria-label={panel}>
+      {panel === 'Elements' && <>
+        <div className={styles.searchRow}>
+          <input type="search" placeholder="Search elements" aria-label="Search elements" value={query} onChange={(e) => setQuery(e.target.value)} />
+          <button className={styles.iconButton} onClick={() => setSheet('periodic')} aria-label="Periodic table" aria-haspopup="dialog"><BuilderIcon name="table" /></button>
+        </div>
+        <div className={styles.chips} role="group" aria-label="Element family">
+          {['All', ...Object.keys(familyColors)].map((f) => <button key={f} aria-pressed={family === f} onClick={() => setFamily(f)}>{f}</button>)}
+        </div>
+        <div className={styles.gridBox}><div className={styles.elementGrid}>
+          {matches.map((e) => <button key={e.symbol} aria-label={`${e.name} (${e.symbol})`} aria-pressed={element === e.symbol} style={{ '--element-color': e.color } as CSSProperties} onClick={() => setElement(e.symbol)}>
+            <small>{e.number}</small><b>{e.symbol}</b>
+          </button>)}
+          {!matches.length && <p className={styles.muted}>No match</p>}
+        </div></div>
+        <div className={styles.segmented} role="group" aria-label="Bond order">
+          {bondOrders.map((b) => <button key={b.value} aria-pressed={order === b.value} onClick={() => setOrder(b.value)}><span aria-hidden="true">{b.mark}</span> {b.label}</button>)}
+        </div>
+        <div className={styles.addRow}>
+          <button className={styles.primary} disabled={!current || full} onClick={() => add(true)}><BuilderIcon name="attach" />Attach {element}{current ? ` to ${current.element}` : ''}</button>
+          <button className={styles.secondary} disabled={full} onClick={() => add(false)} aria-label={`Add ${element} as a separate atom`}><BuilderIcon name="atom" />Add</button>
+        </div>
+      </>}
+
+      {panel === 'Atom' && (current ? <>
+        <div className={styles.atomHead}>
+          <span style={{ background: elementBySymbol[current.element].color }}>{current.element}</span>
+          <div><strong>{elementBySymbol[current.element].name}</strong><small>Atom {current.id} · bond sum {bondSum(structure, current.id)}{neutralValences[current.element] ? ` (usual ${neutralValences[current.element].join('/')})` : ''}</small></div>
+        </div>
+        <label className={styles.field}><span>Element</span>
+          <select value={current.element} onChange={(e) => edit({ ...structure, atoms: structure.atoms.map((a) => a.id === current.id ? { ...a, element: e.target.value } : a) }, 'Element changed.')}>
+            {elements.map((e) => <option key={e.symbol} value={e.symbol}>{e.symbol} · {e.name}</option>)}
+          </select>
+        </label>
+        <label className={styles.field}><span>Charge</span>
+          <select value={current.charge} onChange={(e) => edit({ ...structure, atoms: structure.atoms.map((a) => a.id === current.id ? { ...a, charge: Number(e.target.value) } : a) })}>
+            {Array.from({ length: 17 }, (_, i) => i - 8).map((n) => <option key={n} value={n}>{n > 0 ? '+' : ''}{n}</option>)}
+          </select>
+        </label>
+        <div className={styles.list}>
+          {structure.bonds.filter((b) => b.a === current.id || b.b === current.id).map((b) => {
+            const other = structure.atoms.find((a) => a.id === (b.a === current.id ? b.b : b.a))!;
+            return <div key={`${b.a}-${b.b}`} className={styles.bondRow}>
+              <button className={styles.atomChip} onClick={() => setSelected(other.id)}><ElementOrb color={elementBySymbol[other.element].color} />{other.element}</button>
+              <select aria-label={`Bond to ${other.element} ${other.id}`} value={b.order} onChange={(e) => edit(connect(structure, b.a, b.b, Number(e.target.value) as 1 | 2 | 3))}>
+                {bondOrders.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+              </select>
+              <button className={styles.iconButton} aria-label={`Remove bond to ${other.element} ${other.id}`} onClick={() => edit({ ...structure, bonds: structure.bonds.filter((x) => x !== b) })}><BuilderIcon name="close" /></button>
+            </div>;
+          })}
+        </div>
+        <details className={styles.coordinates}>
+          <summary>Position (Å)</summary>
+          <div>{current.position.map((p, i) => <label key={i}>{['X', 'Y', 'Z'][i]}<input type="number" inputMode="decimal" step="0.1" min="-1000" max="1000" value={Number(p.toFixed(4))}
+            onChange={(e) => { const value = e.target.valueAsNumber; if (!Number.isFinite(value) || Math.abs(value) > 1000) return; edit({ ...structure, atoms: structure.atoms.map((a) => a.id === current.id ? { ...a, position: a.position.map((v, j) => i === j ? value : v) as [number, number, number] } : a) }); }} /></label>)}</div>
+        </details>
+        <div className={styles.addRow}>
+          <button className={styles.secondary} disabled={!structure.atoms.length || full} onClick={() => edit(fillHydrogens(structure), 'Hydrogens added.')}><BuilderIcon name="attach" />Fill H</button>
+          <button className={styles.danger} onClick={() => edit(removeAtom(structure, current.id), 'Atom deleted.')}><BuilderIcon name="delete" />Delete atom</button>
+        </div>
+        {notes.length > 0 && <details className={styles.coordinates}><summary>Valence check · {notes.length}</summary><ul>{notes.map((note) => <li key={note}>{note}</li>)}</ul></details>}
+      </> : <p className={styles.muted}>Tap an atom in the model.</p>)}
+
+      {panel === 'Library' && <div className={styles.presetGrid}>
+        {builderPresets.map((p, i) => <button key={p.name} onClick={() => loadPreset(i)}><MoleculeThumbnail structure={p.structure} /><b>{formula(p.structure)}</b><span>{p.name}</span></button>)}
+      </div>}
+
+      {panel === 'Atoms' && <div className={styles.list}>
+        {structure.atoms.map((a) => <button key={a.id} className={styles.atomRow} aria-pressed={selected === a.id} onClick={() => pick(a.id)}>
+          <ElementOrb color={elementBySymbol[a.element].color} /><b>{a.element}</b><span>{elementBySymbol[a.element].name}</span><small>{bondSum(structure, a.id)} bonds</small>
+        </button>)}
+        {!structure.atoms.length && <p className={styles.muted}>No atoms yet.</p>}
+      </div>}
+    </section>
+
+    <AppSheet open={sheet === 'menu'} title="Options" onClose={() => setSheet(null)}><div className={styles.sheetContent}>
+      <p className={styles.muted}>{saved}</p>
+      <h3 className={styles.sheetLabel}>View</h3>
+      <div className={styles.segmented} role="group" aria-label="Model style">
+        {(['Ball & stick', 'Sticks', 'Space filling'] as Representation[]).map((r) => <button key={r} aria-pressed={representation === r} onClick={() => setRepresentation(r)}>{r}</button>)}
+      </div>
+      <div className={styles.switches}>
+        <button role="switch" aria-checked={labels} onClick={() => setLabels(!labels)}><BuilderIcon name="labels" /><span>Atom labels</span><i aria-hidden="true" /></button>
+        <button role="switch" aria-checked={rotate} onClick={() => setRotate(!rotate)}><BuilderIcon name="rotate" /><span>Auto-rotate</span><i aria-hidden="true" /></button>
+      </div>
+      <h3 className={styles.sheetLabel}>File</h3>
+      <div className={styles.segmented} role="group" aria-label="Export format">
+        {['JSON', 'MOL', 'XYZ'].map((f) => <button key={f} aria-pressed={exportFormat === f} onClick={() => setExportFormat(f)}>{f}</button>)}
+      </div>
+      <div className={styles.menuList}>
+        <button onClick={download} disabled={!structure.atoms.length}><BuilderIcon name="export" />Export {exportFormat}</button>
+        <button onClick={() => { setSheet(null); file.current?.click(); }}><BuilderIcon name="import" />Import JSON</button>
+        <button onClick={snapshot} disabled={!structure.atoms.length}><BuilderIcon name="camera" />Save image</button>
+        <button onClick={() => { edit(emptyStructure, 'New workspace. Undo to go back.'); setSelected(null); setSheet(null); }}><BuilderIcon name="new" />New workspace</button>
+      </div>
+    </div></AppSheet>
+
+    <AppSheet open={sheet === 'periodic'} title="Periodic table" onClose={() => setSheet(null)}><div className={styles.sheetContent}>
+      <div className={styles.periodicScroll}>
+        <div className={styles.periodicGrid}>
+          {elements.map((e) => <button key={e.symbol} style={{ gridColumn: e.column, gridRow: e.row, '--element-color': familyColors[e.family] } as CSSProperties} aria-label={`${e.name}, ${e.number}`} aria-pressed={element === e.symbol}
+            onClick={() => { setElement(e.symbol); setSheet(null); setPanel('Elements'); }}>
+            <small>{e.number}</small><strong>{e.symbol}</strong>
+          </button>)}
+        </div>
+      </div>
+      <div className={styles.legend}>{Object.entries(familyColors).map(([name, color]) => <span key={name}><i style={{ background: color }} />{name}</span>)}</div>
+    </div></AppSheet>
   </div>;
 }

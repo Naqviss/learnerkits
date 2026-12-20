@@ -88,6 +88,25 @@ export const bondLengths: Record<string, BondLength> = {
   "IF₅": { axial: 184, equatorial: 187, source: "https://commons.wikimedia.org/wiki/File:Iodine-pentafluoride-gas-2D-dimensions.png" },
   "ClF₅": { axial: 162, equatorial: 172, source: "https://commons.wikimedia.org/wiki/File:Chlorine-pentafluoride-2D-dimensions.png" },
   "XeF₄": { pm: 194, source: "https://cccbdb.nist.gov/expgeom2x.asp?casno=13709610&charge=0" },
+  // Added Dec 2026. Gas-phase where NIST lists it; ions and HgCl₂ use crystal-structure distances (cited per entry).
+  "BeCl₂": { pm: 175, source: "https://cccbdb.nist.gov/expgeom2x.asp?casno=7787475&charge=0" },
+  "GaCl₃": { pm: 218, source: "https://cccbdb.nist.gov/expgeom2x.asp?casno=13450903&charge=0" },
+  "HgCl₂": { pm: 238, source: "https://en.wikipedia.org/wiki/Mercury(II)_chloride" },
+  "NO₃⁻": { pm: 125, source: "https://www.crystallography.net/cod/2104621.cif" },
+  "BO₃³⁻": { pm: 138, source: "https://www.crystallography.net/cod/2010257.cif" },
+  "NO₂⁻": { pm: 126, source: "https://www.crystallography.net/cod/2101996.cif" },
+  "NH₄⁺": { pm: 103, source: "https://journals.aps.org/pr/abstract/10.1103/PhysRev.86.766" },
+  "BF₄⁻": { pm: 139, source: "https://www.crystallography.net/cod/1505727.cif" },
+  "I₃⁻": { pm: 295, source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3344470" },
+  "BrF₄⁻": { pm: 189, source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462145" },
+  "H₃O⁺": { pm: 101, source: "https://api.openalex.org/works/doi:10.1063/1.1679268" },
+  "SO₃²⁻": { pm: 150, source: "https://en.wikipedia.org/wiki/Sodium_sulfite" },
+  "BrO₃⁻": { pm: 166, source: "https://en.wikipedia.org/wiki/Potassium_bromate" },
+  "PCl₄⁺": { pm: 190, source: "https://europepmc.org/article/PMC/PMC11789175" },
+  "NO₂⁺": { pm: 115, source: "https://en.wikipedia.org/wiki/Dinitrogen_pentoxide" },
+  "NH₂⁻": { pm: 104, source: "https://doi.org/10.1063/1.451792" },
+  "ClO₂⁻": { pm: 156, source: "https://en.wikipedia.org/wiki/Chlorite" },
+  "Br₃⁻": { pm: 256, source: "https://europepmc.org/article/PMC/PMC12589847" },
 };
 
 // Compact form for narrow readouts: "116 pm" or "158 / 153 pm (ax / eq)".

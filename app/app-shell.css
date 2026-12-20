@@ -1,0 +1,117 @@
+/* Shell of the LearnerKits app: safe areas, bottom navigation and the stage look shared by 3D labs. */
+body {
+  padding-block: var(--safe-area-inset-top, env(safe-area-inset-top, 0px))
+    calc(76px + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)));
+  padding-inline: var(--safe-area-inset-left, env(safe-area-inset-left, 0px))
+    var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+}
+
+.appScreen { width: min(100% - 24px, 536px); margin-inline: auto; padding-block: 12px; }
+.labScreen { width: min(100%, 560px); margin-inline: auto; container-type: inline-size; }
+.screenTitle { margin: 0 0 12px; font-size: 1.65rem; letter-spacing: -.04em; }
+.kitNav {
+  position: fixed;
+  z-index: 50;
+  inset: auto 0 0;
+  max-width: 560px;
+  margin-inline: auto;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 -4px 16px rgb(17 32 98 / 8%);
+  padding-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+}
+.kitNav nav { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.kitNav a {
+  min-height: 64px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.kitNavIcon {
+  display: grid;
+  place-items: center;
+  min-width: 54px;
+  min-height: 30px;
+  border-radius: 20px;
+}
+.kitNav a[aria-current="page"] { color: var(--accent); }
+.kitNav a[aria-current="page"] .kitNavIcon { background: var(--surface-2); }
+
+.appScreen :is(button, .button), .labScreen :is(button, .button) { touch-action: manipulation; }
+
+/* One look for every Molecule Kit screen: the Builder's navy 3D stage and round glass controls. */
+:root {
+  /* 3D stages: deep navy in the logo's hue. */
+  --stage-bg: radial-gradient(ellipse at 50% 42%, #182d8a 0%, #112064 52%, #0c1746 92%);
+  --stage-ink: #eef1ff;
+  --stage-muted: #c3cae9;
+  --stage-control: rgb(19 36 113 / 88%);
+  --stage-control-line: #213dbd;
+  --stage-control-on: #213ec1;
+  /* Cards and badges: the logo blue itself (#3352dc), lighter in the middle. */
+  --card-bg: radial-gradient(ellipse at 50% 40%, #4a68e6 0%, #3352dc 55%, #2b49cf 100%);
+}
+/* Shared styling for MolecularScene (Home preview, Reference sheet, Geometry): toggles become a
+   scrolling chip row, zoom buttons become round controls, and the hint line is hidden. */
+.kitStage { position: relative; overflow: hidden; border-radius: 22px; background: var(--stage-bg); color: var(--stage-ink); }
+.kitStage::before { content: ''; pointer-events: none; position: absolute; inset: 0; opacity: .12; background-image: radial-gradient(#a5add3 .6px, transparent .6px); background-size: 20px 20px; }
+.kitStage .chemMolecular { position: relative; display: flex; flex-direction: column; height: 100%; }
+.kitStage .chemWebgl { position: relative; flex: 1; min-height: 0; }
+.kitStage .chemWebgl canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.kitStage .chemMoleculeCard { position: absolute; top: 14px; left: 16px; right: 72px; z-index: 1; display: grid; gap: 2px; pointer-events: none; text-shadow: 0 1px 8px rgb(0 0 0 / 45%); }
+.kitStage .chemMoleculeCard strong { font-size: 1.6rem; line-height: 1.1; }
+.kitStage .chemMoleculeCard span { font-size: .85rem; color: var(--stage-muted); }
+.kitStage .chemMoleculeCard small { font-size: .7rem; color: var(--stage-muted); max-width: 280px; }
+/* Toggles sit in flow under the model and wrap, so every one stays on screen. */
+.kitStage .chemOrbitBar { position: static; z-index: 1; padding: 4px 10px 12px; }
+.kitStage .chemOrbitBar > span { display: none; }
+.kitStage .chemZoomGroup { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.kitStage .chemZoomGroup button {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 13px 0 10px;
+  border: 1px solid var(--stage-control-line); border-radius: 20px;
+  background: rgb(255 255 255 / 6%); color: var(--stage-ink);
+  font: inherit; font-size: .8125rem; font-weight: 650; white-space: nowrap; touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent; transition: background .15s, color .15s;
+}
+.kitStage .chemZoomGroup button[aria-pressed]::before {
+  content: ''; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--stage-muted); box-sizing: border-box;
+}
+.kitStage .chemZoomGroup button[aria-pressed="true"] { background: #e8ecff; border-color: #e8ecff; color: #101e5d; }
+.kitStage .chemZoomGroup button[aria-pressed="true"]::before {
+  content: '✓'; display: grid; place-items: center; border: 0; background: #3957dd; color: #fff; font-size: .62rem; font-weight: 900;
+}
+.kitStage .chemZoomGroup button:active { transform: scale(.94); }
+.kitStage .chemRenderFallback { position: absolute; inset: 35% 16px auto; padding: 16px; border-radius: 14px; background: #0c1746; border: 1px solid #515b89; color: #e9c58f; font-size: .85rem; line-height: 1.5; }
+
+/* Shared camera buttons (zoom in, zoom out, fit) for every 3D stage: Builder, Geometry, Home, Reference. */
+.stageFabs { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; gap: 8px; }
+.stageFab {
+  display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid #213dbd; border-radius: 50%;
+  background: rgb(19 36 113 / 88%); box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  color: #fff; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  transition: transform .1s;
+}
+.stageFab svg { width: 24px; height: 26px; }
+.stageFab:active { transform: scale(.92); }
+.stageFab:focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
+
+.launchSplash { display: none; }
+html[data-launching] body { overflow: hidden; }
+html[data-launching] body > :not(.launchSplash) { visibility: hidden; }
+html[data-launching] .launchSplash {
+  display: grid; place-items: center; position: fixed; inset: 0; z-index: 10000;
+  background: radial-gradient(ellipse at center, #fff 0%, #f5f6fc 66%);
+  color: #172341;
+}
+.launchBrand { display: grid; justify-items: center; gap: 18px; animation: launchExit 2s both; }
+.launchBrand img { display: block; animation: launchMark .78s cubic-bezier(.18,.76,.25,1) both; }
+.launchBrand strong { font: 750 1.65rem/1.1 system-ui,sans-serif; letter-spacing: -.055em; animation: launchName .48s .24s both; }
+@keyframes launchMark { from { opacity: 0; transform: translateY(12px) scale(.87); } }
+@keyframes launchName { from { opacity: 0; transform: translateY(7px); } }
+@keyframes launchExit { 0%,82% { opacity: 1; } 100% { opacity: 0; } }
