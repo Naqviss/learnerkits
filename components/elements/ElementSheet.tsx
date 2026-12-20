@@ -11,12 +11,12 @@ import styles from "./periodicTable.module.css";
 type Element = (typeof elementBySymbol)[string];
 
 const fBlock = (e: Element) => e.family === "Lanthanide" || e.family === "Actinide";
-const block = (e: Element) => fBlock(e) ? "f" : e.symbol === "He" || e.column <= 2 ? "s" : e.column >= 13 ? "p" : "d";
+export const block = (e: Element) => fBlock(e) ? "f" : e.symbol === "He" || e.column <= 2 ? "s" : e.column >= 13 ? "p" : "d";
 // Valence electrons are only a single, well-defined number for main-group elements.
-const valence = (e: Element) => fBlock(e) || (e.column >= 3 && e.column <= 12) ? undefined : e.symbol === "He" ? 2 : e.column <= 2 ? e.column : e.column - 10;
+export const valence = (e: Element) => fBlock(e) || (e.column >= 3 && e.column <= 12) ? undefined : e.symbol === "He" ? 2 : e.column <= 2 ? e.column : e.column - 10;
 
 /** One element's facts and the kit's molecules that contain it. Used by the Periodic table and Geometry screens. */
-export function ElementSheet({ symbol, locale, onClose }: { symbol: string | null; locale: string; onClose: () => void }) {
+export function ElementSheet({ symbol, locale, onClose, onCompare }: { symbol: string | null; locale: string; onClose: () => void; onCompare?: (symbol: string) => void }) {
   const element = symbol ? elementBySymbol[symbol] : undefined;
   const molecules = element ? moleculeReferences.filter((m) => m.center === element.symbol || m.outer === element.symbol) : [];
   return (
@@ -42,6 +42,7 @@ export function ElementSheet({ symbol, locale, onClose }: { symbol: string | nul
             </Link></li>)}
           </ul> : <p className={styles.muted}>None of the app&apos;s 3D molecules contain {element.name.toLowerCase()} yet. You can still build with it.</p>}
 
+          {onCompare && <button type="button" className={styles.compareButton} onClick={() => { onCompare(element.symbol); onClose(); }}>Compare {element.name} with another element</button>}
           <Link className={styles.build} href={`/${locale}/simulations/molecule-builder-3d#element=${element.symbol}`}>
             <BuilderIcon name="attach" /> Build with {element.name}
           </Link>

@@ -1,0 +1,78 @@
+/* Home additions: progress, daily build, molecule of the day, reminder, practice tiles. Same look as kit.module.css. */
+.muted { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.45; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.grow { flex: 1; }
+.primary, .secondary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 0 16px; border-radius: 14px; font-weight: 750; font: inherit; font-weight: 750; cursor: pointer; }
+.primary { border: 0; background: var(--ink-button, var(--accent)); color: #fff !important; }
+.secondary { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); }
+.primary svg, .secondary svg, .switch svg, .tiles svg { width: 20px; height: 22px; flex: none; }
+.link { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; }
+.tag { padding: 5px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.done { color: var(--success); font-size: .8125rem; font-weight: 750; }
+
+/* Progress */
+.progress { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; padding-block: 10px; border-block: 1px solid var(--line); }
+.today { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.today > span { display: grid; min-width: 0; }
+.today b { font-size: .95rem; }
+.today small { color: var(--muted); font-size: .75rem; }
+.goals { display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.goals span[data-done="true"] { color: var(--success); font-weight: 700; }
+.ring { flex: none; width: 50px; height: 50px; }
+.ringTrack { fill: none; stroke: var(--line); stroke-width: 4; }
+.ringValue { fill: none; stroke: var(--success); stroke-width: 4; stroke-linecap: round; transition: stroke-dasharray .4s ease; }
+.ring text { fill: var(--text); font-size: 9px; font-weight: 800; }
+.counters { display: flex; gap: 4px; }
+.counters > * { display: grid; justify-items: center; gap: 1px; min-width: 70px; min-height: 48px; padding: 4px 6px; border: 0; border-radius: 14px; background: transparent; color: var(--muted); font: inherit; font-size: .72rem; font-weight: 650; }
+.counters button { cursor: pointer; }
+.counters button:active { background: var(--surface-2); }
+.counters b { display: inline-flex; align-items: center; gap: 4px; color: var(--text); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.flame svg { color: #db7342; }
+.trophy svg { color: #af8125; }
+.badgeSheet { display: grid; gap: 12px; }
+.badges { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.badges li { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); }
+.badges li[data-earned='false'] { opacity: .78; }
+.badges li[data-earned='false'] .badgeIcon { filter: grayscale(1); opacity: .5; }
+.badges li[data-earned='true'] { border-color: color-mix(in srgb, #af8125 45%, var(--line)); background: color-mix(in srgb, #f2c14e 10%, var(--surface)); }
+.badgeIcon svg { width: 34px; height: 36px; }
+.badges b { display: block; }
+.badges small { color: var(--muted); font-size: .8rem; }
+.badges em { font-style: normal; font-size: .8rem; font-weight: 750; color: var(--muted); font-variant-numeric: tabular-nums; }
+.badges li[data-earned='true'] em { color: #8a6416; }
+.meter { display: block; height: 5px; margin-top: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.meter i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+
+/* Cards */
+.card { display: grid; gap: 10px; padding: var(--inset, 16px); border: 1px solid var(--line); border-radius: 22px; background: var(--surface); min-width: 0; }
+.cardHead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.card h2 { margin: 0; font-size: 1.15rem; letter-spacing: -.02em; }
+.card p { margin: 0; }
+.buildRow { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: center; gap: 12px; }
+.buildRow p { color: var(--muted); font-size: .9rem; line-height: 1.4; }
+.buildThumb { display: grid; place-items: center; height: 64px; border-radius: 16px; background: var(--card-bg, #13246f); color: #fff; }
+.buildThumb b { font-size: 1.8rem; opacity: .85; }
+.buildThumb svg { max-width: 70px; }
+.motdTitle span { color: var(--accent); }
+.fact { line-height: 1.55; font-size: .925rem; }
+
+/* Reminder */
+.switch { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+.switch > span { display: grid; }
+.switch small { color: var(--muted); font-size: .8rem; }
+.switch i { position: relative; width: 46px; height: 28px; border-radius: 14px; background: var(--line); transition: background .15s; }
+.switch i::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 25%); transition: transform .15s; }
+.switch[aria-checked='true'] i { background: var(--accent); }
+.switch[aria-checked='true'] i::after { transform: translateX(18px); }
+.time { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 650; }
+.time select { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); color: var(--text); font: inherit; }
+
+/* Practice tiles */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tiles a { display: grid; justify-items: start; align-content: start; gap: 2px; min-height: 104px; padding: 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); color: var(--text); }
+.tiles svg { width: 30px; height: 32px; margin-bottom: 4px; }
+.tiles strong { font-size: .9rem; }
+.tiles small { color: var(--muted); font-size: .74rem; line-height: 1.3; }
+:is(.card, .tiles, .progress) :is(a, button, select):focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
+@media (min-width: 760px) { .extras { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; } }
+@media (max-width: 759px) { .extras { display: grid; gap: 12px; } }

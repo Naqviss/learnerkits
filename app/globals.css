@@ -178,7 +178,7 @@ body {
   box-shadow: 0 -4px 16px rgb(17 32 98 / 8%);
   padding-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
 }
-.kitNav nav { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.kitNav nav { width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .kitNav a {
   min-height: 64px;
   display: grid;
@@ -188,12 +188,14 @@ body {
   color: var(--muted);
   font-size: .75rem;
   font-weight: 650;
+  text-align: center;
+  line-height: 1.15;
   touch-action: manipulation;
 }
 .kitNavIcon {
   display: grid;
   place-items: center;
-  min-width: 54px;
+  min-width: min(54px, 100%);
   min-height: 30px;
   border-radius: 20px;
 }

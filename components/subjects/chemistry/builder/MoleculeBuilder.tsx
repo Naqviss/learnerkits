@@ -5,17 +5,22 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { AppSheet } from '@/components/app/AppSheet';
 import { elements, elementBySymbol, familyColors, neutralValences } from '@/lib/simulations/chemistry/elements';
 import { addAtom, atomGuide, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
+import { challengeTarget, challenges, identify, libraryGroups, missionChecklist, parseAny, solves } from '@/lib/simulations/chemistry/kit';
+import { molecularAliases } from '@/lib/simulations/chemistry/library';
+import { markSolved, useSolvedChallenges } from '@/lib/app/myMolecules';
+import { dailyChallenge, localDay, markDailyBuild, recordActivity } from '@/lib/app/progress';
 import { getMoleculeReference } from '@/lib/seo/molecules';
 import { structureFromMolecule } from '../moleculeToStructure';
 import { BuilderScene, type Representation, type SceneActions } from './BuilderScene';
 import { BuilderIcon, ElementOrb, MoleculeThumbnail, type BuilderIconName } from './BuilderIcon';
+import { CheckPanel, ChallengesPanel, ComparePanel, ReactionsPanel, SavedPanel } from './KitPanels';
 import styles from './builder.module.css';
 
 const STORAGE = 'learnerkits-molecular-workspace-v1';
 type Tool = 'Select' | 'Move' | 'Bond' | 'Measure' | 'Delete';
-type Panel = 'Elements' | 'Atom' | 'Library' | 'Atoms';
+type Panel = 'Elements' | 'Atom' | 'Library' | 'Saved' | 'Atoms' | 'Check' | 'Compare' | 'Challenges' | 'Reactions';
 const tools: Tool[] = ['Select', 'Move', 'Bond', 'Measure', 'Delete'];
-const panels: Panel[] = ['Elements', 'Atom', 'Library', 'Atoms'];
+const panels: Panel[] = ['Elements', 'Atom', 'Library', 'Saved', 'Check', 'Challenges', 'Reactions', 'Compare', 'Atoms'];
 const toolIcons: Record<Tool, BuilderIconName> = { Select: 'select', Move: 'move', Bond: 'bond', Measure: 'measure', Delete: 'delete' };
 const toolHints: Record<Tool, string> = {
   Select: 'Tap an atom to select it.',
@@ -32,6 +37,8 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
   const structure = history.present;
   const [selected, setSelected] = useState<number | null>(2), [element, setElement] = useState('C'), [order, setOrder] = useState<1 | 2 | 3>(1), [tool, setTool] = useState<Tool>('Select');
   const [query, setQuery] = useState(''), [family, setFamily] = useState('All'), [measured, setMeasured] = useState<number[]>([]);
+  const [libraryQuery, setLibraryQuery] = useState(''), [libraryGroup, setLibraryGroup] = useState('All');
+  const [focusChallenge, setFocusChallenge] = useState<string | null>(null);
   const [representation, setRepresentation] = useState<Representation>('Ball & stick'), [labels, setLabels] = useState(true), [rotate, setRotate] = useState(false);
   const [message, setMessage] = useState(toolHints.Select);
   const [panel, setPanel] = useState<Panel>('Elements');
@@ -44,6 +51,23 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
   // "Next step" card: what the selected atom (or else the first unfinished atom) still needs.
   const guideTarget = current ?? structure.atoms.find((a) => atomGuide(structure, a.id)?.state === 'needs');
   const guide = guideTarget ? atomGuide(structure, guideTarget.id) : null;
+  const moleculeName = structure.atoms.length <= 40 ? identify(structure) : null;
+  const solvedList = useSolvedChallenges();
+  const mission = focusChallenge ? challenges.find((c) => c.id === focusChallenge) ?? null : null;
+  // Challenges only count what the person builds: a loaded preset, saved molecule, import or restored draft is skipped.
+  const skipCheck = useRef(true), lastChecked = useRef<Structure | null>(null);
+  useEffect(() => {
+    if (!ready || lastChecked.current === structure) return;
+    lastChecked.current = structure;
+    const skipped = skipCheck.current; skipCheck.current = false;
+    if (skipped || structure.atoms.length > 40) return;
+    // Today's build counts even if that challenge was solved on an earlier day.
+    const today = localDay(), daily = dailyChallenge(today);
+    if (solves(daily, structure)) { markSolved(daily.id); markDailyBuild(today); setMessage(`Daily build done: ${daily.title}! Come back tomorrow for a new one.`); return; }
+    const hit = challenges.find((c) => !solvedList.includes(c.id) && solves(c, structure));
+    if (hit) { markSolved(hit.id); recordActivity(today); setMessage(`Challenge solved: ${hit.title}!`); }
+  }, [structure, ready, solvedList]);
+  function openSaved(next: Structure, name: string) { skipCheck.current = true; edit(next, `${name} opened. Undo to go back.`); setSelected(next.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
   const needle = query.toLowerCase().trim();
   const matches = elements.filter((e) => (family === 'All' || e.family === family) && (!needle || `${e.symbol} ${e.name} ${e.number}`.toLowerCase().includes(needle)));
 
@@ -70,12 +94,21 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
       const fromRef = getMoleculeReference(hash.get('molecule') ?? '');
       const fromMolecule = fromRef ? structureFromMolecule(fromRef.index) : undefined;
       const loaded = preset ? { structure: preset.structure, name: preset.name } : fromMolecule && fromRef ? { structure: fromMolecule, name: fromRef.name } : null;
+      const challenge = challenges.find((c) => c.id === hash.get('challenge'));
       if (loaded) {
         window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
         setHistory({ past: restored ? [restored] : [], present: loaded.structure, future: [] });
         setSelected(loaded.structure.atoms[0]?.id ?? null); setFitKey((k) => k + 1);
         setMessage(fromMolecule && !preset ? `${loaded.name} loaded. Drag atoms, add or delete, then Undo to go back.` : `${loaded.name} loaded.`);
-      } else if (restored) { setHistory({ past: [], present: restored, future: [] }); setSelected(restored.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+      } else if (restored && !challenge) { setHistory({ past: [], present: restored, future: [] }); setSelected(restored.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+      // "Start today's build" from Home (#challenge=acetone) clears the workspace (Undo brings the work back)
+      // and opens that challenge with its live checklist.
+      if (challenge) {
+        window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
+        setHistory({ past: restored?.atoms.length ? [restored] : [], present: emptyStructure, future: [] });
+        setSelected(null); setPanel('Challenges'); setFocusChallenge(challenge.id);
+        setMessage(`${challenge.title}: ${challenge.task}`);
+      }
       // "Build with X" from the periodic table (#element=Fe) picks that element in the Elements panel.
       const linked = elementBySymbol[new URLSearchParams(window.location.hash.slice(1)).get('element') ?? ''];
       if (linked) {
@@ -116,11 +149,15 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
     edit(next, `${chosen.symbol} added.`);
     if (!attach) setSelected(next.atoms.at(-1)?.id ?? null);
   }
-  function loadPreset(index: number) {
-    const preset = builderPresets[index];
-    edit(preset.structure, `${preset.name} loaded.`);
-    setSelected(preset.structure.atoms[0].id); setFitKey((k) => k + 1); setPanel('Elements');
+  function loadLibrary(next: Structure, name: string) {
+    skipCheck.current = true; edit(next, `${name} loaded. Undo to go back.`);
+    setSelected(next.atoms[0]?.id ?? null); setFitKey((k) => k + 1); setPanel('Check');
   }
+  const libraryNeedle = libraryQuery.toLowerCase().replace(/\s+/g, '');
+  const libraryShown = libraryGroups
+    .filter((g) => libraryGroup === 'All' || g.group === libraryGroup)
+    .map((g) => ({ ...g, molecules: g.molecules.filter((m) => !libraryNeedle || [m.name, ...(molecularAliases[m.name] ?? [])].some((n) => n.toLowerCase().replace(/\s+/g, '').includes(libraryNeedle)) || formula(m.structure).toLowerCase().includes(libraryNeedle)) }))
+    .filter((g) => g.molecules.length);
   async function download() {
     const content = exportFormat === 'JSON' ? JSON.stringify({ version: 1, ...structure }, null, 2) : exportFormat === 'XYZ' ? toXYZ(structure) : toMol(structure);
     const blob = new Blob([content], { type: exportFormat === 'JSON' ? 'application/json' : 'text/plain' });
@@ -151,10 +188,10 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         <button className={styles.iconButton} onClick={() => setSheet('menu')} aria-label="More options" aria-haspopup="dialog"><span className={styles.dots} aria-hidden="true">⋮</span></button>
       </div>
     </header>
-    <input className={styles.srOnly} type="file" accept=".json,application/json" ref={file} aria-label="Import structure"
+    <input className={styles.srOnly} type="file" accept=".json,.xyz,.mol,.sdf,application/json,text/plain,chemical/x-xyz,chemical/x-mdl-molfile" ref={file} aria-label="Import structure"
       onChange={async (e) => {
         const f = e.target.files?.[0]; e.target.value = ''; if (!f) return;
-        try { if (f.size > 1_000_000) throw new Error('File is over 1 MB.'); const next = parseStructure(await f.text()); edit(next, 'Structure imported.'); setSelected(next.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
+        try { if (f.size > 1_000_000) throw new Error('File is over 1 MB.'); const next = parseAny(await f.text(), f.name, parseStructure); skipCheck.current = true; edit(next, 'Structure imported.'); setSelected(next.atoms[0]?.id ?? null); setFitKey((k) => k + 1); }
         catch (error) { setMessage(error instanceof Error ? error.message : 'Import failed.'); }
       }} />
 
@@ -165,7 +202,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         onBond={(a, b) => { if (tool === 'Delete') edit({ ...structure, bonds: structure.bonds.filter((x) => !(x.a === a && x.b === b)) }, 'Bond deleted.'); else { setSelected(a); setPanel('Atom'); } }} />
       <div className={styles.formula}>
         <strong>{formula(structure).split(/(\d+)/).map((part, i) => /^\d+$/.test(part) ? <sub key={i}>{part}</sub> : part)}{charge !== 0 && <sup>{charge > 0 ? '+' : ''}{charge}</sup>}</strong>
-        <small>{structure.atoms.length} atoms · {structure.bonds.length} bonds</small>
+        <small>{moleculeName ? `${moleculeName} · ` : ''}{structure.atoms.length} atoms · {structure.bonds.length} bonds</small>
       </div>
       {!structure.atoms.length && <p className={styles.empty}>Add an atom to start</p>}
       {tool === 'Measure' && measurement && <div className={styles.measurement}>{measurement}</div>}
@@ -173,6 +210,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         <button className="stageFab" onClick={() => scene.current?.zoom(.8)} aria-label="Zoom in"><BuilderIcon name="zoomIn" /></button>
         <button className="stageFab" onClick={() => scene.current?.zoom(1.25)} aria-label="Zoom out"><BuilderIcon name="zoomOut" /></button>
         <button className="stageFab" onClick={() => scene.current?.fit()} aria-label="Fit to screen"><BuilderIcon name="fit" /></button>
+        <button className="stageFab" onClick={snapshot} disabled={!structure.atoms.length} aria-label="Save or share image"><BuilderIcon name="camera" /></button>
       </div>
     </section>
 
@@ -199,6 +237,17 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         return <p><strong>{lead} is complete</strong>{name} has {guide.sum} {guide.sum === 1 ? 'bond' : 'bonds'}, which is usual for it{guide.usual.length > 1 ? ` (${usual})` : ''}.{structure.atoms.some((a) => atomGuide(structure, a.id)?.state === 'needs') ? ' Other atoms still need bonds: tap one to see.' : ''}</p>;
       })() : <p><strong>All atoms are complete</strong>Every atom has its usual number of bonds. Select an atom to check it, or attach more atoms to keep building.</p>}
     </div>
+
+    {mission && panel !== 'Challenges' && (() => {
+      const items = missionChecklist(challengeTarget(mission), structure), met = items.filter((i) => i.done).length;
+      const solvedNow = solves(mission, structure);
+      return <div className={styles.mission} data-done={solvedNow}>
+        <span><small>{mission.id === dailyChallenge(localDay()).id ? "Today's build" : 'Mission'}</small><b>{mission.title}</b></span>
+        <span className={styles.missionCount} aria-label={`${met} of ${items.length} checks met`}>{solvedNow ? '✓ Solved' : `${met}/${items.length}`}</span>
+        <button className={styles.secondary} onClick={() => setPanel('Challenges')}>Checklist</button>
+        <button className={styles.iconButton} onClick={() => setFocusChallenge(null)} aria-label="Hide mission"><BuilderIcon name="close" /></button>
+      </div>;
+    })()}
 
     <div className={styles.tabs} role="tablist" aria-label="Builder panels">
       {panels.map((p) => <button key={p} role="tab" aria-selected={panel === p} onClick={() => setPanel(p)}>{p}</button>)}
@@ -267,9 +316,29 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         {notes.length > 0 && <details className={styles.coordinates}><summary>Valence check · {notes.length}</summary><ul>{notes.map((note) => <li key={note}>{note}</li>)}</ul></details>}
       </> : <p className={styles.muted}>Tap an atom in the model.</p>)}
 
-      {panel === 'Library' && <div className={styles.presetGrid}>
-        {builderPresets.map((p, i) => <button key={p.name} onClick={() => loadPreset(i)}><MoleculeThumbnail structure={p.structure} /><b>{formula(p.structure)}</b><span>{p.name}</span></button>)}
-      </div>}
+      {panel === 'Library' && <>
+        <div className={styles.searchRow}>
+          <input type="search" placeholder="Search: caffeine, aspirin, C2H6O…" aria-label="Search molecules" value={libraryQuery} onChange={(e) => setLibraryQuery(e.target.value)} />
+        </div>
+        <div className={styles.chips} role="group" aria-label="Molecule group">
+          {['All', ...libraryGroups.map((g) => g.group)].map((g) => <button key={g} aria-pressed={libraryGroup === g} onClick={() => setLibraryGroup(g)}>{g}</button>)}
+        </div>
+        {libraryShown.map((g) => <section key={g.group} className={styles.libraryGroup} aria-label={g.group}>
+          <h3 className={styles.sheetLabel}>{g.group} · {g.molecules.length}</h3>
+          <div className={styles.presetGrid}>
+            {g.molecules.map((m) => <button key={m.key} onClick={() => loadLibrary(m.structure, m.name)}><MoleculeThumbnail structure={m.structure} /><b>{formula(m.structure)}</b><span>{m.name}</span></button>)}
+          </div>
+        </section>)}
+        {!libraryShown.length && <p className={styles.muted}>No molecule matches “{libraryQuery}”. Try a name or a formula such as C2H6O.</p>}
+        <p className={styles.muted}>Opening a molecule from the library does not count toward challenges: build it yourself for that.</p>
+      </>}
+
+      {panel === 'Saved' && <SavedPanel structure={structure} onLoad={openSaved} />}
+      {panel === 'Check' && <CheckPanel structure={structure} />}
+      {panel === 'Compare' && <ComparePanel structure={structure} />}
+      {panel === 'Challenges' && <ChallengesPanel structure={structure} focus={focusChallenge} onFocus={setFocusChallenge}
+        onStart={() => { edit(emptyStructure, 'Empty workspace. Build your answer. Your checklist stays in Challenges.'); setSelected(null); setPanel('Elements'); }} />}
+      {panel === 'Reactions' && <ReactionsPanel onLoad={openSaved} />}
 
       {panel === 'Atoms' && <div className={styles.list}>
         {structure.atoms.map((a) => <button key={a.id} className={styles.atomRow} aria-pressed={selected === a.id} onClick={() => pick(a.id)}>
@@ -295,7 +364,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
       </div>
       <div className={styles.menuList}>
         <button onClick={download} disabled={!structure.atoms.length}><BuilderIcon name="export" />Export {exportFormat}</button>
-        <button onClick={() => { setSheet(null); file.current?.click(); }}><BuilderIcon name="import" />Import JSON</button>
+        <button onClick={() => { setSheet(null); file.current?.click(); }}><BuilderIcon name="import" />Import JSON, XYZ or MOL</button>
         <button onClick={snapshot} disabled={!structure.atoms.length}><BuilderIcon name="camera" />Save image</button>
         <button onClick={() => { edit(emptyStructure, 'New workspace. Undo to go back.'); setSelected(null); setSheet(null); }}><BuilderIcon name="new" />New workspace</button>
       </div>

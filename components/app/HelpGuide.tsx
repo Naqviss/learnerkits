@@ -10,9 +10,28 @@ const topics: Topic[] = [
   { id: "daily", screen: "Home", title: "Daily challenge and streaks", steps: [
     "Each day Home shows one molecule in 3D and asks what shape it is. Pick one of the four answers.",
     "Stuck? Tap Show hint to see how many bonding domains and lone pairs the central atom has.",
-    "Your first answer of the day counts. A correct answer adds a day to your streak; a wrong answer or a missed day resets it to zero. Your best streak and total correct answers are shown above the challenge.",
-    "Tap Practice another (or Skip) for extra questions. Practice questions never change your streak.",
+    "Your first answer of the day counts toward the Shape spotter badge, right or wrong.",
+    "Tap Practice another (or Skip) for extra questions.",
     "Explore in 3D opens the same molecule on the Molecule screen.",
+  ] },
+  { id: "goals", screen: "Home", title: "Today's goals, streak and badges", steps: [
+    "The ring at the top of Home counts today's three goals: the daily shape question, the daily build and one practice session (flashcards, a practice test or a balanced equation).",
+    "Your day streak grows each day you do any of these, or solve a Builder challenge. Miss a whole day and it starts again; your best streak is kept.",
+    "Tap Badges to see every badge and how close you are to the next one.",
+  ] },
+  { id: "daily-build", screen: "Home", title: "Daily build", steps: [
+    "Each day everyone gets the same molecule to build. Tap Start today's build: the Builder opens with an empty workspace (Undo brings your previous work back) and a checklist.",
+    "The checklist shows how many atoms of each element and how many double or triple bonds you need, and whether every atom has its usual bonds. It never shows where the atoms go.",
+    "When your build matches, the daily build is marked done. Building the same molecule again later still counts for today.",
+  ] },
+  { id: "motd", screen: "Home", title: "Molecule of the day", steps: [
+    "A different real molecule every day with a short fact about it. Read more shows the rest.",
+    "Share sends the fact and a link to the molecule to any app on your phone. See in 3D opens it on the Molecule screen.",
+  ] },
+  { id: "reminder", screen: "Home", title: "Daily reminder", steps: [
+    "Turn on Daily reminder (Android app) to get one notification a day naming that day's build. Choose the time under it.",
+    "Android asks for permission the first time. If you said no, turn notifications on in Android Settings › Apps › Molecule Kit › Notifications.",
+    "Reminders are scheduled on the phone itself. Nothing is sent to a server.",
   ] },
   { id: "home-search", screen: "Home", title: "Find a molecule", steps: [
     "Type in Search molecules at the top of Home. You can search by name (water), formula (H2O, no subscripts needed) or shape (bent).",
@@ -85,7 +104,45 @@ const topics: Topic[] = [
     "Edit in Builder copies the molecule into the Builder so you can change it.",
     "Reset goes back to the first molecule and the starting view.",
   ] },
-  { id: "table", screen: "Periodic table", title: "Use the periodic table", steps: [
+  { id: "missions", screen: "Builder", title: "Missions and challenges", steps: [
+    "The Challenges panel lists more than 250 molecules to build, grouped from starter molecules and alkanes to rings, acids, amino acids and sulfur and phosphorus compounds.",
+    "Next mission is the first one you have not solved. Tap Start this mission to clear the workspace and keep its checklist on screen while you build.",
+    "The checklist ticks off each element, the double and triple bonds, every atom's usual number of bonds and a single connected molecule.",
+    "Show hint gives a tip and a picture of the finished molecule.",
+  ] },
+  { id: "library", screen: "Builder", title: "Library and molecule search", steps: [
+    "Open the Library panel and search by name or formula, for example caffeine, aspirin or C2H6O.",
+    "Everyday molecules include caffeine, aspirin, paracetamol, ibuprofen, nicotine, vitamin C, glucose, citric acid, lactic acid and adrenaline.",
+    "Opening a molecule shows its fact in the Check panel. Library molecules do not count toward challenges: build them yourself for that.",
+  ] },
+  { id: "flashcards", screen: "Practice", title: "Flashcards", steps: [
+    "Choose a deck: element symbols, common ions, usual number of bonds, or molecule shapes.",
+    "Say the answer, tap to check, then mark I knew it or Again. Be honest: missed cards come back tomorrow and stay in today's session until you get them.",
+    "Cards you know come back after 1, 3, 7, 14 and then 30 days. A card is mastered once it reaches the fourth step.",
+  ] },
+  { id: "test", screen: "Practice", title: "Practice tests", steps: [
+    "Pick topics (elements, ions, bonding, VSEPR shapes, bond angles, polarity, hybridization, molar mass, formulas, compound families, states of matter, the periodic table and balancing) and 10, 20 or 30 questions. More than 1,200 different questions are available.",
+    "Turn on Timed for 30 seconds a question. When time runs out, questions you did not reach count as wrong.",
+    "Every answer comes with a short explanation. Questions you miss go to My mistakes; answer one correctly in a review and it leaves the list.",
+    "Score history shows your last 20 tests.",
+  ] },
+  { id: "balance", screen: "Practice", title: "Balance equations", steps: [
+    "Use + and − to change the number in front of each molecule. The table shows how many of each atom are on each side.",
+    "Tap Check. An equation counts when every atom matches and the numbers are in lowest terms.",
+    "Hint fills in one correct number. Next equation goes to one you have not balanced yet.",
+  ] },
+  { id: "mass", screen: "Practice", title: "Molar mass calculator", steps: [
+    "Type any formula, such as Ca(OH)2 or CuSO4·5H2O. Start each element with a capital letter.",
+    "You get the molar mass, how many of each atom there are, and the percent by mass of each element.",
+  ] },
+  { id: "compare", screen: "Elements", title: "Compare two elements", steps: [
+    "Open the Elements screen and tap the Compare tab. Choose two elements, or tap Swap and Clear to change them.",
+    "Switch to Group vs group to compare two columns of the table, for example Group 1 against Group 17, with a one-line takeaway.",
+    "You can also tap any element in the Table and choose Compare with another element: the first one fills First, the next fills Second.",
+    "Values that differ between the two elements are shown in bold: atomic mass, family, period, group, block, valence electrons, usual bonds and how many app molecules contain each.",
+  ] },
+  { id: "table", screen: "Elements", title: "Use the periodic table", steps: [
+    "The Elements screen has three tabs: Table, Compare and Quiz.",
     "Search by name, symbol or atomic number, then tap a result.",
     "Tap a family chip, such as Halogen, to highlight that family. Tap All to clear it.",
     "Tap any element for its atomic number, family, period, group, block, valence electrons and usual number of bonds.",
@@ -95,12 +152,12 @@ const topics: Topic[] = [
   ] },
   { id: "offline", screen: "General", title: "Offline use and privacy", steps: [
     "Everything is part of the app, so it works without an internet connection.",
-    "There is no account. Your molecule and challenge results stay on this device and are never sent anywhere.",
+    "There is no account. Your molecules, challenge results, streak, flashcards and test scores stay on this device and are never sent anywhere.",
     "Uninstalling the app, or clearing its storage in Android settings, deletes your saved work. Export any molecule you want to keep first.",
     "Read the full privacy policy from the ⓘ About button on Home.",
   ] },
   { id: "back", screen: "General", title: "Getting around", steps: [
-    "Use the tabs at the bottom to switch between Home, Builder, Molecule and Periodic table.",
+    "Use the tabs at the bottom to switch between Home, Builder, Molecule, Practice and Elements (the periodic table).",
     "Android’s Back gesture closes an open sheet first, then goes back a screen.",
   ] },
 ];

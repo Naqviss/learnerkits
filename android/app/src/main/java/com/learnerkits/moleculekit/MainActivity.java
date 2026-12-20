@@ -13,7 +13,8 @@ import java.util.List;
 public class MainActivity extends BridgeActivity {
     private static final List<String> SCREENS = Arrays.asList(
         "/en", "/en/molecule-kit", "/en/molecules",
-        "/en/simulations/molecule-builder-3d", "/en/simulations/molecular-geometry-3d"
+        "/en/simulations/molecule-builder-3d", "/en/simulations/molecular-geometry-3d",
+        "/en/practice", "/en/periodic-table"
     );
 
     @Override

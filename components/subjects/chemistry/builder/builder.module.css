@@ -59,8 +59,9 @@
 .status { margin: 0; min-height: 1.3em; padding-inline: 4px; color: var(--muted); font-size: .8125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* Tabs and panel */
-.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 4px; border-radius: 999px; background: var(--surface-2); }
-.tabs button { min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 750; }
+.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; padding: 4px; border-radius: 999px; background: var(--surface-2); }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: 1 0 auto; padding: 0 14px; min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 750; }
 .tabs button[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
 .panel { display: grid; gap: 10px; padding: 12px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
 
@@ -188,3 +189,13 @@
 .guide p b { color: var(--text); }
 .guide button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border-radius: 14px; font-weight: 700; }
 .guide p { font-size: .84rem; line-height: 1.45; }
+
+/* Library groups and the mission strip */
+.libraryGroup { display: grid; gap: 6px; }
+.mission { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: 18px; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.mission[data-done='true'] { border-color: color-mix(in srgb, var(--success) 50%, var(--line)); background: color-mix(in srgb, var(--success) 9%, var(--surface)); }
+.mission > span:first-child { display: grid; min-width: 0; }
+.mission small { color: var(--accent); font-size: .7rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.mission b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.missionCount { font-weight: 800; font-variant-numeric: tabular-nums; }
+.mission .secondary { min-height: 38px; padding: 0 12px; }

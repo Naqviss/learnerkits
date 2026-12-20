@@ -40,13 +40,17 @@
 .edit svg { width: 22px; height: 24px; filter: brightness(0) invert(1); }
 .more {  min-height: 44px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); font-weight: 700 !important; }
 .symbol { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 16px; color: #101828; font-size: 2rem; }
-.about { display: grid; align-content: start; gap: 8px; padding-bottom: 8px; color: var(--text); }
+.about { display: grid; align-content: start; gap: 16px; padding-bottom: 8px; color: var(--text); }
 .lead { margin: 0; font-size: .95rem; line-height: 1.55; }
 .aboutFacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 4px 0; }
 .aboutFacts div { padding: 10px 14px; border-radius: 16px; background: var(--surface-2); min-width: 0; }
 .aboutFacts dt { font-size: .72rem; font-weight: 700; color: var(--muted); }
 .aboutFacts dd { margin: 3px 0 0; font-weight: 750; overflow-wrap: anywhere; }
-.about h3 { margin: 8px 0 0; font-size: 1rem; }
+.about section { display: grid; gap: 6px; }
+.about h3 { margin: 0; font-size: 1rem; }
+.about details { border: 1px solid var(--line); border-radius: 12px; padding: 0 12px; }
+.about summary { cursor: pointer; padding-block: 12px; font-weight: 700; }
+.about details > :not(summary) { margin-bottom: 10px; }
 .about p, .about li { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
 .about ol, .about ul { display: grid; gap: 4px; margin: 0; padding-inline-start: 20px; }
 .source { color: var(--muted); font-size: .78rem !important; }

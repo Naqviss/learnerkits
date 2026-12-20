@@ -27,7 +27,8 @@ export function AppNavigation({ locale }: { locale: string }) {
     { href: `/${locale}/molecule-kit`, label: "Home", icon: "home" },
     { href: `/${locale}/simulations/molecule-builder-3d`, label: "Builder", icon: "attach" },
     { href: `/${locale}/simulations/molecular-geometry-3d`, label: "Molecule", icon: "molecule" },
-    { href: `/${locale}/periodic-table`, label: "Periodic table", icon: "table" },
+    { href: `/${locale}/practice`, label: "Practice", icon: "practice" },
+    { href: `/${locale}/periodic-table`, label: "Elements", icon: "table" },
   ] as const;
 
   return (

@@ -7,7 +7,10 @@ import { MoleculeViewer } from "@/components/seo/MoleculeViewer";
 import { BuilderIcon, MoleculeThumbnail } from "@/components/subjects/chemistry/builder/BuilderIcon";
 import { builderPresets, formula, parseStructure, type Structure } from "@/lib/simulations/chemistry/builder";
 import { angleShort, coreMoleculeSlugs, moleculeReferences, type MoleculeReference } from "@/lib/seo/molecules";
+import { localDay, migrateShapeStreak, recordActivity } from "@/lib/app/progress";
+import { DailyBuild, MoleculeOfTheDay, PracticeTiles, ProgressBar, ReminderCard } from "./HomeProgress";
 import styles from "./kit.module.css";
+import home from "./home.module.css";
 
 const WORKSPACE = "learnerkits-molecular-workspace-v1";
 const QUIZ = "learnerkits-daily-shape-v1";
@@ -25,7 +28,6 @@ const shapes = [...moleculeReferences]
   }, []);
 const shapeNames = shapes.map((s) => s.shape);
 
-const localDay = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60_000) / 86_400_000);
 // Small deterministic shuffle so the same day always shows the same options.
 const seeded = (seed: number) => () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
 function optionsFor(m: MoleculeReference, seed: number) {
@@ -55,17 +57,22 @@ function HomeIcon({ name }: { name: keyof typeof iconPaths }) {
 }
 
 function HomeSplash() {
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(true);
   useLayoutEffect(() => {
-    if (document.documentElement.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (document.documentElement.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setVisible(false);
+      return;
+    }
     try {
-      if (sessionStorage.getItem("kit-intro-seen")) return;
+      if (sessionStorage.getItem("kit-intro-seen")) {
+        setVisible(false);
+        return;
+      }
     } catch { /* The intro also works when storage is unavailable. */ }
-    setVisible(true);
     const timeout = window.setTimeout(() => {
       try { sessionStorage.setItem("kit-intro-seen", "1"); } catch { /* Storage is optional. */ }
       setVisible(false);
-    }, 2000);
+    }, 3000);
     return () => window.clearTimeout(timeout);
   }, []);
   return visible && <div className={styles.splash} aria-hidden="true">
@@ -92,6 +99,7 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
     setMolecule(core[today % core.length]);
     try {
       const stored: QuizLog = { ...noLog, ...JSON.parse(localStorage.getItem(QUIZ) ?? "{}") };
+      migrateShapeStreak(stored.day, stored.streak); // the streak now counts any daily practice
       if (stored.day < today - 1) stored.streak = 0; // missed a day
       setLog(stored);
       if (stored.day === today && stored.lastResult !== undefined) setAnswer("done");
@@ -115,6 +123,7 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
     };
     setLog(next);
     try { localStorage.setItem(QUIZ, JSON.stringify(next)); } catch { /* storage full or blocked */ }
+    recordActivity(day);
   }
   function another() {
     const pool = core.filter((m) => m.slug !== molecule.slug);
@@ -149,11 +158,7 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
 
       </div>
     </header>
-    <div className={styles.stats} aria-label="Your progress">
-      <span title="Days in a row"><b><HomeIcon name="flame" /> {log.streak}</b> day streak</span>
-      <span><b><HomeIcon name="target" /> {log.correct}/{log.answered}</b> correct</span>
-      <span><b><HomeIcon name="trophy" /> {log.best}</b> best</span>
-    </div>
+    {day > 0 && <ProgressBar day={day} shapesAnswered={log.answered} shapeDoneToday={log.day === day} />}
 
     <section className={styles.hero} aria-labelledby="challenge-title">
       <MoleculeViewer index={molecule.index} label={`${molecule.name} in 3D`} />
@@ -186,6 +191,11 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
       </div>
     </section>
 
+    {day > 0 && <div className={home.extras}>
+      <DailyBuild day={day} locale={locale} />
+      <MoleculeOfTheDay day={day} locale={locale} />
+    </div>}
+
     <Link className={styles.continue} href={`/${locale}/simulations/molecule-builder-3d`}>
       <span className={styles.thumb}>{saved ? <MoleculeThumbnail structure={saved} /> : <BuilderIcon name="new" />}</span>
       <span className={styles.continueText}>
@@ -195,6 +205,9 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
       </span>
       <span className={styles.go} aria-hidden="true"><HomeIcon name="arrow" /></span>
     </Link>
+
+    {day > 0 && <PracticeTiles day={day} locale={locale} />}
+    <ReminderCard />
 
     <div className={styles.library}>
     <section className={styles.section} aria-labelledby="shapes-title">

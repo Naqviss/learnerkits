@@ -210,12 +210,12 @@ export function lewisSteps(m: MoleculeReference) {
   const around = bondElectrons + 2 * m.lonePairs;
   const steps = [
     `Count the valence electrons. ${m.center} has ${center}, and ${m.bondingPairs === 1 ? "the" : `each of the ${m.bondingPairs}`} ${m.outer} atom${m.bondingPairs === 1 ? " has" : "s has"} ${outer} (${m.bondingPairs * outer} in total).${charge ? ` ${charge < 0 ? `Add ${-charge}` : `Subtract ${charge}`} for the ${Math.abs(charge) > 1 ? Math.abs(charge) : ""}${charge < 0 ? "−" : "+"} charge.` : ""} That gives ${electrons(total)}.`,
-    `Put ${m.center} in the center and join each ${m.outer} with a ${bondWord}. ${m.bondingPairs} ${bondWord}${m.bondingPairs === 1 ? "" : "s"} use ${bondElectrons}, leaving ${total - bondElectrons}.`,
+    `Draw ${m.center} in the middle. Connect each ${m.outer} atom to it with a ${bondWord}. The bonds use ${electrons(bondElectrons)}, leaving ${total - bondElectrons}.`,
     m.outer === "H"
-      ? total - bondElectrons ? `Each H is complete with one bond (2 electrons), so the remaining ${electrons(total - bondElectrons)} go to ${m.center}.` : "Each H is complete with one bond (2 electrons), and every electron has now been used."
-      : `Complete each ${m.outer} with ${outerLone / 2} lone pair${outerLone === 2 ? "" : "s"} (${outerLone} electrons). That uses ${m.bondingPairs * outerLone}, leaving ${remaining}.`,
-    remaining ? `Place the last ${electrons(remaining)} on ${m.center} as ${pairs(m.lonePairs, "lone pair")}.` : `No electrons remain, so ${m.center} has no lone pairs.`,
-    `Check: ${m.center} is surrounded by ${around} electrons${around < 8 ? `, fewer than an octet. That is normal for ${m.center}, which has only ${center} valence electrons of its own.` : around > 8 ? `, more than an octet. Atoms from period 3 and below, such as ${m.center}, can hold more than eight.` : ", a full octet."} Its ${pairs(m.domains, "electron domain")} give the ${m.shape.toLowerCase()} shape.`,
+      ? "Each hydrogen already has the two electrons it needs in its bond."
+      : `Add ${outerLone / 2} lone pair${outerLone === 2 ? "" : "s"} to each ${m.outer} atom. Draw each pair as two dots. This uses ${electrons(m.bondingPairs * outerLone)}, leaving ${remaining}.`,
+    remaining ? `Draw the last ${electrons(remaining)} as ${pairs(m.lonePairs, "lone pair")} on ${m.center}.` : `You have used all the electrons, so there are no lone pairs on ${m.center}.`,
+    `Check your drawing. Count both the shared electrons in the bonds and the dots on ${m.center}. You should get ${electrons(around)}.`,
   ];
   const resonance = m.outer === "O" && order === 1 && m.bondingPairs > 1
     ? `This single-bond structure keeps the domain count simple. In the real ${m.isIon ? "ion" : "molecule"} the bonds are equivalent and partly double (resonance), which changes bond lengths but not the shape.`

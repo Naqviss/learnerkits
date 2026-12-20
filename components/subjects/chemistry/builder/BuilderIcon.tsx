@@ -3,7 +3,7 @@ import type { Structure } from '@/lib/simulations/chemistry/builder';
 import { elementBySymbol } from '@/lib/simulations/chemistry/elements';
 import styles from './builder.module.css';
 
-export type BuilderIconName = 'select' | 'move' | 'bond' | 'measure' | 'delete' | 'undo' | 'redo' | 'import' | 'export' | 'new' | 'table' | 'attach' | 'atom' | 'close' | 'zoomIn' | 'zoomOut' | 'fit' | 'camera' | 'labels' | 'rotate' | 'molecule' | 'check' | 'info' | 'back' | 'home';
+export type BuilderIconName = 'select' | 'move' | 'bond' | 'measure' | 'delete' | 'undo' | 'redo' | 'import' | 'export' | 'new' | 'table' | 'attach' | 'atom' | 'close' | 'zoomIn' | 'zoomOut' | 'fit' | 'camera' | 'labels' | 'rotate' | 'molecule' | 'check' | 'info' | 'back' | 'home' | 'practice' | 'share' | 'bell' | 'trophy';
 
 /** Solid SVG artwork with an extruded edge and a shared blue enamel finish. */
 export function BuilderIcon({ name, className = '' }: { name: BuilderIconName; className?: string }) {
@@ -34,6 +34,10 @@ export function BuilderIcon({ name, className = '' }: { name: BuilderIconName; c
       case 'info': return <><circle cx="16" cy="16" r="13"/><path d="M14 14h4v10h-4Z" fill="#fff"/><circle cx="16" cy="9" r="2" fill="#fff"/></>;
       case 'home': return <><path d="M16 1 1 15h4.5v15h7.5v-9h6v9h7.5V15H31Z"/><path d="M4 14.5 16 4l12 10.5" fill="none" stroke="#eaeeff" strokeWidth="1.6"/></>;
       case 'back': return <path d="M16 3 3 16l13 13v-9h14v-8H16Z"/>;
+      case 'practice': return <><path d="M4 7 18 3l4 15-14 4Z"/><path d="M11 9h18v20H11Z"/><path d="M15 15h10m-10 4h10m-10 4h6" fill="none" stroke="#eaeeff" strokeWidth="1.8"/></>;
+      case 'share': return <><circle cx="24" cy="6" r="5"/><circle cx="8" cy="16" r="5"/><circle cx="24" cy="26" r="5"/><path d="m11 14 10-6m-10 10 10 6" fill="none" strokeWidth="3"/></>;
+      case 'bell': return <><path d="M16 2c6 0 9 4 9 10v6l4 5H3l4-5v-6c0-6 3-10 9-10Z"/><path d="M12 25h8a4 4 0 0 1-8 0Z"/></>;
+      case 'trophy': return <><path d="M8 2h16v9a8 8 0 0 1-16 0Z"/><path d="M8 5H3v3a6 6 0 0 0 6 6m15-9h5v3a6 6 0 0 1-6 6" fill="none" strokeWidth="2.5"/><path d="M14 18h4v6h4v5H10v-5h4Z"/></>;
     }
   })();
   return <svg className={`${styles.icon} ${className}`} viewBox="0 0 36 38" aria-hidden="true" focusable="false">

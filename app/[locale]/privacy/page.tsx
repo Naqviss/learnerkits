@@ -43,6 +43,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
         <ul>
           <li>the molecule you are building, so you can continue later;</li>
           <li>your daily challenge results: streak, best streak and number of correct answers;</li>
+          <li>molecules you save, challenges and daily builds you complete, badges, flashcard progress, practice test scores and mistakes, and equations you balance;</li>
+          <li>whether the daily reminder is on and at what time;</li>
           <li>display preferences such as theme and motion;</li>
           <li>a short-lived note that the opening animation has played, cleared when the app closes.</li>
         </ul>
@@ -57,6 +59,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
       <section>
         <h2>Permissions</h2>
         <p>The app includes Android’s standard internet permission, which the framework it is built on requires. All molecules, models and reference data are bundled with the app, so it works without a connection and makes no requests on your behalf. Links to outside websites open in your browser only when you tap them.</p>
+        <p>If you turn on the daily reminder, Android asks for permission to show notifications. The reminder is scheduled on your phone and shown by the phone itself; nothing is sent to a server. The app also asks Android to restore scheduled reminders after the phone restarts. Turning the reminder off cancels them.</p>
+        <p>When you share the molecule of the day, Android’s share sheet opens and you choose the app that receives it.</p>
       </section>
 
       <section>

@@ -84,10 +84,10 @@
 @media (prefers-reduced-motion: reduce) { .home :is(a, button):active { transform: none; } }
 
 .splash {
-  position: fixed; inset: 0; z-index: 9999; pointer-events: none;
+  position: fixed; inset: 0; z-index: 9999;
   display: grid; place-content: center; justify-items: center; gap: 18px;
   background: radial-gradient(ellipse at 50% 44%, #15287d, #091135 66%);
-  color: #f3f5ff; animation: veil 2s both;
+  color: #f3f5ff;
 }
 .splash strong { font-size: 1.65rem; letter-spacing: -.04em; animation: arrive .45s ease-out both; }
 .emblem {
@@ -98,7 +98,6 @@
 }
 .emblem img { display: block; }
 @keyframes assemble { from { opacity: 0; transform: translateY(12px) rotate(-15deg) scale(.74); } }
-@keyframes veil { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes arrive { from { opacity: 0; transform: translateY(7px); } }
 .stats b, .heroFact { display: inline-flex; align-items: center; gap: 6px; }
 .stats b svg { width: 17px; color: var(--accent); }
@@ -118,7 +117,7 @@
     .continue:hover .go, .continue:focus-visible .go { transform: translateX(3px); }
   }
 }
-@media (prefers-reduced-motion: reduce) { .splash { display: none; } }
+@media (prefers-reduced-motion: reduce), (scripting: none) { .splash { display: none; } }
 :global(html[data-motion="reduce"]) .splash { display: none; }
 .hint button { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 9px; border: 0; border-radius: 10px; background: transparent; color: var(--accent); font-size: .85rem; font-weight: 650; }
 .hint svg { width: 17px; height: 17px; }
@@ -168,5 +167,7 @@
 }
 
 
-.home:has(> .splash) > :not(.splash),
-:global(body):has(.splash) :global(.kitNav) { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  :global(html:not([data-motion="reduce"])) .home:has(> .splash) > :not(.splash),
+  :global(html:not([data-motion="reduce"])) :global(body):has(.splash) :global(.kitNav) { visibility: hidden; }
+}
