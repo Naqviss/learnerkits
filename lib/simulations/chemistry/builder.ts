@@ -7,6 +7,8 @@ export type Structure = { atoms: BuilderAtom[]; bonds: BuilderBond[] };
 export const MAX_ATOMS = 200;
 export const emptyStructure: Structure = { atoms: [], bonds: [] };
 export function bondSum(s: Structure, id: number) { return s.bonds.reduce((n, b) => n + (b.a === id || b.b === id ? b.order : 0), 0); }
+/** Turns the digits of a formula into subscripts for display: C3H8 becomes C₃H₈. */
+export const subscript = (text: string) => text.replace(/\d/g, (d) => '₀₁₂₃₄₅₆₇₈₉'[Number(d)]);
 export function formula(s: Structure) {
   const counts: Record<string, number> = {};
   s.atoms.forEach(a => { counts[a.element] = (counts[a.element] ?? 0) + 1; });
@@ -29,6 +31,17 @@ export function valenceNotes(s: Structure) {
     if (a.charge || !valences) return [`${a.element}${a.id}: no reference check for ${a.charge ? 'charged atoms' : 'this element'}.`];
     return valences.includes(sum) ? [] : [`${a.element}${a.id}: bond order ${sum}; common neutral values ${valences.join(', ')}.`];
   });
+}
+/** Where one atom stands against the usual neutral valences: complete, short by `missing` bonds, over, or not checkable. */
+export type AtomGuide = { state: 'complete' | 'needs' | 'over' | 'unchecked'; sum: number; usual: number[]; missing: number; charged: boolean };
+export function atomGuide(s: Structure, id: number): AtomGuide | null {
+  const atom = s.atoms.find(a => a.id === id);
+  if (!atom) return null;
+  const usual = neutralValences[atom.element] ?? [], sum = bondSum(s, id);
+  if (!usual.length || atom.charge) return { state: 'unchecked', sum, usual, missing: 0, charged: atom.charge !== 0 };
+  if (usual.includes(sum)) return { state: 'complete', sum, usual, missing: 0, charged: false };
+  const next = usual.find(v => v > sum);
+  return next === undefined ? { state: 'over', sum, usual, missing: 0, charged: false } : { state: 'needs', sum, usual, missing: next - sum, charged: false };
 }
 export function removeAtom(s: Structure, id: number): Structure { return { atoms:s.atoms.filter(a => a.id !== id), bonds:s.bonds.filter(b => b.a !== id && b.b !== id) }; }
 export function connect(s: Structure, a: number, b: number, order: 1|2|3): Structure {

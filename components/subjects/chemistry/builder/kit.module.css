@@ -1,0 +1,93 @@
+.stack { display: grid; gap: 10px; }
+.stack select, .stack input[type='text'], .saveRow input, .cardText input { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2); color: var(--text); font: inherit; min-width: 0; }
+.saveRow { display: flex; gap: 8px; }
+.saveRow input { flex: 1; }
+.saveRow button { flex: none; min-width: 84px; }
+.cards, .challenges, .checks { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.cards li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px 10px; align-items: center; padding: 8px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); }
+.cards svg { width: 84px; }
+.cardText { display: grid; gap: 2px; min-width: 0; }
+.cardText b { overflow-wrap: anywhere; }
+.cardText small { color: var(--muted); }
+.cardActions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; }
+.cardActions button { flex: 1 1 auto; min-height: 40px; }
+.verdict { display: grid; gap: 2px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--danger) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--danger) 35%, var(--line)); }
+.verdict[data-ok='true'] { background: color-mix(in srgb, var(--success) 12%, var(--surface)); border-color: color-mix(in srgb, var(--success) 40%, var(--line)); }
+.verdict span { color: var(--muted); font-size: .875rem; }
+.checks li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; align-items: start; font-size: .9rem; line-height: 1.4; }
+.checks i { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-style: normal; font-weight: 800; font-size: .75rem; color: #fff; background: var(--success); }
+.checks li[data-kind='fix'] i { background: var(--danger); }
+.props { display: grid; gap: 0; margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.props div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; padding: 9px 12px; border-top: 1px solid var(--line); }
+.props div:first-child { border-top: 0; }
+.props dt { color: var(--muted); font-size: .85rem; }
+.props dd { margin: 0; font-weight: 650; font-size: .9rem; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.side { display: grid; justify-items: center; gap: 4px; padding: 8px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); min-width: 0; text-align: center; }
+.side select { width: 100%; font-size: .8rem; }
+.side small { color: var(--muted); }
+.table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+.table caption { text-align: start; color: var(--muted); padding-bottom: 6px; font-size: .8rem; }
+.table th, .table td { padding: 7px 8px; border-top: 1px solid var(--line); text-align: start; }
+.table thead th { color: var(--muted); font-weight: 700; border-top: 0; }
+.table tbody th { font-weight: 600; }
+.table td[data-diff='true'] { font-weight: 750; color: var(--accent); }
+.progress { display: grid; gap: 6px; }
+.progress progress { width: 100%; height: 8px; accent-color: var(--accent); }
+.challenges li { border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); overflow: hidden; }
+.challenges li[data-done='true'] { border-color: color-mix(in srgb, var(--success) 45%, var(--line)); }
+.challengeHead { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: center; width: 100%; min-height: 56px; padding: 8px 12px; border: 0; background: none; color: var(--text); text-align: start; font: inherit; }
+.challengeHead i { display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid var(--line); border-radius: 50%; font-style: normal; font-weight: 800; font-size: .8rem; }
+.challenges li[data-done='true'] .challengeHead i { background: var(--success); border-color: var(--success); color: #fff; }
+.challengeHead span { display: grid; }
+.challengeHead small { color: var(--muted); }
+.challengeBody { display: grid; gap: 8px; padding: 0 12px 12px; }
+.challengeBody p { margin: 0; }
+.challengeBody svg { width: 120px; }
+.equation { margin: 0; font-size: 1.15rem; font-weight: 750; text-align: center; overflow-wrap: anywhere; }
+.stage { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-height: 120px; padding: 10px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--line); }
+.reactSide { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 4px; transition: none; }
+.species { display: grid; justify-items: center; width: 90px; text-align: center; font-size: .72rem; }
+.species svg { width: 80px; }
+.phase { margin: 0; text-align: center; color: var(--muted); font-size: .85rem; min-height: 1.3em; }
+.controls { display: flex; align-items: center; gap: 10px; }
+.controls button { flex: none; min-width: 90px; }
+.controls input { flex: 1; min-width: 0; accent-color: var(--accent); }
+.group { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.group > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; padding: 0 14px; cursor: pointer; list-style: none; }
+.group > summary::-webkit-details-marker { display: none; }
+.group > summary span { color: var(--muted); font-size: .85rem; font-weight: 700; }
+.group[open] > summary { border-bottom: 1px solid var(--line); }
+.group .challenges { padding: 8px; }
+.missionCard { display: grid; gap: 8px; padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: 18px; background: color-mix(in srgb, var(--accent) 6%, var(--surface)); }
+.missionCard small { color: var(--accent); font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.missionCard h3 { margin: 0; font-size: 1.05rem; }
+.missionCard p { margin: 0; }
+.missionDone { color: var(--success); font-weight: 750; }
+.checklist { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.checklist li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; gap: 8px; font-size: .875rem; }
+.checklist i { display: grid; place-items: center; width: 20px; height: 20px; border: 2px solid var(--line); border-radius: 50%; font-style: normal; font-size: .7rem; font-weight: 800; }
+.checklist li[data-done='true'] i { border-color: var(--success); background: var(--success); color: #fff; }
+.checklist li[data-done='true'] span { color: var(--muted); }
+.checklist b { font-variant-numeric: tabular-nums; font-size: .8rem; }
+.challenges .checklist li { border: 0; border-radius: 0; background: none; overflow: visible; }
+
+.librarySearch { width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+.libraryChips { display: flex; flex-wrap: wrap; gap: 6px; }
+.libraryChips button { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; }
+.libraryChips button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.libraryHeading { margin: 6px 0 8px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.libraryGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+.libraryGrid button { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 11px; text-align: center; cursor: pointer; }
+.libraryGrid button:hover { border-color: var(--accent); }
+.libraryGrid b { font-size: 12px; }
+.libraryGrid span { color: var(--muted); overflow-wrap: anywhere; }
+.learn { margin-top: 24px; padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--text); }
+.learn h2 { margin: 0 0 4px; font-size: 20px; }
+.learnIntro { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
+.learnTabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.learnTabs button { padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+.learnTabs button[aria-selected='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+/* The site's global button style centres text; keep challenge rows left-aligned. */
+.challenges .challengeHead { justify-content: flex-start; text-align: left; }
+.challenges .challengeHead small, .challenges .challengeHead span { text-align: left; }
