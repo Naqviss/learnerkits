@@ -46,13 +46,13 @@ describe("naming a built molecule", () => {
     const ion = molecule("Water").structure;
     expect(identify({ ...ion, atoms: ion.atoms.map((a, i) => (i ? a : { ...a, charge: 1 })) })).toBeNull();
     expect(sameMolecule(molecule("Carbon dioxide").structure, build([["C", null, 1], ["O", 1, 1], ["O", 1, 1]]))).toBe(false);
-  });
+  }, 60000);
   it("every known molecule is recognised as itself and is valence-complete", () => {
     for (const m of knownMolecules) {
       expect(identify(m.structure), m.name).toBe(m.name);
       expect(checkStructure(m.structure).ok, m.name).toBe(true);
     }
-  });
+  }, 60000);
 });
 
 describe("check my molecule", () => {

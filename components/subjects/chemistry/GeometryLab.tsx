@@ -14,6 +14,7 @@ import { ElementSheet } from "@/components/elements/ElementSheet";
 import { atomColors, MolecularScene } from "./MolecularScene";
 import { BuilderScene, type SceneActions } from "./builder/BuilderScene";
 import { formula, subscript } from "@/lib/simulations/chemistry/builder";
+import { structureInfo } from "@/lib/simulations/chemistry/structureInfo";
 import { atomCounts, knownMolecules, molarMass, properties } from "@/lib/simulations/chemistry/kit";
 import styles from "./geometry.module.css";
 
@@ -98,6 +99,7 @@ export function GeometryLab() {
 
   const lib = libKey ? knownMolecules.find((m) => m.key === libKey) : undefined;
   const libProps = lib ? properties(lib.structure) : null;
+  const libInfo = lib && showInfo ? structureInfo(lib.structure, lib.key) : null;
   const molecule = molecules[index] ?? molecules[0];
   const title = lib ? subscript(formula(lib.structure)) : solid ? solid.formula : molecule.formula;
   const subtitle = lib ? lib.name : solid ? solid.name : moleculeName(molecule.formula);
@@ -166,6 +168,21 @@ export function GeometryLab() {
               <div><dt>Elements</dt><dd>{symbols.join(", ")}</dd></div>
               <div><dt>Charge</dt><dd>{libProps.charge}</dd></div>
             </dl>
+            {lib.tip && <><h3>How to recognise it</h3><p>{lib.tip}</p></>}
+            {libInfo && <>
+              <h3>Built from</h3>
+              <ul>{libInfo.composition.map((c) => <li key={c.symbol}>{c.name}: {c.count} {c.count === 1 ? "atom" : "atoms"}, {c.percent.toFixed(1)}% of the mass</li>)}</ul>
+              <h3>Structure</h3>
+              <ul>
+                <li>{libInfo.groups.length ? `Functional groups: ${libInfo.groups.join(", ")}` : "No functional group (no C=O, OH, NH or similar)"}</li>
+                <li>{libInfo.rings === 0 ? "No rings" : `${libInfo.rings} ${libInfo.rings === 1 ? "ring" : "rings"}`}</li>
+                {libInfo.unsaturation !== null && <li>Degrees of unsaturation: {libInfo.unsaturation} (rings plus double bonds, a triple bond counting two)</li>}
+              </ul>
+              {libInfo.isomers.length > 0 && <>
+                <h3>Same formula, different molecule</h3>
+                <p>{libInfo.isomers.slice(0, 8).join(", ")}{libInfo.isomers.length > 8 ? ` and ${libInfo.isomers.length - 8} more` : ""} share the formula {title} but join their atoms differently, so they behave differently.</p>
+              </>}
+            </>}
             <p>This model shows which atoms are bonded to which. Bond lengths and angles are tidied for viewing, not measured, and mirror-image forms look the same. Drag to turn it; tap an atom to read about its element.</p>
           </> : solid ? <>
             <p className={styles.lead}>{solid.note}</p>
