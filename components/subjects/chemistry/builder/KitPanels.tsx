@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { MoleculeThumbnail } from './BuilderIcon';
-import { formula, type Structure } from '@/lib/simulations/chemistry/builder';
+import { formula, subscript, type Structure } from '@/lib/simulations/chemistry/builder';
 import {
   atomCounts, challengeGroups, challengeTarget, challenges, checkStructure, identify, identifyMolecule, isBalanced, knownMolecules, missionChecklist, molecule, nextMission, properties, reactionGroups, reactions, sideCounts, solves,
 } from '@/lib/simulations/chemistry/kit';
@@ -22,7 +22,7 @@ export function SavedPanel({ structure, onLoad }: { structure: Structure; onLoad
   const suggestion = identify(structure) ?? '';
   const save = () => {
     if (!structure.atoms.length) { setNote('Build something first.'); return; }
-    if (saveMolecule(name || suggestion || formula(structure), structure)) { setName(''); setNote('Saved to My molecules.'); }
+    if (saveMolecule(name || suggestion || subscript(formula(structure)), structure)) { setName(''); setNote('Saved to My molecules.'); }
     else setNote(`You can keep ${MAX_SAVED} molecules. Delete one to save another.`);
   };
   return <div className={kit.stack}>
@@ -181,10 +181,10 @@ export function ReactionsPanel({ onLoad }: { onLoad: Load }) {
     </div>)}
   </div>;
   const before = sideCounts(reaction.reactants), after = sideCounts(reaction.products);
-  const equation = (items: [number, string][]) => items.map(([n, k]) => `${n > 1 ? n : ''}${formula(molecule(k).structure)}`).join(' + ');
+  const equation = (items: [number, string][]) => items.map(([n, k]) => `${n > 1 ? n : ''}${subscript(formula(molecule(k).structure))}`).join(' + ');
   return <div className={kit.stack}>
     <select value={id} onChange={(e) => { setId(e.target.value); setT(0); setPlaying(false); }} aria-label={`Choose a reaction (${reactions.length})`}>{reactionGroups.map((g) => <optgroup key={g} label={g}>{reactions.filter((r) => r.group === g).map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}</optgroup>)}</select>
-    <p className={kit.equation}><Sub text={equation(reaction.reactants)} /> → <Sub text={equation(reaction.products)} /></p>
+    <p className={kit.equation}>{equation(reaction.reactants)} → {equation(reaction.products)}</p>
     <div className={kit.stage} aria-label="Reaction animation">
       {side(reaction.reactants, 1 - Math.min(1, t * 1.4))}
       {side(reaction.products, Math.max(0, (t - .3) * 1.4))}

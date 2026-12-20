@@ -7,6 +7,8 @@ export type Structure = { atoms: BuilderAtom[]; bonds: BuilderBond[] };
 export const MAX_ATOMS = 200;
 export const emptyStructure: Structure = { atoms: [], bonds: [] };
 export function bondSum(s: Structure, id: number) { return s.bonds.reduce((n, b) => n + (b.a === id || b.b === id ? b.order : 0), 0); }
+/** Turns the digits of a formula into subscripts for display: C3H8 becomes C₃H₈. */
+export const subscript = (text: string) => text.replace(/\d/g, (d) => '₀₁₂₃₄₅₆₇₈₉'[Number(d)]);
 export function formula(s: Structure) {
   const counts: Record<string, number> = {};
   s.atoms.forEach(a => { counts[a.element] = (counts[a.element] ?? 0) + 1; });

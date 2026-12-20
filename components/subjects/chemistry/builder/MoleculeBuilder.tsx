@@ -4,7 +4,7 @@ import { saveKitFile } from '@/lib/save-kit-file';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { AppSheet } from '@/components/app/AppSheet';
 import { elements, elementBySymbol, familyColors, neutralValences } from '@/lib/simulations/chemistry/elements';
-import { addAtom, atomGuide, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
+import { addAtom, atomGuide, bondSum, builderPresets, connect, emptyStructure, fillHydrogens, formula, subscript, removeAtom, toMol, toXYZ, valenceNotes, MAX_ATOMS, parseStructure, type Structure } from '@/lib/simulations/chemistry/builder';
 import { challengeTarget, challenges, identify, libraryGroups, missionChecklist, parseAny, solves } from '@/lib/simulations/chemistry/kit';
 import { molecularAliases } from '@/lib/simulations/chemistry/library';
 import { markSolved, useSolvedChallenges } from '@/lib/app/myMolecules';
@@ -326,7 +326,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         {libraryShown.map((g) => <section key={g.group} className={styles.libraryGroup} aria-label={g.group}>
           <h3 className={styles.sheetLabel}>{g.group} · {g.molecules.length}</h3>
           <div className={styles.presetGrid}>
-            {g.molecules.map((m) => <button key={m.key} onClick={() => loadLibrary(m.structure, m.name)}><MoleculeThumbnail structure={m.structure} /><b>{formula(m.structure)}</b><span>{m.name}</span></button>)}
+            {g.molecules.map((m) => <button key={m.key} onClick={() => loadLibrary(m.structure, m.name)}><MoleculeThumbnail structure={m.structure} /><b>{subscript(formula(m.structure))}</b><span>{m.name}</span></button>)}
           </div>
         </section>)}
         {!libraryShown.length && <p className={styles.muted}>No molecule matches “{libraryQuery}”. Try a name or a formula such as C2H6O.</p>}
