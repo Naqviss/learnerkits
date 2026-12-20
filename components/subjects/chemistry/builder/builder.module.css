@@ -59,9 +59,12 @@
 .status { margin: 0; min-height: 1.3em; padding-inline: 4px; color: var(--muted); font-size: .8125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* Tabs and panel */
-.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; padding: 4px; border-radius: 999px; background: var(--surface-2); }
+.tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 4px; border-radius: 22px; background: var(--surface-2); }
 .tabs::-webkit-scrollbar { display: none; }
-.tabs button { flex: 1 0 auto; padding: 0 14px; min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 750; }
+.tabs button { display: grid; justify-items: center; align-content: center; gap: 2px; padding: 6px 2px; min-height: 56px; border: 0; border-radius: 18px; background: transparent; color: var(--muted); font-size: .75rem; font-weight: 750; }
+.tabs button .icon { width: 24px; height: 26px; }
+.tabs button span { display: inline-flex; align-items: center; gap: 4px; }
+.tabs button i { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--accent); color: #fff; font-size: .68rem; font-style: normal; }
 .tabs button[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
 .panel { display: grid; gap: 10px; padding: 12px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
 
@@ -199,3 +202,16 @@
 .mission b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .missionCount { font-weight: 800; font-variant-numeric: tabular-nums; }
 .mission .secondary { min-height: 38px; padding: 0 12px; }
+
+/* Atoms tab: every atom in one list; the selected atom opens its editor in place. */
+.atomsBar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.atomsBar strong { font-size: .95rem; }
+.atomsBar .secondary { flex: 0 0 auto; }
+.atomList { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.atomList li[data-open='true'] { border: 1px solid var(--accent); border-radius: 18px; background: color-mix(in srgb, var(--accent) 5%, var(--surface)); overflow: hidden; }
+.atomList li[data-open='true'] > .atomRow { border: 0; background: transparent; }
+.atomRow small[data-state='needs'], .atomRow small[data-state='over'] { color: var(--danger); font-weight: 700; }
+.atomRow small[data-state='complete'] { color: var(--success); font-weight: 700; }
+.atomEditor { display: grid; gap: 10px; padding: 4px 12px 14px; }
+.compareBox { padding: 0 10px 12px; }
+.atomList .atomRow { width: 100%; }

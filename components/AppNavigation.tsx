@@ -26,7 +26,7 @@ export function AppNavigation({ locale }: { locale: string }) {
   const tabs = [
     { href: `/${locale}/molecule-kit`, label: "Home", icon: "home" },
     { href: `/${locale}/simulations/molecule-builder-3d`, label: "Builder", icon: "attach" },
-    { href: `/${locale}/simulations/molecular-geometry-3d`, label: "Molecule", icon: "molecule" },
+    { href: `/${locale}/library`, label: "Molecule", icon: "molecule" },
     { href: `/${locale}/practice`, label: "Practice", icon: "practice" },
     { href: `/${locale}/periodic-table`, label: "Elements", icon: "table" },
   ] as const;
@@ -35,7 +35,7 @@ export function AppNavigation({ locale }: { locale: string }) {
     <header className="kitNav">
       <nav className="container" aria-label="Molecule Kit">
         {tabs.map(({ href, label, icon }, index) => {
-          const current = pathname === href || (index === 0 && (!pathname || pathname === `/${locale}`));
+          const current = pathname === href || (label === "Molecule" && !!pathname?.includes("/simulations/molecular-geometry-3d")) || (index === 0 && (!pathname || pathname === `/${locale}`));
           return (
             <Link key={href} href={href} aria-current={current ? "page" : undefined}>
               <span className="kitNavIcon" aria-hidden="true"><BuilderIcon name={icon} /></span>

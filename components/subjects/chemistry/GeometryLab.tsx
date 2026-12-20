@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AppSheet } from "@/components/app/AppSheet";
 import type { MoleculeDetails } from "@/lib/seo/molecule-details";
 import { angleShort, getMoleculeReference, moleculeReferences } from "@/lib/seo/molecules";
@@ -12,7 +12,9 @@ import Link from "next/link";
 import { BuilderIcon } from "./builder/BuilderIcon";
 import { ElementSheet } from "@/components/elements/ElementSheet";
 import { atomColors, MolecularScene } from "./MolecularScene";
-import { MoleculePicker } from "./MoleculePicker";
+import { BuilderScene, type SceneActions } from "./builder/BuilderScene";
+import { formula, subscript } from "@/lib/simulations/chemistry/builder";
+import { atomCounts, knownMolecules, molarMass, properties } from "@/lib/simulations/chemistry/kit";
 import styles from "./geometry.module.css";
 
 const shapeDescriptions: Record<string, string> = {
@@ -51,7 +53,8 @@ const everydayExamples: Record<string, string> = {
 export function GeometryLab() {
   const [index, setIndex] = useState(0);
   const [resetKey, setResetKey] = useState(0);
-  const [picking, setPicking] = useState(false);
+  const [libKey, setLibKey] = useState<string | null>(null);
+  const scene = useRef<SceneActions>(null);
   const [symbol, selectElement] = useState<string | null>(null);
   const element = symbol ? elementBySymbol[symbol] : undefined;
   const [showInfo, setShowInfo] = useState(false);
@@ -62,12 +65,17 @@ export function GeometryLab() {
       const hash = new URLSearchParams(window.location.hash.slice(1));
       const search = new URLSearchParams(window.location.search);
       const solidLayout = hash.get("solid") ?? search.get("solid");
-      const solidIndex = solidStructures.findIndex((structure) => structure.layout === solidLayout);
+      const solidName = hash.get("name");
+      const solidIndex = solidStructures.findIndex((structure) => structure.layout === solidLayout && (!solidName || structure.name === solidName));
       if (solidIndex >= 0) {
         setIndex(molecules.length + solidIndex);
         setResetKey((key) => key + 1);
         return;
       }
+      // A library molecule with no shapes-chart entry (#library=Caffeine) opens as a plain 3D structure.
+      const libraryKey = hash.get("library") ?? search.get("library");
+      if (libraryKey && knownMolecules.some((m) => m.key === libraryKey)) { setLibKey(libraryKey); setResetKey((key) => key + 1); return; }
+      setLibKey(null);
       const slug = hash.get("molecule") ?? search.get("molecule");
       const linked = slug && getMoleculeReference(slug);
       if (linked) setIndex(linked.index);
@@ -88,10 +96,17 @@ export function GeometryLab() {
       setDetails((current) => ({ ...current, [reference.slug]: moleculeDetails(reference.slug) ?? null })));
   }, [showInfo, reference, details]);
 
+  const lib = libKey ? knownMolecules.find((m) => m.key === libKey) : undefined;
+  const libProps = lib ? properties(lib.structure) : null;
   const molecule = molecules[index] ?? molecules[0];
-  const title = solid ? solid.formula : molecule.formula;
-  const subtitle = solid ? solid.name : moleculeName(molecule.formula);
-  const facts = solid ? [
+  const title = lib ? subscript(formula(lib.structure)) : solid ? solid.formula : molecule.formula;
+  const subtitle = lib ? lib.name : solid ? solid.name : moleculeName(molecule.formula);
+  const facts = lib && libProps ? [
+    ["Molar mass", libProps.mass === null ? "—" : `${libProps.mass.toFixed(2)} g/mol`],
+    ["Atoms", String(libProps.atoms)],
+    ["Bonds", `${libProps.bonds} (${libProps.single} single${libProps.double ? `, ${libProps.double} double` : ""}${libProps.triple ? `, ${libProps.triple} triple` : ""})`],
+    ["Family", lib.family ?? lib.group ?? "—"],
+  ] : solid ? [
     ["Type", solid.family],
     ["Spacing", solid.distances.join(" · ")],
   ] : [
@@ -100,25 +115,27 @@ export function GeometryLab() {
     ["Bond length", bondLengthShort(molecule.formula) ?? "—"],
     ["Lone pairs", String(molecule.lone)],
   ];
-  const symbols = solid?.elements ?? [...new Set([molecule.center, molecule.outer])];
+  const symbols = lib ? Object.keys(atomCounts(lib.structure)) : solid?.elements ?? [...new Set([molecule.center, molecule.outer])];
 
   return (
     <div className={styles.page}>
       <header className={styles.appBar}>
         <h1>Molecule</h1>
-        <button className={styles.textButton} onClick={() => { setIndex(0); setResetKey((key) => key + 1); }}>Reset</button>
+        <button className={styles.textButton} onClick={() => { if (lib) scene.current?.fit(); else { setIndex(0); setResetKey((key) => key + 1); } }}>Reset</button>
       </header>
 
       <div className={styles.switchRow}>
-        <button className={styles.switcher} onClick={() => setPicking(true)} aria-haspopup="dialog">
+        <Link className={styles.switcher} href="/en/library">
           <span><strong>{title}</strong><small>{subtitle}</small></span>
-          <span className={styles.change}>Change <span aria-hidden="true">▾</span></span>
-        </button>
+          <span className={styles.change}>All molecules <span aria-hidden="true">›</span></span>
+        </Link>
 
       </div>
 
       <section className={`kitStage ${styles.stage}`} aria-label="3D model">
-        <MolecularScene molecule={solid ? 0 : index} structure={solid} onElementSelect={selectElement} paused={Boolean(element)} resetKey={resetKey} />
+        {lib
+          ? <BuilderScene ref={scene} fitKey={resetKey} structure={lib.structure} selected={null} measured={[]} representation="Ball & stick" labels={false} rotate={!element} moveAtoms={false} onMove={() => {}} onPick={(id) => { const atom = lib.structure.atoms.find((a) => a.id === id); if (atom) selectElement(atom.element); }} onBond={() => {}} />
+          : <MolecularScene molecule={solid ? 0 : index} structure={solid} onElementSelect={selectElement} paused={Boolean(element)} resetKey={resetKey} />}
         <div className={styles.colours} role="group" aria-label="Element details">
           {symbols.map((item) => <button key={item} aria-haspopup="dialog" aria-label={`About ${elementBySymbol[item]?.name ?? item}`} onClick={() => selectElement(item)}>
             <i aria-hidden="true" style={{ background: `#${(atomColors[item] ?? 0xe9f2fa).toString(16).padStart(6, "0")}` }} />{item}
@@ -132,16 +149,25 @@ export function GeometryLab() {
 
       <div className={styles.moreRow}>
         <button className={styles.more} onClick={() => setShowInfo(true)} aria-haspopup="dialog">Show more</button>
-        {reference && <Link className={styles.edit} href={`/en/simulations/molecule-builder-3d#molecule=${reference.slug}`}>
+        {(reference || lib) && <Link className={styles.edit} href={lib ? `/en/simulations/molecule-builder-3d#molecule=${encodeURIComponent(lib.key)}` : `/en/simulations/molecule-builder-3d#molecule=${reference!.slug}`}>
           <BuilderIcon name="attach" /> Edit in Builder
         </Link>}
       </div>
 
       <ElementSheet symbol={element ? element.symbol : null} locale="en" onClose={() => selectElement(null)} />
 
-      <AppSheet open={showInfo} title={`${title} · ${subtitle}`} onClose={() => setShowInfo(false)} tall={!solid}>
+      <AppSheet open={showInfo} title={`${title} · ${subtitle}`} onClose={() => setShowInfo(false)} tall={!solid && !lib}>
         <div className={styles.about}>
-          {solid ? <>
+          {lib && libProps ? <>
+            {lib.fact && <p className={styles.lead}>{lib.fact}</p>}
+            <dl className={styles.aboutFacts}>
+              <div><dt>Formula</dt><dd>{title}</dd></div>
+              <div><dt>Family</dt><dd>{lib.family ?? lib.group ?? "—"}</dd></div>
+              <div><dt>Elements</dt><dd>{symbols.join(", ")}</dd></div>
+              <div><dt>Charge</dt><dd>{libProps.charge}</dd></div>
+            </dl>
+            <p>This model shows which atoms are bonded to which. Bond lengths and angles are tidied for viewing, not measured, and mirror-image forms look the same. Drag to turn it; tap an atom to read about its element.</p>
+          </> : solid ? <>
             <p className={styles.lead}>{solid.note}</p>
             <dl className={styles.aboutFacts}>
               <div><dt>Structure type</dt><dd>{solid.family}</dd></div>
@@ -206,9 +232,6 @@ export function GeometryLab() {
         </div>
       </AppSheet>
 
-      <AppSheet open={picking} title="Choose a molecule" onClose={() => setPicking(false)} tall>
-        <MoleculePicker label="Molecules and solids" value={index} onChange={(next) => { setIndex(next); setPicking(false); }} />
-      </AppSheet>
     </div>
   );
 }
