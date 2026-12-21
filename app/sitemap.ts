@@ -1,3 +1,4 @@
+import { authors } from "@/lib/authors";
 import { informationUpdatedAt, infoMeta, infoPageUpdatedAt } from "@/components/legal/InfoPage";
 import type { MetadataRoute } from "next";
 import { articleSummaries, articlesUpdatedAt } from "@/lib/articles/catalog";
@@ -29,11 +30,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Topic guides now live on their simulation pages (the old /guides and /guides/<slug> URLs 301
   // there), and the former /guides/<lab>/mission and /how-to-measure worksheets now live on the lab page.
   const topicGuidePaths = ["/guides/environmental-city-builder"];
-  const articlePaths = ["/articles", ...articleSummaries.map((article) => `/articles/${article.slug}`)];
+  const articlePaths = ["/articles", "/authors", ...authors.map((a) => `/authors/${a.slug}`), ...articleSummaries.map((article) => `/articles/${article.slug}`)];
   // One VSEPR chart page; every molecule opens inside it (/molecules#<slug>).
   const moleculePaths = ["/molecules"];
   const learningToolPaths = [...examPrepIndexablePaths, ...mockExamIndexablePaths, "/teacher-kit", "/pricing", "/help"];
-  const isEnglishOnly = (path: string) => ["/guides", "/articles", "/molecules", "/exam-prep", "/mock-exams", "/teacher-kit", "/pricing", "/help"].some((prefix) => path.startsWith(prefix));
+  const isEnglishOnly = (path: string) => ["/guides", "/articles", "/authors", "/molecules", "/exam-prep", "/mock-exams", "/teacher-kit", "/pricing", "/help"].some((prefix) => path.startsWith(prefix));
   const lastModified = process.env.NEXT_PUBLIC_CONTENT_UPDATED_AT ?? "2026-09-19";
   // Languages that are published but not yet open to search engines are left out entirely.
   return indexedLocales.flatMap((locale) => {

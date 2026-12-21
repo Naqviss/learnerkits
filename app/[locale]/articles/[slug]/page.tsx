@@ -8,6 +8,7 @@ import { ArticleBody } from "@/components/articles/ArticleBody";
 import { ManagedArticleOverlay } from "@/components/articles/ManagedArticleContent";
 import { ArticleCard } from "@/components/articles/ArticleCard";
 import { ArticleImage } from "@/components/articles/ArticleImage";
+import { getAuthor } from "@/lib/authors";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/seo/metadata";
 import { getSimulationCard } from "@/lib/subjects/catalog";
 import styles from "@/components/articles/articles.module.css";
@@ -27,6 +28,7 @@ export default async function ArticlePage({ params }: Props) {
   if (locale !== "en" || !article) notFound();
   const dateLabel = new Intl.DateTimeFormat("en", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(article.publishedAt));
   const updatedLabel = new Intl.DateTimeFormat("en", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(article.updatedAt));
+  const author = getAuthor(article.author)!;
   return <ManagedArticleOverlay slug={slug}><main className={`container ${styles.page}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(articleJsonLd(article))} />
     <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbJsonLd("en", [{ name: "Home", path: "/" }, { name: "News & Articles", path: "/articles" }, { name: article.title, path: `/articles/${slug}` }]))} />
@@ -35,7 +37,7 @@ export default async function ArticlePage({ params }: Props) {
       <header className={styles.hero}>
         <span className="eyebrow">{article.category} · {article.audience}</span>
         <h1>{article.title}</h1>
-        <div className={styles.byline}><Link href="/en/about" rel="author">By LearnerKits</Link><time dateTime={article.publishedAt}>Published {dateLabel}</time>{article.updatedAt !== article.publishedAt && <time dateTime={article.updatedAt}>Updated {updatedLabel}</time>}<span>{article.readingMinutes} min read</span></div>
+        <div className={styles.byline}><Link href={`/en/authors/${author.slug}`} rel="author">By {author.name}, {author.role}</Link><time dateTime={article.publishedAt}>Published {dateLabel}</time>{article.updatedAt !== article.publishedAt && <time dateTime={article.updatedAt}>Updated {updatedLabel}</time>}<span>{article.readingMinutes} min read</span></div>
       </header>
       <div className={styles.layout}>
         <aside className={styles.sidebar}>
@@ -46,6 +48,7 @@ export default async function ArticlePage({ params }: Props) {
           <div className={styles.intro}><ArticleBody body={article.intro} /></div>
           <ArticleImage slug={article.slug} />
           {article.sections.map((section) => <section key={section.id} id={section.id}><h2>{section.title}</h2><ArticleBody body={section.body} /></section>)}
+          <aside className={styles.authorBox}><span className={styles.authorMark} aria-hidden="true">{author.initials}</span><div><strong><Link href={`/en/authors/${author.slug}`} rel="author">{author.name}</Link></strong><small>{author.role}</small><p>{author.bio}</p></div></aside>
           <aside className={styles.editorialNote}><strong>About this article</strong><p>AI-assisted educational content from LearnerKits. Worked examples are illustrative; simulation outputs are model predictions. Sources are linked beside the relevant discussion. No independent expert review is claimed.</p><div className={styles.links}><Link href="/en/editorial-policy">Editorial policy</Link><Link href="/en/contact">Report a correction</Link></div></aside>
         </div>
       </div>

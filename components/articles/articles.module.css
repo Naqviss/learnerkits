@@ -106,3 +106,7 @@
 .managedSection .cardLink{margin-top:auto;color:var(--accent);font-size:.84rem;font-weight:780;text-decoration:none}
 .managedSection .cardLink:hover{text-decoration:underline;text-underline-offset:3px}
 .managedSection .grid{margin-top:0}
+
+.authorBox{display:flex;gap:14px;align-items:flex-start;margin:28px 0 14px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.authorBox strong a{color:var(--text)}.authorBox small{display:block;color:var(--muted);font-size:.8rem;font-weight:650}.authorBox p{margin:6px 0 0;font-size:.9rem;line-height:1.55}
+.authorMark{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--accent);color:#fff;font-weight:750}
