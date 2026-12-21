@@ -1,4 +1,5 @@
 import { elementBySymbol } from './elements';
+import { moleculeFacts } from './facts';
 import { fromSmiles, libraryEntries } from './library';
 import { MAX_ATOMS, addAtom, bondSum, atomGuide, builderPresets, connect, fillHydrogens, formula, fragments, type Position, type Structure } from './builder';
 
@@ -96,7 +97,7 @@ const mk = (atoms: [string, number, number, number][], bonds: [number, number, 1
 });
 const preset = (name: string) => builderPresets.find((p) => p.name === name)!.structure;
 
-export type KnownMolecule = { key: string; name: string; structure: Structure; group?: string; fact?: string; family?: string };
+export type KnownMolecule = { key: string; name: string; structure: Structure; group?: string; fact?: string; family?: string; tip?: string };
 export const knownMolecules: KnownMolecule[] = [
   ...builderPresets.map((p) => ({ key: p.name, name: p.name, structure: p.structure, group: 'Starters' })),
   { key: 'Hydrogen', name: 'Hydrogen', structure: mk([['H', -.37, 0, 0], ['H', .37, 0, 0]], [[1, 2, 1]]) },
@@ -267,7 +268,7 @@ for (const e of libraryEntries) {
   // Built on first use and then kept, so opening the app does not lay out hundreds of molecules.
   let cached: Structure | null = null;
   knownMolecules.push({
-    key: e.name, name: e.name, group: e.group, family: e.family, fact: e.tip,
+    key: e.name, name: e.name, group: e.group, family: e.family, fact: moleculeFacts[e.name], tip: e.tip,
     get structure() {
       if (!cached) {
         const built = fromSmiles(e.smiles);
@@ -278,6 +279,9 @@ for (const e of libraryEntries) {
     },
   });
 }
+
+// Starters and extras were added before the library; give them their written fact too.
+for (const m of knownMolecules) if (!m.fact && moleculeFacts[m.name]) m.fact = moleculeFacts[m.name];
 
 /** The Library's sections, in order, each with its molecules. */
 export const libraryGroups = (() => {

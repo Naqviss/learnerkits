@@ -8,6 +8,7 @@ import { molecularAliases } from '@/lib/simulations/chemistry/library';
 import {
   atomCounts, challengeGroups, challengeTarget, challenges, checkStructure, identify, identifyMolecule, isBalanced, knownMolecules, missionChecklist, molecule, nextMission, properties, reactionGroups, reactions, sideCounts, solves,
 } from '@/lib/simulations/chemistry/kit';
+import { structureInfo } from '@/lib/simulations/chemistry/structureInfo';
 import { percentComposition } from '@/lib/simulations/chemistry/practice';
 import { MAX_SAVED, deleteMolecule, renameMolecule, saveMolecule, useSavedMolecules, useSolvedChallenges } from '@/lib/app/myMolecules';
 import styles from './kitButtons.module.css';
@@ -56,13 +57,21 @@ export function SavedPanel({ structure, onLoad }: { structure: Structure; onLoad
 
 export function CheckPanel({ structure }: { structure: Structure }) {
   const result = checkStructure(structure), p = properties(structure), known = structure.atoms.length <= 40 ? identifyMolecule(structure) : null, name = known?.name;
+  const info = known ? structureInfo(structure, known.key) : null;
   const composition = p.mass !== null ? percentComposition(atomCounts(structure)) : [];
   return <div className={kit.stack}>
     <div className={kit.verdict} data-ok={result.ok}>
       <strong>{!structure.atoms.length ? 'Nothing to check yet' : result.ok ? 'Looks like a complete molecule' : 'Not finished yet'}</strong>
       {name && <span>It matches <b>{name}</b>.</span>}
       {known?.fact && <span>{known.fact}</span>}
+      {known?.tip && <span><b>How to recognise it:</b> {known.tip}</span>}
     </div>
+    {info && <dl className={kit.props}>
+      <div><dt>Functional groups</dt><dd>{info.groups.length ? info.groups.join(', ') : 'None (no C=O, OH, NH or similar)'}</dd></div>
+      <div><dt>Rings</dt><dd>{info.rings}</dd></div>
+      {info.unsaturation !== null && <div><dt>Degrees of unsaturation</dt><dd>{info.unsaturation}</dd></div>}
+      {info.isomers.length > 0 && <div><dt>Same formula, different molecule</dt><dd>{info.isomers.slice(0, 8).join(', ')}{info.isomers.length > 8 ? ` and ${info.isomers.length - 8} more` : ''}</dd></div>}
+    </dl>}
     <ul className={kit.checks}>{result.items.map((item) => <li key={item.text} data-kind={item.kind}><i aria-hidden="true">{item.kind === 'good' ? '✓' : '!'}</i>{item.text}</li>)}</ul>
     {structure.atoms.length > 0 && <dl className={kit.props}>
       <div><dt>Formula</dt><dd><Sub text={p.formula} /></dd></div>
