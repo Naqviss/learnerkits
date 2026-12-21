@@ -3,15 +3,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { MoleculeThumbnail } from './BuilderIcon';
 import { formula, subscript, type Structure } from '@/lib/simulations/chemistry/builder';
-import { libraryGroups } from '@/lib/simulations/chemistry/kit';
-import { molecularAliases } from '@/lib/simulations/chemistry/library';
 import {
   atomCounts, challengeGroups, challengeTarget, challenges, checkStructure, identify, identifyMolecule, isBalanced, knownMolecules, missionChecklist, molecule, nextMission, properties, reactionGroups, reactions, sideCounts, solves,
 } from '@/lib/simulations/chemistry/kit';
 import { structureInfo } from '@/lib/simulations/chemistry/structureInfo';
 import { percentComposition } from '@/lib/simulations/chemistry/practice';
 import { MAX_SAVED, deleteMolecule, renameMolecule, saveMolecule, useSavedMolecules, useSolvedChallenges } from '@/lib/app/myMolecules';
-import styles from './kitButtons.module.css';
+import styles from './builder.module.css';
 import kit from './kit.module.css';
 
 type Load = (structure: Structure, name: string) => void;
@@ -212,29 +210,5 @@ export function ReactionsPanel({ onLoad }: { onLoad: Load }) {
     <p className={styles.muted}>A simplified picture: the animation fades between reactants and products and does not show real atom paths.</p>
     <div className={kit.cardActions}>{[...new Set([...reaction.reactants, ...reaction.products].map(([, k]) => k))].map((k) =>
       <button key={k} className={styles.secondary} onClick={() => onLoad(molecule(k).structure, molecule(k).name)}>Open {molecule(k).name} in Builder</button>)}</div>
-  </div>;
-}
-
-/** Every molecule in the library, searchable by name, alias or formula, grouped by kind. */
-export function LibraryPanel({ onLoad }: { onLoad: Load }) {
-  const [query, setQuery] = useState(''), [group, setGroup] = useState('All');
-  const needle = query.toLowerCase().replace(/\s+/g, '');
-  const shown = libraryGroups
-    .filter((g) => group === 'All' || g.group === group)
-    .map((g) => ({ ...g, molecules: g.molecules.filter((m) => !needle || [m.name, ...(molecularAliases[m.name] ?? [])].some((n) => n.toLowerCase().replace(/\s+/g, '').includes(needle)) || formula(m.structure).toLowerCase().includes(needle)) }))
-    .filter((g) => g.molecules.length);
-  return <div className={kit.stack}>
-    <input type="search" className={kit.librarySearch} placeholder="Search: caffeine, aspirin, C2H6O…" aria-label="Search molecules" value={query} onChange={(e) => setQuery(e.target.value)} />
-    <div className={kit.libraryChips} role="group" aria-label="Molecule group">
-      {['All', ...libraryGroups.map((g) => g.group)].map((g) => <button key={g} type="button" aria-pressed={group === g} onClick={() => setGroup(g)}>{g}</button>)}
-    </div>
-    {shown.map((g) => <section key={g.group} aria-label={g.group}>
-      <h3 className={kit.libraryHeading}>{g.group} · {g.molecules.length}</h3>
-      <div className={kit.libraryGrid}>
-        {g.molecules.map((m) => <button key={m.key} type="button" onClick={() => onLoad(m.structure, m.name)}><MoleculeThumbnail structure={m.structure} /><b>{subscript(formula(m.structure))}</b><span>{m.name}</span></button>)}
-      </div>
-    </section>)}
-    {!shown.length && <p className={styles.muted}>No molecule matches “{query}”. Try a name or a formula such as C2H6O.</p>}
-    <p className={styles.muted}>Opening a molecule from the library does not count toward challenges: build it yourself for that.</p>
   </div>;
 }

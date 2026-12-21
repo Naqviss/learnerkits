@@ -71,23 +71,3 @@
 .checklist li[data-done='true'] span { color: var(--muted); }
 .checklist b { font-variant-numeric: tabular-nums; font-size: .8rem; }
 .challenges .checklist li { border: 0; border-radius: 0; background: none; overflow: visible; }
-
-.librarySearch { width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
-.libraryChips { display: flex; flex-wrap: wrap; gap: 6px; }
-.libraryChips button { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; }
-.libraryChips button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
-.libraryHeading { margin: 6px 0 8px; font-size: 13px; color: var(--muted); font-weight: 700; }
-.libraryGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
-.libraryGrid button { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 11px; text-align: center; cursor: pointer; }
-.libraryGrid button:hover { border-color: var(--accent); }
-.libraryGrid b { font-size: 12px; }
-.libraryGrid span { color: var(--muted); overflow-wrap: anywhere; }
-.learn { margin-top: 24px; padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--text); }
-.learn h2 { margin: 0 0 4px; font-size: 20px; }
-.learnIntro { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
-.learnTabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
-.learnTabs button { padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
-.learnTabs button[aria-selected='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
-/* The site's global button style centres text; keep challenge rows left-aligned. */
-.challenges .challengeHead { justify-content: flex-start; text-align: left; }
-.challenges .challengeHead small, .challenges .challengeHead span { text-align: left; }

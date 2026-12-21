@@ -6,10 +6,12 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { moleculeName, molecules, phase } from "@/lib/simulations/chemistry/model";
 import type { SolidStructure } from "@/lib/simulations/chemistry/solidStructures";
 import { bondLengths } from "@/lib/simulations/chemistry/bondLengths";
+import { BuilderIcon } from "./builder/BuilderIcon";
 import { loadSettings, prefersReducedMotion, renderProfile } from "@/lib/settings/storage";
+import { textSprite } from "./textSprite";
 
 export type Attachment = { atom: string; order: number };
-const colors: Record<string, number> = {
+export const atomColors: Record<string, number> = {
   H: 0xe9f2fa, O: 0xf05d70, C: 0x65788e, N: 0x6388ff, F: 0x8cdb95, B: 0xf2bd82,
   Al: 0xc9c2d6, Si: 0xe0c98f, P: 0xffab5e, S: 0xf5db6b, Cl: 0x5fd97a, Ga: 0xd9a8a8, Ge: 0x9fc2c2,
   As: 0xc9a0e0, Se: 0xffb870, Br: 0xb5544f, Sn: 0x8fa3a3, Sb: 0xb98fd1, Te: 0xd9b25e, I: 0xa15fc2, Xe: 0x6bc4d1,
@@ -118,7 +120,7 @@ function structureGeometry(structure: SolidStructure): StructureGeometry {
 // each domain-count's canonical position list, in the order real molecules prefer them
 // (equatorial-first for 5 domains; a trans pair for the second lone pair at 6 domains) —
 // this reproduces the correct idealized geometry for every AXnEm combination up to 6 domains.
-function directionsFor(count: number, lone: number, angleDeg: number): THREE.Vector3[] {
+export function directionsFor(count: number, lone: number, angleDeg: number): THREE.Vector3[] {
   const domains = count + lone;
   const rad = angleDeg * Math.PI / 180;
   if (domains <= 2) return [new THREE.Vector3(-1, 0, 0), new THREE.Vector3(1, 0, 0)].slice(0, count);
@@ -155,25 +157,6 @@ function loneDirectionsFor(count: number, lone: number): THREE.Vector3[] | undef
   return undefined;
 }
 
-// Flat text drawn on a canvas and shown as a camera-facing sprite (atom symbols, angle values).
-function textSprite(text: string, { color = "#ffffff", stroke = "rgba(10,16,28,.85)", height = .42 } = {}) {
-  const canvas = document.createElement("canvas");
-  const context = canvas.getContext("2d");
-  const font = "700 96px Inter, Arial, sans-serif";
-  if (!context) return null;
-  context.font = font;
-  const width = Math.ceil(context.measureText(text).width) + 40;
-  canvas.width = width; canvas.height = 128;
-  context.font = font; context.textAlign = "center"; context.textBaseline = "middle";
-  context.lineJoin = "round"; context.lineWidth = 18; context.strokeStyle = stroke; context.strokeText(text, width / 2, 68);
-  context.fillStyle = color; context.fillText(text, width / 2, 68);
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.colorSpace = THREE.SRGBColorSpace;
-  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: texture, depthWrite: false, transparent: true }));
-  sprite.scale.set(height * width / 128, height, 1);
-  return sprite;
-}
-
 // Which bond pairs to mark with an angle arc, and the label for each. Molecules with up to four
 // domains show their data angle; larger ones show the ideal 90°/120° pair, marked "<" when lone
 // pairs compress it (except shapes such as square planar and linear that stay ideal by symmetry).
@@ -192,7 +175,7 @@ function anglePairs(directions: THREE.Vector3[], m: typeof molecules[number]) {
     .map(({ target, found }) => ({ pair: found, text: target === 180 ? "180°" : label(target) }));
 }
 
-export function MolecularScene({ molecule = 0, attachments, matter, structure, temperature = 25, paused, resetKey }: { molecule?: number; attachments?: Attachment[]; matter?: boolean; structure?: SolidStructure; temperature?: number; paused: boolean; resetKey: number }) {
+export function MolecularScene({ molecule = 0, attachments, matter, structure, temperature = 25, paused, resetKey, onElementSelect }: { onElementSelect?: (symbol: string) => void; molecule?: number; attachments?: Attachment[]; matter?: boolean; structure?: SolidStructure; temperature?: number; paused: boolean; resetKey: number }) {
   const host = useRef<HTMLDivElement>(null);
   const [autoRotate, setAutoRotate] = useState(false);
   const [showLonePairs, setShowLonePairs] = useState(true);
@@ -246,13 +229,18 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
     const rim = new THREE.DirectionalLight(0x7e9fe8, 3); rim.position.set(4, 1, -3); scene.add(rim);
     const model = new THREE.Group(); scene.add(model);
     const sphere = new THREE.SphereGeometry(1, settings.quality === "low" ? 16 : 32, 24);
-    const materials = Object.fromEntries(Object.entries(colors).map(([atom, color]) => [atom, new THREE.MeshStandardMaterial({ color, roughness: .24, metalness: .12 })]));
+    const materials = Object.fromEntries(Object.entries(atomColors).map(([atom, color]) => [atom, new THREE.MeshStandardMaterial({ color, roughness: .24, metalness: .12 })]));
     const bondMaterial = new THREE.MeshStandardMaterial({ color: 0xabc1d3, metalness: .45, roughness: .3 });
+    const selectableAtoms: THREE.Mesh[] = [];
     const particles: THREE.Mesh[] = [];
     // Element symbols sit on the camera-facing side of each atom, so hidden atoms keep hidden labels.
     const labels: { sprite: THREE.Sprite; center: THREE.Vector3; radius: number }[] = [];
     const atom = (element: string, pos: THREE.Vector3, radius: number, labelAtom = true) => {
       const mesh = new THREE.Mesh(sphere, materials[element] ?? materials.H); mesh.position.copy(pos); mesh.scale.setScalar(radius); model.add(mesh);
+      if (onElementSelect) {
+        mesh.userData.symbol = element;
+        selectableAtoms.push(mesh);
+      }
       if (!matter && showLabels && labelAtom) { const sprite = textSprite(element, { height: radius * (element.length > 1 ? .72 : .85) }); if (sprite) { model.add(sprite); labels.push({ sprite, center: pos.clone(), radius }); } }
       return mesh;
     };
@@ -328,6 +316,34 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
         for (const dx of [-.12,.12]) { const electron = new THREE.Mesh(sphere, new THREE.MeshBasicMaterial({ color: 0xd5a9ff })); electron.scale.setScalar(.07); electron.position.copy(lobe.position).addScaledVector(across, dx); model.add(electron); }
       }
     }
+    const canvas = renderer.domElement;
+    const events = new AbortController();
+    if (onElementSelect) {
+      let tap: { id: number; x: number; y: number } | null = null;
+      const options = { signal: events.signal };
+      canvas.addEventListener("pointerdown", (event) => {
+        tap = event.isPrimary && event.button === 0
+          ? { id: event.pointerId, x: event.clientX, y: event.clientY } : null;
+      }, options);
+      canvas.addEventListener("pointermove", (event) => {
+        if (tap && Math.hypot(event.clientX - tap.x, event.clientY - tap.y) > 6) tap = null;
+      }, options);
+      canvas.addEventListener("pointercancel", () => { tap = null; }, options);
+      canvas.addEventListener("pointerup", (event) => {
+        const start = tap;
+        tap = null;
+        if (!start || start.id !== event.pointerId || Math.hypot(event.clientX - start.x, event.clientY - start.y) > 6) return;
+        const rect = canvas.getBoundingClientRect();
+        const pointer = new THREE.Vector2(
+          2 * (event.clientX - rect.left) / rect.width - 1,
+          1 - 2 * (event.clientY - rect.top) / rect.height,
+        );
+        const ray = new THREE.Raycaster();
+        ray.setFromCamera(pointer, camera);
+        const [hit] = ray.intersectObjects(selectableAtoms, false);
+        if (hit) onElementSelect(hit.object.userData.symbol);
+      }, options);
+    }
     const resize = () => { const w = container.clientWidth, h = container.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / Math.max(h, 1); camera.updateProjectionMatrix(); };
     const observer = new ResizeObserver(resize); observer.observe(container); resize();
     let raf = 0, clock = 0, last = performance.now();
@@ -349,10 +365,10 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
       controls.update(); renderer.render(scene,camera); raf=requestAnimationFrame(frame);
     };
     raf=requestAnimationFrame(frame);
-    return () => { cancelAnimationFrame(raf); observer.disconnect(); controls.dispose(); cameraControls.current=null; const geometries = new Set<THREE.BufferGeometry>(); const mats = new Set<THREE.Material>([...Object.values(materials),bondMaterial]); scene.traverse(o=>{ if (o instanceof THREE.Mesh || o instanceof THREE.LineSegments) { geometries.add(o.geometry); (Array.isArray(o.material)?o.material:[o.material]).forEach(m=>mats.add(m)); } if (o instanceof THREE.Sprite) { o.material.map?.dispose(); mats.add(o.material); } }); geometries.add(sphere); geometries.forEach(g=>g.dispose()); mats.forEach(m=>m.dispose()); renderer.dispose(); renderer.domElement.remove(); };
+    return () => { events.abort(); cancelAnimationFrame(raf); observer.disconnect(); controls.dispose(); cameraControls.current=null; const geometries = new Set<THREE.BufferGeometry>(); const mats = new Set<THREE.Material>([...Object.values(materials),bondMaterial]); scene.traverse(o=>{ if (o instanceof THREE.Mesh || o instanceof THREE.LineSegments) { geometries.add(o.geometry); (Array.isArray(o.material)?o.material:[o.material]).forEach(m=>mats.add(m)); } if (o instanceof THREE.Sprite) { o.material.map?.dispose(); mats.add(o.material); } }); geometries.add(sphere); geometries.forEach(g=>g.dispose()); mats.forEach(m=>m.dispose()); renderer.dispose(); renderer.domElement.remove(); };
   // Rebuild geometry only for a changed molecule/build, not for temperature, playback, or the auto-rotate toggle.
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [molecule, attached, matter, structure, resetKey, showLonePairs, showLabels, showAngles, showLengths]);
+  }, [molecule, attached, matter, structure, resetKey, showLonePairs, showLabels, showAngles, showLengths, onElementSelect]);
   const current = molecules[molecule];
-  return <div className="chemMolecular"><div className="chemWebgl" ref={host} role="img" aria-label={matter ? `Water particles: ${phase(temperature)}` : structure ? `${structure.name}, ${structure.family}: ${structure.note}` : `${current.formula} (${moleculeName(current.formula)}) molecular model`} />{!matter && <div className="chemMoleculeCard" aria-hidden="true"><strong>{structure?.formula ?? current.formula}</strong><span>{structure ? `${structure.name} · ${structure.family}` : moleculeName(current.formula)}</span>{structure && <><small>{structure.note}</small><small>Reference distances: {structure.distances.join(" · ")}</small><small>Reference values; model not to scale.</small></>}</div>}{failed && <p className="chemRenderFallback">3D rendering is unavailable on this device. The controls, molecular data, and mission still work.</p>}<div className="chemOrbitBar"><span>Drag to rotate · touch to explore</span><div className="chemZoomGroup"><button aria-pressed={autoRotate} onClick={() => setAutoRotate(v => !v)}>{autoRotate ? "⏸ Auto-rotate" : "↻ Auto-rotate"}</button>{canShowLonePairs && <button aria-pressed={showLonePairs} onClick={() => setShowLonePairs(v => !v)}>{showLonePairs ? "Hide lone pairs" : "Show lone pairs"}</button>}{!matter && <button aria-pressed={showLabels} onClick={() => setShowLabels(v => !v)}>Atom labels</button>}{canShowLonePairs && <button aria-pressed={showAngles} onClick={() => setShowAngles(v => !v)}>Bond angles</button>}{canShowLonePairs && bondLengths[current.formula] && <button aria-pressed={showLengths} onClick={() => setShowLengths(v => !v)}>Bond lengths</button>}<button onClick={() => zoomBy(1 / 1.2)} aria-label="Zoom in">+</button><button onClick={() => zoomBy(1.2)} aria-label="Zoom out">−</button><button onClick={() => cameraControls.current?.reset()}>Reset view</button></div></div></div>;
+  return <div className="chemMolecular"><div className="chemWebgl" ref={host} role="img" aria-label={matter ? `Water particles: ${phase(temperature)}` : structure ? `${structure.name}, ${structure.family}: ${structure.note}` : `${current.formula} (${moleculeName(current.formula)}) molecular model`} />{!matter && <div className="chemMoleculeCard" aria-hidden="true"><strong>{structure?.formula ?? current.formula}</strong><span>{structure ? `${structure.name} · ${structure.family}` : moleculeName(current.formula)}</span>{structure && <><small>{structure.note}</small><small>Reference distances: {structure.distances.join(" · ")}</small><small>Reference values; model not to scale.</small></>}</div>}{failed && <p className="chemRenderFallback">3D rendering is unavailable on this device. The controls, molecular data, and mission still work.</p>}<div className="chemOrbitBar"><span>Drag to rotate · touch to explore</span><div className="chemZoomGroup"><button aria-pressed={autoRotate} onClick={() => setAutoRotate(v => !v)}>Rotate</button>{canShowLonePairs && <button aria-pressed={showLonePairs} onClick={() => setShowLonePairs(v => !v)}>Lone pairs</button>}{!matter && <button aria-pressed={showLabels} onClick={() => setShowLabels(v => !v)}>Labels</button>}{canShowLonePairs && <button aria-pressed={showAngles} onClick={() => setShowAngles(v => !v)}>Angles</button>}{canShowLonePairs && bondLengths[current.formula] && <button aria-pressed={showLengths} onClick={() => setShowLengths(v => !v)}>Lengths</button>}</div></div><div className="stageFabs"><button className="stageFab" onClick={() => zoomBy(1 / 1.2)} aria-label="Zoom in"><BuilderIcon name="zoomIn" /></button><button className="stageFab" onClick={() => zoomBy(1.2)} aria-label="Zoom out"><BuilderIcon name="zoomOut" /></button><button className="stageFab" onClick={() => cameraControls.current?.reset()} aria-label="Reset view"><BuilderIcon name="fit" /></button></div></div>;
 }
