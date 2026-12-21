@@ -5,7 +5,7 @@ import dynamic from "next/dynamic";
 import styles from "./moleculeLibrary.module.css";
 
 function Loader() {
-  return <div className={styles.loader} role="status" aria-live="polite"><span className={styles.spinner} aria-hidden="true" /><span>Loading molecules…</span></div>;
+  return <div className={styles.loader} role="status" aria-live="polite"><img className="brandLogo" src="/learnerkits-logo.svg" width="178" height="38" alt="LearnerKits" /><span className={styles.spinner} aria-hidden="true" /><span>Loading molecules…</span></div>;
 }
 // Loaded on demand (the 3D view pulls in three.js), with the loader showing meanwhile.
 const GeometryLab = dynamic(() => import("@/components/subjects/chemistry/GeometryLab").then((m) => m.GeometryLab), { loading: Loader });
