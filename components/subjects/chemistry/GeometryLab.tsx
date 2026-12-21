@@ -126,6 +126,7 @@ export function GeometryLab() {
         <button className={styles.textButton} onClick={() => { if (lib) scene.current?.fit(); else { setIndex(0); setResetKey((key) => key + 1); } }}>Reset</button>
       </header>
 
+      <div className={styles.colTop}>
       <div className={styles.switchRow}>
         <a className={styles.switcher} href="/en/simulations/molecular-geometry-3d" onClick={(e) => { e.preventDefault(); history.pushState(null, "", window.location.pathname); window.dispatchEvent(new HashChangeEvent("hashchange")); }}>
           <span><strong>{title}</strong><small>{subtitle}</small></span>
@@ -134,6 +135,8 @@ export function GeometryLab() {
 
       </div>
 
+      </div>
+      <div className={styles.colMain}>
       <section className={`kitStage ${styles.stage}`} aria-label="3D model">
         {lib
           ? <BuilderScene ref={scene} fitKey={resetKey} structure={lib.structure} selected={null} measured={[]} representation="Ball & stick" labels={false} rotate={!element} moveAtoms={false} onMove={() => {}} onPick={(id) => { const atom = lib.structure.atoms.find((a) => a.id === id); if (atom) selectElement(atom.element); }} onBond={() => {}} />
@@ -144,7 +147,9 @@ export function GeometryLab() {
           </button>)}
         </div>
       </section>
+      </div>
 
+      <div className={styles.colSide2}>
       <dl className={styles.facts}>
         {facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
       </dl>
@@ -154,6 +159,7 @@ export function GeometryLab() {
         {(reference || lib) && <Link className={styles.edit} href={lib ? `/en/simulations/molecule-builder-3d#molecule=${encodeURIComponent(lib.key)}` : `/en/simulations/molecule-builder-3d#molecule=${reference!.slug}`}>
           <BuilderIcon name="attach" /> Edit in Builder
         </Link>}
+      </div>
       </div>
 
       <ElementSheet symbol={element ? element.symbol : null} locale="en" onClose={() => selectElement(null)} />

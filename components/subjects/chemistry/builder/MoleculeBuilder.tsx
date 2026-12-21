@@ -190,6 +190,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         catch (error) { setMessage(error instanceof Error ? error.message : 'Import failed.'); }
       }} />
 
+    <div className={styles.colMain}>
     <section className={styles.viewport} aria-label="Molecule model">
       <BuilderScene ref={scene} fitKey={fitKey} structure={structure} selected={selected} measured={measured} representation={representation} labels={labels} rotate={rotate} moveAtoms={tool === 'Move'}
         onMove={(moves) => { edit({ ...structure, atoms: structure.atoms.map((a) => { const move = moves.find((m) => m.id === a.id); return move ? { ...a, position: move.position } : a; }) }, 'Atom moved.'); setSelected(moves[0].id); }}
@@ -243,7 +244,9 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         <button className={styles.iconButton} onClick={() => setFocusChallenge(null)} aria-label="Hide mission"><BuilderIcon name="close" /></button>
       </div>;
     })()}
+    </div>
 
+    <div className={styles.colSide}>
     <div className={styles.tabs} role="tablist" aria-label="Builder panels">
       {panels.map(({ id, icon }) => <button key={id} role="tab" aria-selected={panel === id} onClick={() => setPanel(id)}>
         <BuilderIcon name={icon} /><span>{id}{id === 'Atoms' && structure.atoms.length > 0 && <i>{structure.atoms.length}</i>}</span>
@@ -333,6 +336,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         onStart={() => { edit(emptyStructure, 'Empty workspace. Build your answer. Your checklist stays in Challenges.'); setSelected(null); setPanel('Build'); }} />}
 
     </section>
+    </div>
 
     <AppSheet open={sheet === 'menu'} title="Options" onClose={() => setSheet(null)}><div className={styles.sheetContent}>
       <p className={styles.muted}>{saved}</p>

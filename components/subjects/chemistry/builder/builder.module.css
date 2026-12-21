@@ -215,3 +215,13 @@
 .atomEditor { display: grid; gap: 10px; padding: 4px 12px 14px; }
 .compareBox { padding: 0 10px 12px; }
 .atomList .atomRow { width: 100%; }
+
+/* Wide screens (web): stage and tools on the left, tabbed panels on the right. Phones keep the single column. */
+.colMain, .colSide { display: contents; }
+@media (min-width: 1000px) {
+  .page { grid-template-columns: minmax(0, 1.25fr) minmax(380px, 1fr); align-items: start; gap: 14px 22px; padding: 8px 0 18px; }
+  .appBar { grid-column: 1 / -1; }
+  .colMain { display: grid; gap: 10px; grid-column: 1; position: sticky; top: 12px; }
+  .colMain .viewport { height: clamp(420px, 62svh, 660px); }
+  .colSide { display: grid; gap: 10px; grid-column: 2; min-width: 0; }
+}

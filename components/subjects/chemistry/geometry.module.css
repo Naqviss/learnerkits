@@ -56,3 +56,15 @@
 .source { color: var(--muted); font-size: .78rem !important; }
 .source a { color: var(--accent); }
 .aboutLink { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 8px; border-radius: 26px; background: var(--accent); color: #fff; font-weight: 750; }
+
+/* Wide screens (web): the model on the left, its name and facts on the right. Phones keep the single column. */
+.colTop, .colMain, .colSide2 { display: contents; }
+@media (min-width: 1000px) {
+  .page { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr); grid-template-rows: auto auto 1fr; align-items: start; gap: 14px 22px; height: auto; min-height: 0; overflow: visible; padding: 8px 0 18px; }
+  .appBar { grid-column: 1 / -1; }
+  .colMain { display: flex; flex-direction: column; grid-column: 1; grid-row: 2 / span 2; }
+  .colMain .stage { flex: none; height: clamp(440px, 66svh, 700px); }
+  .colTop { display: block; grid-column: 2; grid-row: 2; }
+  .colSide2 { display: grid; gap: 12px; grid-column: 2; grid-row: 3; align-content: start; }
+  .facts div { min-height: 58px; }
+}
