@@ -26,4 +26,4 @@ export type SimulationContent = {
 };
 
 /** Date the simulation reference content was last reviewed; used for dateModified and the visible "Updated" label. */
-export const simulationContentUpdated = "2026-11-21";
+export const simulationContentUpdated = "2026-12-21";

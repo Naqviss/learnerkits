@@ -20,17 +20,19 @@ import ArticlesPage from "@/app/[locale]/articles/page";
 
 const environmentalArticle = "environmental-science-climate-simulations-for-students";
 const thirdWave = new Set(["how-to-teach-molecules-with-a-3d-molecule-kit"]);
+const updateNote = "whats-new-in-the-molecule-kit";
 const secondWave = new Set(["virtual-labs-vs-real-labs-what-students-learn", "ai-tutor-vs-teacher-vs-textbook-vs-simulation", "learn-physics-without-memorizing-formulas", "why-does-the-moon-change-shape", "climate-change-explained-interactive-experiments"]);
 
 describe("article publishing", () => {
-  it("publishes eighteen distinct articles with the requested category lengths and navigable sections", () => {
-    expect(articles).toHaveLength(18);
-    expect(new Set(articles.map((article) => article.slug)).size).toBe(18);
+  it("publishes nineteen distinct articles with the requested category lengths and navigable sections", () => {
+    expect(articles).toHaveLength(19);
+    expect(new Set(articles.map((article) => article.slug)).size).toBe(19);
     expect(articles.filter((article) => article.category === "AI in Education")).toHaveLength(6);
-    expect(articles.filter((article) => article.category === "Educational Technology")).toHaveLength(8);
+    expect(articles.filter((article) => article.category === "Educational Technology")).toHaveLength(9);
     expect(articles.filter((article) => article.category === "Science Concepts")).toHaveLength(4);
     for (const article of articles) {
-      expect(article.wordCount, article.slug).toBeGreaterThanOrEqual(1500);
+      // The product update note is a short article; the guides are long.
+      expect(article.wordCount, article.slug).toBeGreaterThanOrEqual(article.slug === "whats-new-in-the-molecule-kit" ? 1000 : 1500);
       expect(article.sections.length).toBeGreaterThanOrEqual(6);
       expect(new Set(article.sections.map((section) => section.id)).size).toBe(article.sections.length);
       expect(article.sections.every((section) => section.id && section.body)).toBe(true);
@@ -47,7 +49,7 @@ describe("article publishing", () => {
     }
     for (const article of articles) {
       expect(html).toContain(`/en/articles/${article.slug}`);
-      expect(article.publishedAt).toBe(article.slug === environmentalArticle ? "2026-12-05" : thirdWave.has(article.slug) ? "2026-10-04" : secondWave.has(article.slug) ? "2026-09-27" : article.category === "AI in Education" ? "2026-09-25" : "2026-09-26");
+      expect(article.publishedAt).toBe(article.slug === environmentalArticle ? "2026-12-05" : article.slug === updateNote ? "2026-12-21" : thirdWave.has(article.slug) ? "2026-10-04" : secondWave.has(article.slug) ? "2026-09-27" : article.category === "AI in Education" ? "2026-09-25" : "2026-09-26");
       expect(articleJsonLd(article).articleSection).toBe(article.category);
     }
   });
@@ -90,7 +92,7 @@ describe("article publishing", () => {
   it("lists only English article URLs in the sitemap and discovery file", async () => {
     const entries = sitemap().filter((entry) => entry.url.includes("/articles"));
     const guide = await (await GET()).text();
-    expect(entries).toHaveLength(19);
+    expect(entries).toHaveLength(20);
     for (const article of articles) {
       const url = localizedUrl("en", `/articles/${article.slug}`);
       expect(entries.find((entry) => entry.url === url)?.lastModified).toBe(article.updatedAt);
@@ -101,7 +103,7 @@ describe("article publishing", () => {
   });
 
   it("ships distinct, compressed WebP files with the dimensions advertised in HTML and social metadata", async () => {
-    expect(new Set(Object.values(articleImages).map((image) => image.src)).size).toBe(18);
+    expect(new Set(Object.values(articleImages).map((image) => image.src)).size).toBe(19);
     for (const image of Object.values(articleImages)) {
       for (const [src, width, height] of [[image.src, image.width, image.height], [image.smallSrc, 640, 427], [image.socialSrc, 1200, 630]] as const) {
         const file = join(process.cwd(), "public", src);

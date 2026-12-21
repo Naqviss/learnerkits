@@ -75,8 +75,8 @@ export const simulationDescriptions: Record<string, string> = {
   // Chemistry
   "gas-law-lab": "Squeeze a sealed gas to test PV = nRT: halve the volume from 25 L to 12.5 L and the pressure doubles from about 100 kPa. Then change the temperature.",
   "reaction-rate-lab": "Does a 10 K rise double a reaction's rate? Change the temperature and add a catalyst, then compare rate constants, half-lives and energy profiles.",
-  "molecular-geometry-3d": "Predict molecular shapes with VSEPR theory in 3D. Count bonds and lone pairs, then compare methane's 109.5° with ammonia and many other molecules.",
-  "molecule-builder-3d": "Build molecules in 3D from all 118 elements with single, double and triple bonds. Live valence checks show when each atom has the right bonds.",
+  "molecular-geometry-3d": "Browse 474 molecules in 3D and predict shapes with VSEPR theory. Count bonds and lone pairs, compare methane's 109.5° with ammonia, and open crystals too.",
+  "molecule-builder-3d": "Build molecules in 3D from all 118 elements with single, double and triple bonds. Valence checks, a molecule identifier, challenges and file export included.",
   "chemical-bonding": "Pair atoms such as Na + Cl or H + Cl and watch electrons transfer or share. Classify each bond as ionic, polar covalent or nonpolar covalent.",
   "acid-base-ph": "Change acid concentration and watch pH shift one unit per tenfold dilution. Compare strong HCl with weak acetic acid at the same concentration.",
   "neutralization-station": "Add NaOH to HCl in 5 mL, 1 mL and 0.05 mL steps to reach a neutral endpoint without overshooting, and watch H⁺ and OH⁻ ions form water.",

@@ -166,7 +166,7 @@ const editorial: Record<string, TopicEditorial> = {
     answer: "Molecular geometry depends on how electron groups arrange around a central atom. VSEPR reasoning predicts that electron groups spread out to reduce repulsion; lone pairs can change the observable molecular shape.",
     whyItMatters: "Rotating a molecule makes the difference between electron-domain geometry and molecular geometry easier to see.",
     investigate: ["Count bonding and lone-pair domains around the central atom.", "Compare electron geometry with the positions of bonded atoms.", "Rotate the 3D model and identify bond angles that differ from ideal values."],
-    method: ["Choose a molecule and draw its Lewis structure.", "Count electron domains and predict the geometry.", "Use the model to check the shape and explain lone-pair effects."],
+    method: ["Search the molecule library and open a molecule; draw its Lewis structure first.", "Count electron domains and predict the geometry.", "Use the 3D model, bond angles and lone pairs to check the shape and explain lone-pair effects."],
     modelNote: "The model uses idealized ball-and-stick geometry; bond lengths, angles, and electron density are not to scale.",
     faq: [
       { q: "What does VSEPR stand for?", a: "Valence Shell Electron Pair Repulsion: electron groups around a central atom arrange to minimize repulsion." },

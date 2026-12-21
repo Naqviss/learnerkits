@@ -18,10 +18,12 @@ import { physicsWithoutFormulas } from "./content/physics-without-formulas";
 import { moonPhases } from "./content/moon-phases";
 import { climateExperiments } from "./content/climate-experiments";
 import { environmentalScienceClimateSimulations } from "./content/environmental-science-climate-simulations";
+import { moleculeKitWhatsNew } from "./content/molecule-kit-whats-new";
 import { moleculeKitTeaching } from "./content/molecule-kit-teaching";
 
 const bodies: Record<ArticleSlug, string> = {
   "environmental-science-climate-simulations-for-students": environmentalScienceClimateSimulations,
+  "whats-new-in-the-molecule-kit": moleculeKitWhatsNew,
   "how-to-teach-molecules-with-a-3d-molecule-kit": moleculeKitTeaching,
   "virtual-labs-vs-real-labs-what-students-learn": virtualVsRealLabs,
   "ai-tutor-vs-teacher-vs-textbook-vs-simulation": learningTools,

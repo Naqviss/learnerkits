@@ -48,7 +48,7 @@ LearnerKits is an education platform with interactive labs and practical science
 - [Teacher Kit](${siteUrl}/en/teacher-kit): Lesson planner, question papers, class assignments and marking for science teachers.
 - [About](${siteUrl}/en/about)
 - [Environmental city builder game guide](${siteUrl}/en/guides/environmental-city-builder): Illustrated controls, drag-and-drop instructions, baseline comparisons and investigations for all ten environmental labs.
-- [Molecule Kit](${siteUrl}/en/molecule-kit): Free 3D molecule builder and molecular geometry (VSEPR) lab for students, tutors, and teachers.
+- [Molecule Kit](${siteUrl}/en/molecule-kit): Free 3D molecule builder and molecular geometry (VSEPR) lab for students, tutors, and teachers, with a searchable library of 474 molecules, ions and crystals, a Builder that names the molecule you build, 347 build challenges and 110 reaction animations.
 - [VSEPR shapes chart](${siteUrl}/en/molecules): Molecular geometry, electron geometry, bond angles, and hybridization for every common VSEPR class, with ${moleculeReferences.length} molecules and ions as rotatable 3D models.
 - [Embed simulations for a school or institute](${siteUrl}/en/faq#embed-simulations): Public simulations offer iframe embed code through Share.
 - [Cite a LearnerKits article](${siteUrl}/en/faq#cite-articles): Use the specific article’s title, publication date, author, and direct URL.
