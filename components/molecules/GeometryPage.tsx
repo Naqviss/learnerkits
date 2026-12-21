@@ -1,8 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { GeometryLab } from "@/components/subjects/chemistry/GeometryLab";
-import { MoleculeScreen } from "./MoleculeScreen";
+import dynamic from "next/dynamic";
+import styles from "./moleculeLibrary.module.css";
+
+function Loader() {
+  return <div className={styles.loader} role="status" aria-live="polite"><span className={styles.spinner} aria-hidden="true" /><span>Loading molecules…</span></div>;
+}
+// Loaded on demand (the 3D view pulls in three.js), with the loader showing meanwhile.
+const GeometryLab = dynamic(() => import("@/components/subjects/chemistry/GeometryLab").then((m) => m.GeometryLab), { loading: Loader });
+const MoleculeScreen = dynamic(() => import("./MoleculeScreen").then((m) => m.MoleculeScreen), { loading: Loader });
 
 const opensModel = () => /(^|&)(molecule|library|solid)=/.test(window.location.hash.slice(1)) || /[?&](molecule|library|solid)=/.test(window.location.search);
 
@@ -19,6 +26,6 @@ export function GeometryPage() {
     window.addEventListener("popstate", read);
     return () => { window.removeEventListener("hashchange", read); window.removeEventListener("popstate", read); };
   }, []);
-  if (model === null) return null;
+  if (model === null) return <Loader />;
   return <div className="moleculeKit">{model ? <GeometryLab /> : <MoleculeScreen />}</div>;
 }
