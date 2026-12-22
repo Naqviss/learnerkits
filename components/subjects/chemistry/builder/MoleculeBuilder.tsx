@@ -113,11 +113,17 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
         setSelected(null); openChallenges(); setFocusChallenge(challenge.id);
         setMessage(`${challenge.title}: ${challenge.task}`);
       }
-      // "Build with X" from the periodic table (#element=Fe) picks that element in the Elements panel.
-      const linked = elementBySymbol[new URLSearchParams(window.location.hash.slice(1)).get('element') ?? ''];
+      // "Build with X" from the periodic table (#element=Fe) starts a fresh workspace with that element placed
+      // as the first atom. The previous work stays reachable with Undo.
+      const linked = elementBySymbol[hash.get('element') ?? ''];
       if (linked) {
         window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
-        setElement(linked.symbol); setPanel('Build'); setMessage(`${linked.name} selected. Tap Add or Attach.`);
+        const first = addAtom(emptyStructure, linked.symbol, null, 1);
+        const before = restored?.atoms.length ? restored : null;
+        skipCheck.current = true;
+        setHistory({ past: before ? [before] : [], present: first, future: [] });
+        setSelected(first.atoms[0]?.id ?? null); setFitKey((k) => k + 1);
+        setElement(linked.symbol); setPanel('Build'); setMessage(`${linked.name} placed. Pick another element and tap Attach to build on it. Undo brings back your earlier work.`);
       }
     } catch { setMessage('Saved work could not be restored.'); }
     setReady(true);

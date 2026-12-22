@@ -8,7 +8,7 @@ import { useSavedMolecules, useSolvedChallenges } from "@/lib/app/myMolecules";
 import {
   badges, bestStreak, currentStreak, dailyChallenge, saveReminder, useActivityDays, useBalanced, useCardBook, useDailyBuilds, useExamLog, usePracticeDays, useReminder,
 } from "@/lib/app/progress";
-import { allowReminders, remindersSupported, scheduleReminders } from "@/lib/app/reminders";
+import { allowReminders, remindersSupported, scheduleReminders, sendTestReminder } from "@/lib/app/reminders";
 import { challengeTarget } from "@/lib/simulations/chemistry/kit";
 import { decks, deckStats, MASTERED_BOX } from "@/lib/simulations/chemistry/practice";
 import { moleculeReferences, type MoleculeReference } from "@/lib/seo/molecules";
@@ -146,7 +146,14 @@ export function ReminderCard() {
   const [supported, setSupported] = useState(false), [note, setNote] = useState("");
   useEffect(() => { setSupported(remindersSupported()); }, []);
   // Rebook the next 14 days on every visit, so the reminders never run out.
-  useEffect(() => { if (supported) void scheduleReminders(reminder).catch(() => {}); }, [supported, reminder]);
+  useEffect(() => {
+    if (!supported) return;
+    const book = () => void scheduleReminders(reminder).catch(() => {});
+    book();
+    const onShow = () => { if (document.visibilityState === "visible") book(); };
+    document.addEventListener("visibilitychange", onShow);
+    return () => document.removeEventListener("visibilitychange", onShow);
+  }, [supported, reminder]);
   if (!supported) return null;
   async function toggle() {
     if (reminder.on) { saveReminder({ ...reminder, on: false }); setNote(""); return; }
@@ -162,6 +169,7 @@ export function ReminderCard() {
         {times.map((t) => <option key={`${t.hour}:${t.minute}`} value={`${t.hour}:${t.minute}`}>{label(t.hour, t.minute)}</option>)}
       </select>
     </label>}
+    {reminder.on && <button type="button" className={styles.linkBtn} onClick={async () => setNote((await sendTestReminder().catch(() => false)) ? "Test sent. It should appear in about 5 seconds; lock the screen or leave the app to see it." : "Allow notifications for Molecule Kit in Android Settings to get reminders.")}>Send a test reminder</button>}
     {note && <p className={styles.muted} role="status">{note}</p>}
   </section>;
 }

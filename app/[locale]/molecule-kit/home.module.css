@@ -76,3 +76,7 @@
 :is(.card, .tiles, .progress) :is(a, button, select):focus-visible { outline: 3px solid #a5b2ef; outline-offset: 2px; }
 @media (min-width: 760px) { .extras { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; } }
 @media (max-width: 759px) { .extras { display: grid; gap: 12px; } }
+
+.linkBtn { justify-self: start; min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--accent, #4b3fd8); font: inherit; font-size: .85rem; font-weight: 700; text-decoration: underline; }
+
+.groupLabel { margin: 18px 4px 2px; color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }

@@ -158,6 +158,7 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
 
       </div>
     </header>
+    <h2 className={home.groupLabel}>Today</h2>
     {day > 0 && <ProgressBar day={day} shapesAnswered={log.answered} shapeDoneToday={log.day === day} />}
 
     <section className={styles.hero} aria-labelledby="challenge-title">
@@ -196,6 +197,7 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
       <MoleculeOfTheDay day={day} locale={locale} />
     </div>}
 
+    <h2 className={home.groupLabel}>Keep going</h2>
     <Link className={styles.continue} href={`/${locale}/simulations/molecule-builder-3d`}>
       <span className={styles.thumb}>{saved ? <MoleculeThumbnail structure={saved} /> : <BuilderIcon name="new" />}</span>
       <span className={styles.continueText}>
@@ -207,8 +209,10 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
     </Link>
 
     {day > 0 && <PracticeTiles day={day} locale={locale} />}
+
     <ReminderCard />
 
+    <h2 className={home.groupLabel}>Explore</h2>
     <div className={styles.library}>
     <section className={styles.section} aria-labelledby="shapes-title">
       <div className={styles.sectionHead}><h2 id="shapes-title">Explore by shape</h2><span>{shapeGroup.molecules.length} molecules</span></div>

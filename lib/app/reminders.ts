@@ -40,8 +40,24 @@ export async function scheduleReminders(r: Reminder, now = new Date()) {
       id: BASE_ID + notifications.length,
       title: "Today's molecule challenge",
       body: `${challenge.title}, then answer the daily shape question. Keep your streak going.`,
-      schedule: { at, allowWhileIdle: false },
+      smallIcon: "ic_molecule",
+      // allowWhileIdle lets Android deliver it while the phone is dozing; without it the alarm can slip by hours or never fire.
+      schedule: { at, allowWhileIdle: true },
     });
   }
   await notes.schedule({ notifications });
+}
+
+/** Shows a notification a few seconds from now so the person can check reminders work on their phone. */
+export async function sendTestReminder(): Promise<boolean> {
+  if (!remindersSupported() || !(await allowReminders())) return false;
+  const notes = await plugin();
+  await notes.schedule({ notifications: [{
+    id: BASE_ID + 50,
+    title: "Molecule Kit reminder test",
+    body: "This is how your daily reminder will look.",
+    smallIcon: "ic_molecule",
+    schedule: { at: new Date(Date.now() + 5000), allowWhileIdle: true },
+  }] });
+  return true;
 }

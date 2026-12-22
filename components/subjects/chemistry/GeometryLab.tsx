@@ -137,7 +137,7 @@ export function GeometryLab() {
       <section className={`kitStage ${styles.stage}`} aria-label="3D model">
         {lib
           ? <BuilderScene ref={scene} fitKey={resetKey} structure={lib.structure} selected={null} measured={[]} representation="Ball & stick" labels={false} rotate={!element} moveAtoms={false} onMove={() => {}} onPick={(id) => { const atom = lib.structure.atoms.find((a) => a.id === id); if (atom) selectElement(atom.element); }} onBond={() => {}} />
-          : <MolecularScene molecule={solid ? 0 : index} structure={solid} onElementSelect={selectElement} paused={Boolean(element)} resetKey={resetKey} />}
+          : <MolecularScene molecule={solid ? 0 : index} structure={solid} onElementSelect={selectElement} paused={Boolean(element)} resetKey={resetKey} rotateByDefault />}
         <div className={styles.colours} role="group" aria-label="Element details">
           {symbols.map((item) => <button key={item} aria-haspopup="dialog" aria-label={`About ${elementBySymbol[item]?.name ?? item}`} onClick={() => selectElement(item)}>
             <i aria-hidden="true" style={{ background: `#${(atomColors[item] ?? 0xe9f2fa).toString(16).padStart(6, "0")}` }} />{item}
