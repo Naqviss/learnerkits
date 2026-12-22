@@ -3,8 +3,8 @@
 import { useState, type CSSProperties } from "react";
 import { compareGroups, groupInfos } from "@/lib/simulations/chemistry/groups";
 import { atomicMass } from "@/lib/simulations/chemistry/kit";
-import { elementBySymbol, elements, familyColors, neutralValences } from "@/lib/simulations/chemistry/elements";
-import { moleculeReferences } from "@/lib/seo/molecules";
+import { elementBySymbol, elements, familyColors } from "@/lib/simulations/chemistry/elements";
+import { elementProperties } from "@/lib/simulations/chemistry/elementProperties";
 import { block, valence } from "./ElementSheet";
 import styles from "./elementComparisons.module.css";
 
@@ -21,8 +21,10 @@ const properties: { label: string; value: (element: Element) => string | number 
   { label: "Group", value: (e) => fBlock(e) ? "—" : e.column },
   { label: "Block", value: (e) => `${block(e)}-block` },
   { label: "Valence electrons", value: (e) => valence(e) ?? "—" },
-  { label: "Usual bonds", value: (e) => neutralValences[e.symbol]?.join(" or ") ?? "—" },
-  { label: "In app molecules", value: (e) => moleculeReferences.filter((m) => m.center === e.symbol || m.outer === e.symbol).length },
+  { label: "Electronegativity", value: (e) => elementProperties[e.symbol]?.electronegativity?.toFixed(2) ?? "—" },
+  { label: "Ionization potential", value: (e) => { const v = elementProperties[e.symbol]?.ionization; return v ? `${v} kJ/mol` : "—"; } },
+  { label: "Atomic size", value: (e) => { const v = elementProperties[e.symbol]?.radius; return v ? `${v} pm` : "—"; } },
+  { label: "Oxidation states", value: (e) => elementProperties[e.symbol]?.oxidation.join(", ") || "—" },
 ];
 
 const tone = (e: Element) => ({ "--tone": familyColors[e.family] }) as CSSProperties;
@@ -105,7 +107,7 @@ export function ElementComparisons({ first, second, onChange }: { first: string;
             })}
           </tbody>
         </table>
-        <p className={styles.note}>Bold values differ. Atomic mass uses standard atomic weights; usual bonds is for neutral atoms in the Builder.</p>
+        <p className={styles.note}>Bold values differ. Atomic mass uses standard atomic weights. Electronegativity is on the Pauling scale; ionization potential is the first ionization energy; atomic size is the covalent radius (1 pm = 10⁻¹² m); oxidation states are the common ones. A dash means no value is defined or measured.</p>
       </> : <>
         <p className={styles.note}>Pick two elements, or tap an element in the Table and choose Compare. Try one of these:</p>
         <div className={styles.examples}>{examples.map(([a, b, text]) => <button key={a + b} type="button" onClick={() => onChange(a, b)}><b>{a} · {b}</b><small>{text}</small></button>)}</div>
