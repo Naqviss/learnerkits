@@ -547,6 +547,8 @@ export function parseXYZ(text: string): Structure {
   const lines = text.replace(/\r/g, '').split('\n');
   const count = Number.parseInt(lines[0] ?? '', 10);
   if (!Number.isInteger(count) || count < 1) throw new Error('This does not look like an XYZ file.');
+  // Checked before any work is done: bond-guessing below compares every pair of atoms.
+  if (count > MAX_ATOMS) throw new Error(`Too many atoms (${MAX_ATOMS} is the limit).`);
   const atoms = lines.slice(2, 2 + count).map((line) => {
     const [el, x, y, z] = line.trim().split(/\s+/), p = [x, y, z].map(Number) as Position;
     if (!el || p.some((v) => !Number.isFinite(v) || Math.abs(v) > 1000)) throw new Error('A line in the XYZ file is not valid.');
@@ -568,6 +570,7 @@ export function parseMol(text: string): Structure {
   const head = lines[3] ?? '';
   const na = Number.parseInt(head.slice(0, 3), 10), nb = Number.parseInt(head.slice(3, 6), 10);
   if (!Number.isInteger(na) || !Number.isInteger(nb) || na < 1) throw new Error('This does not look like a MOL file.');
+  if (na > MAX_ATOMS || nb > 1000) throw new Error(`Too many atoms or bonds (${MAX_ATOMS} atoms and 1000 bonds are the limit).`);
   const atoms = lines.slice(4, 4 + na).map((line) => {
     const p = [line.slice(0, 10), line.slice(10, 20), line.slice(20, 30)].map(Number) as Position, element = line.slice(31, 34).trim();
     if (p.some((v) => !Number.isFinite(v) || Math.abs(v) > 1000)) throw new Error('An atom line in the MOL file is not valid.');
