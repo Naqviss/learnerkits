@@ -251,3 +251,14 @@ describe("60-question quiz round", () => {
     expect(used.size).toBe(60);
   });
 });
+
+describe("imports of oversized files", () => {
+  it("rejects an XYZ or MOL file over the atom limit straight away, without comparing every pair of atoms", () => {
+    const n = 20000;
+    const xyz = `${n}\nx\n` + Array.from({ length: n }, (_, i) => `C ${i % 100} ${Math.floor(i / 100)} 0`).join("\n");
+    const start = Date.now();
+    expect(() => parseXYZ(xyz)).toThrow(/Too many atoms/);
+    expect(() => parseMol("x\n\n\n999  0  0  0  0  0            999 V2000\n")).toThrow(/Too many atoms/);
+    expect(Date.now() - start).toBeLessThan(1000);
+  });
+});
