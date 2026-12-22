@@ -11,6 +11,7 @@ const crawlers = [
   "ClaudeBot", "Claude-SearchBot", "Claude-User",
   "PerplexityBot", "Perplexity-User",
   "Google-Extended", "Applebot-Extended", "Meta-ExternalAgent", "Amazonbot", "DuckAssistBot", "MistralAI-User", "CCBot",
+  "anthropic-ai", "Claude-Web", "cohere-ai", "YouBot", "Google-CloudVertexBot",
 ];
 
 export default function robots(): MetadataRoute.Robots {

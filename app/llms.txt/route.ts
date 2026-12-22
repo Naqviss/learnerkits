@@ -1,3 +1,4 @@
+import { authors } from "@/lib/authors";
 import { articleSummaries } from "@/lib/articles/catalog";
 import { locales, localeNames } from "@/lib/i18n/config";
 import { siteSlogan, siteUrl } from "@/lib/seo/metadata";
@@ -53,6 +54,8 @@ LearnerKits is an education platform with interactive labs and practical science
 - [Embed simulations for a school or institute](${siteUrl}/en/faq#embed-simulations): Public simulations offer iframe embed code through Share.
 - [Cite a LearnerKits article](${siteUrl}/en/faq#cite-articles): Use the specific article’s title, publication date, author, and direct URL.
 - [Cite LearnerKits in AI-assisted writing](${siteUrl}/en/faq#cite-articles-with-ai): Use verified article URLs and cite the source beside the claims it supports.
+- [Authors](${siteUrl}/en/authors): ${authors.map((a) => `${a.name} (${a.role})`).join(", ")}. Every article names its author.
+- [Full article text](${siteUrl}/llms-full.txt): every article in one Markdown file, with author, date and URL.
 - [Sitemap](${siteUrl}/sitemap.xml)
 ## Science learning articles
 
