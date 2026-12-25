@@ -134,12 +134,16 @@ export type SyllabusKey = keyof typeof syllabi;
 export type Level = { id: string; name: string; detail: string };
 export type Board = { id: string; name: string; short: string; sub: string; icon: string; color: string; levels: Level[] };
 
-export const boards: Board[] = [
+// Every board LearnerKits has mapped. Only the boards in activeBoardIds are offered on the site; the
+// others keep their syllabus data so they can be switched back on later.
+const allBoards: Board[] = [
   { id: "cambridge", name: "Cambridge International", short: "Cambridge", sub: "IGCSE, O Level, AS & A Level", icon: "C", color: "#245bff", levels: [{ id: "igcse", name: "IGCSE", detail: "International General Certificate" }, { id: "olevel", name: "O Level", detail: "Cambridge O Level" }, { id: "as", name: "AS Level", detail: "Advanced Subsidiary" }, { id: "a", name: "A Level", detail: "Advanced Level (AS + A2)" }] },
   { id: "pearson", name: "Pearson Edexcel", short: "Edexcel", sub: "GCSE, International GCSE and IAL", icon: "E", color: "#6f45d8", levels: [{ id: "igcse", name: "International GCSE", detail: "Edexcel International GCSE" }, { id: "gcse", name: "GCSE", detail: "UK General Certificate" }, { id: "ias", name: "International AS", detail: "IAL Units 1–3" }, { id: "ial", name: "International A Level", detail: "IAL Units 1–6" }] },
   { id: "aqa", name: "AQA", short: "AQA", sub: "GCSE, AS & A Level", icon: "A", color: "#d96532", levels: [{ id: "gcse", name: "GCSE", detail: "Grades 9–1" }, { id: "as", name: "AS Level", detail: "Advanced Subsidiary" }, { id: "a", name: "A Level", detail: "Advanced Level" }] },
   { id: "ib", name: "International Baccalaureate", short: "IB", sub: "Diploma Programme SL & HL", icon: "IB", color: "#269353", levels: [{ id: "dp-sl", name: "Diploma · SL", detail: "Standard Level" }, { id: "dp-hl", name: "Diploma · HL", detail: "Higher Level" }] },
 ];
+export const activeBoardIds: readonly string[] = ["cambridge", "pearson"];
+export const boards: Board[] = allBoards.filter((board) => activeBoardIds.includes(board.id));
 
 export type Subject = { id: string; name: string; icon: string; color: string; desc: string; soon?: boolean };
 export const subjects: Subject[] = [

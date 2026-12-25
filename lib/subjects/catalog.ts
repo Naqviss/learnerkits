@@ -7,7 +7,11 @@ export type SubjectSlug = (typeof subjectSlugs)[number];
 
 // Keep hidden subjects in the catalog so their work can resume without data loss.
 // Remove a slug from this set when it is ready to be published again.
-export const hiddenSubjectSlugs: ReadonlySet<SubjectSlug> = new Set(["biology"]);
+// Subjects in local testing show on `npm run dev` only; production builds keep them hidden.
+// Biology still needs written page content before it can go live.
+const localTestingSubjects: readonly SubjectSlug[] = ["biology"];
+const showLocalTesting = process.env.NODE_ENV === "development";
+export const hiddenSubjectSlugs: ReadonlySet<SubjectSlug> = new Set<SubjectSlug>(showLocalTesting ? [] : localTestingSubjects);
 export const visibleSubjectSlugs = subjectSlugs.filter((slug) => !hiddenSubjectSlugs.has(slug));
 // Published for visitors and linked internally, but kept out of Google: the subject page and its
 // simulation pages carry a googlebot noindex and stay out of the sitemap and llms.txt (Bing may list

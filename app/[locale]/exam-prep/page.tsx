@@ -69,7 +69,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
 
     <section className={`sitePageIntro ${sales.hero}`} aria-labelledby="exam-prep-title">
       <div>
-        <span className="eyebrow">Cambridge · Edexcel · AQA · IB</span>
+        <span className="eyebrow">Cambridge International · Pearson Edexcel</span>
         <h1 id="exam-prep-title">Find the marks <em>you’re missing.</em></h1>
         <p className={sales.lead}>Try three physics questions and see where you lost marks. Then choose your exam board to practise the topics on your syllabus.</p>
         <div className={sales.ctaRow}><StudySignIn label="Start free with Google" /><Link className="button" href="/en/mock-exams">Try a free mock exam</Link></div>
@@ -82,7 +82,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
     <nav aria-label="Exam prep sections" className={sales.shortcuts}><a href="#inside-heading">Revision plan</a><a href="#exam-boards">Find my board</a><a href="#plans-heading">Compare plans</a><a href="#faq-heading">Questions</a></nav>
     <dl className={sales.stats} aria-label="Exam Prep in numbers">
       <div><dt>exam boards</dt><dd>{boards.length}</dd></div>
-      <div><dt>qualifications, IGCSE to A Level and IB</dt><dd>{levels}</dd></div>
+      <div><dt>qualifications, IGCSE to A Level</dt><dd>{levels}</dd></div>
       <div><dt>courses across Physics, Chemistry, Biology and Maths</dt><dd>{courses.length}</dd></div>
       <div><dt>topic lessons</dt><dd>{topics}</dd></div>
       <div><dt>free timed mock exams</dt><dd>{freeMocks}</dd></div>

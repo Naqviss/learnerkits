@@ -20,7 +20,7 @@ const sectionCards: ShareCard[] = [
   { key: "articles", eyebrow: "Science articles", title: "Science concepts and classroom experiments", subtitle: "Read worked examples and teaching guides, then try the linked simulations." },
   { key: "molecule-kit", eyebrow: "Chemistry", title: "Explore the 3D Molecule Kit", subtitle: "Investigate bonding and molecular shape with interactive models." },
   { key: "help", eyebrow: "Help center", title: "Help using LearnerKits", subtitle: "Find guidance for learning, teaching and using your workspace." },
-  { key: "exam-prep", eyebrow: "Exam prep", title: "Science exam prep by exam board", subtitle: "Cambridge, Edexcel, AQA and IB topics with short lessons, interactive labs and practice questions." },
+  { key: "exam-prep", eyebrow: "Exam prep", title: "Science exam prep by exam board", subtitle: "Cambridge and Edexcel topics with short lessons, interactive labs and practice questions." },
   { key: "mock-exams", eyebrow: "Mock exams", title: "Timed science mock exams", subtitle: "Original exam-style multiple-choice questions with instant marking and worked explanations." },
   { key: "teacher-kit", eyebrow: "Teacher kit", title: "Science lesson planning and classroom tools", subtitle: "Plan lessons, build question papers and set interactive labs for your class." },
   { key: "pricing", eyebrow: "Plans", title: "LearnerKits plans and pricing", subtitle: "Free science simulations for everyone, with Premium tools for learners and teachers." },

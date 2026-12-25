@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype · Choose your subjects · LearnerKits</title>
+<style>
+:root{--bg:#f6f7f3;--surface:#fff;--surface-2:#eef1ec;--text:#142019;--muted:#667168;--line:rgba(20,32,25,.13);--accent:#3459ff;--accent2:#6f45d8;--success:#18784b;--danger:#ba3e48;--shadow:0 18px 50px rgba(20,32,25,.08)}
+html[data-theme="dark"]{--bg:#0c100e;--surface:#141b17;--surface-2:#19221d;--text:#f3f7f3;--muted:#aab6ae;--line:rgba(255,255,255,.14);--accent:#99abff;--accent2:#b69af8;--success:#78e6ad;--danger:#ff8c96;--shadow:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+button,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.proto{background:#142019;color:#fff;font-size:.8rem;text-align:center;padding:6px 12px}.proto b{color:#ffd966}.proto a{color:#cfd8ff;text-decoration:underline;margin:0 4px}.proto a[aria-current="page"]{color:#fff;font-weight:800;text-decoration:none;background:rgba(255,255,255,.14);padding:2px 8px;border-radius:999px}
+.top{display:flex;align-items:center;gap:14px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--surface)}
+.logo{font-weight:850;letter-spacing:-.03em;font-size:1.1rem}.logo span{color:var(--accent)}.top .sp{flex:1}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.82rem;background:var(--surface)}
+.wrap{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:34px 0 120px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:var(--accent);font-weight:850}
+h1{font-size:clamp(2rem,4.2vw,3.1rem);letter-spacing:-.05em;line-height:1;margin:10px 0 10px}.lead{color:var(--muted);max-width:640px;margin:0 0 26px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;margin-bottom:16px;box-shadow:var(--shadow)}
+.stepHead{display:flex;align-items:center;gap:10px;margin-bottom:14px}.stepHead i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:color-mix(in srgb,var(--accent) 14%,var(--surface));color:var(--accent);font-style:normal;font-weight:900;font-size:.8rem}.stepHead h2{margin:0;font-size:1.05rem}.stepHead small{margin-left:auto;color:var(--muted)}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.board{display:flex;gap:12px;align-items:center;text-align:left;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface-2)}
+.board .glyph{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;flex:none}
+.board strong{display:block}.board small{color:var(--muted)}
+.board[aria-pressed="true"]{border:2px solid var(--accent);padding:13px;background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+.quals{display:flex;flex-wrap:wrap;gap:8px}
+.qual{border:1px solid var(--line);border-radius:999px;padding:8px 15px;background:var(--surface-2);font-weight:700;font-size:.88rem}
+.qual small{display:block;font-weight:500;color:var(--muted);font-size:.72rem}
+.qual[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}.qual[aria-pressed="true"] small{color:inherit;opacity:.75}
+.plan{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--surface-2);margin-bottom:14px}
+.plan button{border:0;background:none;border-radius:999px;padding:7px 14px;font-weight:700;font-size:.86rem}.plan button[aria-pressed="true"]{background:var(--surface);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.plan em{font-style:normal;color:var(--success);font-size:.75rem;margin-left:4px}
+.subjects{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.subject{--tint:#3459ff;position:relative;border:1px solid var(--line);border-radius:18px;padding:16px;background:var(--surface);display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.subject:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-50px;top:-50px;background:color-mix(in srgb,var(--tint) 14%,transparent)}
+.subject[data-selected="true"]{border:2px solid var(--tint);padding:15px}
+.subject .row{display:flex;align-items:center;gap:10px}.subject .icon{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--tint) 16%,var(--surface));color:var(--tint);font-weight:900;font-size:1.1rem}
+.subject h3{margin:0;font-size:1.1rem}.subject .code{color:var(--muted);font-size:.78rem}
+.subject ul{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:3px;font-size:.84rem;color:var(--muted)}.subject li:before{content:"✓ ";color:var(--success);font-weight:800}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:4px}.price b{font-size:1.4rem;letter-spacing:-.03em}.price span{color:var(--muted);font-size:.8rem}
+.subject .acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:750;font-size:.86rem}
+.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}.btn.add[aria-pressed="true"]{background:var(--tint);border-color:var(--tint);color:#fff}
+a.btn{text-decoration:none}.btn.full{width:100%;min-height:48px;font-size:.95rem}.btn.link{border:0;background:none;color:var(--accent);padding:0 4px}
+.tag{position:absolute;top:14px;right:14px;z-index:1;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:3px 8px;border-radius:999px;background:color-mix(in srgb,var(--success) 14%,var(--surface));color:var(--success)}
+.tag.soon{background:var(--surface-2);color:var(--muted)}
+.subject[data-soon="true"] .add{opacity:.5;pointer-events:none}
+.bundle{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 12%,var(--surface)),color-mix(in srgb,var(--accent2) 12%,var(--surface)));border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
+.bundle div{flex:1}.bundle strong{display:block}.bundle small{color:var(--muted)}
+.compare{width:100%;border-collapse:collapse;font-size:.88rem}.compare th,.compare td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center}.compare th:first-child,.compare td:first-child{text-align:left}.compare thead th{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.compare .yes{color:var(--success);font-weight:800}.compare .no{color:var(--muted)}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0}.faq summary{font-weight:750;cursor:pointer}.faq p{color:var(--muted);margin:8px 0 0;font-size:.9rem}
+/* Cart */
+.cart{position:sticky;top:20px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.cart h2{margin:0 0 4px;font-size:1.1rem}.cart .for{color:var(--muted);font-size:.84rem;margin:0 0 14px}
+.line{display:flex;justify-content:space-between;gap:10px;padding:8px 0;font-size:.9rem}.line small{display:block;color:var(--muted);font-size:.76rem}
+.line .rm{border:0;background:none;color:var(--muted);font-size:.78rem;text-decoration:underline;padding:0}
+.empty{color:var(--muted);font-size:.9rem;padding:14px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+.sum{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}.sum .line{padding:5px 0}.save{color:var(--success)}
+.total{font-size:1.15rem;font-weight:850}.note{color:var(--muted);font-size:.76rem;text-align:center;margin:10px 0 0}
+.trust{display:grid;gap:6px;margin-top:14px;font-size:.8rem;color:var(--muted)}.trust span:before{content:"● ";color:var(--success)}
+/* Drawer */
+.scrim{position:fixed;inset:0;background:rgba(8,12,10,.5);display:none;z-index:20}.scrim.open{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--surface);z-index:21;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none}.drawer header{padding:20px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}.drawer header div{flex:1}.drawer h3{margin:4px 0 2px;font-size:1.3rem}.drawer header small{color:var(--muted)}
+.drawer .body{padding:6px 20px 20px;overflow:auto;flex:1}.drawer footer{padding:16px 20px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center}.drawer footer .price{margin:0;flex:1}
+.topic{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}.topic b{width:34px;color:var(--muted);font-weight:700;font-size:.8rem}.topic span{flex:1}
+.topic em{font-style:normal;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+.free{background:color-mix(in srgb,var(--success) 14%,var(--surface));color:var(--success)}.lock{background:var(--surface-2);color:var(--muted)}
+.mobileBar{display:none}
+/* No-board custom packages */
+.boards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.modeTabs{display:flex;gap:6px;margin-bottom:14px}.modeTabs button{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:8px 14px;font-weight:750;font-size:.86rem}.modeTabs button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pack{--tint:#18784b;border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--surface)}
+.pack[data-selected="true"]{border:2px solid var(--tint);padding:15px}
+.pack h3{margin:0;font-size:1.05rem}.pack .who{color:var(--muted);font-size:.8rem}
+.pack .chips{display:flex;flex-wrap:wrap;gap:5px}.pack .chips span{font-size:.74rem;padding:3px 8px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.pack .acts{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.builder .subjRow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.subjChip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:var(--surface-2);font-weight:750;font-size:.86rem}
+.subjChip[aria-pressed="true"]{border:2px solid var(--tint);padding:6px 12px;background:color-mix(in srgb,var(--tint) 10%,var(--surface))}.subjChip:disabled{opacity:.5;cursor:not-allowed}
+.paste{display:grid;gap:8px;padding:12px;border-radius:14px;background:var(--surface-2);margin-bottom:14px}.paste textarea{width:100%;min-height:64px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font:inherit;font-size:.86rem;resize:vertical;color:var(--text)}
+.paste .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.paste small{color:var(--muted)}
+.group{margin-bottom:12px}.group h4{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);display:flex;justify-content:space-between}.group h4 button{border:0;background:none;color:var(--accent);font-size:.75rem;text-transform:none;letter-spacing:0;font-weight:700}
+.topics{display:flex;flex-wrap:wrap;gap:7px}
+.topicChip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:12px;padding:7px 11px;background:var(--surface);font-size:.84rem;cursor:pointer}
+.topicChip input{accent-color:var(--tint);margin:0}.topicChip:has(input:checked){border-color:var(--tint);background:color-mix(in srgb,var(--tint) 10%,var(--surface));font-weight:700}
+.topicChip small{color:var(--muted);font-size:.68rem}
+.tierBar{position:sticky;bottom:0;margin-top:12px;padding:12px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.06);display:grid;gap:10px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tiers div{padding:7px;border-radius:10px;background:var(--surface-2);text-align:center;font-size:.76rem;color:var(--muted)}.tiers div.on{background:color-mix(in srgb,var(--tint) 15%,var(--surface));color:var(--text);font-weight:800;outline:2px solid var(--tint)}
+.tierBar .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tierBar input{flex:1;min-width:140px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);color:var(--text)}
+@media(max-width:900px){.packs,.tiers{grid-template-columns:1fr}}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.cart{position:static}.subjects,.boards{grid-template-columns:1fr}
+.mobileBar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:12px;align-items:center;padding:12px 16px;background:var(--surface);border-top:1px solid var(--line)}.mobileBar div{flex:1}.mobileBar small{display:block;color:var(--muted);font-size:.75rem}}
+</style>
+</head>
+<body>
+<div class="proto"><b>Prototype</b> · <a href="buy-subject.html" id="navBuy" aria-current="page">1 · Buy subjects</a><a href="study-screen.html">2 · Study (bought)</a><a href="study-screen.html?mode=free">3 · Study (not bought)</a><a href="buy-subject.html?board=none" id="navNone">4 · No-board package</a><a href="study-screen.html?mode=custom">5 · Study my package</a></div>
+<header class="top">
+  <div class="logo">Learner<span>Kits</span></div>
+  <div class="sp"></div>
+  <span class="chip">👋 Ayesha · Student</span>
+  <button class="chip" id="theme" type="button">◐ Theme</button>
+</header>
+
+<main class="wrap">
+  <section>
+    <span class="eyebrow">Exam preparation</span>
+    <h1 id="heroTitle">Choose the subjects you're sitting.</h1>
+    <p class="lead" id="heroLead">Pay only for the subjects on your timetable. Each one follows your board's own syllabus, topic by topic, with lessons, labs, practice questions and timed checks. Start with the free topics before you pay.</p>
+
+    <div class="step">
+      <div class="stepHead"><i>1</i><h2>Your exam board</h2><small id="boardNote">Saved from registration</small></div>
+      <div class="boards" id="boards"></div>
+    </div>
+
+    <div class="step">
+      <div class="stepHead"><i>2</i><h2 id="qualTitle">Your qualification</h2></div>
+      <div class="quals" id="quals"></div>
+    </div>
+
+    <div class="step">
+      <div class="stepHead"><i>3</i><h2 id="subjTitle">Your subjects</h2><small id="qualLabel"></small></div>
+      <div class="plan" role="group" aria-label="How to pay">
+        <button type="button" data-plan="exam" aria-pressed="true">Until my exam<em>best value</em></button>
+        <button type="button" data-plan="month" aria-pressed="false">Monthly</button>
+      </div>
+      <div id="boardSubjects"><div class="subjects" id="subjects"></div>
+      <div class="bundle">
+        <div><strong>All available subjects · save 30%</strong><small>The more subjects you add, the more you save. The discount applies automatically from 3 subjects.</small></div>
+        <button class="btn" type="button" id="addAll">Add all</button>
+      </div></div>
+      <div id="custom" hidden></div>
+    </div>
+
+    <div class="step">
+      <div class="stepHead"><i>?</i><h2>Free or subject pass</h2></div>
+      <table class="compare">
+        <thead><tr><th></th><th>Free</th><th>Subject pass</th></tr></thead>
+        <tbody>
+          <tr><td>Interactive simulations</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td>First 2 topics of every subject</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td>Every syllabus topic: lessons and worked examples</td><td class="no">—</td><td class="yes">✓</td></tr>
+          <tr><td>Practice questions that adapt to your weak spots</td><td class="no">—</td><td class="yes">✓</td></tr>
+          <tr><td>Timed topic tests and mock papers</td><td class="no">1 sample</td><td class="yes">All</td></tr>
+          <tr><td>Progress by syllabus topic and revision reminders</td><td class="no">—</td><td class="yes">✓</td></tr>
+          <tr><td>AI tutor on every topic</td><td class="no">5 a day</td><td class="yes">Unlimited</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="step faq">
+      <div class="stepHead"><i>?</i><h2>Questions before you buy</h2></div>
+      <details><summary>What happens if I change board or level later?</summary><p>Your progress is saved by topic, so it moves with you. Contact us within 14 days and we switch your pass to the new qualification at no cost.</p></details>
+      <details><summary>What does "Until my exam" mean?</summary><p>One payment covers the subject until the end of your exam session, for example June 2027. No renewal, no surprise charges.</p></details>
+      <details><summary>Can a parent pay for me?</summary><p>Yes. Choose "Send to a parent" at checkout and we email them a payment link. The pass is added to your account when they pay.</p></details>
+      <details><summary>My board isn't listed.</summary><p>Choose "I don't follow a board" in Settings and build your own syllabus from the topic library. A custom syllabus counts as one subject.</p></details>
+      <details><summary>Can I get a refund?</summary><p>Yes, within 14 days if you've used less than a quarter of the subject.</p></details>
+    </div>
+  </section>
+
+  <aside class="cart" aria-labelledby="cartTitle">
+    <h2 id="cartTitle">Your plan</h2>
+    <p class="for" id="cartFor"></p>
+    <div id="lines"></div>
+    <div class="sum" id="sum"></div>
+    <button class="btn primary full" type="button" id="checkout">Continue to payment</button>
+    <button class="btn full" type="button" style="margin-top:8px">Send to a parent to pay</button>
+    <a class="btn link full" href="study-screen.html?mode=free" style="margin-top:4px">Not ready? Try the free topics first →</a>
+    <p class="note" id="checkoutNote">Secure payment by card or wallet. Prices include tax.</p>
+    <div class="trust"><span>Keep your progress if you switch board</span><span>Cancel monthly plans anytime</span><span>14-day refund</span></div>
+  </aside>
+</main>
+
+<div class="mobileBar"><div><strong id="mTotal">$0</strong><small id="mCount">No subjects yet</small></div><button class="btn primary" type="button" onclick="document.querySelector('.cart').scrollIntoView({behavior:'smooth'})">Review plan</button></div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-modal="true" role="dialog" aria-labelledby="dTitle">
+  <header><div><span class="eyebrow" id="dEyebrow"></span><h3 id="dTitle"></h3><small id="dSub"></small></div><button class="btn" type="button" id="dClose" aria-label="Close">✕</button></header>
+  <div class="body" id="dBody"></div>
+  <footer><div class="price" id="dPrice"></div><button class="btn primary" type="button" id="dAdd"></button></footer>
+</aside>
+
+<script>
+// Sample data. In the real app this comes from the syllabus files (board → qualification → subject).
+const boards = [
+  { id: "cambridge", name: "Cambridge International", sub: "IGCSE, O Level, AS & A Level", glyph: "C", color: "#245bff",
+    quals: [
+      { id: "igcse", name: "IGCSE", sub: "0620 · 0625 · 0610 · 0580", session: "May/June 2027" },
+      { id: "olevel", name: "O Level", sub: "5070 · 5054 · 5090 · 4024", session: "May/June 2027" },
+      { id: "as", name: "AS Level", sub: "9701 · 9702 · 9700 · 9709", session: "May/June 2027" },
+      { id: "a", name: "A Level", sub: "AS + A2", session: "May/June 2028" } ] },
+  { id: "pearson", name: "Pearson Edexcel", sub: "GCSE, International GCSE and IAL", glyph: "E", color: "#6f45d8",
+    quals: [
+      { id: "igcse", name: "International GCSE", sub: "4CH1 · 4PH1 · 4BI1 · 4MA1", session: "May/June 2027" },
+      { id: "gcse", name: "GCSE (9–1)", sub: "1CH0 · 1PH0 · 1BI0 · 1MA1", session: "May/June 2027" },
+      { id: "ias", name: "International AS", sub: "Units 1–3", session: "January 2027" },
+      { id: "ial", name: "International A Level", sub: "Units 1–6", session: "June 2027" } ] },
+];
+// Chemistry topics follow the curriculum PDF; other subjects show sample outlines.
+const chemistryTopics = {
+  "cambridge-igcse": ["States of matter","Atoms, elements and compounds","Stoichiometry","Electrochemistry","Chemical energetics","Chemical reactions","Acids, bases and salts","The Periodic Table","Metals","Chemistry of the environment","Organic chemistry","Experimental techniques and chemical analysis"],
+  "cambridge-as": ["Atomic structure","Atoms, molecules and stoichiometry","Chemical bonding","States of matter","Chemical energetics","Electrochemistry","Equilibria","Reaction kinetics","Periodic trends and chemistry","Group 2","Group 17","Nitrogen and sulfur","Introduction to AS organic chemistry","Hydrocarbons","Halogen compounds","Hydroxy compounds","Carbonyl compounds","Carboxylic acids and derivatives","Nitrogen compounds","Polymerisation","Organic synthesis","Analytical techniques"],
+  "pearson-igcse": ["States of matter","Elements, compounds and mixtures","Atomic structure","The Periodic Table","Chemical formulae and calculations","Ionic bonding","Covalent bonding","Metallic bonding","Electrolysis","Group 1","Group 7","Gases in the atmosphere","Reactivity series","Extraction and uses of metals","Acids, alkalis and titrations","Acids, bases and salt preparation","Chemical tests","Energetics","Rates of reaction","Reversible reactions and equilibria","Introduction to organic chemistry","Crude oil","Alkanes","Alkenes","Alcohols","Carboxylic acids","Esters","Synthetic polymers"],
+  "pearson-gcse": ["Key concepts in chemistry","States of matter and mixtures","Chemical changes","Extracting metals and equilibria","Separate chemistry 1","Groups in the periodic table","Rates of reaction and energy changes","Fuels and Earth science","Separate chemistry 2"],
+};
+const subjects = [
+  { id: "chemistry", name: "Chemistry", icon: "⚗", color: "#8758d5", labs: 14 },
+  { id: "physics", name: "Physics", icon: "F", color: "#d69e09", labs: 22 },
+  { id: "biology", name: "Biology", icon: "◉", color: "#269353", labs: 12, soon: true },
+  { id: "maths", name: "Mathematics", icon: "π", color: "#286fc4", labs: 12 },
+];
+const prices = { exam: 24, half: 24, month: 4 }; // placeholder prices in USD
+const added = new URLSearchParams(location.search).get("add");
+const state = { board: "cambridge", qual: "igcse", plan: "exam", cart: new Set([added || "chemistry"]) };
+
+const $ = (id) => document.getElementById(id);
+const board = () => boards.find((b) => b.id === state.board);
+const qual = () => board().quals.find((q) => q.id === state.qual) ?? board().quals[0];
+const topicsFor = (s) => {
+  const key = `${state.board}-${state.qual === "a" ? "as" : state.qual === "olevel" ? "igcse" : state.qual}`;
+  if (s.id === "chemistry" && chemistryTopics[key]) return chemistryTopics[key];
+  return Array.from({ length: 10 }, (_, i) => `${s.name} topic ${i + 1} (sample outline)`);
+};
+const money = (n) => `$${n.toFixed(n % 1 ? 2 : 0)}`;
+const unit = () => state.plan === "exam" ? `until ${qual().session}` : "per month";
+
+let render = function () {
+  $("boards").innerHTML = boards.map((b) => `<button type="button" class="board" data-board="${b.id}" aria-pressed="${b.id === state.board}"><span class="glyph" style="background:${b.color}">${b.glyph}</span><span><strong>${b.name}</strong><small>${b.sub}</small></span></button>`).join("");
+  $("quals").innerHTML = board().quals.map((q) => `<button type="button" class="qual" data-qual="${q.id}" aria-pressed="${q.id === qual().id}">${q.name}<small>${q.sub}</small></button>`).join("");
+  $("qualLabel").textContent = `${board().name} ${qual().name}`;
+  document.querySelectorAll("[data-plan]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.plan === state.plan));
+  $("subjects").innerHTML = subjects.map((s) => {
+    const n = topicsFor(s).length, on = state.cart.has(s.id);
+    return `<article class="subject" style="--tint:${s.color}" data-selected="${on}" data-soon="${!!s.soon}">
+      ${s.soon ? `<span class="tag soon">Coming soon</span>` : `<span class="tag">2 topics free</span>`}
+      <div class="row"><span class="icon">${s.icon}</span><div><h3>${s.name}</h3><span class="code">${qual().name} · ${board().name.split(" ")[0]}</span></div></div>
+      <ul><li>${n} syllabus topics, in your board's order</li><li>${s.labs} linked simulations</li><li>Practice questions and timed checks</li></ul>
+      <div class="price"><b>${money(prices[state.plan])}</b><span>${unit()}</span></div>
+      <div class="acts"><button type="button" class="btn add" data-add="${s.id}" aria-pressed="${on}">${on ? "✓ Added" : "Add subject"}</button><button type="button" class="btn link" data-open="${s.id}">See topics</button></div>
+    </article>`;
+  }).join("");
+  renderCart();
+};
+
+function renderCart() {
+  const items = subjects.filter((s) => state.cart.has(s.id));
+  $("cartFor").textContent = `${board().name} · ${qual().name} · ${state.plan === "exam" ? `pay once, until ${qual().session}` : "billed monthly"}`;
+  $("lines").innerHTML = items.length ? items.map((s) => `<div class="line"><span>${s.icon} ${s.name}<small>${topicsFor(s).length} topics</small></span><span style="text-align:right">${money(prices[state.plan])}<br><button type="button" class="rm" data-add="${s.id}">Remove</button></span></div>`).join("") : `<p class="empty">Add a subject to see your price.</p>`;
+  const subtotal = items.length * prices[state.plan], discount = items.length >= 3 ? subtotal * 0.3 : 0, total = subtotal - discount;
+  $("sum").innerHTML = items.length ? `<div class="line"><span>Subtotal</span><span>${money(subtotal)}</span></div>${discount ? `<div class="line save"><span>Bundle saving (30%)</span><span>−${money(discount)}</span></div>` : items.length === 2 ? `<div class="line save"><span>Add 1 more subject to save 30%</span><span></span></div>` : ""}<div class="line total"><span>Total</span><span>${money(total)}</span></div>` : "";
+  $("checkout").disabled = !items.length; $("checkout").style.opacity = items.length ? 1 : .5;
+  $("mTotal").textContent = money(total); $("mCount").textContent = items.length ? `${items.length} subject${items.length > 1 ? "s" : ""} · ${unit()}` : "No subjects yet";
+}
+
+function openDrawer(id) {
+  const s = subjects.find((x) => x.id === id), list = topicsFor(s), on = state.cart.has(id);
+  $("dEyebrow").textContent = `${board().name} · ${qual().name}`; $("dTitle").textContent = s.name;
+  $("dSub").textContent = `${list.length} topics · ${s.labs} simulations · exam session ${qual().session}`;
+  $("dBody").innerHTML = list.map((t, i) => `<div class="topic"><b>${i + 1}</b><span>${t}</span><em class="${i < 2 ? "free" : "lock"}">${i < 2 ? "Free" : "Pass"}</em></div>`).join("") + `<p style="color:var(--muted);font-size:.82rem;margin-top:14px">Topic list follows the board's published syllabus. LearnerKits is independent of exam boards.</p>`;
+  $("dPrice").innerHTML = `<b>${money(prices[state.plan])}</b><span>${unit()}</span>`;
+  $("dAdd").textContent = s.soon ? "Coming soon" : on ? "✓ Added" : "Add subject"; $("dAdd").disabled = !!s.soon; $("dAdd").dataset.add = id;
+  $("drawer").classList.add("open"); $("scrim").classList.add("open");
+}
+const closeDrawer = () => { $("drawer").classList.remove("open"); $("scrim").classList.remove("open"); };
+
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.board) { state.board = t.dataset.board; state.qual = board().quals[0].id; render(); }
+  else if (t.dataset.qual) { state.qual = t.dataset.qual; render(); }
+  else if (t.dataset.plan) { state.plan = t.dataset.plan; render(); }
+  else if (t.dataset.add) { const id = t.dataset.add; state.cart.has(id) ? state.cart.delete(id) : state.cart.add(id); render(); if ($("drawer").classList.contains("open")) openDrawer(id); }
+  else if (t.dataset.open) openDrawer(t.dataset.open);
+  else if (t.id === "addAll") { subjects.filter((s) => !s.soon).forEach((s) => state.cart.add(s.id)); render(); }
+  else if (t.id === "dClose") closeDrawer();
+  else if (t.id === "checkout" && state.board === "none") { localStorage.setItem("lk-proto-packs", JSON.stringify(state.packs)); t.textContent = "Payment successful ✓ Opening your package…"; setTimeout(() => { location.href = "study-screen.html?mode=custom&welcome=1"; }, 900); }
+  else if (t.id === "checkout") { t.textContent = "Payment successful ✓ Opening your course…"; setTimeout(() => { location.href = `study-screen.html?bought=${[...state.cart].join(",")}&welcome=1`; }, 900); }
+  else if (t.id === "theme") { const d = document.documentElement; d.dataset.theme = d.dataset.theme === "dark" ? "" : "dark"; }
+});
+$("scrim").addEventListener("click", closeDrawer);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+// ---- No board: ready-made and custom packages ----
+boards.push({ id: "none", name: "No board", sub: "University, self-study or another curriculum", glyph: "✦", color: "#18784b",
+  quals: [
+    { id: "school", name: "School level", sub: "Ages 11–16" },
+    { id: "advanced", name: "Advanced", sub: "Pre-university, ages 16–18" },
+    { id: "uni", name: "University", sub: "Foundation and first year" } ] });
+const LV = { school: 0, advanced: 1, uni: 2 };
+// Board-neutral topic library: [name, minimum level]. The same concepts sit behind every board's syllabus.
+const library = {
+  chemistry: { "Foundations": [["Atomic structure","school"],["Bonding and structure","school"],["Moles and stoichiometry","school"],["States of matter","school"],["Periodic table trends","school"]],
+    "Physical chemistry": [["Energetics and Hess's law","school"],["Kinetics and rate equations","advanced"],["Equilibria and Le Chatelier","school"],["Acids, bases and buffers","advanced"],["Electrochemistry and redox","school"],["Entropy and free energy","advanced"]],
+    "Inorganic chemistry": [["Group 1, 2 and 17 chemistry","school"],["Transition metals and complexes","advanced"]],
+    "Organic chemistry": [["Organic nomenclature","school"],["Hydrocarbons","school"],["Reaction mechanisms","advanced"],["Carbonyl compounds","advanced"],["Aromatic chemistry","advanced"],["Nitrogen compounds and polymers","advanced"]],
+    "Analysis and lab skills": [["Titration and lab technique","school"],["Chromatography and separation","school"],["Spectroscopy: IR, MS and NMR","advanced"],["Uncertainty and data analysis","advanced"]] },
+  physics: { "Mechanics": [["Kinematics","school"],["Forces and Newton's laws","school"],["Energy and work","school"],["Momentum","school"],["Circular motion and gravitation","advanced"]],
+    "Waves and fields": [["Oscillations and waves","school"],["Electric circuits","school"],["Electric and magnetic fields","advanced"]],
+    "Matter and modern physics": [["Thermal physics and gases","school"],["Quantum and nuclear physics","advanced"],["Measurement and uncertainty","school"]] },
+  maths: { "Core": [["Algebra and functions","school"],["Exponentials and logarithms","advanced"],["Trigonometry","school"],["Vectors","advanced"]],
+    "Calculus": [["Differentiation","advanced"],["Integration","advanced"],["Differential equations","uni"]],
+    "Data and linear algebra": [["Probability and statistics","school"],["Matrices","uni"]] },
+};
+const readyPacks = [
+  { id: "uni-chem", name: "University Chemistry bridge", subject: "chemistry", who: "Starting a chemistry or medicine degree", topics: ["Atomic structure","Bonding and structure","Moles and stoichiometry","Energetics and Hess's law","Kinetics and rate equations","Equilibria and Le Chatelier","Acids, bases and buffers","Reaction mechanisms","Spectroscopy: IR, MS and NMR"] },
+  { id: "organic", name: "Organic chemistry essentials", subject: "chemistry", who: "Pharmacy, biochemistry or a weak organic unit", topics: ["Organic nomenclature","Hydrocarbons","Reaction mechanisms","Carbonyl compounds","Aromatic chemistry","Nitrogen compounds and polymers"] },
+  { id: "eng-phys", name: "Physics for engineers, year 1", subject: "physics", who: "Engineering foundation and first year", topics: ["Kinematics","Forces and Newton's laws","Energy and work","Momentum","Oscillations and waves","Electric circuits","Electric and magnetic fields"] },
+  { id: "sci-maths", name: "Maths for science", subject: "maths", who: "Any science degree that needs calculus and stats", topics: ["Algebra and functions","Exponentials and logarithms","Differentiation","Integration","Probability and statistics"] },
+];
+const customPrice = (n, plan) => plan === "month" ? (n <= 5 ? 2 : n <= 12 ? 3 : 4) : (n <= 5 ? 9 : n <= 12 ? 15 : 24);
+const tierName = (n) => n <= 5 ? "Starter · up to 5 topics" : n <= 12 ? "Standard · up to 12 topics" : "Full subject library";
+Object.assign(state, { packs: [], buildMode: "ready", buildSubject: "chemistry", picked: new Set(["Moles and stoichiometry"]), packName: "" });
+if (new URLSearchParams(location.search).get("board") === "none") { state.board = "none"; state.qual = "uni"; state.plan = "half"; }
+const isNone = () => state.board === "none";
+const subjOf = (id) => subjects.find((s) => s.id === id);
+const unitNone = () => state.plan === "month" ? "per month" : "for 6 months";
+
+function renderCustom() {
+  const lv = LV[state.qual];
+  const ready = readyPacks.filter((p) => p.topics.every((t) => Object.values(library[p.subject]).flat().some(([n, l]) => n === t && LV[l] <= lv)) || lv === 2);
+  const s = subjOf(state.buildSubject), groups = library[state.buildSubject] ?? {};
+  const n = state.picked.size, price = customPrice(n, state.plan);
+  $("custom").innerHTML = `
+    <div class="modeTabs" role="group" aria-label="Package type">
+      <button type="button" data-build="ready" aria-pressed="${state.buildMode === "ready"}">Ready-made packages</button>
+      <button type="button" data-build="own" aria-pressed="${state.buildMode === "own"}">Build my own</button>
+    </div>
+    ${state.buildMode === "ready" ? `<div class="packs">${ready.map((p) => { const sj = subjOf(p.subject), on = state.packs.some((x) => x.id === p.id);
+      return `<article class="pack" style="--tint:${sj.color}" data-selected="${on}"><span class="who">${sj.icon} ${sj.name} · ${p.topics.length} topics</span><h3>${p.name}</h3><span class="who">For: ${p.who}</span>
+        <div class="chips">${p.topics.map((t) => `<span>${t}</span>`).join("")}</div>
+        <div class="acts"><div class="price"><b>${money(customPrice(p.topics.length, state.plan))}</b><span>${unitNone()}</span></div><button type="button" class="btn add" style="--tint:${sj.color}" data-pack="${p.id}" aria-pressed="${on}">${on ? "✓ Added" : "Add package"}</button></div></article>`; }).join("") || `<p class="empty">No ready-made packages at this level yet. Build your own instead.</p>`}</div>`
+    : `<div class="builder" style="--tint:${s.color}">
+      <div class="subjRow">${subjects.map((x) => `<button type="button" class="subjChip" style="--tint:${x.color}" data-bsub="${x.id}" aria-pressed="${x.id === state.buildSubject}" ${library[x.id] ? "" : "disabled"}>${x.icon} ${x.name}${library[x.id] ? "" : " · soon"}</button>`).join("")}</div>
+      <div class="paste"><strong style="font-size:.9rem">Have a course outline?</strong><small>Paste your module or syllabus topics and we'll tick the matching ones for you.</small>
+        <textarea id="outline" placeholder="e.g. CHEM101: atomic structure, chemical bonding, thermodynamics and Hess's law, reaction kinetics, acid–base equilibria, IR and NMR spectroscopy"></textarea>
+        <div class="row"><button type="button" class="btn" id="match">Match topics</button><small id="matchNote"></small></div></div>
+      ${Object.entries(groups).map(([g, list]) => { const vis = list.filter(([, l]) => LV[l] <= lv); if (!vis.length) return "";
+        return `<div class="group"><h4>${g}<button type="button" data-all="${g}">Select all</button></h4><div class="topics">${vis.map(([t, l]) => `<label class="topicChip"><input type="checkbox" data-topic="${t}" ${state.picked.has(t) ? "checked" : ""}>${t}${l !== "school" ? ` <small>${l === "uni" ? "Uni" : "Adv"}</small>` : ""}</label>`).join("")}</div></div>`; }).join("")}
+      <div class="tierBar"><div class="tiers"><div class="${n && n <= 5 ? "on" : ""}">1–5 topics<br><b>${money(customPrice(1, state.plan))}</b></div><div class="${n > 5 && n <= 12 ? "on" : ""}">6–12 topics<br><b>${money(customPrice(6, state.plan))}</b></div><div class="${n > 12 ? "on" : ""}">Whole library<br><b>${money(customPrice(13, state.plan))}</b></div></div>
+        <div class="row"><input id="packName" value="${state.packName || `My ${s.name}`}" aria-label="Package name"><span><b>${n}</b> topic${n === 1 ? "" : "s"} · <b>${money(price)}</b> ${unitNone()}</span><button type="button" class="btn primary" id="addCustom" ${n ? "" : "disabled"}>Add to plan</button></div></div>
+    </div>`}`;
+}
+function renderCartNone() {
+  $("cartFor").textContent = `No board · ${qual().name} · ${state.plan === "month" ? "billed monthly" : "pay once for 6 months"}`;
+  $("lines").innerHTML = state.packs.length ? state.packs.map((p, i) => `<div class="line"><span>${subjOf(p.subject).icon} ${p.name}<small>${p.topics.length} topics · ${p.custom ? "built by you" : "ready-made"}</small></span><span style="text-align:right">${money(customPrice(p.topics.length, state.plan))}<br><button type="button" class="rm" data-rmpack="${i}">Remove</button></span></div>`).join("") : `<p class="empty">Add a package to see your price.</p>`;
+  const total = state.packs.reduce((sum, p) => sum + customPrice(p.topics.length, state.plan), 0);
+  $("sum").innerHTML = state.packs.length ? `<div class="line total"><span>Total</span><span>${money(total)}</span></div>` : "";
+  $("checkout").disabled = !state.packs.length; $("checkout").style.opacity = state.packs.length ? 1 : .5;
+  $("mTotal").textContent = money(total); $("mCount").textContent = state.packs.length ? `${state.packs.length} package${state.packs.length > 1 ? "s" : ""} · ${unitNone()}` : "No packages yet";
+}
+// Wrap the board render so the same page switches between subject passes and custom packages.
+const renderBoards = render;
+render = function () {
+  if (state.board !== "none" && state.plan === "half") state.plan = "exam";
+  if (state.board === "none" && state.plan === "exam") state.plan = "half";
+  renderBoards();
+  const none = isNone();
+  $("boardSubjects").hidden = none; $("custom").hidden = !none;
+  $("qualTitle").textContent = none ? "Your level" : "Your qualification";
+  $("heroTitle").textContent = none ? "Build the package you need." : "Choose the subjects you're sitting.";
+  $("heroLead").dataset.board ??= $("heroLead").textContent;
+  $("heroLead").textContent = none ? "No exam board? Pick a ready-made package for university or self-study, or build your own from the topic library. Paste a course outline and we'll match the topics for you." : $("heroLead").dataset.board;
+  $("subjTitle").textContent = none ? "Your package" : "Your subjects";
+  $("boardNote").textContent = none ? "Pick topics instead of a board" : "Saved from registration";
+  const [a, b] = document.querySelectorAll("[data-plan]");
+  a.dataset.plan = none ? "half" : "exam"; a.innerHTML = none ? "6 months<em>best value</em>" : "Until my exam<em>best value</em>";
+  document.querySelectorAll("[data-plan]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.plan === state.plan));
+  $("qualLabel").textContent = none ? `No board · ${qual().name}` : $("qualLabel").textContent;
+  if (none) { renderCustom(); renderCartNone(); }
+};
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("button"); if (!t || !isNone()) return;
+  if (t.dataset.build) { state.buildMode = t.dataset.build; render(); }
+  else if (t.dataset.bsub) { state.buildSubject = t.dataset.bsub; state.picked = new Set(); state.packName = ""; render(); }
+  else if (t.dataset.pack) { const p = readyPacks.find((x) => x.id === t.dataset.pack), i = state.packs.findIndex((x) => x.id === p.id); i >= 0 ? state.packs.splice(i, 1) : state.packs.push({ ...p }); render(); }
+  else if (t.dataset.rmpack) { state.packs.splice(+t.dataset.rmpack, 1); render(); }
+  else if (t.dataset.all) { library[state.buildSubject][t.dataset.all].filter(([, l]) => LV[l] <= LV[state.qual]).forEach(([n]) => state.picked.add(n)); render(); }
+  else if (t.id === "addCustom") { state.packs.push({ id: `custom-${Date.now()}`, name: $("packName").value.trim() || "My package", subject: state.buildSubject, topics: [...state.picked], custom: true }); state.picked = new Set(); state.packName = ""; render(); }
+  else if (t.id === "match") {
+    const text = $("outline").value.toLowerCase(); let found = 0;
+    Object.values(library[state.buildSubject]).flat().forEach(([n, l]) => { if (LV[l] > LV[state.qual]) return; const words = n.toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 4); if (words.some((w) => text.includes(w.slice(0, 6)))) { if (!state.picked.has(n)) found++; state.picked.add(n); } });
+    render(); $("matchNote").textContent = found ? `Ticked ${found} matching topic${found > 1 ? "s" : ""}. Check them and add anything we missed.` : "No matches found. Tick topics by hand below.";
+  }
+}, true);
+document.addEventListener("change", (e) => { const t = e.target; if (t.dataset.topic) { t.checked ? state.picked.add(t.dataset.topic) : state.picked.delete(t.dataset.topic); state.packName = $("packName")?.value; render(); } });
+document.addEventListener("input", (e) => { if (e.target.id === "packName") state.packName = e.target.value; });
+
+render();
+if (isNone()) { $("navBuy").removeAttribute("aria-current"); $("navNone").setAttribute("aria-current","page"); }
+</script>
+</body>
+</html>

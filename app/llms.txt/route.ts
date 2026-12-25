@@ -56,7 +56,7 @@ Citation guidance: ${siteUrl}/en/faq#cite-articles. Full article text for accura
 - [All subjects](${siteUrl}/en/subjects)
 - [All simulations](${siteUrl}/en/simulations)
 - [News and science learning articles](${siteUrl}/en/articles)
-- [Exam Prep](${siteUrl}/en/exam-prep): For signed-in students (free Google sign-in): syllabus topic lessons, interactive models, topic checks, optional AI tutor support and on-device activity progress for Cambridge, AQA, Pearson Edexcel and IB science courses. Independent of the exam boards; practice material is original.
+- [Exam Prep](${siteUrl}/en/exam-prep): For signed-in students (free Google sign-in): syllabus topic lessons, interactive models, topic checks, optional AI tutor support and on-device activity progress for Cambridge International (IGCSE, O Level, AS & A Level) and Pearson Edexcel (GCSE, International GCSE and IAL) science courses. Independent of the exam boards; practice material is original.
 - [Exam prep for any board](${siteUrl}/en/exam-prep/any-board): A board-neutral route for students whose curriculum is not listed. Students match an official syllabus topic to any published subject library, with lessons, interactive activities, supported checks and optional AI help.
 - [Mock Exams](${siteUrl}/en/mock-exams): Short timed mock exams with original questions, instant marking and worked explanations.
 - [Teacher Kit](${siteUrl}/en/teacher-kit): Lesson planner, question papers, class assignments and marking for science teachers.

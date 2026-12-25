@@ -49,7 +49,8 @@ describe("exam prep catalog", () => {
     expect(isVerified({ board: "cambridge", level: "as", subject: "chemistry" })).toBe(false);
     expect(isVerified({ board: "aqa", level: "as", subject: "physics" })).toBe(false);
     expect(isVerified({ board: "cambridge", level: "igcse", subject: "biology" })).toBe(false);
-    expect(boards.map((board) => board.id)).toEqual(["cambridge", "pearson", "aqa", "ib"]);
+    // AQA and IB stay mapped in the catalog but are switched off on the site for now.
+    expect(boards.map((board) => board.id)).toEqual(["cambridge", "pearson"]);
     for (const board of boards) expect(isBoardIndexable(board.id), board.id).toBe(true);
   });
 
@@ -69,7 +70,7 @@ describe("exam prep catalog", () => {
     expect(getPapers({ board: "pearson", level: "ias", subject: "physics" })?.papers).toHaveLength(3);
     expect(getPapers({ board: "ib", level: "dp-sl", subject: "physics" })).toBeNull();
     expect(paperCatalog.cambridge9702.map((paper) => paper.marks)).toEqual(["40 marks", "60 marks", "40 marks", "100 marks", "30 marks"]);
-    expect(courses.filter((course) => getPapers(course))).toHaveLength(5);
+    expect(courses.filter((course) => getPapers(course))).toHaveLength(4);
   });
 });
 
@@ -264,6 +265,6 @@ describe("exam prep for a student with a chosen board", () => {
 
   it("lets teachers and undecided students see every board", () => {
     expect(renderToStaticMarkup(<StudyView target={{}} preferredBoard="undecided" lockBoard />)).toContain("Another exam board");
-    expect(renderToStaticMarkup(<StudyView target={{}} preferredBoard="aqa" />)).toContain("See all exam boards");
+    expect(renderToStaticMarkup(<StudyView target={{}} preferredBoard="pearson" />)).toContain("See all exam boards");
   });
 });

@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype · Study screen · LearnerKits</title>
+<style>
+:root{--bg:#f6f7f3;--surface:#fff;--surface-2:#eef1ec;--text:#142019;--muted:#667168;--line:rgba(20,32,25,.13);--accent:#3459ff;--chem:#8758d5;--success:#18784b;--warn:#b7791f;--danger:#ba3e48;--shadow:0 14px 40px rgba(20,32,25,.07)}
+html[data-theme="dark"]{--bg:#0c100e;--surface:#141b17;--surface-2:#19221d;--text:#f3f7f3;--muted:#aab6ae;--line:rgba(255,255,255,.14);--accent:#99abff;--chem:#b69af8;--success:#78e6ad;--warn:#f6c26b;--danger:#ff8c96;--shadow:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.proto{background:#142019;color:#fff;font-size:.8rem;text-align:center;padding:6px 12px}.proto b{color:#ffd966}.proto a{color:#cfd8ff;text-decoration:underline;margin:0 4px}.proto a[aria-current="page"]{color:#fff;font-weight:800;text-decoration:none;background:rgba(255,255,255,.14);padding:2px 8px;border-radius:999px}
+.top{display:flex;align-items:center;gap:12px;padding:10px 20px;border-bottom:1px solid var(--line);background:var(--surface);position:sticky;top:0;z-index:5}
+.logo{font-weight:850;letter-spacing:-.03em}.logo span{color:var(--accent)}
+.course{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:6px 10px;background:var(--surface-2);font-weight:750;font-size:.88rem}
+.course i{width:24px;height:24px;border-radius:7px;background:var(--chem);color:#fff;display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.sp{flex:1}.pill{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.8rem;background:var(--surface);white-space:nowrap}.pill b{color:var(--chem)}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr) 300px;min-height:calc(100vh - 90px)}
+/* Syllabus tree */
+.tree{border-right:1px solid var(--line);background:var(--surface);padding:16px 12px;overflow:auto}
+.tree h2{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:4px 8px 10px}
+.overall{margin:0 8px 14px;padding:12px;border-radius:14px;background:var(--surface-2)}.overall b{font-size:1.4rem}.overall small{color:var(--muted);display:block;font-size:.76rem}
+.bar{height:6px;border-radius:9px;background:color-mix(in srgb,var(--chem) 15%,var(--surface));overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--chem);border-radius:9px}
+.t{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:none;padding:8px;border-radius:10px;font-size:.86rem}
+.t:hover{background:var(--surface-2)}.t .no{width:20px;color:var(--muted);font-size:.78rem;font-weight:700}.t .nm{flex:1}
+.ring{--p:0;width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--chem) calc(var(--p)*1%),color-mix(in srgb,var(--chem) 14%,var(--surface)) 0);display:grid;place-items:center;flex:none}
+.ring:after{content:"";width:14px;height:14px;border-radius:50%;background:var(--surface)}
+.subs{margin:2px 0 6px 30px;border-left:2px solid var(--line);padding-left:8px}
+.s{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:9px;font-size:.82rem;color:var(--muted);border:0;background:none;width:100%;text-align:left}
+.s[aria-current="true"]{background:color-mix(in srgb,var(--chem) 12%,var(--surface));color:var(--text);font-weight:750}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--line)}.dot.done{background:var(--success)}.dot.weak{background:var(--warn)}.dot.now{background:var(--chem)}
+/* Main */
+main{padding:22px 28px 60px;min-width:0}
+.today{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.task{flex:1;min-width:180px;display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:.84rem}
+.task i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--surface-2);flex:none}.task small{display:block;color:var(--muted);font-size:.74rem}
+.task.doneT{opacity:.6;text-decoration:line-through}
+.crumbs{font-size:.8rem;color:var(--muted)}.crumbs b{color:var(--chem)}
+h1{margin:6px 0 4px;font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.04em;line-height:1.1}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 18px}.tag{font-size:.74rem;font-weight:750;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--muted)}.tag.sup{background:color-mix(in srgb,var(--warn) 16%,var(--surface));color:var(--warn)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow:auto}
+.tabs button{border:0;background:none;padding:10px 14px;font-weight:750;color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--chem)}.tabs small{font-weight:600;margin-left:4px;font-size:.72rem}
+.panel{display:none}.panel.on{display:block}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card h2{margin:0 0 8px;font-size:1.15rem;letter-spacing:-.02em}.card p{margin:0 0 10px}
+.key{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.key div{padding:12px;border-radius:12px;background:var(--surface-2);text-align:center}.key b{display:block;font-family:ui-monospace,Menlo,monospace;font-size:1.05rem;color:var(--chem)}.key small{color:var(--muted);font-size:.76rem}
+.worked{border-left:4px solid var(--chem);background:color-mix(in srgb,var(--chem) 6%,var(--surface));border-radius:0 14px 14px 0;padding:14px 16px}
+.worked ol{margin:6px 0 0;padding-left:20px}.worked li{margin:4px 0}
+.mono{font-family:ui-monospace,Menlo,monospace}
+.mist{display:flex;gap:10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--danger) 8%,var(--surface));font-size:.88rem;margin-top:8px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:750;font-size:.88rem}
+.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}.btn.chem{background:var(--chem);border-color:var(--chem);color:#fff}
+/* Explore */
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+.lab label{display:grid;gap:6px;font-size:.84rem;font-weight:750;margin-bottom:12px}.lab select,.lab input[type=range]{width:100%}.lab select{padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}
+.lab input[type=range]{accent-color:var(--chem)}
+.out{display:grid;gap:10px}.out div{padding:14px;border-radius:14px;background:var(--surface-2)}.out small{color:var(--muted);display:block;font-size:.76rem}.out b{font-size:1.5rem;letter-spacing:-.02em;font-family:ui-monospace,Menlo,monospace}
+.particles{height:120px;border-radius:14px;background:color-mix(in srgb,var(--chem) 8%,var(--surface));position:relative;overflow:hidden}
+.particles i{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--chem);opacity:.75}
+/* Practice */
+.q{margin-bottom:14px}.qhead{display:flex;justify-content:space-between;color:var(--muted);font-size:.78rem;margin-bottom:6px}
+.opts{display:grid;gap:8px;margin:10px 0}.opt{text-align:left;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+.opt[data-state="right"]{border:2px solid var(--success);background:color-mix(in srgb,var(--success) 10%,var(--surface))}.opt[data-state="wrong"]{border:2px solid var(--danger);background:color-mix(in srgb,var(--danger) 8%,var(--surface))}
+.num{display:flex;gap:8px;align-items:center;margin:10px 0}.num input{width:140px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}
+.fb{display:none;padding:12px 14px;border-radius:12px;font-size:.88rem;margin-top:6px}.fb.show{display:block}.fb.ok{background:color-mix(in srgb,var(--success) 10%,var(--surface))}.fb.no{background:color-mix(in srgb,var(--danger) 8%,var(--surface))}
+.score{display:flex;align-items:center;gap:14px}.score b{font-size:2rem;white-space:nowrap}
+/* Check */
+.check{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.check div{padding:14px;border-radius:14px;background:var(--surface-2)}.check small{display:block;color:var(--muted);font-size:.76rem}.check b{font-size:1.25rem}
+.hist{display:flex;gap:6px;align-items:flex-end;height:70px;margin-top:10px}.hist i{flex:1;border-radius:6px 6px 0 0;background:color-mix(in srgb,var(--chem) 40%,var(--surface))}.hist i:last-child{background:var(--chem)}
+/* Right rail */
+.rail{border-left:1px solid var(--line);background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:14px}
+.box{border:1px solid var(--line);border-radius:16px;padding:14px}.box h3{margin:0 0 8px;font-size:.92rem}
+.mastery{display:flex;align-items:center;gap:12px}.big{--p:0;width:64px;height:64px;border-radius:50%;background:conic-gradient(var(--chem) calc(var(--p)*1%),color-mix(in srgb,var(--chem) 14%,var(--surface)) 0);display:grid;place-items:center;flex:none;position:relative}
+.big:after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--surface)}.big b{position:relative;z-index:1;font-size:.95rem}
+.mastery small{color:var(--muted);font-size:.78rem}
+.skills{display:grid;gap:7px;font-size:.8rem}.skills>div{display:grid;grid-template-columns:1fr 50px;gap:8px;align-items:center}
+.chat{flex:1;display:flex;flex-direction:column;min-height:240px}
+.msgs{flex:1;display:flex;flex-direction:column;gap:8px;overflow:auto;font-size:.84rem;margin-bottom:8px}
+.m{padding:9px 11px;border-radius:12px;max-width:92%}.m.ai{background:var(--surface-2)}.m.me{background:var(--chem);color:#fff;align-self:flex-end}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.sugg button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px;font-size:.76rem}
+.ask{display:flex;gap:6px}.ask input{flex:1;min-width:0;padding:9px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);font-size:.84rem}
+/* Free (not bought) mode */
+.planPill{font-weight:750}.planPill.free{background:color-mix(in srgb,var(--warn) 14%,var(--surface));border-color:color-mix(in srgb,var(--warn) 35%,var(--line))}
+.upg{background:var(--chem);color:#fff;border-color:var(--chem);font-weight:800;text-decoration:none}
+.t .lockI{font-size:.8rem;opacity:.65}.freeTag{font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,var(--success) 14%,var(--surface));color:var(--success)}
+.t.locked .nm{color:var(--muted)}
+.lockedCard{position:relative;max-height:150px;overflow:hidden}.lockedCard>*{filter:blur(4px);user-select:none;pointer-events:none}
+.lockedCard:after{content:"🔒 Part of the Chemistry subject pass";position:absolute;inset:auto 0 0 0;height:70px;display:grid;place-items:center;background:linear-gradient(transparent,var(--surface) 55%);font-weight:800;font-size:.85rem;color:var(--muted)}
+.paywall{border:2px solid var(--chem);background:linear-gradient(135deg,color-mix(in srgb,var(--chem) 9%,var(--surface)),var(--surface))}
+.paywall ul{margin:8px 0 14px;padding-left:18px;color:var(--muted);font-size:.9rem}.paywall .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.paywall .price{font-size:1.5rem;font-weight:850;letter-spacing:-.03em}.paywall .price small{font-size:.8rem;color:var(--muted);font-weight:500}
+.welcome{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:14px;margin-bottom:16px;background:color-mix(in srgb,var(--success) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--success) 30%,var(--line))}
+.welcome b{display:block}.welcome small{color:var(--muted)}.welcome button{margin-left:auto;border:0;background:none;color:var(--muted)}
+.quota{font-size:.75rem;color:var(--muted);margin:0 0 8px}.quota b{color:var(--warn)}
+a.pill,a.btn{text-decoration:none}
+body.custom .tag.sup,body.custom #learn .card:nth-of-type(3) h2 .tag{display:none}
+/* ---- Student features ---- */
+button.pill{background:var(--surface)}button.pill[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+button.task{text-align:left;font:inherit;color:inherit;cursor:pointer}button.task:hover{border-color:var(--chem)}
+.small{font-size:.8rem;color:var(--muted);margin:0 0 8px}
+.mini{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px;font-size:.76rem;font-weight:700}.mini[aria-pressed="true"],.mini.on{background:var(--chem);border-color:var(--chem);color:#fff}
+.treeTools{display:flex;gap:6px;margin:0 8px 10px}
+/* Rail tabs */
+.rtabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--surface-2)}
+.rtabs button{flex:1;border:0;background:none;padding:7px 4px;border-radius:9px;font-weight:750;font-size:.78rem;white-space:nowrap;color:var(--muted)}.rtabs button[aria-selected="true"]{background:var(--surface);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.rpanel{display:none;flex-direction:column;gap:14px}.rpanel.on{display:flex;flex:1}
+textarea{font:inherit;color:inherit;width:100%;min-height:90px;padding:9px 11px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);font-size:.84rem;resize:vertical}
+.ready{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}.ready b{font-size:2rem;letter-spacing:-.03em}.ready small{color:var(--muted);font-size:.76rem}
+.rbars{display:grid;gap:6px;font-size:.78rem}.rbars>div{display:grid;grid-template-columns:1fr 70px;gap:8px;align-items:center}
+/* Glossary */
+.gl{border:0;background:none;padding:0;font-weight:800;color:inherit;border-bottom:2px dotted var(--chem);cursor:help}
+#glPop{position:absolute;z-index:20;width:300px;padding:12px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.16);font-size:.84rem}
+#glPop .ms{margin-top:6px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--success) 10%,var(--surface))}#glPop .tr{margin-top:6px;font-size:1rem;direction:rtl;text-align:right}
+.words{display:grid;gap:8px}.words div{padding:10px 12px;border-radius:12px;background:var(--surface-2);font-size:.86rem}.words .tr{direction:rtl;text-align:right;color:var(--chem);font-size:.95rem}
+/* Practice additions */
+.hintList{margin:6px 0 0;padding-left:20px;font-size:.86rem;color:var(--muted)}.hintList li{margin:3px 0}
+.num select{padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}
+.balance{display:flex;align-items:center;gap:16px;margin:12px 0}.balance .scale{min-width:140px;padding:12px 16px;border-radius:12px;background:#1d2a22;color:#9ff5c1;font-family:ui-monospace,Menlo,monospace;font-size:1.4rem;text-align:right}
+.balance input{flex:1;accent-color:var(--chem)}
+.pile{height:44px;border-radius:12px;background:var(--surface-2);position:relative;overflow:hidden}.pile i{position:absolute;bottom:4px;width:8px;height:8px;border-radius:50%;background:#c9c1b0}
+.atomPal{display:flex;gap:8px;margin:10px 0}.atomPal button{width:52px;height:52px;border-radius:50%;border:2px solid var(--line);background:var(--surface-2);font-weight:850;font-size:1.05rem;line-height:1}.atomPal small{display:block;font-size:.62rem;color:var(--muted);font-weight:600}
+.atomPal [data-atom="O"]{border-color:#e0525d}.atomPal [data-atom="N"]{border-color:#4f6df5}.atomPal [data-atom="C"]{border-color:#444}
+.tray{min-height:56px;display:flex;flex-wrap:wrap;gap:6px;padding:8px;border:2px dashed var(--line);border-radius:12px}.tray button{width:38px;height:38px;border-radius:50%;border:0;color:#fff;font-weight:800}
+/* Exam skills */
+.cw{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.ans{display:grid;gap:8px;margin:10px 0}.ans button{text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+.ans button[data-state="right"]{border:2px solid var(--success)}.ans button[data-state="wrong"]{border:2px solid var(--danger)}
+.graph{width:100%;max-width:460px;display:block;cursor:crosshair;background:var(--surface-2);border-radius:14px}
+.dtable{border-collapse:collapse;font-size:.82rem;margin:8px 0}.dtable td,.dtable th{border:1px solid var(--line);padding:4px 9px;text-align:center}.dtable .miss{background:color-mix(in srgb,var(--warn) 18%,var(--surface));font-weight:800}
+/* Required practical */
+.steps{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px}.steps li{padding:9px 12px;border-radius:12px;background:var(--surface-2);font-size:.88rem}
+.steps label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.steps input{margin-top:4px;accent-color:var(--success)}.steps details{margin:4px 0 0 26px;color:var(--muted);font-size:.82rem}
+/* Papers */
+.papers{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+/* Checklist (RAG) */
+.ragRow{padding:7px 8px;border-radius:10px;font-size:.84rem}.ragRow:hover{background:var(--surface-2)}
+.ragRow .h{display:flex;align-items:center;gap:8px}.ragRow .nm{flex:1}.ragRow .no{width:18px;color:var(--muted);font-size:.76rem;font-weight:700}
+.rag{display:flex;gap:3px}.rag button{width:20px;height:20px;border-radius:50%;border:2px solid transparent;opacity:.28;padding:0}.rag button[aria-pressed="true"]{opacity:1;border-color:var(--text)}
+.rag .r{background:#d94b57}.rag .a{background:#e3a32b}.rag .g{background:#2f9e63}
+.flag{margin:4px 0 2px 26px;font-size:.74rem;color:var(--warn);font-weight:650}
+.ragSum{margin:0 8px 10px;font-size:.78rem;color:var(--muted)}
+/* Popovers and dialog */
+.pop{position:absolute;z-index:30;width:340px;padding:14px 16px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.18);font-size:.86rem}
+.pop table{width:100%;border-collapse:collapse;margin:8px 0}.pop td{padding:6px 4px;border-bottom:1px solid var(--line)}.pop td:last-child{text-align:right;font-weight:800;color:var(--chem)}
+dialog{border:0;border-radius:20px;padding:0;max-width:480px;width:92vw;background:var(--surface);color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.3)}dialog::backdrop{background:rgba(10,15,12,.45)}
+.dlg{padding:22px}.dlg h2{margin:0 0 4px;font-size:1.2rem}
+#hlBtn{position:absolute;z-index:25;display:none;background:var(--text);color:var(--bg);border:0;border-radius:999px;padding:6px 12px;font-weight:750;font-size:.8rem}
+mark.hl{background:#ffe680;color:#142019;border-radius:3px;padding:0 2px}
+.wa{background:#e7f8ee;color:#142019;border-radius:12px;padding:10px 12px;font-size:.82rem;margin-top:8px}.wa b{color:#128c4a}
+.switch{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:700}
+.lowNote{display:none;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;margin-bottom:14px;background:var(--surface-2);font-size:.84rem}
+body.lowdata .lowNote{display:flex}body.lowdata .particles,body.lowdata .pile,body.lowdata .graphWrap svg{display:none}body.lowdata *{animation:none!important;transition:none!important;box-shadow:none!important}
+body.lowdata .graphWrap .lowAlt{display:block}.lowAlt{display:none;padding:12px;border-radius:12px;background:var(--surface-2);font-size:.84rem}
+body.focusing .rail,body.focusing .today,body.focusing #welcomeSlot{display:none}body.focusing .layout{grid-template-columns:290px minmax(0,1fr)}
+body.custom .papers,body.custom .treeTools,body.custom .paperNote{display:none}
+#printArea{display:none}
+@media print{body.printNotes>*:not(#printArea){display:none!important}body.printNotes #printArea{display:block;font-family:Georgia,serif;color:#000}}
+@media(max-width:1180px){.layout,body.focusing .layout{grid-template-columns:250px minmax(0,1fr)}.rail{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:820px){.layout,body.focusing .layout{grid-template-columns:1fr}.tree{display:none}.lab,.key,.check{grid-template-columns:1fr}main{padding:16px}.top .pill.hide{display:none}}
+</style>
+</head>
+<body>
+<div id="protoNav"></div>
+<header class="top">
+  <div class="logo">Learner<span>Kits</span></div>
+  <div class="course"><i>⚗</i>Cambridge IGCSE Chemistry 0620 · Extended ▾</div>
+  <div class="sp"></div>
+  <button class="pill hide" id="examPill" type="button" aria-haspopup="true">📅 Exam in <b id="examDays">142 days</b> ▾</button>
+  <span class="pill hide">🔥 6-day streak</span>
+  <button class="pill" id="focusBtn" type="button" aria-pressed="false" title="25-minute focus session: hides everything but the lesson">⏱ Focus 25:00</button>
+  <button class="pill hide" id="lowBtn" type="button" aria-pressed="false" title="Text-first lessons, labs load only on tap">📶 Low data</button>
+  <span id="planSlot"></span>
+  <button class="pill" id="theme" type="button">◐</button>
+</header>
+
+<div class="layout">
+  <nav class="tree" aria-label="Syllabus">
+    <h2>Your syllabus</h2>
+    <div class="overall"><b id="overallPct">38%</b> <span style="color:var(--muted);font-size:.85rem">of the course mastered</span><div class="bar"><i id="overallBar" style="width:38%"></i></div><small>12 topics · 52 subtopics · Cambridge order</small></div>
+    <div class="treeTools"><button class="mini on" type="button" data-view="tree">Topics</button><button class="mini" type="button" data-view="rag">🚦 Rate my confidence</button></div>
+    <div id="tree"></div>
+    <div id="rag" hidden></div>
+  </nav>
+
+  <main>
+    <div id="welcomeSlot"></div>
+    <div class="lowNote">📶 <span><b>Low-data mode is on.</b> Lessons are text only, labs and graphs load only when you tap them, and nothing autoplays. A lesson uses about 40 KB instead of 2 MB.</span></div>
+    <div class="today" aria-label="Today's plan">
+      <div class="task" id="task1"><i>📖</i><div>Finish 3.3 Moles<small>Lesson · 8 min left</small></div></div>
+      <div class="task"><i>🔁</i><div>5 review questions<small>2.4 Ionic bonding is fading</small></div></div>
+      <div class="task"><i>⏱</i><div>Topic check: Stoichiometry<small>10 questions · 12 min</small></div></div>
+    </div>
+
+    <div class="crumbs">Topic 3 · Stoichiometry › <b>3.3</b></div>
+    <h1>Moles and the Avogadro constant</h1>
+    <div class="meta"><span class="tag">Core + Supplement</span><span class="tag sup">S = Supplement only</span><span class="tag">⏱ 20 min</span><span class="tag">Lab: Titration Simulator</span></div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="learn">📖 Learn</button>
+      <button role="tab" aria-selected="false" data-tab="explore">🧪 Explore</button>
+      <button role="tab" aria-selected="false" data-tab="practice">✏️ Practice<small id="pCount">0/4</small></button>
+      <button role="tab" aria-selected="false" data-tab="examskills">🎯 Exam skills</button>
+      <button role="tab" aria-selected="false" data-tab="check">⏱ Check</button>
+    </div>
+
+    <section class="panel on" id="learn">
+      <div class="card">
+        <h2>1 · What a mole is</h2>
+        <p>Atoms are far too small to count one by one, so chemists count them in batches. One <button class="gl" type="button" data-g="mole">mole</button> is the amount of substance that contains <b>6.02 × 10²³</b> particles. That number is the <button class="gl" type="button" data-g="avogadro">Avogadro constant</button>. The particles can be atoms, molecules or ions: say which you mean.</p>
+        <p>The useful part: one mole of any substance has a mass in grams equal to its <button class="gl" type="button" data-g="mr">relative formula mass</button> (M<sub>r</sub>). One mole of carbon dioxide, CO₂, has a mass of 12 + 2 × 16 = 44 g.</p>
+        <div class="key"><div><b>n = m ÷ M</b><small>moles from mass</small></div><div><b>V = n × 24</b><small>gas volume in dm³ at r.t.p.</small></div><div><b>c = n ÷ V</b><small>concentration in mol/dm³</small></div></div>
+      </div>
+      <div class="card">
+        <h2>2 · Worked example</h2>
+        <div class="worked"><b>How many moles are in 8.8 g of carbon dioxide, and what volume does that gas fill at room temperature and pressure?</b>
+          <ol><li>Find M<sub>r</sub>: C = 12, O = 16, so CO₂ = 12 + (2 × 16) = <span class="mono">44</span>.</li>
+          <li>Moles: n = m ÷ M = 8.8 ÷ 44 = <span class="mono">0.20 mol</span>.</li>
+          <li>Volume: V = n × 24 = 0.20 × 24 = <span class="mono">4.8 dm³</span>.</li></ol>
+        </div>
+        <div class="mist"><span>⚠️</span><span><b>Common mistake:</b> using the A<sub>r</sub> of one atom instead of the M<sub>r</sub> of the whole formula. Always add up every atom, including the small numbers.</span></div>
+      </div>
+      <div class="card">
+        <h2>3 · Limiting reagents and yield <span class="tag sup">S</span></h2>
+        <p>When two reactants are mixed, the one that runs out first is the <button class="gl" type="button" data-g="limiting">limiting reagent</button>; it decides how much product forms. Compare the moles you have with the ratio in the balanced equation. Percentage yield compares what you actually made with that maximum: <span class="mono">actual ÷ theoretical × 100</span>.</p>
+      </div>
+      <div class="card">
+        <h2>Key words for 3.3</h2>
+        <p class="small">The wording examiners look for. Tap a dotted word in the lesson to see it in place. Select any sentence to highlight it into your notes.</p>
+        <label class="switch" style="margin-bottom:10px">Translation <select id="glLang"><option value="">Off</option><option value="ur">اردو Urdu</option><option value="ar">العربية Arabic</option></select></label>
+        <div class="words" id="words"></div>
+      </div>
+      <div class="next"><span style="color:var(--muted);font-size:.85rem">Next: try it with real masses in the lab.</span><button class="btn chem" type="button" data-go="explore">Explore →</button></div>
+    </section>
+
+    <section class="panel" id="explore">
+      <div class="card">
+        <h2>Mass → moles → particles</h2>
+        <p style="color:var(--muted)">Pick a substance and change the mass. Watch how the number of moles and particles follows.</p>
+        <div class="lab">
+          <div>
+            <label>Substance<select id="sub"><option value="18|H₂O|molecules">Water, H₂O (Mr 18)</option><option value="44|CO₂|molecules" selected>Carbon dioxide, CO₂ (Mr 44)</option><option value="58.5|NaCl|formula units">Sodium chloride, NaCl (Mr 58.5)</option><option value="100|CaCO₃|formula units">Calcium carbonate, CaCO₃ (Mr 100)</option></select></label>
+            <label>Mass: <span id="massOut">8.8 g</span><input type="range" id="mass" min="1" max="100" step="0.1" value="8.8"></label>
+            <div class="particles" id="particles" aria-hidden="true"></div>
+          </div>
+          <div class="out">
+            <div><small>Moles, n = m ÷ M</small><b id="mol">0.200 mol</b></div>
+            <div><small>Particles, n × 6.02 × 10²³</small><b id="part">1.20 × 10²³</b></div>
+            <div><small>Gas volume at r.t.p. (if it were a gas)</small><b id="vol">4.80 dm³</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Required practical: acid–alkali titration <span class="tag" id="stepCount">0 / 6</span></h2>
+        <p class="small">Tick each step as you do it, in the lab or in the simulator. Tap "Why?" for the reason Paper 6 asks about.</p>
+        <ol class="steps" id="steps"></ol>
+        <div class="mist" style="background:color-mix(in srgb,var(--warn) 10%,var(--surface))"><span>📝</span><span><b>Paper 6 favourite:</b> "Suggest why the student rinsed the burette with acid, not water." Water left in the burette dilutes the acid, so the titre comes out too large.</span></div>
+      </div>
+      <div class="card"><h2>Full lab</h2><p>Use the <b>Titration Simulator</b> to find an unknown concentration from a real titration, the practical side of this subtopic.</p><button class="btn" type="button">Open Titration Simulator ↗</button></div>
+    </section>
+
+    <section class="panel" id="practice">
+      <div class="card score"><div><b id="scoreTxt">0 / 4</b></div><div style="color:var(--muted);font-size:.88rem">Questions get harder as you answer correctly. Wrong answers come back in your review queue in two days.</div></div>
+      <div class="card q" data-q="0"><div class="qhead"><span>Question 1 · Relative formula mass</span><span>1 mark</span></div>
+        <b>What is the M<sub>r</sub> of sulfuric acid, H₂SO₄? (H = 1, S = 32, O = 16)</b>
+        <div class="opts"><button class="opt" data-a="0">49</button><button class="opt" data-a="0">96</button><button class="opt" data-a="1">98</button><button class="opt" data-a="0">100</button></div>
+        <div class="fb"></div></div>
+      <div class="card q" data-q="1" data-ans="0.1" data-sf="2"><div class="qhead"><span>Question 2 · Moles from mass</span><span>1 mark</span></div>
+        <b>How many moles are in 4.0 g of sodium hydroxide, NaOH? (Na = 23, O = 16, H = 1)</b>
+        <div class="num"><input inputmode="decimal" aria-label="Answer in mol"><span>mol</span><button class="btn" type="button" data-check>Check</button><button class="btn" type="button" data-hint>💡 Hint 1 of 3</button></div><ol class="hintList"></ol><div class="fb"></div></div>
+      <div class="card q" data-q="2" data-ans="12"><div class="qhead"><span>Question 3 · Gas volume</span><span>1 mark</span></div>
+        <b>What volume does 0.50 mol of oxygen gas fill at room temperature and pressure?</b>
+        <div class="num"><input inputmode="decimal" aria-label="Answer"><select class="unit" aria-label="Unit"><option value="">unit…</option><option>cm³</option><option>dm³</option><option>mol</option><option>g</option></select><button class="btn" type="button" data-check>Check</button></div><small class="small">Choose the unit too. Wrong or missing units cost marks.</small><div class="fb"></div></div>
+      <div class="card q" data-q="3"><div class="qhead"><span>Question 4 · Limiting reagent <span class="tag sup">S</span></span><span>1 mark</span></div>
+        <b>2H₂ + O₂ → 2H₂O. You mix 4 mol of H₂ with 1 mol of O₂. Which reactant is limiting?</b>
+        <div class="opts"><button class="opt" data-a="0">Hydrogen</button><button class="opt" data-a="1">Oxygen</button><button class="opt" data-a="0">Neither, they react exactly</button></div>
+        <div class="fb"></div></div>
+      <div class="card q" data-q="4"><div class="qhead"><span>Question 5 · In the lab 🧪</span><span>1 mark</span></div>
+        <b>Use the balance. Weigh out exactly 0.25 mol of calcium carbonate, CaCO₃ (M<sub>r</sub> 100).</b>
+        <div class="balance"><div class="scale" id="balRead">10.0 g</div><input type="range" id="balMass" min="0" max="50" step="0.5" value="10" aria-label="Mass on the balance"></div>
+        <div class="pile" id="pile" aria-hidden="true"></div>
+        <div class="num"><button class="btn" type="button" data-checksim>Check my sample</button></div><div class="fb"></div></div>
+      <div class="card q" data-q="5"><div class="qhead"><span>Question 6 · Build your answer ⚛</span><span>1 mark</span></div>
+        <b>Build a molecule with M<sub>r</sub> = 44. Tap an atom to add it; tap it in the tray to take it out.</b>
+        <div class="atomPal"><button type="button" data-atom="C">C<small>12</small></button><button type="button" data-atom="H">H<small>1</small></button><button type="button" data-atom="O">O<small>16</small></button><button type="button" data-atom="N">N<small>14</small></button></div>
+        <div class="tray" id="tray"><span class="small" style="margin:auto">Your molecule</span></div>
+        <div class="num"><b class="mono" id="formula">–</b><span class="small" style="margin:0" id="trayMr">M<sub>r</sub> 0</span><button class="btn" type="button" data-checkmol>Check</button><button class="btn" type="button" data-clear>Clear</button><a class="btn" href="#" onclick="return false">Open in Molecule Builder ↗</a></div><div class="fb"></div></div>
+    </section>
+
+    <section class="panel" id="examskills">
+      <div class="card">
+        <h2>Command words</h2>
+        <p class="small">The first word of a question tells you what the examiner wants. Pick the answer that earns the marks.</p>
+        <div class="cw" id="cwChips"></div>
+        <div id="cwBox"></div>
+      </div>
+      <div class="card graphCard">
+        <h2>Graph skills: plot, then read the gradient</h2>
+        <p class="small">CaCO₃ reacts with acid; the table shows the volume of CO₂ collected. One point is missing from the graph: <b>click where it goes</b>.</p>
+        <table class="dtable"><tr><th>Time / s</th><td>0</td><td>10</td><td>20</td><td class="miss">30</td><td>40</td><td>50</td><td>60</td></tr><tr><th>Volume / cm³</th><td>0</td><td>16</td><td>28</td><td class="miss">36</td><td>40</td><td>42</td><td>42</td></tr></table>
+        <div class="graphWrap"><svg class="graph" id="graph" viewBox="0 0 420 250" role="img" aria-label="Graph of volume of CO2 against time"></svg><div class="lowAlt">Graph hidden in low-data mode. <button class="mini" type="button" onclick="document.body.classList.remove('lowdata');document.getElementById('lowBtn').setAttribute('aria-pressed','false')">Load graph</button></div></div>
+        <p class="small" id="graphMsg" style="margin-top:8px">Click on the grid at the missing point.</p>
+        <div id="graphQ" hidden><b>Now calculate the mean rate of reaction in the first 20 seconds.</b>
+          <div class="num"><input inputmode="decimal" id="rateIn" aria-label="Rate"><select id="rateUnit" aria-label="Unit"><option value="">unit…</option><option>cm³/s</option><option>s/cm³</option><option>cm³</option></select><button class="btn" type="button" id="rateCheck">Check</button></div><div class="fb" id="rateFb"></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="check">
+      <div class="card">
+        <h2>Topic check: 3 Stoichiometry</h2>
+        <div class="papers" id="papers"><button class="mini on" type="button" data-paper="topic">Topic check</button><button class="mini" type="button" data-paper="p2">Paper 2 · MCQ</button><button class="mini" type="button" data-paper="p4">Paper 4 · Theory</button><button class="mini" type="button" data-paper="p6">Paper 6 · Alt. to Practical</button></div>
+        <p style="color:var(--muted)" id="checkDesc">A timed set in the style of Paper 2 and Paper 4 questions, covering 3.1 to 3.3. Written by LearnerKits, not official past-paper questions.</p>
+        <div class="check"><div><small id="ck1l">Questions</small><b id="ck1">10</b></div><div><small>Time</small><b id="ck2">12 min</b></div><div><small>Best score</small><b id="ck3">70%</b></div></div>
+        <small style="color:var(--muted)">Your last 5 attempts</small>
+        <div class="hist" aria-label="Scores 40, 50, 55, 60, 70 percent"><i style="height:40%"></i><i style="height:50%"></i><i style="height:55%"></i><i style="height:60%"></i><i style="height:70%"></i></div>
+        <div class="next"><span style="color:var(--muted);font-size:.85rem">Score 80% to mark Stoichiometry as mastered.</span><button class="btn primary" type="button" id="ckStart">Start timed check</button></div>
+        <p class="small paperNote" style="margin:12px 0 0">On Pearson Edexcel IAL these chips show your units instead (WCH11 to WCH16).</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="rail">
+    <div class="rtabs" role="tablist" aria-label="Side panel"><button type="button" role="tab" data-rtab="rProgress" aria-selected="true">📈 Progress</button><button type="button" role="tab" data-rtab="rHelp" aria-selected="false">✨ Help</button><button type="button" role="tab" data-rtab="rNotes" aria-selected="false" id="notesTab">📝 Notes</button></div>
+    <div class="rpanel on" id="rProgress">
+    <div class="box"><h3>This subtopic</h3>
+      <div class="mastery"><div class="big" id="big" style="--p:45"><b id="bigTxt">45%</b></div><div><b id="level">Getting there</b><br><small>Mastery grows with practice and timed checks.</small></div></div>
+    </div>
+    <div class="box"><h3 id="skillsTitle">Skills in 3.3</h3>
+      <div class="skills">
+        <div><span>Relative masses</span><div class="bar"><i style="width:90%"></i></div></div>
+        <div><span>Moles from mass</span><div class="bar"><i id="sk2" style="width:50%"></i></div></div>
+        <div><span>Gas volumes</span><div class="bar"><i id="sk3" style="width:30%"></i></div></div>
+        <div><span>Limiting reagents (S)</span><div class="bar"><i id="sk4" style="width:10%"></i></div></div>
+      </div>
+    </div>
+    <div class="box" id="readyBox"><h3>🎯 Exam readiness</h3>
+      <div class="ready"><b id="readyPct">52%</b><small id="readyFor">for Papers 2, 4 and 6</small></div>
+      <div class="rbars">
+        <div><span>Syllabus covered</span><div class="bar"><i style="width:38%"></i></div></div>
+        <div><span>Average mastery</span><div class="bar"><i id="readyMastery" style="width:46%"></i></div></div>
+        <div><span>Timed practice</span><div class="bar"><i style="width:25%"></i></div></div>
+      </div>
+      <p class="small" style="margin:8px 0 0">Biggest boost: <b>4 Electrochemistry</b> (+6%). Readiness is a guide from your own practice, not a predicted grade.</p>
+    </div>
+    <div class="box"><h3>🧭 Gap finder</h3><p class="small">5 quick questions from across the syllabus. It tells you what to revise first.</p><button class="btn" type="button" data-gap>Find my gaps · 3 min</button></div>
+    </div>
+    <div class="rpanel" id="rHelp">
+    <div class="box chat"><h3>✨ Ask the tutor about this topic</h3>
+      <p class="quota" id="quota" hidden></p>
+      <div class="msgs" id="msgs"><div class="m ai">Hi Ayesha. I know you're on 3.3 Moles for Cambridge IGCSE. What's confusing you?</div></div>
+      <div class="sugg"><button type="button">Why 24 dm³?</button><button type="button">Explain limiting reagent</button><button type="button">Give me a harder one</button></div>
+      <form class="ask" id="ask"><input placeholder="Type a question…" aria-label="Ask the tutor"><button class="btn chem" type="submit" style="min-height:36px;padding:0 12px">↑</button></form>
+    </div>
+    <div class="box" id="teacherBox"><h3>👩‍🏫 Ask a teacher</h3>
+      <p class="small">When the tutor's answer didn't click. A qualified chemistry teacher replies within 24 hours.</p>
+      <textarea id="tQ" placeholder="What did you try, and where did you get stuck?"></textarea>
+      <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap"><button class="btn" type="button" style="min-height:36px">📷 Photo of my working</button><button class="btn chem" type="button" id="tSend" style="min-height:36px">Send</button></div>
+      <p class="small" id="tLeft" style="margin:8px 0 0">3 of 3 teacher questions left this month</p>
+    </div>
+    </div>
+    <div class="rpanel" id="rNotes">
+    <div class="box"><h3>📝 My notes · 3.3</h3><textarea id="noteTxt" placeholder="Write it in your own words. It saves as you type."></textarea><p class="small" id="noteSaved" style="margin:6px 0 0">Saved on this device</p></div>
+    <div class="box"><h3>🖍 Highlights</h3><ul id="hlList" class="small" style="padding-left:18px"></ul><button class="btn" type="button" id="exportNotes">⬇ Export notes as PDF</button></div>
+    <div class="box"><h3>📱 Daily question on WhatsApp</h3>
+      <label class="switch"><input type="checkbox" id="waOn"> Send me one question a day</label>
+      <label class="switch" style="margin-top:6px;font-weight:500">at <select id="waTime"><option>7:30 am</option><option selected>4:00 pm</option><option>8:00 pm</option></select></label>
+      <div class="wa" id="waPreview" hidden><b>LearnerKits</b><br>🧪 Daily question · 3.3 Moles<br>How many moles are in 9.0 g of water? (Mr 18)<br>Reply A) 0.25  B) 0.50  C) 2.0</div>
+      <p class="small" style="margin:8px 0 0">Picks from your weak skills. Reply to answer; stop any time with STOP.</p>
+    </div>
+    </div>
+  </aside>
+</div>
+
+<div id="glPop" hidden></div>
+<button id="hlBtn" type="button">🖍 Highlight to notes</button>
+<div class="pop" id="ttPop" hidden></div>
+<dialog id="gapDlg"><div class="dlg" id="gapBody"></div></dialog>
+<div id="printArea"></div>
+
+<script>
+const topics = [["States of matter",100],["Atoms, elements and compounds",80],["Stoichiometry",55,true],["Electrochemistry",30],["Chemical energetics",20],["Chemical reactions",40],["Acids, bases and salts",60],["The Periodic Table",35],["Metals",10],["Chemistry of the environment",0],["Organic chemistry",0],["Experimental techniques and chemical analysis",25]];
+const subs = [["3.1","Formulae and equations","done"],["3.2","Relative masses","done"],["3.3","Moles and Avogadro constant","now"]];
+const params = new URLSearchParams(location.search), FREE = params.get("mode") === "free";
+if (FREE) topics.forEach((t,i)=>{ t[1] = i===0 ? 40 : 0; });
+if (FREE) subs.forEach(x=>{ x[2] = ""; });
+document.getElementById("tree").innerHTML = topics.map(([n,p,open],i)=>`<button class="t${FREE&&i>1?" locked":""}" type="button"><span class="no">${i+1}</span><span class="nm">${n}</span>${FREE ? (i<2?'<span class="freeTag">Free</span>':'<span class="lockI">🔒</span>') : `<span class="ring" style="--p:${p}" title="${p}%"></span>`}</button>`+(open?`<div class="subs">${subs.map(([r,n,s])=>`<button class="s" type="button" ${s==="now"?'aria-current="true"':""}><span class="dot ${s}"></span>${r} ${n}</button>`).join("")}</div>`:"")).join("");
+
+const $ = (id)=>document.getElementById(id);
+function tab(name){document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===name));document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id===name));if(name==="explore")$("task1").classList.add("doneT");}
+document.addEventListener("click",(e)=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.tab)tab(b.dataset.tab);if(b.dataset.go)tab(b.dataset.go);if(b.id==="theme"){const d=document.documentElement;d.dataset.theme=d.dataset.theme==="dark"?"":"dark";}});
+
+// Explore lab
+function lab(){const [M,f,kind]=$("sub").value.split("|"),m=+$("mass").value,n=m/ +M,p=n*6.02e23,exp=Math.floor(Math.log10(p));
+  $("massOut").textContent=`${m.toFixed(1)} g`;$("mol").textContent=`${n.toFixed(3)} mol`;$("part").textContent=`${(p/10**exp).toFixed(2)} × 10${String(exp).replace(/./g,c=>"⁰¹²³⁴⁵⁶⁷⁸⁹"[c])}`;$("vol").textContent=`${(n*24).toFixed(2)} dm³`;
+  const count=Math.min(80,Math.round(n*60)+2);$("particles").innerHTML=Array.from({length:count},()=>`<i style="left:${Math.random()*96}%;top:${Math.random()*88}%"></i>`).join("");}
+$("sub").onchange=lab;$("mass").oninput=lab;lab();
+
+// Practice
+let right=0,done=new Set();const explain=["H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98. Count all four oxygens.","Mr of NaOH = 23 + 16 + 1 = 40, so n = 4.0 ÷ 40 = 0.10 mol.","V = n × 24 = 0.50 × 24 = 12 dm³.","You need 2 mol H₂ per 1 mol O₂. 1 mol O₂ uses only 2 mol H₂, so oxygen runs out first: it is limiting and 2 mol H₂ is left over.","m = n × M = 0.25 × 100 = 25 g. On a real balance, aim for 25.00 g and record what you actually weighed.","Any molecule with Mr 44 works: CO₂ (12 + 2 × 16), N₂O (2 × 14 + 16), propane C₃H₈ (3 × 12 + 8 × 1) or ethanal C₂H₄O."];
+const total = ()=>document.querySelectorAll("#practice .q").length;
+function mark(card,ok,note=""){const i=+card.dataset.q;if(done.has(i))return;done.add(i);if(ok)right++;const fb=card.querySelector(".fb");fb.className=`fb show ${ok?"ok":"no"}`;fb.innerHTML=`<b>${ok?"✓ Correct.":"✗ Not quite."}</b> ${explain[i]}${note}${ok?"":" This one goes into your review queue."}`;
+  $("scoreTxt").textContent=`${right} / ${total()}`;$("pCount").textContent=`${done.size}/${total()}`;const pct=45+Math.round(right*50/total());if(window.bumpReady)bumpReady(ok);$("big").style.setProperty("--p",pct);$("bigTxt").textContent=`${pct}%`;$("level").textContent=pct>=80?"Mastered":pct>=60?"Nearly there":"Getting there";
+  if(ok&&i===1)$("sk2").style.width="75%";if(ok&&i===2)$("sk3").style.width="60%";if(ok&&i===3)$("sk4").style.width="45%";}
+document.querySelectorAll(".q").forEach(card=>{card.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{if(done.has(+card.dataset.q))return;o.dataset.state=o.dataset.a==="1"?"right":"wrong";if(o.dataset.a!=="1")card.querySelector('[data-a="1"]').dataset.state="right";mark(card,o.dataset.a==="1");});
+  const c=card.querySelector("[data-check]");if(c)c.onclick=()=>checkNum(card);});
+// Units and significant-figure checks for typed answers
+function checkNum(card){const raw=card.querySelector("input").value.trim(),v=parseFloat(raw),ans=+card.dataset.ans;let ok=Math.abs(v-ans)<1e-6,note="";
+  const sel=card.querySelector("select.unit");
+  if(sel){const u=sel.value;
+    if(!u){note=" No unit chosen: an answer without a unit can lose the mark.";ok=false;}
+    else if(u==="cm³"){if(Math.abs(v-ans*1000)<1e-6){ok=true;note=" 12 000 cm³ is also right, because 1 dm³ = 1000 cm³.";}else if(ok){ok=false;note=" Right number, wrong unit: 24 is in dm³, so this answer is 12 dm³ (or 12 000 cm³).";}}
+    else if(u!=="dm³"){if(ok)note=` The number is right but ${u} isn't a unit of volume.`;ok=false;}}
+  if(ok&&card.dataset.sf){const sf=+card.dataset.sf,digits=raw.replace(/^[0.]+/,"").replace(".","").length;if(digits<sf)note+=` Marks tip: the data is given to ${sf} significant figures, so write ${ans.toPrecision(sf)}.`;}
+  const h=+(card.dataset.hints||0);if(h)note+=` You used ${h} hint${h>1?"s":""}, so this counts a little less towards mastery.`;
+  mark(card,ok,note);}
+
+// Tutor (canned replies for the demo)
+const replies={"Why 24 dm³?":"At room temperature and pressure (about 20 °C and 1 atm), one mole of any gas fills about 24 dm³. The size of the molecules barely matters because gas particles are so far apart. Your exam gives you this value, so you don't need to memorise it.","Explain limiting reagent":"Think of making sandwiches: 2 slices of bread per filling. With 10 slices and 3 fillings, fillings run out first. In chemistry, convert each reactant to moles, divide by its number in the balanced equation, and the smallest answer is the limiting reagent.","Give me a harder one":"Try this: 10.0 g of calcium carbonate (Mr 100) reacts with excess hydrochloric acid. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. What volume of CO₂ forms at r.t.p.? Tell me your answer and I'll check your working."};
+let say = function(q){const box=$("msgs");box.insertAdjacentHTML("beforeend",`<div class="m me">${q}</div>`);setTimeout(()=>{box.insertAdjacentHTML("beforeend",`<div class="m ai">${replies[q]??"Good question. In the real app the tutor answers this using your board's syllabus for 3.3 and what you've got wrong so far."}</div>`);box.scrollTop=box.scrollHeight;},400);}
+document.querySelectorAll(".sugg button").forEach(b=>b.onclick=()=>say(b.textContent));
+$("ask").onsubmit=(e)=>{e.preventDefault();const i=e.target.querySelector("input");if(i.value.trim()){say(i.value.trim());i.value="";}};
+
+// ---- Student features (prototype) ----
+const store = { get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d;}catch{return d;}}, set:(k,v)=>localStorage.setItem(k,JSON.stringify(v)) };
+const sub = (s)=>String(s).replace(/\d/g,c=>"₀₁₂₃₄₅₆₇₈₉"[c]);
+
+$("pCount").textContent=`0/${total()}`;$("scoreTxt").textContent=`0 / ${total()}`;
+
+// Rail tabs
+function rtab(id){document.querySelectorAll("[data-rtab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.rtab===id));document.querySelectorAll(".rpanel").forEach(p=>p.classList.toggle("on",p.id===id));}
+document.addEventListener("click",(e)=>{const b=e.target.closest("[data-rtab]");if(b)rtab(b.dataset.rtab);});
+
+// Glossary with mark-scheme wording and Urdu / Arabic gloss
+const gloss = {
+  mole:{w:"Mole",d:"The amount of substance that contains 6.02 × 10²³ particles (atoms, molecules or ions).",ms:"Say \"amount of substance\" and name the particles. \"A mole is 6.02 × 10²³\" on its own is not enough.",ur:"مول: مادے کی وہ مقدار جس میں 6.02 × 10²³ ذرات ہوں",ar:"المول: كمية المادة التي تحتوي على 6.02 × 10²³ جسيمًا"},
+  avogadro:{w:"Avogadro constant",d:"The number of particles in one mole: 6.02 × 10²³ per mole.",ms:"If a unit is asked for, it is mol⁻¹ (per mole).",ur:"ایووگاڈرو مستقل: ایک مول میں ذرات کی تعداد",ar:"ثابت أفوجادرو: عدد الجسيمات في مول واحد"},
+  mr:{w:"Relative formula mass, Mr",d:"The sum of the relative atomic masses of all the atoms in the formula.",ms:"Use \"sum of the relative atomic masses\". Mr has no unit: writing \"g\" after it is wrong.",ur:"اضافی فارمولا کمیت: فارمولے کے تمام ایٹموں کی اضافی ایٹمی کمیتوں کا مجموعہ",ar:"الكتلة الصيغية النسبية: مجموع الكتل الذرية النسبية لجميع الذرات في الصيغة"},
+  limiting:{w:"Limiting reagent",d:"The reactant that is used up first, so it decides how much product forms.",ms:"Say \"used up\" or \"completely reacts\". The other reactant is \"in excess\".",ur:"محدود کرنے والا ری ایجنٹ: وہ متعامل جو سب سے پہلے ختم ہو جائے",ar:"المادة المحدِّدة: المادة المتفاعلة التي تُستهلك أولًا"}
+};
+const lang = ()=>$("glLang").value;
+function renderWords(){$("words").innerHTML=Object.values(gloss).map(g=>`<div><b>${g.w}</b>: ${g.d}<div class="small" style="margin:4px 0 0">✅ ${g.ms}</div>${lang()?`<div class="tr">${g[lang()]}</div>`:""}</div>`).join("");}
+$("glLang").onchange=renderWords;renderWords();
+document.addEventListener("click",(e)=>{const t=e.target.closest(".gl"),pop=$("glPop");
+  if(!t){if(!e.target.closest("#glPop"))pop.hidden=true;return;}
+  const g=gloss[t.dataset.g],r=t.getBoundingClientRect();
+  pop.innerHTML=`<b>${g.w}</b><div>${g.d}</div><div class="ms">✅ <b>Mark-scheme wording:</b> ${g.ms}</div>${lang()?`<div class="tr">${g[lang()]}</div>`:`<div class="small" style="margin:6px 0 0">Turn on اردو or العربية in Key words to see a translation.</div>`}`;
+  pop.style.left=`${Math.min(scrollX+r.left,scrollX+innerWidth-320)}px`;pop.style.top=`${scrollY+r.bottom+6}px`;pop.hidden=false;});
+
+// Highlights into notes
+let hls=store.get("lk-proto-hl",[]);
+function renderNotes(){$("hlList").innerHTML=hls.length?hls.map((h,i)=>`<li>${h} <button class="mini" type="button" data-unhl="${i}" aria-label="Remove">✕</button></li>`).join(""):`<li style="list-style:none;margin-left:-18px">Select a sentence in the lesson to highlight it here.</li>`;$("notesTab").textContent=`📝 Notes${hls.length?` (${hls.length})`:""}`;}
+renderNotes();
+let hlRange=null;
+document.addEventListener("mouseup",(e)=>{if(e.target.id==="hlBtn")return;const sel=getSelection(),txt=sel.toString().trim(),btn=$("hlBtn");
+  if(txt.length>3&&sel.rangeCount&&$("learn").contains(sel.anchorNode)){hlRange=sel.getRangeAt(0);const r=hlRange.getBoundingClientRect();btn.style.left=`${scrollX+r.left}px`;btn.style.top=`${scrollY+r.top-38}px`;btn.style.display="block";}else btn.style.display="none";});
+$("hlBtn").onclick=()=>{const txt=hlRange.toString().trim();try{const m=document.createElement("mark");m.className="hl";hlRange.surroundContents(m);}catch{}hls.push(txt);store.set("lk-proto-hl",hls);renderNotes();getSelection().removeAllRanges();$("hlBtn").style.display="none";};
+document.addEventListener("click",(e)=>{const b=e.target.closest("[data-unhl]");if(b){hls.splice(+b.dataset.unhl,1);store.set("lk-proto-hl",hls);renderNotes();}});
+$("noteTxt").value=store.get("lk-proto-note","");
+$("noteTxt").oninput=()=>{store.set("lk-proto-note",$("noteTxt").value);$("noteSaved").textContent="Saved just now";};
+$("exportNotes").onclick=()=>{const esc=(t)=>t.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+  $("printArea").innerHTML=`<h1>3.3 Moles and the Avogadro constant</h1><p>My notes · LearnerKits</p><h2>Notes</h2><p style="white-space:pre-wrap">${esc($("noteTxt").value||"(none yet)")}</p><h2>Highlights</h2><ul>${hls.map(h=>`<li>${esc(h)}</li>`).join("")||"<li>(none yet)</li>"}</ul><h2>Key words</h2><ul>${Object.values(gloss).map(g=>`<li><b>${g.w}</b>: ${g.d}</li>`).join("")}</ul>`;
+  document.body.classList.add("printNotes");window.print();};
+addEventListener("afterprint",()=>document.body.classList.remove("printNotes"));
+
+// WhatsApp daily question
+$("waOn").checked=store.get("lk-proto-wa",false);$("waPreview").hidden=!$("waOn").checked;
+$("waOn").onchange=()=>{store.set("lk-proto-wa",$("waOn").checked);$("waPreview").hidden=!$("waOn").checked;};
+
+// Ask a teacher
+let tLeft=3;
+$("tSend").onclick=()=>{const q=$("tQ").value.trim();if(!q||tLeft<=0)return;tLeft--;$("tQ").value="";$("tLeft").innerHTML=`✓ Sent. You'll get a reply here and by email, usually within 24 hours. <b>${tLeft} of 3</b> left this month.`;};
+
+// Hint ladder
+const hintsFor={1:["Which formula links mass and moles?","n = m ÷ M. First work out M for NaOH from the atomic masses.","M = 23 + 16 + 1 = 40. Now divide the mass by 40."]};
+document.querySelectorAll("[data-hint]").forEach(b=>b.onclick=()=>{const card=b.closest(".q"),i=+card.dataset.q,used=+(card.dataset.hints||0),list=hintsFor[i];if(done.has(i)||used>=list.length)return;
+  card.querySelector(".hintList").insertAdjacentHTML("beforeend",`<li>${list[used]}</li>`);card.dataset.hints=used+1;b.textContent=used+1<list.length?`💡 Hint ${used+2} of ${list.length}`:"No more hints";b.disabled=used+1>=list.length;});
+
+// Simulation question: weigh 0.25 mol CaCO3
+function bal(){const m=+$("balMass").value;$("balRead").textContent=`${m.toFixed(1)} g`;$("pile").innerHTML=Array.from({length:Math.round(m*1.6)},(_,k)=>`<i style="left:${8+(k*37)%84}%;bottom:${4+Math.floor(k/14)*5}px"></i>`).join("");}
+$("balMass").oninput=bal;bal();
+document.querySelector("[data-checksim]").onclick=(e)=>{const card=e.target.closest(".q"),m=+$("balMass").value;mark(card,Math.abs(m-25)<0.01,m!==25?` You weighed ${m.toFixed(1)} g, which is ${(m/100).toFixed(3)} mol.`:"");};
+
+// Build-your-answer question: Mr 44
+const A={C:12,H:1,O:16,N:14},col={C:"#333",H:"#8a9590",O:"#e0525d",N:"#4f6df5"};let atoms=[];
+function formula(){const c={};atoms.forEach(a=>c[a]=(c[a]||0)+1);const order=c.C?["C","H",...Object.keys(c).filter(k=>k!=="C"&&k!=="H").sort()]:Object.keys(c).sort();return{c,f:order.filter(k=>c[k]).map(k=>k+(c[k]>1?sub(c[k]):"")).join("")};}
+function tray(){const{f}=formula(),mr=atoms.reduce((t,a)=>t+A[a],0);$("tray").innerHTML=atoms.length?atoms.map((a,i)=>`<button type="button" data-rm="${i}" style="background:${col[a]}">${a}</button>`).join(""):`<span class="small" style="margin:auto">Your molecule</span>`;$("formula").textContent=f||"–";$("trayMr").innerHTML=`M<sub>r</sub> ${mr}`;}
+document.addEventListener("click",(e)=>{const a=e.target.closest("[data-atom]"),r=e.target.closest("[data-rm]");if(a&&atoms.length<12){atoms.push(a.dataset.atom);tray();}if(r){atoms.splice(+r.dataset.rm,1);tray();}if(e.target.closest("[data-clear]")){atoms=[];tray();}});
+document.querySelector("[data-checkmol]").onclick=(e)=>{const card=e.target.closest(".q"),{f}=formula(),mr=atoms.reduce((t,a)=>t+A[a],0),known={"CO₂":"carbon dioxide","N₂O":"dinitrogen oxide","C₃H₈":"propane","C₂H₄O":"ethanal"};
+  if(!atoms.length)return;if(known[f])mark(card,true,` You built ${f}, ${known[f]}.`);else mark(card,false,mr===44?` ${f} has Mr 44, but those atoms can't all make a full set of bonds.`:` ${f||"Your molecule"} has Mr ${mr}, not 44.`);};
+
+// Command-word trainer
+const cws=[
+  {w:"State",m:"give the fact, no reason needed",q:"State the value of the Avogadro constant. [1]",a:["6.02 × 10²³ per mole","The Avogadro constant is the number of particles chemists use because atoms are too small to count one at a time."],r:0,why:"State means give the fact. Answer B explains but never gives the number, so it scores 0."},
+  {w:"Explain",m:"give a reason, linked to the result",q:"Explain why one mole of any gas fills the same volume at r.t.p. [2]",a:["Because all gases behave the same.","Gas particles are very far apart, so their size hardly affects the volume. Equal moles means equal numbers of particles."],r:1,why:"Explain needs the reason and the link. B has both marking points; A just restates the question."},
+  {w:"Calculate",m:"show working, give units",q:"Calculate the mass of 0.30 mol of water, H₂O. [2]",a:["5.4","m = n × M = 0.30 × 18 = 5.4 g"],r:1,why:"With working and a unit, B gets both marks. A bare number risks losing the unit mark, and if it's wrong there are no method marks to save."},
+  {w:"Suggest",m:"apply what you know to something new",q:"Suggest why a student collected less CO₂ than expected. [1]",a:["Some gas escaped before the bung was put in.","The student did the experiment wrong."],r:0,why:"Suggest wants a specific, sensible reason. \"Did it wrong\" never scores."}];
+let cwI=0;
+function renderCw(){const c=cws[cwI];$("cwChips").innerHTML=cws.map((x,i)=>`<button class="mini${i===cwI?" on":""}" type="button" data-cw="${i}">${x.w}</button>`).join("");
+  $("cwBox").innerHTML=`<p class="small"><b>${c.w}</b> = ${c.m}</p><b>${c.q}</b><div class="ans">${c.a.map((t,i)=>`<button type="button" data-cwa="${i}">${String.fromCharCode(65+i)}. ${t}</button>`).join("")}</div><div class="fb" id="cwFb"></div>`;}
+document.addEventListener("click",(e)=>{const chip=e.target.closest("[data-cw]");if(chip){cwI=+chip.dataset.cw;renderCw();}
+  const b=e.target.closest("[data-cwa]");if(b&&!b.parentElement.dataset.done){const c=cws[cwI],ok=+b.dataset.cwa===c.r;b.parentElement.dataset.done=1;b.dataset.state=ok?"right":"wrong";b.parentElement.children[c.r].dataset.state="right";
+    const fb=$("cwFb");fb.className=`fb show ${ok?"ok":"no"}`;fb.innerHTML=`<b>${ok?"✓ That's the full-mark answer.":"✗ Not this one."}</b> ${c.why} ${cwI<cws.length-1?`<button class="mini" type="button" data-cw="${cwI+1}">Next: ${cws[cwI+1].w} →</button>`:""}`;}});
+renderCw();
+
+// Graph skills
+const G={x0:50,x1:400,y0:215,y1:20,tMax:60,vMax:50},pts=[[0,0],[10,16],[20,28],[40,40],[50,42],[60,42]];
+const gx=t=>G.x0+(G.x1-G.x0)*t/G.tMax,gy=v=>G.y0-(G.y0-G.y1)*v/G.vMax;
+function drawGraph(extra=""){let grid="";for(let t=0;t<=60;t+=10)grid+=`<line x1="${gx(t)}" y1="${G.y1}" x2="${gx(t)}" y2="${G.y0}" stroke="currentColor" opacity=".12"/><text x="${gx(t)}" y="${G.y0+16}" font-size="11" text-anchor="middle" fill="currentColor" opacity=".7">${t}</text>`;
+  for(let v=0;v<=50;v+=10)grid+=`<line x1="${G.x0}" y1="${gy(v)}" x2="${G.x1}" y2="${gy(v)}" stroke="currentColor" opacity=".12"/><text x="${G.x0-8}" y="${gy(v)+4}" font-size="11" text-anchor="end" fill="currentColor" opacity=".7">${v}</text>`;
+  $("graph").innerHTML=`${grid}<text x="${(G.x0+G.x1)/2}" y="246" font-size="11" text-anchor="middle" fill="currentColor">Time / s</text><text x="12" y="${(G.y0+G.y1)/2}" font-size="11" text-anchor="middle" fill="currentColor" transform="rotate(-90 12 ${(G.y0+G.y1)/2})">Volume of CO₂ / cm³</text>${pts.map(([t,v])=>`<text x="${gx(t)}" y="${gy(v)+4}" font-size="13" text-anchor="middle" fill="var(--chem)" font-weight="800">×</text>`).join("")}${extra}`;}
+drawGraph();let plotted=false;
+$("graph").onclick=(e)=>{if(plotted)return;const svg=$("graph"),r=svg.getBoundingClientRect(),x=(e.clientX-r.left)*420/r.width,y=(e.clientY-r.top)*250/r.height,t=(x-G.x0)/(G.x1-G.x0)*G.tMax,v=(G.y0-y)/(G.y0-G.y1)*G.vMax;
+  if(Math.abs(t-30)<=2.5&&Math.abs(v-36)<=2.5){plotted=true;const all=[...pts.slice(0,3),[30,36],...pts.slice(3)];
+    drawGraph(`<text x="${gx(30)}" y="${gy(36)+4}" font-size="13" text-anchor="middle" fill="var(--success)" font-weight="900">×</text><path d="M${all.map(([a,b])=>`${gx(a)},${gy(b)}`).join(" L")}" fill="none" stroke="var(--chem)" stroke-width="2" stroke-linejoin="round" opacity=".55"/><line x1="${gx(0)}" y1="${gy(0)}" x2="${gx(20)}" y2="${gy(28)}" stroke="var(--warn)" stroke-width="2" stroke-dasharray="5 4"/>`);
+    $("graphMsg").innerHTML="✓ <b>Plotted at (30 s, 36 cm³).</b> In the exam, draw a smooth curve of best fit through the points, not dot-to-dot.";$("graphQ").hidden=false;}
+  else{drawGraph(`<text x="${x}" y="${y+4}" font-size="13" text-anchor="middle" fill="var(--danger)" font-weight="900">×</text>`);$("graphMsg").innerHTML=`That's about (${Math.round(t)} s, ${Math.round(v)} cm³). The table says 30 s and 36 cm³: find 30 on the time axis first, then go up to 36.`;}};
+$("rateCheck").onclick=()=>{const v=parseFloat($("rateIn").value),u=$("rateUnit").value,fb=$("rateFb"),ok=Math.abs(v-1.4)<1e-6&&u==="cm³/s";
+  fb.className=`fb show ${ok?"ok":"no"}`;fb.innerHTML=ok?"<b>✓ Correct.</b> Mean rate = volume ÷ time = 28 ÷ 20 = 1.4 cm³/s.":Math.abs(v-1.4)<1e-6?"<b>Right number, check the unit.</b> Rate is volume per time: cm³/s.":"<b>✗ Not quite.</b> Read the volume at 20 s (28 cm³) and divide by the time: 28 ÷ 20.";};
+
+// Required practical walkthrough
+const steps=[["Rinse the burette with the acid, then fill it.","Water left inside would dilute the acid and make the titre too large."],["Pipette 25.0 cm³ of alkali into a conical flask.","A pipette measures one fixed volume much more accurately than a measuring cylinder."],["Add 2 to 3 drops of indicator.","Too much indicator can itself react and shift the end point."],["Record the starting burette reading to the nearest 0.05 cm³.","Burettes read to ±0.05 cm³, so results are written to 2 decimal places, ending in 0 or 5."],["Add acid, swirling, then drop by drop near the end point.","Swirling mixes the solutions so you don't overshoot the colour change."],["Repeat until two titres agree within 0.10 cm³.","These are concordant results: average only those, not the rough titre."]];
+let ticked=store.get("lk-proto-steps",[]);
+function renderSteps(){$("steps").innerHTML=steps.map(([s,w],i)=>`<li><label><input type="checkbox" data-step="${i}"${ticked.includes(i)?" checked":""}> <span>${i+1}. ${s}</span></label><details><summary>Why?</summary>${w}</details></li>`).join("");$("stepCount").textContent=`${ticked.length} / ${steps.length}`;}
+renderSteps();
+$("steps").onchange=(e)=>{const i=+e.target.dataset.step;ticked=e.target.checked?[...ticked,i]:ticked.filter(x=>x!==i);store.set("lk-proto-steps",ticked);$("stepCount").textContent=`${ticked.length} / ${steps.length}`;};
+
+// Paper-specific practice (Cambridge 0620, Extended)
+const papers={topic:["Questions","10","12 min","70%","A timed set in the style of Paper 2 and Paper 4 questions, covering 3.1 to 3.3. Written by LearnerKits, not official past-paper questions.","Start timed check"],
+  p2:["Marks","40","45 min","–","40 multiple-choice questions across the whole Extended syllabus. Practise working at about one minute a question.","Start Paper 2 practice"],
+  p4:["Marks","80","1 h 15 min","58%","Structured theory questions: calculations, explanations and extended answers. Your answers are marked step by step against the method.","Start Paper 4 practice"],
+  p6:["Marks","40","1 h","–","Alternative to Practical: reading apparatus, recording results, plotting graphs and spotting errors. Pairs with the titration walkthrough in Explore.","Start Paper 6 practice"]};
+document.addEventListener("click",(e)=>{const b=e.target.closest("[data-paper]");if(!b)return;const p=papers[b.dataset.paper];
+  document.querySelectorAll("[data-paper]").forEach(x=>x.classList.toggle("on",x===b));[$("ck1l").textContent,$("ck1").textContent,$("ck2").textContent,$("ck3").textContent,$("checkDesc").textContent,$("ckStart").textContent]=p;});
+
+// Syllabus checklist: red / amber / green with a mismatch flag
+let rag=store.get("lk-proto-rag",{0:"g",2:"a",3:"g",8:"r"});
+function renderRag(){const n={r:0,a:0,g:0};Object.values(rag).forEach(v=>n[v]++);
+  $("rag").innerHTML=`<p class="ragSum">🟢 ${n.g} · 🟠 ${n.a} · 🔴 ${n.r} · ${topics.length-n.g-n.a-n.r} not rated yet. Rate how you feel; we compare it with your scores.</p>`+topics.map(([nm,p],i)=>{const v=rag[i],flag=v==="g"&&p<50?`⚠ You rated this green, but your mastery is ${p}%. Try the topic check to be sure.`:v==="r"&&p>=80?`👍 You rated this red, but you're scoring ${p}%. You may know more than you think.`:"";
+    return `<div class="ragRow"><div class="h"><span class="no">${i+1}</span><span class="nm">${nm}</span><span class="rag">${["r","a","g"].map(c=>`<button type="button" class="${c}" data-rag="${i}|${c}" aria-pressed="${v===c}" aria-label="${{r:"Not confident",a:"Partly",g:"Confident"}[c]}"></button>`).join("")}</span></div>${flag?`<div class="flag">${flag}</div>`:""}</div>`;}).join("");}
+document.addEventListener("click",(e)=>{const v=e.target.closest("[data-view]");if(v){const r=v.dataset.view==="rag";document.querySelectorAll("[data-view]").forEach(x=>x.classList.toggle("on",x===v));$("tree").hidden=r;$("rag").hidden=!r;if(r)renderRag();}
+  const b=e.target.closest("[data-rag]");if(b){const[i,c]=b.dataset.rag.split("|");if(rag[i]===c)delete rag[i];else rag[i]=c;store.set("lk-proto-rag",rag);renderRag();}});
+
+// Exam readiness
+let ready=52;
+window.bumpReady=(ok)=>{if(!ok)return;ready=Math.min(99,ready+2);$("readyPct").textContent=`${ready}%`;$("readyMastery").style.width=`${Math.min(100,46+(ready-52))}%`;};
+
+// Exam timetable (sample dates)
+const exams=[["Paper 6 · Alternative to Practical","2027-05-17"],["Paper 4 · Theory (Extended)","2027-05-25"],["Paper 2 · Multiple choice (Extended)","2027-06-08"]];
+const daysTo=(d)=>Math.ceil((new Date(d+"T09:00:00")-new Date())/864e5);
+$("examDays").textContent=`${daysTo(exams[0][1])} days`;
+$("examPill").onclick=(e)=>{e.stopPropagation();if(document.body.classList.contains("custom"))return;const pop=$("ttPop");if(!pop.hidden){pop.hidden=true;return;}
+  const r=$("examPill").getBoundingClientRect();
+  pop.innerHTML=`<b>Your exams · Cambridge IGCSE Chemistry 0620</b><table>${exams.map(([n,d])=>`<tr><td>${n}<br><small style="color:var(--muted)">${new Date(d).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}</small></td><td>${daysTo(d)} days</td></tr>`).join("")}</table>
+    <p class="small">Your plan works back from the first paper: all topics covered by <b>19 April</b>, then four weeks of timed papers. Two days before each exam is light review only.</p>
+    <p class="small" style="margin:0">Sample dates. <a href="#" style="color:var(--chem)" onclick="return false">Set yours from your school's timetable</a> · <a href="#" style="color:var(--chem)" onclick="return false">+ Add another subject</a></p>`;
+  pop.style.left=`${Math.max(8,scrollX+r.right-340)}px`;pop.style.top=`${scrollY+r.bottom+8}px`;pop.hidden=false;};
+document.addEventListener("click",(e)=>{if(!e.target.closest("#ttPop"))$("ttPop").hidden=true;});
+
+// Focus timer
+let focusLeft=25*60,focusId=null;
+const fmt=(s)=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
+$("focusBtn").onclick=()=>{const b=$("focusBtn");
+  if(focusId){clearInterval(focusId);focusId=null;document.body.classList.remove("focusing");b.setAttribute("aria-pressed","false");b.textContent=`⏱ Focus ${fmt(focusLeft)}`;return;}
+  if(focusLeft<=0)focusLeft=25*60;document.body.classList.add("focusing");b.setAttribute("aria-pressed","true");b.textContent=`⏸ ${fmt(focusLeft)}`;
+  focusId=setInterval(()=>{focusLeft--;b.textContent=`⏸ ${fmt(focusLeft)}`;if(focusLeft<=0){clearInterval(focusId);focusId=null;document.body.classList.remove("focusing");b.setAttribute("aria-pressed","false");b.textContent="☕ Done! 5-min break";}},1000);};
+
+// Low-data mode
+$("lowBtn").onclick=()=>{const on=document.body.classList.toggle("lowdata");$("lowBtn").setAttribute("aria-pressed",on);store.set("lk-proto-low",on);};
+if(store.get("lk-proto-low",false)){document.body.classList.add("lowdata");$("lowBtn").setAttribute("aria-pressed","true");}
+
+// Gap finder diagnostic
+const gapQs=[["4 Electrochemistry","In electrolysis, which electrode attracts positive ions?",["Anode","Cathode"],1],["5 Chemical energetics","An exothermic reaction makes its surroundings…",["warmer","cooler"],0],["7 Acids, bases and salts","A solution with pH 2 is…",["strongly acidic","weakly alkaline","neutral"],0],["9 Metals","Which metal is the most reactive?",["Copper","Iron","Potassium"],2],["11 Organic chemistry","The general formula of the alkanes is…",["CₙH₂ₙ","CₙH₂ₙ₊₂","CₙH₂ₙ₋₂"],1]];
+let gapI=0,gapRes=[];
+function gapStep(){const body=$("gapBody");
+  if(gapI<gapQs.length){const[t,q,o]=gapQs[gapI];body.innerHTML=`<p class="small" style="margin:0">Gap finder · ${gapI+1} of ${gapQs.length} · ${t}</p><h2>${q}</h2><div class="opts">${o.map((x,i)=>`<button class="opt" type="button" data-gapa="${i}">${x}</button>`).join("")}</div><button class="mini" type="button" data-gapa="-1">I don't know yet</button>`;return;}
+  const weak=gapQs.filter((_,i)=>!gapRes[i]);
+  body.innerHTML=`<h2>${weak.length?`${weak.length} gap${weak.length>1?"s":""} found`:"No gaps in this set 🎉"}</h2><p class="small">Here's what to revise first, weakest first.</p><div class="words">${gapQs.map(([t],i)=>`<div>${gapRes[i]?"✅":"🔴"} ${t}</div>`).join("")}</div><div style="display:flex;gap:8px;margin-top:14px"><button class="btn chem" type="button" data-gapdone="${weak.map(w=>w[0]).join("|")}">${weak.length?"Add to my plan":"Close"}</button><button class="btn" type="button" data-gapclose>Not now</button></div>`;}
+document.addEventListener("click",(e)=>{if(e.target.closest("[data-gap]")){gapI=0;gapRes=[];gapStep();$("gapDlg").showModal();}
+  const a=e.target.closest("[data-gapa]");if(a){gapRes[gapI]=+a.dataset.gapa===gapQs[gapI][3];gapI++;gapStep();}
+  const d=e.target.closest("[data-gapdone]");if(d){const w=d.dataset.gapdone;if(w){const first=w.split("|")[0];const t=document.querySelector("[data-gap].task");if(t)t.outerHTML=`<div class="task"><i>🧭</i><div>Revise ${first}<small>From your gap finder · ${w.split("|").length} gap${w.split("|").length>1?"s":""} in total</small></div></div>`;}$("gapDlg").close();}
+  if(e.target.closest("[data-gapclose]"))$("gapDlg").close();});
+
+// ---- Prototype navigation and plan state ----
+$("protoNav").innerHTML = `<div class="proto"><b>Prototype</b> · <a href="buy-subject.html">1 · Buy subjects</a><a href="study-screen.html"${FREE?"":' aria-current="page"'}>2 · Study (bought)</a><a href="study-screen.html?mode=free"${FREE?' aria-current="page"':""}>3 · Study (not bought)</a><a href="buy-subject.html?board=none">4 · No-board package</a><a href="study-screen.html?mode=custom">5 · Study my package</a></div>`;
+const bought = (params.get("bought") || "chemistry").split(",");
+if (!FREE) {
+  $("planSlot").innerHTML = `<span class="pill planPill">✓ Subject pass · until May/June 2027</span>`;
+  if (params.get("welcome")) $("welcomeSlot").innerHTML = `<div class="welcome"><span style="font-size:1.4rem">🎉</span><div><b>You're in. ${bought.length > 1 ? `${bought.length} subjects` : "Chemistry"} unlocked until May/June 2027.</b><small>Your free-plan progress in Topic 1 is kept. Pick up where you left off below.</small></div><button type="button" onclick="this.parentElement.remove()" aria-label="Dismiss">✕</button></div>`;
+} else {
+  $("planSlot").innerHTML = `<span class="pill planPill free">Free plan</span> <a class="pill upg" href="buy-subject.html?add=chemistry">Unlock Chemistry</a>`;
+  $("overallPct").textContent = "3%"; $("overallBar").style.width = "3%";
+  document.querySelector(".tree h2").textContent = "Syllabus · 2 topics free";
+  document.querySelector(".today").innerHTML = `
+    <div class="task"><i>🆓</i><div>Topic 1 · States of matter<small>Free · continue where you stopped</small></div></div>
+    <div class="task"><i>✏️</i><div>Try 1 practice question<small>Free sample in Practice</small></div></div>
+    <a class="task" href="buy-subject.html?add=chemistry" style="border-color:var(--chem);text-decoration:none"><i>🔓</i><div>Unlock all 12 topics<small>$24 until your exam</small></div></a>`;
+  const cards = [...document.querySelectorAll("#learn .card")];
+  cards.slice(1).forEach(c => c.classList.add("lockedCard"));
+  cards[0].insertAdjacentHTML("afterend", `<div class="card paywall">
+    <span class="tag sup" style="margin-bottom:6px;display:inline-block">Free preview</span>
+    <h2>Keep going with 3.3 Moles and the rest of Chemistry</h2>
+    <p style="color:var(--muted);margin:0">You've read the free introduction. The worked example, practice and topic checks for this subtopic are part of the Chemistry subject pass.</p>
+    <ul><li>All 12 Cambridge IGCSE topics and 52 subtopics</li><li>Unlimited practice that adapts to your weak spots</li><li>Timed topic checks and mock papers</li><li>Unlimited AI tutor questions</li></ul>
+    <div class="row"><span class="price">$24 <small>until May/June 2027</small></span><a class="btn chem" href="buy-subject.html?add=chemistry">Unlock Chemistry</a><button class="btn" type="button" data-tab="explore">Try the free lab</button></div>
+    <p style="color:var(--muted);font-size:.78rem;margin:10px 0 0">Topics 1 and 2 stay free, and your progress is kept when you upgrade.</p></div>`);
+  document.querySelector("#learn .next").innerHTML = `<span style="color:var(--muted);font-size:.85rem">Simulations are always free.</span><button class="btn chem" type="button" data-go="explore">Open the free lab →</button>`;
+  document.querySelectorAll("#practice .q").forEach((q,i)=>{ if (i>0) q.classList.add("lockedCard"); });
+  document.querySelector("#practice .score").innerHTML = `<div><b>1 free</b></div><div style="color:var(--muted);font-size:.88rem">Try one question free. The rest of this subtopic's questions and your review queue come with the subject pass. <a href="buy-subject.html?add=chemistry" style="color:var(--chem);font-weight:750">Unlock →</a></div>`;
+  $("pCount").textContent = "1 free";
+  $("check").innerHTML = `<div class="card paywall"><h2>⏱ Timed topic checks are part of the pass</h2>
+    <p style="color:var(--muted)">On the free plan you get one sample paper to see how timed practice works. Topic checks for every syllabus topic, with your score history, come with the Chemistry subject pass.</p>
+    <div class="row"><button class="btn" type="button">Try the free sample paper</button><a class="btn chem" href="buy-subject.html?add=chemistry">Unlock Chemistry · $24</a></div></div>`;
+  $("big").style.setProperty("--p", 10); $("bigTxt").textContent = "10%"; $("level").textContent = "Just started";
+  document.querySelectorAll(".skills .bar i").forEach((b,i)=> b.style.width = i===0 ? "20%" : "0%");
+  let left = 3; const quota = $("quota"); quota.hidden = false;
+  const showQuota = ()=> quota.innerHTML = left > 0 ? `Free plan: <b>${left} of 5</b> tutor questions left today` : `<b>No free questions left today.</b> <a href="buy-subject.html?add=chemistry" style="color:var(--chem)">Unlock unlimited help</a> or come back tomorrow.`;
+  showQuota();
+  const realSay = say;
+  say = (q)=>{ if (left <= 0) return; left--; showQuota(); realSay(q); if (left===0) document.querySelectorAll(".sugg button,.ask input,.ask button").forEach(el=>el.disabled=true); };
+}
+
+// ---- Custom package (no board) ----
+if (params.get("mode") === "custom") {
+  let packs = []; try { packs = JSON.parse(localStorage.getItem("lk-proto-packs") || "[]"); } catch {}
+  if (!packs.length) packs = [{ name: "University Chemistry bridge", subject: "chemistry", topics: ["Atomic structure","Bonding and structure","Moles and stoichiometry","Energetics and Hess's law","Kinetics and rate equations","Equilibria and Le Chatelier","Acids, bases and buffers","Reaction mechanisms","Spectroscopy: IR, MS and NMR"] }];
+  const pack = packs.find((p) => p.topics.includes("Moles and stoichiometry")) || packs[0];
+  const current = pack.topics.includes("Moles and stoichiometry") ? "Moles and stoichiometry" : pack.topics[0];
+  document.body.classList.add("custom");
+  $("protoNav").innerHTML = `<div class="proto"><b>Prototype</b> · <a href="buy-subject.html">1 · Buy subjects</a><a href="study-screen.html">2 · Study (bought)</a><a href="study-screen.html?mode=free">3 · Study (not bought)</a><a href="buy-subject.html?board=none">4 · No-board package</a><a href="study-screen.html?mode=custom" aria-current="page">5 · Study my package</a></div>`;
+  document.querySelector(".course").innerHTML = `<i style="background:#18784b">✦</i>${pack.name} · ${packs.length > 1 ? `+${packs.length - 1} more ▾` : "custom package ▾"}`;
+  $("planSlot").innerHTML = `<span class="pill planPill">✓ ${pack.topics.length} topics · 6 months</span>`;
+  document.querySelectorAll(".top .pill.hide")[0].innerHTML = "🎯 Goal: <b>finish by March</b>";
+  if (params.get("welcome")) $("welcomeSlot").innerHTML = `<div class="welcome"><span style="font-size:1.4rem">🎉</span><div><b>Your package is ready: ${pack.name}.</b><small>${pack.topics.length} topics in the order you chose. Drag to reorder, or add topics any time.</small></div><button type="button" onclick="this.parentElement.remove()" aria-label="Dismiss">✕</button></div>`;
+  // Syllabus panel: the student's own list, in their order.
+  document.querySelector(".tree h2").textContent = "Your syllabus · built by you";
+  $("overallPct").textContent = "12%"; $("overallBar").style.width = "12%";
+  document.querySelector(".overall small").textContent = `${pack.topics.length} topics · your order · no exam board`;
+  document.getElementById("tree").innerHTML = pack.topics.map((t, i) => t === current
+    ? `<button class="s" type="button" aria-current="true" style="margin:2px 0"><span class="dot now"></span>${i + 1}. ${t}</button>`
+    : `<button class="t" type="button"><span class="no">${i + 1}</span><span class="nm">${t}</span><span class="ring" style="--p:${i < pack.topics.indexOf(current) ? 100 : 0}"></span></button>`).join("")
+    + `<a class="btn" href="buy-subject.html?board=none" style="margin:12px 8px 0;width:calc(100% - 16px);justify-content:center">+ Add topics</a>`;
+  // Topic header: no board references.
+  document.querySelector(".crumbs").innerHTML = `${pack.name} › <b>${current}</b>`;
+  if (current !== "Moles and stoichiometry") document.querySelector("h1").textContent = current;
+  document.querySelector(".meta").innerHTML = `<span class="tag">Library topic</span><span class="tag">Level: university bridge</span><span class="tag">⏱ 20 min</span><span class="tag">Lab: Titration Simulator</span>`;
+  if (current !== "Moles and stoichiometry") document.querySelector("#learn").insertAdjacentHTML("afterbegin", `<p class="tag" style="display:block;margin-bottom:12px">Demo: the lesson below is the sample Moles lesson.</p>`);
+  document.querySelector(".today").innerHTML = `
+    <div class="task"><i>📖</i><div>Continue: ${current}<small>Lesson · 8 min left</small></div></div>
+    <div class="task"><i>🔁</i><div>4 review questions<small>From topics you finished</small></div></div>
+    <div class="task"><i>⏱</i><div>Package check<small>Mixed questions from your topics</small></div></div>`;
+  $("skillsTitle").textContent = `Skills in ${current}`;
+  document.querySelectorAll(".skills>div span")[3].textContent = "Limiting reagents";
+  document.querySelector("#check h2").textContent = `Check: ${pack.name}`;
+  document.querySelector("#check p").textContent = "A timed, mixed set drawn only from the topics in your package. Written by LearnerKits.";
+  document.querySelector("#msgs .m.ai").textContent = `Hi Ayesha. You're on "${current}" in your ${pack.name} package. I'll keep answers at the level you chose. What's confusing you?`;
+}
+
+// ---- Mode tweaks for the new features ----
+document.querySelector(".today").insertAdjacentHTML("beforeend",`<button class="task" type="button" data-gap><i>🧭</i><div>Find my gaps<small>5 questions · 3 min · whole syllabus</small></div></button>`);
+if (FREE) {
+  document.querySelector(".graphCard").classList.add("lockedCard");
+  $("teacherBox").innerHTML = `<h3>👩‍🏫 Ask a teacher</h3><p class="small">Get a reply from a qualified chemistry teacher within 24 hours. 3 questions a month come with the subject pass.</p><a class="btn chem" href="buy-subject.html?add=chemistry" style="min-height:36px">Unlock Chemistry</a>`;
+  $("readyBox").classList.add("lockedCard");
+}
+if (params.get("mode") === "custom") {
+  $("readyFor").textContent = "for your goal: finish by March";
+  document.querySelector("#readyBox p").innerHTML = "Biggest boost: finish <b>Energetics and Hess's law</b>. Readiness is a guide from your own practice.";
+}
+</script>
+</body>
+</html>

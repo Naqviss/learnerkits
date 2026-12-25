@@ -16,14 +16,12 @@ export const canSwitchWorkspace = (role: Role) => role === "teacher" || role ===
 export const examBoards = [
   { id: "cambridge", label: "Cambridge International" },
   { id: "pearson", label: "Pearson Edexcel" },
-  { id: "aqa", label: "AQA" },
-  { id: "ib", label: "International Baccalaureate (IB)" },
   { id: "other", label: "Other board" },
   { id: "undecided", label: "Not sure yet" },
 ] as const;
 export type ExamBoard = (typeof examBoards)[number]["id"];
 
-export const levels = ["Primary / elementary", "Middle school (grades 6–8)", "GCSE / IGCSE / O Level", "AS / A Level", "IB Diploma", "High school (grades 9–12)", "University", "Other"] as const;
+export const levels = ["Primary / elementary", "Middle school (grades 6–8)", "GCSE / IGCSE / O Level", "AS / A Level", "High school (grades 9–12)", "University", "Other"] as const;
 
 export const teachingSubjects = ["Physics", "Chemistry", "Biology", "Mathematics", "Environmental science", "Geography / Earth science", "Space science", "General science", "Other"] as const;
 

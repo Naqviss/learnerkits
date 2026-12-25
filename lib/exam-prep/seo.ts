@@ -2,7 +2,7 @@ import { getBoard, getLevel, getSubject, isVerified, liveSubjects, type Course }
 
 export const examPrepSeo = {
   title: "Science Exam Prep by Exam Board",
-  description: "Prepare for Cambridge, Edexcel, AQA and IB science exams with structured lessons, interactive labs, topic checks, AI help and saved activity progress.",
+  description: "Prepare for Cambridge and Pearson Edexcel science exams with structured lessons, interactive labs, topic checks, AI help and saved activity progress.",
   answer: "LearnerKits is a complete science learning and exam-preparation platform organised by board, qualification, subject and syllabus topic. Students can explore concepts interactively, check their understanding, save supported activity progress and ask a topic-aware AI tutor for help.",
   faqs: [
     {
@@ -11,7 +11,7 @@ export const examPrepSeo = {
     },
     {
       q: "Which exam boards can I revise with on LearnerKits?",
-      a: "LearnerKits has pathways for Cambridge International, Pearson Edexcel, AQA and the International Baccalaureate, plus a board-neutral route for other curricula. Published syllabus coverage varies by board and level, and previews are clearly labelled.",
+      a: "LearnerKits has pathways for two boards: Cambridge International (IGCSE, O Level, AS and A Level) and Pearson Edexcel (GCSE, International GCSE and International A Level), plus a board-neutral route for other curricula. Published syllabus coverage varies by board and level, and previews are clearly labelled.",
     },
     {
       q: "Which exam-prep subjects are available?",

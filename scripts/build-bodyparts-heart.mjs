@@ -4,6 +4,7 @@ import path from "node:path";
 import * as THREE from "three";
 import { GLTFExporter } from "three/examples/jsm/exporters/GLTFExporter.js";
 import { OBJLoader } from "three/examples/jsm/loaders/OBJLoader.js";
+import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 
 class NodeFileReader {
   result = null;
@@ -35,12 +36,16 @@ if (!archivePath || !fs.existsSync(archivePath)) {
 }
 
 const rightHeart = new Set([
+  "FJ3441", "FJ3645", "FJ2966", "FJ3019", "FJ2924",
   "FJ2417", "FJ2419", "FJ2421", "FJ2423", "FJ2424", "FJ2427",
   "FJ2430", "FJ2433", "FJ2434", "FJ2436", "FJ2437", "FJ2439",
 ]);
 const cavity = new Set(["FJ2422", "FJ2423", "FJ2424", "FJ2425"]);
 const valve = new Set(["FJ2417", "FJ2420", "FJ2421", "FJ2426", "FJ2427", "FJ2431", "FJ2433", "FJ2434", "FJ2435", "FJ2436"]);
 const componentIds = [
+  "FJ3441", "FJ3645", "FJ2966", "FJ3019", "FJ2924",
+  "FJ2933", "FJ2955", "FJ3020", "FJ3040", "FJ3411", "FJ3413", "FJ1931",
+  ...Array.from({length:18}, (_,i)=>"FJ"+(2631+i)), "FJ2723", "FJ2737", "FJ2649", "FJ2650", "FJ2651", "FJ2652", "FJ2653", "FJ2654",
   "FJ2417", "FJ2418", "FJ2419", "FJ2420", "FJ2421", "FJ2422",
   "FJ2423", "FJ2424", "FJ2425", "FJ2426", "FJ2427", "FJ2429",
   "FJ2430", "FJ2431", "FJ2432", "FJ2433", "FJ2434", "FJ2435",
@@ -76,6 +81,8 @@ for (const id of componentIds) {
   component.traverse((node) => {
     if (!node.isMesh) return;
     node.name = `${id} anatomical mesh`;
+    node.geometry.deleteAttribute("normal");
+    node.geometry = mergeVertices(node.geometry);
     node.geometry.computeVertexNormals();
     node.geometry.computeBoundingSphere();
     node.material = cavity.has(id)
@@ -87,12 +94,11 @@ for (const id of componentIds) {
   heart.add(component);
 }
 
-const bounds = new THREE.Box3().setFromObject(heart);
-const center = bounds.getCenter(new THREE.Vector3());
+// Frame the heart itself, excluding the distal ends of the great vessels.
+const center = new THREE.Vector3(13, -112, 1243);
 for (const component of heart.children) component.position.copy(center).multiplyScalar(-1);
 heart.rotation.x = -Math.PI / 2;
-heart.rotation.z = -0.1;
-heart.scale.setScalar(0.07);
+heart.scale.setScalar(0.055);
 heart.updateMatrixWorld(true);
 
 const exporter = new GLTFExporter();
