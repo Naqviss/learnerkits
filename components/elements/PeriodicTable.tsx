@@ -159,8 +159,8 @@ export function PeriodicTable({ locale }: { locale: string }) {
             </> : <span className={styles.peekHint}>Tap an element</span>}
           </div>
 
-          <span className={styles.fullNote} style={{ gridColumn: "1 / 4", gridRow: 9 }}>57–71</span>
-          <span className={styles.fullNote} style={{ gridColumn: "1 / 4", gridRow: 10 }}>89–103</span>
+          <span className={styles.fullNote} style={{ gridColumn: "1 / 3", gridRow: 9 }}>57–71</span>
+          <span className={styles.fullNote} style={{ gridColumn: "1 / 3", gridRow: 10 }}>89–103</span>
         </div>
       </div>}
 

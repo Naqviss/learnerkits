@@ -26,3 +26,9 @@ a.trigger { color: var(--accent); text-decoration: none; }
 .sources h3 { margin: 0; font-size: .95rem; }
 .sources p { font-size: .85rem; }
 .copyright { font-size: .78rem; }
+
+.remove { display: grid; gap: 8px; }
+.remove button { min-height: 48px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: inherit; font: inherit; font-weight: 700; }
+.remove button:first-child { border: 0; background: var(--accent); color: #fff; }
+.remove button:disabled { opacity: .6; }
+.remove p, .removeNote { margin: 0; color: var(--muted); font-size: .85rem; }

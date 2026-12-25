@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { adsSupported } from "@/lib/app/ads";
+import { ADS_REMOVED_EVENT, adsRemoved, buyRemoveAds, removeAdsPrice, restorePurchase } from "@/lib/app/purchases";
 import { AppSheet } from "@/components/app/AppSheet";
 import { BuilderIcon } from "@/components/subjects/chemistry/builder/BuilderIcon";
 import { appName, appVersion, contactEmail, developerName } from "@/lib/app/info";
@@ -15,6 +17,29 @@ export function HelpButton({ locale }: { locale: string }) {
 }
 
 /** Info button for the Home header: opens the About sheet (version, privacy, licences, contact, sources). */
+function RemoveAds() {
+  const [show, setShow] = useState(false), [removed, setRemoved] = useState(false), [price, setPrice] = useState<string | null>(null), [note, setNote] = useState(""), [busy, setBusy] = useState(false);
+  useEffect(() => {
+    if (!adsSupported()) return;
+    setShow(true);
+    const sync = () => setRemoved(adsRemoved());
+    sync();
+    window.addEventListener(ADS_REMOVED_EVENT, sync);
+    void removeAdsPrice().then(setPrice).catch(() => {});
+    return () => window.removeEventListener(ADS_REMOVED_EVENT, sync);
+  }, []);
+  if (!show) return null;
+  if (removed) return <p className={styles.removeNote} role="status"><strong>Ads removed.</strong> Thank you for supporting Molecule Kit!</p>;
+  async function run(task: () => Promise<string>) { setBusy(true); setNote(await task().catch((e) => e?.message ?? "Something went wrong.")); setBusy(false); }
+  return <div className={styles.remove}>
+    <button type="button" disabled={busy} onClick={() => run(async () => { const r = await buyRemoveAds(); return r === "bought" ? "Thank you! Ads are removed." : r === "cancelled" ? "" : r; })}>
+      {busy ? "Please wait…" : `Remove ads${price ? ` · ${price}` : ""} (one-time)`}
+    </button>
+    <button type="button" disabled={busy} onClick={() => run(async () => (await restorePurchase()) ? "Purchase restored. Ads are removed." : "No earlier purchase found for this Google account.")}>Restore purchase</button>
+    {note && <p role="status">{note}</p>}
+  </div>;
+}
+
 export function AboutButton({ locale }: { locale: string }) {
   const [open, setOpen] = useState(false);
   return <>
@@ -27,7 +52,8 @@ export function AboutButton({ locale }: { locale: string }) {
           <img src="/favicon.svg" width="56" height="56" alt="" />
           <div><strong>{appName}</strong><span>Version {appVersion} · by {developerName}</span></div>
         </div>
-        <p>Build molecules, explore their 3D shapes and look up every element. Everything is bundled with the app, so it works offline, and nothing about you is collected.</p>
+        <p>Build molecules, explore their 3D shapes and look up every element. Everything is bundled with the app, so it works offline. The app shows ads; we collect nothing about you, and ads are set to child-directed, non-personalised mode.</p>
+        <RemoveAds />
         <nav className={styles.links} aria-label="About">
           <Link href={`/${locale}/help`} onClick={() => setOpen(false)}>Help and how-to<BuilderIcon name="back" /></Link>
           <Link href={`/${locale}/privacy`} onClick={() => setOpen(false)}>Privacy policy<BuilderIcon name="back" /></Link>

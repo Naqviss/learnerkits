@@ -25,6 +25,9 @@
 
         </activity>
 
+        <!-- AdMob app ID. Live AdMob app ID. -->
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-8975485796928825~5832022851" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -36,7 +39,9 @@
         </provider>
     </application>
 
-    <!-- No INTERNET permission: the app reads only its bundled files and makes no network requests. Links to other sites open in the browser app. -->
+    <!-- INTERNET is needed only for AdMob banner ads; the app's content is all bundled and works offline (no ad is shown offline). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <!-- The daily reminder does not need to fire to the minute, so the exact-alarm permission the
          notifications plugin asks for is removed (Google Play restricts it to alarm and calendar apps). -->

@@ -9,7 +9,7 @@ import styles from "@/components/app/infoPage.module.css";
 
 // Linked from the About sheet and given to Google Play Console as the app's privacy policy URL
 // (https://www.learnerkits.com/en/privacy). Keep it true to the code: if the app ever adds analytics,
-// ads, accounts or network requests, update this page and the Play Data safety form together.
+// accounts or other network requests, update this page and the Play Data safety form together.
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return localizedMetadata(locale, "/privacy", `Privacy policy · ${appName}`, `How ${appName} handles your information: no account, no tracking, and your work stays on your device.`, { unlisted: true });
+  return localizedMetadata(locale, "/privacy", `Privacy policy · ${appName}`, `How ${appName} handles your information: no account, your work stays on your device, and the ads and optional Remove ads purchase.`, { unlisted: true });
 }
 
 export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -30,11 +30,22 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
         <h1>Privacy policy</h1>
         <p className={styles.updated}>Last updated {privacyUpdated}</p>
       </header>
-      <p className={styles.lead}>{appName} is a chemistry app made by {developerName}. It does not ask who you are, and it does not collect, send or sell any information about you.</p>
+      <p className={styles.lead}>{appName} is a chemistry app made by {developerName}. It does not ask who you are, and we do not collect, send or sell any information about you. The app is free and shows ads through Google AdMob; those are described below.</p>
 
       <section>
         <h2>What we collect</h2>
-        <p>Nothing. The app has no account or sign-in. It contains no analytics, advertising, crash-reporting or tracking software, and it does not send your activity, your molecules or your device details to us or to anyone else.</p>
+        <p>Nothing. The app has no account or sign-in. It contains no analytics, crash-reporting or tracking software of ours, and it does not send your activity, your molecules or your device details to us. The only outside services it uses are Google AdMob for ads and Google Play for the optional purchase, both described below.</p>
+      </section>
+
+      <section>
+        <h2>Ads</h2>
+        <p>The app shows banner ads and occasional full-screen ads, supplied by Google AdMob. Because the app is made for students, including children, we tell Google to treat it as child-directed and to serve non-personalised ads with a General audience rating. That limits what Google collects and prevents ad personalisation and interest-based advertising.</p>
+        <p>To show and measure ads, Google may still process technical data from your device, such as its IP address, device and app details and, where the law allows, an advertising identifier. Google acts as an independent controller of that data under its own policies: <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a> and <a href="https://support.google.com/admob/answer/6128543">AdMob and Firebase data disclosure</a>. In some regions the app first shows Google’s consent form, and you can decline there. We never receive this data and cannot see which ads you are shown or tap.</p>
+      </section>
+
+      <section>
+        <h2>Remove ads purchase</h2>
+        <p>You can pay once, through Google Play, to hide the ads. Google Play handles the payment: we never see your card or payment details. The app asks Google Play whether you own the purchase, and keeps a note of that on your device so ads stay off when you are offline. Use Restore purchase in the About sheet after reinstalling or changing phone.</p>
       </section>
 
       <section>
@@ -58,19 +69,20 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 
       <section>
         <h2>Permissions</h2>
-        <p>The app includes Android’s standard internet permission, which the framework it is built on requires. All molecules, models and reference data are bundled with the app, so it works without a connection and makes no requests on your behalf. Links to outside websites open in your browser only when you tap them.</p>
+        <p>The app asks for Android’s internet and network-state permissions so that ads and the Google Play purchase can work. All molecules, models and reference data are bundled with the app, so everything else works without a connection. Links to outside websites open in your browser only when you tap them.</p>
+        <p>Because it shows ads, the app also declares Android’s advertising-ID permission. If you reset or delete your advertising ID in Android settings, ads use it no longer. The Google Play purchase needs the billing permission.</p>
         <p>If you turn on the daily reminder, Android asks for permission to show notifications. The reminder is scheduled on your phone and shown by the phone itself; nothing is sent to a server. The app also asks Android to restore scheduled reminders after the phone restarts. Turning the reminder off cancels them.</p>
         <p>When you share the molecule of the day, Android’s share sheet opens and you choose the app that receives it.</p>
       </section>
 
       <section>
         <h2>Children</h2>
-        <p>The app is suitable for students. Because it collects no personal information from anyone, it collects none from children.</p>
+        <p>The app is suitable for students. We collect no personal information from anyone, including children. Its ads are set as child-directed and non-personalised, as described above.</p>
       </section>
 
       <section>
         <h2>The website version</h2>
-        <p>This policy is also published at learnerkits.com. When you open a web page, our hosting provider processes standard connection details, such as your IP address, to deliver it. The site’s pages contain no analytics or advertising code.</p>
+        <p>This policy covers the Molecule Kit app and is published at learnerkits.com so Google Play can link to it. The learnerkits.com website is covered by its own privacy information.</p>
       </section>
 
       <section>

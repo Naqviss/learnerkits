@@ -107,6 +107,18 @@ export function HomePreview({ locale, title }: { locale: string; title: string }
     try { const draft = localStorage.getItem(WORKSPACE); const structure = draft ? parseStructure(draft) : null; if (structure?.atoms.length) setSaved(structure); } catch { /* nothing saved */ }
   }, []);
 
+  // A phone keeps the app alive overnight. When the date changes while Home is open, reload it so the
+  // daily question, daily build, goals and streak all start the new day instead of showing yesterday's.
+  useEffect(() => {
+    if (!day) return;
+    const check = () => { if (localDay() !== day) window.location.reload(); };
+    const onShow = () => { if (document.visibilityState === "visible") check(); };
+    document.addEventListener("visibilitychange", onShow);
+    window.addEventListener("focus", check);
+    const timer = window.setInterval(check, 60_000);
+    return () => { document.removeEventListener("visibilitychange", onShow); window.removeEventListener("focus", check); window.clearInterval(timer); };
+  }, [day]);
+
   const options = useMemo(() => optionsFor(molecule, practice ? Date.now() % 997 : day), [molecule, practice, day]);
   const answeredToday = !practice && log.day === day;
   const revealed = answer !== null;

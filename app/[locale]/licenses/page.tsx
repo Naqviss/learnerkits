@@ -13,7 +13,6 @@ import styles from "@/components/app/infoPage.module.css";
 // app, so each text is read from node_modules at build time and always matches the bundled version.
 // Add a package here when it starts shipping in the app bundle.
 const shipped: { name: string; use: string }[] = [
-  { name: "three", use: "3D molecule rendering" },
   { name: "react", use: "User interface" },
   { name: "react-dom", use: "User interface" },
   { name: "scheduler", use: "User interface (part of React)" },
@@ -23,13 +22,23 @@ const shipped: { name: string; use: string }[] = [
   { name: "@capacitor/app", use: "Back button handling" },
   { name: "@capacitor/filesystem", use: "Exporting files" },
   { name: "@capacitor/share", use: "Android share sheet" },
+  { name: "@capacitor/local-notifications", use: "Daily reminder" },
+  { name: "@capacitor-community/admob", use: "Ads" },
+  { name: "cordova-plugin-purchase", use: "Remove-ads purchase (Google Play Billing)" },
 ];
 
 function licenceFor(name: string) {
   const dir = path.join(process.cwd(), "node_modules", name);
   const pkg = JSON.parse(readFileSync(path.join(dir, "package.json"), "utf8")) as { version: string; license?: string };
   const file = readdirSync(dir).find((f) => /^licen[cs]e(\.md|\.txt)?$/i.test(f));
-  if (!file) throw new Error(`No licence file found for ${name}; add it before shipping.`);
+  if (!file) {
+    // Some packages carry their licence text at the end of the README instead of a licence file.
+    const readme = readdirSync(dir).find((f) => /^readme\.md$/i.test(f));
+    const text = readme ? readFileSync(path.join(dir, readme), "utf8") : "";
+    const start = text.search(/^#*\s*The MIT License/im);
+    if (start < 0) throw new Error(`No licence file found for ${name}; add it before shipping.`);
+    return { name, version: pkg.version, licence: pkg.license ?? "See text", text: text.slice(start).replace(/^#*\s*/, "").trim() };
+  }
   return { name, version: pkg.version, licence: pkg.license ?? "See text", text: readFileSync(path.join(dir, file), "utf8").trim() };
 }
 

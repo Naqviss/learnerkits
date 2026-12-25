@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import * as THREE from "three";
-import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { Vec3 } from "@/lib/canvas3d/vec";
+import { Stage, hex, pixelRatioFor } from "@/lib/canvas3d/stage";
+import { Controls } from "@/lib/canvas3d/controls";
 import { moleculeName, molecules, phase } from "@/lib/simulations/chemistry/model";
 import type { SolidStructure } from "@/lib/simulations/chemistry/solidStructures";
 import { bondLengths } from "@/lib/simulations/chemistry/bondLengths";
 import { BuilderIcon } from "./builder/BuilderIcon";
 import { loadSettings, prefersReducedMotion, renderProfile } from "@/lib/settings/storage";
-import { textSprite } from "./textSprite";
 
 export type Attachment = { atom: string; order: number };
 export const atomColors: Record<string, number> = {
@@ -20,12 +20,12 @@ export const atomColors: Record<string, number> = {
   Na: 0xffbd69, Cu: 0xc9805d, Cs: 0xa678c5,
 };
 
-type CrystalPoint = { element: string; position: THREE.Vector3 };
+type CrystalPoint = { element: string; position: Vec3 };
 type StructureGeometry = { atoms: CrystalPoint[]; bonds: [number, number, number][] };
 
 function structureGeometry(structure: SolidStructure): StructureGeometry {
   const atoms: CrystalPoint[] = [], bonds: [number, number, number][] = [];
-  const add = (element: string, x: number, y: number, z: number) => atoms.push({ element, position: new THREE.Vector3(x, y, z) });
+  const add = (element: string, x: number, y: number, z: number) => atoms.push({ element, position: new Vec3(x, y, z) });
   const edge = (a: number, b: number, order = 1) => { if (a !== b && !bonds.some(([x, y]) => x === a && y === b || x === b && y === a)) bonds.push([a, b, order]); };
   if (structure.layout === "rocksalt") {
     for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) for (let z = -1; z <= 1; z++) {
@@ -69,7 +69,7 @@ function structureGeometry(structure: SolidStructure): StructureGeometry {
         edge(a, oxygen); edge(b, oxygen);
       }
     }
-    const center = new THREE.Vector3(); atoms.forEach(({ position }) => center.add(position)); center.multiplyScalar(1 / atoms.length); atoms.forEach(({ position }) => position.sub(center));
+    const center = new Vec3(); atoms.forEach(({ position }) => center.add(position)); center.multiplyScalar(1 / atoms.length); atoms.forEach(({ position }) => position.sub(center));
   } else if (structure.layout === "graphite" || structure.layout === "graphene") {
     const layers = structure.layout === "graphite" ? 3 : 1;
     const nodeMap = new Map<string, number>();
@@ -120,47 +120,47 @@ function structureGeometry(structure: SolidStructure): StructureGeometry {
 // each domain-count's canonical position list, in the order real molecules prefer them
 // (equatorial-first for 5 domains; a trans pair for the second lone pair at 6 domains) —
 // this reproduces the correct idealized geometry for every AXnEm combination up to 6 domains.
-export function directionsFor(count: number, lone: number, angleDeg: number): THREE.Vector3[] {
+export function directionsFor(count: number, lone: number, angleDeg: number): Vec3[] {
   const domains = count + lone;
   const rad = angleDeg * Math.PI / 180;
-  if (domains <= 2) return [new THREE.Vector3(-1, 0, 0), new THREE.Vector3(1, 0, 0)].slice(0, count);
+  if (domains <= 2) return [new Vec3(-1, 0, 0), new Vec3(1, 0, 0)].slice(0, count);
   if (domains === 3) {
-    if (lone === 0) return [0, 1, 2].map(i => new THREE.Vector3(Math.cos(i * 2 * Math.PI / 3), Math.sin(i * 2 * Math.PI / 3), 0));
-    return [-1, 1].map(sign => new THREE.Vector3(sign * Math.sin(rad / 2), -Math.cos(rad / 2), 0));
+    if (lone === 0) return [0, 1, 2].map(i => new Vec3(Math.cos(i * 2 * Math.PI / 3), Math.sin(i * 2 * Math.PI / 3), 0));
+    return [-1, 1].map(sign => new Vec3(sign * Math.sin(rad / 2), -Math.cos(rad / 2), 0));
   }
   if (domains === 4) {
-    if (lone === 0) return [[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(p => new THREE.Vector3(...(p as [number,number,number])).normalize());
+    if (lone === 0) return [[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(p => new Vec3(...(p as [number,number,number])).normalize());
     if (lone === 1) {
       const vertical = Math.sqrt(Math.max(0, (Math.cos(rad) + .5) / 1.5));
       const radius = Math.sqrt(Math.max(0, 1 - vertical ** 2));
-      return [0, 1, 2].map(i => new THREE.Vector3(radius * Math.cos(i * 2 * Math.PI / 3), -vertical, radius * Math.sin(i * 2 * Math.PI / 3)));
+      return [0, 1, 2].map(i => new Vec3(radius * Math.cos(i * 2 * Math.PI / 3), -vertical, radius * Math.sin(i * 2 * Math.PI / 3)));
     }
-    return [-1, 1].map(sign => new THREE.Vector3(sign * Math.sin(rad / 2), -Math.cos(rad / 2), 0));
+    return [-1, 1].map(sign => new Vec3(sign * Math.sin(rad / 2), -Math.cos(rad / 2), 0));
   }
   if (domains === 5) {
-    const equatorial = [0, 1, 2].map(i => new THREE.Vector3(Math.cos(i * 2 * Math.PI / 3), 0, Math.sin(i * 2 * Math.PI / 3)));
-    const axial = [new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -1, 0)];
+    const equatorial = [0, 1, 2].map(i => new Vec3(Math.cos(i * 2 * Math.PI / 3), 0, Math.sin(i * 2 * Math.PI / 3)));
+    const axial = [new Vec3(0, 1, 0), new Vec3(0, -1, 0)];
     return [...equatorial, ...axial].slice(lone, lone + count);
   }
   // domains === 6 (octahedral family): drop `lone` positions, taking the second lone pair
   // from the opposite (trans) side of the first so two lone pairs always end up square planar.
-  const oct = [new THREE.Vector3(1,0,0), new THREE.Vector3(-1,0,0), new THREE.Vector3(0,1,0), new THREE.Vector3(0,-1,0), new THREE.Vector3(0,0,1), new THREE.Vector3(0,0,-1)];
+  const oct = [new Vec3(1,0,0), new Vec3(-1,0,0), new Vec3(0,1,0), new Vec3(0,-1,0), new Vec3(0,0,1), new Vec3(0,0,-1)];
   return oct.slice(lone, lone + count);
 }
 
 // Lone-pair directions for 5- and 6-domain centers: the positions directionsFor leaves empty.
 // Smaller centers keep their lone pairs on top, opposite the downward-pointing bonds.
-function loneDirectionsFor(count: number, lone: number): THREE.Vector3[] | undefined {
+function loneDirectionsFor(count: number, lone: number): Vec3[] | undefined {
   const domains = count + lone;
-  if (domains === 5) return [...[0, 1, 2].map(i => new THREE.Vector3(Math.cos(i * 2 * Math.PI / 3), 0, Math.sin(i * 2 * Math.PI / 3))), new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -1, 0)].slice(0, lone);
-  if (domains === 6) return [new THREE.Vector3(1,0,0), new THREE.Vector3(-1,0,0), new THREE.Vector3(0,1,0), new THREE.Vector3(0,-1,0), new THREE.Vector3(0,0,1), new THREE.Vector3(0,0,-1)].slice(0, lone);
+  if (domains === 5) return [...[0, 1, 2].map(i => new Vec3(Math.cos(i * 2 * Math.PI / 3), 0, Math.sin(i * 2 * Math.PI / 3))), new Vec3(0, 1, 0), new Vec3(0, -1, 0)].slice(0, lone);
+  if (domains === 6) return [new Vec3(1,0,0), new Vec3(-1,0,0), new Vec3(0,1,0), new Vec3(0,-1,0), new Vec3(0,0,1), new Vec3(0,0,-1)].slice(0, lone);
   return undefined;
 }
 
 // Which bond pairs to mark with an angle arc, and the label for each. Molecules with up to four
 // domains show their data angle; larger ones show the ideal 90°/120° pair, marked "<" when lone
 // pairs compress it (except shapes such as square planar and linear that stay ideal by symmetry).
-function anglePairs(directions: THREE.Vector3[], m: typeof molecules[number]) {
+function anglePairs(directions: Vec3[], m: typeof molecules[number]) {
   const domains = m.count + m.lone;
   const pairs: [number, number, number][] = [];
   directions.forEach((a, i) => directions.slice(i + 1).forEach((b, k) => pairs.push([i, i + 1 + k, Math.round(a.angleTo(b) * 180 / Math.PI)])));
@@ -175,6 +175,10 @@ function anglePairs(directions: THREE.Vector3[], m: typeof molecules[number]) {
     .map(({ target, found }) => ({ pair: found, text: target === 180 ? "180°" : label(target) }));
 }
 
+type Ball = { symbol: string; pos: Vec3; r: number; label: boolean };
+type Rod = { a: Vec3; b: Vec3; r: number; ra: number; rb: number };
+const INITIAL_VIEW = { yaw: Math.atan2(3.1, 9.4), pitch: Math.asin(2.2 / Math.hypot(3.1, 2.2, 9.4)), distance: Math.hypot(3.1, 2.2, 9.4) };
+
 export function MolecularScene({ molecule = 0, attachments, matter, structure, temperature = 25, paused, resetKey, onElementSelect, rotateByDefault = false }: { rotateByDefault?: boolean; onElementSelect?: (symbol: string) => void; molecule?: number; attachments?: Attachment[]; matter?: boolean; structure?: SolidStructure; temperature?: number; paused: boolean; resetKey: number }) {
   const host = useRef<HTMLDivElement>(null);
   const [autoRotate, setAutoRotate] = useState(rotateByDefault);
@@ -184,92 +188,61 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
   const [showLengths, setShowLengths] = useState(true);
   const live = useRef({ paused, temperature, autoRotate });
   live.current = { paused, temperature, autoRotate };
-  const cameraControls = useRef<OrbitControls | null>(null);
+  const cameraControls = useRef<{ zoomBy: (factor: number) => void; reset: () => void } | null>(null);
   const [failed, setFailed] = useState(false);
   const attached = attachments?.map(a => `${a.atom}:${a.order}`).join(",");
   const canShowLonePairs = !matter && !structure && attachments === undefined;
-
-  // Buttons drive zoom instead of scroll/pinch (enableZoom stays off) so the page
-  // keeps scrolling normally when the pointer is over the 3D stage.
-  const zoomBy = (factor: number) => {
-    const controls = cameraControls.current;
-    if (!controls) return;
-    const camera = controls.object as THREE.PerspectiveCamera;
-    const offset = camera.position.clone().sub(controls.target);
-    const distance = THREE.MathUtils.clamp(offset.length() * factor, controls.minDistance, controls.maxDistance);
-    offset.setLength(distance);
-    camera.position.copy(controls.target).add(offset);
-    controls.update();
-  };
+  const zoomBy = (factor: number) => cameraControls.current?.zoomBy(factor);
 
   useEffect(() => {
     const container = host.current;
     if (!container) return;
-    let renderer: THREE.WebGLRenderer;
-    try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch { setFailed(true); return; }
+    const canvas = document.createElement("canvas");
+    if (!canvas.getContext) { setFailed(true); return; }
     setFailed(false);
     const settings = loadSettings(), profile = renderProfile(settings.quality);
     const reduced = prefersReducedMotion(settings);
-    renderer.setPixelRatio(Math.min(devicePixelRatio, profile.pixelRatioCap));
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.4;
-    container.appendChild(renderer.domElement);
-    const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(40, 1, .1, 100);
-    camera.position.set(3.1, 2.2, 9.4); // A three-quarter view keeps out-of-plane bonds visible.
-    const controls = new OrbitControls(camera, renderer.domElement);
-    controls.enablePan = false;
-    controls.enableDamping = true;
-    controls.minDistance = 6; controls.maxDistance = 18;
-    controls.enableZoom = false; // Let normal page scrolling work over the stage.
-    controls.autoRotateSpeed = 2.4;
-    cameraControls.current = controls;
-    scene.add(new THREE.HemisphereLight(0xe8eeff, 0x303540, 3));
-    const key = new THREE.DirectionalLight(0xffffff, 4); key.position.set(-4, 5, 6); scene.add(key);
-    const rim = new THREE.DirectionalLight(0x7e9fe8, 3); rim.position.set(4, 1, -3); scene.add(rim);
-    const model = new THREE.Group(); scene.add(model);
-    const sphere = new THREE.SphereGeometry(1, settings.quality === "low" ? 16 : 32, 24);
-    const materials = Object.fromEntries(Object.entries(atomColors).map(([atom, color]) => [atom, new THREE.MeshStandardMaterial({ color, roughness: .24, metalness: .12 })]));
-    const bondMaterial = new THREE.MeshStandardMaterial({ color: 0xabc1d3, metalness: .45, roughness: .3 });
-    const selectableAtoms: THREE.Mesh[] = [];
-    const particles: THREE.Mesh[] = [];
-    // Element symbols sit on the camera-facing side of each atom, so hidden atoms keep hidden labels.
-    const labels: { sprite: THREE.Sprite; center: THREE.Vector3; radius: number }[] = [];
-    const atom = (element: string, pos: THREE.Vector3, radius: number, labelAtom = true) => {
-      const mesh = new THREE.Mesh(sphere, materials[element] ?? materials.H); mesh.position.copy(pos); mesh.scale.setScalar(radius); model.add(mesh);
-      if (onElementSelect) {
-        mesh.userData.symbol = element;
-        selectableAtoms.push(mesh);
-      }
-      if (!matter && showLabels && labelAtom) { const sprite = textSprite(element, { height: radius * (element.length > 1 ? .72 : .85) }); if (sprite) { model.add(sprite); labels.push({ sprite, center: pos.clone(), radius }); } }
-      return mesh;
+    const stage = new Stage(canvas, 40, pixelRatioFor(settings.quality));
+    stage.simple = settings.quality === "low";
+    container.appendChild(canvas);
+    const camera = stage.camera;
+    const reset = () => { camera.yaw = INITIAL_VIEW.yaw; camera.pitch = INITIAL_VIEW.pitch; camera.distance = INITIAL_VIEW.distance; camera.target.set(0, 0, 0); camera.offsetX = camera.offsetY = 0; controls.stop(); dirty = true; }; // A three-quarter view keeps out-of-plane bonds visible.
+    let dirty = true;
+    stage.onInvalidate = () => { dirty = true; };
+    const controls = new Controls(canvas, camera, { pan: false, wheelZoom: false /* normal page scrolling works over the stage */, minDistance: 6, maxDistance: 18, autoRotateSpeed: 2.4, onChange: () => { dirty = true; } });
+    controls.inertia = true;
+    reset();
+    cameraControls.current = { zoomBy: (f) => controls.zoomBy(f), reset };
+
+    const balls: Ball[] = [], rods: Rod[] = [], extras: ((s: Stage) => void)[] = [];
+    const particles: Ball[] = [];
+    const bondColor = hex(0xabc1d3);
+    const atom = (element: string, pos: Vec3, radius: number, labelAtom = true) => {
+      const ball: Ball = { symbol: element, pos: pos.clone(), r: radius, label: !matter && showLabels && labelAtom };
+      balls.push(ball);
+      return ball;
     };
-    const bond = (end: THREE.Vector3, order: number) => {
-      for (let j = 0; j < order; j++) {
-        const mesh = new THREE.Mesh(new THREE.CylinderGeometry(.065, .065, end.length(), 12), bondMaterial);
-        mesh.position.copy(end).multiplyScalar(.5); mesh.position.z += (j - (order - 1) / 2) * .2;
-        mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), end.clone().normalize()); model.add(mesh);
-      }
+    const bond = (end: Vec3, order: number) => {
+      for (let j = 0; j < order; j++) { const off = new Vec3(0, 0, (j - (order - 1) / 2) * .2); rods.push({ a: off.clone(), b: end.clone().add(off), r: .065, ra: 0, rb: 0 }); }
     };
-    const connect = (start: THREE.Vector3, end: THREE.Vector3, order = 1) => {
+    const connect = (start: Vec3, end: Vec3, order = 1) => {
       const delta = end.clone().sub(start), distance = delta.length();
-      const perpendicular = delta.clone().cross(Math.abs(delta.y) < distance * .9 ? new THREE.Vector3(0, 1, 0) : new THREE.Vector3(1, 0, 0)).normalize();
-      for (let j = 0; j < order; j++) {
-        const mesh = new THREE.Mesh(new THREE.CylinderGeometry(.045, .045, distance, 10), bondMaterial);
-        mesh.position.copy(start).add(end).multiplyScalar(.5).addScaledVector(perpendicular, (j - (order - 1) / 2) * .14); mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), delta.clone().normalize()); model.add(mesh);
-      }
+      const perpendicular = delta.clone().cross(Math.abs(delta.y) < distance * .9 ? new Vec3(0, 1, 0) : new Vec3(1, 0, 0)).normalize();
+      for (let j = 0; j < order; j++) { const off = perpendicular.clone().multiplyScalar((j - (order - 1) / 2) * .14); rods.push({ a: start.clone().add(off), b: end.clone().add(off), r: .045, ra: 0, rb: 0 }); }
     };
+    const perpendicularTo = (d: Vec3) => d.clone().cross(Math.abs(d.z) < .9 ? new Vec3(0, 0, 1) : new Vec3(0, 1, 0)).normalize();
     if (matter) {
-      const edges = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(6, 4, 3)), new THREE.LineBasicMaterial({ color: 0x89a5cf, transparent: true, opacity: .5 }));
-      model.add(edges);
-      for (let i = 0; i < 64; i++) particles.push(atom("O", new THREE.Vector3(), .14));
+      const box = [-3, 3].flatMap((x) => [-2, 2].flatMap((y) => [-1.5, 1.5].map((z) => new Vec3(x, y, z))));
+      const edge = (i: number, j: number) => extras.push((s) => s.line([box[i], box[j]], "#89a5cf", 1, { alpha: .5 }));
+      for (let i = 0; i < 8; i++) for (let j = i + 1; j < 8; j++) { const d = (i ^ j); if (d === 1 || d === 2 || d === 4) edge(i, j); }
+      for (let i = 0; i < 64; i++) particles.push(atom("O", new Vec3(), .14));
     } else if (structure) {
       const geometry = structureGeometry(structure);
       geometry.bonds.forEach(([a, b, order]) => connect(geometry.atoms[a].position, geometry.atoms[b].position, order));
       geometry.atoms.forEach(({ element, position }, i) => atom(element, position, structure.elements.length > 1 && structure.family.includes("ionic") ? .31 : .22, i < 22));
     } else {
       const m = molecules[molecule];
-      atom(m.center, new THREE.Vector3(), .56);
+      atom(m.center, new Vec3(), .56);
       const directions = directionsFor(m.count, m.lone, m.angle);
       const items = attached === undefined ? directions.map(() => ({ atom: m.outer, order: m.order })) : attached ? attached.split(",").map(s => ({ atom: s.split(":")[0], order: Number(s.split(":")[1]) })) : [];
       items.forEach((item, i) => { const end = directions[i]?.clone().multiplyScalar(2); if (!end) return; bond(end, item.order); atom(item.atom, end, item.atom === "H" ? .34 : .48); });
@@ -277,46 +250,52 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
       const length = bondLengths[m.formula];
       if (attachments === undefined && showLengths && length) {
         const oppositeLone = loneDirectionsFor(m.count, m.lone)?.map(d => d.clone().negate());
-        const isAxial = (d: THREE.Vector3) => m.count + m.lone === 6 ? !!oppositeLone?.some(o => o.distanceTo(d) < .01) : Math.abs(d.y) > .9;
-        const marks: [THREE.Vector3 | undefined, string][] = length.pm !== undefined
+        const isAxial = (d: Vec3) => m.count + m.lone === 6 ? !!oppositeLone?.some(o => o.distanceTo(d) < .01) : Math.abs(d.y) > .9;
+        const marks: [Vec3 | undefined, string][] = length.pm !== undefined
           ? [[directions[0], `${length.pm} pm`]]
           : [[directions.find(isAxial), `${length.axial} pm`], [directions.find(d => !isAxial(d)), `${length.equatorial} pm`]];
         for (const [direction, text] of marks) {
           if (!direction) continue;
-          const tag = textSprite(text, { color: "#9fe3ff", height: .26 });
-          if (!tag) continue;
-          // Offset sideways from the bond so the label does not sit on the cylinder.
-          const side = direction.clone().cross(Math.abs(direction.z) < .9 ? new THREE.Vector3(0, 0, 1) : new THREE.Vector3(0, 1, 0)).normalize();
-          tag.position.copy(direction).multiplyScalar(1.25).addScaledVector(side, .38);
-          tag.material.depthTest = false; tag.renderOrder = 3; model.add(tag);
+          // Offset sideways from the bond so the label does not sit on the rod.
+          const at = direction.clone().multiplyScalar(1.25).addScaledVector(perpendicularTo(direction), .38);
+          extras.push((s) => s.text(at, text, "#9fe3ff", .26));
         }
       }
       // Bond-angle arcs drawn between bonded pairs, with the value at the arc's midpoint.
       if (attachments === undefined && showAngles) for (const { pair: [i, j], text } of anglePairs(directions, m)) {
         const a = directions[i], b = directions[j], angle = a.angleTo(b);
         let axis = a.clone().cross(b);
-        if (axis.lengthSq() < 1e-6) axis = a.clone().cross(Math.abs(a.y) < .9 ? new THREE.Vector3(0, 1, 0) : new THREE.Vector3(0, 0, 1));
+        if (axis.lengthSq() < 1e-6) axis = a.clone().cross(Math.abs(a.y) < .9 ? new Vec3(0, 1, 0) : new Vec3(0, 0, 1));
         axis.normalize();
         const points = Array.from({ length: 33 }, (_, k) => a.clone().applyAxisAngle(axis, angle * k / 32).multiplyScalar(1.05));
-        const arc = new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: 0xffc857, depthTest: false, transparent: true }));
-        arc.renderOrder = 2; model.add(arc);
-        const value = textSprite(text, { color: "#ffd479", height: .34 });
-        if (value) { value.position.copy(a.clone().applyAxisAngle(axis, angle / 2).multiplyScalar(1.55)); value.material.depthTest = false; value.renderOrder = 3; model.add(value); }
+        const mid = a.clone().applyAxisAngle(axis, angle / 2).multiplyScalar(1.55);
+        extras.push((s) => { s.line(points, "#ffc857", 2, { front: true }); s.text(mid, text, "#ffd479", .34); });
       }
       const loneDirections = loneDirectionsFor(m.count, m.lone);
       if (attachments === undefined && showLonePairs) for (let i = 0; i < m.lone; i++) {
-        const lobe = new THREE.Mesh(sphere, new THREE.MeshStandardMaterial({ color: 0xd2acff, transparent: true, opacity: .25, depthWrite: false }));
-        lobe.scale.set(.45,.8,.4);
         const direction = loneDirections?.[i];
-        if (direction) { lobe.position.copy(direction).multiplyScalar(1.15); lobe.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), direction); }
-        else lobe.position.set((i - (m.lone - 1)/2)*1.2, 1.1, -.3);
-        model.add(lobe);
+        const dir = direction ?? new Vec3(0, 1, 0);
+        const centre = direction ? direction.clone().multiplyScalar(1.15) : new Vec3((i - (m.lone - 1) / 2) * 1.2, 1.1, -.3);
+        extras.push((s) => s.lobe(centre, dir, .8, .43, "#d2acff", .25));
         // The electron pair sits across the lobe, perpendicular to its long axis.
-        const across = new THREE.Vector3(1, 0, 0).applyQuaternion(lobe.quaternion);
-        for (const dx of [-.12,.12]) { const electron = new THREE.Mesh(sphere, new THREE.MeshBasicMaterial({ color: 0xd5a9ff })); electron.scale.setScalar(.07); electron.position.copy(lobe.position).addScaledVector(across, dx); model.add(electron); }
+        const axis = new Vec3(0, 1, 0).cross(dir), across = new Vec3(1, 0, 0);
+        if (axis.lengthSq() > 1e-8) across.applyAxisAngle(axis.normalize(), new Vec3(0, 1, 0).angleTo(dir));
+        for (const dx of [-.12, .12]) { const at = centre.clone().addScaledVector(across, dx); extras.push((s) => s.sphere(undefined, at, .07, "#d5a9ff")); }
       }
     }
-    const canvas = renderer.domElement;
+
+    // Each bond starts at the surface of the ball it belongs to, so find the radius of the atom at each end.
+    const radiusAt = (p: Vec3) => balls.reduce((best, ball) => { const d = ball.pos.distanceTo(p); return d < best.d ? { d, r: ball.r } : best; }, { d: Infinity, r: 0 }).r;
+    for (const rod of rods) { rod.ra = radiusAt(rod.a); rod.rb = radiusAt(rod.b); }
+
+    const draw = () => {
+      stage.begin();
+      for (const e of extras) e(stage);
+      for (const r of rods) stage.bond(undefined, r.a, r.b, r.r, bondColor, r.ra, r.rb);
+      for (const b of balls) stage.sphere(onElementSelect ? b.symbol : undefined, b.pos, b.r, hex(atomColors[b.symbol] ?? atomColors.H), { label: b.label ? b.symbol : undefined });
+      stage.end();
+    };
+
     const events = new AbortController();
     if (onElementSelect) {
       let tap: { id: number; x: number; y: number } | null = null;
@@ -334,38 +313,38 @@ export function MolecularScene({ molecule = 0, attachments, matter, structure, t
         tap = null;
         if (!start || start.id !== event.pointerId || Math.hypot(event.clientX - start.x, event.clientY - start.y) > 6) return;
         const rect = canvas.getBoundingClientRect();
-        const pointer = new THREE.Vector2(
-          2 * (event.clientX - rect.left) / rect.width - 1,
-          1 - 2 * (event.clientY - rect.top) / rect.height,
-        );
-        const ray = new THREE.Raycaster();
-        ray.setFromCamera(pointer, camera);
-        const [hit] = ray.intersectObjects(selectableAtoms, false);
-        if (hit) onElementSelect(hit.object.userData.symbol);
+        const hit = stage.pick(event.clientX - rect.left, event.clientY - rect.top, event.pointerType !== "mouse");
+        if (typeof hit?.atom === "string") onElementSelect(hit.atom);
       }, options);
     }
-    const resize = () => { const w = container.clientWidth, h = container.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / Math.max(h, 1); camera.updateProjectionMatrix(); };
+    let visible = true;
+    const seen = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) dirty = true; });
+    seen.observe(container);
+    const resize = () => { stage.resize(container.clientWidth, container.clientHeight); dirty = true; };
     const observer = new ResizeObserver(resize); observer.observe(container); resize();
     let raf = 0, clock = 0, last = performance.now();
     const frame = (now: number) => {
-      const dt = Math.min(.05, (now-last)/1000); last=now;
+      raf = requestAnimationFrame(frame);
+      const dt = Math.min(.05, (now - last) / 1000); last = now;
+      if (!visible || document.hidden) return;
       if (!live.current.paused && !reduced) clock += dt;
-      if (matter) {
-        const state = phase(live.current.temperature);
-        particles.forEach((p,i) => {
+      let animating = false;
+      if (matter && !live.current.paused && !reduced) {
+        animating = true;
+        const state = phase(live.current.temperature), speed = Math.sqrt((live.current.temperature + 273.15) / 298);
+        particles.forEach((p, i) => {
           const seed = i * 2.39996;
-          const speed = Math.sqrt((live.current.temperature + 273.15)/298);
-          if (state === "Solid") p.position.set((i%8-3.5)*.48 + Math.sin(clock*8+seed)*.025, -1.5 + Math.floor(i/16)*.42 + Math.cos(clock*8+seed)*.025, (Math.floor(i/8)%2-.5)*.55);
-          else if (state === "Liquid") p.position.set(Math.sin(seed+clock*.55*speed)*2.5, -1.6 + (Math.sin(seed*3+clock*speed)+1)*.55, Math.cos(seed*2+clock*.4)*1.15);
-          else { const bounce = (v:number, span:number) => Math.abs(((v% (4*span)) + 4*span)%(4*span)-2*span)-span; p.position.set(bounce(seed+clock*speed*1.9,2.7),bounce(seed*2+clock*speed*1.3,1.7),bounce(seed*3+clock*speed,1.2)); }
+          if (state === "Solid") p.pos.set((i % 8 - 3.5) * .48 + Math.sin(clock * 8 + seed) * .025, -1.5 + Math.floor(i / 16) * .42 + Math.cos(clock * 8 + seed) * .025, (Math.floor(i / 8) % 2 - .5) * .55);
+          else if (state === "Liquid") p.pos.set(Math.sin(seed + clock * .55 * speed) * 2.5, -1.6 + (Math.sin(seed * 3 + clock * speed) + 1) * .55, Math.cos(seed * 2 + clock * .4) * 1.15);
+          else { const bounce = (v: number, span: number) => Math.abs(((v % (4 * span)) + 4 * span) % (4 * span) - 2 * span) - span; p.pos.set(bounce(seed + clock * speed * 1.9, 2.7), bounce(seed * 2 + clock * speed * 1.3, 1.7), bounce(seed * 3 + clock * speed, 1.2)); }
         });
       }
-      for (const label of labels) label.sprite.position.copy(camera.position).sub(label.center).setLength(label.radius * 1.04).add(label.center);
       controls.autoRotate = live.current.autoRotate && !live.current.paused && !reduced;
-      controls.update(); renderer.render(scene,camera); raf=requestAnimationFrame(frame);
+      if (controls.update(dt)) animating = true;
+      if (animating || dirty) { dirty = false; draw(); }
     };
-    raf=requestAnimationFrame(frame);
-    return () => { events.abort(); cancelAnimationFrame(raf); observer.disconnect(); controls.dispose(); cameraControls.current=null; const geometries = new Set<THREE.BufferGeometry>(); const mats = new Set<THREE.Material>([...Object.values(materials),bondMaterial]); scene.traverse(o=>{ if (o instanceof THREE.Mesh || o instanceof THREE.LineSegments) { geometries.add(o.geometry); (Array.isArray(o.material)?o.material:[o.material]).forEach(m=>mats.add(m)); } if (o instanceof THREE.Sprite) { o.material.map?.dispose(); mats.add(o.material); } }); geometries.add(sphere); geometries.forEach(g=>g.dispose()); mats.forEach(m=>m.dispose()); renderer.dispose(); renderer.domElement.remove(); };
+    raf = requestAnimationFrame(frame);
+    return () => { events.abort(); cancelAnimationFrame(raf); observer.disconnect(); seen.disconnect(); controls.dispose(); cameraControls.current = null; canvas.remove(); };
   // Rebuild geometry only for a changed molecule/build, not for temperature, playback, or the auto-rotate toggle.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [molecule, attached, matter, structure, resetKey, showLonePairs, showLabels, showAngles, showLengths, onElementSelect]);

@@ -159,7 +159,7 @@ body { background: var(--bg); }
 
 body {
   padding-block: var(--safe-area-inset-top, env(safe-area-inset-top, 0px))
-    calc(76px + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)));
+    calc(76px + var(--ad-h, 0px) + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)));
   padding-inline: var(--safe-area-inset-left, env(safe-area-inset-left, 0px))
     var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
 }

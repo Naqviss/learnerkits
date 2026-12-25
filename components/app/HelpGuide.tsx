@@ -154,8 +154,9 @@ const topics: Topic[] = [
     "Full screen shows the whole table. On a phone held upright it turns sideways to fit. Tap an element to preview it, then Details for more.",
   ] },
   { id: "offline", screen: "General", title: "Offline use and privacy", steps: [
-    "Everything is part of the app, so it works without an internet connection.",
-    "There is no account. Your molecules, challenge results, streak, flashcards and test scores stay on this device and are never sent anywhere.",
+    "Everything is part of the app, so it works without an internet connection. Only the ads need one.",
+    "There is no account. Your molecules, challenge results, streak, flashcards and test scores stay on this device and are never sent to us.",
+    "The app shows ads, chosen for children and not personalised. Tap ⓘ About, then Remove ads, to pay once through Google Play and hide them for good.",
     "Uninstalling the app, or clearing its storage in Android settings, deletes your saved work. Export any molecule you want to keep first.",
     "Read the full privacy policy from the ⓘ About button on Home.",
   ] },

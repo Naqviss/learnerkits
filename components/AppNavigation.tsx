@@ -5,6 +5,8 @@ import { App } from "@capacitor/app";
 import { Capacitor } from "@capacitor/core";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { AdBanner } from "@/components/app/AdBanner";
+import { InterstitialAd } from "@/components/app/InterstitialAd";
 import { BuilderIcon } from "@/components/subjects/chemistry/builder/BuilderIcon";
 
 export function AppNavigation({ locale }: { locale: string }) {
@@ -33,6 +35,8 @@ export function AppNavigation({ locale }: { locale: string }) {
 
   return (
     <header className="kitNav">
+      <AdBanner />
+      <InterstitialAd />
       <nav className="container" aria-label="Molecule Kit">
         {tabs.map(({ href, label, icon }, index) => {
           const current = pathname === href || (label === "Molecule" && !!pathname?.includes("/simulations/molecular-geometry-3d")) || (index === 0 && (!pathname || pathname === `/${locale}`));

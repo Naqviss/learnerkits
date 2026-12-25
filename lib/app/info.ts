@@ -7,4 +7,4 @@ export const appVersion = version.versionName;
 export const developerName = "LearnerKits";
 export const contactEmail = "contactus@learnerkits.com";
 // Change this date whenever the privacy policy text changes.
-export const privacyUpdated = "13 December 2026";
+export const privacyUpdated = "24 December 2026";
