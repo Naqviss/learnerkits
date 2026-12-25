@@ -21,7 +21,7 @@ export function BuilderIcon({ name, className = '' }: { name: BuilderIconName; c
       case 'export': return <><path d="m16 2 9 9h-6v11h-6V11H7Z"/><path d="M4 22h4v5h16v-5h4v9H4Z"/></>;
       case 'new': return <><path d="M7 2h13l7 7v21H7Zm13 1v7h7"/><path d="M12 20h10m-5-5v10" fill="none" stroke="#fff" strokeWidth="2"/></>;
       case 'table': return <><rect x="3" y="5" width="27" height="23" rx="3"/><path d="M4 12h25M4 20h25M12 6v21m9-21v21" fill="none" stroke="#e6ebff" strokeWidth="1.7"/></>;
-      case 'attach': return <><circle cx="10" cy="20" r="8"/><path d="M15 12 23 5l4 4-8 8Z"/><path d="M24 18h5v4h-5v5h-4v-5h-5v-4h5v-5h4Z"/></>;
+      case 'attach': return <><path d="M10.3 23.9 24.3 10.9 21.7 8.1 7.7 21.1Z"/><circle cx="9" cy="22.5" r="7.2"/><circle cx="23" cy="9.5" r="6"/><path d="M23.5 19h4v4.5H32v4h-4.5V32h-4v-4.5H19v-4h4.5Z"/></>;
       case 'atom': return <><circle cx="16" cy="16" r="10"/><path d="M3 23c4 4 22-7 26-14M3 9c4-4 22 7 26 14" fill="none" strokeWidth="2.5"/><circle cx="27" cy="10" r="3"/></>;
       case 'close': return <path d="m8 4 8 8 8-8 4 4-8 8 8 8-4 4-8-8-8 8-4-4 8-8-8-8Z"/>;
       case 'zoomIn': case 'zoomOut': return <><path d="m21 19 10 9-4 4-10-10Z"/><circle cx="13" cy="13" r="10"/><path d={name==='zoomIn'?'M7 13h12m-6-6v12':'M7 13h12'} fill="none" stroke="#fff" strokeWidth="2.5"/></>;
@@ -29,7 +29,7 @@ export function BuilderIcon({ name, className = '' }: { name: BuilderIconName; c
       case 'camera': return <><path d="M3 9h7l3-5h8l3 5h5v20H3Z"/><circle cx="16" cy="19" r="6" fill="#1b339e"/><circle cx="16" cy="19" r="4" fill="#bcc8ff"/><circle cx="26" cy="12" r="1" fill="#fff"/></>;
       case 'labels': return <><path d="M3 4h14l14 14-13 13L3 16Z"/><circle cx="10" cy="11" r="2.5" fill="#eaeeff"/><path d="m15 17 7 7m-4-10 7 7" fill="none" stroke="#eaeeff" strokeWidth="1.8"/></>;
       case 'rotate': return <><path d="M25 4v6C18 0 3 5 3 17h5c0-8 10-11 14-5h-6v5h14V4Z"/><path d="M26 21c-2 7-12 7-16 3l3-3H2v10l4-4c7 7 21 5 25-4Z"/></>;
-      case 'molecule': return <><path d="m8 9 16 13-3 4L5 13Zm17-12 4 2-9 19-4-2Z"/><circle cx="8" cy="10" r="6"/><circle cx="25" cy="7" r="5"/><circle cx="21" cy="25" r="7"/></>;
+      case 'molecule': return <><path d="M16.7 15.3 6.2 4.8 3.8 7.2 14.3 17.7ZM16.6 17.8 28.6 8.3 26.4 5.7 14.4 15.2ZM14.2 15.4 5.2 26.4 7.8 28.6 16.8 17.6ZM14.4 17.8 25.9 27.3 28.1 24.7 16.6 15.2Z"/><circle cx="5" cy="6" r="4.6"/><circle cx="27.5" cy="7" r="5"/><circle cx="6.5" cy="27.5" r="4.8"/><circle cx="27" cy="26" r="5.6"/><circle cx="15.5" cy="16.5" r="7.8"/></>;
       case 'check': return <path d="m3 17 5-5 6 6L26 5l5 5-17 18Z"/>;
       case 'info': return <><circle cx="16" cy="16" r="13"/><path d="M14 14h4v10h-4Z" fill="#fff"/><circle cx="16" cy="9" r="2" fill="#fff"/></>;
       case 'home': return <><path d="M16 1 1 15h4.5v15h7.5v-9h6v9h7.5V15H31Z"/><path d="M4 14.5 16 4l12 10.5" fill="none" stroke="#eaeeff" strokeWidth="1.6"/></>;

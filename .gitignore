@@ -10,10 +10,27 @@ coverage/
 .wrangler/
 out/
 
-# Local social-media campaign artwork; never commit or deploy it.
-public/images/social/
 
 .dev.vars*
 
-# Android app (Capacitor project, build output and signing files) stays out of git.
+# Android apps (LearnerKits simulations and Molecule Kit): the Capacitor project, build output,
+# signing keys and finished APK/AAB files stay out of git. Only the READMEs in android-releases/ are tracked.
 /android/
+/android-releases/**/apk/
+/android-releases/**/bundle/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.gradle/
+.kotlin/
+
+# Social media and video assets (campaign images, reels, YouTube, LinkedIn and Facebook artwork) stay local:
+# they are never committed or deployed with the website.
+/media/
+/public/images/social/
+*.mp4
+*.mov
+*.webm
