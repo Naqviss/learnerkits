@@ -18,7 +18,7 @@ const topics: Topic[] = [
   ] },
   { id: "home", screen: "Home", title: "Using the Home screen", steps: [
     "Type in Search simulations to find a simulation by name, subject or idea. Tap a result to open it.",
-    "Continue takes you back to the simulation you opened last.",
+    "Recently opened lists your last five simulations. Tap a recent search to run it again.",
     "Try today suggests one simulation, and it changes each day.",
     "Subjects shows how many simulations each subject has. Tap one to see only that subject in the Library.",
     "Your favourites appears once you have saved a simulation.",
@@ -52,7 +52,7 @@ const topics: Topic[] = [
     "Open the Measurements tab under a simulation to keep a notebook of your experiments.",
     "Give the trial a name, write down the conditions you used (the control values), and record what you measured or noticed. Tap Save trial.",
     "Saved trials are listed newest first with the date. Tap Delete on a trial to remove it.",
-    "Export CSV saves all of a simulation’s trials as a spreadsheet file you can share or open elsewhere.",
+    "Export notebook (.txt) includes all mission responses and trials for one simulation. Export CSV saves all of a simulation’s trials as a spreadsheet file you can share or open elsewhere.",
     "Some lab simulations add a How to measure box with the method and a warning about common mistakes.",
   ] },
   { id: "3d", screen: "Inside a simulation", title: "3D models", steps: [

@@ -1,5 +1,6 @@
 "use client";
 
+import { ShareSimulation } from "@/components/app/ShareSimulation";
 import { useEffect, useState } from "react";
 import { AppSheet } from "@/components/app/AppSheet";
 import type { MoleculeDetails } from "@/lib/seo/molecule-details";
@@ -15,7 +16,7 @@ import { atomColors, MolecularScene } from "./MolecularScene";
 import { MoleculePicker } from "./MoleculePicker";
 import styles from "./geometry.module.css";
 
-export function GeometryLab() {
+export function GeometryLab({ locale = "en" }: { locale?: string } = {}) {
   const [index, setIndex] = useState(0);
   const [resetKey, setResetKey] = useState(0);
   const [picking, setPicking] = useState(false);
@@ -65,6 +66,7 @@ export function GeometryLab() {
     <div className={styles.page}>
       <header className={styles.appBar}>
         <h1>Molecule</h1>
+        <ShareSimulation locale={locale} slug="molecular-geometry-3d" title="Molecular Geometry" />
         <button className={styles.textButton} onClick={() => { setIndex(0); setResetKey((key) => key + 1); }}>Reset</button>
       </header>
 

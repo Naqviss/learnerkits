@@ -20,6 +20,24 @@ export function LabNotebook({ sim, guide }: { sim: LibrarySimulation; guide?: La
   const progress = useMissionProgress(sim.slug);
   const records = useMeasurements(sim.slug);
   const done = completedMissions(progress);
+  const [exportMessage, setExportMessage] = useState("");
+  async function exportNotebook() {
+    const lines = [sim.title, "", "Missions"];
+    const prompts = guide ? [guide.challenge, guide.method, guide.explanation] : [];
+    missionDefinitions(sim.title, sim.outcome, sim.concepts).forEach((mission, index) => {
+      const state = missionState(progress, mission.id);
+      lines.push("", mission.title, prompts[index] ?? mission.prompt, state.completed ? "Complete" : "In progress", state.evidence);
+    });
+    lines.push("", "Trials");
+    if (!records.length) lines.push("No saved trials.");
+    [...records].reverse().forEach((trial, index) => {
+      lines.push("", `Trial ${index + 1}: ${trial.title}`, trial.at, `Conditions: ${trial.conditions}`, `Observation: ${trial.observation}`);
+    });
+    try {
+      await saveKitFile(new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" }), `${sim.slug}-notebook.txt`);
+      setExportMessage("Notebook exported.");
+    } catch { setExportMessage("Export did not finish."); }
+  }
   return <section className={styles.notebook} aria-label={`${sim.title} missions and measurements`}>
     <div className={styles.tabs} role="tablist" aria-label="Notebook">
       <button type="button" role="tab" id="tab-missions" aria-selected={tab === "missions"} aria-controls="panel-missions" onClick={() => setTab("missions")}>Missions <b>{done}/{MISSION_IDS.length}</b></button>
@@ -28,6 +46,8 @@ export function LabNotebook({ sim, guide }: { sim: LibrarySimulation; guide?: La
     {tab === "missions"
       ? <div role="tabpanel" id="panel-missions" aria-labelledby="tab-missions"><Missions sim={sim} guide={guide} /></div>
       : <div role="tabpanel" id="panel-measurements" aria-labelledby="tab-measurements"><Measurements sim={sim} guide={guide} /></div>}
+    <button className={styles.secondary} onClick={exportNotebook}>Export notebook (.txt)</button>
+    <span role="status">{exportMessage}</span>
   </section>;
 }
 

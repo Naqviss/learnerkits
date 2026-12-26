@@ -1,5 +1,6 @@
 "use client";
 
+import { loadSettings, saveSettings, type ThemePreference } from "@/lib/settings/storage";
 import Link from "next/link";
 import { useState } from "react";
 import { AppSheet } from "@/components/app/AppSheet";
@@ -28,6 +29,9 @@ export function AboutButton({ locale }: { locale: string }) {
           <div><strong>{appName}</strong><span>Version {appVersion} · by {developerName}</span></div>
         </div>
         <p>Interactive simulations for space, physics, geography, environmental science, chemistry and mathematics. Everything is bundled with the app, so it works offline. Signing in is optional and only syncs your missions and measurements.</p>
+        <label>Theme <select defaultValue={loadSettings().theme} onChange={event => saveSettings({ ...loadSettings(), theme: event.target.value as ThemePreference })}>
+          <option value="light">Light</option><option value="dark">Dark</option><option value="system">Use device setting</option>
+        </select></label>
         <nav className={styles.links} aria-label="About">
           <Link href={`/${locale}/help`} onClick={() => setOpen(false)}>Help and how-to<BuilderIcon name="back" /></Link>
           <Link href={`/${locale}/privacy`} onClick={() => setOpen(false)}>Privacy policy<BuilderIcon name="back" /></Link>

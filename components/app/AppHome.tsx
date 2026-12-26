@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { librarySubjects, searchSimulations, simulationsFor } from "@/lib/app/library";
 import { simulationCountLabel } from "@/lib/subjects/catalog";
-import { completedMissions, useAllMeasurements, useAllMissions } from "@/lib/app/notebook";
-import { useRecent } from "@/lib/app/userState";
+import { notebookStreak, completedMissions, useAllMeasurements, useAllMissions } from "@/lib/app/notebook";
+import { rememberSearch, useSearchHistory, useRecent } from "@/lib/app/userState";
 import { AboutButton } from "./AboutButton";
 import { AccountCard } from "./AccountCard";
 import { AppIcon } from "./AppIcon";
@@ -26,8 +26,10 @@ export function AppHome({ locale }: { locale: string }) {
   const allMissions = useAllMissions(), allMeasurements = useAllMeasurements();
   const missionsDone = Object.values(allMissions).reduce((sum, progress) => sum + completedMissions(progress), 0);
   const trials = Object.values(allMeasurements).reduce((sum, list) => sum + list.length, 0);
-  const last = simulationsFor(recent)[0];
-    const found = useMemo(() => query.trim() ? searchSimulations(query).slice(0, 6) : [], [query]);
+  const opened = simulationsFor(recent).slice(0, 5);
+  const searches = useSearchHistory();
+  const streak = notebookStreak(allMissions, allMeasurements);
+  const found = useMemo(() => query.trim() ? searchSimulations(query).slice(0, 6) : [], [query]);
 
   return <div className={styles.home}>
     <header className={styles.homeHead}>
@@ -39,6 +41,7 @@ export function AppHome({ locale }: { locale: string }) {
     <AccountCard />
 
     {(missionsDone > 0 || trials > 0) && <p className={styles.stats} aria-label="Your notebook">
+      <span><b>{streak}</b> day streak</span>
       <span><b>{missionsDone}</b> {missionsDone === 1 ? "mission" : "missions"} done</span>
       <span><b>{trials}</b> {trials === 1 ? "trial" : "trials"} saved</span>
     </p>}
@@ -47,10 +50,11 @@ export function AppHome({ locale }: { locale: string }) {
       <label className={styles.search}>
         <span className={styles.srOnly}>Search simulations</span>
         <AppIcon name="search" size={20} />
-        <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search simulations" enterKeyHint="search" />
+        <input type="search" maxLength={160} onKeyDown={event => { if (event.key === "Enter") rememberSearch(query); }} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search simulations" enterKeyHint="search" />
       </label>
+      {!query.trim() && searches.length > 0 && <div className={styles.searchHistory}><span>Recent searches</span>{searches.map(term => <button key={term} onClick={() => setQuery(term)}>{term}</button>)}</div>}
       {query.trim() && <ul className={styles.results}>
-        {found.map((sim) => <li key={sim.slug} className={`subject-${sim.subject}`}><Link href={simulationHref(locale, sim.slug)}><b>{sim.title}</b><small>{sim.subjectName} · {sim.kind}</small></Link></li>)}
+        {found.map((sim) => <li key={sim.slug} className={`subject-${sim.subject}`}><Link onClick={() => rememberSearch(query)} href={simulationHref(locale, sim.slug)}><b>{sim.title}</b><small>{sim.subjectName} · {sim.kind}</small></Link></li>)}
         {!found.length && <li className={styles.noResult}>No simulation matches “{query}”.</li>}
       </ul>}
     </div>
@@ -71,11 +75,11 @@ export function AppHome({ locale }: { locale: string }) {
       </div>
     </section>
 
-    {last && <Link className={`${styles.feature} subject-${last.subject}`} href={simulationHref(locale, last.slug)}>
+    {opened.length > 0 && <section className={styles.block}><h2>Recently opened</h2><div className={styles.recents}>{opened.map(last => <Link key={last.slug} className={`${styles.feature} subject-${last.subject}`} href={simulationHref(locale, last.slug)}>
       <span className={styles.featureIcon}><AppIcon name="clock" /></span>
-      <span className={styles.featureText}><small>Continue</small><strong>{last.title}</strong><em>{last.subjectName}</em></span>
+      <span className={styles.featureText}><strong>{last.title}</strong><em>{last.subjectName}</em></span>
       <AppIcon name="arrow" size={20} />
-    </Link>}
+    </Link>)}</div></section>}
 
 
     <section className={styles.block} aria-labelledby="subjects-title">

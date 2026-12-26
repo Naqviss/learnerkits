@@ -1,5 +1,6 @@
 'use client';
 
+import { ShareSimulation } from "@/components/app/ShareSimulation";
 import { saveKitFile } from '@/lib/save-kit-file';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { AppSheet } from '@/components/app/AppSheet';
@@ -146,6 +147,7 @@ export function MoleculeBuilder({ locale: _locale }: { locale: string }) {
     <header className={styles.appBar}>
       <h1>Builder</h1>
       <div className={styles.appActions}>
+        <ShareSimulation locale={_locale} slug="molecule-builder-3d" title="Molecule Builder" />
         <button className={styles.iconButton} disabled={!history.past.length} onClick={undo} aria-label="Undo"><BuilderIcon name="undo" /></button>
         <button className={styles.iconButton} disabled={!history.future.length} onClick={redo} aria-label="Redo"><BuilderIcon name="redo" /></button>
         <button className={styles.iconButton} onClick={() => setSheet('menu')} aria-label="More options" aria-haspopup="dialog"><span className={styles.dots} aria-hidden="true">⋮</span></button>

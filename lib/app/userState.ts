@@ -5,6 +5,7 @@ import { useSyncExternalStore } from "react";
 // Favourites and recently opened simulations. Both live only in this device's storage.
 const FAVOURITES = "learnerkits-favourites-v1";
 const RECENT = "learnerkits-recent-v1";
+const SEARCHES = "learnerkits-searches-v1";
 const RECENT_LIMIT = 8;
 const none: string[] = [];
 
@@ -29,7 +30,7 @@ function write(key: string, value: string[]) {
 
 function subscribe(listener: () => void) {
   listeners.add(listener);
-  const onStorage = (event: StorageEvent) => { if (event.key === FAVOURITES || event.key === RECENT) listener(); };
+  const onStorage = (event: StorageEvent) => { if (event.key === FAVOURITES || event.key === RECENT || event.key === SEARCHES) listener(); };
   window.addEventListener("storage", onStorage);
   return () => { listeners.delete(listener); window.removeEventListener("storage", onStorage); };
 }
@@ -44,4 +45,11 @@ export function toggleFavourite(slug: string) {
 
 export function rememberOpened(slug: string) {
   write(RECENT, [slug, ...read(RECENT).filter((item) => item !== slug)].slice(0, RECENT_LIMIT));
+}
+
+export const useSearchHistory = () => useSyncExternalStore(subscribe, () => read(SEARCHES), () => none);
+
+export function rememberSearch(input: string) {
+  const query = input.trim();
+  if (query) write(SEARCHES, [query, ...read(SEARCHES).filter(item => item.toLowerCase() !== query.toLowerCase())].slice(0, 5));
 }

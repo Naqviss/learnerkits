@@ -95,7 +95,7 @@ export async function syncNotebook(userId: string) {
       if (local && (!cloud || (local.updated ?? "") > cloud.updated_at)) {
         pick = { ...local, updated: local.updated ?? new Date().toISOString() };
         if (local.completed || local.evidence) push.push(missionRow(userId, slug, id, pick));
-      } else if (cloud) pick = { completed: cloud.completed, evidence: cloud.evidence, updated: cloud.updated_at };
+      } else if (cloud) pick = { completedAt: cloud.completed && local?.completed ? local.completedAt ?? local.updated : undefined, completed: cloud.completed, evidence: cloud.evidence, updated: cloud.updated_at };
       if (pick) (missions[slug] ??= {})[id] = pick;
     }
     if (push.length) { const { error } = await client.from("simulation_mission_progress").upsert(push, { onConflict: "user_id,simulation_slug,mission_id" }); if (error) throw error; }

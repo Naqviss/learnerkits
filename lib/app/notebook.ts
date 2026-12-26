@@ -11,7 +11,7 @@ export type Measurement = { id: string; title: string; conditions: string; obser
 export type Missions = Record<string, Partial<Record<MissionId, MissionState>>>;
 export type Measurements = Record<string, Measurement[]>;
 export type MissionId = "predict" | "compare" | "explain";
-export type MissionState = { completed: boolean; evidence: string; updated?: string };
+export type MissionState = { completed: boolean; evidence: string; completedAt?: string; updated?: string };
 export type MissionDefinition = { id: MissionId; number: string; title: string; prompt: string; evidenceLabel: string };
 
 export const MISSION_IDS: MissionId[] = ["predict", "compare", "explain"];
@@ -95,6 +95,10 @@ export const completedMissions = (progress: Partial<Record<MissionId, MissionSta
 export function setMission(slug: string, id: MissionId, next: MissionState) {
   const all = load<Missions>(MISSIONS);
   const state: MissionState = { completed: next.completed, evidence: next.evidence, updated: new Date().toISOString() };
+  if (state.completed) {
+    const previous = all[slug]?.[id];
+    state.completedAt = previous?.completed ? previous.completedAt ?? previous.updated ?? state.updated : state.updated;
+  }
   save(MISSIONS, { ...all, [slug]: { ...all[slug], [id]: state } });
   changeHandler?.({ kind: "mission", slug, id, state });
 }
@@ -121,4 +125,26 @@ const csvCell = (value: string) => `"${value.replace(/"/g, '""')}"`;
 export function measurementsCsv(records: Measurement[]) {
   const rows = [["Trial", "Date", "Conditions", "Observation"], ...[...records].reverse().map((r, i) => [`${i + 1}: ${r.title}`, r.at.slice(0, 10), r.conditions, r.observation])];
   return rows.map((row) => row.map(csvCell).join(",")).join("\r\n");
+}
+
+export function notebookStreak(missions: Missions, trials: Measurements, today = new Date()) {
+  const days = new Set<string>();
+  function add(timestamp?: string) {
+    if (timestamp) days.add(new Date(timestamp).toDateString());
+  }
+  for (const progress of Object.values(missions)) {
+    for (const mission of Object.values(progress)) {
+      if (mission?.completed) add(mission.completedAt ?? mission.updated);
+    }
+  }
+  for (const records of Object.values(trials)) for (const trial of records) add(trial.at);
+  const cursor = new Date(today);
+  const previousDay = () => cursor.setDate(cursor.getDate() - 1);
+  if (!days.has(cursor.toDateString())) previousDay();
+  let streak = 0;
+  while (days.has(cursor.toDateString())) {
+    streak++;
+    previousDay();
+  }
+  return streak;
 }

@@ -184,3 +184,8 @@
   .home .subjectCard { min-height: 56px; grid-template-columns: 34px 1fr; justify-items: start; text-align: left; padding: 8px 14px; gap: 10px; }
   .home .subjectCard strong { font-size: .9rem; }
 }
+
+.recents { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; }
+.recents .feature { flex: 0 0 min(76%, 260px); }
+.searchHistory { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.searchHistory button { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 16px; padding: 5px 12px; overflow-wrap: anywhere; }

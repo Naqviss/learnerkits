@@ -56,7 +56,7 @@ export default async function SimulationPage({ params }: { params: Promise<{ loc
   // The two Molecule Kit labs bring their own app bar (Undo, Redo, options), so they skip the frame.
   if ((moleculeKitSimSlugs as readonly string[]).includes(slug)) return <main className="labScreen subject-chemistry">
     <RememberOpened slug={slug} />
-    {slug === "molecule-builder-3d" ? <MoleculeBuilder locale={locale} /> : <GeometryLab />}
+    {slug === "molecule-builder-3d" ? <MoleculeBuilder locale={locale} /> : <GeometryLab locale={locale} />}
     <LabNotebook sim={sim} />
   </main>;
   const safeLocale = locale as Locale;

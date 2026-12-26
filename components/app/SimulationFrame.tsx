@@ -1,5 +1,6 @@
 "use client";
 
+import { ShareSimulation } from "@/components/app/ShareSimulation";
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
 import { rememberOpened, toggleFavourite, useFavourites } from "@/lib/app/userState";
@@ -22,7 +23,8 @@ export function SimulationFrame({ locale, sim, guide, children }: { locale: stri
         : <Link className={styles.iconButton} href={`/${locale}/simulations/`} aria-label="Back to library"><AppIcon name="back" /></Link>}
       <h1>{sim.title}<small>{sim.subjectName}</small></h1>
       <button type="button" className={styles.iconButton} aria-pressed={favourite} aria-label={favourite ? "Remove from favourites" : "Add to favourites"} onClick={() => toggleFavourite(sim.slug)}><AppIcon name="heart" filled={favourite} /></button>
-      <AboutSheetTrigger sim={sim} />
+      <ShareSimulation locale={locale} slug={sim.slug} title={sim.title} />
+        <AboutSheetTrigger sim={sim} />
     </header>
     <section className={`${styles.stage} simulationEngine`} aria-label={`${sim.title} interactive simulation`}>{children}</section>
     <LabNotebook sim={sim} guide={guide} />

@@ -1,5 +1,6 @@
 "use client";
 
+import { watchSystemTheme, subscribeSettings } from "@/lib/settings/storage";
 import Link from "next/link";
 import { App } from "@capacitor/app";
 import { Capacitor } from "@capacitor/core";
@@ -9,6 +10,8 @@ import { AppIcon, type AppIconName } from "@/components/app/AppIcon";
 
 export function AppNavigation({ locale }: { locale: string }) {
   const pathname = usePathname().replace(/\/$/, "");
+  useEffect(watchSystemTheme, []);
+  useEffect(() => subscribeSettings(() => {}), []);
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
     const listener = App.addListener("backButton", ({ canGoBack }) => {
