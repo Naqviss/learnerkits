@@ -5,7 +5,7 @@
 .sectionHead{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:19px}
 .sectionHead h2{font-size:clamp(1.75rem,3vw,2.45rem);letter-spacing:-.04em;margin:7px 0 0}
 .sectionHead>p{max-width:440px;margin:0;color:var(--muted);line-height:1.65}
-.studentGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.studentGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .singleStudentPlan{grid-template-columns:minmax(0,1fr)}
 .teacherGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:25px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
@@ -28,3 +28,7 @@
 .actions{display:flex;flex-wrap:wrap;gap:9px;flex:none}
 @media(max-width:900px){.teacherGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.sectionHead{align-items:start;flex-direction:column;gap:7px}}
 @media(max-width:620px){.studentGrid,.teacherGrid{grid-template-columns:1fr}.card{padding:21px}.summary{min-height:0}.footerCta{align-items:flex-start;flex-direction:column;padding:21px}}
+
+.priceLine{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px;margin:4px 0 0;font-size:2.15rem;line-height:1;font-weight:900;letter-spacing:-.045em}
+.priceLine del{font-size:1.05rem;letter-spacing:0;color:var(--muted);font-weight:600}
+.priceLine small{font-size:.85rem;color:var(--muted);font-weight:600;letter-spacing:0}

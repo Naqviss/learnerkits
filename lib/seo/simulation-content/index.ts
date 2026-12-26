@@ -1,6 +1,7 @@
 import investigationContent from "./investigations.json";
 import practicalContent from "./practical.json";
 import { balancingFaq } from "@/lib/seo/balancing-equations";
+import { biologyContent } from "./biology";
 import { chemistryContent } from "./chemistry";
 import { simulationDescriptions } from "./descriptions";
 import { environmentalContent } from "./environmental";
@@ -40,6 +41,7 @@ const content: Record<string, SimulationContent> = {
   ...physicsContent,
   ...geographyContent,
   ...environmentalContent,
+  ...biologyContent,
   ...chemistryContent,
   ...mathematicsContent,
   ...mathLabContent,

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PricingPassCard } from "@/components/exam-prep/PassPlanCards";
 import { PremiumCta } from "@/components/premium/PremiumCta";
 import { isLocale } from "@/lib/i18n/config";
 import { premiumPrice } from "@/lib/premium/copy";
@@ -50,6 +51,7 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
           </ul>
           <Link className="button" href="/en/simulations">Explore for free</Link>
         </article>
+        {studentPlanEnabled && <PricingPassCard />}
         {studentPlanEnabled && <article className={`${styles.card} ${styles.featured}`}>
           <span className={styles.planLabel}>Student Plus</span>
           <h3><strong>{premiumPrice.current}</strong><span>/month for 6 months</span></h3>

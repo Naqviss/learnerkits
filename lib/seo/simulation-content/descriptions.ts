@@ -1,4 +1,5 @@
 import { investigations } from "@/lib/simulations/practical/investigations";
+import { biologyDescriptions } from "./biology";
 import { mathLabDescriptions } from "./math-labs";
 
 // Meta descriptions for the English simulation pages, written one by one for each lab. Keep them
@@ -100,5 +101,6 @@ export const simulationDescriptions: Record<string, string> = {
   "derivative-tangent": "Move a point along x², x³ and sin(x) to see the tangent line and its slope. Estimate the derivative, then compare it with the exact value.",
   "area-under-curve": "Approximate integrals with up to 50 left, right or midpoint rectangles. Watch 10 midpoint strips estimate the area under x² from 0 to 3 as 8.9775.",
   ...mathLabDescriptions,
+  ...biologyDescriptions,
   "matrix-transformation": "Set a 2×2 matrix and watch the grid rotate, shear or reflect. See the basis vectors move and the determinant measure how area changes.",
 };

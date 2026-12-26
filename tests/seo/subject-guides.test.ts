@@ -12,7 +12,7 @@ const splitSentences = (texts: string[]) => texts.flatMap((t) => t.split(/(?<=[.
 const contentText = (c: SimulationContent) => [c.question, c.answer, ...c.science, c.formula?.expression ?? "", c.formula?.meaning ?? "", ...(c.example ? [c.example.title, ...c.example.paragraphs] : []), ...c.steps, c.misconception.myth, c.misconception.fact, c.modelNote, ...c.faq.flatMap((f) => [f.q, f.a])];
 
 // Words each guide needs so its subject page reaches 840 words of its own (2026-11-28 audit).
-const targets: Record<string, number> = { space: 640, chemistry: 605, physics: 595, geography: 585, "environmental-science": 580, mathematics: 535 };
+const targets: Record<string, number> = { space: 640, chemistry: 605, biology: 600, physics: 595, geography: 585, "environmental-science": 580, mathematics: 535 };
 const banned = [/free to use/i, /no sign-up/i, /without (creating an account|signing up)/i, /browser-based/i, /\bengaging\b/i, /learning journey/i, /\bunlock\b/i, /\bdelve\b/i, /\bembark\b/i, /in conclusion/i, /it is important to note/i, /turns an abstract idea/i];
 
 describe("subject page guides", () => {

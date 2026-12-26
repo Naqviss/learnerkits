@@ -197,6 +197,42 @@ export const subjectGuides: Partial<Record<SubjectSlug, SubjectGuide>> = {
       },
     ],
   },
+  biology: {
+    heading: "Biology labs from cells to ecosystems",
+    intro: "The biology labs follow life through three scales. The first scale is the cell, where organelles, membranes and the cell cycle explain how one unit keeps itself running and divides. The second is information, where DNA is copied and read to make proteins, and where selection changes which traits a population carries. The third is the whole organism and its surroundings, from the heart and immune system to food webs and photosynthesis. Each lab runs a simplified model, so use the numbers to compare settings rather than to forecast a real species.",
+    sections: [
+      {
+        title: "Inside the cell and across its membrane",
+        body: "The Animal Cell 3D Explorer asks you to match six structures to their jobs: the nucleus stores DNA, mitochondria release usable energy, the Golgi apparatus modifies and sorts proteins, ribosomes build proteins, lysosomes digest and recycle, and the cell membrane controls what enters and leaves. The Cell Membrane Transport Lab then tests that last job. Oxygen crosses a bilayer by simple diffusion without any energy, while a pump that moves sodium against its gradient needs ATP. Match each particle to its route before changing concentrations.",
+        labs: ["animal-cell-3d", "cell-membrane-transport"],
+      },
+      {
+        title: "Dividing a cell in the right order",
+        body: "Mitosis Challenge turns the cell cycle into a sequencing task with 7 steps: interphase, prophase, metaphase, anaphase, telophase, cytokinesis and the 2 daughter cells. Each stage has one defining chromosome event, such as chromosomes lining up across the middle in metaphase and sister chromatids pulling apart in anaphase. A wrong move is counted as a sequencing error, and the finished cell reports how many you made. Say the event aloud before choosing the stage and the sequence becomes much harder to forget.",
+        labs: ["mitosis-challenge"],
+      },
+      {
+        title: "Copying DNA and reading it into protein",
+        body: "DNA Replication Challenge builds the new strand base by base, so a template reading ATGCCGTA must be completed with TACGGCAT. Because each copy keeps one old strand and gains one new strand, the process is called semiconservative. Protein Synthesis Game follows the next step, where a template of TAC CGA TTT ACT is transcribed into mRNA reading AUG GCU AAA UGA and then translated into methionine, alanine, lysine and a stop signal. Every codon is 3 bases long, so that 12-base template holds 4 codons, which is why a single changed base can alter one amino acid and leave the rest untouched.",
+        labs: ["dna-replication", "protein-synthesis"],
+      },
+      {
+        title: "Populations, predators and food webs",
+        body: "Population Growth uses the logistic model with a carrying capacity of 500. Starting from 50 with a growth rate of 0.35, the population reaches 393 by generation 10 and passes 90% of capacity at generation 13. Predator–Prey Dynamics adds a second species, so 400 prey and 40 predators swing against each other, with prey peaking near 771 and predators near 128 before both settle close to 500 and 125. Food Web Builder shows who feeds whom across seven energy links, with arrows pointing from food to consumer, and asks what happens to the frog when the grasshopper is removed. Together they show why no species changes alone.",
+        labs: ["population-growth", "predator-prey", "food-web-builder"],
+      },
+      {
+        title: "Selection and the light reactions of a leaf",
+        body: "Natural Selection Simulator begins with half the population dark and gives dark individuals a fitness of 1.25 against 0.75 for light ones. The dark share climbs from 50% to about 62.5% after one generation and 82% after three, and it is close to fixed by generation 20. The Photosynthesis Lab multiplies three conditions into one relative rate: 50% light, 400 ppm carbon dioxide and 20 °C give a rate of 57.6%, while 70% light, 600 ppm and 25 °C raise it to 84.0%. Heat beyond the optimum then drags the rate down again.",
+        labs: ["natural-selection", "photosynthesis-lab"],
+      },
+      {
+        title: "The heart, the body and the immune response",
+        body: "Human Heart 3D Simulator sends one blood cell through 15 stops, from the body and the venae cavae through the right heart, lungs and left heart to the aorta and back to the body, passing four one-way valves on the way. Human Body 3D Explorer widens the view with twelve structures to identify from their functions. Immune System Defense then puts you in charge of 30 pathogens with 8 units of energy, where innate defenses, B cells and antibodies each have a cost and resting recovers 4. A second exposure meets memory cells, which respond more strongly than the first.",
+        labs: ["human-heart-3d", "human-body-3d", "immune-system-defense"],
+      },
+    ],
+  },
   mathematics: {
     heading: "Mathematics labs you can drag and test",
     intro: "The mathematics labs turn equations into shapes you can move. Each one has a target or a live reading that checks your answer, so a wrong guess shows up straight away instead of at the end of a worksheet. They run from fractions and simple equations through graphs, geometry and trigonometry to vectors, matrices, statistics and the first ideas of calculus, and the groups below follow roughly that order.",

@@ -63,7 +63,7 @@
 .published{margin:0;color:var(--muted);font-size:.86rem;line-height:1.6}
 .published strong{color:var(--success)}
 
-.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;align-items:stretch}
 .plan{display:flex;flex-direction:column;gap:12px;padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--surface)}
 .plan.featured{border:2px solid color-mix(in srgb,var(--accent) 55%,var(--line));background:color-mix(in srgb,var(--accent) 4%,var(--surface))}
 .plan h3{margin:0;font-size:1.2rem}

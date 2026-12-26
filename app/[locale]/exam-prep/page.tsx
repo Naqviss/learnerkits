@@ -14,6 +14,7 @@ import { LearningHub } from "@/components/workspace/LearningHub";
 import { ExamStudyLoader } from "@/components/exam-prep/ExamStudyLoader";
 import { ExamQuestionPreview } from "@/components/exam-prep/ExamQuestionPreview";
 import { StudySignIn } from "@/components/exam-prep/StudySignIn";
+import { ExamPrepPassCard } from "@/components/exam-prep/PassPlanCards";
 import { PremiumCta } from "@/components/premium/PremiumCta";
 
 // Public sales page for Exam Prep (signed-out view). Courses and lessons themselves are for signed-in
@@ -72,7 +73,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
         <p className={sales.lead}>Try three physics questions and see where you lost marks. Then choose your exam board to practise the topics on your syllabus.</p>
         <div className={sales.ctaRow}><StudySignIn label="Start free with Google" /><Link className="button" href="/en/mock-exams">Try a free mock exam</Link></div>
         <ul className={sales.reassure}><li>Free account</li><li>2 full lessons free in every course</li><li>No card needed</li></ul>
-        <details className={sales.parentNote}><summary>Choosing for your child?</summary><p>Open one of the two free lessons together. Ask your child to explain the worked example, then use their topic test score to decide what to revisit. <a href="#plans-heading">Compare free and Premium</a>.</p></details>
+        <details className={sales.parentNote}><summary>Choosing for your child?</summary><p>Open one of the two free lessons together. Ask your child to explain the worked example, then use their topic test score to decide what to revisit. <a href="#plans-heading">Compare the plans</a>.</p></details>
       </div>
       <ExamQuestionPreview />
     </section>
@@ -113,7 +114,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
     </section>
 
     <section className={sales.section} aria-labelledby="plans-heading">
-      <div className={sales.head}><span className="eyebrow">Free and Premium</span><h2 id="plans-heading">Start free. Unlock every lesson when you are ready.</h2><p>A free account already covers a lot. Premium opens the full worked lessons and the tutor for every topic.</p></div>
+      <div className={sales.head}><span className="eyebrow">Free, subject pass and Premium</span><h2 id="plans-heading">Start free. Open every lesson when you are ready.</h2><p>A free account already covers a lot. A subject pass opens one whole subject for your board. Premium opens the full worked lessons and the tutor for every topic.</p></div>
       <div className={sales.compare}>
         <article className={sales.plan}>
           <h3>Free account</h3>
@@ -127,6 +128,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
           </ul>
           <div className={sales.planFoot}><StudySignIn label="Create a free account" /></div>
         </article>
+        {premiumEnabled && <ExamPrepPassCard />}
         <article className={`${sales.plan} ${sales.featured}`}>
           <h3>Premium</h3>
           {premiumEnabled ? <p className={sales.price}>{premiumPrice.current} <small>/month for your first {premiumPrice.discountMonths} months, then {premiumPrice.regular}</small></p> : <p className={sales.price}>Coming soon</p>}

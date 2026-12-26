@@ -1,4 +1,6 @@
 import { getBoard, getLevel, getSubject, isVerified, liveSubjects, type Course } from "@/lib/exam-prep/catalog";
+import { formatPrice, launchCents, launchEndsOn, launchPercent, packageTiers, subjectPassListCents, tierCents } from "@/lib/study/pricing";
+import { formatEnd } from "@/lib/study/sittings";
 
 export const examPrepSeo = {
   title: "Science Exam Prep by Exam Board",
@@ -7,7 +9,15 @@ export const examPrepSeo = {
   faqs: [
     {
       q: "Do I need an account to use Exam Prep?",
-      a: "Yes, a free one. Courses, lessons, practice questions, topic checks and mock exams open after you sign in with Google, which costs nothing and needs no card. The simulations themselves stay open to everyone without an account.",
+      a: "Yes, a free one. Signing in with Google costs nothing and needs no card, and it opens the first two subtopics of every course in full, the free study tools and the starter mock exams. A subject pass or a package opens the rest. The simulations themselves stay open to everyone without an account.",
+    },
+    {
+      q: "What does an Exam Prep subject pass cost, and what does it open?",
+      a: `A subject pass opens every subtopic of one subject, Chemistry or Physics, for your board and level, with timed paper practice, graph skills and an exam readiness estimate. It lists at ${formatPrice(subjectPassListCents.monthly)} a month or ${formatPrice(subjectPassListCents.once)} paid once until your exam. Until ${formatEnd(launchEndsOn)} a ${launchPercent}% launch offer applies, so you pay ${formatPrice(launchCents(subjectPassListCents.monthly))} or ${formatPrice(launchCents(subjectPassListCents.once))}. You choose it after signing in, under Plans and pricing inside a course.`,
+    },
+    {
+      q: "I do not have an exam board. Can I still pay for just what I need?",
+      a: `Yes. A package opens exactly the topics you choose, from the Chemistry and Physics topic library. It is sold by size: up to 5 topics, 6 to 12 topics, or 13 or more. With the launch offer, which runs until ${formatEnd(launchEndsOn)}, the three sizes cost ${packageTiers.map((tier) => formatPrice(tierCents(tier, "once"))).join(", ")} for 6 months or ${packageTiers.map((tier) => formatPrice(tierCents(tier, "monthly"))).join(", ")} a month. After that date they cost ${packageTiers.map((tier) => formatPrice(tier.listCents.once)).join(", ")} or ${packageTiers.map((tier) => formatPrice(tier.listCents.monthly)).join(", ")}.`,
     },
     {
       q: "Which exam boards can I revise with on LearnerKits?",

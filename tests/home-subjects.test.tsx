@@ -35,7 +35,7 @@ describe("coming-soon subjects in other subject lists", () => {
         expect(index).not.toContain(`href="/${locale}/subjects/${slug}"`);
         expect(library).toMatch(new RegExp(`libCard libCardSoon subject-${slug}" aria-disabled="true"`));
       }
-      expect(library.match(/class="libChip libChipSubject libChipSoon" disabled=""/g)).toHaveLength(hiddenSubjectSlugs.size);
+      expect(library.match(/class="libChip libChipSubject libChipSoon" disabled=""/g) ?? []).toHaveLength(hiddenSubjectSlugs.size);
     }
   });
 });
