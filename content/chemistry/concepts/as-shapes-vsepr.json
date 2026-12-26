@@ -1,0 +1,371 @@
+{
+  "id": "as-shapes-vsepr",
+  "title": "Molecular shapes and bond angles",
+  "level": "as",
+  "summary": "Use electron-pair repulsion theory to predict the shapes and bond angles of molecules and ions with two to six regions of electron density, and explain why lone pairs reduce bond angles.",
+  "sections": [
+    {
+      "heading": "The electron-pair repulsion idea",
+      "body": "The shape of a molecule or ion is decided by the **electron-pair repulsion theory**: the pairs of electrons in the outer shell of the central atom repel each other, and they take up positions as far apart as possible, which minimises the repulsion. The bonded atoms then sit at the ends of the bonding pairs, and the lone pairs are invisible in the shape, though they push the other pairs.\n\nFor each central atom, count the **regions of electron density**. A single bond, a double bond and a triple bond each count as **one** region, because all the electrons in a multiple bond are in the same direction. Each lone pair also counts as one region.\n\nNot all pairs repel equally. A lone pair is held by only one nucleus, so its electron cloud is wider and closer to the central atom than a bonding pair's. The order is:\n\nlone pair–lone pair repulsion > lone pair–bonding pair repulsion > bonding pair–bonding pair repulsion\n\nThis is why a molecule with lone pairs has smaller bond angles than the ideal angle for its number of regions. Each lone pair typically reduces the angle by about 2 to 3 degrees."
+    },
+    {
+      "heading": "The shapes you need to know",
+      "body": "The number of regions sets the basic arrangement, and the number of lone pairs then sets the name of the shape.\n\n- **2 regions, no lone pairs: linear, 180°.** CO₂ (two double bonds), BeCl₂, HCN at the carbon.\n- **3 regions, no lone pairs: trigonal planar, 120°.** BF₃, SO₃, the carbonate ion CO₃²⁻, and each carbon in ethene.\n- **3 regions, one lone pair: bent (V-shaped), slightly less than 120° (SO₂, about 119°).**\n- **4 regions, no lone pairs: tetrahedral, 109.5°.** CH₄, NH₄⁺, SO₄²⁻, BF₄⁻.\n- **4 regions, one lone pair: trigonal pyramidal, about 107°.** NH₃, H₃O⁺, PCl₃.\n- **4 regions, two lone pairs: bent (V-shaped), about 104.5°.** H₂O.\n- **5 regions, no lone pairs: trigonal bipyramidal, 90° and 120°.** PCl₅. Three bonds lie in a plane at 120° to each other, and two bonds are above and below the plane at 90° to the others.\n- **6 regions, no lone pairs: octahedral, 90°.** SF₆, PF₆⁻.\n\nShapes with five or six regions and lone pairs, such as SF₄ or XeF₄, are beyond AS level. Always give both the name and the bond angle when the question asks for \"the shape\", and use the word \"trigonal\" and \"pyramidal\" in the right places: NH₃ is trigonal pyramidal, not tetrahedral."
+    },
+    {
+      "heading": "A reliable method for any molecule or ion",
+      "body": "Follow the same four steps every time.\n\n- **Find the central atom** (usually the least electronegative atom, or the one that is only once in the formula).\n- **Count the outer electrons** it supplies: its group number. Add one for each hydrogen or halogen atom bonded to it. An oxygen atom doubly bonded to the central atom adds none. Add one electron for each negative charge on an ion, and subtract one for each positive charge.\n- **Divide by two** to get the number of electron pairs, and use how many are bonding to find how many are lone pairs.\n- **Name the shape** from the number of bonding and lone pairs and give the angle.\n\nExample, NH₄⁺: 5 (N) + 4 (H) − 1 (positive charge) = 8 electrons, so 4 pairs, all bonding: tetrahedral, 109.5°. Example, PCl₆⁻: 5 + 6 + 1 = 12 electrons, so 6 pairs, all bonding: octahedral, 90°. Example, SO₂: sulfur forms two double bonds and keeps a lone pair, so there are 3 regions with one lone pair, giving a bent shape.\n\nOnce you have drawn the dot-and-cross diagram, you can check the count directly: the diagram shows how many bonding and lone pairs surround the central atom."
+    },
+    {
+      "heading": "Why the bond angles differ",
+      "body": "Methane, ammonia and water each have four pairs of electrons around the central atom, arranged in a tetrahedron with an angle of 109.5°. They have different bond angles because of lone pairs.\n\n- **CH₄:** 4 bonding pairs, 0 lone pairs. All repulsions are equal, and the angle is the ideal 109.5°.\n- **NH₃:** 3 bonding pairs and 1 lone pair. The lone pair repels the bonding pairs more strongly than they repel one another, pushing the N–H bonds together to about 107°.\n- **H₂O:** 2 bonding pairs and 2 lone pairs. There are two lone pairs, which repel strongly, so the H–O–H angle is squeezed to about 104.5°.\n\nThe same logic shows what happens when a lone pair is used for a dative bond. In NH₄⁺ the lone pair has become a bonding pair, so all four pairs repel equally and the angle rises from 107° to 109.5°. When water becomes H₃O⁺, the angle opens from 104.5° to about 107°, giving the same shape as ammonia."
+    },
+    {
+      "heading": "Multiple bonds, polarity and writing the answer",
+      "body": "A double or triple bond counts as one region, but because it contains more electron density it repels slightly more than a single bond. In ethene each carbon has three regions (two C–H and one C=C) and a trigonal planar arrangement; the H–C–H angle is a little smaller than 120° (about 117°) and the H–C=C angles are a little larger.\n\nThe shape decides whether a molecule is polar. CO₂ is linear and symmetrical, so its dipoles cancel; SO₂ is bent, so its dipoles do not.\n\nA full-mark answer on shape has three parts, as in this one for water: \"Oxygen has two bonding pairs and two lone pairs, so four electron pairs. The pairs repel and take up positions as far apart as possible, with lone pairs repelling more strongly than bonding pairs. This reduces the bond angle to about 104.5° and the shape is bent (V-shaped).\" Always (1) state the numbers of bonding and lone pairs, (2) say that pairs repel as far apart as possible and that lone pairs repel more, and (3) name the shape and give the angle."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Shape of a molecule with a lone pair",
+      "problem": "Deduce the shape of a sulfur dioxide molecule, SO₂, and estimate its bond angle.",
+      "steps": [
+        "Sulfur forms a double bond to each oxygen. These two bonds use four of sulfur's six outer electrons, leaving one lone pair.",
+        "There are three regions of electron density: two double bonds and one lone pair, arranged in a trigonal planar pattern at 120°.",
+        "The lone pair repels the two bonds more than they repel each other, so the O=S=O angle is slightly less than 120° (about 119°).",
+        "Only the atoms are counted in the shape, so the molecule is bent (V-shaped)."
+      ],
+      "answer": "Bent (V-shaped), about 119°"
+    },
+    {
+      "title": "An ion with a positive charge",
+      "problem": "Deduce the shape and bond angle of the ammonium ion, NH₄⁺.",
+      "steps": [
+        "Electrons around nitrogen: 5 (N) + 4 (four H) − 1 (positive charge) = 8, so 4 pairs.",
+        "All four pairs are bonding pairs (one of them formed by a dative bond), with no lone pairs.",
+        "Four bonding pairs repel equally and are as far apart as possible: tetrahedral, 109.5°."
+      ],
+      "answer": "Tetrahedral, 109.5°"
+    },
+    {
+      "title": "Phosphorus trichloride and phosphorus pentachloride",
+      "problem": "Predict the shapes of PCl₃ and PCl₅ and give their bond angles.",
+      "steps": [
+        "PCl₃: 5 + 3 = 8 electrons, so 4 pairs: 3 bonding and 1 lone. Shape: trigonal pyramidal, about 107°.",
+        "PCl₅: 5 + 5 = 10 electrons, so 5 pairs, all bonding. Shape: trigonal bipyramidal.",
+        "In PCl₅ three Cl atoms are in a plane at 120° to each other, and two are above and below at 90° to the plane."
+      ],
+      "answer": "PCl₃ trigonal pyramidal, about 107°; PCl₅ trigonal bipyramidal, 90° and 120°"
+    }
+  ],
+  "mistakes": [
+    "Naming ammonia as tetrahedral because it has four pairs of electrons. → The shape is the arrangement of the atoms. NH₃ has three bonding pairs and one lone pair, so it is trigonal pyramidal. The pairs are arranged tetrahedrally, but the shape is not.",
+    "Giving 109.5° as the bond angle in NH₃ and H₂O. → Lone pairs repel more than bonding pairs, so NH₃ is about 107° and H₂O about 104.5°.",
+    "Counting a double bond as two regions of electron density. → A multiple bond is one region. CO₂ has two regions, so it is linear, not tetrahedral.",
+    "Saying that lone pairs are attracted to the nucleus less so they repel less. → Lone pairs are wider and closer to the central atom, so they repel more than bonding pairs.",
+    "Forgetting the effect of charge on the electron count. → Add one electron for each negative charge and subtract one for each positive charge. NH₄⁺ has 8 electrons around nitrogen, not 9.",
+    "Quoting only the name or only the angle when the question asks for both. → Give the shape and the bond angle, and show the repulsion reasoning when asked to explain."
+  ],
+  "glossary": [
+    {
+      "term": "electron-pair repulsion theory",
+      "definition": "The shape of a molecule is decided by repulsion between pairs of electrons in the outer shell of the central atom, which take up positions as far apart as possible.",
+      "markScheme": "Say \"electron pairs repel and are as far apart as possible\". Add that lone pairs repel more than bonding pairs when explaining bond angles."
+    },
+    {
+      "term": "bonding pair",
+      "definition": "A pair of electrons shared between two atoms in a covalent bond.",
+      "markScheme": "Say \"shared between two atoms\"; it is held between two nuclei, so it is narrower than a lone pair."
+    },
+    {
+      "term": "lone pair",
+      "definition": "A pair of outer-shell electrons that is not used in bonding and is held by only one nucleus.",
+      "markScheme": "Say \"not involved in bonding\". A lone pair repels more strongly than a bonding pair."
+    },
+    {
+      "term": "bond angle",
+      "definition": "The angle between two covalent bonds at the same central atom.",
+      "markScheme": "Give the angle in degrees, and say which atoms it is measured between, for example H–N–H."
+    },
+    {
+      "term": "tetrahedral",
+      "definition": "A shape with four bonds to a central atom with no lone pairs, with bond angles of 109.5°.",
+      "markScheme": "Give the bond angle with the shape. Examples: CH₄ and NH₄⁺."
+    },
+    {
+      "term": "trigonal pyramidal",
+      "definition": "A shape with three bonds and one lone pair on the central atom, with bond angles of about 107°.",
+      "markScheme": "Do not call it tetrahedral; the lone pair is not part of the shape. Examples: NH₃ and PCl₃."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-shapes-vsepr-01",
+      "type": "mcq",
+      "q": "What are the shape of an ammonia molecule, NH₃, and the approximate H–N–H bond angle?",
+      "options": [
+        "Trigonal planar, 120°",
+        "Trigonal pyramidal, 107°",
+        "Tetrahedral, 109.5°",
+        "Bent, 104.5°"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Nitrogen has three bonding pairs and one lone pair. The lone pair repels the bonding pairs more strongly than they repel each other, so the angle is reduced from 109.5° to about 107°, giving a trigonal pyramid. Calling it tetrahedral comes from counting the four pairs but ignoring the lone pair."
+    },
+    {
+      "id": "as-shapes-vsepr-02",
+      "type": "mcq",
+      "q": "Which species has bond angles of 109.5°?",
+      "options": [
+        "NH₃",
+        "H₂O",
+        "BF₃",
+        "NH₄⁺"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The ammonium ion has four bonding pairs and no lone pairs, so all repulsions are equal and the shape is a regular tetrahedron with angles of 109.5°. Ammonia looks similar but has a lone pair, which reduces its bond angle to about 107°."
+    },
+    {
+      "id": "as-shapes-vsepr-03",
+      "type": "mcq",
+      "q": "Which list shows the bond angles in order of increasing size?",
+      "options": [
+        "NH₃ < H₂O < CH₄",
+        "H₂O < NH₃ < CH₄",
+        "CH₄ < NH₃ < H₂O",
+        "H₂O < CH₄ < NH₃"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Water has two lone pairs (104.5°), ammonia has one (about 107°) and methane has none (109.5°), so the angle increases with fewer lone pairs. The order CH₄ < NH₃ < H₂O is the correct order reversed, which would be right only if lone pairs opened the angle instead of closing it."
+    },
+    {
+      "id": "as-shapes-vsepr-04",
+      "type": "mcq",
+      "q": "Which pair of species has the same shape?",
+      "options": [
+        "H₃O⁺ and NH₃",
+        "NH₄⁺ and NH₃",
+        "CO₂ and SO₂",
+        "BF₃ and NF₃"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Both H₃O⁺ and NH₃ have three bonding pairs and one lone pair, so both are trigonal pyramidal. NH₄⁺ has no lone pair, so it is tetrahedral. CO₂ is linear but SO₂ is bent, and BF₃ is trigonal planar while NF₃ has a lone pair and is pyramidal. A similar formula does not mean a similar shape."
+    },
+    {
+      "id": "as-shapes-vsepr-05",
+      "type": "mcq",
+      "q": "Which statement about repulsion between electron pairs is correct?",
+      "options": [
+        "Bonding pair–bonding pair repulsion is greater than lone pair–bonding pair repulsion",
+        "Lone pair–bonding pair repulsion is greater than lone pair–lone pair repulsion",
+        "Lone pair–lone pair repulsion is greater than lone pair–bonding pair repulsion, which is greater than bonding pair–bonding pair repulsion",
+        "All repulsions between pairs of electrons are of equal strength"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A lone pair is held by only one nucleus and spreads out more, so lone pairs repel most strongly: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair. This order is why lone pairs squeeze bond angles."
+    },
+    {
+      "id": "as-shapes-vsepr-06",
+      "type": "mcq",
+      "q": "A molecule has a central atom with five bonding pairs and no lone pairs, as in PCl₅. Which description of the bond angles is correct?",
+      "options": [
+        "All the angles are 90°",
+        "All the angles are 120°",
+        "The angles are 109.5° and 90°",
+        "The angles are 120° and 90°"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a trigonal bipyramid the three bonds in the plane are 120° apart, and the two bonds above and below are at 90° to the plane. A single angle would apply only to a regular shape such as an octahedron (90°) or a tetrahedron. (The two bonds above and below the plane are also 180° apart, but 90° and 120° are the bond angles quoted at AS.)"
+    },
+    {
+      "id": "as-shapes-vsepr-07",
+      "type": "short",
+      "q": "Explain why carbon dioxide, CO₂, is linear but sulfur dioxide, SO₂, is bent.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "In CO₂ the carbon has two regions of electron density (two double bonds) and no lone pairs.",
+          "any": [
+            "two regions",
+            "two double bonds",
+            "no lone pair",
+            "two bonding regions",
+            "2 regions",
+            "no lone pairs"
+          ]
+        },
+        {
+          "text": "The two regions repel as far apart as possible, giving a linear shape with an angle of 180°.",
+          "any": [
+            "as far apart",
+            "180",
+            "linear",
+            "maximum separation"
+          ]
+        },
+        {
+          "text": "In SO₂ the sulfur has three regions of electron density, one of them a lone pair, so the lone pair pushes the two double bonds closer together, and the shape is bent.",
+          "any": [
+            "lone pair",
+            "three regions",
+            "3 regions",
+            "bent",
+            "v-shaped",
+            "trigonal planar"
+          ]
+        }
+      ],
+      "model": "Carbon in CO₂ has two regions of electron density (two double bonds) and no lone pairs, so they repel to opposite sides and the molecule is linear (180°). Sulfur in SO₂ has three regions, of which one is a lone pair. The three regions are arranged in a trigonal plane, and because the lone pair occupies one position the atoms form a bent shape, with an angle slightly under 120°.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The shape differs because of the lone pair on sulfur. Say that a double bond counts as one region; students often say CO₂ has \"four pairs\" and give a tetrahedral shape."
+    },
+    {
+      "id": "as-shapes-vsepr-08",
+      "type": "short",
+      "q": "Explain why the H–N–H bond angle in NH₃ (about 107°) is smaller than in NH₄⁺ (109.5°).",
+      "marks": 3,
+      "points": [
+        {
+          "text": "NH₄⁺ has four bonding pairs and no lone pair, so all the repulsions are equal and the angle is 109.5° (tetrahedral).",
+          "any": [
+            "four bonding pairs",
+            "no lone pair",
+            "equal repulsion",
+            "equal",
+            "tetrahedral",
+            "109.5"
+          ]
+        },
+        {
+          "text": "NH₃ has three bonding pairs and one lone pair.",
+          "any": [
+            "lone pair",
+            "three bonding pairs",
+            "one lone pair"
+          ]
+        },
+        {
+          "text": "A lone pair repels the bonding pairs more strongly than bonding pairs repel each other, so the bonds are pushed closer together.",
+          "any": [
+            "more strongly",
+            "greater repulsion",
+            "repels more",
+            "closer together",
+            "squeeze",
+            "pushed together"
+          ]
+        }
+      ],
+      "model": "Ammonium has four bonding pairs and no lone pairs, so the repulsions are equal and the bond angle is the tetrahedral angle of 109.5°. Ammonia has three bonding pairs and one lone pair. The lone pair repels the bonding pairs more strongly than they repel each other, pushing the N–H bonds closer together to about 107°.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Compare the two species pair by pair: the number of lone pairs, and the fact that lone pairs repel more strongly. Do not say the lone pair \"takes up more space because it has more electrons\": it has the same two electrons as a bonding pair."
+    },
+    {
+      "id": "as-shapes-vsepr-09",
+      "type": "short",
+      "q": "State the shape and the bond angle of each of: BF₃, H₂O, SF₆ and PCl₅.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "BF₃: trigonal planar, 120°.",
+          "any": [
+            "trigonal planar",
+            "120"
+          ]
+        },
+        {
+          "text": "H₂O: bent (V-shaped), about 104.5°.",
+          "any": [
+            "bent",
+            "v-shaped",
+            "104",
+            "angular"
+          ]
+        },
+        {
+          "text": "SF₆: octahedral, 90°.",
+          "any": [
+            "octahedral",
+            "90"
+          ]
+        },
+        {
+          "text": "PCl₅: trigonal bipyramidal, 90° and 120°.",
+          "any": [
+            "bipyramidal",
+            "bipyramid",
+            "90° and 120",
+            "120° and 90"
+          ]
+        }
+      ],
+      "model": "BF₃ is trigonal planar with angles of 120°. H₂O is bent (V-shaped) with an angle of about 104.5°. SF₆ is octahedral with angles of 90°. PCl₅ is trigonal bipyramidal with angles of 90° and 120°.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each part needs the shape name and the angle, and the right angle for the shape. PCl₅ has two different angles; giving only 120° loses the mark."
+    },
+    {
+      "id": "as-shapes-vsepr-10",
+      "type": "short",
+      "q": "Deduce the shape of the carbonate ion, CO₃²⁻, and give its O–C–O bond angle. Explain your answer in terms of electron-pair repulsion.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The carbon has three regions of electron density (three C–O bonds, one of them double or delocalised) and no lone pairs.",
+          "any": [
+            "three regions",
+            "three bonds",
+            "no lone pair",
+            "3 regions",
+            "three bonding",
+            "three electron"
+          ]
+        },
+        {
+          "text": "The regions repel as far apart as possible.",
+          "any": [
+            "as far apart",
+            "repel",
+            "maximum separation",
+            "minimise repulsion"
+          ]
+        },
+        {
+          "text": "So the shape is trigonal planar with an angle of 120°.",
+          "any": [
+            "trigonal planar",
+            "120"
+          ]
+        }
+      ],
+      "model": "Carbon has three regions of electron density (the three C–O bonds, whichever are double bonds, count as one region each) and no lone pairs. The three regions repel as far apart as possible, so the ion is trigonal planar with O–C–O angles of 120°.",
+      "command": "deduce",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A common mistake is to count the oxygen atoms as four pairs and give a tetrahedral shape. The three oxygen atoms bond to carbon at three regions only, and the charge is spread over the whole ion."
+    }
+  ]
+}

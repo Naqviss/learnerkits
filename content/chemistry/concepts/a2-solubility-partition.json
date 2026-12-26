@@ -1,0 +1,378 @@
+{
+  "id": "a2-solubility-partition",
+  "title": "Solubility product and partition coefficient",
+  "level": "a2",
+  "summary": "Write Ksp expressions, convert between Ksp and solubility, predict precipitation and the common ion effect, and calculate partition coefficients and extraction efficiency.",
+  "sections": [
+    {
+      "heading": "The solubility product, Ksp",
+      "body": "No ionic compound is completely insoluble. When a sparingly soluble salt such as silver chloride is shaken with water, a tiny amount dissolves until the solution is **saturated**, and a dynamic equilibrium is set up between the solid and its ions in solution:\n\nAgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)\n\nThe **solubility product**, Ksp, is the equilibrium constant for this process. The concentration of a pure solid is constant, so the solid does not appear in the expression. Ksp is the product of the concentrations of the ions in a saturated solution, each raised to the power of its coefficient in the equation:\n\n- AgCl: Ksp = [Ag⁺][Cl⁻], with units mol² dm⁻⁶\n- PbCl₂: Ksp = [Pb²⁺][Cl⁻]², with units mol³ dm⁻⁹\n- Mg(OH)₂: Ksp = [Mg²⁺][OH⁻]², with units mol³ dm⁻⁹\n- Ag₂CrO₄: Ksp = [Ag⁺]²[CrO₄²⁻], with units mol³ dm⁻⁹\n- Ca₃(PO₄)₂: Ksp = [Ca²⁺]³[PO₄³⁻]², with units mol⁵ dm⁻¹⁵\n\nThe units are not memorised. They come from putting the units of concentration into the expression: three concentrations multiplied give mol³ dm⁻⁹. At a given temperature Ksp is a constant, and only a change of temperature alters it. Changing the concentration of an ion changes the position of the equilibrium, but not Ksp."
+    },
+    {
+      "heading": "Calculating Ksp from solubility and solubility from Ksp",
+      "body": "The **solubility**, s, is the concentration of the dissolved salt in a saturated solution, usually in mol dm⁻³. If it is given in g dm⁻³, divide by the molar mass first. Then use the formula to work out the concentration of each ion. The pattern depends on the ratio of ions:\n\n- For a salt with a 1 : 1 ratio, such as AgCl: [Ag⁺] = [Cl⁻] = s, so Ksp = s².\n- For a salt with a 1 : 2 or 2 : 1 ratio, such as PbCl₂, Mg(OH)₂ or Ag₂CrO₄: one ion has a concentration of s and the other has 2s, so Ksp = s × (2s)² = 4s³.\n\nWorked in the forward direction: the solubility of silver chromate, Ag₂CrO₄, is 6.5 × 10⁻⁵ mol dm⁻³. Then [Ag⁺] = 2s = 1.3 × 10⁻⁴ and [CrO₄²⁻] = s = 6.5 × 10⁻⁵, so Ksp = (1.3 × 10⁻⁴)² × 6.5 × 10⁻⁵ = 1.1 × 10⁻¹² mol³ dm⁻⁹. In the reverse direction, for AgCl with Ksp = 1.8 × 10⁻¹⁰ mol² dm⁻⁶, s = √(1.8 × 10⁻¹⁰) = 1.3 × 10⁻⁵ mol dm⁻³. To convert to g dm⁻³, multiply by the molar mass (143.4 g mol⁻¹), which gives 1.9 × 10⁻³ g dm⁻³.\n\nKsp values can only be used to compare solubilities directly for salts with the same ion ratio. Ag₂CrO₄ has a smaller Ksp than AgCl (1.1 × 10⁻¹² against 1.8 × 10⁻¹⁰), but it is more soluble (6.5 × 10⁻⁵ mol dm⁻³ against 1.3 × 10⁻⁵), because the relationship between Ksp and s is different (4s³ rather than s²)."
+    },
+    {
+      "heading": "The common ion effect and other changes in solubility",
+      "body": "If a solution already contains one of the ions of a sparingly soluble salt, the salt is less soluble. This is the **common ion effect**. In terms of Le Chatelier's principle, adding Cl⁻ from sodium chloride to a saturated solution of silver chloride pushes the equilibrium AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq) to the left, and silver chloride precipitates until the product [Ag⁺][Cl⁻] is again equal to Ksp.\n\nTo calculate the solubility in the presence of a common ion, treat the added ion as the main source of that ion. The amount that comes from the dissolving salt is tiny compared with it, and can be ignored. In 0.0500 mol dm⁻³ NaCl, [Cl⁻] ≈ 0.0500 mol dm⁻³, so [Ag⁺] = Ksp ÷ [Cl⁻] = 1.8 × 10⁻¹⁰ ÷ 0.0500 = 3.6 × 10⁻⁹ mol dm⁻³. This is also the solubility, and it is about 3700 times lower than the value in pure water (1.3 × 10⁻⁵). For a salt such as Mg(OH)₂, the common ion appears squared in Ksp, so [Mg²⁺] = Ksp ÷ [OH⁻]².\n\nOther effects follow from the same equilibrium. Anything that removes one of the ions makes the solid dissolve more. Magnesium hydroxide dissolves in dilute acid because H⁺ reacts with OH⁻, and silver chloride dissolves in concentrated ammonia solution because Ag⁺ forms the soluble complex ion [Ag(NH₃)₂]⁺."
+    },
+    {
+      "heading": "Predicting whether a precipitate will form",
+      "body": "Ksp applies only to a saturated solution. In a mixture that is not at equilibrium, the same expression, calculated with the concentrations actually present, is the **ionic product**, Q. Comparing Q with Ksp shows what will happen:\n\n- Q < Ksp: the solution is unsaturated and no precipitate forms.\n- Q = Ksp: the solution is just saturated.\n- Q > Ksp: the solution is supersaturated, and a precipitate forms until Q falls to the value of Ksp.\n\nThe most common error is to use the concentrations of the solutions before they are mixed. When two solutions are mixed, each ion is diluted by the increase in volume, so you must calculate the concentration after mixing: new concentration = original concentration × (volume of that solution ÷ total volume).\n\nFor example, 50.0 cm³ of 0.020 mol dm⁻³ lead(II) nitrate is mixed with 50.0 cm³ of 0.070 mol dm⁻³ sodium chloride (Ksp of PbCl₂ = 1.7 × 10⁻⁵ mol³ dm⁻⁹). After mixing, [Pb²⁺] = 0.010 and [Cl⁻] = 0.035 mol dm⁻³, so Q = 0.010 × (0.035)² = 1.2 × 10⁻⁵. Since Q is smaller than Ksp, no precipitate forms. Using the unmixed concentrations would give Q = 9.8 × 10⁻⁵, which would wrongly predict a precipitate."
+    },
+    {
+      "heading": "The partition coefficient",
+      "body": "When a solute is shaken with two immiscible solvents, such as water and an organic solvent, it distributes itself between them. At a fixed temperature, the ratio of the concentrations in the two layers, once equilibrium has been reached, is constant. This is the **partition coefficient**:\n\n**Kpc = [X] in solvent 1 ÷ [X] in solvent 2**\n\nYou must always state which solvent is on top, for example Kpc = [X]ether ÷ [X]water. If the concentrations are measured in the same units, Kpc has no units. A solute that is more soluble in the organic layer has a Kpc (organic ÷ water) larger than 1.\n\nThe relationship holds only if the solute is in the same molecular form in both solvents. If it dimerises in one layer, as ethanoic acid does in a non-polar solvent, or ionises in one layer, then the simple ratio is no longer constant. It also needs the temperature to be constant, because Kpc changes with temperature.\n\nTo calculate a partition, let x be the mass that moves into the organic layer, so that the mass in the water layer is (total − x). Concentration is mass ÷ volume, so for a single extraction with 100 cm³ of water and 50.0 cm³ of ether:\n\nKpc = (x ÷ 50.0) ÷ ((total − x) ÷ 100)\n\nSolve this for x. For Kpc = 6.0 and 2.00 g of X, 2x ÷ (2.00 − x) = 6.0, so x = 1.50 g moves into the ether."
+    },
+    {
+      "heading": "Extraction efficiency: one large portion or several small ones",
+      "body": "Solvent extraction removes a solute from one solvent by shaking with another that dissolves it better. In an extraction from a volume V of water with a volume v of organic solvent, the fraction of the solute left in the water after one extraction is V ÷ (V + Kpc × v), where Kpc is defined as organic ÷ water.\n\nBecause the same fraction is removed every time, using the solvent in several small portions removes more of the solute than using it all at once. Suppose Kpc (organic ÷ water) is 8.0 and 100 cm³ of an aqueous solution holds 1.00 g of solute. One extraction with 50 cm³ leaves 100 ÷ (100 + 8.0 × 50) = 0.20 of the solute in the water, so 80% is extracted. Two extractions with 25 cm³ each, using the same total volume of solvent, leave (100 ÷ (100 + 8.0 × 25))² = (1 ÷ 3)² = 0.111, so 88.9% is extracted.\n\nThe first extraction takes a fixed fraction of what is present, and the second takes the same fraction of what is left. This is why chemists extract several times with fresh portions. Examples of the technique include extracting caffeine from tea, separating organic products from an aqueous mixture in a separating funnel, and the principle of chromatography, in which the components of a mixture partition differently between a stationary and a mobile phase.\n\nIn an experiment, the partition coefficient can be measured by shaking the solute with the two solvents until equilibrium is reached, then titrating a sample from each layer. For iodine, the titration is with sodium thiosulfate. The ratio of the amounts of iodine in the two layers gives Kpc, because the same volume of each layer was taken."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Ksp of lead(II) chloride from its solubility",
+      "problem": "A saturated solution of lead(II) chloride, PbCl₂, contains 0.0162 mol dm⁻³ of dissolved salt. Write the expression for Ksp and calculate its value with units.",
+      "steps": [
+        "PbCl₂(s) ⇌ Pb²⁺(aq) + 2Cl⁻(aq), so Ksp = [Pb²⁺][Cl⁻]²",
+        "[Pb²⁺] = s = 0.0162 mol dm⁻³ and [Cl⁻] = 2s = 0.0324 mol dm⁻³",
+        "Ksp = 0.0162 × (0.0324)² = 1.70 × 10⁻⁵",
+        "Units: mol dm⁻³ × (mol dm⁻³)² = mol³ dm⁻⁹"
+      ],
+      "answer": "Ksp = 1.70 × 10⁻⁵ mol³ dm⁻⁹"
+    },
+    {
+      "title": "The common ion effect",
+      "problem": "Calculate the concentration of silver ions in a saturated solution of silver chloride that also contains 0.0500 mol dm⁻³ sodium chloride. Compare it with the pure water value. (Ksp of AgCl = 1.8 × 10⁻¹⁰ mol² dm⁻⁶)",
+      "steps": [
+        "The sodium chloride supplies [Cl⁻] ≈ 0.0500 mol dm⁻³; the chloride from dissolving AgCl is negligible by comparison",
+        "[Ag⁺] = Ksp ÷ [Cl⁻] = 1.8 × 10⁻¹⁰ ÷ 0.0500 = 3.6 × 10⁻⁹ mol dm⁻³",
+        "In pure water, [Ag⁺] = √(1.8 × 10⁻¹⁰) = 1.34 × 10⁻⁵ mol dm⁻³",
+        "The solubility is lower by a factor of 1.34 × 10⁻⁵ ÷ 3.6 × 10⁻⁹ ≈ 3700"
+      ],
+      "answer": "[Ag⁺] = 3.6 × 10⁻⁹ mol dm⁻³, about 3700 times lower than in pure water"
+    },
+    {
+      "title": "Measuring a partition coefficient",
+      "problem": "Iodine is shaken with water and an organic solvent until equilibrium is reached. A 25.0 cm³ sample of the organic layer needs 31.5 cm³ of 0.0200 mol dm⁻³ sodium thiosulfate to react with the iodine. A 25.0 cm³ sample of the aqueous layer needs 9.0 cm³ of 0.00200 mol dm⁻³ sodium thiosulfate. Calculate Kpc = [I₂]organic ÷ [I₂]aqueous. (I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻)",
+      "steps": [
+        "Organic: n(S₂O₃²⁻) = 0.0200 × 0.0315 = 6.30 × 10⁻⁴ mol, so n(I₂) = 3.15 × 10⁻⁴ mol and [I₂] = 3.15 × 10⁻⁴ ÷ 0.0250 = 0.0126 mol dm⁻³",
+        "Aqueous: n(S₂O₃²⁻) = 0.00200 × 0.0090 = 1.8 × 10⁻⁵ mol, so n(I₂) = 9.0 × 10⁻⁶ mol and [I₂] = 9.0 × 10⁻⁶ ÷ 0.0250 = 3.6 × 10⁻⁴ mol dm⁻³",
+        "Kpc = 0.0126 ÷ 3.6 × 10⁻⁴ = 35"
+      ],
+      "answer": "Kpc = 35 (organic ÷ aqueous)"
+    }
+  ],
+  "mistakes": [
+    "Including the solid in the Ksp expression, or writing Ksp = [PbCl₂] ÷ ([Pb²⁺][Cl⁻]²). → The concentration of a pure solid is constant and is left out. Ksp is the product of the ion concentrations only, each raised to the power of its coefficient.",
+    "Writing Ksp for PbCl₂ as [Pb²⁺][Cl⁻] or substituting s for [Cl⁻]. → The chloride concentration is 2s, and it is squared in the expression, so Ksp = s × (2s)² = 4s³.",
+    "Quoting the wrong units for Ksp, such as mol² dm⁻⁶ for every salt. → Work out the units from the expression. A 1 : 1 salt gives mol² dm⁻⁶, but a 1 : 2 salt gives mol³ dm⁻⁹.",
+    "Using the concentrations from before mixing when testing for precipitation. → The solutions dilute each other when they are mixed. Calculate the new concentrations from the total volume, then find Q.",
+    "Concluding that the salt with the smaller Ksp is always the less soluble. → This is true only when the salts have the same ion ratio. Compare solubilities in mol dm⁻³ for salts such as AgCl and Ag₂CrO₄.",
+    "Turning the partition coefficient upside down, or not saying which solvent is on top. → State Kpc = [X]organic ÷ [X]water (or the reverse) and keep to it. Concentration is amount ÷ volume of each layer, not the total mass in the layer."
+  ],
+  "glossary": [
+    {
+      "term": "solubility product (Ksp)",
+      "definition": "The equilibrium constant for a sparingly soluble ionic solid in equilibrium with its saturated solution, equal to the product of the ion concentrations each raised to the power of its coefficient.",
+      "markScheme": "Write the expression for the salt in the question, leave out the solid, give the units, and say that it applies to a saturated solution at a stated temperature."
+    },
+    {
+      "term": "saturated solution",
+      "definition": "A solution in which the dissolved solute is in dynamic equilibrium with undissolved solid, so that no more can dissolve at that temperature.",
+      "markScheme": "Mention a dynamic equilibrium between the solid and the dissolved ions, and the temperature."
+    },
+    {
+      "term": "common ion effect",
+      "definition": "The decrease in the solubility of a sparingly soluble salt caused by adding a solution that contains one of its ions.",
+      "markScheme": "Name the common ion and say that the equilibrium shifts towards the solid (Le Chatelier's principle) so that the solubility falls."
+    },
+    {
+      "term": "ionic product (Q)",
+      "definition": "The product of the ion concentrations for a solution that is not necessarily saturated, calculated using the same expression as Ksp.",
+      "markScheme": "Say that a precipitate forms if Q is greater than Ksp, and that Q must be calculated with concentrations after mixing."
+    },
+    {
+      "term": "partition coefficient (Kpc)",
+      "definition": "The ratio of the equilibrium concentrations of a solute in two immiscible solvents at a given temperature, provided the solute is in the same molecular form in both.",
+      "markScheme": "Give the ratio with the solvent on top stated, and mention the two conditions: constant temperature and the same molecular form in both solvents."
+    },
+    {
+      "term": "solvent extraction",
+      "definition": "A method of removing a solute from one solvent by shaking with a second, immiscible solvent in which the solute is more soluble.",
+      "markScheme": "Mention two immiscible solvents, and say that several small portions of the extracting solvent are more efficient than one large portion."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-solubility-partition-01",
+      "type": "mcq",
+      "q": "Which gives the correct expression and units for the solubility product of lead(II) chloride, PbCl₂?",
+      "options": [
+        "Ksp = [Pb²⁺][Cl⁻]², with units mol³ dm⁻⁹",
+        "Ksp = [Pb²⁺][2Cl⁻], with units mol² dm⁻⁶",
+        "Ksp = [Pb²⁺][Cl⁻]² ÷ [PbCl₂], with units mol² dm⁻⁶",
+        "Ksp = [Pb²⁺]²[Cl⁻], with units mol³ dm⁻⁹"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Each concentration is raised to the power of its coefficient in PbCl₂(s) ⇌ Pb²⁺ + 2Cl⁻, so the chloride is squared, and the three concentration factors give mol³ dm⁻⁹. Writing 2Cl⁻ in the brackets confuses the coefficient with a change to the concentration. The solid is left out of the expression."
+    },
+    {
+      "id": "a2-solubility-partition-02",
+      "type": "numeric",
+      "q": "The solubility of silver chromate, Ag₂CrO₄, in water at 298 K is 6.5 × 10⁻⁵ mol dm⁻³. Calculate its solubility product. Give your answer in standard form such as 4.2e-9.",
+      "answer": 1.0985e-12,
+      "unit": "mol³ dm⁻⁹",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Ag₂CrO₄(s) ⇌ 2Ag⁺(aq) + CrO₄²⁻(aq), so Ksp = [Ag⁺]²[CrO₄²⁻]",
+        "[CrO₄²⁻] = s = 6.5 × 10⁻⁵ and [Ag⁺] = 2s = 1.3 × 10⁻⁴ mol dm⁻³",
+        "Ksp = 4s³ = 4 × (6.5 × 10⁻⁵)³ = 1.1 × 10⁻¹² mol³ dm⁻⁹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The silver ion concentration is twice the solubility, and it is squared, giving 4s³. Using Ksp = s² would give 4.2 × 10⁻⁹ mol² dm⁻⁶, which treats the salt as if it had a 1 : 1 ratio of ions.",
+      "hints": [
+        "What are the concentrations of the two ions in terms of s?",
+        "Ksp = 4s³ for a 2 : 1 salt."
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-03",
+      "type": "mcq",
+      "q": "Solid silver chloride is in equilibrium with its saturated solution. Which addition decreases the amount of silver chloride that dissolves?",
+      "options": [
+        "Adding potassium nitrate solution",
+        "Adding sodium chloride solution",
+        "Adding concentrated ammonia solution",
+        "Adding dilute nitric acid"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Sodium chloride supplies Cl⁻, a common ion, which moves the equilibrium AgCl(s) ⇌ Ag⁺ + Cl⁻ to the left. Potassium nitrate and dilute nitric acid supply no ion in common and do not change the solubility much. Concentrated ammonia forms the soluble complex [Ag(NH₃)₂]⁺, which makes silver chloride dissolve, not precipitate."
+    },
+    {
+      "id": "a2-solubility-partition-04",
+      "type": "numeric",
+      "q": "The solubility product of silver chloride is 1.8 × 10⁻¹⁰ mol² dm⁻⁶ at 298 K. Calculate the solubility of silver chloride in water, in g dm⁻³. (Ar: Ag = 107.9, Cl = 35.5) Give your answer in standard form such as 7.5e-5.",
+      "answer": 0.001923912888,
+      "unit": "g dm⁻³",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Ksp = [Ag⁺][Cl⁻] = s², so s = √(1.8 × 10⁻¹⁰) = 1.34 × 10⁻⁵ mol dm⁻³",
+        "Mr of AgCl = 107.9 + 35.5 = 143.4",
+        "Solubility = 1.34 × 10⁻⁵ × 143.4 = 1.9 × 10⁻³ g dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Take the square root for a 1 : 1 salt, and then convert from mol dm⁻³ to g dm⁻³ using the molar mass. Stopping after the square root gives the solubility in mol dm⁻³, which is not what the question asks.",
+      "hints": [
+        "Find s in mol dm⁻³ first.",
+        "Multiply by the molar mass."
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-05",
+      "type": "numeric",
+      "q": "The solubility product of magnesium hydroxide, Mg(OH)₂, is 1.8 × 10⁻¹¹ mol³ dm⁻⁹. Calculate the concentration of Mg²⁺ ions in a saturated solution of magnesium hydroxide that also contains 0.0100 mol dm⁻³ sodium hydroxide. Give your answer in standard form such as 5.4e-10.",
+      "answer": 1.8e-07,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Ksp = [Mg²⁺][OH⁻]², and [OH⁻] ≈ 0.0100 mol dm⁻³ (the hydroxide from the dissolving Mg(OH)₂ is negligible)",
+        "[Mg²⁺] = Ksp ÷ [OH⁻]² = 1.8 × 10⁻¹¹ ÷ (0.0100)²",
+        "[Mg²⁺] = 1.8 × 10⁻¹¹ ÷ 1.00 × 10⁻⁴ = 1.8 × 10⁻⁷ mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The hydroxide concentration is squared in Ksp, so it must also be squared when the expression is rearranged. Forgetting to square it gives 1.8 × 10⁻⁹, a hundred times too small. The answer is much lower than in pure water (about 1.7 × 10⁻⁴), showing the common ion effect.",
+      "hints": [
+        "Write Ksp for Mg(OH)₂.",
+        "Which ion is the common ion, and what is its concentration?"
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-06",
+      "type": "numeric",
+      "q": "Calculate the pH of a saturated solution of magnesium hydroxide, Mg(OH)₂, at 298 K. Ksp = 1.8 × 10⁻¹¹ mol³ dm⁻⁹; Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶. Give your answer to two decimal places.",
+      "answer": 10.5187675,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Ksp = [Mg²⁺][OH⁻]² = s × (2s)² = 4s³, so s = (1.8 × 10⁻¹¹ ÷ 4)¹/³ = 1.65 × 10⁻⁴ mol dm⁻³",
+        "[OH⁻] = 2s = 3.30 × 10⁻⁴ mol dm⁻³",
+        "pOH = −log(3.30 × 10⁻⁴) = 3.48, so pH = 14.00 − 3.48 = 10.52"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The hydroxide concentration is twice the solubility. Using [OH⁻] = s would give pH 10.22, which is 0.30 lower. The pH of 10.52 shows that magnesium hydroxide is a sparingly soluble base that is still alkaline.",
+      "hints": [
+        "Find s using Ksp = 4s³.",
+        "What is [OH⁻] in terms of s?"
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-07",
+      "type": "mcq",
+      "q": "50.0 cm³ of 0.020 mol dm⁻³ lead(II) nitrate solution is mixed with 50.0 cm³ of 0.070 mol dm⁻³ sodium chloride solution. Ksp of PbCl₂ = 1.7 × 10⁻⁵ mol³ dm⁻⁹. What happens?",
+      "options": [
+        "A precipitate forms, because the ionic product, calculated from the concentrations before mixing, is greater than Ksp",
+        "A precipitate forms, because [Pb²⁺] × [Cl⁻] after mixing is 3.5 × 10⁻⁴, which is greater than Ksp",
+        "A precipitate forms, because lead(II) chloride is insoluble in water",
+        "No precipitate forms, because the ionic product after mixing, 1.2 × 10⁻⁵, is less than Ksp"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "After mixing, [Pb²⁺] = 0.010 and [Cl⁻] = 0.035 mol dm⁻³, so Q = 0.010 × (0.035)² = 1.2 × 10⁻⁵, which is less than 1.7 × 10⁻⁵. The two wrong calculations are using the concentrations from before mixing (Q = 9.8 × 10⁻⁵) and forgetting to square the chloride concentration (3.5 × 10⁻⁴). Lead(II) chloride is only sparingly soluble, and it does dissolve to a small extent.",
+      "hints": [
+        "Calculate the concentrations after mixing.",
+        "Remember that the chloride term is squared."
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-08",
+      "type": "numeric",
+      "q": "The partition coefficient of a compound X between ether and water is Kpc = [X]ether ÷ [X]water = 6.0. A solution of 2.00 g of X in 100 cm³ of water is shaken with 50.0 cm³ of ether until equilibrium is reached. Calculate the mass of X in the ether layer.",
+      "answer": 1.5,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Let the mass of X in the ether be x g, so the mass in the water is (2.00 − x) g",
+        "Kpc = (x ÷ 50.0) ÷ ((2.00 − x) ÷ 100) = 2x ÷ (2.00 − x) = 6.0",
+        "2x = 12.0 − 6.0x, so 8.0x = 12.0 and x = 1.50 g"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Concentrations are mass ÷ volume in each layer, so the different volumes must be included. Ignoring the volumes (x ÷ (2.00 − x) = 6.0) gives 1.71 g, which would be correct only if the two layers had equal volumes.",
+      "hints": [
+        "Write each concentration as mass ÷ volume.",
+        "Let x be the mass in the ether and solve."
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-09",
+      "type": "numeric",
+      "q": "A compound Y has Kpc = [Y]ether ÷ [Y]water = 4.0. 1.00 g of Y is dissolved in 100 cm³ of water, and the solution is extracted twice, each time with a fresh 50.0 cm³ portion of ether, with the ether layer removed after each extraction. Calculate the mass of Y left in the water after the two extractions.",
+      "answer": 0.1111111111,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "First extraction: let y g move into the ether, so (y ÷ 50.0) ÷ ((1.00 − y) ÷ 100) = 4.0, giving 2y = 4.0(1.00 − y) and y = 0.667 g, so 0.333 g is left in the water",
+        "Second extraction: the same fraction, two thirds, of the remaining 0.333 g is extracted, so 0.333 × ⅓ = 0.111 g is left",
+        "Mass of Y left = 0.111 g"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Each extraction removes the same fraction (two thirds), so one third remains each time: (⅓)² = ⅑ of the original 1.00 g. By comparison, a single extraction with 100 cm³ of ether would leave 0.20 g, so two smaller portions are more efficient.",
+      "hints": [
+        "Find the fraction left in the water after one extraction.",
+        "Apply the same fraction again."
+      ]
+    },
+    {
+      "id": "a2-solubility-partition-10",
+      "type": "short",
+      "q": "Explain, in terms of equilibrium, why silver chloride is less soluble in 0.10 mol dm⁻³ sodium chloride solution than in pure water.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The sodium chloride supplies chloride ions, which are common to the equilibrium AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq) (it raises [Cl⁻]).",
+          "any": [
+            "common ion",
+            "chloride ions",
+            "cl-",
+            "cl⁻",
+            "increases [cl",
+            "raises"
+          ]
+        },
+        {
+          "text": "The equilibrium moves to the left (Le Chatelier's principle) so that [Ag⁺][Cl⁻] stays equal to Ksp, and less silver chloride dissolves.",
+          "any": [
+            "left",
+            "le chatelier",
+            "ksp",
+            "precipitate",
+            "less dissolves",
+            "shifts"
+          ]
+        }
+      ],
+      "model": "Sodium chloride adds chloride ions, which are common to the equilibrium AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq). According to Le Chatelier's principle, the equilibrium moves to the left, and the concentration of silver ions falls so that [Ag⁺][Cl⁻] is again equal to Ksp. Less silver chloride dissolves.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The two marks are for identifying the common ion and for the shift of the equilibrium (or that Ksp must remain constant). Writing that the solution 'is already saturated with chloride' without the equilibrium argument is not enough."
+    },
+    {
+      "id": "a2-solubility-partition-11",
+      "type": "short",
+      "q": "Explain why extracting a solute from water with two successive 25 cm³ portions of an organic solvent removes more of the solute than one 50 cm³ portion. State one condition that must be true for the partition coefficient to be constant.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Each extraction removes the same fraction of the solute that is present in the water, and the second extraction removes more from what is left.",
+          "any": [
+            "same fraction",
+            "fraction",
+            "second extraction",
+            "remaining",
+            "what is left",
+            "fresh"
+          ]
+        },
+        {
+          "text": "Each portion of fresh solvent starts with none of the solute, so the concentration gradient favours the transfer; the total amount extracted is greater.",
+          "any": [
+            "fresh",
+            "total",
+            "greater",
+            "more is extracted",
+            "more efficient",
+            "more solute"
+          ]
+        },
+        {
+          "text": "Condition: constant temperature, or the solute is in the same molecular form (no association or dissociation) in both solvents.",
+          "any": [
+            "temperature",
+            "same molecular",
+            "same form",
+            "no association",
+            "no dissociation",
+            "same state"
+          ]
+        }
+      ],
+      "model": "Each extraction removes the same fraction of the solute that is present in the aqueous layer. With two portions, the second fresh portion of solvent extracts a further fraction of what is left, so the total extracted is greater than with a single portion of the same total volume. For Kpc to be constant, the temperature must be constant, and the solute must be in the same molecular form in both solvents, with no association or dissociation.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The condition is a separate mark. Answers which say 'more surface area' or 'more solvent' do not explain the effect, because the total volume of solvent is the same."
+    }
+  ]
+}

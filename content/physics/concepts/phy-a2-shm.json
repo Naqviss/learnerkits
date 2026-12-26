@@ -1,0 +1,381 @@
+{
+  "id": "phy-a2-shm",
+  "title": "Simple harmonic motion",
+  "level": "a2",
+  "summary": "Define simple harmonic motion, use x = x₀ sin ωt, v = ±ω√(x₀² − x²) and a = −ω²x, and find the periods of a mass on a spring and a simple pendulum.",
+  "sections": [
+    {
+      "heading": "What makes an oscillation simple harmonic",
+      "body": "An oscillation is a repeated to-and-fro motion about a fixed equilibrium position. To describe one you need these terms:\n\n- **displacement** x: the distance from the equilibrium position in a stated direction (it can be positive or negative)\n- **amplitude** x₀: the maximum displacement\n- **period** T: the time for one complete oscillation, and **frequency** f = 1 ÷ T\n- **angular frequency** ω = 2πf = 2π ÷ T, measured in rad s⁻¹\n\nMotion is **simple harmonic** when the acceleration is directly proportional to the displacement from a fixed point and always directed towards that point. In symbols:\n\n**a = −ω²x**\n\nThe minus sign shows that the acceleration points opposite to the displacement, so it always pulls the object back to the middle. The constant ω² is a property of the system, and it fixes the period. An important feature follows: the period does not depend on the amplitude. A swing that starts with a large amplitude takes the same time for each oscillation as one that starts with a small amplitude, provided the motion remains simple harmonic."
+    },
+    {
+      "heading": "Displacement, velocity and acceleration against time",
+      "body": "The solution of a = −ω²x is a sine or cosine function. If the object is at the equilibrium position when you start the clock, use **x = x₀ sin ωt**. If it starts at its maximum displacement, use **x = x₀ cos ωt**. The angle ωt must be in radians, so set your calculator to radians.\n\nThe velocity is the gradient of the displacement–time graph. For x = x₀ sin ωt it is **v = ωx₀ cos ωt**, and the acceleration is the gradient of the velocity–time graph, a = −ω²x₀ sin ωt = −ω²x. Reading these graphs gives the important facts:\n\n- At the equilibrium position (x = 0) the speed is a maximum, v₀ = ωx₀, and the acceleration is zero.\n- At the extremes (x = ±x₀) the speed is zero for an instant, and the acceleration has its maximum size, ω²x₀, directed back to the middle.\n- The velocity is a quarter of a cycle ahead of the displacement (a phase difference of π ÷ 2 rad). The acceleration is in antiphase with the displacement (a phase difference of π rad): when one is positive, the other is negative.\n\nThe a–x graph is a straight line through the origin with a negative gradient of −ω², which is a quick test for SHM."
+    },
+    {
+      "heading": "Speed at any displacement",
+      "body": "Often you know the displacement but not the time. Starting from x = x₀ sin ωt and v = ωx₀ cos ωt, use sin²ωt + cos²ωt = 1:\n\nv² = ω²x₀² cos²ωt = ω²x₀² (1 − sin²ωt) = ω²(x₀² − x²)\n\nso **v = ±ω√(x₀² − x²)**\n\nThe ± shows that the object passes each position in both directions. Check the two ends: at x = 0 the equation gives v = ωx₀, the maximum, and at x = x₀ it gives zero. The speed falls as the displacement grows, but not in a straight line, so you cannot use half the amplitude to get half the speed. At half the amplitude (x = x₀ ÷ 2) the speed is ωx₀ × √3 ÷ 2, which is 87% of its maximum value, not 50%.\n\nThis equation is useful for exam questions with a given amplitude and period. Find ω from the period first, then substitute."
+    },
+    {
+      "heading": "The mass on a spring",
+      "body": "A mass m on a spring of spring constant k, sliding on a smooth surface or hanging in equilibrium, feels a resultant force F = −kx, where x is measured from the equilibrium position. The force is proportional to the displacement and directed towards the equilibrium position. By F = ma:\n\nma = −kx, so a = −(k ÷ m) x\n\nThis has the form a = −ω²x with ω² = k ÷ m, so the motion is simple harmonic with\n\n**T = 2π √(m ÷ k)**\n\nThe period increases as the mass increases and decreases as the spring gets stiffer. Quadrupling the mass doubles the period. The amplitude does not appear, so a bigger stretch does not change the time of an oscillation. For a spring hanging vertically the weight only moves the equilibrium position down, and the same equation applies to oscillations about the new equilibrium position.\n\nThe equation uses the mass in kilograms and k in N m⁻¹. A 0.50 kg mass on a spring with k = 20 N m⁻¹ has a period of 2π √(0.50 ÷ 20) = 0.99 s."
+    },
+    {
+      "heading": "The simple pendulum and the small-angle approximation",
+      "body": "A simple pendulum is a small heavy bob on a light string of length l, swinging through small angles. When the string makes an angle θ with the vertical, the component of the weight along the arc is mg sin θ, directed towards the bottom. If θ is small and in radians, sin θ ≈ θ, and the displacement along the arc is s = lθ, so\n\nma = −mgθ = −mg (s ÷ l)\n\nThis gives a = −(g ÷ l) s, so ω² = g ÷ l and\n\n**T = 2π √(l ÷ g)**\n\nThe mass of the bob cancels, so a heavier bob does not change the period. The equation is only valid for small angles, which in practice means less than about 10°, where sin θ and θ differ by about 0.5%. At large angles the restoring force is smaller than the SHM equation predicts and the period is longer.\n\nA pendulum 0.994 m long has T = 2π √(0.994 ÷ 9.81) = 2.00 s, so it takes exactly one second to swing from one side to the other. This is why pendulum clocks were built around a pendulum of about one metre. Length is measured from the point of suspension to the centre of the bob."
+    },
+    {
+      "heading": "Using oscillations in experiments",
+      "body": "To find g from a pendulum, measure the period for several lengths and use T² = (4π² ÷ g) l. A graph of T² against l is a straight line through the origin with gradient 4π² ÷ g, so g = 4π² ÷ gradient. Similarly, for a mass on a spring T² = (4π² ÷ k) m, so a graph of T² against m has gradient 4π² ÷ k.\n\nGood technique makes the data reliable:\n\n- Time at least 20 oscillations and divide by 20, so that human reaction time of about 0.2 s becomes a small fraction of the result.\n- Start and stop the timer as the object passes the equilibrium position, where it is moving fastest and the position is easiest to judge. A marker (a fiducial mark) placed there helps.\n- Keep the amplitude small so that a pendulum remains simple harmonic.\n- Repeat each reading and take an average, and measure l to the centre of the bob.\n\nSquaring T doubles its percentage uncertainty, which matters when you decide how large the error bars on a T² graph should be."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Applying the SHM equations",
+      "problem": "A particle oscillates with simple harmonic motion with amplitude 4.0 cm and frequency 2.5 Hz. It is released from its maximum displacement at t = 0. Calculate its angular frequency, its displacement at t = 0.050 s, its maximum speed and its maximum acceleration.",
+      "steps": [
+        "ω = 2πf = 2π × 2.5 = 15.7 rad s⁻¹",
+        "Released from the maximum, so x = x₀ cos ωt = 0.040 × cos(15.7 × 0.050) = 0.040 × cos(0.785) = 0.0283 m",
+        "v₀ = ωx₀ = 15.7 × 0.040 = 0.628 m s⁻¹",
+        "a₀ = ω²x₀ = (15.7)² × 0.040 = 9.87 m s⁻²"
+      ],
+      "answer": "ω = 15.7 rad s⁻¹; x = 2.83 cm; v₀ = 0.628 m s⁻¹; a₀ = 9.87 m s⁻²"
+    },
+    {
+      "title": "Length of a pendulum",
+      "problem": "Calculate the length of a simple pendulum that has a period of 1.50 s where g = 9.81 m s⁻².",
+      "steps": [
+        "T = 2π √(l ÷ g), so T² = 4π² l ÷ g and l = gT² ÷ (4π²)",
+        "l = (9.81 × 1.50²) ÷ (4π²) = 22.07 ÷ 39.48",
+        "l = 0.559 m"
+      ],
+      "answer": "0.559 m"
+    }
+  ],
+  "mistakes": [
+    "Calculating with the calculator set to degrees when evaluating sin ωt or cos ωt. → The angle ωt is in radians. Switch to radian mode, and check by testing a quarter period, where sin should give 1.",
+    "Treating the period of a pendulum as depending on the mass of the bob or on how far it is pulled back. → In T = 2π√(l ÷ g) the mass has cancelled and amplitude does not appear, so only the length and g matter, provided the angle is small.",
+    "Saying the acceleration of a SHM is greatest at the equilibrium position because the speed is greatest there. → The acceleration is proportional to displacement. At the equilibrium position it is zero, and it has its maximum size at the ends, where the speed is momentarily zero.",
+    "Using v = ωx₀ cos ωt when the question gives a displacement. → If you know x, use v = ±ω√(x₀² − x²). The time-based form only applies if you know the time and which starting point was used.",
+    "Doubling the mass on a spring and doubling the period. → The period depends on the square root of the mass, so doubling the mass multiplies T by √2, about 1.4.",
+    "Writing the SHM definition without the minus sign or without \"directed towards\" the equilibrium position. → An acceleration proportional to displacement but directed away from equilibrium would make the object run away, not oscillate."
+  ],
+  "glossary": [
+    {
+      "term": "simple harmonic motion",
+      "definition": "Motion in which the acceleration is directly proportional to the displacement from a fixed point and is directed towards that point.",
+      "markScheme": "Both ideas are needed: \"acceleration proportional to displacement\" and \"directed towards a fixed point\" (or a = −ω²x with the minus sign explained). \"Force proportional to displacement\" is accepted only if directed towards equilibrium."
+    },
+    {
+      "term": "amplitude",
+      "definition": "The maximum displacement from the equilibrium position.",
+      "markScheme": "Say maximum displacement from the equilibrium position. The distance from one extreme to the other is the peak-to-peak value, which is twice the amplitude."
+    },
+    {
+      "term": "period",
+      "definition": "The time taken for one complete oscillation.",
+      "markScheme": "Give \"time for one complete oscillation (cycle)\". \"Time for the swing\" is vague, as it could mean half a cycle."
+    },
+    {
+      "term": "angular frequency",
+      "definition": "A quantity ω = 2πf = 2π ÷ T, in rad s⁻¹, equal to the rate of change of the phase angle of the oscillation.",
+      "markScheme": "Give ω = 2π ÷ T or 2πf with the unit rad s⁻¹. It is not the same as the frequency in hertz."
+    },
+    {
+      "term": "equilibrium position",
+      "definition": "The position at which the resultant force on the oscillating object is zero.",
+      "markScheme": "Say that the resultant force (and acceleration) is zero there. It is the middle of the oscillation, where the speed is greatest."
+    },
+    {
+      "term": "phase difference",
+      "definition": "The fraction of a cycle, expressed as an angle in radians or degrees, by which one oscillation is ahead of another.",
+      "markScheme": "Give the angle (or fraction of a cycle) and state which oscillation leads. For x and a in SHM it is π rad."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-shm-01",
+      "type": "mcq",
+      "q": "Which condition defines simple harmonic motion?",
+      "options": [
+        "The acceleration is proportional to the displacement and directed away from the equilibrium position",
+        "The resultant force has a constant size and is always directed towards the equilibrium position",
+        "The velocity is proportional to the displacement and in the same direction",
+        "The acceleration is proportional to the displacement and directed towards the equilibrium position"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "SHM needs an acceleration that is proportional to the displacement and always directed towards the equilibrium position (a = −ω²x). If the acceleration were directed away, the motion would grow rather than oscillate. A constant-size force would not produce a sinusoidal motion."
+    },
+    {
+      "id": "phy-a2-shm-02",
+      "type": "mcq",
+      "q": "A mass on a spring oscillates with period T. The mass is replaced by one that is four times as heavy and the same spring is used. What is the new period?",
+      "options": [
+        "T ÷ 2",
+        "T",
+        "2T",
+        "4T"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Write T in terms of m and k.",
+        "The mass is inside a square root."
+      ],
+      "why": "The period is T = 2π√(m ÷ k), so it varies as √m. Four times the mass gives a period √4 = 2 times as long. The answer 4T comes from forgetting the square root, and T ÷ 2 comes from inverting the relationship."
+    },
+    {
+      "id": "phy-a2-shm-03",
+      "type": "mcq",
+      "q": "A particle moves with simple harmonic motion of amplitude x₀. At what displacement from the equilibrium position is its speed half of its maximum speed?",
+      "options": [
+        "0.50x₀",
+        "0.71x₀",
+        "0.75x₀",
+        "0.87x₀"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Set ω√(x₀² − x²) equal to half of ωx₀.",
+        "Square both sides before solving for x."
+      ],
+      "why": "Use v = ω√(x₀² − x²) with v = ½ωx₀. Then x₀² − x² = x₀² ÷ 4, so x² = ¾x₀² and x = 0.87x₀. Choosing 0.50x₀ assumes speed falls linearly with displacement, and 0.75x₀ forgets to take the square root."
+    },
+    {
+      "id": "phy-a2-shm-04",
+      "type": "numeric",
+      "q": "The period of an oscillating mass is 0.40 s. Calculate its angular frequency.",
+      "answer": 15.707963267948966,
+      "unit": "rad s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π ÷ T",
+        "ω = 2π ÷ 0.40",
+        "ω = 15.7 rad s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links ω and T?"
+      ],
+      "why": "Angular frequency is 2π divided by the period (or 2π times the frequency). The result is in rad s⁻¹, not Hz."
+    },
+    {
+      "id": "phy-a2-shm-05",
+      "type": "numeric",
+      "q": "A mass of 0.50 kg is hung from a spring and set oscillating vertically with a period of 0.80 s. Calculate the spring constant of the spring.",
+      "answer": 30.842513753404237,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 2π √(m ÷ k), so T² = 4π² m ÷ k and k = 4π² m ÷ T²",
+        "k = (4π² × 0.50) ÷ 0.80²",
+        "k = 19.74 ÷ 0.64 = 30.8 N m⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Start from the equation for the period of a mass on a spring.",
+        "Square both sides first."
+      ],
+      "why": "Square both sides of T = 2π√(m ÷ k) before making k the subject. The vertical hanging position changes only the equilibrium position, not the period."
+    },
+    {
+      "id": "phy-a2-shm-06",
+      "type": "numeric",
+      "q": "A student times 20 complete swings of a simple pendulum of length 0.850 m and records 37.0 s. Calculate the value of g from this result.",
+      "answer": 9.804720223142093,
+      "unit": "m s⁻²",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 37.0 ÷ 20 = 1.85 s",
+        "T = 2π √(l ÷ g), so g = 4π² l ÷ T²",
+        "g = (4π² × 0.850) ÷ 1.85²",
+        "g = 9.80 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the period of one swing first.",
+        "Rearrange T = 2π√(l ÷ g) to make g the subject."
+      ],
+      "why": "The measured time is for 20 swings, so divide by 20 to get the period before using it. Squaring the period then gives g = 4π²l ÷ T²."
+    },
+    {
+      "id": "phy-a2-shm-07",
+      "type": "numeric",
+      "q": "A mass oscillates with simple harmonic motion of amplitude 6.0 cm and period 0.80 s. Calculate its speed when its displacement from the equilibrium position is 4.0 cm.",
+      "answer": 0.3512407365520363,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π ÷ T = 2π ÷ 0.80 = 7.854 rad s⁻¹",
+        "v = ω√(x₀² − x²) = ω √(0.060² − 0.040²)",
+        "v = 7.854 × √(0.0036 − 0.0016) = 7.854 × 0.0447",
+        "v = 0.351 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out ω first.",
+        "Use the equation for the speed at a particular displacement, with lengths in metres."
+      ],
+      "why": "Find ω from the period, then use v = ω√(x₀² − x²) with the amplitude and displacement both in metres. Leaving them in cm gives a speed 100 times too large."
+    },
+    {
+      "id": "phy-a2-shm-08",
+      "type": "numeric",
+      "q": "A mass of 0.30 kg oscillates with simple harmonic motion of amplitude 8.0 cm at a frequency of 2.0 Hz. Calculate the maximum resultant force acting on the mass.",
+      "answer": 3.7899280900183134,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2πf = 2π × 2.0 = 12.57 rad s⁻¹",
+        "a₀ = ω²x₀ = 12.57² × 0.080 = 12.6 m s⁻²",
+        "F = m a₀ = 0.30 × 12.63",
+        "F = 3.79 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The maximum acceleration is ω²x₀.",
+        "Newton's second law links force and acceleration."
+      ],
+      "why": "The acceleration is greatest at the ends of the oscillation, a₀ = ω²x₀. Multiplying by the mass gives the maximum resultant force."
+    },
+    {
+      "id": "phy-a2-shm-09",
+      "type": "short",
+      "q": "A mass hangs from a spring and is pulled down and released so that it oscillates vertically. Starting from the force on the mass, explain why the motion is simple harmonic.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The resultant force on the mass is proportional to its displacement from the equilibrium position and is directed towards it (F = −kx, Hooke's law).",
+          "any": [
+            "proportional to displacement",
+            "f = −kx",
+            "−kx",
+            "hooke",
+            "restoring force",
+            "towards the equilibrium",
+            "towards equilibrium"
+          ]
+        },
+        {
+          "text": "Newton's second law gives a = F ÷ m = −(k ÷ m)x, so the acceleration is proportional to the displacement.",
+          "any": [
+            "f = ma",
+            "a = f",
+            "second law",
+            "acceleration is proportional",
+            "a ∝ −x",
+            "a is proportional",
+            "k ÷ m",
+            "k/m"
+          ]
+        },
+        {
+          "text": "The acceleration is directed towards the equilibrium position, which is the definition of simple harmonic motion (with ω² = k ÷ m).",
+          "any": [
+            "definition",
+            "shm",
+            "simple harmonic",
+            "ω² = k",
+            "opposite",
+            "minus sign",
+            "towards"
+          ]
+        }
+      ],
+      "model": "At a displacement x from equilibrium the resultant force on the mass is F = −kx, proportional to the displacement and directed back towards the equilibrium position. By F = ma, a = −(k ÷ m)x, so the acceleration is proportional to the displacement and directed towards the equilibrium position. This is the definition of simple harmonic motion, with ω² = k ÷ m.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks go for the restoring force, the use of F = ma, and the link to the definition. The minus sign needs a reason: it shows the force is opposite to the displacement."
+    },
+    {
+      "id": "phy-a2-shm-10",
+      "type": "short",
+      "q": "A student investigates how the period of a simple pendulum depends on its length. Describe how the student should measure the period accurately and how the results can be used to find g.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Time a large number of oscillations (for example 20) and divide by the number to find the period.",
+          "any": [
+            "20",
+            "many oscillations",
+            "number of oscillations",
+            "several oscillations",
+            "10 oscillations",
+            "divide by",
+            "multiple oscillations"
+          ]
+        },
+        {
+          "text": "Start and stop the timer as the pendulum passes the equilibrium position, using a fiducial marker, because it moves fastest there and the position is easy to judge.",
+          "any": [
+            "equilibrium",
+            "fiducial",
+            "centre of the swing",
+            "middle",
+            "lowest point",
+            "marker"
+          ]
+        },
+        {
+          "text": "Keep the angle of swing small (less than about 10°) so that the motion is simple harmonic.",
+          "any": [
+            "small angle",
+            "small amplitude",
+            "less than 10",
+            "10°",
+            "below 10",
+            "small swing",
+            "small angles"
+          ]
+        },
+        {
+          "text": "Plot T² against l. The gradient is 4π² ÷ g, so g = 4π² ÷ gradient.",
+          "any": [
+            "t²",
+            "t squared",
+            "gradient",
+            "4π²",
+            "straight line"
+          ]
+        }
+      ],
+      "model": "Time 20 complete swings and divide by 20 to reduce the effect of reaction time. Start and stop the timer at the equilibrium position, using a fiducial marker. Release the pendulum from a small angle (under 10°) so that the motion is simple harmonic, and repeat each length. Plot T² against l, which gives a straight line through the origin with gradient 4π² ÷ g, so g = 4π² ÷ gradient.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The marks are for timing many oscillations, timing at the equilibrium position, a small amplitude, and a T² against l graph with the correct gradient. Timing a single swing is the common weakness."
+    }
+  ]
+}

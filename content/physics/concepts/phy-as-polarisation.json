@@ -1,0 +1,388 @@
+{
+  "id": "phy-as-polarisation",
+  "title": "Polarisation",
+  "level": "as",
+  "summary": "Explain plane polarisation as a property of transverse waves, use Polaroid filters and Malus's law I = I₀ cos² θ, and describe polarisation by reflection and its uses.",
+  "sections": [
+    {
+      "heading": "Plane polarised waves",
+      "body": "A transverse wave oscillates at right angles to its direction of travel, but there are many directions at right angles to a given line. In **unpolarised** light, such as that from a lamp or the Sun, the electric field oscillates in all of these directions, changing randomly from moment to moment. A wave is **plane polarised** when its oscillations are restricted to one direction only, along a single line when viewed end-on, together with the direction of travel making a plane.\n\nOnly transverse waves can be polarised. A longitudinal wave, such as sound in air, oscillates along its direction of travel and so there is no sideways direction to pick out. A rope shaken through a slit in a fence makes the idea concrete: a vertical slit lets through vertical shaking, and blocks horizontal shaking. The fact that light can be polarised is the main evidence that light is a transverse wave. For electromagnetic waves, the direction of polarisation is the direction in which the electric field oscillates."
+    },
+    {
+      "heading": "Polaroid filters",
+      "body": "A **Polaroid** filter is a plastic sheet containing long-chain molecules lined up in one direction. It transmits the component of the electric field along a particular direction, the **transmission axis**, and absorbs the perpendicular component. Light that comes out is plane polarised along the transmission axis.\n\nIf unpolarised light passes through one ideal Polaroid, the intensity is halved. Over all the possible directions of oscillation, the component along the axis carries on average half of the total intensity. The intensity of the light that emerges does not change if the Polaroid is rotated, since unpolarised light looks the same from every direction.\n\nA second Polaroid placed after the first is called the **analyser**. If its transmission axis is parallel to the first one, nearly all the light gets through. If it is at right angles, so that the two are **crossed**, the light is blocked. At angles in between, some light passes."
+    },
+    {
+      "heading": "Malus's law",
+      "body": "Suppose plane polarised light of amplitude A meets an analyser whose axis makes an angle θ with the plane of polarisation. The analyser transmits only the component of the electric field along its axis, which has amplitude A cos θ. Intensity is proportional to the amplitude squared, so\n\n**I = I₀ cos² θ**\n\nThis is **Malus's law**. Here I₀ is the intensity of the plane polarised light arriving at the analyser, which is not the intensity of the original unpolarised source. At θ = 0° the analyser passes everything (I = I₀), at θ = 90° it passes nothing, and at 45° it passes half. If the analyser is rotated through 360°, the transmitted light goes through two maxima and two zero minima.\n\nWhen unpolarised light of intensity I meets two Polaroids in turn, the first reduces the intensity to I ÷ 2 and the second then gives (I ÷ 2) cos² θ. A surprising result comes from three Polaroids. With two crossed filters no light emerges, but if a third filter at 45° to both is slipped between them, light does come through: I ÷ 2 × cos² 45° × cos² 45° = I ÷ 8. The middle filter turns the plane of polarisation, so the final filter receives a component it would otherwise have blocked."
+    },
+    {
+      "heading": "Polarisation by reflection",
+      "body": "Light reflected from a smooth non-metallic surface, such as water, glass or a wet road, is partly polarised. The reflected light has a greater share of its electric field parallel to the surface, so glare from a horizontal surface is mostly horizontally polarised. The effect is strongest at one angle of incidence, called **Brewster's angle**, where the reflected light is completely plane polarised. At that angle the reflected ray and the refracted ray are at 90° to each other. For light in air meeting a surface of refractive index n, tan θ = n, where θ is the angle of incidence, gives Brewster's angle (about 56° for glass of n = 1.5), though you are generally asked only for the idea at this level.\n\nBecause glare is mostly horizontally polarised, a Polaroid with its transmission axis vertical blocks much of it while still letting through other light."
+    },
+    {
+      "heading": "Uses of polarisation",
+      "body": "- **Sunglasses and camera filters**: Polaroid lenses with a vertical axis cut the horizontally polarised glare reflected from water and roads. A camera filter rotated until reflections from glass or water fade, or until the partly polarised blue sky darkens, works in the same way.\n- **Liquid crystal displays (LCDs)**: each pixel sits between two crossed Polaroids with a layer of liquid crystal between them. The liquid crystal rotates the plane of polarisation of light passing through, and a p.d. across it changes how much rotation there is. In this way the pixel is made brighter or darker.\n- **Stress analysis**: a transparent plastic model of a component or bridge is placed between crossed Polaroids and loaded. The stress changes the polarisation of the light that passes through the plastic, producing coloured fringes that crowd together where the stress is greatest.\n- **TV and radio aerials**: broadcast signals are plane polarised, so a receiving aerial gives the strongest signal when its rods are parallel to the electric field. A horizontal transmitter aerial needs horizontal receiving rods.\n- **Polarimetry**: certain solutions, such as sugar solutions, rotate the plane of polarisation by an amount that depends on concentration."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Unpolarised light through two filters",
+      "problem": "Unpolarised light of intensity 8.0 W m⁻² passes through a Polaroid and then through a second Polaroid whose axis is at 30° to the first. Calculate the final intensity.",
+      "steps": [
+        "After the first Polaroid: I₀ = 8.0 ÷ 2 = 4.0 W m⁻²",
+        "Malus's law: I = I₀ cos² θ = 4.0 × cos² 30°",
+        "cos 30° = 0.866, so cos² 30° = 0.75",
+        "I = 4.0 × 0.75 = 3.0 W m⁻²"
+      ],
+      "answer": "3.0 W m⁻²"
+    },
+    {
+      "title": "Finding the angle",
+      "problem": "Plane polarised light of intensity 6.0 W m⁻² passes through an analyser and emerges with an intensity of 1.5 W m⁻². Calculate the angle between the plane of polarisation and the transmission axis.",
+      "steps": [
+        "I = I₀ cos² θ, so cos² θ = I ÷ I₀ = 1.5 ÷ 6.0 = 0.25",
+        "cos θ = √0.25 = 0.50",
+        "θ = cos⁻¹ (0.50) = 60°"
+      ],
+      "answer": "60°"
+    }
+  ],
+  "mistakes": [
+    "I₀ in Malus's law is the intensity of the original source. → I₀ is the intensity of the plane polarised light that arrives at the analyser. If the source is unpolarised, halve its intensity at the first Polaroid before using cos² θ.",
+    "Intensity is proportional to cos θ. → The transmitted amplitude is A cos θ, and intensity is proportional to amplitude², so I = I₀ cos² θ. Forgetting the square gives an answer that is too large for any angle between 0° and 90°.",
+    "Adding a third Polaroid between two crossed ones can only reduce the light. → The middle filter changes the plane of polarisation. With it at 45° some light now reaches the end, I ÷ 8 of the unpolarised source intensity.",
+    "A single Polaroid in front of an ordinary lamp makes the brightness change as it is rotated. → Light from a lamp is unpolarised, so one Polaroid always passes half of it whatever its orientation. A changing brightness needs a second Polaroid.",
+    "Sound waves can be polarised in the same way as light. → Only transverse waves can be polarised. Sound is longitudinal."
+  ],
+  "glossary": [
+    {
+      "term": "plane polarised light",
+      "definition": "Light in which the electric field oscillates in one direction only, at right angles to the direction of travel.",
+      "markScheme": "Say that the oscillations are in one plane or direction only. \"The light vibrates up and down\" without saying that it is confined to one direction does not earn the mark."
+    },
+    {
+      "term": "transmission axis",
+      "definition": "The direction of the electric field that a Polaroid filter passes; the perpendicular component is absorbed.",
+      "markScheme": "Credit the direction along which oscillations are transmitted. The perpendicular component is absorbed."
+    },
+    {
+      "term": "Malus's law",
+      "definition": "The intensity transmitted by an analyser is I = I₀ cos² θ, where θ is the angle between the plane of polarisation and the transmission axis.",
+      "markScheme": "Give I = I₀ cos² θ with I₀ defined as the intensity of the polarised light incident on the analyser."
+    },
+    {
+      "term": "analyser",
+      "definition": "The second polarising filter in a pair, used to detect or measure the polarisation of the light that comes from the first.",
+      "markScheme": "Say that it is the second filter, placed after the polariser. Rotating it shows whether the light is polarised."
+    },
+    {
+      "term": "Brewster's angle",
+      "definition": "The angle of incidence at which light reflected from a non-metallic surface is completely plane polarised.",
+      "markScheme": "Credit \"reflected light is completely plane polarised\". The reflected and refracted rays are at 90° to each other at this angle."
+    },
+    {
+      "term": "crossed polarisers",
+      "definition": "Two polarising filters with their transmission axes at 90° to each other, which block all the light.",
+      "markScheme": "Say that the axes are at right angles and that (ideally) no light is transmitted."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-polarisation-01",
+      "type": "mcq",
+      "q": "Which of these waves cannot be polarised?",
+      "options": [
+        "Microwaves",
+        "Radio waves",
+        "Sound waves in air",
+        "Visible light"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Polarisation needs a wave that oscillates at right angles to its direction of travel, so only transverse waves can be polarised. Sound in air is longitudinal, whereas microwaves, radio waves and light are all transverse electromagnetic waves."
+    },
+    {
+      "id": "phy-as-polarisation-02",
+      "type": "mcq",
+      "q": "Unpolarised light of intensity I₀ passes through a single ideal Polaroid filter. What is the intensity of the light that emerges?",
+      "options": [
+        "I₀",
+        "I₀ ÷ 2",
+        "I₀ ÷ 4",
+        "Zero"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "On average the component of the electric field along the transmission axis carries half the intensity of unpolarised light. The intensity does not depend on how the filter is rotated. A value of I₀ ÷ 4 would need two filters, not one, and the full intensity I₀ ignores the filter altogether."
+    },
+    {
+      "id": "phy-as-polarisation-03",
+      "type": "mcq",
+      "q": "Unpolarised light of intensity I₀ passes through three ideal Polaroid filters in turn. The second filter has its axis at 45° to the first, and the third has its axis at 90° to the first. What fraction of I₀ emerges from the third filter?",
+      "options": [
+        "1 ÷ 4",
+        "Zero",
+        "1 ÷ 2",
+        "1 ÷ 8"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The first filter gives I₀ ÷ 2. The second then passes cos² 45° = ½ of that, giving I₀ ÷ 4. The third is at 45° to the second and passes another half, giving I₀ ÷ 8. The answer of one quarter forgets the last filter, and zero treats the first and third filters as crossed without noticing the middle one."
+    },
+    {
+      "id": "phy-as-polarisation-04",
+      "type": "mcq",
+      "q": "Plane polarised light falls on an analyser. The analyser is rotated slowly through one complete turn (360°) about the direction of the beam. How many times does the transmitted intensity fall to zero?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The transmitted intensity is I₀ cos² θ, which is zero when θ = 90° and again when θ = 270°. In a full turn there are therefore two minima, and two maxima as well. Choosing 4 counts the maxima and minima together."
+    },
+    {
+      "id": "phy-as-polarisation-05",
+      "type": "numeric",
+      "q": "Plane polarised light of intensity 5.0 W m⁻² falls on an analyser whose transmission axis is at 40° to the plane of polarisation. Calculate the intensity of the light that emerges.",
+      "answer": 2.9341204441673256,
+      "unit": "W m⁻²",
+      "units": [
+        "W/m²",
+        "W m-2"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Malus's law: I = I₀ cos² θ",
+        "I = 5.0 × cos² 40° = 5.0 × (0.766)²",
+        "I = 2.9 W m⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which law links the intensity of polarised light to the angle of the analyser?",
+        "Remember to square the cosine."
+      ],
+      "why": "Apply Malus's law with the cosine squared. Using cos 40° without squaring gives 3.8 W m⁻², which is the usual slip."
+    },
+    {
+      "id": "phy-as-polarisation-06",
+      "type": "numeric",
+      "q": "Plane polarised light of intensity 10 W m⁻² passes through an analyser and emerges with an intensity of 8.0 W m⁻². Calculate the angle between the plane of polarisation and the transmission axis of the analyser.",
+      "answer": 26.565051177077994,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.03,
+      "sf": 3,
+      "working": [
+        "I = I₀ cos² θ, so cos² θ = 8.0 ÷ 10 = 0.80",
+        "cos θ = √0.80 = 0.894",
+        "θ = cos⁻¹ (0.894) = 26.6°"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make cos² θ the subject.",
+        "Take the square root before you use the inverse cosine."
+      ],
+      "why": "Rearrange Malus's law for cos² θ, take the square root, and then the inverse cosine. Forgetting the square root gives cos θ = 0.80 and an angle of 37°, which is wrong."
+    },
+    {
+      "id": "phy-as-polarisation-07",
+      "type": "numeric",
+      "q": "Unpolarised light of intensity 20 W m⁻² passes through a Polaroid and then through an analyser whose axis is at 50° to the axis of the Polaroid. Calculate the intensity of the light that emerges from the analyser.",
+      "answer": 4.131759111665349,
+      "unit": "W m⁻²",
+      "units": [
+        "W/m²",
+        "W m-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "After the Polaroid: I₀ = 20 ÷ 2 = 10 W m⁻²",
+        "I = I₀ cos² θ = 10 × cos² 50° = 10 × (0.643)²",
+        "I = 4.1 W m⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the first Polaroid do to unpolarised light?",
+        "Use the intensity after the first filter as I₀."
+      ],
+      "why": "The first filter halves the unpolarised intensity, and only then is Malus's law applied to the polarised light that leaves it. Applying cos² 50° straight to 20 W m⁻² would give 8.3 W m⁻²."
+    },
+    {
+      "id": "phy-as-polarisation-08",
+      "type": "numeric",
+      "q": "Unpolarised light of intensity 16 W m⁻² passes through three Polaroid filters in turn. The axis of the second filter is at 30° to the axis of the first. The axis of the third filter is at 90° to the axis of the first. Calculate the intensity of the light that emerges from the third filter.",
+      "answer": 1.5000000000000009,
+      "unit": "W m⁻²",
+      "units": [
+        "W/m²",
+        "W m-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "After the first filter: 16 ÷ 2 = 8.0 W m⁻²",
+        "After the second: 8.0 × cos² 30° = 8.0 × 0.75 = 6.0 W m⁻²",
+        "The third is at 90° − 30° = 60° to the second: I = 6.0 × cos² 60° = 6.0 × 0.25 = 1.5 W m⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Halve the unpolarised intensity at the first filter.",
+        "The angle that matters at each filter is the angle to the previous filter's axis."
+      ],
+      "why": "Apply Malus's law at each stage, using the angle between each filter and the one before it. The third filter is at 60° to the second, not 90°, so a little light gets through."
+    },
+    {
+      "id": "phy-as-polarisation-09",
+      "type": "short",
+      "q": "State what is meant by plane polarised light.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The electric field oscillations (or vibrations) are in one direction only (in one plane).",
+          "any": [
+            "one direction",
+            "one plane",
+            "single plane",
+            "single direction",
+            "in a plane",
+            "only one",
+            "same direction",
+            "one line"
+          ]
+        },
+        {
+          "text": "The oscillations are at right angles to the direction in which the light travels.",
+          "any": [
+            "right angles",
+            "perpendicular",
+            "at 90",
+            "normal to the direction",
+            "transverse"
+          ]
+        }
+      ],
+      "model": "Plane polarised light is light in which the oscillations of the electric field are in one direction only, at right angles to the direction in which the light travels.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: the oscillations are restricted to one plane or direction, and that direction is perpendicular to the direction of travel. \"Light that has gone through a Polaroid\" is not a definition."
+    },
+    {
+      "id": "phy-as-polarisation-10",
+      "type": "short",
+      "q": "Explain how Polaroid sunglasses reduce the glare from a wet road.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Light reflected from the wet road surface is partially plane polarised, mostly with the electric field horizontal (parallel to the surface).",
+          "any": [
+            "polarised",
+            "horizontal",
+            "partly polarised",
+            "partially polarised",
+            "parallel to the surface"
+          ]
+        },
+        {
+          "text": "The sunglasses have their transmission axis vertical.",
+          "any": [
+            "vertical",
+            "transmission axis",
+            "axis"
+          ]
+        },
+        {
+          "text": "So they absorb (block) most of the horizontally polarised glare, while letting through part of the other light, so the intensity of the glare is reduced.",
+          "any": [
+            "absorb",
+            "block",
+            "reduce",
+            "cut",
+            "does not pass",
+            "do not pass",
+            "not transmit",
+            "stops"
+          ]
+        }
+      ],
+      "model": "Light reflected from a wet road is partly plane polarised, mostly in the horizontal direction. The lenses of Polaroid sunglasses have their transmission axes vertical, so they absorb most of the horizontally polarised glare while letting through the rest of the light. This cuts the intensity of the reflected glare.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Look for the polarised reflection, the vertical transmission axis, and the absorption of the horizontal component. \"The lenses are tinted\" does not explain a selective effect on glare."
+    },
+    {
+      "id": "phy-as-polarisation-11",
+      "type": "short",
+      "q": "A student holds one Polaroid filter in front of a lamp and rotates it. The brightness of the light that emerges does not change. She places a second Polaroid filter behind the first and rotates it, and the brightness varies from bright to dark. Explain these observations.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The lamp emits unpolarised light, so the first Polaroid transmits the same intensity (half) for every orientation.",
+          "any": [
+            "unpolarised",
+            "all directions",
+            "half",
+            "same for every",
+            "does not matter",
+            "every orientation",
+            "any orientation"
+          ]
+        },
+        {
+          "text": "The light that emerges from the first Polaroid is plane polarised.",
+          "any": [
+            "plane polarised",
+            "plane-polarised",
+            "linearly polarised"
+          ]
+        },
+        {
+          "text": "The second Polaroid transmits only the component along its axis, so the intensity I₀ cos² θ changes with the angle between the filters, from maximum when parallel to zero when crossed.",
+          "any": [
+            "cos",
+            "component",
+            "angle between",
+            "crossed",
+            "parallel",
+            "malus",
+            "90"
+          ]
+        }
+      ],
+      "model": "A lamp gives unpolarised light, so one Polaroid passes the same intensity (half) in every orientation and no change is seen. The light that comes out of the first Polaroid is plane polarised. The second Polaroid passes only the component along its transmission axis, so the intensity varies as cos² θ with the angle θ between the two filters, from maximum when they are parallel to zero when they are crossed.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The three marks are: unpolarised input gives no change, the first filter produces plane polarised light, and the second filter's output depends on the angle between the axes (Malus's law)."
+    }
+  ]
+}

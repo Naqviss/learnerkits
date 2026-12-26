@@ -1,0 +1,370 @@
+{
+  "id": "phy-nuclide-notation-isotopes",
+  "title": "Nuclide notation and isotopes",
+  "level": "igcse",
+  "summary": "Read and write nuclide notation, work out the numbers of protons, neutrons and electrons in atoms and ions, and explain what isotopes are and why some nuclei are unstable.",
+  "sections": [
+    {
+      "heading": "The two numbers that describe a nucleus",
+      "body": "Two whole numbers identify any nucleus.\n\nThe **proton number** Z (also called the atomic number) is the number of protons in the nucleus. It decides which element the atom is: every atom with 6 protons is carbon, every atom with 92 protons is uranium.\n\nThe **nucleon number** A (also called the mass number) is the total number of protons and neutrons in the nucleus. It is a count of particles, not a mass in kilograms.\n\nThe number of neutrons is found by subtraction:\n\n**neutron number = A − Z**\n\nA nucleus with a particular combination of A and Z is called a **nuclide**. Nuclides are written with A at the top left of the chemical symbol and Z at the bottom left, for example ¹²₆C for the common form of carbon and ²³⁵₉₂U for uranium-235. In ²³⁵₉₂U, A = 235 and Z = 92, so there are 92 protons and 235 − 92 = 143 neutrons. The symbol alone tells you Z, since carbon is always 6, so you can also write the same nuclide in words as uranium-235 or carbon-14, giving only A."
+    },
+    {
+      "heading": "Protons, neutrons and electrons in atoms and ions",
+      "body": "In a neutral atom the number of electrons equals the number of protons, so the charges cancel:\n\n- protons = Z\n- neutrons = A − Z\n- electrons = Z (for a neutral atom)\n\nFor an ion the number of protons and neutrons does not change. Only the electrons change, and the charge tells you by how much:\n\n- a positive ion has lost electrons, so electrons = Z − charge. A sodium ion Na⁺ has lost one electron, and an aluminium ion Al³⁺ has lost three.\n- a negative ion has gained electrons, so electrons = Z + the size of the charge. An oxide ion O²⁻ has gained two electrons.\n\nFor example, the sodium ion ²³₁₁Na⁺ has 11 protons, 23 − 11 = 12 neutrons and 11 − 1 = 10 electrons. The oxide ion ¹⁶₈O²⁻ has 8 protons, 8 neutrons and 8 + 2 = 10 electrons.\n\nA quick check is that the total charge equals protons minus electrons. For O²⁻ that is 8 − 10 = −2, which matches."
+    },
+    {
+      "heading": "The relative charge and mass of a nucleus",
+      "body": "A nucleus is made only of protons and neutrons, so its relative charge and relative mass follow directly from the two numbers Z and A.\n\nNeutrons have no charge, so the relative charge of a nucleus is +Z, measured in units where a proton is +1. Protons and neutrons each have a relative mass of 1, so the relative mass of a nucleus is equal to A, to a very good approximation.\n\nFor example, a carbon-14 nucleus (Z = 6, A = 14) has a relative charge of +6 and a relative mass of 14. A uranium-235 nucleus has a relative charge of +92 and a relative mass of 235. The atom as a whole is neutral because the electrons around the nucleus carry a total charge of −Z.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Isotopes",
+      "body": "**Isotopes** are atoms of the same element that have the same number of protons but different numbers of neutrons. They have the same proton number Z and different nucleon numbers A.\n\nHydrogen has three isotopes. All have 1 proton, but hydrogen-1 has no neutrons, hydrogen-2 (deuterium) has one and hydrogen-3 (tritium) has two. Carbon has isotopes with 6, 7 and 8 neutrons: carbon-12, carbon-13 and carbon-14. Chlorine-35 and chlorine-37 are two isotopes of chlorine, and because they are found in a mixture of about three parts to one the average relative atomic mass of chlorine comes out near 35.5.\n\nBecause isotopes of an element have the same number of electrons, they have the same chemical properties: they form the same compounds in the same reactions. They differ in mass, so properties that depend on mass, such as density, are slightly different. The most important difference for physics is that they may differ in whether the nucleus is stable."
+    },
+    {
+      "heading": "Stable and unstable nuclei",
+      "body": "Protons repel each other because they are all positive. The nucleus is held together by the strong nuclear force, an attraction between nucleons that acts over very short distances. Neutrons add to this attraction without adding any electrical repulsion, so the balance of protons and neutrons matters.\n\nIn light nuclei the most stable arrangement has about the same number of neutrons as protons, as in carbon-12 (6 and 6). Heavier nuclei need more neutrons than protons to stay together: uranium-238 has 92 protons and 146 neutrons. A nucleus with too many or too few neutrons for its number of protons is **unstable**. It will change at some random moment by emitting radiation, and such a nucleus is called radioactive.\n\nDifferent isotopes of the same element can be stable or unstable. Carbon-12 and carbon-13 are stable, but carbon-14 has two more neutrons than carbon-12 and is radioactive. Very heavy nuclei, such as those of uranium, are all unstable. Whether an isotope is stable has nothing to do with its chemistry: it depends only on what is happening inside the nucleus."
+    },
+    {
+      "heading": "A method for any question",
+      "body": "Most questions in this topic can be answered by following the same steps.\n\n- Write down A and Z from the symbol, or from the information given.\n- Protons = Z.\n- Neutrons = A − Z.\n- Electrons = Z for a neutral atom. For an ion, take away the charge from Z if it is positive, or add the size of the charge if it is negative.\n- To decide whether two particles are isotopes, check that Z is the same and A is different. If A is the same and Z is different, they are different elements with the same number of nucleons, not isotopes.\n\nOn a data table, the row for a given element has one value of Z, and the isotopes appear as different values of A. Check the question for the word \"ion\" or a charge symbol before you give the number of electrons."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Counting particles in an atom",
+      "problem": "How many protons, neutrons and electrons are in a neutral atom of ⁶⁰₂₇Co?",
+      "steps": [
+        "Z = 27, so protons = 27",
+        "A = 60, so neutrons = A − Z = 60 − 27 = 33",
+        "Neutral atom, so electrons = protons = 27"
+      ],
+      "answer": "27 protons, 33 neutrons, 27 electrons"
+    },
+    {
+      "title": "Counting particles in an ion",
+      "problem": "How many protons, neutrons and electrons are in the ion ³⁷₁₇Cl⁻?",
+      "steps": [
+        "Z = 17, so protons = 17",
+        "A = 37, so neutrons = 37 − 17 = 20",
+        "The charge is −1, so one electron has been gained: electrons = 17 + 1 = 18",
+        "Check: protons − electrons = 17 − 18 = −1, which matches the charge"
+      ],
+      "answer": "17 protons, 20 neutrons, 18 electrons"
+    },
+    {
+      "title": "Spotting isotopes",
+      "problem": "Four nuclides are described. P has 17 protons and 18 neutrons. Q has 18 protons and 22 neutrons. R has 17 protons and 20 neutrons. S has 19 protons and 21 neutrons. Which two are isotopes of the same element?",
+      "steps": [
+        "Isotopes have the same Z, so compare the numbers of protons",
+        "P and R both have 17 protons. Q has 18 and S has 19",
+        "Their nucleon numbers differ: P has A = 17 + 18 = 35 and R has A = 17 + 20 = 37"
+      ],
+      "answer": "P and R, which are chlorine-35 and chlorine-37"
+    }
+  ],
+  "mistakes": [
+    "Neutron number = A + Z. → Neutrons = A − Z. The nucleon number already includes the protons, so you subtract them. If your neutron number is larger than A, you have added by mistake.",
+    "Isotopes have different numbers of protons. → Isotopes are the same element, so Z is the same. Only the number of neutrons, and therefore A, differs.",
+    "An ion with a +2 charge has two extra protons. → The nucleus never changes when an ion forms. A charge of +2 means two electrons have been lost.",
+    "Isotopes of the same element behave differently in chemical reactions. → Chemical behaviour depends on the electrons, and isotopes have the same number of electrons, so they react in the same way. Only mass-dependent properties and nuclear stability differ.",
+    "The nucleon number is the mass of the atom in kilograms. → A is a count of protons and neutrons. The mass of a nucleus is roughly A × 1.67 × 10⁻²⁷ kg, because each nucleon has about that mass."
+  ],
+  "glossary": [
+    {
+      "term": "proton number (atomic number)",
+      "definition": "The number of protons in the nucleus of an atom, symbol Z.",
+      "markScheme": "Say \"number of protons in the nucleus\". Saying \"number of protons and neutrons\" describes the nucleon number and loses the mark."
+    },
+    {
+      "term": "nucleon number (mass number)",
+      "definition": "The total number of protons and neutrons in the nucleus, symbol A.",
+      "markScheme": "Say \"total number of protons and neutrons\". Saying it is the mass of the atom in kilograms, or that it counts electrons, is wrong."
+    },
+    {
+      "term": "nuclide",
+      "definition": "A particular kind of nucleus, defined by its nucleon number and proton number.",
+      "markScheme": "Refer to the numbers of protons and neutrons (or to A and Z). \"A type of atom\" alone is too vague."
+    },
+    {
+      "term": "isotopes",
+      "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "markScheme": "Same number of protons AND different number of neutrons are both needed. Saying \"different masses\" alone, or \"different numbers of protons\", loses the mark."
+    },
+    {
+      "term": "unstable nucleus",
+      "definition": "A nucleus that will change by emitting radiation at some random time, because it has too many or too few neutrons for its number of protons.",
+      "markScheme": "Say that it emits radiation (decays) and link it to the balance of neutrons and protons. \"A nucleus that is not stable\" repeats the question."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-nuclide-notation-isotopes-01",
+      "type": "mcq",
+      "q": "Which two atoms are isotopes of the same element?",
+      "options": [
+        "one with 6 protons and 6 neutrons, and one with 6 protons and 8 neutrons",
+        "one with 6 protons and 8 neutrons, and one with 7 protons and 7 neutrons",
+        "one with 7 protons and 7 neutrons, and one with 8 protons and 8 neutrons",
+        "one with 6 protons and 6 neutrons, and one with 7 protons and 6 neutrons"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Isotopes have the same number of protons and a different number of neutrons. The pair with 6 protons each, but 6 and 8 neutrons, fits. The pair with 6 and 7 protons both has 14 nucleons, which is the slip of matching the nucleon number instead of the proton number."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-02",
+      "type": "mcq",
+      "q": "What does the nucleon number of an atom tell you?",
+      "options": [
+        "the number of protons only",
+        "the number of neutrons only",
+        "the total number of protons and neutrons",
+        "the total number of protons and electrons"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The nucleon number A counts every particle in the nucleus: protons plus neutrons. The proton number is the count of protons alone."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-03",
+      "type": "mcq",
+      "q": "A particle has 16 protons, 16 neutrons and 18 electrons. Which description is correct?",
+      "options": [
+        "a neutral atom with a nucleon number of 32",
+        "an ion with a charge of 2− and a nucleon number of 32",
+        "an ion with a charge of 2+ and a nucleon number of 32",
+        "an ion with a charge of 2− and a nucleon number of 34"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "There are 2 more electrons than protons, so the charge is 2−. The nucleon number is 16 + 16 = 32, because electrons are not counted. Choosing 34 comes from counting the two extra electrons as nucleons."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-04",
+      "type": "mcq",
+      "q": "Carbon-12 and carbon-14 are two isotopes of carbon. Which statement about them is correct?",
+      "options": [
+        "They have different chemical properties because they have different masses",
+        "Carbon-14 has two more protons than carbon-12",
+        "Carbon-14 is an ion because it has a larger nucleon number",
+        "They have the same chemical properties because they have the same number of electrons"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Both neutral atoms have 6 electrons, so they react in the same way. Carbon-14 has two more neutrons, not protons, and having more neutrons does not give an atom a charge. Mass differences do not change which electrons take part in chemistry."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-05",
+      "type": "numeric",
+      "q": "How many neutrons are in a nucleus of ⁶⁰₂₇Co?",
+      "answer": 33,
+      "tolerance": 0.01,
+      "working": [
+        "Neutrons = A − Z",
+        "Neutrons = 60 − 27",
+        "Neutrons = 33"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "state",
+      "hints": [
+        "Which equation links neutron number, A and Z?",
+        "Subtract the proton number from the nucleon number."
+      ],
+      "why": "The nucleon number is 60 and the proton number is 27, so neutrons = 60 − 27 = 33. Adding the two numbers gives 87, which is more than the nucleon number and so cannot be right."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-06",
+      "type": "numeric",
+      "q": "An aluminium ion ²⁷₁₃Al³⁺ has lost three electrons. How many electrons does the ion contain?",
+      "answer": 10,
+      "tolerance": 0.01,
+      "working": [
+        "A neutral atom has electrons = Z = 13",
+        "The ion has lost 3 electrons",
+        "Electrons = 13 − 3 = 10"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many electrons does a neutral atom of aluminium have?",
+        "A positive charge means electrons have been lost."
+      ],
+      "why": "A neutral aluminium atom has 13 electrons. A charge of 3+ means three have been lost, leaving 10. Giving 16 comes from adding the charge instead of subtracting it."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-07",
+      "type": "numeric",
+      "q": "A nucleus of strontium has 38 protons and 52 neutrons. What is its nucleon number?",
+      "answer": 90,
+      "tolerance": 0.01,
+      "working": [
+        "A = protons + neutrons",
+        "A = 38 + 52",
+        "A = 90"
+      ],
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Nucleon number counts which particles?"
+      ],
+      "why": "The nucleon number is the sum of protons and neutrons, 38 + 52 = 90, so this is strontium-90. Subtracting the numbers gives 14, which is the slip of using the neutron-number equation backwards."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-08",
+      "type": "numeric",
+      "q": "Each nucleon has a mass of about 1.67 × 10⁻²⁷ kg and the mass of the electrons can be ignored. Calculate the mass of one ²³⁸₉₂U atom in kilograms. Give your answer in standard form, for example 8.5 × 10⁻²⁶ or 8.5e-26.",
+      "answer": 3.9746000000000005e-25,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Number of nucleons = 238",
+        "Mass = 238 × 1.67 × 10⁻²⁷ kg",
+        "Mass = 3.97 × 10⁻²⁵ kg"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many nucleons are there in total?",
+        "Multiply the number of nucleons by the mass of one nucleon."
+      ],
+      "why": "The mass is the nucleon number times the mass of one nucleon: 238 × 1.67 × 10⁻²⁷ = 3.97 × 10⁻²⁵ kg. Using the proton number 92 instead of 238 ignores the neutrons, which have the same mass as protons."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-09",
+      "type": "short",
+      "q": "Explain why two isotopes of an element have the same chemical properties but different masses.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "They have the same number of protons and so the same number of electrons, which determine chemical properties.",
+          "any": [
+            "same number of electrons",
+            "same electrons",
+            "same number of protons",
+            "same electron",
+            "electrons"
+          ]
+        },
+        {
+          "text": "They have different numbers of neutrons, so their nuclei (and atoms) have different masses.",
+          "any": [
+            "different number of neutrons",
+            "different numbers of neutrons",
+            "more neutrons",
+            "extra neutrons",
+            "neutrons"
+          ]
+        }
+      ],
+      "model": "Isotopes have the same number of protons, so they have the same number of electrons and react in the same way. They have different numbers of neutrons, so they have different masses.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link chemistry to electrons (same in both isotopes) and mass to neutrons (different). A common slip is to say \"they have different numbers of protons\", which would make them different elements."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-10",
+      "type": "short",
+      "q": "Carbon-12 is a stable nuclide but carbon-14 is radioactive. Describe how the nuclei of the two isotopes differ and suggest why carbon-14 is radioactive.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Both have 6 protons.",
+          "any": [
+            "6 protons",
+            "same number of protons",
+            "same protons"
+          ]
+        },
+        {
+          "text": "Carbon-12 has 6 neutrons and carbon-14 has 8 neutrons (two more).",
+          "any": [
+            "14 has 8",
+            "8 neutrons",
+            "two more neutrons",
+            "2 more neutrons",
+            "more neutrons",
+            "extra neutrons"
+          ]
+        },
+        {
+          "text": "Carbon-14 has too many neutrons for its number of protons, so its nucleus is unstable and decays by emitting radiation.",
+          "any": [
+            "too many neutrons",
+            "unstable",
+            "emits radiation",
+            "decays",
+            "not stable"
+          ]
+        }
+      ],
+      "model": "Both nuclei have 6 protons. Carbon-12 has 6 neutrons and carbon-14 has 8. Carbon-14 has too many neutrons for the number of protons, so its nucleus is unstable and decays by emitting radiation.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what is the same (6 protons), what differs (6 and 8 neutrons) and then link the excess of neutrons to instability."
+    },
+    {
+      "id": "phy-nuclide-notation-isotopes-11",
+      "type": "short",
+      "q": "Deduce the numbers of protons, neutrons and electrons in the chloride ion ³⁷₁₇Cl⁻.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "17 protons (Z = 17).",
+          "any": [
+            "17 protons",
+            "protons = 17",
+            "protons: 17",
+            "17 p"
+          ]
+        },
+        {
+          "text": "20 neutrons (37 − 17).",
+          "any": [
+            "20 neutrons",
+            "neutrons = 20",
+            "neutrons: 20",
+            "20 n",
+            "37 − 17 = 20",
+            "37-17=20"
+          ]
+        },
+        {
+          "text": "18 electrons (one electron gained, so 17 + 1).",
+          "any": [
+            "18 electrons",
+            "electrons = 18",
+            "electrons: 18",
+            "18 e",
+            "17 + 1 = 18",
+            "17+1=18"
+          ]
+        }
+      ],
+      "model": "Protons = 17. Neutrons = 37 − 17 = 20. The ion has a charge of −1, so one electron has been gained and the number of electrons = 17 + 1 = 18.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Protons come from Z, neutrons from A − Z and electrons from Z adjusted by the charge. The common slip is to give 16 electrons, which would be a positive ion."
+    }
+  ]
+}

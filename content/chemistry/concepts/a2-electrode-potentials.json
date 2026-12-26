@@ -1,0 +1,357 @@
+{
+  "id": "a2-electrode-potentials",
+  "title": "Electrode potentials and electrochemical cells",
+  "level": "a2",
+  "summary": "Use standard electrode potentials to write cell diagrams, calculate E°cell, predict whether a redox reaction is feasible, and explain the limits of those predictions and how batteries and fuel cells work.",
+  "sections": [
+    {
+      "heading": "Half-cells and the standard hydrogen electrode",
+      "body": "A half-cell is an electrode dipping into a solution that contains the oxidised and reduced forms of a species. A metal rod in a solution of its own ions is one kind: Zn(s) in Zn²⁺(aq). When the two forms are both ions, such as Fe³⁺ and Fe²⁺, an inert platinum electrode carries the electrons. For a gas, such as Cl₂ and Cl⁻, the gas is bubbled over a platinum electrode. Each half-cell sets up an equilibrium such as Zn²⁺(aq) + 2e⁻ ⇌ Zn(s), and the position of this equilibrium decides how readily the half-cell accepts electrons.\n\nYou cannot measure the potential of a single half-cell, only a difference between two. So every half-cell is compared with one reference, the **standard hydrogen electrode (SHE)**. It consists of a platinised platinum electrode (platinum coated with finely divided platinum, which gives a large surface area and acts as a catalyst) in a solution of H⁺ at 1.00 mol dm⁻³, with hydrogen gas bubbled over it at 100 kPa (about 1 atm) and a temperature of 298 K. The half-reaction is 2H⁺(aq) + 2e⁻ ⇌ H₂(g), and its potential is defined as exactly 0.00 V.\n\nTo measure the **standard electrode potential**, E°, of another half-cell, connect it to the SHE with a salt bridge (for example filter paper soaked in potassium nitrate solution, which completes the circuit with moving ions) and a high-resistance voltmeter. The high resistance means that almost no current flows, so concentrations do not change and the voltmeter reads the true potential difference. All concentrations must be 1.00 mol dm⁻³, all gases at 100 kPa, and the temperature 298 K."
+    },
+    {
+      "heading": "What the numbers in a table of E° values mean",
+      "body": "Each standard electrode potential is written for the **reduction** reaction, with electrons on the left. A more positive value means the oxidised form accepts electrons more readily, so it is a stronger oxidising agent. A more negative value means the reduced form gives up electrons more readily, so it is a stronger reducing agent. The values used in this lesson, at 298 K:\n\n- Mg²⁺ + 2e⁻ ⇌ Mg: −2.37 V\n- Zn²⁺ + 2e⁻ ⇌ Zn: −0.76 V\n- Fe²⁺ + 2e⁻ ⇌ Fe: −0.44 V\n- Ni²⁺ + 2e⁻ ⇌ Ni: −0.25 V\n- 2H⁺ + 2e⁻ ⇌ H₂: 0.00 V\n- Sn⁴⁺ + 2e⁻ ⇌ Sn²⁺: +0.15 V\n- Cu²⁺ + 2e⁻ ⇌ Cu: +0.34 V\n- I₂ + 2e⁻ ⇌ 2I⁻: +0.54 V\n- Fe³⁺ + e⁻ ⇌ Fe²⁺: +0.77 V\n- Ag⁺ + e⁻ ⇌ Ag: +0.80 V\n- Br₂ + 2e⁻ ⇌ 2Br⁻: +1.07 V\n- O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O: +1.23 V\n- Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O: +1.33 V\n- Cl₂ + 2e⁻ ⇌ 2Cl⁻: +1.36 V\n- MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O: +1.51 V\n\nMagnesium is at the negative end, so it is a strong reducing agent. Acidified manganate(VII) is at the positive end, so it is a strong oxidising agent. An electrode potential is a property of the equilibrium, so it is **not** multiplied by the number of electrons. Silver is +0.80 V whether the equation is written for one Ag⁺ or for 2Ag⁺."
+    },
+    {
+      "heading": "Cell diagrams and calculating E°cell",
+      "body": "A cell diagram is shorthand for a cell. By convention the half-cell with the more negative E° is written on the left. Oxidation takes place at the left electrode (the negative terminal) and reduction at the right electrode (the positive terminal). A single vertical line shows a phase boundary, and a double vertical line shows the salt bridge. Species in the same phase are separated by a comma, and an inert electrode is written at the end:\n\n- Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)\n- Pt(s) | Fe²⁺(aq), Fe³⁺(aq) || Ag⁺(aq) | Ag(s)\n- Pt(s) | H₂(g) | H⁺(aq) || Cu²⁺(aq) | Cu(s)\n\nThe standard cell potential is **E°cell = E°(right) − E°(left)**, which is the same as E°(reduction) − E°(oxidation). For the zinc-copper cell, E°cell = +0.34 − (−0.76) = +1.10 V. In the external circuit, electrons flow from the left electrode to the right electrode, so from zinc to copper. In the salt bridge, ions move to balance the charge: negative ions drift towards the zinc half-cell, where positive ions are being formed.\n\nThe overall reaction is the right-hand reduction added to the reverse of the left-hand half-reaction, with electrons balanced: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). A positive E°cell means the reaction as written is feasible under standard conditions."
+    },
+    {
+      "heading": "Predicting whether a reaction will happen",
+      "body": "You can use E° values to predict whether any two redox half-reactions will react, even without building the cell. Follow these steps:\n\n- Write the two reduction half-equations with their E° values.\n- The half-cell with the more positive E° is reduced. Reverse the other half-equation so that it is oxidation.\n- Multiply the equations so that the electrons balance, then add them. Do not multiply the E° values.\n- Calculate E°cell = E°(more positive) − E°(less positive). If it is positive, the reaction is feasible.\n\nDoes Fe³⁺ oxidise iodide ions? Fe³⁺/Fe²⁺ is +0.77 V and I₂/I⁻ is +0.54 V, so Fe³⁺ is reduced and I⁻ is oxidised. E°cell = 0.77 − 0.54 = +0.23 V, so 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ is feasible. Does Fe³⁺ oxidise bromide ions? E°cell = 0.77 − 1.07 = −0.30 V, so it does not.\n\nMetals above hydrogen in the table (negative E°) react with dilute acids to give H₂: zinc gives E°cell = 0.00 − (−0.76) = +0.76 V. Copper does not, because E°cell = 0.00 − 0.34 = −0.34 V. A larger positive E°cell means the reaction is more strongly favoured, but it still tells you nothing about how fast it happens."
+    },
+    {
+      "heading": "When the prediction fails: conditions, kinetics and free energy",
+      "body": "E° predictions come with three limits that examiners often ask about.\n\n**Non-standard conditions.** E° applies only at 1.00 mol dm⁻³, 100 kPa and 298 K. Consider Cu²⁺(aq) + 2e⁻ ⇌ Cu(s). If [Cu²⁺] is lowered below 1.00 mol dm⁻³, the equilibrium shifts left (Le Chatelier's principle), so the half-cell accepts electrons less readily and its electrode potential becomes less positive. Raising [Cu²⁺] makes it more positive. For half-equations with H⁺ on the left, such as MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O, a higher [H⁺] makes E more positive, which is why oxidising power is greatest in strongly acidic solution. When E°cell is small, within roughly 0.3 V of zero, a change in concentration can reverse the predicted direction: MnO₂ is not expected to oxidise chloride ions (E°cell = 1.23 − 1.36 = −0.13 V), but it does when heated with concentrated hydrochloric acid.\n\n**Kinetics.** E°cell shows only that a reaction is feasible. It does not show how fast it is. Aluminium has a very negative E° (−1.66 V) but is not attacked by water or dilute acid at room temperature because a thin, unreactive layer of aluminium oxide blocks the reaction. Manganate(VII) and ethanedioate ions are slow to react at room temperature for the same sort of reason, a high activation energy.\n\n**Link to free energy.** A positive E°cell goes with a negative ΔG°, because ΔG° = −nFE°cell, where n is the number of electrons transferred and F = 96 500 C mol⁻¹. For the zinc-copper cell, ΔG° = −2 × 96 500 × 1.10 = −212 300 J mol⁻¹, which is −212 kJ mol⁻¹. Always convert from J to kJ."
+    },
+    {
+      "heading": "Batteries and fuel cells",
+      "body": "A battery uses a spontaneous redox reaction to push electrons through an external circuit. A **non-rechargeable (primary) cell**, such as the zinc-carbon or alkaline zinc-manganese(IV) oxide cell, stops working when its reactants are used up, because the reaction cannot be driven back usefully. A **rechargeable (secondary) cell** can be recharged by passing a current in the opposite direction, which reverses the cell reaction. In a lithium-ion cell, lithium ions move through the electrolyte between a graphite electrode and a metal oxide electrode, and the cell voltage is about 3.6 to 3.7 V, much greater than for aqueous cells.\n\nA **fuel cell** is different: the reactants are supplied continuously from outside, so it produces current as long as fuel flows in. In a hydrogen-oxygen fuel cell with an acidic electrolyte:\n\n- Negative electrode (oxidation): H₂ → 2H⁺ + 2e⁻\n- Positive electrode (reduction): O₂ + 4H⁺ + 4e⁻ → 2H₂O\n- E°cell = +1.23 − 0.00 = +1.23 V\n\nWith an alkaline electrolyte the half-equations change but the overall reaction, 2H₂ + O₂ → 2H₂O, and the voltage do not. At the negative electrode, H₂ + 2OH⁻ → 2H₂O + 2e⁻; at the positive electrode, O₂ + 2H₂O + 4e⁻ → 4OH⁻. The E° values for the reductions are +0.40 V for O₂/OH⁻ and −0.83 V for H₂O/H₂.\n\nAdvantages of hydrogen fuel cells are that the only product is water, they convert chemical energy to electrical energy more efficiently than burning the fuel, and they are quiet. Disadvantages are that hydrogen is difficult to store (a gas that is flammable and takes up a large volume), that it is usually made using fossil fuels or large amounts of electricity, and that the catalysts are expensive."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Cell diagram and E°cell for a zinc-copper cell",
+      "problem": "Write the cell diagram for the cell made from Zn²⁺/Zn (−0.76 V) and Cu²⁺/Cu (+0.34 V). Calculate E°cell, state the direction of electron flow in the external circuit and write the overall equation.",
+      "steps": [
+        "The more negative half-cell goes on the left: Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)",
+        "E°cell = E°(right) − E°(left) = +0.34 − (−0.76) = +1.10 V",
+        "Oxidation occurs at the left (Zn → Zn²⁺ + 2e⁻), so electrons flow through the wire from zinc to copper",
+        "Overall: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)"
+      ],
+      "answer": "E°cell = +1.10 V; electrons flow from Zn to Cu"
+    },
+    {
+      "title": "Acidified dichromate(VI) and iron(II)",
+      "problem": "Use the E° values to show that acidified dichromate(VI) ions can oxidise Fe²⁺ to Fe³⁺, and write the overall ionic equation.",
+      "steps": [
+        "Reduction half-cells: Cr₂O₇²⁻/Cr³⁺ is +1.33 V and Fe³⁺/Fe²⁺ is +0.77 V",
+        "The more positive half-cell is reduced, so dichromate oxidises Fe²⁺",
+        "E°cell = 1.33 − 0.77 = +0.56 V, which is positive, so the reaction is feasible",
+        "Balance electrons: the dichromate half-equation takes 6e⁻, so multiply the iron equation by 6 (the E° value is not multiplied)",
+        "Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O"
+      ],
+      "answer": "E°cell = +0.56 V; Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O"
+    },
+    {
+      "title": "Which halide ions does Fe³⁺ oxidise?",
+      "problem": "Use E° values (Fe³⁺/Fe²⁺ +0.77 V; I₂/I⁻ +0.54 V; Br₂/Br⁻ +1.07 V) to decide whether Fe³⁺ ions oxidise iodide ions, bromide ions, or both.",
+      "steps": [
+        "For iodide: E°cell = 0.77 − 0.54 = +0.23 V, which is positive, so Fe³⁺ oxidises I⁻ to I₂",
+        "For bromide: E°cell = 0.77 − 1.07 = −0.30 V, which is negative, so there is no reaction",
+        "The positive value is only a prediction of feasibility under standard conditions; it does not give the rate"
+      ],
+      "answer": "Fe³⁺ oxidises iodide ions but not bromide ions"
+    }
+  ],
+  "mistakes": [
+    "Multiplying E° by the number of electrons when balancing the overall equation. → Electrode potentials do not depend on the amount of substance. Balance the electrons in the equation but use the E° value from the table unchanged.",
+    "Calculating E°cell as E°(left) − E°(right), or subtracting the wrong way round and getting a negative value for a working cell. → E°cell = E°(more positive half-cell) − E°(less positive half-cell). A working (feasible) cell always has a positive E°cell.",
+    "Writing the SHE conditions without the 1.00 mol dm⁻³ H⁺, the 100 kPa pressure of hydrogen, the 298 K or the platinum electrode. → Give all four: platinum, H₂ at 100 kPa, 1.00 mol dm⁻³ H⁺ and 298 K.",
+    "Saying that a positive E°cell means the reaction will definitely happen quickly. → It shows only that the reaction is feasible under standard conditions. A high activation energy can make it too slow to see, and non-standard concentrations can change the outcome.",
+    "Thinking that electrons flow through the salt bridge. → Electrons flow through the external wire. The salt bridge carries ions, to complete the circuit and balance the charge.",
+    "Stating that reducing [Cu²⁺] makes the electrode potential more positive. → Lowering the concentration of the oxidised form shifts the equilibrium Cu²⁺ + 2e⁻ ⇌ Cu to the left, so E becomes less positive."
+  ],
+  "glossary": [
+    {
+      "term": "standard hydrogen electrode (SHE)",
+      "definition": "A platinised platinum electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa and 298 K. Its potential is defined as 0.00 V.",
+      "markScheme": "Mention platinum (inert, platinised), H₂ at 100 kPa, H⁺ at 1.00 mol dm⁻³ and 298 K. The potential is defined, not measured, as 0.00 V."
+    },
+    {
+      "term": "standard electrode potential",
+      "definition": "The potential difference measured under standard conditions between a half-cell and the standard hydrogen electrode.",
+      "markScheme": "Say 'measured relative to the standard hydrogen electrode' and 'under standard conditions' (1.00 mol dm⁻³, 100 kPa, 298 K). It is written for the reduction reaction."
+    },
+    {
+      "term": "standard cell potential",
+      "definition": "The potential difference of a cell under standard conditions, calculated as E°(more positive half-cell) − E°(less positive half-cell).",
+      "markScheme": "Use E°cell = E°(right) − E°(left) or reduction minus oxidation. Do not multiply by electrons and give a positive value for a feasible reaction."
+    },
+    {
+      "term": "salt bridge",
+      "definition": "A strip of filter paper soaked in a solution of unreactive ions, which completes the electrical circuit between two half-cells while keeping the two solutions apart.",
+      "markScheme": "State that it allows ions to move to complete the circuit. Do not say that electrons flow through it."
+    },
+    {
+      "term": "oxidising agent",
+      "definition": "A species that accepts electrons. The more positive the electrode potential, the stronger the oxidising agent.",
+      "markScheme": "Define by electron gain and link strength to a more positive E°. A common slip is to say it is the species that is oxidised."
+    },
+    {
+      "term": "fuel cell",
+      "definition": "A cell in which the fuel and oxidant are supplied continuously from outside, so it produces electricity for as long as the reactants are fed in.",
+      "markScheme": "Say that the reactants are supplied continuously (not stored inside the cell). Give hydrogen and oxygen forming water as the example."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-electrode-potentials-01",
+      "type": "mcq",
+      "q": "Which set of conditions defines the standard hydrogen electrode?",
+      "options": [
+        "A platinum electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa and a temperature of 273 K",
+        "A zinc electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa and a temperature of 298 K",
+        "A platinum electrode in 0.10 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa and a temperature of 298 K",
+        "A platinum electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa and a temperature of 298 K"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The SHE uses an inert platinum electrode, 1.00 mol dm⁻³ H⁺, hydrogen at 100 kPa and 298 K. Standard temperature for electrode potentials is 298 K, not 273 K. A reactive metal electrode such as zinc would take part in the reaction, and a lower H⁺ concentration is a non-standard condition (pH 1, not pH 0)."
+    },
+    {
+      "id": "a2-electrode-potentials-02",
+      "type": "mcq",
+      "q": "In the cell Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), which statement is correct?",
+      "options": [
+        "Electrons flow through the external circuit from the zinc electrode to the copper electrode",
+        "Electrons flow through the salt bridge from the copper half-cell to the zinc half-cell",
+        "Electrons flow through the external circuit from the copper electrode to the zinc electrode",
+        "Reduction takes place at the zinc electrode"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Zinc has the more negative E°, so it is oxidised and releases electrons, which travel through the wire to the copper where Cu²⁺ is reduced. Electrons do not travel through the salt bridge; ions do. Reduction occurs at the copper electrode, not at the zinc."
+    },
+    {
+      "id": "a2-electrode-potentials-03",
+      "type": "numeric",
+      "q": "Calculate E°cell for the cell Zn(s) | Zn²⁺(aq) || Ag⁺(aq) | Ag(s). Use E°(Zn²⁺/Zn) = −0.76 V and E°(Ag⁺/Ag) = +0.80 V. Give your answer in volts, with its sign.",
+      "answer": 1.56,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E°cell = E°(right) − E°(left)",
+        "E°cell = +0.80 − (−0.76)",
+        "E°cell = +1.56 V (the E° of silver is not doubled for 2Ag⁺)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Subtract the less positive E° from the more positive one. The electrode potential of silver is not multiplied by 2 when the equation is balanced as Zn + 2Ag⁺ → Zn²⁺ + 2Ag; doing so would give 2.36 V. The positive result means the reaction is feasible.",
+      "hints": [
+        "Which half-cell has the more positive E°?",
+        "Subtract; do not multiply by electron numbers."
+      ]
+    },
+    {
+      "id": "a2-electrode-potentials-04",
+      "type": "mcq",
+      "q": "Standard electrode potentials: Zn²⁺/Zn −0.76 V, Fe²⁺/Fe −0.44 V, Cu²⁺/Cu +0.34 V, Ag⁺/Ag +0.80 V. Which reaction is feasible under standard conditions?",
+      "options": [
+        "Cu(s) + Zn²⁺(aq) → Cu²⁺(aq) + Zn(s)",
+        "2Ag(s) + Cu²⁺(aq) → 2Ag⁺(aq) + Cu(s)",
+        "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)",
+        "Fe(s) + Zn²⁺(aq) → Fe²⁺(aq) + Zn(s)"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Iron (E° −0.44 V) is below copper (+0.34 V), so iron reduces Cu²⁺: E°cell = 0.34 − (−0.44) = +0.78 V. In each of the other three the metal is a weaker reducing agent than the ion that it would have to reduce, so E°cell is negative. Reading the table the wrong way up leads to choosing these options."
+    },
+    {
+      "id": "a2-electrode-potentials-05",
+      "type": "numeric",
+      "q": "A standard cell is made from an Ag⁺/Ag half-cell (E° = +0.80 V) and an X²⁺/X half-cell. The silver electrode is the positive terminal and the measured E°cell is +1.06 V. Calculate E°(X²⁺/X), in volts.",
+      "answer": -0.26,
+      "unit": "V",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "The silver half-cell is the positive terminal (right-hand, reduction)",
+        "E°cell = E°(right) − E°(left), so 1.06 = 0.80 − E°(X²⁺/X)",
+        "E°(X²⁺/X) = 0.80 − 1.06 = −0.26 V"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Because silver is the positive terminal, it must be the right-hand half-cell, so the unknown is subtracted from +0.80 V. Adding the values (0.80 + 1.06) would give +1.86 V, which cannot be right for a metal that is oxidised by silver ions. A negative value shows that X is a good reducing agent.",
+      "hints": [
+        "Which half-cell is the positive terminal?",
+        "Rearrange E°cell = E°(right) − E°(left) for the unknown."
+      ]
+    },
+    {
+      "id": "a2-electrode-potentials-06",
+      "type": "numeric",
+      "q": "Calculate ΔG° for the reaction Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) using ΔG° = −nFE°cell. E°cell = +1.10 V; F = 96 500 C mol⁻¹. Give your answer in kJ mol⁻¹.",
+      "answer": -212.3,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Two electrons are transferred, so n = 2",
+        "ΔG° = −nFE°cell = −2 × 96 500 × 1.10 = −212 300 J mol⁻¹",
+        "ΔG° = −212 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The sign is negative for a positive E°cell, which confirms the reaction is feasible. The calculation gives joules, so the result must be divided by 1000 to give kJ mol⁻¹. Using n = 1 would halve the value, because two electrons are transferred for each Zn atom.",
+      "hints": [
+        "How many electrons are transferred in the balanced equation?",
+        "Use F in C mol⁻¹ to get J, then convert."
+      ]
+    },
+    {
+      "id": "a2-electrode-potentials-07",
+      "type": "mcq",
+      "q": "The Cu²⁺(aq) + 2e⁻ ⇌ Cu(s) half-cell is set up with [Cu²⁺] = 0.010 mol dm⁻³ and all other conditions standard. How does its electrode potential compare with the standard value of +0.34 V?",
+      "options": [
+        "It is less positive than +0.34 V",
+        "It is more positive than +0.34 V",
+        "It is still +0.34 V, because E° is a constant for the half-cell",
+        "It is +0.34 V multiplied by the concentration, so it is +0.0034 V"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Lowering [Cu²⁺] shifts the equilibrium to the left, so the half-cell accepts electrons less readily and E becomes less positive. The standard value of +0.34 V holds only when the concentration is 1.00 mol dm⁻³. There is no multiplication by concentration; the dependence is logarithmic.",
+      "hints": [
+        "Apply Le Chatelier's principle to the half-equation."
+      ]
+    },
+    {
+      "id": "a2-electrode-potentials-08",
+      "type": "mcq",
+      "q": "Manganate(VII) ions are used to titrate iron(II) ions with dilute sulfuric acid, but dilute hydrochloric acid is unsuitable. E°(MnO₄⁻/Mn²⁺) = +1.51 V and E°(Cl₂/Cl⁻) = +1.36 V. Why is hydrochloric acid unsuitable?",
+      "options": [
+        "E°cell for oxidation of chloride ions by manganate(VII) is negative, so the acid would stop the iron reaction",
+        "E°cell for oxidation of chloride ions by manganate(VII) is positive (+0.15 V), so Cl⁻ would also react and use up MnO₄⁻",
+        "Chloride ions are reduced by manganate(VII) to form hydrogen",
+        "Hydrochloric acid is a weak acid and does not supply enough H⁺"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "MnO₄⁻ is a stronger oxidising agent than Cl₂ (+1.51 V against +1.36 V), so E°cell = 1.51 − 1.36 = +0.15 V and chloride is oxidised to chlorine. The extra permanganate used makes the titre too large. Chloride is oxidised, not reduced, and hydrochloric acid is a strong acid."
+    },
+    {
+      "id": "a2-electrode-potentials-09",
+      "type": "numeric",
+      "q": "An alkaline hydrogen-oxygen fuel cell has the half-equations O₂ + 2H₂O + 4e⁻ ⇌ 4OH⁻, E° = +0.40 V, and 2H₂O + 2e⁻ ⇌ H₂ + 2OH⁻, E° = −0.83 V. Calculate E°cell, in volts.",
+      "answer": 1.23,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The oxygen half-cell is more positive, so it is the reduction (positive electrode)",
+        "E°cell = E°(positive) − E°(negative) = +0.40 − (−0.83)",
+        "E°cell = +1.23 V"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The answer matches the value for the acidic hydrogen-oxygen cell (1.23 V) because the overall reaction, 2H₂ + O₂ → 2H₂O, is the same. Subtracting the wrong way round gives −1.23 V, which would imply the cell does not work.",
+      "hints": [
+        "Which half-cell is reduced?",
+        "Subtract the less positive E° from the more positive."
+      ]
+    },
+    {
+      "id": "a2-electrode-potentials-10",
+      "type": "short",
+      "q": "Describe how you would measure the standard electrode potential of the Fe³⁺(aq)/Fe²⁺(aq) half-cell.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Use a platinum (inert) electrode in a solution containing Fe³⁺ and Fe²⁺ each at 1.00 mol dm⁻³.",
+          "any": [
+            "platinum",
+            "1.00",
+            "1 mol",
+            "inert"
+          ]
+        },
+        {
+          "text": "Connect to a standard hydrogen electrode (H₂ at 100 kPa, 1.00 mol dm⁻³ H⁺, platinum) with a salt bridge.",
+          "any": [
+            "hydrogen electrode",
+            "she",
+            "salt bridge",
+            "100 kpa",
+            "1 atm"
+          ]
+        },
+        {
+          "text": "Measure the potential difference with a high-resistance voltmeter at 298 K; the reading is E°.",
+          "any": [
+            "voltmeter",
+            "298",
+            "high resistance",
+            "high-resistance"
+          ]
+        }
+      ],
+      "model": "Put a platinum electrode into a solution containing 1.00 mol dm⁻³ Fe³⁺ and 1.00 mol dm⁻³ Fe²⁺. Connect this half-cell to a standard hydrogen electrode (platinum, hydrogen at 100 kPa, 1.00 mol dm⁻³ H⁺) with a salt bridge. Use a high-resistance voltmeter at 298 K; its reading is the standard electrode potential.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners look for the inert electrode, both ions at 1.00 mol dm⁻³, the SHE reference with a salt bridge, and the high-resistance voltmeter at 298 K. Omitting the platinum electrode or the concentration of the ions loses marks."
+    },
+    {
+      "id": "a2-electrode-potentials-11",
+      "type": "short",
+      "q": "State two reasons why a reaction with a positive E°cell may not be observed in the laboratory.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The conditions are not standard (concentrations, temperature or pressure differ from 1.00 mol dm⁻³, 298 K, 100 kPa), which changes the electrode potentials.",
+          "any": [
+            "standard",
+            "concentration",
+            "temperature",
+            "pressure",
+            "non-standard"
+          ]
+        },
+        {
+          "text": "The reaction has a high activation energy, so it is too slow (kinetically hindered) to see.",
+          "any": [
+            "activation energy",
+            "slow",
+            "rate",
+            "kinetic"
+          ]
+        }
+      ],
+      "model": "First, the conditions may not be standard; changed concentrations alter the electrode potentials and can change the sign of E°cell when it is small. Second, E°cell predicts only feasibility, and the reaction may have such a high activation energy that it is too slow to observe.",
+      "command": "state",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two separate ideas are needed: conditions and kinetics. Answers such as 'the reaction needs heating' or 'the cell is not set up properly' do not score."
+    }
+  ]
+}

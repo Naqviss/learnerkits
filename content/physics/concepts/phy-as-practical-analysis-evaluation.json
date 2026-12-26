@@ -1,0 +1,380 @@
+{
+  "id": "phy-as-practical-analysis-evaluation",
+  "title": "Practical skills: analysis, conclusions and evaluation",
+  "level": "as",
+  "summary": "Turn an equation into a straight-line graph, find constants and their uncertainties from gradients and intercepts, judge whether data support a relationship, and write an evaluation that names specific limitations and improvements.",
+  "sections": [
+    {
+      "heading": "Turning an equation into a straight line",
+      "body": "Most analysis at AS level comes down to one move: rearrange the physics equation until it matches y = m x + c, then read the physics from the graph. Matching the equation term by term tells you what to plot and what the gradient and the intercept mean.\n\nFor a simple pendulum, T = 2π √(L ÷ g). Squaring gives T² = (4π² ÷ g) × L. A graph of T² on the vertical axis against L on the horizontal axis is a straight line through the origin with gradient 4π² ÷ g, so g = 4π² ÷ gradient. For a cell, V = E − I r matches y = c + m x with V on the vertical axis and I on the horizontal axis: the intercept is E and the gradient is −r. For a wire, R = (ρ ÷ A) × L gives a gradient of ρ ÷ A.\n\nWhen the relationship is a power law, y = k xⁿ, take logarithms: lg y = n × lg x + lg k. A graph of lg y against lg x has gradient n and intercept lg k, so k = 10 raised to the power of the intercept.\n\nThe unit of the gradient is the unit of y divided by the unit of x. In the pendulum example T² is in s² and L is in m, so the gradient is in s² m⁻¹, and 4π² ÷ g has the same unit. Checking units like this catches many slips. A straight line through the origin, to within the uncertainty, is evidence of direct proportionality. An intercept that should not be there means either a real physical effect or a systematic error."
+    },
+    {
+      "heading": "Reading the gradient and intercept properly",
+      "body": "Draw the line of best fit by eye with points scattered evenly on both sides, ignoring any anomalous point you have already checked. For the gradient, choose two points on the line itself, not data points unless they happen to lie on it, and make them at least half the length of the line apart. A small triangle turns a 1 mm reading error into a large error in the gradient. Write down both pairs of coordinates with units, then divide the change in y by the change in x.\n\nRead the intercept from the line only if the horizontal axis starts at zero. If it does not, calculate it: take one point (x, y) on the line and use c = y − m x. Convert units before you calculate, for example cm to m, so the constant you find comes out in the unit you want.\n\nA good graph has labelled axes with quantity and unit, a scale that fills more than half of each axis, small neat points or crosses, and error bars where uncertainties are known. Error bars are drawn as ± the absolute uncertainty in that reading."
+    },
+    {
+      "heading": "Uncertainties and how they combine",
+      "body": "The absolute uncertainty is the size of the doubt in a measurement, in the same unit. The fractional uncertainty is the absolute uncertainty divided by the value, and the percentage uncertainty is that multiplied by 100. For a single reading use the resolution of the instrument: half a division is common for an analogue scale. For repeated readings use half the range of the readings. In hand timing, reaction time of about 0.2 s usually dominates the stopwatch resolution.\n\nTo combine uncertainties:\n\n- Adding or subtracting quantities: add the absolute uncertainties.\n- Multiplying or dividing: add the percentage uncertainties.\n- A quantity raised to a power n: multiply its percentage uncertainty by n. A square root has n = ½.\n- A constant such as π or 4 has no uncertainty.\n\nThe percentage uncertainty falls when the measured quantity is made larger. Timing 20 oscillations instead of one divides the percentage uncertainty in the period by about 20, and measuring across ten fringes does the same for a fringe spacing.\n\nTo find the uncertainty in a gradient, draw a worst-fit line: the steepest or shallowest line that still passes through all the error bars, or through the scatter of the points. The uncertainty in the gradient is the difference between the best-fit gradient and the worst-fit gradient. Divide by the best-fit gradient to get a percentage, and carry that percentage into the constant you calculate."
+    },
+    {
+      "heading": "Drawing conclusions and comparing results",
+      "body": "To decide whether data support a relationship, look at the shape and the scatter. Points that fall on a straight line through the origin, within error bars, support direct proportionality. A systematic curve means the relationship tested is not the right one. Say that the data support or are consistent with a relationship; do not say they prove it.\n\nTo compare with an accepted value, work out the percentage difference: |experimental − accepted| ÷ accepted × 100. Then compare it with your percentage uncertainty. If the difference is smaller than the uncertainty, the result agrees with the accepted value within experimental uncertainty. If the difference is larger, the scatter cannot explain it and a systematic error is likely.\n\nRandom errors scatter readings on both sides of the true value and are reduced by repeating and averaging. Systematic errors push every reading the same way, such as a zero error or a length measured to the wrong point, and repeating does not remove them. A systematic error that adds a constant moves the intercept and leaves the gradient alone. One that acts in proportion to the reading changes the gradient."
+    },
+    {
+      "heading": "Evaluating: limitations, improvements and further work",
+      "body": "A strong evaluation links each limitation to its effect on the result and to one specific improvement. Vague phrases such as human error or be more careful earn nothing. Useful pairs are:\n\n- Hand timing with a reaction time of 0.2 s on a 1.4 s period gives a large percentage uncertainty in T. Time 20 oscillations, or use a light gate with a data logger.\n- A wire warms as current flows, so its resistance rises and the gradient of R against L comes out too high. Use a small current and switch off between readings.\n- An extension of 3 mm read on a ruler with 1 mm divisions has a percentage uncertainty near 30 %. Use a longer, thinner wire, or measure with a vernier scale or travelling microscope.\n- Only four points over a narrow range leave the gradient poorly defined. Take at least six values spread over the largest range possible and repeat each.\n\nAn anomalous point should be identified, repeated and, if it is still wrong, explained. Further work might test the relationship over a wider range, change another variable such as the amplitude or the material, or measure the same constant by an independent method and compare the two answers."
+    }
+  ],
+  "worked": [
+    {
+      "title": "g and its uncertainty from a pendulum graph",
+      "problem": "A graph of T² against L for a pendulum has a best-fit gradient of 4.02 s² m⁻¹. The worst-fit line has a gradient of 4.18 s² m⁻¹. Use T² = (4π² ÷ g) × L to find g with its uncertainty, and say whether it agrees with 9.81 m s⁻².",
+      "steps": [
+        "Gradient = 4π² ÷ g, so g = 4π² ÷ gradient",
+        "g = 39.48 ÷ 4.02 s² m⁻¹ = 9.82 m s⁻²",
+        "Uncertainty in gradient = 4.18 − 4.02 = 0.16 s² m⁻¹",
+        "Percentage uncertainty = 0.16 ÷ 4.02 × 100 = 4.0 %",
+        "π is exact, so g has the same percentage uncertainty: 4.0 % of 9.82 m s⁻² = 0.39 m s⁻²",
+        "g = 9.8 ± 0.4 m s⁻², which is the range 9.4 to 10.2 m s⁻². The accepted value 9.81 m s⁻² lies inside it, so the result agrees within uncertainty."
+      ],
+      "answer": "g = 9.8 ± 0.4 m s⁻², consistent with 9.81 m s⁻²"
+    },
+    {
+      "title": "Combining uncertainties for a resistivity",
+      "problem": "The gradient of a graph of R against L for a wire is 3.9 Ω m⁻¹ with a percentage uncertainty of 5 %. The diameter of the wire is 0.28 mm ± 0.01 mm. Calculate the resistivity ρ = gradient × A, where A = π d² ÷ 4, with its uncertainty.",
+      "steps": [
+        "A = π d² ÷ 4 = π × (0.28 × 10⁻³ m)² ÷ 4 = 6.16 × 10⁻⁸ m²",
+        "ρ = gradient × A = 3.9 Ω m⁻¹ × 6.16 × 10⁻⁸ m² = 2.40 × 10⁻⁷ Ω m",
+        "Percentage uncertainty in d = 0.01 ÷ 0.28 × 100 = 3.57 %",
+        "A depends on d², so its percentage uncertainty is 2 × 3.57 % = 7.14 %",
+        "Percentage uncertainty in ρ = 5 % + 7.14 % = 12.1 %",
+        "Absolute uncertainty = 12.1 % of 2.40 × 10⁻⁷ Ω m = 3 × 10⁻⁸ Ω m"
+      ],
+      "answer": "ρ = (2.4 ± 0.3) × 10⁻⁷ Ω m"
+    }
+  ],
+  "mistakes": [
+    "Taking the gradient from two data points that are close together. → Use two points on the line of best fit, at least half the length of the line apart, and read their coordinates from the line. A small triangle magnifies reading errors.",
+    "Reading the intercept where the line meets the vertical axis when the horizontal axis does not start at zero. → The line has not reached x = 0 on your graph. Use c = y − m x with a point on the line, or extend the axis and the line.",
+    "Adding the percentage uncertainty of d once for a quantity that depends on d². → Multiply the percentage uncertainty by the power. The area A = π d² ÷ 4 carries twice the percentage uncertainty of d.",
+    "Writing human error as a limitation. → Name the specific source (reaction time on a 1.4 s period), say which way and by how much it affects the result, and give a specific improvement such as timing 20 oscillations.",
+    "Calling a result wrong because it differs from the accepted value. → Compare the percentage difference with the percentage uncertainty. If the difference is smaller, the result agrees within uncertainty."
+  ],
+  "glossary": [
+    {
+      "term": "percentage uncertainty",
+      "definition": "The absolute uncertainty in a measurement divided by the measured value, multiplied by 100.",
+      "markScheme": "Say uncertainty ÷ value × 100. \"Percentage error\" is accepted in many answers; \"percentage difference from the accepted value\" is a different quantity and loses the mark."
+    },
+    {
+      "term": "random error",
+      "definition": "An error that makes repeated readings scatter unpredictably on both sides of the true value.",
+      "markScheme": "Credit \"varies unpredictably, either side of the true value\" and \"reduced by repeating and averaging\". \"A mistake made by the student\" loses the mark."
+    },
+    {
+      "term": "systematic error",
+      "definition": "An error that shifts every reading in the same direction by the same amount or proportion, so repeating and averaging does not remove it.",
+      "markScheme": "Credit \"same direction every time\" with an example such as a zero error. Do not say it is caused only by faulty equipment; a method fault is also systematic."
+    },
+    {
+      "term": "worst-fit line",
+      "definition": "The steepest or shallowest straight line that still fits the data within the uncertainties; its gradient differs from the best-fit gradient by the uncertainty in the gradient.",
+      "markScheme": "Say it is a line that still passes through all the error bars (or the scatter), and that the gradient difference gives the uncertainty."
+    },
+    {
+      "term": "precision",
+      "definition": "How close repeated measurements are to each other, shown by a small spread; it is not the same as being close to the true value.",
+      "markScheme": "Link precision to a small spread of repeated readings. Closeness to the true value is accuracy, and writing that for precision loses the mark."
+    },
+    {
+      "term": "resolution",
+      "definition": "The smallest change in a quantity that an instrument can show.",
+      "markScheme": "Say smallest change or division the instrument can show or detect. \"How accurate the instrument is\" is not the same thing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-practical-analysis-evaluation-01",
+      "type": "mcq",
+      "q": "The period T and length L of a simple pendulum are related by T = 2π √(L ÷ g). Which graph gives a straight line whose gradient depends only on g?",
+      "options": [
+        "T on the vertical axis against L on the horizontal axis",
+        "T on the vertical axis against L² on the horizontal axis",
+        "T² on the vertical axis against L on the horizontal axis",
+        "T² on the vertical axis against √L on the horizontal axis"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Squaring gives T² = (4π² ÷ g) × L, a straight line through the origin with gradient 4π² ÷ g. A graph of T against L is a curve, because T is proportional to √L, which is the most common wrong choice."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-02",
+      "type": "mcq",
+      "q": "A student measures the side of a cube as 2.50 cm ± 0.05 cm and calculates its volume. What is the percentage uncertainty in the volume?",
+      "options": [
+        "6 %",
+        "2 %",
+        "4 %",
+        "0.15 %"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Work out the percentage uncertainty in the side first.",
+        "Volume = side × side × side, so the percentage uncertainty is added three times."
+      ],
+      "why": "The side has a percentage uncertainty of 0.05 ÷ 2.50 × 100 = 2 %. The volume depends on the side cubed, so the percentage is multiplied by 3 to give 6 %. Giving 2 % forgets the power, 4 % squares instead of cubing, and 0.15 % multiplies the absolute uncertainty by 3 and then labels it a percentage."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-03",
+      "type": "mcq",
+      "q": "A student plots T² against L for a pendulum. The line of best fit is straight, but it cuts the T² axis at a positive value instead of passing through the origin. The student had measured L from the pivot to the top of the bob. Which statement is correct?",
+      "options": [
+        "The line shows random error in the timings, and the gradient is wrong as a result",
+        "L was measured too short by a constant amount, which is a systematic error that moves the intercept but not the gradient",
+        "The line shows the amplitude was too large, and the intercept equals 4π² ÷ g",
+        "The line shows T² is not proportional to L, so the pendulum equation does not apply"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The true length is L plus the bob radius, so T² = (4π² ÷ g)(L + r). That is a straight line with the correct gradient and a positive intercept of 4π² r ÷ g. A constant offset in L is systematic. Random errors scatter the points and do not create an intercept."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-04",
+      "type": "numeric",
+      "q": "A best-fit line for T² against L passes through the points (0.20 m, 0.81 s²) and (1.00 m, 4.05 s²). Calculate the gradient of the line.",
+      "answer": 4.05,
+      "unit": "s² m⁻¹",
+      "units": [
+        "s² / m"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "gradient = Δy ÷ Δx",
+        "= (4.05 − 0.81) s² ÷ (1.00 − 0.20) m",
+        "= 4.05 s² m⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Use gradient = change in y ÷ change in x.",
+        "Subtract the smaller values from the larger values."
+      ],
+      "why": "The gradient is the change in y divided by the change in x, using two points on the line. The unit is the unit of y over the unit of x, so s² m⁻¹."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-05",
+      "type": "numeric",
+      "q": "The gradient of a graph of T² against L for a pendulum is 4.05 s² m⁻¹. Use T² = (4π² ÷ g) × L to calculate g.",
+      "answer": 9.747757433174675,
+      "unit": "m s⁻²",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "gradient = 4π² ÷ g",
+        "g = 4π² ÷ gradient",
+        "g = 39.48 ÷ 4.05 = 9.75 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of T² against L equal in terms of g?",
+        "Rearrange gradient = 4π² ÷ g to make g the subject."
+      ],
+      "why": "Matching T² = (4π² ÷ g) × L with y = m x shows that the gradient is 4π² ÷ g, so g = 4π² ÷ gradient. The result is close to 9.81 m s⁻², which is a sensible check."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-06",
+      "type": "numeric",
+      "q": "A resistance is calculated from R = V ÷ I. The voltmeter reading is 6.0 V ± 0.1 V and the ammeter reading is 0.50 A ± 0.02 A. Calculate the percentage uncertainty in R.",
+      "answer": 5.666666666666667,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Percentage uncertainty in V = 0.1 ÷ 6.0 × 100 = 1.67 %",
+        "Percentage uncertainty in I = 0.02 ÷ 0.50 × 100 = 4.0 %",
+        "For a quotient, add the percentages: 1.67 % + 4.0 % = 5.67 %"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Work out the percentage uncertainty in V and in I separately.",
+        "For division, add the percentage uncertainties."
+      ],
+      "why": "For quantities that are multiplied or divided the percentage uncertainties add. Subtracting them (giving 2.3 %) is the usual slip."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-07",
+      "type": "numeric",
+      "q": "For a wire, the resistivity is found from ρ = gradient × π d² ÷ 4, where the gradient of a graph of R against L is 5.6 Ω m⁻¹ ± 0.2 Ω m⁻¹ and the diameter is d = 0.50 mm ± 0.01 mm. Calculate the percentage uncertainty in ρ.",
+      "answer": 7.571428571428572,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in gradient = 0.2 ÷ 5.6 × 100 = 3.57 %",
+        "Percentage uncertainty in d = 0.01 ÷ 0.50 × 100 = 2.0 %",
+        "ρ depends on d², so the contribution from d is 2 × 2.0 % = 4.0 % (π and 4 are exact)",
+        "Total = 3.57 % + 4.0 % = 7.57 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Work out the percentage uncertainty in the gradient and in d.",
+        "Which quantity is squared in ρ = gradient × π d² ÷ 4?",
+        "Double the percentage for d, then add."
+      ],
+      "why": "The diameter appears squared, so its percentage uncertainty counts twice. The constants π and 4 add no uncertainty. The two percentage uncertainties are then added."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-08",
+      "type": "numeric",
+      "q": "A quantity is thought to follow y = k xⁿ. A student plots lg y against lg x and obtains a straight line with a gradient of 2.00 and an intercept of 0.30 on the lg y axis. Calculate the value of k.",
+      "answer": 1.9952623149688795,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "lg y = n lg x + lg k",
+        "The intercept is lg k = 0.30",
+        "k = 10 to the power 0.30 = 2.00"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Take logarithms (base 10) of both sides of y = k xⁿ.",
+        "What does the intercept on the lg y axis equal?",
+        "Undo the logarithm: k = 10 raised to the intercept."
+      ],
+      "why": "Taking logs of y = k xⁿ gives lg y = n lg x + lg k, so the gradient is n (here 2.00) and the intercept is lg k. Then k = 10 to the power 0.30, not 0.30 itself."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-09",
+      "type": "short",
+      "q": "A student times a single swing of a pendulum with a stopwatch and records T = 1.4 s. Reaction time introduces an uncertainty of about 0.2 s into any hand timing. Explain how timing many swings reduces the percentage uncertainty in T, and how T is then found.",
+      "points": [
+        {
+          "text": "The student times a large number of oscillations together, such as 20, instead of one.",
+          "any": [
+            "20",
+            "ten",
+            "10 ",
+            "many",
+            "number of oscillations",
+            "several oscillations",
+            "more oscillations",
+            "multiple oscillations",
+            "whole number of"
+          ]
+        },
+        {
+          "text": "The uncertainty in the total time is still about 0.2 s, but it is divided by a much larger time, so the percentage uncertainty is much smaller.",
+          "any": [
+            "percentage uncertainty",
+            "smaller percentage",
+            "longer time",
+            "larger time",
+            "total time",
+            "same uncertainty",
+            "same absolute",
+            "0.2 s"
+          ]
+        },
+        {
+          "text": "T is found by dividing the total time by the number of oscillations.",
+          "any": [
+            "divide",
+            "÷",
+            "average",
+            "mean",
+            "per oscillation"
+          ]
+        }
+      ],
+      "model": "Time 20 oscillations together. The reaction time uncertainty of about 0.2 s is the same for the total time, but 28 s is much larger than 1.4 s, so the percentage uncertainty falls from about 14 % to about 0.7 %. Then divide the total time by 20 to find T.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "explain",
+      "why": "The hand-timing uncertainty does not grow with the number of swings, so measuring a bigger total time shrinks the percentage uncertainty. Writing \"take more readings\" earns less than saying time several oscillations."
+    },
+    {
+      "id": "phy-as-practical-analysis-evaluation-10",
+      "type": "short",
+      "q": "A student finds g = 9.4 m s⁻² ± 0.3 m s⁻² from a pendulum experiment. The accepted value is 9.81 m s⁻². Evaluate whether the result agrees with the accepted value, and suggest one systematic error that could explain it, with an improvement.",
+      "points": [
+        {
+          "text": "The student's range is 9.1 m s⁻² to 9.7 m s⁻².",
+          "any": [
+            "9.1",
+            "9.7"
+          ]
+        },
+        {
+          "text": "The accepted value lies outside this range, so the result does not agree within the stated uncertainty.",
+          "any": [
+            "outside",
+            "not within",
+            "does not agree",
+            "not consistent",
+            "disagree",
+            "does not lie",
+            "above the range"
+          ]
+        },
+        {
+          "text": "The difference (about 4 %) is larger than the uncertainty (about 3 %), so a systematic error, not just random scatter, is likely.",
+          "any": [
+            "larger than the uncertainty",
+            "greater than the uncertainty",
+            "bigger than the uncertainty",
+            "more than the uncertainty",
+            "exceeds",
+            "percentage difference",
+            "difference is larger",
+            "difference is greater",
+            "not just random",
+            "4 %",
+            "3 %"
+          ]
+        },
+        {
+          "text": "A named systematic cause with an improvement, for example an amplitude that was too large, which lengthens the period, so g is too low. Improve by keeping the swing below about 10°.",
+          "any": [
+            "amplitude",
+            "angle",
+            "10°",
+            "small angle",
+            "fiducial",
+            "equilibrium",
+            "centre of the bob",
+            "string stretch"
+          ]
+        }
+      ],
+      "model": "The result spans 9.1 to 9.7 m s⁻². The accepted 9.81 m s⁻² lies outside this range, so the result is not consistent with it. The percentage difference, about 4 %, exceeds the percentage uncertainty, about 3 %, so a systematic error is likely. For example, a large swing amplitude lengthens the period and makes g too low; keep the angle of swing below about 10°.",
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "evaluate",
+      "why": "A good evaluation uses the numbers: it states the range, compares it with the accepted value and only then proposes a cause. Saying \"human error\" earns no credit."
+    }
+  ]
+}

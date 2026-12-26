@@ -1,0 +1,369 @@
+{
+  "id": "phy-a2-moving-charges-magnetic-field",
+  "title": "Force on a moving charge in magnetic and electric fields",
+  "level": "a2",
+  "summary": "Use F = B q v sin θ to find the force on a moving charge, explain circular motion in a magnetic field with r = m v ÷ (B q), and apply the idea to velocity selectors, Hall probes, mass spectrometers and cyclotrons.",
+  "sections": [
+    {
+      "heading": "The magnetic force on a moving charge",
+      "body": "You have met the force on a current-carrying wire, F = B I L sin θ. A current is a stream of moving charges, so this is the total of the forces on the individual charges. For a single charge q moving at speed v in a uniform magnetic field of flux density B, the force is\n\n**F = B q v sin θ**\n\nwhere θ is the angle between the velocity and the field. The force is largest, F = B q v, when the charge moves at right angles to the field. It is zero when the charge moves along the field (θ = 0° or 180°), and it is zero for a charge at rest, because a stationary charge is not a current.\n\nThe force is at right angles to both the field and the velocity. Use Fleming's left-hand rule: first finger along the field, second finger along the conventional current, thumb gives the force. For a positive charge the conventional current is along its velocity. For a negative charge such as an electron it is opposite to its velocity, so the force is reversed compared with a positive charge moving the same way.\n\nThis equation gives the tesla another meaning: **one tesla is the flux density in which a charge of one coulomb moving at 1 m s⁻¹ at right angles to the field feels a force of one newton**, so 1 T = 1 N s C⁻¹ m⁻¹, the same as 1 N A⁻¹ m⁻¹."
+    },
+    {
+      "heading": "Why the path is a circle",
+      "body": "The magnetic force is always perpendicular to the velocity. A force at right angles to the direction of motion does no work, so it cannot change the kinetic energy or the speed. It changes only the direction of travel. A charged particle that enters a uniform field at right angles to it therefore moves at constant speed along a circular arc, with the magnetic force providing the centripetal force:\n\nB q v = m v² ÷ r\n\nso the radius is\n\n**r = m v ÷ (B q)**\n\nMore momentum (m v) gives a larger circle. A stronger field or larger charge gives a tighter one. The time for one full turn is T = 2π r ÷ v, which becomes\n\n**T = 2π m ÷ (B q)**\n\nThe speed has cancelled, so a faster particle covers a larger circle in exactly the same time. This holds while the speed is much less than the speed of light, and it is the key to the cyclotron.\n\nIf the velocity also has a component along the field, that component is unaffected and the path is a helix. In a bubble chamber, oppositely charged particles curve in opposite directions."
+    },
+    {
+      "heading": "Crossed fields and the velocity selector",
+      "body": "An electric field of strength E exerts a force F = q E on a charge, whether it moves or not, along the field direction for a positive charge. Between two parallel plates with potential difference V and separation d the field is E = V ÷ d.\n\nIn a velocity selector, a uniform electric field and a uniform magnetic field are set at right angles to each other and to the beam, so that the two forces on a charge point in opposite directions. A particle passes straight through only when the forces balance:\n\nq E = B q v, so **v = E ÷ B**\n\nThe charge and the mass cancel. Every particle with this speed goes straight through, whatever its charge or mass. A faster particle has B q v greater than q E and is deflected in the direction of the magnetic force. A slower particle is deflected in the direction of the electric force.\n\nWhen you use E = V ÷ d, convert the separation to metres first: 1.2 kV across 2.0 cm is 6.0 × 10⁴ V m⁻¹, not 600."
+    },
+    {
+      "heading": "The Hall effect and the Hall probe",
+      "body": "Pass a current I through a thin slice of conductor of thickness t and width d, with a magnetic field B at right angles to the broad face of the slice. The moving charge carriers feel the magnetic force B q v and are pushed towards one edge. Charge builds up there and the opposite charge is left on the other edge, which creates a transverse electric field and a small potential difference across the width, the **Hall voltage**.\n\nThe build-up stops when the electric force on a carrier balances the magnetic force. Writing the Hall field as the Hall voltage V divided by the width d, q V ÷ d = B q v. The current is I = n A v q with A = t d, so the drift speed is v = I ÷ (n t d q). Substituting, the width d cancels:\n\n**V = B I ÷ (n t q)**\n\nHere n is the number of charge carriers per unit volume, t is the thickness measured along the field, and q is the charge on each carrier. The Hall voltage is proportional to B when the current is constant, so a Hall probe measures flux density after calibration in a known field. A semiconductor is used because n is far smaller than in a metal, so the voltage is large enough to measure, and the slice is made thin for the same reason. The probe responds only to the component of B at right angles to the slice. The sign of the Hall voltage also shows whether the carriers are positive or negative."
+    },
+    {
+      "heading": "Mass spectrometers and cyclotrons",
+      "body": "In a **mass spectrometer** ions are first sent through a velocity selector so that they all have the same speed v. They then enter a region with a uniform magnetic field and move in a semicircle of radius r = m v ÷ (B q). With the same speed and the same charge, r is proportional to m, so ions of different isotopes land at different points on the detector and their masses can be compared. The distance from entry slit to landing point is 2r.\n\nA **cyclotron** accelerates charged particles in steps. Two hollow D-shaped electrodes (dees) sit in a vacuum in a uniform magnetic field. An alternating p.d. across the gap between them accelerates the particle every time it crosses. Inside a dee there is no electric field, so the path is a semicircle. Because the time for a half-turn, π m ÷ (B q), does not depend on speed, the alternating p.d. can run at a fixed frequency f = B q ÷ (2π m). As the particle speeds up its circle grows, until it reaches the outer edge of the dee with radius R. Then v = B q R ÷ m and the kinetic energy is B² q² R² ÷ (2m).\n\nWhen the speed approaches the speed of light the mass of the particle increases and it drops out of step with the alternating p.d., which is one reason very large accelerators use a different design."
+    },
+    {
+      "heading": "Electric and magnetic forces compared",
+      "body": "- An electric force q E acts on any charge, moving or not. A magnetic force acts only on a moving charge with a velocity component across the field, and is proportional to speed.\n- The electric force is along the field line (reversed for a negative charge). The magnetic force is at right angles to both the field and the velocity.\n- An electric field does work and changes the speed. A magnetic field does no work and changes only the direction.\n- Entering at right angles, a charge follows a parabola in a uniform electric field and a circular arc in a uniform magnetic field.\n\nWhen both fields act, add the forces as vectors. The velocity selector is the case where they cancel."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Radius and period of a proton's orbit",
+      "problem": "A proton moves at 2.4 × 10⁶ m s⁻¹ at right angles to a uniform magnetic field of flux density 0.35 T. Calculate the radius of its path and the time for one revolution. (Proton mass 1.67 × 10⁻²⁷ kg, charge 1.60 × 10⁻¹⁹ C.)",
+      "steps": [
+        "The magnetic force provides the centripetal force: B q v = m v² ÷ r, so r = m v ÷ (B q)",
+        "r = (1.67 × 10⁻²⁷ × 2.4 × 10⁶) ÷ (0.35 × 1.60 × 10⁻¹⁹)",
+        "r = 4.01 × 10⁻²¹ ÷ 5.60 × 10⁻²⁰ = 0.0716 m",
+        "Time for one revolution T = 2π m ÷ (B q)",
+        "T = (2π × 1.67 × 10⁻²⁷) ÷ (0.35 × 1.60 × 10⁻¹⁹) = 1.87 × 10⁻⁷ s"
+      ],
+      "answer": "r = 7.16 cm (0.0716 m), T = 1.9 × 10⁻⁷ s"
+    },
+    {
+      "title": "Using a Hall probe: finding B from the Hall voltage",
+      "problem": "A Hall probe is a slice of semiconductor 0.30 mm thick with 3.0 × 10²² free charge carriers per m³, each of charge 1.60 × 10⁻¹⁹ C. The current through it is 8.0 mA and the Hall voltage is 0.45 mV. Calculate the flux density of the field.",
+      "steps": [
+        "V = B I ÷ (n t q), so B = V n t q ÷ I",
+        "Convert units: V = 0.45 × 10⁻³ V, t = 0.30 × 10⁻³ m, I = 8.0 × 10⁻³ A",
+        "B = (0.45 × 10⁻³ × 3.0 × 10²² × 0.30 × 10⁻³ × 1.60 × 10⁻¹⁹) ÷ (8.0 × 10⁻³)",
+        "B = 0.0810 T"
+      ],
+      "answer": "B = 0.081 T"
+    }
+  ],
+  "mistakes": [
+    "A magnetic field makes a charged particle speed up. → The magnetic force is perpendicular to the velocity, so it does no work. The speed and kinetic energy stay constant and only the direction changes. Only an electric field (or a component of force along the motion) changes the speed.",
+    "A magnetic field acts on any charge, even a stationary one. → F = B q v sin θ is zero when v = 0. A charge that is not moving is not a current, so a magnetic field exerts no force on it.",
+    "Using the left-hand rule for an electron by pointing the second finger along its velocity. → Fleming's rule uses conventional current. An electron moving to the right is a conventional current to the left, so point the finger to the left, or work out the direction for a positive charge and reverse it.",
+    "A heavier ion needs a different electric field to pass straight through a velocity selector. → The balance q E = B q v has q on both sides and no mass in it, so the selected speed is v = E ÷ B for every ion. Mass affects only the orbit radius after the selector, through r = m v ÷ (B q).",
+    "In V = B I ÷ (n t q), t is the width across which the Hall voltage is measured. → The Hall voltage is measured across the width, which cancels. The t is the thickness measured along the field. A thinner slice gives a larger Hall voltage for the same current."
+  ],
+  "glossary": [
+    {
+      "term": "magnetic flux density (B)",
+      "definition": "The strength of a magnetic field, defined by the force on a conductor: the force per unit length per unit current on a straight wire carrying current at right angles to the field.",
+      "markScheme": "Say \"force per unit current per unit length\" and \"at right angles to the field\". Saying only \"the strength of the field\" or \"force per unit area\" does not earn the mark."
+    },
+    {
+      "term": "tesla (T)",
+      "definition": "The unit of magnetic flux density: the flux density of a field in which a wire 1 m long carrying 1 A at right angles to the field feels a force of 1 N.",
+      "markScheme": "Give all three quantities (1 m, 1 A, 1 N) and the right angle. Writing 1 T = 1 N A⁻¹ m⁻¹ also earns credit."
+    },
+    {
+      "term": "Hall voltage",
+      "definition": "The small potential difference across the width of a slice carrying a current in a magnetic field, caused by the magnetic force pushing charge carriers to one edge.",
+      "markScheme": "Mention charge carriers deflected to one side and the transverse electric field that builds up. A voltage \"along the slice\" or \"caused by the current\" loses the mark."
+    },
+    {
+      "term": "velocity selector",
+      "definition": "An arrangement of uniform electric and magnetic fields at right angles, set so that only charged particles of speed v = E ÷ B pass through undeflected.",
+      "markScheme": "State that the electric and magnetic forces are equal and opposite and give v = E ÷ B. The answer should not depend on charge or mass."
+    },
+    {
+      "term": "mass spectrometer",
+      "definition": "An instrument that separates ions by mass: ions of one speed move in semicircles in a magnetic field, with radius r = m v ÷ (B q), and land at different places.",
+      "markScheme": "Link radius to mass at fixed speed and charge. \"It weighs atoms\" without the field and the radius earns nothing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-01",
+      "type": "mcq",
+      "q": "A proton travels in a vacuum along the direction of a uniform magnetic field. What is the magnetic force on it?",
+      "options": [
+        "There is no magnetic force, because sin θ = 0 when the velocity is along the field",
+        "A force of B q v at right angles to the field",
+        "A force of B q v along the direction of the field",
+        "A force of B q v opposite to the velocity"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "F = B q v sin θ and θ = 0° here, so F = 0. The tempting second option uses F = B q v and forgets the sin θ factor: the force is greatest only when the velocity is at right angles to the field."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-02",
+      "type": "mcq",
+      "q": "A charged particle moves in a circle in a uniform magnetic field. Its speed is doubled and the field does not change (speeds are much less than the speed of light). Which row describes the new circular path?",
+      "options": [
+        "The radius is doubled and the time for one turn is doubled",
+        "The radius is doubled and the time for one turn is unchanged",
+        "The radius is unchanged and the time for one turn is halved",
+        "The radius is four times larger and the time for one turn is unchanged"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "r = m v ÷ (B q) is proportional to v, so r doubles. T = 2π m ÷ (B q) does not contain v, so T is unchanged: the particle travels twice as far at twice the speed. The first option assumes that a bigger circle takes longer.",
+      "hints": [
+        "Which of r = m v ÷ (B q) and T = 2π m ÷ (B q) contains v?"
+      ]
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-03",
+      "type": "mcq",
+      "q": "A beam of ions of the same speed, but with different masses and charges, enters a region where uniform electric and magnetic fields are set at right angles to each other and to the beam. The fields are adjusted so that ions of that speed would pass straight through. Which ions go straight through?",
+      "options": [
+        "Only the ions with the largest charge",
+        "Only the ions with the smallest mass",
+        "None, because ions of different mass are deflected by different amounts",
+        "All of them, because q E = B q v does not depend on mass or charge"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The condition q E = B q v gives v = E ÷ B, with q cancelling and no mass in it. Any ion with this speed is undeflected. The option saying that none pass confuses the selector with the later semicircle, where r = m v ÷ (B q) does depend on mass."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-04",
+      "type": "mcq",
+      "q": "Two Hall probes are made from the same semiconductor and carry the same current in the same magnetic field. The second slice is twice as thick as the first and has the same width. How does the Hall voltage of the second probe compare with that of the first?",
+      "options": [
+        "Twice as large",
+        "Four times as large",
+        "Half as large",
+        "The same"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "V = B I ÷ (n t q), so V is inversely proportional to the thickness t. Doubling t halves the Hall voltage. A thicker slice has more carriers across its cross-section, so the same current means a lower drift speed and a smaller magnetic force on each carrier."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-05",
+      "type": "numeric",
+      "q": "An electron moves at 4.0 × 10⁶ m s⁻¹ at right angles to a uniform magnetic field of flux density 0.050 T. Calculate the magnitude of the magnetic force on the electron. (Electron charge magnitude 1.60 × 10⁻¹⁹ C.) Give your answer in newtons.",
+      "answer": 3.2e-14,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "F = B q v sin θ with θ = 90°, so sin θ = 1",
+        "F = 0.050 × 1.60 × 10⁻¹⁹ × 4.0 × 10⁶",
+        "F = 3.2 × 10⁻¹⁴ N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation gives the force on a moving charge in a magnetic field?",
+        "What is sin 90°?"
+      ],
+      "why": "The electron moves at right angles to the field, so sin θ = 1 and F = B q v. Always check that sin θ is included: here θ = 90°, so it equals 1."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-06",
+      "type": "numeric",
+      "q": "A proton moves at 1.2 × 10⁶ m s⁻¹ at right angles to a uniform magnetic field of flux density 0.40 T. Calculate the radius of its circular path in centimetres. (Proton mass 1.67 × 10⁻²⁷ kg, charge 1.60 × 10⁻¹⁹ C.)",
+      "answer": 3.1312500000000005,
+      "unit": "cm",
+      "units": [
+        "cm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "B q v = m v² ÷ r, so r = m v ÷ (B q)",
+        "r = (1.67 × 10⁻²⁷ × 1.2 × 10⁶) ÷ (0.40 × 1.60 × 10⁻¹⁹)",
+        "r = 0.0313 m = 3.13 cm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Equate the magnetic force to the centripetal force m v² ÷ r.",
+        "Rearrange for r, then convert metres to centimetres."
+      ],
+      "why": "The magnetic force is the centripetal force, which gives r = m v ÷ (B q). The answer in metres is 0.0313 m; multiply by 100 to give centimetres. Forgetting the conversion gives an answer 100 times too small."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-07",
+      "type": "numeric",
+      "q": "Two parallel plates 2.0 cm apart have a potential difference of 1.2 kV between them, which produces a uniform electric field. A uniform magnetic field of flux density 0.15 T acts at right angles to this electric field and to the beam. Calculate the speed of the charged particles that pass undeflected through the plates, in m s⁻¹.",
+      "answer": 400000.0,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = V ÷ d = 1200 ÷ 0.020 = 6.0 × 10⁴ V m⁻¹",
+        "Undeflected when q E = B q v, so v = E ÷ B",
+        "v = 6.0 × 10⁴ ÷ 0.15 = 4.0 × 10⁵ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the electric field strength first, using E = V ÷ d in V m⁻¹.",
+        "Set the electric and magnetic forces equal."
+      ],
+      "why": "Convert the p.d. and the separation to SI units before finding E = V ÷ d. The charge cancels from q E = B q v, so the speed is the same for every charge and mass."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-08",
+      "type": "numeric",
+      "q": "A Hall probe is a slice of semiconductor of thickness 0.50 mm with 2.0 × 10²² charge carriers per m³, each of charge 1.60 × 10⁻¹⁹ C. It carries a current of 5.0 mA in a magnetic field of flux density 0.080 T at right angles to the slice. Calculate the Hall voltage in millivolts.",
+      "answer": 0.25000000000000006,
+      "unit": "mV",
+      "units": [
+        "mV"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "V = B I ÷ (n t q)",
+        "Convert: I = 5.0 × 10⁻³ A, t = 0.50 × 10⁻³ m",
+        "V = (0.080 × 5.0 × 10⁻³) ÷ (2.0 × 10²² × 0.50 × 10⁻³ × 1.60 × 10⁻¹⁹)",
+        "V = 2.5 × 10⁻⁴ V = 0.25 mV"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use V = B I ÷ (n t q) with every quantity in SI units.",
+        "Convert the answer from volts to millivolts at the end."
+      ],
+      "why": "With the thickness in metres and the current in amperes, V = 2.5 × 10⁻⁴ V. Leaving t in millimetres would make the answer 1000 times too large."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-09",
+      "type": "numeric",
+      "q": "Protons in a cyclotron move in a uniform magnetic field of flux density 1.2 T and leave the machine at a radius of 0.50 m. Calculate the maximum kinetic energy of the protons in MeV. (Proton mass 1.67 × 10⁻²⁷ kg, charge 1.60 × 10⁻¹⁹ C, 1 MeV = 1.60 × 10⁻¹³ J.)",
+      "answer": 17.245508982035922,
+      "unit": "MeV",
+      "units": [
+        "MeV"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Exit speed from r = m v ÷ (B q): v = B q r ÷ m",
+        "v = (1.2 × 1.60 × 10⁻¹⁹ × 0.50) ÷ (1.67 × 10⁻²⁷) = 5.75 × 10⁷ m s⁻¹",
+        "Ek = ½ m v² = 0.5 × 1.67 × 10⁻²⁷ × (5.75 × 10⁷)² = 2.76 × 10⁻¹² J",
+        "Ek = 2.76 × 10⁻¹² ÷ (1.60 × 10⁻¹³) = 17.2 MeV"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange r = m v ÷ (B q) for the speed.",
+        "Use Ek = ½ m v², then divide by the joules in one MeV."
+      ],
+      "why": "Find the speed from the radius, then the kinetic energy, then convert joules to MeV. The speed is about 0.19 of the speed of light, so ignoring relativity is reasonable here."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-10",
+      "type": "short",
+      "q": "A magnetic field acts on a charged particle moving at right angles to it. Explain why the speed of the particle does not change.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The magnetic force is perpendicular to the velocity (to the direction of motion).",
+          "any": [
+            "perpendicular",
+            "right angles",
+            "90"
+          ]
+        },
+        {
+          "text": "So no work is done on the particle, its kinetic energy is unchanged and only its direction changes.",
+          "any": [
+            "no work",
+            "does no work",
+            "kinetic energy",
+            "direction",
+            "no energy"
+          ]
+        }
+      ],
+      "model": "The magnetic force on a moving charge acts at right angles to its velocity. A force at right angles to the motion does no work, so the kinetic energy and speed stay the same and only the direction of travel changes.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two ideas are needed: the force is at right angles to the motion, and that means no work is done. Saying only that the field is \"not strong enough\" to change the speed is a common wrong answer."
+    },
+    {
+      "id": "phy-a2-moving-charges-magnetic-field-11",
+      "type": "short",
+      "q": "Describe how a mass spectrometer that uses a velocity selector is able to separate singly charged ions of two isotopes of the same element.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The ions first pass through a velocity selector (crossed electric and magnetic fields), so they all leave with the same speed v = E ÷ B.",
+          "any": [
+            "velocity selector",
+            "same speed",
+            "crossed",
+            "e ÷ b",
+            "e/b",
+            "single speed",
+            "one speed"
+          ]
+        },
+        {
+          "text": "In a uniform magnetic field the ions move in semicircles with radius r = m v ÷ (B q).",
+          "any": [
+            "semicircle",
+            "semi-circle",
+            "circular",
+            "circle",
+            "mv",
+            "m v",
+            "arc"
+          ]
+        },
+        {
+          "text": "The radius is larger for the ion with the larger mass (same v and q), so the isotopes arrive at different positions on the detector.",
+          "any": [
+            "larger mass",
+            "heavier",
+            "greater mass",
+            "larger radius",
+            "greater radius",
+            "bigger radius",
+            "different radius",
+            "different position",
+            "different place",
+            "further"
+          ]
+        }
+      ],
+      "model": "The ions pass through a velocity selector so that they all have the same speed. They then move in a uniform magnetic field, following semicircles of radius r = m v ÷ (B q). With the same speed and charge, the ion with the larger mass has the larger radius, so the isotopes strike the detector at different points.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three separate ideas earn the marks: same speed from the selector, circular path in the magnetic field, and radius proportional to mass. The usual slip is to say the lighter ion is deflected less or travels slower, without saying what keeps the speed the same."
+    }
+  ]
+}

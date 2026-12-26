@@ -1,0 +1,413 @@
+{
+  "id": "phy-density",
+  "title": "Density",
+  "level": "igcse",
+  "summary": "Calculate density from mass and volume, convert between g cm⁻³ and kg m⁻³, measure the density of solids and liquids, and decide whether an object floats or sinks.",
+  "sections": [
+    {
+      "heading": "What density tells you",
+      "body": "Density describes how much mass is packed into a given volume. A block of lead feels much heavier than a block of polystyrene of the same size, because the lead has a higher **density**: its particles are heavier and more closely packed. Density is a property of the material, not of the shape or the size of the sample. A tiny lead pellet and a huge lead block have the same density, since doubling the volume doubles the mass too.\n\nThe symbol for density is ρ (the Greek letter rho) and the equation is\n\n**density = mass ÷ volume**, or ρ = m ÷ V\n\nThe SI unit is the kilogram per cubic metre (kg m⁻³), where mass is in kg and volume in m³. In the laboratory it is often more convenient to use grams and cubic centimetres, so the unit is g cm⁻³.\n\nSome values you should recognise (the first figure is in kg m⁻³, the second in g cm⁻³):\n\n- air: about 1.2 kg m⁻³ (0.0012 g cm⁻³)\n- cooking oil: about 920 kg m⁻³ (0.92 g cm⁻³)\n- ice: about 920 kg m⁻³ (0.92 g cm⁻³)\n- water: 1000 kg m⁻³ (1.0 g cm⁻³)\n- aluminium: about 2700 kg m⁻³ (2.7 g cm⁻³)\n- iron or steel: about 7800 kg m⁻³ (7.8 g cm⁻³)\n- copper: about 8900 kg m⁻³ (8.9 g cm⁻³)\n- mercury: about 13 600 kg m⁻³ (13.6 g cm⁻³)\n\nGases have much lower densities than solids and liquids, because their particles are far apart. The density of water is worth remembering: 1.0 g cm⁻³ means that 1 cm³ of water has a mass of 1.0 g."
+    },
+    {
+      "heading": "Using the equation and converting units",
+      "body": "The equation can be rearranged to give any of the three quantities:\n\n- density ρ = m ÷ V\n- mass m = ρ × V\n- volume V = m ÷ ρ\n\nThe units must match. If the mass is in kg, the volume must be in m³ and the density comes out in kg m⁻³. If the mass is in g, the volume in cm³ gives g cm⁻³. A mix, such as grams with m³, produces nonsense.\n\nTo change between the two units, remember that 1 g = 10⁻³ kg and 1 cm³ = 10⁻⁶ m³. So 1 g cm⁻³ = 10⁻³ kg ÷ 10⁻⁶ m³ = 1000 kg m⁻³. To convert from g cm⁻³ to kg m⁻³, multiply by 1000. To convert the other way, divide by 1000. For example, 2.7 g cm⁻³ = 2700 kg m⁻³, and 13 600 kg m⁻³ = 13.6 g cm⁻³.\n\nVolume units are another common trap. 1 m³ = 10⁶ cm³ (not 100 or 1000), and 1 litre = 1000 cm³ = 10⁻³ m³. For a cuboid the volume is length × width × height. For a cylinder it is the area of the circular end multiplied by the length, V = π r² × length, where r is the radius, which is half of the diameter."
+    },
+    {
+      "heading": "Measuring the density of solids and liquids",
+      "body": "Whatever the object, the method is to measure the mass and the volume separately and then calculate. The difference lies in how the volume is found.\n\n**A regular solid** (such as a cuboid or a cylinder). Measure the mass with a balance. Measure the dimensions with a ruler, or with callipers or a micrometer for small objects, and calculate the volume from them. Measure each dimension more than once, and take a mean.\n\n**An irregular solid** (such as a stone). Measure the mass with a balance. To find the volume, use the **displacement method**. Half fill a measuring cylinder with water and record the volume. Lower the stone in carefully on a thread, so that it is fully covered and no water splashes out, and record the new volume. The volume of the stone is the final reading minus the initial reading. For a large object, you can lower it into a full displacement (eureka) can and collect the water that spills into a measuring cylinder. A solid that floats can be pushed under with a thin rod or weighed down by a heavy object of known volume.\n\n**A liquid.** Find the mass of an empty measuring cylinder. Pour in some of the liquid, read the volume with your eye level with the meniscus, and find the mass of the cylinder and the liquid together. The mass of the liquid is the difference between the two masses.\n\nEach method has its own sources of error. The usual ones are air bubbles sticking to a solid, which make the apparent volume too big, and parallax errors when reading the cylinder. Reading the volume to the nearest cm³ on a small solid causes a large percentage error, so use a tall thin cylinder with a fine scale and a solid that changes the level by a reasonable amount."
+    },
+    {
+      "heading": "Floating and sinking",
+      "body": "Whether something floats or sinks in a fluid depends on a comparison of **densities**, not on which has the greater mass or weight.\n\n- If an object is **less dense** than the fluid, it **floats**, and it sits partly out of the fluid.\n- If it is **more dense** than the fluid, it **sinks**.\n- If it has the **same** density as the fluid, it stays suspended where it is placed.\n\nIce has a density of 920 kg m⁻³, which is less than that of water (1000 kg m⁻³), so ice floats with most of it under the surface. Cooking oil floats on water for the same reason. A steel ball bearing, 7800 kg m⁻³, sinks in water but floats on mercury, which has a density of 13 600 kg m⁻³.\n\nA steel ship is made from a material that is denser than water, so why does it float? The important density is the **average density** of the whole ship, including the large volume of air inside the hull. That is much less than the density of water. A submarine floats or sinks by changing its average density: pumping water into its tanks makes it denser than the sea water so it dives, and blowing the water out with compressed air makes it less dense so that it rises.\n\nOn the other hand, a huge floating log and a tiny pin illustrate that mass is not what matters. The log is heavy but less dense than water, so it floats. The pin is light but denser than water, so it sinks."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Density of a regular block in two units",
+      "problem": "A rectangular metal block measures 4.0 cm by 5.0 cm by 6.0 cm and has a mass of 324 g. Calculate its density in g cm⁻³ and in kg m⁻³.",
+      "steps": [
+        "Volume = 4.0 cm × 5.0 cm × 6.0 cm = 120 cm³",
+        "Density = mass ÷ volume = 324 g ÷ 120 cm³ = 2.7 g cm⁻³",
+        "Convert: 2.7 g cm⁻³ × 1000 = 2700 kg m⁻³"
+      ],
+      "answer": "2.7 g cm⁻³ = 2700 kg m⁻³"
+    },
+    {
+      "title": "Volume from mass and density",
+      "problem": "Ethanol has a density of 790 kg m⁻³. Calculate the volume of 2.0 kg of ethanol in m³ and in cm³.",
+      "steps": [
+        "Rearrange ρ = m ÷ V to give V = m ÷ ρ",
+        "V = 2.0 kg ÷ 790 kg m⁻³ = 2.53 × 10⁻³ m³",
+        "1 m³ = 10⁶ cm³, so V = 2.53 × 10⁻³ × 10⁶ = 2530 cm³ (about 2.5 litres)"
+      ],
+      "answer": "2.5 × 10⁻³ m³ (2500 cm³)"
+    },
+    {
+      "title": "An irregular object by displacement",
+      "problem": "A stone has a mass of 156 g. When it is lowered into a measuring cylinder, the water level rises from 50 cm³ to 70 cm³. Calculate the density of the stone.",
+      "steps": [
+        "Volume of stone = 70 cm³ − 50 cm³ = 20 cm³",
+        "Density = mass ÷ volume = 156 g ÷ 20 cm³",
+        "Density = 7.8 g cm⁻³ (or 7800 kg m⁻³)"
+      ],
+      "answer": "7.8 g cm⁻³"
+    }
+  ],
+  "mistakes": [
+    "The heavier object has the higher density. → Density depends on mass and volume together. A large block of wood can be heavier than a small lead weight but has a much lower density.",
+    "A big piece of a material has a greater density than a small piece. → Density is a property of the material. A sample of twice the volume also has twice the mass, so the ratio stays the same.",
+    "1 g cm⁻³ = 1 kg m⁻³. → 1 g cm⁻³ is 1000 kg m⁻³. Multiply by 1000 to go from g cm⁻³ to kg m⁻³. Water is 1.0 g cm⁻³ and 1000 kg m⁻³.",
+    "Using a mass in grams with a volume in m³, or a mass in kg with a volume in cm³. → The units must match: kg with m³, or g with cm³. Convert one of them first.",
+    "Taking the volume of the stone as the final water level reading. → The volume of the stone is the rise in the level: final reading − initial reading.",
+    "An object floats because it is light. → It floats because its average density is less than the density of the fluid. A steel ship is very heavy but floats, because it encloses a large volume of air."
+  ],
+  "glossary": [
+    {
+      "term": "density",
+      "definition": "The mass of a substance per unit volume: density = mass ÷ volume. It is measured in kg m⁻³ or g cm⁻³.",
+      "markScheme": "\"Mass per unit volume\" or \"mass ÷ volume\". \"How heavy something is\" loses the mark."
+    },
+    {
+      "term": "displacement method",
+      "definition": "Finding the volume of an irregular solid from the volume of liquid it pushes aside when it is fully submerged.",
+      "markScheme": "Say that the volume of the solid equals the rise in the liquid level (final volume − initial volume)."
+    },
+    {
+      "term": "meniscus",
+      "definition": "The curved surface of a liquid in a narrow tube, such as the surface of water in a measuring cylinder.",
+      "markScheme": "Water volume is read at the bottom of the curve with the eye level with it. Reading the top of the curve loses the mark."
+    },
+    {
+      "term": "average density",
+      "definition": "The total mass of an object divided by its total volume, including any air or empty spaces inside it.",
+      "markScheme": "Total mass ÷ total volume, including the air in the hull. An object floats if its average density is less than that of the fluid."
+    },
+    {
+      "term": "floating",
+      "definition": "An object floats on a fluid when its average density is less than the density of the fluid.",
+      "markScheme": "Compare densities. Statements about \"lighter\" objects floating, with no mention of density, do not score."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-density-01",
+      "type": "mcq",
+      "q": "A small cube of copper and a much larger cube of copper are both at room temperature. Which statement is correct?",
+      "options": [
+        "The larger cube has the greater density",
+        "The smaller cube has the greater density",
+        "The cubes have the same density",
+        "The densities cannot be compared without knowing their weights"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Density is a property of the material. A larger piece has proportionally more mass, so mass ÷ volume stays the same. The first option confuses density with mass."
+    },
+    {
+      "id": "phy-density-02",
+      "type": "mcq",
+      "q": "A solid has a density of 0.80 g cm⁻³. In which of these liquids would it sink?",
+      "options": [
+        "water, density 1.0 g cm⁻³",
+        "olive oil, density 0.92 g cm⁻³",
+        "mercury, density 13.6 g cm⁻³",
+        "petrol, density 0.70 g cm⁻³"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "An object sinks in a fluid that is less dense than itself, and petrol (0.70) is less dense than the solid (0.80). In each of the other liquids the solid is less dense than the liquid, so it floats."
+    },
+    {
+      "id": "phy-density-03",
+      "type": "mcq",
+      "q": "Cooking oil (density 0.90 g cm⁻³) floats on water (density 1.0 g cm⁻³). A small plastic bead of density 0.95 g cm⁻³ is dropped into a beaker holding a layer of oil on top of a layer of water. Where does it come to rest?",
+      "options": [
+        "At the very bottom of the beaker",
+        "On top of the oil layer, at the surface",
+        "At the boundary between the oil and the water",
+        "Halfway down inside the oil layer"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "The bead is denser than the oil, so it sinks through it. It is less dense than the water, so it cannot sink into it. It therefore rests on the water, at the boundary between the two layers."
+    },
+    {
+      "id": "phy-density-04",
+      "type": "numeric",
+      "q": "A block has a mass of 240 g and a volume of 80 cm³. Calculate the density of the block in g cm⁻³.",
+      "answer": 3,
+      "unit": "g cm⁻³",
+      "units": [
+        "g/cm³"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "ρ = m ÷ V",
+        "ρ = 240 g ÷ 80 cm³",
+        "ρ = 3.0 g cm⁻³"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use density = mass ÷ volume."
+      ],
+      "why": "Divide the mass by the volume. With the mass in g and the volume in cm³, the density comes out directly in g cm⁻³."
+    },
+    {
+      "id": "phy-density-05",
+      "type": "numeric",
+      "q": "A rectangular block of aluminium measures 2.0 cm by 3.0 cm by 10 cm. The density of aluminium is 2.7 g cm⁻³. Calculate the mass of the block.",
+      "answer": 162,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Volume = 2.0 × 3.0 × 10 = 60 cm³",
+        "m = ρ × V = 2.7 g cm⁻³ × 60 cm³",
+        "m = 162 g (160 g to 2 s.f.)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the volume of the cuboid first.",
+        "Rearrange ρ = m ÷ V to make m the subject."
+      ],
+      "why": "The volume is 60 cm³, and the mass is density × volume = 162 g. The answer is given in grams because the density was in g cm⁻³."
+    },
+    {
+      "id": "phy-density-06",
+      "type": "numeric",
+      "q": "A liquid has a mass of 0.45 kg and a volume of 500 cm³. Calculate its density in kg m⁻³.",
+      "answer": 900,
+      "unit": "kg m⁻³",
+      "units": [
+        "kg/m³"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Volume = 500 cm³ = 500 × 10⁻⁶ m³ = 5.0 × 10⁻⁴ m³",
+        "ρ = m ÷ V = 0.45 kg ÷ 5.0 × 10⁻⁴ m³",
+        "ρ = 900 kg m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The answer must be in kg m⁻³, so the volume has to be in m³.",
+        "1 cm³ = 10⁻⁶ m³."
+      ],
+      "why": "Convert the volume to m³ before dividing. Dividing 0.45 by 500 gives 9.0 × 10⁻⁴, which is the wrong size because the units do not match."
+    },
+    {
+      "id": "phy-density-07",
+      "type": "numeric",
+      "q": "A stone has a mass of 0.39 kg. It is lowered into a measuring cylinder, and the water level rises from 250 cm³ to 400 cm³. Calculate the density of the stone in kg m⁻³.",
+      "answer": 2600,
+      "unit": "kg m⁻³",
+      "units": [
+        "kg/m³"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Volume of stone = 400 − 250 = 150 cm³ = 150 × 10⁻⁶ m³ = 1.5 × 10⁻⁴ m³",
+        "ρ = m ÷ V = 0.39 kg ÷ 1.5 × 10⁻⁴ m³",
+        "ρ = 2600 kg m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The volume of the stone is the rise in the water level.",
+        "Convert cm³ to m³ before you divide, because the mass is in kg."
+      ],
+      "why": "The stone's volume is the difference between the readings, 150 cm³. Using 400 cm³ as the volume gives 975 kg m⁻³, which is a typical slip."
+    },
+    {
+      "id": "phy-density-08",
+      "type": "numeric",
+      "q": "A solid metal cylinder has a diameter of 4.0 cm, a length of 10.0 cm and a mass of 0.90 kg. Calculate the density of the metal in kg m⁻³. (Volume of a cylinder = π × r² × length.)",
+      "answer": 7161.97243914,
+      "unit": "kg m⁻³",
+      "units": [
+        "kg/m³"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Radius = 4.0 ÷ 2 = 2.0 cm = 0.020 m and length = 0.100 m",
+        "V = π × (0.020 m)² × 0.100 m = 1.26 × 10⁻⁴ m³",
+        "ρ = m ÷ V = 0.90 kg ÷ 1.26 × 10⁻⁴ m³ = 7200 kg m⁻³ (to 2 significant figures)"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The equation needs the radius, and the diameter is given.",
+        "Convert the lengths to metres before you work out the volume.",
+        "Then divide the mass by the volume."
+      ],
+      "why": "The radius is half of the diameter, and 2.0 cm must be converted to 0.020 m. Using the diameter instead of the radius makes the volume four times too big, which gives a density of only 1800 kg m⁻³."
+    },
+    {
+      "id": "phy-density-09",
+      "type": "short",
+      "q": "Explain why a piece of wood floats on water but a stone of the same size sinks.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The wood has a lower density than water, so it floats.",
+          "any": [
+            "less dense",
+            "lower density",
+            "smaller density",
+            "density is less",
+            "density is lower",
+            "density of the wood"
+          ]
+        },
+        {
+          "text": "The stone has a higher density than water, so it sinks.",
+          "any": [
+            "more dense",
+            "denser",
+            "greater density",
+            "higher density",
+            "bigger density",
+            "density is greater",
+            "density is higher"
+          ]
+        }
+      ],
+      "model": "The wood is less dense than water, so it floats. The stone is more dense than water, so it sinks. The mass or weight of the objects is not the reason.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Compare the densities of both objects with the density of water. Answers that say that wood is \"lighter\" without mentioning density do not score."
+    },
+    {
+      "id": "phy-density-10",
+      "type": "short",
+      "q": "Describe how to find the density of a small irregular stone, using a balance, a measuring cylinder, some water and a thread.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Measure the mass of the stone using the balance.",
+          "any": [
+            "balance",
+            "mass of the stone",
+            "weigh",
+            "scales",
+            "measure the mass"
+          ]
+        },
+        {
+          "text": "Half fill the measuring cylinder with water and record the volume.",
+          "any": [
+            "half fill",
+            "fill the measuring cylinder",
+            "fill the cylinder",
+            "initial volume",
+            "starting volume",
+            "volume of water",
+            "record the volume",
+            "read the volume"
+          ]
+        },
+        {
+          "text": "Lower the stone into the water on the thread and record the new volume; the volume of the stone is the difference between the two readings.",
+          "any": [
+            "lower the stone",
+            "lower it",
+            "difference",
+            "final volume",
+            "new volume",
+            "rise",
+            "subtract",
+            "displaced",
+            "displacement"
+          ]
+        },
+        {
+          "text": "Calculate density = mass ÷ volume.",
+          "any": [
+            "mass ÷ volume",
+            "mass divided by volume",
+            "mass/volume",
+            "density = mass",
+            "divide the mass",
+            "m ÷ v",
+            "÷"
+          ]
+        }
+      ],
+      "model": "Measure the mass of the stone on a balance. Half fill a measuring cylinder with water and record the volume. Lower the stone into the water on a thread, making sure it is fully covered, and record the new volume. The volume of the stone is the final volume minus the initial volume. Calculate the density using density = mass ÷ volume.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The four marks are the mass, the starting volume, the new volume and the subtraction, and the final calculation. Reading the meniscus at eye level is a good extra point, and repeating the measurements improves reliability."
+    },
+    {
+      "id": "phy-density-11",
+      "type": "short",
+      "q": "A ship built from steel plates floats on water, but a solid steel ball bearing sinks. Explain why the ship floats although steel is denser than water.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Steel is denser than water, so a solid piece of steel (a ball bearing) sinks.",
+          "any": [
+            "steel is denser",
+            "steel is more dense",
+            "denser than water",
+            "more dense than water",
+            "higher density than water"
+          ]
+        },
+        {
+          "text": "The ship's hull encloses a large volume of air, so the total volume of the ship is very large compared with the mass of steel.",
+          "any": [
+            "air",
+            "hollow",
+            "large volume",
+            "enclose",
+            "empty space",
+            "cargo space"
+          ]
+        },
+        {
+          "text": "The average density of the whole ship is less than the density of water, so it floats.",
+          "any": [
+            "average density",
+            "overall density",
+            "total density",
+            "density of the ship is less",
+            "less dense than water",
+            "lower density than water",
+            "density is less than"
+          ]
+        }
+      ],
+      "model": "Steel is denser than water, so a ball bearing sinks. The ship is hollow: its hull encloses a very large volume of air. The ship's total mass is divided by this large volume, so its average density is less than the density of water and it floats.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The key idea is average density: the ship plus the air inside it. Saying that the ship floats because it is \"bigger\" or because of its shape alone earns no marks."
+    }
+  ]
+}

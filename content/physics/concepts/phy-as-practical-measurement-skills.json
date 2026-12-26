@@ -1,0 +1,409 @@
+{
+  "id": "phy-as-practical-measurement-skills",
+  "title": "Practical skills: manipulation and measurement",
+  "level": "as",
+  "summary": "Choose suitable instruments and ranges, read and record measurements to the right precision, correct zero errors and reduce uncertainties by good technique.",
+  "sections": [
+    {
+      "heading": "Choosing apparatus and understanding resolution",
+      "body": "A good practical starts with choosing the right instrument for the size of the quantity. The **resolution** of an instrument is the smallest change it can show: the smallest division on an analogue scale, or the last digit on a digital display. A useful rule is that the resolution should be small compared with the quantity you measure. A rule with a resolution of 1 mm is fine for a length of 80 cm, because the reading is uncertain by about 0.1 %. It is useless for the diameter of a wire that is 0.5 mm across.\n\nThe uncertainty in a single reading is usually taken as half of the smallest division for a careful reading on an analogue scale, or one whole division when the scale is hard to read or the thing you measure has a blurred edge. For a digital display it is one in the last digit. State the choice that you make. When a measurement is the difference between two readings, such as a length with both ends read on a rule, the uncertainties of the two readings add. The **percentage uncertainty** shows whether a measurement is good enough:\n\n**percentage uncertainty = (absolute uncertainty ÷ measured value) × 100 %**\n\nThe same absolute uncertainty is a much larger percentage of a small quantity than of a large one, so use the instrument with the smallest suitable resolution and make the measured quantity as large as you can."
+    },
+    {
+      "heading": "Instruments for length, mass, time, angle and temperature",
+      "body": "- **Metre rule** (resolution 1 mm): for lengths from about 1 cm to 1 m. Put your eye directly above the mark, to avoid parallax. Do not start measuring from the very end of the rule, which may be worn. Start at the 10 cm or 0 cm mark and subtract.\n- **Vernier calipers** (resolution typically 0.1 mm, or 0.05 mm on some): for lengths up to about 15 cm. The reading is the main scale reading, up to the zero of the vernier, plus the vernier division that lines up with a main scale line. Suitable for the diameter of a cylinder or the internal diameter of a tube.\n- **Micrometer screw gauge** (resolution 0.01 mm): for small thicknesses, such as the diameter of a wire. Turn the ratchet and not the thimble, so that the force is the same every time and the wire is not squashed. Read the sleeve (to 0.5 mm) and the thimble (hundredths of a millimetre).\n- **Balance:** a digital balance (resolution 0.01 g or 0.1 g) should be zeroed with nothing on it. Use the tare function to remove the mass of a container.\n- **Stopwatch** (digital, 0.01 s): the display resolution is not what limits the accuracy. Your reaction time, around 0.2 s, is the main uncertainty in the total time.\n- **Protractor** (1°): put the centre on the pivot point, and read from the line, not the thick edge.\n- **Thermometer** (1 °C or 0.5 °C): read at eye level, wait for the reading to settle, and stir liquids so that the temperature is uniform.\n\nChoose by comparing what you need with the resolution. A wire of diameter 0.50 mm measured with vernier calipers to ±0.05 mm has a 10 % uncertainty, and with a micrometer to ±0.005 mm it has only 1 %."
+    },
+    {
+      "heading": "Electrical meters and the oscilloscope",
+      "body": "An **ammeter** is connected in series, and a **voltmeter** is connected in parallel with the component. Check the polarity, so that the pointer does not go backwards. Choose the range so that the pointer, or the number, is in the upper half of the scale if you can. A reading of 0.05 V on a 0 to 10 V range has the same absolute uncertainty as one of 5.00 V, and is a hundred times worse in percentage terms, so use a lower range for a small signal. On an analogue meter, use the mirror strip behind the pointer to remove parallax. Check the zero before starting. With a digital meter, record all the digits shown. Switch the supply off between readings, because a current that flows for a long time heats the components and changes their resistance.\n\nAn **oscilloscope** shows a trace of the p.d. against time. Two settings convert the screen to measurements. The **time-base** control gives the time per horizontal division, and the **Y-gain** gives the volts per vertical division.\n\n- The period T is the horizontal length of one complete cycle in divisions, multiplied by the time-base setting. The frequency is f = 1 ÷ T.\n- The peak-to-peak voltage is the vertical distance from the lowest to the highest point in divisions, multiplied by the Y-gain. The amplitude (peak voltage) is half of this.\n\nSet the controls so that the trace fills most of the screen, measure across several cycles to reduce the uncertainty, and read to half of a small division."
+    },
+    {
+      "heading": "Zero errors, accuracy and precision",
+      "body": "A **zero error** exists if an instrument reads something other than zero when the true value is zero: a micrometer with its jaws closed that reads 0.03 mm, or an ammeter that reads 0.02 A with no current. A zero error is a **systematic error**, because it shifts every reading by the same amount in the same direction. Always check the zero. If the instrument reads +0.03 mm when it should read zero, subtract 0.03 mm from every reading. If it reads −0.02 mm, add 0.02 mm. A mean of many readings does not remove it.\n\nA **random error** makes readings scatter in either direction, for instance because of the reaction time with a stopwatch. Repeating a measurement and finding the mean reduces the effect of random errors.\n\nA measurement that is **precise** has readings that are close to each other, which means small random errors. A measurement that is **accurate** is close to the true value, which means that systematic errors are small. A set of readings can be precise without being accurate: a worn rule might read 2 mm too long every time."
+    },
+    {
+      "heading": "Reducing uncertainties",
+      "body": "Good technique reduces the percentage uncertainty without needing better apparatus. The idea behind all of the methods is the same: measure a larger quantity with the same instrument.\n\n- **Time many oscillations.** If 20 oscillations take 32.4 s with an uncertainty of ±0.2 s from reaction times, then the period is 1.62 s with an uncertainty of 0.2 ÷ 20 = 0.01 s. That is 0.6 %, compared with about 12 % if one oscillation were timed. Start and stop the watch as the object passes the centre of its motion, where it moves fastest and the timing is least sensitive to your reaction. A fiducial marker at the centre helps.\n- **Measure over a large distance.** Measure ten wavelengths, the thickness of a stack of 50 sheets, or the length of a coil of ten turns of wire, and divide.\n- **Repeat and average.** Take at least three readings of each quantity, and more if they vary. Drop a reading that is clearly anomalous, but record it.\n\n**Recording.** Record each reading as you take it in a table with a heading in the form quantity / unit, such as I / A or d / mm. Write every raw reading in a column to the same number of decimal places, matching the resolution of the instrument: 0.47 mm, 0.50 mm and not 0.5 mm. Take enough readings, at least six, over a wide range, with sensible intervals, for a graph.\n\n**Safety and observations.** Think about the risks before you begin. Examples are hot water and heaters, falling masses (use a sandbox and keep feet clear), stretched wires or springs that can snap (wear eye protection), lasers (never look into the beam), and short circuits. For qualitative observations, record precisely what you see, with a measurement if possible: \"the wire glows dull red and sags\" is better than \"the wire gets hot\"."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Correcting a zero error",
+      "problem": "A micrometer reads +0.03 mm when its jaws are closed. Three readings of the diameter of a wire, at different places, are 0.47 mm, 0.49 mm and 0.46 mm. Calculate the mean diameter of the wire and its cross-sectional area.",
+      "steps": [
+        "Mean of the readings = (0.47 + 0.49 + 0.46) ÷ 3 = 0.473 mm",
+        "The zero error is +0.03 mm, so subtract it: d = 0.473 − 0.03 = 0.44 mm (to the resolution of 0.01 mm)",
+        "d = 0.44 × 10⁻³ m, so A = π d² ÷ 4 = π × (0.44 × 10⁻³)² ÷ 4 = 1.5 × 10⁻⁷ m²",
+        "The percentage uncertainty in d from the resolution is 0.01 ÷ 0.44 × 100 = 2.3 %, so the area has a percentage uncertainty of about 4.5 %"
+      ],
+      "answer": "d = 0.44 mm and A = 1.5 × 10⁻⁷ m²"
+    },
+    {
+      "title": "Timing oscillations",
+      "problem": "20 oscillations of a pendulum take 32.4 s. The uncertainty in the total time, mostly from reaction time, is ±0.2 s. Calculate the period and its percentage uncertainty. Compare this with timing a single oscillation with the same uncertainty.",
+      "steps": [
+        "T = 32.4 ÷ 20 = 1.62 s",
+        "Absolute uncertainty in T = 0.2 ÷ 20 = 0.01 s",
+        "Percentage uncertainty = 0.2 ÷ 32.4 × 100 = 0.6 %",
+        "For one oscillation of 1.62 s: 0.2 ÷ 1.62 × 100 = 12 %"
+      ],
+      "answer": "T = 1.62 s ± 0.01 s (0.6 %), much smaller than the 12 % for one oscillation"
+    }
+  ],
+  "mistakes": [
+    "A mean of many readings removes a zero error. → A zero error shifts every reading in the same direction, so the mean has the same shift. It has to be found and corrected. Averaging reduces random errors only.",
+    "A stopwatch reading to 0.01 s has an uncertainty of 0.01 s. → The reaction time, about 0.2 s, is much greater than the resolution. Estimate the uncertainty from the reaction time, and time many oscillations to reduce its effect.",
+    "A positive zero error means you add the error to every reading. → A positive zero error means the instrument reads too high, so you subtract it. A negative zero error means it reads too low, so you add its size.",
+    "Recording 0.5 mm for a micrometer reading of exactly 0.50 mm, or quoting extra digits from a calculator. → Record every raw measurement to the resolution of the instrument, including trailing zeros. Do not write more digits than the instrument can show.",
+    "A bigger range on a meter is always safer, so use the largest range. → A reading in the lowest tenth of a scale has a large percentage uncertainty. Start on a high range to protect the meter, then switch to the lowest range that does not go off scale."
+  ],
+  "glossary": [
+    {
+      "term": "resolution",
+      "definition": "The smallest change in the quantity that an instrument can detect (the smallest division, or the last digit on a digital display).",
+      "markScheme": "Say \"the smallest change (or division) that the instrument can show\". Mixing it up with accuracy loses the mark."
+    },
+    {
+      "term": "zero error",
+      "definition": "A systematic error in which an instrument gives a non-zero reading when the true value is zero.",
+      "markScheme": "Say that it gives a reading when the quantity is zero, and that it is the same for all readings. \"A mistake in reading\" loses the mark."
+    },
+    {
+      "term": "systematic error",
+      "definition": "An error that shifts all the readings by the same amount in the same direction, so that they are all too high or all too low.",
+      "markScheme": "Say \"all readings shifted in the same direction\". It cannot be reduced by repeating and averaging, so do not say that it can."
+    },
+    {
+      "term": "random error",
+      "definition": "An error that causes readings to scatter, sometimes above and sometimes below the true value.",
+      "markScheme": "Say that the readings scatter in both directions. Repeating and averaging reduces it."
+    },
+    {
+      "term": "precision",
+      "definition": "How close repeated measurements are to each other.",
+      "markScheme": "Say \"close to each other\" for precision, and reserve \"close to the true value\" for accuracy. Using the two words as synonyms loses the mark."
+    },
+    {
+      "term": "percentage uncertainty",
+      "definition": "The absolute uncertainty divided by the measured value, multiplied by 100 %.",
+      "markScheme": "Give the formula. Do not forget the factor of 100, and divide by the measured value, not the resolution."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-practical-measurement-skills-01",
+      "type": "mcq",
+      "q": "A student needs to measure the diameter of a copper wire that is about 0.5 mm thick, to a precision of about 2 %. Which instrument is the most suitable?",
+      "options": [
+        "A micrometer screw gauge with a resolution of 0.01 mm",
+        "Vernier calipers with a resolution of 0.1 mm",
+        "A metre rule with a resolution of 1 mm",
+        "A travelling microscope used to view the wire without a scale"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A resolution of 0.01 mm on a wire 0.5 mm thick is about 2 % (about 1 % if the uncertainty is taken as half a division), which meets the target. Calipers reading to 0.1 mm would give 10 % to 20 %, and a rule even more."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-02",
+      "type": "mcq",
+      "q": "A voltmeter reads 0.20 V when it is disconnected from any circuit. It then reads 1.85 V when it is connected across a lamp. What is the corrected p.d. across the lamp?",
+      "options": [
+        "2.05 V",
+        "1.85 V",
+        "1.65 V",
+        "1.45 V"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The voltmeter has a positive zero error of +0.20 V, so every reading is 0.20 V too large and the correction is subtraction: 1.85 − 0.20 = 1.65 V. Adding the zero error gives 2.05 V."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-03",
+      "type": "mcq",
+      "q": "A student wants to reduce the percentage uncertainty in a measurement of the period of a pendulum, using a stopwatch. Which action is the most effective?",
+      "options": [
+        "Use a stopwatch that reads to 0.001 s instead of 0.01 s.",
+        "Time 20 complete oscillations and divide the total time by 20.",
+        "Start the stopwatch with the bob at the end of its swing, not at the centre.",
+        "Use a heavier bob so that the oscillations last longer."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The total time is about 20 times larger while the reaction-time uncertainty is the same, so the percentage uncertainty falls by a factor of about 20. A finer display does not reduce the effect of a reaction time of about 0.2 s. Timing from the end of the swing makes the timing worse."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-04",
+      "type": "mcq",
+      "q": "Which statement about a zero error on an ammeter is correct?",
+      "options": [
+        "It is a random error, and taking the mean of many readings removes it.",
+        "It affects only the first reading taken, so that reading can be discarded.",
+        "It occurs only on analogue meters, since digital meters always read zero correctly.",
+        "It is a systematic error: every reading is shifted by the same amount, and taking the mean of repeated readings does not remove it."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A zero error offsets all readings equally, so it is systematic. It must be measured with no current flowing and subtracted (or added). Digital meters can also have an offset, so the claim that only analogue meters are affected is wrong too."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-05",
+      "type": "numeric",
+      "q": "A micrometer reads +0.03 mm when its jaws are closed. When it is used to measure a wire it reads 0.47 mm. Calculate the diameter of the wire.",
+      "answer": 0.44,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The zero error is +0.03 mm, so the instrument reads 0.03 mm too high",
+        "d = 0.47 − 0.03",
+        "d = 0.44 mm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "A positive zero error means every reading is too large."
+      ],
+      "why": "Subtract a positive zero error from the reading: 0.47 − 0.03 = 0.44 mm. Adding it gives 0.50 mm, which makes the error twice as large."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-06",
+      "type": "numeric",
+      "q": "20 oscillations of a mass on a spring take 32.4 s, measured with a stopwatch. The uncertainty in the total time is ±0.2 s. Calculate the percentage uncertainty in the period.",
+      "answer": 0.617283950617,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "The percentage uncertainty in the total time = (0.2 ÷ 32.4) × 100",
+        "= 0.62 %",
+        "Dividing the time by 20 divides both the time and its uncertainty by 20, so the percentage uncertainty in the period is the same: 0.62 %"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Percentage uncertainty = absolute uncertainty ÷ measured value × 100.",
+        "Dividing by 20 changes both the value and the uncertainty."
+      ],
+      "why": "The percentage uncertainty in the period equals that of the total time, because the same factor of 20 divides both the time and the uncertainty. Timing a single oscillation would give about 12 %."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-07",
+      "type": "numeric",
+      "q": "An oscilloscope has a time-base setting of 5.0 ms per division. One complete cycle of a signal occupies 4.0 horizontal divisions. Calculate the frequency of the signal.",
+      "answer": 50.0,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Period T = 4.0 divisions × 5.0 ms per division = 20 ms = 0.020 s",
+        "f = 1 ÷ T = 1 ÷ 0.020",
+        "f = 50 Hz"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the length of a cycle into a time using the time-base setting.",
+        "The frequency is the reciprocal of the period."
+      ],
+      "why": "The period is 20 ms, which is 0.020 s, and the frequency is its reciprocal. Leaving the period in milliseconds gives 0.05, which is a factor of 1000 out."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-08",
+      "type": "numeric",
+      "q": "A micrometer has a zero error of −0.02 mm, which means that it reads −0.02 mm when the jaws are closed. Three readings of the diameter of a wire are 0.61 mm, 0.63 mm and 0.62 mm. Calculate the cross-sectional area of the wire in m². Give your answer in standard form, for example 9.1 × 10⁻⁸ or 9.1e-8.",
+      "answer": 3.21699087728e-07,
+      "unit": "m²",
+      "units": [
+        "m2"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Mean reading = (0.61 + 0.63 + 0.62) ÷ 3 = 0.62 mm",
+        "The zero error is negative, so the readings are too low. Add 0.02 mm: d = 0.64 mm = 0.64 × 10⁻³ m",
+        "A = π d² ÷ 4 = π × (0.64 × 10⁻³)² ÷ 4 = 3.2 × 10⁻⁷ m²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the mean of the readings first.",
+        "A negative zero error means the readings are too small.",
+        "The area of a circle is π d² ÷ 4, with d in metres."
+      ],
+      "why": "Correct the diameter first (0.64 mm) and then find the area. Subtracting the zero error instead of adding it gives d = 0.60 mm and an area about 12 % too small."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-09",
+      "type": "short",
+      "q": "A student wants to find the thickness of one sheet of paper using a metre rule with a resolution of 1 mm. Describe a method that gives a precise value, and explain why it works.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the thickness of a stack of many sheets (for example 50 or 100) pressed together.",
+          "any": [
+            "stack",
+            "many sheets",
+            "50 sheets",
+            "100 sheets",
+            "20 sheets",
+            "pile",
+            "lots of sheets",
+            "several sheets",
+            "number of sheets"
+          ]
+        },
+        {
+          "text": "Divide the thickness of the stack by the number of sheets.",
+          "any": [
+            "divide",
+            "÷",
+            "number of sheets",
+            "per sheet"
+          ]
+        },
+        {
+          "text": "The uncertainty of the rule reading is divided by the same number, so the percentage uncertainty in the thickness of a sheet is much smaller than when measuring a single sheet.",
+          "any": [
+            "percentage uncertainty",
+            "uncertainty is divided",
+            "smaller uncertainty",
+            "reduces the uncertainty",
+            "less uncertainty",
+            "uncertainty is smaller",
+            "same uncertainty",
+            "resolution"
+          ]
+        }
+      ],
+      "model": "Measure the thickness of a stack of, say, 50 sheets with the rule and divide by 50. The uncertainty in reading the rule is the same for the stack as it would be for one sheet, but it is divided among 50 sheets, so the percentage uncertainty in the thickness of one sheet is far smaller than it would be if one sheet were measured directly.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three marks are for the stack, the division, and the reason in terms of uncertainty."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-10",
+      "type": "short",
+      "q": "Describe how to measure the period of a pendulum as accurately as possible using a stopwatch.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Time a large number of complete oscillations (for example 20), not one, and divide the total time by that number to find the period.",
+          "any": [
+            "20",
+            "10",
+            "many oscillations",
+            "number of oscillations",
+            "several oscillations",
+            "large number",
+            "multiple oscillations",
+            "30",
+            "50",
+            "divide",
+            "÷"
+          ]
+        },
+        {
+          "text": "Start and stop the stopwatch as the bob passes the centre of the swing (the equilibrium position), where the speed is highest, using a fiducial marker.",
+          "any": [
+            "centre",
+            "equilibrium",
+            "middle",
+            "fiducial",
+            "marker",
+            "fastest",
+            "highest speed",
+            "greatest speed"
+          ]
+        },
+        {
+          "text": "Repeat the timing and take a mean.",
+          "any": [
+            "repeat",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Time 20 complete oscillations, starting and stopping the stopwatch as the bob passes the centre of the swing, where it moves fastest, using a fiducial marker as a guide. Divide the total time by 20 to get the period. Repeat the timing and take a mean.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Three ideas: time many oscillations and divide by their number, start and stop at the centre of the swing, and repeat the timing and take a mean."
+    },
+    {
+      "id": "phy-as-practical-measurement-skills-11",
+      "type": "short",
+      "q": "A student measures a p.d. of about 0.05 V using a voltmeter that has a range of 0 to 10 V with 0.1 V divisions. Explain why this is a poor choice and suggest an improvement.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The p.d. of 0.05 V is less than one division of the scale (0.1 V), so the pointer hardly moves and the resolution of the meter is larger than the quantity being measured.",
+          "any": [
+            "tiny",
+            "small deflection",
+            "less than a division",
+            "half a division",
+            "hard to read",
+            "hardly moves",
+            "barely moves",
+            "cannot be read",
+            "resolution",
+            "greater than",
+            "larger than",
+            "bigger than",
+            "too large",
+            "too coarse"
+          ]
+        },
+        {
+          "text": "So the percentage uncertainty in the reading is very large (about 100 % or more of the value measured).",
+          "any": [
+            "percentage uncertainty",
+            "large uncertainty",
+            "percentage error",
+            "large error",
+            "100 %",
+            "100%",
+            "uncertainty"
+          ]
+        },
+        {
+          "text": "Use a meter with a lower range (for example 0 to 100 mV or a digital meter on a millivolt range) so that the p.d. is a large fraction of the scale.",
+          "any": [
+            "lower range",
+            "smaller range",
+            "millivolt",
+            "mv",
+            "0 to 0.1",
+            "more sensitive",
+            "digital",
+            "different meter",
+            "smaller scale"
+          ]
+        }
+      ],
+      "model": "The p.d. of 0.05 V is less than one division on a scale of 0.1 V per division, so the pointer hardly moves, the resolution is larger than the quantity measured, and the percentage uncertainty is very large. A voltmeter with a lower range, such as 0 to 100 mV, or a digital meter on a millivolt range, would make the reading a large fraction of the scale.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The resolution has to be small compared with the quantity measured, so the improvement must be a more sensitive range or meter."
+    }
+  ]
+}

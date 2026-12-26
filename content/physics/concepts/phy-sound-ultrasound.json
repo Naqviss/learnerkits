@@ -1,0 +1,403 @@
+{
+  "id": "phy-sound-ultrasound",
+  "title": "Sound and ultrasound",
+  "level": "igcse",
+  "summary": "Describe how sound travels as a longitudinal wave, link pitch and loudness to frequency and amplitude, calculate with echoes and the wave equation, and explain how ultrasound is used.",
+  "sections": [
+    {
+      "heading": "Sound is a longitudinal wave",
+      "body": "Every sound starts with something vibrating: the cone of a loudspeaker, a guitar string, your vocal cords. As the vibrating object moves outwards it pushes on the nearby air particles and squashes them together. As it moves back it leaves a gap, and the particles spread out. The squashed regions, where the pressure is higher than normal, are called **compressions**. The stretched regions, where the pressure is lower than normal, are called **rarefactions**.\n\nThis pattern of compressions and rarefactions moves away from the source. Each air particle just vibrates back and forth about a fixed position, in the **same direction** as the wave is travelling. A wave like this, in which the vibrations are parallel to the direction of travel, is a **longitudinal wave**. Energy is carried along the wave, but the air itself is not carried from the source to your ear.\n\nSound needs a medium, which is a material with particles to pass the vibrations on. It travels in gases, liquids and solids, but not through a vacuum. In a classic demonstration, an electric bell rings inside a glass jar. As the air is pumped out of the jar, the sound fades away, although you can still see the hammer hitting the bell. Light, a different kind of wave, would still cross the empty jar without any trouble."
+    },
+    {
+      "heading": "Pitch, loudness and the range of hearing",
+      "body": "Two features of a sound are easy to hear and easy to measure.\n\nThe **pitch** of a sound depends on its **frequency**, the number of vibrations (complete waves) per second, measured in hertz (Hz). A high-pitched note, such as a whistle, has a high frequency. A low-pitched note, such as a bass drum, has a low frequency. In the same material, a higher frequency also means a shorter wavelength, because v = f × λ and the speed stays the same.\n\nThe **loudness** of a sound depends on its **amplitude**: how far the particles move from their rest position, which means how big the pressure changes are. A louder sound has a larger amplitude and carries more energy per second. Changing the amplitude changes the volume but not the pitch.\n\nA healthy young person can hear frequencies from about **20 Hz to 20 000 Hz (20 kHz)**. This is the audible range, and it becomes narrower with age as the upper limit falls. Sound with a frequency below 20 Hz is **infrasound**. Elephants communicate with it, and instruments pick it up from earthquakes and volcanoes. Sound with a frequency above 20 kHz is **ultrasound**. Bats and dolphins use it, and dogs can hear some of it. Infrasound and ultrasound are exactly the same kind of wave as audible sound, with the same properties apart from the frequency."
+    },
+    {
+      "heading": "The speed of sound",
+      "body": "The speed of sound is much smaller than the speed of light. In air it is about **330 m s⁻¹** (a little more at higher temperatures, about 340 m s⁻¹ at 20 °C). Light is so fast that it seems to arrive instantly, which is why you see a lightning flash before you hear the thunder. Every 3 seconds of delay means the storm is about 1 km away.\n\nSound travels faster in liquids than in gases, and faster still in solids: about 330 m s⁻¹ in air, about 1500 m s⁻¹ in water and about 5000 m s⁻¹ in steel. The particles in a solid are closer together and held to their neighbours more strongly, so a vibration is passed on more quickly. (Light behaves the other way: it travels more slowly in water or glass than in air.)\n\nThe speed depends on the material and its temperature. It does not depend on the loudness or the pitch, so a loud note and a quiet note arrive at the same time, and so do a high note and a low note. When sound passes from one material into another, its frequency stays the same, because the source fixes it, but its speed and wavelength change. In going from air into water, the speed increases, so the wavelength increases in the same proportion.\n\nFor any wave, speed = frequency × wavelength, or v = f × λ. So a 440 Hz note in air (330 m s⁻¹) has wavelength 330 ÷ 440 = 0.75 m."
+    },
+    {
+      "heading": "Echoes and measuring the speed of sound",
+      "body": "An **echo** is sound that has been reflected from a hard surface such as a cliff or a large wall. Because the sound travels to the surface and back, the distance covered is **twice** the distance to the surface. Soft surfaces absorb sound, so they give weak echoes or none. You can only hear a separate echo if it comes back at least about 0.1 s after the original sound, otherwise it merges with it. That is why you only hear an echo from a surface more than about 17 m away.\n\nSince speed = distance ÷ time, a timed echo can be used to measure the speed of sound. If the reflecting surface is a distance d away and the echo returns after a time t, the sound has travelled 2d, so:\n\n**v = 2d ÷ t**\n\nTo find the distance to the surface from the time, rearrange it to d = v × t ÷ 2. A wall 85 m away with an echo after 0.50 s gives v = 2 × 85 ÷ 0.50 = 340 m s⁻¹.\n\nThe main problem in the experiment is timing a very short interval by hand, because human reaction time is about 0.2 s. The remedy is to time many echoes. The experimenter claps, hears the echo, and claps again as soon as it arrives, and so on, so that each clap matches the echo of the one before. Timing 20 claps and dividing by 20 gives a time between claps which is the echo time t, with the reaction-time error shared out over the 20 claps. A second method is to start a stopwatch on seeing a flash or a starting pistol fired a known distance away, but this only works for large distances because the time is so short at small ones."
+    },
+    {
+      "heading": "Using ultrasound",
+      "tier": "supplement",
+      "body": "Ultrasound is useful because it can be produced in narrow beams that travel in straight lines, it is easily reflected from boundaries, and it cannot be heard, so it does not disturb us.\n\n**Sonar** (echo sounding) is used by ships to find the depth of the sea and by fishing boats to find shoals of fish. A pulse of ultrasound is sent down from the ship and the time for the echo to return from the sea bed is measured. The depth is half of the distance that the pulse has travelled: depth = speed × time ÷ 2, with a speed in sea water of about 1500 m s⁻¹.\n\n**Medical scanning** uses pulses of ultrasound, usually in the range of a few megahertz. A probe held on the skin sends pulses into the body and detects the reflections from the boundaries between different tissues, such as between the fluid around a fetus and the baby's skin. A computer uses the time delays and the strength of the echoes to build up an image. A gel is spread on the skin to remove the layer of air, because air would reflect nearly all the ultrasound before it got into the body. Ultrasound is non-ionising, so it is safer than X-rays for examining a developing baby.\n\n**Industrial uses** include cleaning (ultrasound makes a liquid vibrate and shakes dirt off jewellery and instruments), and testing for flaws, where the ultrasound is reflected back from a crack inside a metal part. **Parking sensors** on cars use ultrasound echoes to measure the distance to an obstacle."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Speed of sound from an echo",
+      "problem": "A student stands 85 m from a tall wall and claps. The echo is heard 0.50 s later. Calculate the speed of sound.",
+      "steps": [
+        "The sound goes to the wall and back, so the distance travelled = 2 × 85 = 170 m",
+        "speed = distance ÷ time",
+        "speed = 170 ÷ 0.50",
+        "speed = 340 m s⁻¹"
+      ],
+      "answer": "340 m s⁻¹"
+    },
+    {
+      "title": "Depth of the sea using sonar",
+      "problem": "A ship sends a pulse of ultrasound down to the sea bed and receives the echo 0.40 s later. The speed of sound in sea water is 1500 m s⁻¹. Calculate the depth of the water.",
+      "steps": [
+        "distance travelled by the pulse = speed × time = 1500 × 0.40 = 600 m",
+        "This is the journey down and back, so depth = 600 ÷ 2",
+        "depth = 300 m"
+      ],
+      "answer": "300 m"
+    },
+    {
+      "title": "Wavelength of a note",
+      "problem": "A tuning fork produces a note of frequency 440 Hz in air, where the speed of sound is 330 m s⁻¹. Calculate the wavelength.",
+      "steps": [
+        "v = f × λ, so λ = v ÷ f",
+        "λ = 330 ÷ 440",
+        "λ = 0.75 m"
+      ],
+      "answer": "0.75 m"
+    }
+  ],
+  "mistakes": [
+    "Sound travels faster in air than in a solid because air is lighter. → Sound travels fastest in solids, slower in liquids, and slowest in gases. The close-packed, strongly bonded particles of a solid pass vibrations on more quickly.",
+    "A louder sound travels faster, and a high-pitched sound travels faster than a low one. → The speed depends only on the material and its temperature. Loudness changes the amplitude, and pitch changes the frequency, but neither changes the speed.",
+    "Air particles move from the loudspeaker to your ear. → The particles only vibrate to and fro about a fixed position. It is the pattern of compressions and rarefactions, and the energy it carries, that travel.",
+    "Using the distance to the wall as the distance the sound travels in an echo calculation. → The sound goes there and back, so the total distance is 2d. The same applies to sonar: the depth is half of the total distance.",
+    "Loud means high-pitched. → Loudness depends on the amplitude, and pitch on the frequency. A quiet sound can be very high-pitched.",
+    "Sound can travel through a vacuum like light. → Sound needs particles to pass on the vibration. Nothing can carry it across empty space."
+  ],
+  "glossary": [
+    {
+      "term": "longitudinal wave",
+      "definition": "A wave in which the particles vibrate parallel to the direction in which the wave travels.",
+      "markScheme": "Say the vibrations are parallel to (along) the direction of travel. \"Up and down\" describes a transverse wave and loses the mark."
+    },
+    {
+      "term": "compression",
+      "definition": "A region in a sound wave where the particles are pushed close together and the pressure is higher than normal.",
+      "markScheme": "Say the particles are closer together or the pressure is higher than normal."
+    },
+    {
+      "term": "rarefaction",
+      "definition": "A region in a sound wave where the particles are spread further apart and the pressure is lower than normal.",
+      "markScheme": "Say the particles are further apart or the pressure is lower than normal."
+    },
+    {
+      "term": "ultrasound",
+      "definition": "Sound with a frequency higher than 20 000 Hz, above the range of human hearing.",
+      "markScheme": "Give the frequency, higher than 20 kHz (20 000 Hz). \"Very loud sound\" is wrong."
+    },
+    {
+      "term": "infrasound",
+      "definition": "Sound with a frequency lower than 20 Hz, below the range of human hearing.",
+      "markScheme": "Give the frequency, lower than 20 Hz."
+    },
+    {
+      "term": "echo",
+      "definition": "A sound heard after reflection from a surface, which arrives later than the original sound.",
+      "markScheme": "Say that it is reflected sound. The sound travels to the surface and back."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of vibrations or waves per second, measured in hertz (Hz). It decides the pitch of a sound.",
+      "markScheme": "Say waves (vibrations) per second, with the unit hertz."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the speed of sound using an echo",
+    "steps": [
+      {
+        "do": "Find a large flat wall (or the wall of a big building) with open, level ground in front of it. Measure the distance d from the wall to a marked standing point with a long tape measure or trundle wheel. Use a distance of at least 50 m.",
+        "why": "A long distance makes the echo time long enough to measure accurately. The distance is measured to the nearest 0.1 m, which is a small error compared with 50 m."
+      },
+      {
+        "do": "Stand at the mark and make a sharp sound that has a clear beginning, such as clapping two blocks of wood together. Listen for the echo from the wall.",
+        "why": "A sharp, short sound gives a clear echo that you can pick out. A long sound would merge with its own echo."
+      },
+      {
+        "do": "Clap again just as you hear the echo, then again at the echo of that clap, so that you are clapping in time with the echoes. Start a stopwatch on one clap and count 20 intervals before stopping it. Record the total time.",
+        "why": "Human reaction time is about 0.2 s, which is a large fraction of a single echo time of about 0.3 s. Timing 20 intervals shares the error out, so the error in each interval is 20 times smaller."
+      },
+      {
+        "do": "Divide the total time by 20 to give the time t for the sound to travel to the wall and back. Repeat the timing at least three times and calculate the mean time.",
+        "why": "Repeating the timing and averaging reduces the effect of random errors, and lets you see whether any one result is an anomaly."
+      },
+      {
+        "do": "Calculate the speed of sound using v = 2d ÷ t. For a better result, repeat the whole experiment at several distances (for example 50 m, 60 m, 70 m, 80 m, 90 m) and plot a graph of 2d (y-axis) against t (x-axis). The gradient of the line is the speed of sound.",
+        "why": "The sound travels 2d, so 2d = v × t is a straight line through the origin. A graph uses all the results, and a systematic error in distance shows as an intercept."
+      },
+      {
+        "do": "Identify the sources of error and suggest improvements. Wind carries the sound, so use a calm day or repeat the experiment with the wind in both directions and average. Poor echo quality at long range can be improved by using a louder sound. Check the stopwatch resolution, which is typically 0.01 s.",
+        "why": "Evaluating means naming errors that actually matter and a specific fix for each. Wind and temperature change the speed of sound, so record the conditions."
+      },
+      {
+        "do": "Stand well away from roads and other people, and agree where the tape measure and the marks will be before you start.",
+        "why": "Outdoor experiments over long distances create hazards such as traffic, and loud noises can startle people."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-sound-ultrasound-01",
+      "type": "mcq",
+      "q": "Which statement about sound is correct?",
+      "options": [
+        "Sound is a transverse wave that needs a medium to travel through",
+        "Sound is a longitudinal wave that needs a medium to travel through",
+        "Sound is a longitudinal wave that can travel through a vacuum",
+        "Sound is a transverse wave that can travel through a vacuum"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Sound is a longitudinal wave, so the particles vibrate along the direction of travel, and it needs a medium. A vacuum has no particles to pass the vibration on, so sound cannot cross it."
+    },
+    {
+      "id": "phy-sound-ultrasound-02",
+      "type": "mcq",
+      "q": "A loudspeaker plays a note. The frequency is doubled and the amplitude is kept the same. How does the sound change?",
+      "options": [
+        "The pitch rises and the loudness is the same",
+        "The loudness doubles and the pitch is the same",
+        "The pitch and the loudness both double",
+        "The pitch is the same and the loudness is halved"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Pitch depends on the frequency, so doubling the frequency raises the pitch by an octave. Loudness depends on the amplitude, which has not changed. The second option mixes up frequency and amplitude, which is the commonest slip."
+    },
+    {
+      "id": "phy-sound-ultrasound-03",
+      "type": "mcq",
+      "q": "In which order is the speed of sound, from slowest to fastest, in these materials?",
+      "options": [
+        "Water, air, steel",
+        "Steel, water, air",
+        "Air, steel, water",
+        "Air, water, steel"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Sound travels slowest in gases such as air (about 330 m s⁻¹), faster in liquids such as water (about 1500 m s⁻¹) and fastest in solids such as steel (about 5000 m s⁻¹). The second option lists the materials from fastest to slowest, which is the wrong way round."
+    },
+    {
+      "id": "phy-sound-ultrasound-04",
+      "type": "mcq",
+      "q": "A sound wave of frequency 400 Hz travels from air into water. Which statement is correct?",
+      "options": [
+        "The frequency stays the same and the wavelength increases",
+        "The frequency increases and the wavelength stays the same",
+        "The frequency stays the same and the wavelength decreases",
+        "The frequency decreases and the wavelength increases"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The frequency is set by the source and does not change. The speed of sound is greater in water, so from v = f × λ the wavelength must increase. The third option has the speed pattern the wrong way round, as if sound slowed down in water."
+    },
+    {
+      "id": "phy-sound-ultrasound-05",
+      "type": "numeric",
+      "q": "A pupil stands 66 m from a large cliff and claps. The speed of sound in air is 330 m s⁻¹. Calculate the time between the clap and the pupil hearing the echo.",
+      "answer": 0.4,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "distance travelled = 2 × 66 = 132 m",
+        "time = distance ÷ speed",
+        "time = 132 ÷ 330 = 0.40 s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the sound travel altogether?",
+        "Use time = distance ÷ speed."
+      ],
+      "why": "The sound has to go to the cliff and back, so the distance is 132 m and not 66 m. Using 66 m would give 0.20 s, half the correct answer."
+    },
+    {
+      "id": "phy-sound-ultrasound-06",
+      "type": "numeric",
+      "q": "During a thunderstorm, a flash of lightning is seen and the thunder is heard 10 s later. The speed of sound in air is 330 m s⁻¹. The light arrives almost instantly. Calculate the distance to the lightning in kilometres.",
+      "answer": 3.3,
+      "unit": "km",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "distance = speed × time",
+        "distance = 330 × 10 = 3300 m",
+        "3300 m = 3.3 km"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use distance = speed × time.",
+        "Divide by 1000 to turn metres into kilometres."
+      ],
+      "why": "The light takes almost no time, so the 10 s is the time taken by the sound. Multiply, then convert metres to kilometres. A rule of thumb is 3 s per kilometre, which agrees with this answer."
+    },
+    {
+      "id": "phy-sound-ultrasound-07",
+      "type": "numeric",
+      "q": "A fishing boat uses sonar. A pulse of ultrasound is sent straight down and an echo from a shoal of fish is received 0.032 s later. The speed of sound in sea water is 1500 m s⁻¹. Calculate the depth of the shoal.",
+      "answer": 24,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "distance travelled = speed × time = 1500 × 0.032 = 48 m",
+        "This is the journey down and back, so depth = 48 ÷ 2",
+        "depth = 24 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find how far the pulse travels altogether.",
+        "The pulse goes down and comes back, so halve the distance."
+      ],
+      "tier": "supplement",
+      "why": "The pulse travels 48 m in total but the shoal is only half that distance away. Quoting 48 m is the usual slip."
+    },
+    {
+      "id": "phy-sound-ultrasound-08",
+      "type": "numeric",
+      "q": "A medical scanner uses ultrasound of frequency 2.5 MHz. The speed of ultrasound in soft tissue is 1540 m s⁻¹. Calculate the wavelength of the ultrasound in millimetres.",
+      "answer": 0.616,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = f × λ, so λ = v ÷ f",
+        "f = 2.5 MHz = 2.5 × 10⁶ Hz",
+        "λ = 1540 ÷ 2.5 × 10⁶ = 6.16 × 10⁻⁴ m",
+        "6.16 × 10⁻⁴ m = 0.616 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the frequency from megahertz to hertz first.",
+        "After finding the wavelength in metres, multiply by 1000 to change to millimetres."
+      ],
+      "why": "The wavelength is under a millimetre, which is why ultrasound can show small details inside the body. Using 2.5 for the frequency without converting gives a wavelength of 616 m, which is much too large."
+    },
+    {
+      "id": "phy-sound-ultrasound-09",
+      "type": "short",
+      "q": "Describe how a sound travels through the air from a loudspeaker to a listener.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The loudspeaker cone vibrates and pushes the air particles next to it, making compressions and rarefactions.",
+          "any": [
+            "vibrat",
+            "compression",
+            "rarefaction",
+            "squash",
+            "pushes the air",
+            "pushes the particles"
+          ]
+        },
+        {
+          "text": "The air particles vibrate back and forth, parallel to the direction in which the wave travels (it is a longitudinal wave).",
+          "any": [
+            "parallel",
+            "longitudinal",
+            "back and forth",
+            "to and fro",
+            "backwards and forwards",
+            "along the direction"
+          ]
+        },
+        {
+          "text": "Energy is passed on from particle to particle, but the particles themselves do not travel from the source to the listener.",
+          "any": [
+            "energy",
+            "do not travel",
+            "don't travel",
+            "not carried",
+            "pass on",
+            "passed on",
+            "passes on",
+            "particle to particle",
+            "neighbouring"
+          ]
+        }
+      ],
+      "model": "The loudspeaker cone vibrates and pushes on the air next to it, making a series of compressions and rarefactions. The air particles vibrate backwards and forwards parallel to the direction in which the wave moves, passing the vibration to their neighbours. Energy travels along the wave, but the air particles do not move from the loudspeaker to the listener.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three marks are for the source and the pattern, the direction of vibration (longitudinal), and the fact that energy, not matter, is transferred."
+    },
+    {
+      "id": "phy-sound-ultrasound-10",
+      "type": "short",
+      "q": "Describe how a student could measure the speed of sound in air using an echo from a large wall.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the distance d from the student to the wall using a long tape or trundle wheel.",
+          "any": [
+            "measure the distance",
+            "tape",
+            "trundle",
+            "metre",
+            "distance from the wall",
+            "distance to the wall"
+          ]
+        },
+        {
+          "text": "Make a sharp sound and measure the time t for the echo to return, using a stopwatch (timing many echoes or repeating and averaging to reduce reaction time error).",
+          "any": [
+            "stopwatch",
+            "stop watch",
+            "timer",
+            "time for the echo",
+            "time taken",
+            "repeat",
+            "average",
+            "mean",
+            "many",
+            "20 claps",
+            "ten claps"
+          ]
+        },
+        {
+          "text": "Calculate the speed using v = 2d ÷ t, because the sound travels to the wall and back.",
+          "any": [
+            "2d",
+            "2 × d",
+            "twice the distance",
+            "there and back",
+            "to the wall and back",
+            "double the distance",
+            "× 2",
+            "x 2"
+          ]
+        }
+      ],
+      "model": "Stand a measured distance d from a large wall, using a long tape. Make a sharp sound, such as a clap, and use a stopwatch to time the interval t until the echo is heard, timing a number of echoes and taking the mean to reduce the effect of reaction time. The sound travels to the wall and back, so the speed of sound is 2d ÷ t.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The method needs a distance, a time and the equation with the factor of 2. Marks are lost for forgetting that the sound travels twice the distance to the wall."
+    }
+  ]
+}

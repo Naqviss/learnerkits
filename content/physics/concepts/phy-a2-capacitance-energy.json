@@ -1,0 +1,353 @@
+{
+  "id": "phy-a2-capacitance-energy",
+  "title": "Capacitors and stored energy",
+  "level": "a2",
+  "summary": "Use C = Q ÷ V, combine capacitors in series and parallel, and calculate the energy stored in a capacitor and the energy lost when it is charged.",
+  "sections": [
+    {
+      "heading": "What a capacitor does",
+      "body": "A **capacitor** is a device that stores charge. In its simplest form it is two conducting plates separated by an insulator. When it is connected to a battery, electrons flow off one plate and on to the other until the p.d. across the plates equals the battery p.d. One plate then carries a charge +Q and the other −Q. The charge stored by the capacitor means the size of the charge on one plate, because the total charge on the whole capacitor is zero.\n\nThe **capacitance** of the capacitor is the charge stored per unit potential difference:\n\n**C = Q ÷ V**\n\nThe unit is the **farad** (F), 1 F = 1 C V⁻¹. A farad is a very large capacitance, so practical capacitors are measured in microfarads (1 µF = 10⁻⁶ F), nanofarads (10⁻⁹ F) and picofarads (10⁻¹² F). A capacitor of 100 µF charged to 5.0 V stores 100 × 10⁻⁶ × 5.0 = 5.0 × 10⁻⁴ C.\n\nThe capacitance is a property of the capacitor: its size, shape and the insulator between the plates. It does not depend on the charge or the p.d., which are always in proportion, so a graph of Q against V is a straight line through the origin with a gradient equal to C."
+    },
+    {
+      "heading": "The parallel-plate capacitor",
+      "body": "Two parallel plates of area A separated by a distance d make the standard capacitor. The field between them is uniform with E = V ÷ d. If the plates carry charge ±Q, the field in a vacuum is E = Q ÷ (ε₀A), so V = Ed = Qd ÷ (ε₀A) and the capacitance is\n\n**C = ε₀A ÷ d**\n\nYou do not need to memorise the equation for every course, but you should be able to use the proportionalities: the capacitance is proportional to the area of the overlapping plates and inversely proportional to their separation. Large plates close together give a large capacitance.\n\nPutting an insulating material (a **dielectric**) between the plates increases the capacitance. The molecules of the dielectric become polarised by the field, which reduces the field in the gap for a given charge, so more charge can be stored at the same p.d. The capacitance is multiplied by the relative permittivity of the material, a factor typically between 2 and several thousand. Real capacitors use thin layers of dielectric, often rolled up, to get a large area and a small separation in a small volume."
+    },
+    {
+      "heading": "Capacitors in parallel and in series",
+      "body": "**In parallel** the capacitors are connected side by side, so they have the same p.d. V. The charges add: Q = Q₁ + Q₂ + …, and since Q = CV for each,\n\n**C = C₁ + C₂ + …**\n\nThe total capacitance is greater than the largest individual one, which makes sense because the total plate area is increased.\n\n**In series** the capacitors are connected end to end, so the same charge Q is on each of them. The charge on the connecting plates between two capacitors comes from the movement of charge within the connection, so it must be equal and opposite on the facing plates. The p.d.s add: V = V₁ + V₂ + …. Dividing by Q gives\n\n**1 ÷ C = 1 ÷ C₁ + 1 ÷ C₂ + …**\n\nThe total capacitance is smaller than the smallest individual one. For just two capacitors C = C₁C₂ ÷ (C₁ + C₂). Because V = Q ÷ C and the charge is the same, the **smaller capacitor has the larger p.d.** across it.\n\nThe rules look like the resistor rules with series and parallel swapped. If you are not sure, check that the answer makes sense: adding capacitors in series is like making the gap between the outside plates larger, so the capacitance must fall."
+    },
+    {
+      "heading": "Energy stored in a capacitor",
+      "body": "Charging a capacitor means moving charge from one plate to the other against the growing p.d. across the plates. The first small charge moves almost for free, and the last charge needs the full p.d. V. The work done to move a small charge ΔQ at a p.d. V is VΔQ, which is the area of a thin strip on a graph of V against Q. The total work is the area under the graph.\n\nBecause Q and V are proportional, the graph is a straight line through the origin and the area is a triangle: W = ½QV. With Q = CV this gives three equivalent forms:\n\n**W = ½QV = ½CV² = Q² ÷ (2C)**\n\nUse ½CV² when you know the capacitance and the p.d., and Q² ÷ (2C) when you know the charge and the capacitance. The factor ½ is the most commonly missed part of the equation, and it appears because the p.d. is not constant while the charge is moved. Doubling the p.d. across a capacitor multiplies the energy by four.\n\nA camera flash unit shows what this means. A capacitor of 150 µF charged to 300 V stores ½ × 150 × 10⁻⁶ × 300² = 6.75 J. The battery can only supply energy slowly, but the capacitor releases its energy in about a millisecond, which is a mean power of several kilowatts."
+    },
+    {
+      "heading": "Charging from a battery: where half the energy goes",
+      "body": "When a capacitor is charged to a p.d. V through a resistor by a battery of emf V, the battery moves a total charge Q = CV round the circuit. Each coulomb gains V joules from the battery, so the energy supplied by the battery is QV = CV². But the capacitor stores only ½CV².\n\n**Exactly half of the energy supplied by the battery is stored; the other half is transferred as thermal energy in the resistor and the connecting wires.** Surprisingly, this does not depend on the resistance. A large resistor makes the charging slower and a small resistor makes it quicker, but the heat produced is the same, because the p.d. across the resistor starts at V and falls to zero as the capacitor charges.\n\nThe same loss happens when a charged capacitor is connected to an uncharged one: the final energy of the pair is less than the starting energy, and the difference appears as heating and radiation. Energy is conserved overall."
+    },
+    {
+      "heading": "Uses of capacitors",
+      "body": "Capacitors are used wherever energy or charge needs to be stored and released at a controlled rate.\n\n- **Flash units and defibrillators:** a capacitor is charged slowly from a small supply and discharged rapidly, producing a high-power pulse.\n- **Smoothing:** in a power supply that rectifies alternating current, a large capacitor in parallel with the load charges as the rectified voltage rises and supplies the current as it falls, so that the output varies much less.\n- **Timing circuits:** the time for a capacitor to charge or discharge through a resistor sets the length of a pulse or a delay, as in the flash interval of an indicator or a simple timer.\n- **Backup supplies:** a capacitor can keep a memory chip powered for a short time while the battery is changed.\n- **Tuning and coupling:** capacitors pass changing signals but block steady direct current, and are used with inductors in tuned circuits.\n\nIn each use the capacitance and the working p.d. decide the stored energy, ½CV², and the resistance of the circuit decides how quickly it is released."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Charge and energy stored",
+      "problem": "A 470 µF capacitor is connected across a 12 V supply. Calculate the charge on the capacitor and the energy stored in it.",
+      "steps": [
+        "C = 470 µF = 470 × 10⁻⁶ F",
+        "Q = CV = 470 × 10⁻⁶ × 12 = 5.64 × 10⁻³ C",
+        "W = ½CV² = 0.5 × 470 × 10⁻⁶ × 12² = 0.0338 J",
+        "Check: ½QV = 0.5 × 5.64 × 10⁻³ × 12 = 0.0338 J"
+      ],
+      "answer": "Q = 5.64 × 10⁻³ C; W = 0.0338 J"
+    },
+    {
+      "title": "A network of capacitors",
+      "problem": "A 3.0 µF capacitor and a 6.0 µF capacitor are connected in series. This pair is connected in parallel with a 2.0 µF capacitor, and a 9.0 V supply is connected across the whole network. Calculate the total capacitance, the charge on the 6.0 µF capacitor and the p.d. across it.",
+      "steps": [
+        "Series pair: 1 ÷ C = 1 ÷ 3.0 + 1 ÷ 6.0 = 0.50 µF⁻¹, so C = 2.0 µF",
+        "In parallel with 2.0 µF: total C = 2.0 + 2.0 = 4.0 µF",
+        "The series branch is across 9.0 V, so its charge is Q = CV = 2.0 × 9.0 = 18 µC (the same on both capacitors in series)",
+        "p.d. across the 6.0 µF capacitor = Q ÷ C = 18 ÷ 6.0 = 3.0 V (and 6.0 V across the 3.0 µF capacitor)"
+      ],
+      "answer": "Total 4.0 µF; charge 18 µC; p.d. 3.0 V"
+    }
+  ],
+  "mistakes": [
+    "Using Q = CV with C in µF and getting the charge in coulombs. → Convert µF to F first (1 µF = 10⁻⁶ F), or keep µF and give the charge in µC. Mixing the two gives answers that are out by a factor of a million.",
+    "Forgetting the ½ in the energy equation, or using W = QV. → The energy stored is ½QV = ½CV². QV is the energy supplied by the battery, and half of it is lost as heat in charging.",
+    "Adding the reciprocals for capacitors in parallel, or adding the capacitances in series. → Capacitors in parallel add: C = C₁ + C₂. In series you add the reciprocals. The total capacitance in series must be smaller than the smallest one.",
+    "Saying that the charges on two capacitors in series are different because their capacitances differ. → The charge is the same on each capacitor in series. The p.d. is shared, with the larger p.d. across the smaller capacitance.",
+    "Saying that a capacitor stores charge, so the total charge on it is Q. → The total charge on a capacitor is zero. One plate holds +Q and the other −Q; the \"charge stored\" is the magnitude on one plate.",
+    "Saying that the energy lost in the resistor when charging depends on the resistance. → The thermal energy dissipated is ½CV² whatever the resistance. The resistor only controls how fast charging happens."
+  ],
+  "glossary": [
+    {
+      "term": "capacitance",
+      "definition": "The charge stored per unit potential difference across a capacitor, C = Q ÷ V.",
+      "markScheme": "Say charge per unit p.d. (not \"the ability to store charge\" alone). The unit is the farad."
+    },
+    {
+      "term": "farad",
+      "definition": "The capacitance of a capacitor that stores a charge of one coulomb when the potential difference across it is one volt.",
+      "markScheme": "Give 1 coulomb per volt. A farad is a very large unit, so typical capacitors are in µF, nF and pF."
+    },
+    {
+      "term": "dielectric",
+      "definition": "An insulating material between the plates of a capacitor, which increases its capacitance.",
+      "markScheme": "Say that it is an insulator between the plates which increases the capacitance, as it reduces the field for a given charge."
+    },
+    {
+      "term": "energy stored in a capacitor",
+      "definition": "The work done in charging the capacitor, equal to the area under the graph of p.d. against charge: ½QV = ½CV².",
+      "markScheme": "Give ½QV, ½CV² or Q² ÷ 2C, and relate it to the area under the Q–V graph. Do not omit the ½."
+    },
+    {
+      "term": "capacitors in series",
+      "definition": "A combination in which the same charge is on each capacitor and the p.d.s add up to the supply p.d., so 1 ÷ C = 1 ÷ C₁ + 1 ÷ C₂ + …",
+      "markScheme": "State that the charge is the same on each capacitor and the p.d.s add. The total capacitance is smaller than the smallest."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-capacitance-energy-01",
+      "type": "mcq",
+      "q": "Which statement gives the definition of the capacitance of a capacitor?",
+      "options": [
+        "The energy stored per unit charge on the plates",
+        "The charge stored per unit potential difference between the plates",
+        "The potential difference between the plates per unit charge stored",
+        "The charge per unit area of the plates"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Capacitance is the charge stored per unit potential difference, C = Q ÷ V. The third option is the reciprocal, V ÷ Q, and the first is the p.d. (energy per unit charge)."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-02",
+      "type": "mcq",
+      "q": "A 2.0 µF capacitor and a 6.0 µF capacitor are connected in series to a battery and both are fully charged. Which statement is correct?",
+      "options": [
+        "The p.d. across each capacitor is the same and the charge is greater on the 6.0 µF capacitor",
+        "The charge on each capacitor is the same and the p.d. is greater across the 6.0 µF capacitor",
+        "The charge on each capacitor is the same and the p.d. is greater across the 2.0 µF capacitor",
+        "The total capacitance is 8.0 µF and the p.d. is the same across both capacitors"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In series the same charge flows on to each capacitor. Since V = Q ÷ C, the smaller capacitance has the larger p.d., so the 2.0 µF capacitor has three times the p.d. of the 6.0 µF capacitor. The options with the same p.d. across both capacitors, or a total of 8.0 µF, use the rules for parallel capacitors."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-03",
+      "type": "mcq",
+      "q": "A capacitor of capacitance C is charged from a battery of emf V through a resistor until it is fully charged. How much energy is dissipated as thermal energy in the resistor?",
+      "options": [
+        "CV²",
+        "½CV², whatever the resistance",
+        "¼CV²",
+        "A value that is larger for a larger resistance"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "How much energy does the battery supply in total?",
+        "How much of it is stored in the capacitor?"
+      ],
+      "why": "The battery supplies QV = CV² and the capacitor stores ½CV², so ½CV² is dissipated. The value is independent of the resistance, which only affects how long the charging takes. CV² is the total energy supplied by the battery, not the energy lost."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-04",
+      "type": "numeric",
+      "q": "A 220 µF capacitor is charged until the p.d. across it is 9.0 V. Calculate the charge stored on the capacitor. Give your answer in millicoulombs (mC).",
+      "answer": 1.98,
+      "unit": "mC",
+      "units": [
+        "mC"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "C = 220 µF = 220 × 10⁻⁶ F",
+        "Q = CV = 220 × 10⁻⁶ × 9.0",
+        "Q = 1.98 × 10⁻³ C = 1.98 mC"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links charge, capacitance and p.d.?",
+        "Convert µF to F first."
+      ],
+      "why": "Use Q = CV with the capacitance in farads, then convert coulombs to millicoulombs (× 1000)."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-05",
+      "type": "numeric",
+      "q": "Calculate the energy stored in a 4700 µF capacitor that is charged to a p.d. of 16 V.",
+      "answer": 0.6016,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "W = ½CV²",
+        "W = 0.5 × 4700 × 10⁻⁶ × 16²",
+        "W = 0.602 J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Choose the energy equation that uses C and V.",
+        "Remember to square the p.d."
+      ],
+      "why": "The energy depends on the square of the p.d. The capacitance is converted to farads and the factor ½ must not be forgotten."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-06",
+      "type": "numeric",
+      "q": "Three capacitors of 4.0 µF, 6.0 µF and 12 µF are connected in series. Calculate the total capacitance in µF.",
+      "answer": 2.0000000000000004,
+      "unit": "µF",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "1 ÷ C = 1 ÷ 4.0 + 1 ÷ 6.0 + 1 ÷ 12",
+        "1 ÷ C = 0.25 + 0.1667 + 0.0833 = 0.500 µF⁻¹",
+        "C = 2.00 µF"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Do you add capacitances or their reciprocals in series?",
+        "Remember to invert the final sum."
+      ],
+      "why": "In series, add the reciprocals, then take the reciprocal of the sum. The total (2.0 µF) is smaller than the smallest capacitor, which is a useful check."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-07",
+      "type": "numeric",
+      "q": "A camera flash unit contains a 150 µF capacitor charged to 300 V. The capacitor discharges through the lamp in 2.0 ms. Calculate the mean power of the flash.",
+      "answer": 3374.9999999999995,
+      "unit": "W",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Energy stored W = ½CV² = 0.5 × 150 × 10⁻⁶ × 300²",
+        "W = 6.750 J",
+        "Power = energy ÷ time = 6.75 ÷ (2.0 × 10⁻³)",
+        "Power = 3380 W (3.38 kW)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy stored in the capacitor.",
+        "Mean power is energy divided by time, with the time in seconds."
+      ],
+      "why": "Find the energy stored first, then divide by the time. Converting both µF and ms correctly is the main difficulty. The kilowatt-scale power is why the energy is stored in a capacitor and released quickly: a small battery could not supply it directly."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-08",
+      "type": "numeric",
+      "q": "A 2.0 µF capacitor and a 3.0 µF capacitor are connected in series across a 50 V supply. Calculate the p.d. across the 2.0 µF capacitor.",
+      "answer": 30.0,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Total capacitance C = (2.0 × 3.0) ÷ (2.0 + 3.0) = 1.20 µF",
+        "Charge on each capacitor Q = CV = 1.20 × 50 = 60.0 µC",
+        "p.d. across the 2.0 µF capacitor = Q ÷ C = 60.0 ÷ 2.0 = 30.0 V",
+        "(Check: p.d. across the 3.0 µF capacitor is 20 V, and 30 + 20 = 50 V)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the total capacitance of the pair.",
+        "The charge is the same on each capacitor in series."
+      ],
+      "why": "In series the same charge is on each capacitor, so find that charge from the total capacitance and divide by each capacitance. The smaller capacitor takes the larger share of the p.d., 30 V out of 50 V."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-09",
+      "type": "short",
+      "q": "Explain why the energy stored in a charged capacitor is ½QV and not QV.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The work done in moving a small charge ΔQ on to the plate is VΔQ, which is the area of a thin strip under the graph of p.d. against charge.",
+          "any": [
+            "area under",
+            "area of a strip",
+            "δq",
+            "vδq",
+            "small charge",
+            "work done"
+          ]
+        },
+        {
+          "text": "The p.d. rises from zero to V as the charge increases from zero to Q, so the graph of V against Q is a straight line through the origin.",
+          "any": [
+            "straight line",
+            "proportional",
+            "through the origin",
+            "v ∝ q",
+            "increases from zero",
+            "v increases",
+            "p.d. increases"
+          ]
+        },
+        {
+          "text": "The total work is the area of the triangle under the line, ½QV, which is half the value QV that would be needed if the p.d. were constant at V.",
+          "any": [
+            "triangle",
+            "½",
+            "half",
+            "1/2",
+            "average"
+          ]
+        }
+      ],
+      "model": "Moving a small charge ΔQ on to the capacitor takes work VΔQ, where V is the p.d. at that moment, the area of a strip under the graph of V against Q. As the charge increases from zero to Q, V rises from zero to V in proportion to Q, so the graph is a straight line through the origin. The total work is the area of the triangle under it, ½QV, half of QV because the average p.d. during charging is V ÷ 2.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three marks are for the work on a small charge, the straight-line graph, and the triangle area. The reason for the ½ is that the p.d. is not constant while charging."
+    },
+    {
+      "id": "phy-a2-capacitance-energy-10",
+      "type": "short",
+      "q": "A capacitor is charged by a battery of emf 6.0 V through a resistor. Explain why only half of the energy supplied by the battery is stored in the capacitor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The battery moves a total charge Q = CV through the circuit, so the energy supplied is QV = CV².",
+          "any": [
+            "qv",
+            "cv²",
+            "cv2",
+            "total charge",
+            "energy supplied"
+          ]
+        },
+        {
+          "text": "The energy stored in the capacitor is ½QV = ½CV².",
+          "any": [
+            "½",
+            "half",
+            "1/2"
+          ]
+        },
+        {
+          "text": "The remaining half is transferred as thermal energy in the resistor (and wires) as the charge flows through it.",
+          "any": [
+            "thermal",
+            "heat",
+            "resistor",
+            "wires",
+            "dissipated",
+            "heating"
+          ]
+        }
+      ],
+      "model": "The battery pushes a total charge Q = CV round the circuit, so it supplies QV = CV² of energy. The capacitor stores only ½QV = ½CV². The other half is dissipated as thermal energy in the resistor and wires as the charge flows through them. This does not depend on the resistance.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Marks are for the energy supplied (QV), the energy stored (½QV) and the energy dissipated as heat. A common weak answer says that the energy is \"lost\" without saying where it goes."
+    }
+  ]
+}

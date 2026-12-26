@@ -1,0 +1,371 @@
+{
+  "id": "phy-a2-orbits-satellites",
+  "title": "Orbits and satellites",
+  "level": "a2",
+  "summary": "Derive orbital speed, period and Kepler's third law from Newton's law of gravitation, use them for planets and satellites including geostationary and polar orbits, and calculate the energy of an orbiting satellite.",
+  "sections": [
+    {
+      "heading": "Circular orbits",
+      "body": "A satellite in a circular orbit around a planet is kept in its circle by gravity. The gravitational attraction of the planet is the only force on it, and it provides the centripetal force:\n\nG M m ÷ r² = m v² ÷ r = m r ω²\n\nHere M is the mass of the planet, m is the mass of the satellite and r is the distance from the centre of the planet to the satellite. The mass m cancels. Rearranging the first two parts gives the orbital speed\n\n**v = √(G M ÷ r)**\n\nSo the speed depends only on the mass of the planet and on the radius of the orbit. A heavy satellite and a light one at the same radius travel at the same speed. A satellite in a larger orbit moves more slowly. At 400 km above the Earth the speed is about 7.7 km s⁻¹, and at the Moon's distance, 3.84 × 10⁸ m, it is about 1.0 km s⁻¹.\n\nThe period is the circumference divided by the speed, T = 2π r ÷ v. Using the equation with ω instead, G M ÷ r² = r ω² and ω = 2π ÷ T gives\n\n**T² = (4π² ÷ G M) × r³**\n\nThis is **Kepler's third law**: the square of the period is proportional to the cube of the orbital radius. It holds for every body that orbits the same central mass. The gradient of a graph of T² against r³ is 4π² ÷ G M."
+    },
+    {
+      "heading": "Using Kepler's third law",
+      "body": "The law links two things that can be measured, the radius and period of an orbit, to the mass of the central body. Rearranged, M = 4π² r³ ÷ (G T²). By timing a moon, astronomers can find the mass of the planet that it orbits, without going to it. The Earth orbits the Sun with T = 3.16 × 10⁷ s at r = 1.50 × 10¹¹ m, which gives a mass of the Sun of about 2.0 × 10³⁰ kg.\n\nFor two orbits round the same body, the law gives a quick ratio: (T₁ ÷ T₂)² = (r₁ ÷ r₂)³. A satellite at four times the orbital radius has T² larger by 4³ = 64, so a period 8 times longer.\n\nBe careful with units. Radius must be in metres, measured from the centre of the planet (add the planet's radius to the height of the satellite), and the period in seconds. A table of data for several moons is often tested: plotting T² against r³ should give a straight line through the origin, and the gradient gives the mass of the planet."
+    },
+    {
+      "heading": "Geostationary satellites",
+      "body": "A **geostationary** satellite stays above the same point on the Earth's surface. To do this it must:\n\n- have a period equal to the Earth's period of rotation, about 24 hours (more exactly, one sidereal day of 23 h 56 min);\n- orbit above the equator, in the equatorial plane, because only there can the centre of the orbit be the centre of the Earth and the satellite stay over a fixed point;\n- move in the same direction as the Earth's rotation, from west to east.\n\nThe period fixes the radius. From r³ = G M T² ÷ 4π², with T = 86 400 s, r = 4.22 × 10⁷ m. The height above the surface is about 3.6 × 10⁷ m, or 36 000 km, and the speed is about 3.1 km s⁻¹. Every geostationary satellite has the same radius, so they are spaced round one orbit.\n\nBecause the satellite stays fixed in the sky, a dish on the ground can be aimed at it once and left. This suits satellite television and communications links and weather satellites that observe the same region continuously. The disadvantages are the long signal delay (about a quarter of a second for a signal to go up and come back down) and poor coverage of the poles."
+    },
+    {
+      "heading": "Energy of a satellite",
+      "body": "In a circular orbit the kinetic energy is ½ m v² = G M m ÷ 2r, using v² = G M ÷ r. The gravitational potential energy is −G M m ÷ r. The total energy is the sum:\n\n**E = −G M m ÷ 2r**\n\nThe total energy is negative, which means the satellite is bound to the planet. It is equal in magnitude to the kinetic energy, and half of the potential energy. A larger orbit has a total energy that is less negative: more energy, even though the kinetic energy and speed are lower. To move to a higher orbit a satellite must gain energy, from a rocket firing. The change is ΔE = G M m ÷ 2 × (1 ÷ r₁ − 1 ÷ r₂).\n\nAtmospheric drag removes energy from a satellite in low orbit. Its total energy becomes more negative, so its radius decreases. At a smaller radius the speed v = √(G M ÷ r) is greater. Drag therefore makes a satellite speed up as it spirals inwards: the potential energy falls by twice as much as the total energy, and the difference appears as extra kinetic energy."
+    },
+    {
+      "heading": "Other orbits and weightlessness",
+      "body": "A **low Earth orbit** (LEO) is at a height of a few hundred kilometres, such as the International Space Station at about 400 km. The period is about 90 minutes, so the satellite circles the Earth about 16 times a day. Low orbits give a close view for imaging and short signal delays but only a small part of the Earth is visible at any time.\n\nA **polar orbit** passes over or close to both poles. As the Earth rotates beneath the orbit, each successive pass is over a different strip of the surface, so over a day the whole surface can be viewed. Polar orbits are used for mapping, monitoring weather and the environment, and for reconnaissance.\n\nObjects inside a satellite feel weightless. The satellite and everything in it are in free fall towards the Earth with the same acceleration, which is the centripetal acceleration provided by gravity, so there is no contact force between an astronaut and the floor. Gravity has not disappeared. At 400 km it is still almost 90 % of its surface strength.\n\nTo solve orbit problems, start with G M m ÷ r² = m v² ÷ r. Check whether you need the radius of the orbit (from the centre) or the height, and whether the question wants a period or a speed, a mass or an energy. Use the ratio form of Kepler's law for comparisons."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Speed and period of a satellite at 400 km",
+      "problem": "Calculate the orbital speed and period of a satellite in a circular orbit 400 km above the surface of the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m)",
+      "steps": [
+        "r = 6.37 × 10⁶ m + 4.0 × 10⁵ m = 6.77 × 10⁶ m; G M = 3.982 × 10¹⁴ N m² kg⁻¹",
+        "v = √(G M ÷ r) = √(3.982 × 10¹⁴ ÷ 6.77 × 10⁶) = 7669 m s⁻¹",
+        "T = 2π r ÷ v = 2π × 6.77 × 10⁶ ÷ 7669 = 5546 s",
+        "T = 5546 ÷ 60 = 92.4 minutes"
+      ],
+      "answer": "v = 7.67 km s⁻¹, T = 92.4 minutes"
+    },
+    {
+      "title": "The radius of a geostationary orbit",
+      "problem": "Calculate the radius of a geostationary orbit, and the height of the satellite above the Earth's surface. Take the period as 24 hours. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m)",
+      "steps": [
+        "T = 24 × 3600 s = 86 400 s",
+        "From T² = 4π² r³ ÷ (G M): r³ = G M T² ÷ 4π²",
+        "r³ = 3.982 × 10¹⁴ × (86 400)² ÷ 4π² = 7.530 × 10²² m³",
+        "r = 4.22 × 10⁷ m",
+        "Height = r − R = 4.22 × 10⁷ − 6.37 × 10⁶ = 3.59 × 10⁷ m"
+      ],
+      "answer": "r = 4.22 × 10⁷ m; height = 3.6 × 10⁷ m"
+    }
+  ],
+  "mistakes": [
+    "Using the height of the satellite above the surface as r. → r is measured from the centre of the planet. For a satellite at height h, r = R + h. Using h alone gives a speed that is much too large.",
+    "Thinking a heavier satellite orbits faster, or needs a different radius for the same period. → The mass of the satellite cancels in G M m ÷ r² = m v² ÷ r. The orbital speed and period depend only on the mass of the planet and on r.",
+    "Saying a satellite in a higher orbit moves faster because it has more energy. → It has more total energy, but v = √(G M ÷ r) is smaller. A higher orbit has a lower speed and a longer period.",
+    "Writing the total energy of the satellite as −G M m ÷ r. → That is the potential energy. The total energy is E = −G M m ÷ 2r, because the kinetic energy G M m ÷ 2r has to be added.",
+    "Listing only \"same period as the Earth\" as the condition for geostationary orbit. → The orbit must also be above the equator and travel in the same direction as the Earth's rotation, west to east.",
+    "Saying astronauts in orbit are weightless because they are beyond the pull of gravity. → Gravity is still about 90 % of the surface value at 400 km. They are in free fall with the spacecraft, so there is no contact force."
+  ],
+  "glossary": [
+    {
+      "term": "Kepler's third law",
+      "definition": "For bodies in orbit round the same central mass, the square of the orbital period is proportional to the cube of the orbital radius, T² ∝ r³.",
+      "markScheme": "Say T² ∝ r³ (period squared proportional to radius cubed), for orbits round the same body. T ∝ r³ with no square loses the mark."
+    },
+    {
+      "term": "geostationary orbit",
+      "definition": "An orbit above the equator, in the same direction as the Earth's rotation and with a period of 24 hours, so the satellite stays above one point on the Earth.",
+      "markScheme": "Credit all three: above the equator, a period of 24 hours (equal to the Earth's), and the same direction as the Earth's rotation. Each condition may earn a mark."
+    },
+    {
+      "term": "polar orbit",
+      "definition": "An orbit that passes over or close to both of the Earth's poles, so that the satellite sees the whole surface as the Earth rotates below.",
+      "markScheme": "Say it passes over (or near) the poles, and that the Earth rotates beneath it so all regions are covered."
+    },
+    {
+      "term": "low Earth orbit",
+      "definition": "A circular orbit at a height of a few hundred to a few thousand kilometres, with a period of about 90 minutes to two hours.",
+      "markScheme": "Credit a height of a few hundred kilometres (or less than 2000 km) with a period of about 90 minutes."
+    },
+    {
+      "term": "free fall",
+      "definition": "Motion in which gravity is the only force acting on a body, so it has the acceleration of the gravitational field.",
+      "markScheme": "Say only gravity acts. In orbit, the satellite and its contents are in free fall towards the Earth, so contact forces are zero."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-orbits-satellites-01",
+      "type": "mcq",
+      "q": "Which force provides the centripetal force that keeps a satellite in a circular orbit around the Earth?",
+      "options": [
+        "The thrust of the satellite's engines",
+        "A centrifugal force acting outwards",
+        "Air resistance acting on the satellite",
+        "The gravitational attraction of the Earth on the satellite"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Once in orbit the satellite needs no engine. Gravity alone pulls it towards the centre of its circle, and it supplies the centripetal force. Centrifugal force is not a real force acting on the satellite, and air resistance would slow it down."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-02",
+      "type": "mcq",
+      "q": "Two satellites of masses 500 kg and 2000 kg are in circular orbits of the same radius around the Earth. How do their orbital speeds compare?",
+      "options": [
+        "They are the same",
+        "The 2000 kg satellite is faster",
+        "The 2000 kg satellite is slower",
+        "The 500 kg satellite is slower, because it has less momentum"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "G M m ÷ r² = m v² ÷ r, so v = √(G M ÷ r). The mass of the satellite cancels. Both the gravitational force and the mass that has to be accelerated increase with m."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-03",
+      "type": "mcq",
+      "q": "A satellite is moved from one circular orbit to a circular orbit of larger radius around the same planet. Which statement is correct?",
+      "options": [
+        "Its speed increases and its period increases",
+        "Its speed decreases and its period decreases",
+        "Its speed decreases and its period increases",
+        "Its speed and period are both unchanged"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "v = √(G M ÷ r) falls as r increases, and T² ∝ r³ means that the period increases. The tempting error is that a satellite with more energy must be moving faster, but its kinetic energy falls and its potential energy rises more."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-04",
+      "type": "mcq",
+      "q": "A satellite of mass m moves in a circular orbit of radius r around a planet of mass M. What is its total energy?",
+      "options": [
+        "−G M m ÷ r",
+        "−G M m ÷ 2r",
+        "+G M m ÷ 2r",
+        "+G M m ÷ r"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The kinetic energy is +G M m ÷ 2r and the potential energy is −G M m ÷ r, and their sum is −G M m ÷ 2r. The expression −G M m ÷ r is only the potential energy, and the total energy is negative because the satellite is bound."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-05",
+      "type": "numeric",
+      "q": "Calculate the orbital speed of a satellite in a circular orbit of radius 7.0 × 10⁶ m around the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg)",
+      "answer": 7542.252410823402,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = √(G M ÷ r)",
+        "v = √(3.982 × 10¹⁴ ÷ 7.0 × 10⁶) = √5.689 × 10⁷",
+        "v = 7542 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Set G M m ÷ r² equal to m v² ÷ r.",
+        "The mass of the satellite cancels."
+      ],
+      "why": "Equate the gravitational force with the centripetal force to get v = √(G M ÷ r). The satellite's mass is not needed. About 7.5 km s⁻¹ is typical of a low orbit."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-06",
+      "type": "numeric",
+      "q": "Calculate the period, in minutes, of a satellite in a circular orbit of radius 1.0 × 10⁷ m around the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg)",
+      "answer": 165.95048861251885,
+      "unit": "min",
+      "units": [
+        "minutes"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T² = 4π² r³ ÷ (G M)",
+        "T = 2π √(r³ ÷ G M) = 2π √(1.00 × 10²¹ ÷ 3.982 × 10¹⁴) = 9957 s",
+        "T = 9957 ÷ 60 = 166.0 minutes"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "T² = 4π² r³ ÷ (G M).",
+        "The answer is in seconds until you divide by 60."
+      ],
+      "why": "Use Kepler's third law in the form T = 2π √(r³ ÷ G M), which gives the period in seconds. Divide by 60 for minutes."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-07",
+      "type": "numeric",
+      "q": "The moon Io orbits Jupiter in a circular orbit of radius 4.22 × 10⁸ m with a period of 1.77 days. Calculate the mass of Jupiter. (G = 6.67 × 10⁻¹¹ N m² kg⁻²) Give your answer in standard form, for example 3.4 × 10²⁵ or 3.4e25.",
+      "answer": 1.901941864562505e+27,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 1.77 × 86 400 s = 152928 s",
+        "M = 4π² r³ ÷ (G T²)",
+        "M = 4π² × (4.22 × 10⁸)³ ÷ (6.67 × 10⁻¹¹ × (152928)²) = 2.967 × 10²⁷ ÷ 1.560 × 10⁰",
+        "M = 1.90 × 10²⁷ kg"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the period to seconds.",
+        "M = 4π² r³ ÷ (G T²)."
+      ],
+      "why": "Rearranging Kepler's third law gives the mass of the planet from the orbit of its moon. The period must be converted from days to seconds. The result is close to the accepted mass of Jupiter, about 1.90 × 10²⁷ kg."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-08",
+      "type": "numeric",
+      "q": "A satellite orbits the Earth in a circular orbit with a period of 90.0 minutes. Calculate the radius of its orbit, measured from the centre of the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg) Give your answer in standard form, for example 8.3 × 10⁶ or 8.3e6.",
+      "answer": 6650321.625372861,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 90.0 × 60 = 5400 s",
+        "r³ = G M T² ÷ 4π²",
+        "r³ = 3.982 × 10¹⁴ × (5400)² ÷ 4π² = 2.941 × 10²⁰ m³",
+        "r = 6.65 × 10⁶ m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the period to seconds.",
+        "Make r³ the subject, then take the cube root."
+      ],
+      "why": "Rearrange T² = 4π² r³ ÷ (G M) for r³ and take the cube root. The satellite is about 280 km above the surface, since the radius of the Earth is 6.37 × 10⁶ m."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-09",
+      "type": "numeric",
+      "q": "A satellite of mass 1500 kg is moved from a circular orbit of radius 7.0 × 10⁶ m to a circular orbit of radius 1.4 × 10⁷ m around the Earth. Calculate the increase in its total energy. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg) Give your answer in standard form, for example 4.6 × 10⁹ or 4.6e9.",
+      "answer": 21332089285.714283,
+      "unit": "J",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Total energy E = −G M m ÷ 2r",
+        "E₁ = −4.266 × 10¹⁰ J and E₂ = −2.133 × 10¹⁰ J",
+        "ΔE = E₂ − E₁ = 4.266 × 10¹⁰ − 2.133 × 10¹⁰ = 2.13 × 10¹⁰ J"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The total energy of a satellite in a circular orbit is −G M m ÷ 2r.",
+        "Work out the energy in each orbit, then subtract."
+      ],
+      "why": "The total energy in a circular orbit is −G M m ÷ 2r, so the change is the difference between the two. The increase is positive because the energy becomes less negative."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-10",
+      "type": "short",
+      "q": "State three conditions that a satellite must meet to be in a geostationary orbit.",
+      "points": [
+        {
+          "text": "The orbit is in the equatorial plane (above the equator).",
+          "any": [
+            "equator",
+            "equatorial"
+          ]
+        },
+        {
+          "text": "The period of the orbit is 24 hours (equal to the Earth's period of rotation).",
+          "any": [
+            "24 hours",
+            "24 h",
+            "period of the earth",
+            "same period",
+            "one day",
+            "period equal",
+            "rotation period",
+            "23 h",
+            "86 400",
+            "86400"
+          ]
+        },
+        {
+          "text": "It moves in the same direction as the Earth's rotation (west to east).",
+          "any": [
+            "same direction",
+            "west to east",
+            "west-east",
+            "eastward",
+            "same sense",
+            "same way"
+          ]
+        }
+      ],
+      "model": "It must orbit above the equator, with a period of 24 hours equal to the Earth's period of rotation, and move in the same direction as the Earth rotates, from west to east.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "state",
+      "why": "Three separate conditions: equatorial plane, period of 24 hours, same direction of rotation. \"Stays above the same point\" is the result, not a condition."
+    },
+    {
+      "id": "phy-a2-orbits-satellites-11",
+      "type": "short",
+      "q": "A satellite in a low circular orbit loses energy because of air resistance. Explain why its speed increases as its orbit gets lower.",
+      "points": [
+        {
+          "text": "The total energy of the satellite decreases (becomes more negative), so the radius of its orbit decreases.",
+          "any": [
+            "energy decreases",
+            "loses energy",
+            "radius decreases",
+            "lower orbit",
+            "closer",
+            "smaller radius",
+            "spirals",
+            "more negative"
+          ]
+        },
+        {
+          "text": "The orbital speed v = √(G M ÷ r) is greater at a smaller radius.",
+          "any": [
+            "√(gm",
+            "v = √",
+            "increases as r decreases",
+            "smaller r",
+            "smaller radius",
+            "greater speed",
+            "larger speed",
+            "faster"
+          ]
+        },
+        {
+          "text": "Potential energy decreases by twice as much as the total energy, so the kinetic energy increases (E = −kinetic energy).",
+          "any": [
+            "potential energy decreases",
+            "kinetic energy increases",
+            "gains kinetic",
+            "twice",
+            "kinetic energy rises",
+            "ke increases",
+            "converted"
+          ]
+        }
+      ],
+      "model": "Air resistance reduces the total energy, E = −G M m ÷ 2r, so r decreases. Since v = √(G M ÷ r), the speed is greater at the smaller radius. The potential energy decreases by twice the loss of total energy, and the extra energy appears as an increase in kinetic energy.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The three steps are: loss of energy reduces the radius, v = √(G M ÷ r) gives a higher speed, and the energy accounting explains why the speed increases despite the loss of energy."
+    }
+  ]
+}

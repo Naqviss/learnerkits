@@ -1,0 +1,382 @@
+{
+  "id": "phy-speed-distance-time-graphs",
+  "title": "Speed, velocity and distance–time graphs",
+  "level": "igcse",
+  "summary": "Calculate speed and average speed, distinguish speed from velocity, and read, sketch and use distance–time graphs, including relative motion at constant speed.",
+  "sections": [
+    {
+      "heading": "Speed and average speed",
+      "body": "**Speed** tells you how quickly an object covers distance. It is a scalar, so it has size but no direction. The equation is\n\n**speed = distance ÷ time**, or v = s ÷ t\n\nwith distance in metres (m), time in seconds (s) and speed in metres per second (m s⁻¹). Rearranged, distance = speed × time and time = distance ÷ speed. If you are given any two of the three quantities, you can find the third.\n\nReal journeys are never at one steady speed. The **average speed** over a whole journey is the **total distance ÷ total time**. The time must include any stops. A coach that travels 90 km in 1.5 h, waits for half an hour and then travels another 60 km in 1.0 h has covered 150 km in 3.0 h, an average speed of 50 km h⁻¹, even though it was moving faster than that while it was actually going. What a speedometer reads is the **instantaneous speed**, the speed at that moment.\n\nSpeeds are often given in km h⁻¹. To change to m s⁻¹, divide by 3.6, and to go back, multiply by 3.6. So 54 km h⁻¹ is 15 m s⁻¹. It helps to have a feel for typical values:\n\n- walking: about 1.5 m s⁻¹\n- running and cycling: roughly 4 to 8 m s⁻¹\n- a car on a motorway: about 30 m s⁻¹ (roughly 110 km h⁻¹)\n- a passenger jet: about 250 m s⁻¹\n- sound in air: about 330 m s⁻¹\n- light in a vacuum: 3.0 × 10⁸ m s⁻¹\n\nTo measure the speed of a moving trolley in the laboratory, measure the distance between two marks with a metre rule, time it over that distance with a stopwatch (or, better, with two light gates connected to a timer) and divide. Repeat and take a mean."
+    },
+    {
+      "heading": "Velocity and relative motion",
+      "body": "**Velocity** is speed in a stated direction, so it is a vector. Two cars driving at 20 m s⁻¹ in opposite directions have the same speed but different velocities. If you take one direction as positive, the velocity of the car going the other way is −20 m s⁻¹.\n\nVelocity depends on who is measuring it. When two objects move along the same line at constant speed, you find how fast the gap between them changes by combining their velocities.\n\n- Moving in the **same direction**: subtract the speeds. A train travelling at 30 m s⁻¹ overtaking another at 20 m s⁻¹ gains on it at 10 m s⁻¹. To a passenger in the slower train, the faster one is moving past at 10 m s⁻¹.\n- Moving in **opposite directions** (towards or away from each other): add the speeds. Two trains passing in opposite directions at 30 m s⁻¹ and 20 m s⁻¹ close at 50 m s⁻¹.\n\nThis idea explains why a car overtaking you on a motorway seems to move slowly, and a car coming the other way seems to rush past. The same reasoning is used for a person walking on a moving walkway or a swimmer moving against a current."
+    },
+    {
+      "heading": "Reading a distance–time graph",
+      "body": "A **distance–time graph** plots the distance moved on the vertical axis against the time on the horizontal axis. The shape of the line tells the story of the motion:\n\n- a **horizontal** line means that the distance is not changing, so the object is **at rest**\n- a **straight sloping** line means that the distance changes by the same amount every second, so the object moves at a **constant speed**\n- a **steeper** straight line means a **greater speed**\n- a line that gets **steeper** (a curve bending upwards) means the object is **speeding up**\n- a line that gets **shallower** (flattening out) means it is **slowing down**\n\nThe **gradient** of the line is the speed. To find it for a straight section, choose two points on the line that are far apart, which reduces reading errors, and work out\n\n**speed = gradient = change in distance ÷ change in time**\n\nA line that starts at the origin has the same gradient at every point, so you can just divide one distance by its time, but for a section that starts later you must always use the change in distance and the change in time. If the graph shows displacement instead of distance, a line sloping downwards means that the object is moving back towards where it started, which is a negative velocity.\n\nThe journey of a cyclist might look like this: a sloping line for the ride to the shop, a horizontal line while she goes inside, and a second sloping line on the way home. Comparing how steep the two sloping lines are tells you on which part of the trip she was faster."
+    },
+    {
+      "heading": "Using distance–time graphs in calculations",
+      "body": "To calculate the speed from a graph, read the coordinates of two points on the line from the axes, using the scales carefully. Suppose a straight section runs from a distance of 6.0 m at 2.0 s to a distance of 30.0 m at 10.0 s. The change in distance is 30.0 − 6.0 = 24.0 m, the change in time is 10.0 − 2.0 = 8.0 s, and the speed is 24.0 ÷ 8.0 = 3.0 m s⁻¹.\n\nFor a whole journey, average speed is total distance ÷ total time. On a graph with a stop in the middle, that is the gradient of the straight line from the start to the end, not the gradient of any one section.\n\nYou can also use the graph to answer questions such as when two objects meet. On one pair of axes, the place where two lines cross is the moment when both objects are at the same place at the same time.\n\nThe same speed equation works for waves and sound. If lightning and thunder come from the same place, you see the flash almost instantly because light is so fast, but the sound arrives later. Speed of sound × time delay gives the distance to the storm. A delay of 6.0 s with sound at 330 m s⁻¹ means the lightning is 6.0 × 330 = 1980 m away."
+    },
+    {
+      "heading": "Speed at one instant on a curved graph",
+      "tier": "supplement",
+      "body": "When the line is a curve, the speed is changing, so the gradient is different at each point. To find the speed at one particular time, draw a **tangent** to the curve at that point. A tangent is a straight line that just touches the curve there and has the same steepness as the curve at that point. Use a ruler and take care to balance the line so that the gap between the line and the curve is about equal on either side.\n\nThen find the gradient of that tangent by choosing two points far apart on it (they need not be on the curve) and dividing the change in distance by the change in time. The result is the speed at that instant, called the **instantaneous speed**. For a curve that is getting steeper, the speed found this way gets bigger as you move to later times, which confirms that the object is accelerating."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Average speed of a journey with a stop",
+      "problem": "A coach travels 90 km in 1.5 h, stops for 0.50 h, then travels a further 60 km in 1.0 h. Calculate the average speed for the whole journey in km h⁻¹.",
+      "steps": [
+        "Total distance = 90 km + 60 km = 150 km",
+        "Total time = 1.5 h + 0.50 h + 1.0 h = 3.0 h (the stop counts)",
+        "Average speed = total distance ÷ total time = 150 km ÷ 3.0 h",
+        "Average speed = 50 km h⁻¹"
+      ],
+      "answer": "50 km h⁻¹"
+    },
+    {
+      "title": "Speed from the gradient of a graph",
+      "problem": "The straight section of a distance–time graph for a trolley passes through the points (2.0 s, 6.0 m) and (10.0 s, 30.0 m). Calculate the speed of the trolley.",
+      "steps": [
+        "Speed = gradient = change in distance ÷ change in time",
+        "Change in distance = 30.0 m − 6.0 m = 24.0 m",
+        "Change in time = 10.0 s − 2.0 s = 8.0 s",
+        "Speed = 24.0 m ÷ 8.0 s = 3.0 m s⁻¹"
+      ],
+      "answer": "3.0 m s⁻¹"
+    },
+    {
+      "title": "Distance from a time delay",
+      "problem": "A flash of lightning is seen and the thunder is heard 6.0 s later. The speed of sound in air is 330 m s⁻¹. Calculate the distance from the observer to the lightning, ignoring the time the light takes.",
+      "steps": [
+        "Rearrange v = s ÷ t to give distance = speed × time",
+        "Distance = 330 m s⁻¹ × 6.0 s",
+        "Distance = 1980 m (about 2.0 km)"
+      ],
+      "answer": "1980 m (about 2.0 km)"
+    }
+  ],
+  "mistakes": [
+    "Average speed is the mean of the two speeds. → Average speed = total distance ÷ total time. A car going at 30 km h⁻¹ for 60 km and then at 60 km h⁻¹ for another 60 km takes 2 h + 1 h = 3 h for 120 km, so the average is 40 km h⁻¹, not 45 km h⁻¹.",
+    "A horizontal line on a distance–time graph means a constant speed. → A horizontal line means that the distance is not changing, so the object is at rest. A constant speed is a straight line that slopes upwards.",
+    "The higher up the graph the line is, the faster the object is moving. → Height shows how far the object has gone. Speed is the gradient, so it is the steepness of the line that matters.",
+    "Using minutes or hours in the speed equation and then quoting m s⁻¹. → Convert time to seconds and distance to metres first, or work in km and hours throughout and convert the final answer (÷ 3.6 from km h⁻¹ to m s⁻¹).",
+    "Finding the speed for a line that does not start at the origin by dividing one distance by one time. → That only works for a line through the origin. Always use the change in distance ÷ the change in time between two points on the line."
+  ],
+  "glossary": [
+    {
+      "term": "speed",
+      "definition": "The distance travelled per unit time. It is a scalar quantity, measured in m s⁻¹.",
+      "markScheme": "Say \"distance per unit time\" or \"distance ÷ time\". Adding that it has no direction earns the scalar mark."
+    },
+    {
+      "term": "average speed",
+      "definition": "The total distance travelled divided by the total time taken.",
+      "markScheme": "Both totals are needed. \"The mean of the speeds\" loses the mark."
+    },
+    {
+      "term": "velocity",
+      "definition": "The speed of an object in a stated direction. It is a vector quantity.",
+      "markScheme": "Include direction: \"speed in a given direction\". \"Speed\" alone, or \"the speed of a car\", loses the mark."
+    },
+    {
+      "term": "gradient (of a distance–time graph)",
+      "definition": "The change in distance divided by the change in time; it is equal to the speed.",
+      "markScheme": "Say that the gradient equals the speed. Do not say that the gradient is \"how far it has gone\"."
+    },
+    {
+      "term": "instantaneous speed",
+      "definition": "The speed of an object at one particular moment, such as the reading on a car speedometer.",
+      "markScheme": "\"The speed at a particular instant (moment)\". It is not the average over a journey."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-speed-distance-time-graphs-01",
+      "type": "mcq",
+      "q": "On a distance–time graph, what does a horizontal straight line show?",
+      "options": [
+        "The object is moving at a constant speed",
+        "The object is at rest",
+        "The object is speeding up",
+        "The object is moving at its greatest speed"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A horizontal line means that the distance does not change as time passes, so the object is at rest. A constant speed gives a sloping straight line, which is the slip behind the first option."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-02",
+      "type": "mcq",
+      "q": "Which of these is the most sensible value for the speed of a person cycling on a flat road?",
+      "options": [
+        "0.5 m s⁻¹",
+        "50 m s⁻¹",
+        "5 m s⁻¹",
+        "500 m s⁻¹"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A cyclist travels about 5 m s⁻¹, which is 18 km h⁻¹. 0.5 m s⁻¹ is slower than a stroll, 50 m s⁻¹ is faster than a motorway car and 500 m s⁻¹ is faster than the speed of sound."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-03",
+      "type": "mcq",
+      "q": "A car drives 60 km at 30 km h⁻¹ and then another 60 km at 60 km h⁻¹. What is its average speed for the whole 120 km?",
+      "options": [
+        "40 km h⁻¹",
+        "45 km h⁻¹",
+        "90 km h⁻¹",
+        "60 km h⁻¹"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The first part takes 60 ÷ 30 = 2 h and the second takes 60 ÷ 60 = 1 h, so 120 km takes 3 h and the average speed is 40 km h⁻¹. Taking the mean of 30 and 60 to get 45 km h⁻¹ ignores the fact that more time is spent at the slower speed."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-04",
+      "type": "mcq",
+      "q": "Two objects, P and Q, both start from the origin at the same moment. Their distance–time graphs are straight lines, and the line for P is twice as steep as the line for Q. Which statement is correct?",
+      "options": [
+        "P and Q are moving at the same speed, because they both start at the origin",
+        "P is moving at twice the speed of Q",
+        "Q is moving at twice the speed of P",
+        "P and Q are both at rest"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The gradient of a distance–time graph is the speed, so a line twice as steep means twice the speed. Starting from the same point does not make the speeds equal. That is the slip in the first option, which ignores the steepness of the lines."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-05",
+      "type": "numeric",
+      "q": "A sprinter runs 100 m in 12.5 s. Calculate her average speed.",
+      "answer": 8,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "average speed = distance ÷ time",
+        "average speed = 100 m ÷ 12.5 s",
+        "average speed = 8.0 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, distance and time?"
+      ],
+      "why": "Divide the distance by the time. Her average speed is 8.0 m s⁻¹, which is a sensible figure for a runner."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-06",
+      "type": "numeric",
+      "q": "A train travels at a constant 54 km h⁻¹. Calculate its speed in m s⁻¹.",
+      "answer": 15,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "54 km h⁻¹ = 54 000 m ÷ 3600 s",
+        "speed = 15 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "convert",
+      "hints": [
+        "There are 1000 m in a kilometre and 3600 s in an hour.",
+        "Dividing by 3.6 changes km h⁻¹ into m s⁻¹."
+      ],
+      "why": "54 km is 54 000 m and 1 h is 3600 s, so the speed is 54 000 ÷ 3600 = 15 m s⁻¹. Multiplying by 3.6 instead goes the wrong way and gives 194 m s⁻¹, which is far too fast for a train."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-07",
+      "type": "numeric",
+      "q": "The distance–time graph for a toy car is a straight line that passes through the point (4.0 s, 10 m) and the point (12 s, 34 m). Calculate the speed of the car.",
+      "answer": 3,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "speed = gradient = change in distance ÷ change in time",
+        "speed = (34 m − 10 m) ÷ (12 s − 4.0 s)",
+        "speed = 24 m ÷ 8.0 s = 3.0 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The line does not start at the origin, so you need the change in distance and the change in time.",
+        "Subtract the two distances, subtract the two times, then divide."
+      ],
+      "why": "The gradient between the two points is 24 m ÷ 8.0 s = 3.0 m s⁻¹. Dividing 34 m by 12 s gives 2.8 m s⁻¹ and would only be correct for a line that starts at the origin."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-08",
+      "type": "numeric",
+      "q": "A cyclist rides 6.0 km in 20 minutes, rests for 10 minutes, and then rides a further 9.0 km in 30 minutes. Calculate her average speed for the whole journey, including the rest, in m s⁻¹.",
+      "answer": 4.16666666667,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Total distance = 6.0 + 9.0 = 15.0 km = 15 000 m",
+        "Total time = 20 + 10 + 30 = 60 minutes = 3600 s (the rest counts)",
+        "average speed = 15 000 m ÷ 3600 s = 4.17 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Average speed uses the total time for the journey. Does a rest count?",
+        "Convert both the distance and the time to SI units before dividing."
+      ],
+      "why": "The rest is part of the time taken. The total is 15 km in 1.0 h, which is 15 km h⁻¹ = 4.17 m s⁻¹. Leaving out the rest gives 15 km in 50 minutes, which is 5.0 m s⁻¹ and is the tempting slip."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-09",
+      "type": "numeric",
+      "q": "Two cars are 800 m apart on a straight road and drive towards each other. Car A travels at 25 m s⁻¹ and car B travels at 15 m s⁻¹, both at constant speed. Calculate how long it takes until they meet.",
+      "answer": 20,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The cars move towards each other, so the gap closes at 25 + 15 = 40 m s⁻¹",
+        "time = distance ÷ speed = 800 m ÷ 40 m s⁻¹",
+        "time = 20 s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How fast is the gap between the cars shrinking?",
+        "Add the speeds when objects move towards each other, then use time = distance ÷ speed."
+      ],
+      "why": "Because they travel towards each other the gap shrinks at the sum of the speeds, 40 m s⁻¹, so 800 m takes 20 s. Using only one car's speed (800 ÷ 25 = 32 s) forgets that the other car is moving too."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-10",
+      "type": "short",
+      "q": "A distance–time graph of a cyclist's journey has three sections in order: a straight line sloping upwards, then a horizontal line, then a straight line sloping upwards that is steeper than the first. Describe the motion of the cyclist in each section.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "First section: moving at a constant speed.",
+          "any": [
+            "constant speed",
+            "steady speed",
+            "same speed",
+            "constant velocity",
+            "uniform speed"
+          ]
+        },
+        {
+          "text": "Second section: stationary (at rest), because the distance is not changing.",
+          "any": [
+            "stationary",
+            "at rest",
+            "not moving",
+            "stopped",
+            "stops",
+            "no movement",
+            "resting"
+          ]
+        },
+        {
+          "text": "Third section: moving at a constant speed that is greater than in the first section.",
+          "any": [
+            "faster",
+            "greater speed",
+            "higher speed",
+            "more quickly",
+            "speeds up",
+            "increased speed"
+          ]
+        }
+      ],
+      "model": "In the first section the cyclist moves at a constant speed. In the second section she is stationary, because the distance does not change. In the third section she moves at a constant speed again, but faster than in the first section, because the line is steeper.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Describe each section using the shape of the line: sloping straight = constant speed, flat = at rest, steeper = faster. A common slip is to say that the cyclist is \"slowing down\" in the second section."
+    },
+    {
+      "id": "phy-speed-distance-time-graphs-11",
+      "type": "short",
+      "q": "Describe how to find the average speed of a trolley as it rolls down a ramp, using a metre rule and a stopwatch.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the distance travelled with the metre rule (between two marked positions on the ramp).",
+          "any": [
+            "metre rule",
+            "ruler",
+            "tape measure",
+            "measure the distance",
+            "measure the length",
+            "metre stick"
+          ]
+        },
+        {
+          "text": "Time the trolley over that distance with the stopwatch, and repeat the timing and take a mean.",
+          "any": [
+            "stopwatch",
+            "timer",
+            "stop watch",
+            "time the",
+            "time it",
+            "repeat",
+            "mean",
+            "average of"
+          ]
+        },
+        {
+          "text": "Calculate the average speed by dividing the distance by the time.",
+          "any": [
+            "distance ÷ time",
+            "distance divided by time",
+            "divide the distance",
+            "distance/time",
+            "speed = distance",
+            "÷"
+          ]
+        }
+      ],
+      "model": "Mark a start line and a finish line on the ramp and measure the distance between them with a metre rule. Release the trolley at the start line and use a stopwatch to time how long it takes to reach the finish line. Repeat several times and take the mean time. Average speed = distance ÷ mean time.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The marks are for measuring the distance, timing it (with repeats to reduce the effect of reaction time) and then using speed = distance ÷ time. Timing with light gates would also be accepted for the second mark."
+    }
+  ]
+}

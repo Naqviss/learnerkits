@@ -1,0 +1,394 @@
+{
+  "id": "phy-work-kinetic-gpe",
+  "title": "Work, kinetic energy and gravitational potential energy",
+  "level": "igcse",
+  "summary": "Calculate work done, kinetic energy and gravitational potential energy, and use conservation of energy to find speeds and heights for falling and rolling objects.",
+  "sections": [
+    {
+      "heading": "Work done is energy transferred by a force",
+      "body": "In physics, **work** is done when a force moves an object. The work done equals the energy transferred, and both are measured in **joules (J)**.\n\n**work done = force × distance moved in the direction of the force**\n\n**W = F × d**\n\nHere W is the work done in J, F is the force in N and d is the distance in m. One joule is the work done when a force of one newton moves an object one metre in the direction of the force, so 1 J = 1 N m.\n\nThe words \"in the direction of the force\" matter. If you carry a heavy bag along a level corridor at constant speed, the force you exert on it is upward and the bag moves horizontally. The upward force does no work on the bag, because the bag does not move in the direction of that force. Holding a heavy box still above your head does no work on the box either, because it does not move at all, even though your muscles get tired. Muscles use chemical energy to stay tense, but the box gains no energy.\n\nWhen you push a trolley, the work you do is transferred to its kinetic store. If you push against friction, the work you do ends up in the thermal stores of the surfaces."
+    },
+    {
+      "heading": "Kinetic energy",
+      "tier": "supplement",
+      "body": "The energy in the kinetic store of a moving object depends on both its mass and its speed:\n\n**kinetic energy = ½ × mass × speed²**\n\n**E = ½ × m × v²**\n\nwith E in J, m in kg and v in m s⁻¹. The speed is **squared**, so the effect of speed is much greater than the effect of mass. A car that doubles its speed has four times the kinetic energy, and a car that trebles its speed has nine times as much. Double the mass, though, and the kinetic energy only doubles.\n\nThe most common slip is in the order of operations. Square the speed first, then multiply by the mass and by ½. Writing ½ × m × v and then squaring the whole thing is wrong. Check the units too: a speed in km h⁻¹ must be converted to m s⁻¹ (divide by 3.6), and a mass in grams must be converted to kg (divide by 1000)."
+    },
+    {
+      "heading": "Gravitational potential energy",
+      "tier": "supplement",
+      "body": "When you lift an object, you do work against its weight, and that work is stored in its gravitational potential store. The change in this store when an object is raised through a height h is\n\n**change in gravitational potential energy = mass × gravitational field strength × change in height**\n\n**ΔE = m × g × Δh**\n\nwith m in kg, g in N kg⁻¹ and h in m. In this lesson g = 10 N kg⁻¹ unless a question says something else (on Earth it is closer to 9.8 N kg⁻¹, and boards differ in which they use). The reason the equation works is that the force needed to lift the object steadily is its weight, m × g, and it moves through a height h, so the work done is F × d = (m × g) × h.\n\nThe height is always the **vertical** change in height, measured against the direction of gravity. A skier going down a 100 m slope that drops 20 m has lost energy corresponding to 20 m, not 100 m. It is the change in height that matters, so you can choose any level as zero. Mind the sign: if the object goes up, Δh is positive and the store increases; if it goes down, Δh is negative and the store decreases."
+    },
+    {
+      "heading": "Energy conservation in falling and rolling",
+      "tier": "supplement",
+      "body": "When an object falls freely, the work done by gravity transfers energy from its gravitational potential store to its kinetic store. If air resistance is small enough to ignore, the energy lost from the first equals the energy gained by the second:\n\n**m × g × h = ½ × m × v²**\n\nThe mass appears on both sides and cancels, so v² = 2 × g × h. A dropped hammer and a dropped feather (in a vacuum) reach the ground at the same speed. The heavier object arrives with more kinetic energy because it also started with more gravitational potential energy, but the speed does not depend on mass.\n\nThe same method works for a trolley or block sliding down a smooth slope, a roller-coaster car, a pendulum bob and a skateboarder in a half-pipe: the speed at the bottom depends only on the vertical drop, and not on the path. (A solid ball that rolls also gains rotational kinetic energy, so it reaches the bottom a little slower than this equation predicts. The equation treats it as if it only slid.) If friction or air resistance does work, some of the energy goes to the thermal stores of the surroundings, and the speed at the bottom is smaller than the ideal value.\n\nFor an object thrown upwards, the reverse happens. The kinetic energy at the start becomes gravitational potential energy at the top, where it stops for an instant. Equating the two gives the greatest height: h = v² ÷ (2 × g)."
+    },
+    {
+      "heading": "Links to stopping distance, efficiency and power",
+      "tier": "supplement",
+      "body": "The three equations of this lesson underlie a lot of other topics. When a car brakes to a stop, the work done by the braking force, F × d, equals the kinetic energy the car had, so the braking distance is proportional to the square of the speed. For efficiency, the useful energy output is often the work done (for example, lifting a load) or the final kinetic or gravitational potential energy, and the input is the energy supplied by the motor or fuel. For power, dividing the work done by the time taken gives the rate at which energy is transferred.\n\nFor any calculation, write the equation, substitute the numbers with units, and give the answer in joules. If the answer is a large number of joules, such as 60 000 J, it can be given as 60 kJ."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Stopping a moving car",
+      "problem": "A car of mass 1200 kg is moving at 15 m s⁻¹. Calculate its kinetic energy, and the average braking force needed to stop it in 30 m.",
+      "steps": [
+        "Kinetic energy = ½ × m × v² = ½ × 1200 × 15²",
+        "Kinetic energy = ½ × 1200 × 225 = 135 000 J",
+        "Work done by brakes = kinetic energy lost = 135 000 J",
+        "W = F × d, so F = W ÷ d = 135 000 ÷ 30",
+        "F = 4500 N"
+      ],
+      "answer": "Kinetic energy 135 000 J (135 kJ); average braking force 4500 N"
+    },
+    {
+      "title": "Speed of a falling ball",
+      "problem": "A ball of mass 0.20 kg is dropped from a height of 1.8 m. Ignoring air resistance, calculate its speed when it reaches the ground. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Gravitational potential energy lost = m × g × h = 0.20 × 10 × 1.8 = 3.6 J",
+        "This all becomes kinetic energy: ½ × m × v² = 3.6",
+        "½ × 0.20 × v² = 3.6, so 0.10 × v² = 3.6, giving v² = 36",
+        "v = √36 = 6.0 m s⁻¹"
+      ],
+      "answer": "6.0 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Kinetic energy = ½ × m × v, or (½ × m × v)². → Only the speed is squared: E = ½ × m × v². Square v first, then multiply by m and ½.",
+    "Doubling the speed doubles the kinetic energy. → The kinetic energy is proportional to v², so doubling the speed makes it four times greater.",
+    "Work is done whenever you apply a force, even if nothing moves. → Work needs movement in the direction of the force. Holding a box still, or carrying it horizontally, does no work on the box.",
+    "The gravitational potential energy depends on the length of the slope. → Use the vertical height only. A ramp that is 5 m long but rises 1 m gives m × g × 1 as the change in energy.",
+    "A heavier object falls faster, so it hits the ground with more speed. → Without air resistance, all objects fall with the same acceleration, so they have the same speed after the same drop. The heavier one has more kinetic energy, not more speed.",
+    "Putting the mass in grams or the speed in km h⁻¹. → Convert to kg and m s⁻¹ before calculating, otherwise the energy is wrong by a large factor."
+  ],
+  "glossary": [
+    {
+      "term": "work done",
+      "definition": "The energy transferred when a force moves an object; work done = force × distance moved in the direction of the force.",
+      "markScheme": "Include \"in the direction of the force\" and give the unit joule. \"Force × distance\" alone usually scores, but the direction is rewarded in the best answers."
+    },
+    {
+      "term": "joule",
+      "definition": "The unit of energy and work. One joule is the work done when a force of 1 N moves an object 1 m in the direction of the force.",
+      "markScheme": "Give the unit as J, equivalent to N m. Do not mix it up with the watt, which is a rate."
+    },
+    {
+      "term": "kinetic energy",
+      "definition": "The energy stored in a moving object, E = ½ × m × v².",
+      "markScheme": "Give the equation with v squared, with mass and speed named. \"Energy of motion\" is acceptable as a definition."
+    },
+    {
+      "term": "gravitational potential energy",
+      "definition": "The energy stored in an object because of its height above a chosen level, equal to m × g × h.",
+      "markScheme": "Mention height in a gravitational field. \"Energy of a falling object\" is wrong because it does not depend on motion."
+    },
+    {
+      "term": "gravitational field strength",
+      "definition": "The force on each kilogram of mass in a gravitational field; about 10 N kg⁻¹ (9.8 N kg⁻¹) at the surface of the Earth.",
+      "markScheme": "Give the unit N kg⁻¹. Do not write \"gravity is 10\" with no unit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-work-kinetic-gpe-01",
+      "type": "mcq",
+      "q": "A student carries a heavy rucksack at a constant speed along a level corridor. What is the work done on the rucksack by the upward force from the student's shoulders?",
+      "options": [
+        "Equal to the weight of the rucksack multiplied by the length of the corridor",
+        "Zero, because the rucksack does not move in the direction of the force",
+        "Equal to the kinetic energy of the rucksack",
+        "Equal to the weight of the rucksack, because the student gets tired"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Work done is the force multiplied by the distance moved in the direction of the force. The force is vertical and the movement is horizontal, so the work done by that force is zero. Multiplying the weight by the corridor's length is the slip of ignoring the direction."
+    },
+    {
+      "id": "phy-work-kinetic-gpe-02",
+      "type": "mcq",
+      "q": "The speed of a trolley doubles. What happens to its kinetic energy?",
+      "options": [
+        "It becomes four times as great",
+        "It becomes twice as great",
+        "It becomes eight times as great",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Kinetic energy = ½ m v², so it is proportional to v². Doubling v makes v² four times larger. Saying that it doubles treats the energy as proportional to speed."
+    },
+    {
+      "id": "phy-work-kinetic-gpe-03",
+      "type": "mcq",
+      "q": "A 1.0 kg ball and a 2.0 kg ball are dropped together from the same height in a vacuum. Just before reaching the ground, which statement is correct?",
+      "options": [
+        "The 2.0 kg ball has twice the speed and the same kinetic energy",
+        "They have the same speed and the same kinetic energy",
+        "They have the same speed, and the 2.0 kg ball has twice the kinetic energy",
+        "The 2.0 kg ball has twice the speed and four times the kinetic energy"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Gravitational potential energy lost is m g h and the kinetic energy gained is ½ m v². The mass cancels, so v depends only on g and h, which are the same. The kinetic energy is proportional to mass, so the 2.0 kg ball has twice as much. The idea that heavier objects fall faster is the tempting misconception."
+    },
+    {
+      "id": "phy-work-kinetic-gpe-04",
+      "type": "numeric",
+      "q": "A force of 250 N pushes a crate along a floor through a distance of 12 m in the direction of the force. Calculate the work done.",
+      "answer": 3000,
+      "unit": "J",
+      "units": [
+        "N m"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "W = F × d",
+        "W = 250 × 12",
+        "W = 3000 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Multiply force by distance moved in the direction of the force. The unit is the joule.",
+      "hints": [
+        "Which equation links work, force and distance?"
+      ]
+    },
+    {
+      "id": "phy-work-kinetic-gpe-05",
+      "type": "numeric",
+      "q": "A cyclist and bicycle have a total mass of 80 kg and move at 18 km h⁻¹. Calculate their kinetic energy.",
+      "answer": 1000.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "v = 18 ÷ 3.6 = 5.0 m s⁻¹",
+        "E = ½ × m × v² = ½ × 80 × 5.0²",
+        "E = ½ × 80 × 25 = 1000 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert 18 km h⁻¹ to 5.0 m s⁻¹, square it, and then multiply by the mass and by ½. Forgetting to convert would give a value 13 times too large.",
+      "hints": [
+        "Convert the speed to m s⁻¹ first.",
+        "Square the speed before multiplying."
+      ]
+    },
+    {
+      "id": "phy-work-kinetic-gpe-06",
+      "type": "numeric",
+      "q": "A book of mass 2.5 kg is lifted from the floor on to a shelf at a height of 160 cm. Calculate the gain in gravitational potential energy. (g = 10 N kg⁻¹)",
+      "answer": 40.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "h = 160 cm = 1.60 m",
+        "ΔE = m × g × Δh = 2.5 × 10 × 1.60",
+        "ΔE = 40 J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The height must be in metres. If 160 were used, the answer would be 4000 J, which is a hundred times too large.",
+      "hints": [
+        "Convert the height to metres.",
+        "ΔE = m × g × Δh."
+      ]
+    },
+    {
+      "id": "phy-work-kinetic-gpe-07",
+      "type": "numeric",
+      "q": "A ball is thrown vertically upwards at 12 m s⁻¹. Ignoring air resistance, calculate the greatest height it reaches above the point of release. (g = 10 N kg⁻¹)",
+      "answer": 7.2,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "All the kinetic energy becomes gravitational potential energy: ½ × m × v² = m × g × h",
+        "The mass cancels: h = v² ÷ (2 × g)",
+        "h = 12² ÷ (2 × 10) = 144 ÷ 20 = 7.2 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The mass is not given, because it cancels from both sides. Equating ½ v² with g h gives h = v² ÷ (2 g). The answer is 7.2 m.",
+      "hints": [
+        "What store of energy does the ball have at the top?",
+        "You do not need the mass, because it cancels."
+      ]
+    },
+    {
+      "id": "phy-work-kinetic-gpe-08",
+      "type": "numeric",
+      "q": "A crane lifts a load of mass 400 kg at constant speed through a vertical height of 15 m. Calculate the work done by the crane on the load. Give your answer in kJ. (g = 10 N kg⁻¹)",
+      "answer": 60.0,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The load moves at constant speed, so the lifting force equals the weight: F = m × g = 400 × 10 = 4000 N",
+        "Work done = F × d = 4000 × 15 = 60 000 J",
+        "60 000 J = 60 kJ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "At constant speed the upward force from the crane equals the weight of the load. Then W = F × d, which is the same as m × g × h. The answer in kJ is 60.",
+      "hints": [
+        "What force must the crane exert to lift the load at constant speed?",
+        "Divide by 1000 to convert joules to kilojoules."
+      ]
+    },
+    {
+      "id": "phy-work-kinetic-gpe-09",
+      "type": "short",
+      "q": "Explain why no work is done on a box by a person who holds it still above their head.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Work done is force × distance moved in the direction of the force.",
+          "any": [
+            "force × distance",
+            "force x distance",
+            "force times distance",
+            "distance moved",
+            "moved in the direction"
+          ]
+        },
+        {
+          "text": "The box does not move, so the distance moved is zero and so is the work done.",
+          "any": [
+            "does not move",
+            "no movement",
+            "not moving",
+            "stationary",
+            "distance is zero",
+            "zero distance",
+            "no distance",
+            "doesn't move",
+            "distance moved is zero"
+          ]
+        }
+      ],
+      "model": "Work done on an object equals the force multiplied by the distance moved in the direction of the force. The box does not move, so the distance is zero and no work is done on it, even though the person's muscles are using energy.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Link the equation to the zero distance. Saying that \"the person is not doing anything\" is not enough, since muscles do use chemical energy."
+    },
+    {
+      "id": "phy-work-kinetic-gpe-10",
+      "type": "short",
+      "q": "A ball is dropped from a height of 2.0 m onto a hard floor. Describe the energy changes as it falls, and explain why in practice it reaches the floor with a speed slightly lower than the value calculated by ignoring air resistance.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The gravitational potential energy decreases and the kinetic energy increases as the ball falls.",
+          "any": [
+            "gravitational potential",
+            "gpe",
+            "potential energy",
+            "kinetic energy increases"
+          ]
+        },
+        {
+          "text": "With no air resistance, the kinetic energy gained equals the gravitational potential energy lost.",
+          "any": [
+            "equal",
+            "same amount",
+            "gained equals",
+            "conserved",
+            "all of the"
+          ]
+        },
+        {
+          "text": "In practice air resistance does work, transferring some energy to the thermal stores of the air and ball, so less kinetic energy and a lower speed.",
+          "any": [
+            "air resistance",
+            "friction",
+            "thermal",
+            "transferred to the air",
+            "drag"
+          ]
+        }
+      ],
+      "model": "As the ball falls, gravitational potential energy is transferred to kinetic energy. If there is no air resistance, the kinetic energy gained equals the gravitational potential energy lost. In practice, air resistance does work on the ball and transfers some energy to the thermal stores of the air and the ball, so the ball has less kinetic energy and a lower speed.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three links: gravitational potential to kinetic, equal amounts if no resistance, and air resistance removing some energy. A frequent slip is to say that energy is \"lost\" instead of transferred to the surroundings."
+    },
+    {
+      "id": "phy-work-kinetic-gpe-11",
+      "type": "short",
+      "q": "A heavy stone and a light stone are dropped from the same height. Ignoring air resistance, explain why they reach the ground with the same speed but with different kinetic energies.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The gravitational potential energy lost, m × g × h, equals the kinetic energy gained, ½ × m × v².",
+          "any": [
+            "m g h",
+            "mgh",
+            "gravitational potential energy lost",
+            "equals the kinetic energy",
+            "equal to the kinetic energy",
+            "potential energy is transferred",
+            "gpe"
+          ]
+        },
+        {
+          "text": "The mass cancels from both sides, so v depends only on g and h, which are the same for both stones.",
+          "any": [
+            "cancel",
+            "mass cancels",
+            "mass does not matter",
+            "independent of mass",
+            "does not depend on mass",
+            "same height",
+            "same g"
+          ]
+        },
+        {
+          "text": "The kinetic energy is proportional to mass, so the heavy stone has more kinetic energy.",
+          "any": [
+            "more kinetic energy",
+            "greater kinetic energy",
+            "larger kinetic energy",
+            "higher kinetic energy",
+            "proportional to mass",
+            "kinetic energy depends on mass",
+            "kinetic energy is greater",
+            "heavier stone has"
+          ]
+        }
+      ],
+      "model": "The gravitational potential energy lost is m g h and the kinetic energy gained is ½ m v². The mass is on both sides and cancels, so v² = 2 g h, which is the same for both stones. The kinetic energy, ½ m v², is proportional to the mass, so the heavier stone arrives with more kinetic energy.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Full marks need the energy equation, the cancelling of mass, and the conclusion about kinetic energy being bigger for the heavy stone. Writing \"gravity is the same\" without the equation scores at most one mark."
+    }
+  ]
+}

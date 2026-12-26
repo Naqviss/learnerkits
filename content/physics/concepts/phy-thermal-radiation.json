@@ -1,0 +1,357 @@
+{
+  "id": "phy-thermal-radiation",
+  "title": "Thermal radiation",
+  "level": "igcse",
+  "summary": "Describe thermal radiation as infrared that needs no medium, explain how surface colour and texture affect absorption and emission, and link it to the Sun and the greenhouse effect.",
+  "sections": [
+    {
+      "heading": "What thermal radiation is",
+      "body": "**Thermal radiation** is energy transferred as **infrared radiation**, which is part of the electromagnetic spectrum. Every object emits it, whatever its temperature. The hotter the object, the more infrared radiation it emits each second. You feel it as warmth on your face from a fire or from the Sun, even though the air between you and the source may be cold.\n\nUnlike conduction and convection, radiation does not need any particles to carry it. It travels as an electromagnetic wave, at the speed of light, and it can pass through a **vacuum**. That is how energy reaches the Earth from the Sun across about 150 million kilometres of nearly empty space.\n\nWhen radiation reaches an object, it can be absorbed, reflected or transmitted. The part that is absorbed increases the internal energy of the object and warms it. The part that is reflected bounces away without heating the object. Very hot objects emit enough radiation at shorter wavelengths for it to be visible: a heating element glows dull red and, hotter still, yellow-white.\n\nThermal imaging cameras detect infrared radiation. A person shows up clearly against a cooler background, even in complete darkness, because the skin is warmer than its surroundings and emits more infrared each second."
+    },
+    {
+      "heading": "Surfaces: absorbing, reflecting and emitting",
+      "body": "How much radiation an object absorbs or emits depends on its surface, and also on its temperature. The colour and texture of the surface matter:\n\n- A **dull (matt) black** surface is the **best absorber** and the **best emitter**. It reflects very little.\n- A **shiny (polished) silver** surface is the **worst absorber** and the **worst emitter**. It is the **best reflector**.\n- Light-coloured and white surfaces are better than black at reflecting and poorer at absorbing and emitting. Rough, matt surfaces absorb and emit better than smooth, shiny ones.\n\nWhite paint reflects more visible light than black paint, which is why a white roof stays cooler in sunshine. For the infrared that objects near room temperature give out, however, a matt white surface is only slightly poorer than a matt black one. The large differences come from comparing shiny surfaces with matt ones.\n\nGood absorbers are good emitters, and poor absorbers are poor emitters. This is why a black kettle cools faster than a shiny one with the same hot water. A surface that is hotter than its surroundings emits more energy than it absorbs, so it cools; one that is cooler than its surroundings absorbs more than it emits, so it warms. When the two are equal, the temperature is constant.\n\nThe temperature of the emitter also changes things. If a metal block is heated, the rate at which it emits radiation increases very rapidly."
+    },
+    {
+      "heading": "Experiments with surfaces",
+      "body": "**Emission.** A Leslie cube is a hollow metal cube with four different faces, usually matt black, shiny silver, matt white and another finish. It is filled with hot water, so all four faces are at the same temperature. An infrared detector (or a thermometer with a blackened bulb) is placed the same distance from each face in turn. The matt black face gives the highest reading and the shiny face the lowest. Another version uses two identical cans, one painted matt black and one shiny, filled with the same volume of hot water. The temperature of each is recorded every minute. The water in the black can cools faster.\n\n**Absorption.** Place a matt black metal plate and a shiny plate at the same distance from a radiant heater, each with a thermometer or a wax-and-pin on the back. The black plate gets hotter more quickly.\n\nA fair test needs everything else to be the same: the volume and starting temperature of the water, the distance from the detector or heater, the size of the cans or plates and the time. Draughts can add convection and ruin the comparison."
+    },
+    {
+      "heading": "Radiation in action",
+      "body": "- **Solar panels** have a matt black surface to absorb as much radiation as possible. Solar water heaters pass water through black pipes under glass.\n- **White and shiny surfaces** keep things cool. Houses in hot countries are often painted white, and fuel tanks and some roofs are silver to reflect the Sun's radiation.\n- **Emergency blankets** are shiny foil. They reflect the infrared radiation from the body back towards it, and they also stop the wind from cooling the body.\n- **Vacuum flasks** have a silvered inner and outer surface, so little radiation is emitted from the hot liquid, and the radiation that is emitted is reflected back.\n- **Cooling fins** on equipment such as refrigerator coils and some heat sinks are painted matt black so that they radiate energy away more effectively.\n\nThe common idea is that a surface for gaining or losing energy by radiation should be dull and dark, while a surface designed to prevent it should be shiny and light."
+    },
+    {
+      "heading": "The Sun, the Earth and the greenhouse effect",
+      "body": "The Earth is warmed by radiation from the Sun, mostly visible light and infrared. The warm surface of the Earth, in turn, emits infrared radiation of longer wavelength than the radiation it receives. The Earth's average temperature stays roughly constant when the energy it absorbs equals the energy it radiates to space.\n\nSome gases in the atmosphere, called **greenhouse gases**, include carbon dioxide, methane and water vapour. They let most of the Sun's radiation through, but absorb some of the infrared radiation emitted by the surface. They then re-emit the energy in all directions, including back down towards the surface. This is the **greenhouse effect**. Without it the Earth's surface would be much colder, on average well below freezing.\n\nIf the amount of greenhouse gas increases, more of the outgoing infrared radiation is absorbed and returned to the surface. The Earth then has to warm until the energy radiated to space once more matches the energy it absorbs. This is the physical basis of global warming."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy absorbed by a solar panel",
+      "problem": "Each square metre of a black solar panel facing the Sun receives energy at a rate of 1000 W. The panel has an area of 2.0 m² and absorbs 85 % of the energy that arrives. Calculate the energy absorbed in 5.0 minutes.",
+      "steps": [
+        "Power arriving = 1000 W per m² × 2.0 m² = 2000 W",
+        "Power absorbed = 0.85 × 2000 W = 1700 W",
+        "t = 5.0 × 60 = 300 s",
+        "E = P × t = 1700 W × 300 s = 510 000 J"
+      ],
+      "answer": "5.1 × 10⁵ J"
+    }
+  ],
+  "mistakes": [
+    "Heat from the Sun reaches the Earth by convection or conduction. → Space is almost a vacuum, so there is nothing to conduct or to carry convection currents. The energy travels as infrared (and visible and ultraviolet) radiation, which needs no particles.",
+    "Shiny surfaces are the best at keeping things cold because they absorb the cold. → A shiny surface reflects radiation and is a poor emitter and absorber. It slows both the loss and the gain of energy by radiation. Nothing \"absorbs cold\".",
+    "Only hot objects emit infrared radiation. → All objects emit it. Hotter objects emit more each second. Your own body emits infrared radiation, which is what thermal cameras detect.",
+    "A black surface is always the best choice. → Dull black is the best at absorbing and emitting, so it is right for a solar panel or a radiator fin. A vacuum flask or emergency blanket needs the opposite, a shiny surface that reflects radiation.",
+    "Saying that the greenhouse effect traps the Sun's visible light. → Greenhouse gases mostly let the Sun's radiation pass, but they absorb the infrared radiation emitted by the Earth's surface and re-emit some of it back towards the ground."
+  ],
+  "glossary": [
+    {
+      "term": "thermal radiation",
+      "definition": "The transfer of energy as infrared electromagnetic waves, which need no medium and can travel through a vacuum.",
+      "markScheme": "Say infrared (electromagnetic) radiation and that it travels without a medium. \"Heat waves\" is not enough."
+    },
+    {
+      "term": "infrared radiation",
+      "definition": "Electromagnetic radiation with a longer wavelength than visible light, emitted by all objects.",
+      "markScheme": "Say it is part of the electromagnetic spectrum and that all objects emit it, more if they are hotter."
+    },
+    {
+      "term": "emitter",
+      "definition": "An object or surface that gives out radiation; a good emitter loses energy by radiation quickly.",
+      "markScheme": "Say that dull black surfaces are good emitters and shiny surfaces are poor emitters."
+    },
+    {
+      "term": "absorber",
+      "definition": "A surface that takes in radiation, which increases the internal energy of the object.",
+      "markScheme": "Say that dull black is the best absorber and shiny silver is the worst. A reflector is not an absorber."
+    },
+    {
+      "term": "greenhouse effect",
+      "definition": "The warming of a planet's surface caused by gases in its atmosphere absorbing infrared radiation from the surface and re-emitting some of it back towards the surface.",
+      "markScheme": "Give both parts: the atmosphere absorbs infrared from the surface, and returns some of it to the surface. Saying that it traps \"heat\" is not enough."
+    }
+  ],
+  "practical": {
+    "title": "Investigating how the surface of a can affects the rate at which it emits thermal radiation",
+    "steps": [
+      {
+        "do": "Take four identical metal cans (or one Leslie cube) with different outer surfaces: matt black, shiny silver, matt white and, if possible, shiny black. Check that the cans have the same size and shape.",
+        "why": "Size, shape and mass affect the rate of cooling. Using identical cans means the surface finish is the only independent variable."
+      },
+      {
+        "do": "Stand each can on an insulating mat on the bench, the same distance apart and away from draughts, windows and radiators.",
+        "why": "The mat reduces conduction to the bench and sheltering from draughts reduces convection. Both would otherwise change the cooling in an uneven way."
+      },
+      {
+        "do": "Fill each can with the same volume of hot water from the same kettle, measured with a measuring cylinder, and put a lid and a thermometer in each.",
+        "why": "Equal volumes at equal temperatures mean the same mass of water and the same starting energy. The lid reduces cooling by evaporation."
+      },
+      {
+        "do": "Read the starting temperature of each can, start the stopwatch, and record the temperature of each can every minute for 10 to 15 minutes.",
+        "why": "Regular readings show how the temperature changes, and the starting temperatures should be within 1 °C of one another to be fair."
+      },
+      {
+        "do": "Plot a cooling graph for each can on the same axes, with temperature on the vertical axis and time on the horizontal axis. Compare the gradients, or the temperature fall after 10 minutes.",
+        "why": "A steeper graph means a faster rate of energy loss. A graph also shows any anomalous readings."
+      },
+      {
+        "do": "Repeat the experiment at least once and take the mean fall in temperature for each can. If a Leslie cube is available, use an infrared detector at the same distance from each face and repeat the reading.",
+        "why": "Repeats reduce the effect of random errors, such as small differences in the starting temperature or the position of the thermometer."
+      },
+      {
+        "do": "Take care when pouring hot water: use a heatproof mat, keep the kettle away from the edge, and do not touch the cans until they have cooled.",
+        "why": "Water at 80 °C or higher can cause burns. A stable arrangement avoids spillage."
+      },
+      {
+        "do": "Evaluate: matt black loses energy fastest. The main sources of error are draughts, differences in the starting temperature and cooling by evaporation or conduction through the lid.",
+        "why": "Naming errors and how to reduce them (lids, mats, shelter from draughts) shows how reliable the conclusion is."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-thermal-radiation-01",
+      "type": "mcq",
+      "q": "Four metal plates are at the same temperature and are exposed to the same radiant heater. Which surface absorbs the most infrared radiation?",
+      "options": [
+        "Shiny black",
+        "Dull (matt) black",
+        "Dull (matt) white",
+        "Shiny silver"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A dull black surface absorbs and emits radiation best. Shiny black is a worse absorber because a shiny surface reflects more, so it is the most tempting wrong answer. White and silver surfaces reflect much more."
+    },
+    {
+      "id": "phy-thermal-radiation-02",
+      "type": "mcq",
+      "q": "Which statement about thermal radiation is correct?",
+      "options": [
+        "It can only travel through solids",
+        "It is carried by convection currents in the air",
+        "It can travel through a vacuum",
+        "It is emitted only by objects hotter than 100 °C"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Thermal radiation is an electromagnetic wave, so it does not need a medium. That is how the Sun warms the Earth. All objects emit it, not just very hot ones."
+    },
+    {
+      "id": "phy-thermal-radiation-03",
+      "type": "mcq",
+      "q": "A student compares how quickly two identical cans, one matt black and one shiny, cool down when filled with hot water. Which change would make the comparison unfair?",
+      "options": [
+        "Starting both cans with water at the same temperature",
+        "Using the same volume of water in each can",
+        "Putting a lid on both cans",
+        "Placing one can near an open window and the other away from it"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A draught would carry energy away from one can by convection, so the surface would not be the only difference between the two. The other three changes keep the test fair."
+    },
+    {
+      "id": "phy-thermal-radiation-04",
+      "type": "mcq",
+      "q": "Which statement best explains the greenhouse effect?",
+      "options": [
+        "Gases in the atmosphere absorb infrared radiation from the Earth's surface and re-emit some of it back towards the surface",
+        "Gases in the atmosphere reflect all of the Sun's radiation back into space",
+        "Gases in the atmosphere trap the Sun's visible light so it cannot reach the ground",
+        "Gases in the atmosphere are warmed by convection from the ground and warm the air above them"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Greenhouse gases absorb the infrared that the warm surface emits, then radiate in all directions, so some returns to the surface and warms it. The idea of reflecting the Sun's radiation away would cool the Earth, and most visible light does reach the ground."
+    },
+    {
+      "id": "phy-thermal-radiation-05",
+      "type": "numeric",
+      "q": "A hot can of water with a matt black surface cools from 90 °C to 62 °C in 10 minutes. An identical can with a shiny surface, filled with the same volume of water at 90 °C, cools to 78 °C in the same time. How many times bigger is the fall in temperature for the black can than for the shiny can?",
+      "answer": 2.33333333333,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Fall for the black can = 90 − 62 = 28 °C",
+        "Fall for the shiny can = 90 − 78 = 12 °C",
+        "28 ÷ 12 = 2.3"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out each temperature fall first.",
+        "Divide the larger fall by the smaller fall."
+      ],
+      "why": "The fall in temperature is the starting temperature minus the final one. Dividing 28 by 12 gives 2.3. The black can loses energy faster because a matt black surface is a better emitter."
+    },
+    {
+      "id": "phy-thermal-radiation-06",
+      "type": "numeric",
+      "q": "Each square metre of a matt black solar panel that faces the Sun receives energy at a rate of 1000 W. The panel has an area of 1.5 m² and absorbs 90 % of the energy that arrives. Calculate the energy absorbed in 10 minutes.",
+      "answer": 810000.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Power arriving = 1000 × 1.5 = 1500 W",
+        "Power absorbed = 0.90 × 1500 = 1350 W",
+        "E = P × t = 1350 × (10 × 60) = 810 000 J"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the power that arrives on the whole panel.",
+        "Only 90 % is absorbed.",
+        "Convert the time to seconds."
+      ],
+      "why": "First find the power absorbed, then multiply by the time in seconds. Leaving the time in minutes gives an answer 60 times too small."
+    },
+    {
+      "id": "phy-thermal-radiation-07",
+      "type": "short",
+      "q": "A solar water-heating panel has a matt black surface. Explain why black is better than shiny silver.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A matt black surface is a good absorber of infrared (thermal) radiation, while a shiny surface reflects much of it.",
+          "any": [
+            "good absorber",
+            "absorbs more",
+            "absorbs well",
+            "better absorber",
+            "absorbs most",
+            "absorb the most",
+            "reflects less",
+            "poor absorber",
+            "shiny surface reflects",
+            "silver reflects"
+          ]
+        },
+        {
+          "text": "More energy is absorbed, so the water in the panel is heated more quickly or to a higher temperature.",
+          "any": [
+            "more energy",
+            "heats up faster",
+            "heats faster",
+            "warms faster",
+            "higher temperature",
+            "hotter",
+            "more heat",
+            "heated more"
+          ]
+        }
+      ],
+      "model": "A matt black surface is a good absorber of infrared radiation, whereas a shiny silver surface reflects most of it. The black panel therefore absorbs more energy from the Sun, so the water heats up faster and reaches a higher temperature.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for a black surface being the best absorber (and silver reflecting), one for the effect on the energy absorbed or the heating of the water."
+    },
+    {
+      "id": "phy-thermal-radiation-08",
+      "type": "short",
+      "q": "Two identical cans contain the same volume of hot water at the same starting temperature. One can is painted matt black and the other is shiny silver. After 10 minutes the water in the black can is cooler. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A matt black surface is a better emitter of infrared radiation than a shiny surface.",
+          "any": [
+            "better emitter",
+            "good emitter",
+            "emits more",
+            "emits better",
+            "emits infrared",
+            "radiates more",
+            "radiates better",
+            "poor emitter"
+          ]
+        },
+        {
+          "text": "The black can therefore emits more energy each second (loses energy faster).",
+          "any": [
+            "more energy",
+            "loses energy faster",
+            "loses more energy",
+            "loses energy more quickly",
+            "radiates more energy",
+            "energy faster",
+            "more radiation",
+            "faster rate"
+          ]
+        },
+        {
+          "text": "So the temperature of the water falls more quickly in the black can.",
+          "any": [
+            "temperature falls",
+            "temperature drops",
+            "cools faster",
+            "cools more quickly",
+            "falls faster",
+            "cools down faster",
+            "falls more",
+            "temperature decreases"
+          ]
+        }
+      ],
+      "model": "A matt black surface is a better emitter of infrared radiation than a shiny surface. The black can radiates more energy each second, so it loses energy faster and the temperature of the water in it falls more quickly.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for the black surface being the better emitter, the greater rate of energy loss, and the faster fall in temperature. Do not say that the black can \"absorbs the cold\"."
+    },
+    {
+      "id": "phy-thermal-radiation-09",
+      "type": "short",
+      "q": "The Sun is about 150 million kilometres from the Earth, and most of the space between is a vacuum. Explain how energy from the Sun reaches the Earth.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Conduction and convection need particles, and there are almost none in the vacuum, so they cannot transfer energy across space.",
+          "any": [
+            "no particles",
+            "need particles",
+            "need a medium",
+            "vacuum has no",
+            "empty space",
+            "no medium",
+            "cannot conduct",
+            "no matter",
+            "not possible"
+          ]
+        },
+        {
+          "text": "The energy travels as electromagnetic (infrared, visible and ultraviolet) radiation, which does not need a medium.",
+          "any": [
+            "radiation",
+            "electromagnetic",
+            "infrared",
+            "waves",
+            "light"
+          ]
+        }
+      ],
+      "model": "Conduction and convection need particles, and there are almost none in space, so they cannot carry the energy. The energy travels as electromagnetic radiation (infrared, visible light and ultraviolet), which does not need a medium and so can pass through a vacuum.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for why the other two methods cannot work and one for radiation. Saying that the Sun's heat \"travels\" with no named method earns no marks."
+    }
+  ]
+}

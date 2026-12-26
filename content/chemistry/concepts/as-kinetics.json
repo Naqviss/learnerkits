@@ -1,0 +1,351 @@
+{
+  "id": "as-kinetics",
+  "title": "Reaction kinetics: collision theory and Boltzmann distributions",
+  "level": "as",
+  "summary": "Define and measure the rate of reaction, explain the effect of concentration, surface area, temperature and catalysts using collision theory and Boltzmann distribution curves, and calculate average and initial rates.",
+  "sections": [
+    {
+      "heading": "What the rate of reaction is and how to measure it",
+      "body": "The **rate of reaction** is the change in the concentration of a reactant or product per unit time. Its usual unit is mol dm⁻³ s⁻¹. If the concentration of a reactant falls from 0.80 to 0.35 mol dm⁻³ in 90 s, the average rate is 0.45 ÷ 90 = 5.0 × 10⁻³ mol dm⁻³ s⁻¹. For gases and for experiments where concentration is not measured directly, rate can also be expressed as volume of gas per second or mass lost per second, but the concentration form is the standard definition.\n\nA rate is measured by following some property that changes in a known way as the reaction goes on:\n\n- **volume of a gas produced**, collected in a gas syringe at regular time intervals (for example, marble chips with acid);\n- **loss of mass** on a balance, when a gas escapes (the carbon dioxide from the same reaction);\n- **colour change**, followed with a colorimeter, when a coloured species is used or made;\n- **titration of samples** taken at intervals and stopped (quenched) so that no more reaction occurs;\n- **time for a fixed change**, such as the time for a cross seen through the flask to disappear. The rate is proportional to 1 ÷ time.\n\nPlot concentration (or volume of gas) against time. The curve is steepest at the start and flattens as reactants are used up. The **rate at any time is the gradient of the tangent** to the curve at that time. The steepest gradient, at time zero, is the **initial rate**, which is the most reliable because the concentrations are known."
+    },
+    {
+      "heading": "Collision theory",
+      "body": "For a reaction to happen, particles must collide. But most collisions do not produce a reaction. **Collision theory** says that a collision is **successful (effective)** only if:\n\n- the colliding particles have a total energy that is **at least the activation energy, Ea**, the minimum energy needed to break the necessary bonds; and\n- the particles are in the **right orientation** relative to each other so that the reacting parts of the molecules meet.\n\nThe rate of reaction depends on the **frequency of successful collisions**. There are therefore only two ways to increase it: make collisions more frequent, or increase the proportion of collisions that have enough energy. Every factor in this topic works through one of these two routes, and you should say which in an explanation.\n\nThe activation energy is a barrier. Even in a highly exothermic reaction such as the burning of a hydrocarbon, a flame or spark is needed to get the first particles over the barrier. Orientation matters particularly for large molecules: a collision between the wrong parts of two organic molecules will simply bounce them apart."
+    },
+    {
+      "heading": "Concentration, pressure and surface area",
+      "body": "In all three cases, the effect is a change in the **frequency** of collisions, not in the energy of the particles.\n\n- **Concentration.** A higher concentration of a reactant in solution means more particles in the same volume, so they collide more often. Doubling the concentration approximately doubles the number of collisions per second. The proportion of collisions with energy of at least Ea does not change.\n- **Pressure.** For reactions involving gases, increasing the pressure forces the particles closer together, which is equivalent to a higher concentration. The collision frequency rises, and so does the rate. Pressure does not affect reactions of solids or liquids significantly.\n- **Surface area.** A solid can react only where its particles are exposed. Crushing a lump into powder exposes more particles to the other reactant, so collisions at the surface are more frequent. Powdered magnesium reacts faster with acid than a magnesium ribbon of the same mass.\n\nIf a question says 'explain the effect of increasing concentration', the answer should say more particles per unit volume, so more frequent collisions, so more successful collisions per second. Do not write that the particles have 'more energy' or that the activation energy has changed, because neither is true."
+    },
+    {
+      "heading": "Temperature and the Boltzmann distribution",
+      "body": "In any sample at a given temperature, the particles do not all have the same energy. The **Boltzmann distribution** is a graph showing how the energy of the particles is spread. The x-axis is the energy of the particles and the y-axis is the number of particles with that energy.\n\nThe curve starts at the origin, because almost no particles have zero energy, rises to a peak at the most probable energy, and then falls away with a long tail that approaches the x-axis but **never touches it**. The area under the curve represents the total number of particles, so it does not change with temperature. The activation energy is a vertical line on the x-axis; the area under the curve to the **right** of this line is the number of particles with at least Ea.\n\nWhen the temperature is increased, the curve **flattens**: the peak moves to the **right** and becomes **lower**, and the tail is higher. The area under the curve is the same, but a **much larger proportion** of particles now has energy at least Ea. This is the main reason why a small rise in temperature, about 10 K, can roughly double the rate. Particles also collide a little more often at higher temperatures, but that effect is small by comparison. The exact doubling is only a rough guide that differs from reaction to reaction."
+    },
+    {
+      "heading": "Catalysts",
+      "body": "A **catalyst** increases the rate of a reaction by providing an **alternative pathway with a lower activation energy**. It is not used up in the reaction, although it may take part in the steps. Because the activation energy is lower, a greater proportion of the collisions now have the necessary energy. On a Boltzmann distribution the curve itself is the same, but the Ea line moves to the left, so the shaded area to the right of it is larger. On an enthalpy profile the hump is lower, but the levels of reactants and products, and so ΔH, are unchanged.\n\nA catalyst does not change the position of equilibrium or the value of the equilibrium constant. It speeds up the forward and reverse reactions equally.\n\nA **homogeneous catalyst** is in the same phase as the reactants: for example, aqueous H⁺ ions catalysing the esterification of an alcohol in solution, or Fe²⁺ catalysing the reaction between iodide and peroxodisulfate ions in water. A **heterogeneous catalyst** is in a different phase, usually a solid with gaseous or liquid reactants: iron in the Haber process, vanadium(V) oxide in the Contact process, and platinum and rhodium in a car catalytic converter. In heterogeneous catalysis the reactants are adsorbed onto the surface, react there, and the products leave (desorb). Because only the surface works, the catalyst is made as a fine powder or a honeycomb to give a large surface area. Impurities that stick to the surface, such as lead in petrol, can poison the catalyst.\n\nCatalysts save energy, because reactions can run at lower temperatures, and so reduce the cost and environmental impact of industrial processes."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Average rate from gas volumes",
+      "problem": "Magnesium reacts with excess dilute hydrochloric acid, and the hydrogen is collected in a gas syringe. 45 cm³ of hydrogen is collected in the first 30 s, and 63 cm³ in total by 60 s. Calculate the average rate for (a) the first 30 s and (b) the second 30 s. What does the difference show?",
+      "steps": [
+        "(a) Average rate = volume ÷ time = 45 cm³ ÷ 30 s = 1.5 cm³ s⁻¹.",
+        "(b) Volume collected between 30 s and 60 s = 63 − 45 = 18 cm³; rate = 18 ÷ 30 = 0.60 cm³ s⁻¹.",
+        "The rate falls as the reaction goes on because the concentration of the acid decreases, so collisions are less frequent."
+      ],
+      "answer": "(a) 1.5 cm³ s⁻¹; (b) 0.60 cm³ s⁻¹; the rate falls as the acid is used up"
+    },
+    {
+      "title": "Rate from the gradient of a tangent",
+      "problem": "A tangent drawn to a concentration–time curve at t = 40 s passes through the points (10 s, 0.60 mol dm⁻³) and (70 s, 0.18 mol dm⁻³). Calculate the rate of reaction at 40 s.",
+      "steps": [
+        "Gradient of the tangent = change in concentration ÷ change in time = (0.18 − 0.60) ÷ (70 − 10) = −0.42 ÷ 60 = −0.0070 mol dm⁻³ s⁻¹.",
+        "The reactant concentration is falling, so the gradient is negative, but the rate is quoted as a positive number.",
+        "Rate = 0.0070 mol dm⁻³ s⁻¹ = 7.0 × 10⁻³ mol dm⁻³ s⁻¹."
+      ],
+      "answer": "7.0 × 10⁻³ mol dm⁻³ s⁻¹"
+    },
+    {
+      "title": "Using a Boltzmann distribution to explain a temperature effect",
+      "problem": "Explain, with reference to a Boltzmann distribution, why increasing the temperature from 300 K to 310 K almost doubles the rate of many reactions.",
+      "steps": [
+        "Sketch two curves on the same axes (energy against number of particles) with a vertical line for Ea well into the tail. The 310 K curve has a lower peak further to the right, with the same area under it.",
+        "The area under each curve to the right of Ea is the number of particles that can react. At 310 K this area is much larger, because the tail is higher.",
+        "A much greater proportion of collisions are therefore successful, and collisions are also very slightly more frequent. The rate is much greater."
+      ],
+      "answer": "A larger proportion of particles have energy of at least Ea at the higher temperature, so the frequency of successful collisions increases."
+    }
+  ],
+  "mistakes": [
+    "Saying that raising the temperature lowers the activation energy, or that raising the concentration gives the particles more energy. → Ea is fixed for a given pathway. Temperature changes the energy distribution of the particles; concentration changes only how often they collide.",
+    "Explaining the effect of temperature only by saying 'the particles collide more often'. → Collision frequency increases a little, but the main reason is that a greater proportion of particles have at least the activation energy. Mention both, with the proportion first.",
+    "Drawing a Boltzmann curve that touches the x-axis at the right-hand end, or that does not start at the origin. → The curve starts at the origin and the tail gets very close to the axis but never touches it.",
+    "Saying the area under the curve is larger at higher temperature. → The total number of particles is the same, so the areas are equal. The curve is lower and wider, with more area beyond Ea.",
+    "Saying a catalyst is 'used up' or that it increases the yield of an equilibrium. → A catalyst is regenerated and does not change the position of equilibrium; it only provides a lower-energy pathway.",
+    "Using the wrong sign or unit for a rate from a tangent. → The rate is the size of the gradient, quoted as a positive value with units of concentration per time, such as mol dm⁻³ s⁻¹."
+  ],
+  "glossary": [
+    {
+      "term": "rate of reaction",
+      "definition": "The change in concentration of a reactant or product per unit time.",
+      "markScheme": "Say \"change in concentration per unit time\" and give the unit mol dm⁻³ s⁻¹. \"How fast a reaction happens\" is not enough."
+    },
+    {
+      "term": "activation energy",
+      "definition": "The minimum energy that colliding particles must have in order to react.",
+      "markScheme": "Use \"minimum energy\" and \"for a reaction (successful collision) to occur\". Not \"the energy needed to start the reaction\" with no word minimum."
+    },
+    {
+      "term": "catalyst",
+      "definition": "A substance that increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy, without being used up.",
+      "markScheme": "Credit \"alternative route/pathway\" with \"lower activation energy\", and \"not used up\"."
+    },
+    {
+      "term": "Boltzmann distribution",
+      "definition": "A graph showing the distribution of energies among the particles in a sample at a given temperature.",
+      "markScheme": "Mention number of particles against energy; curve starts at the origin, does not touch the axis, and the area under the curve beyond Ea is the number of particles able to react."
+    },
+    {
+      "term": "heterogeneous catalyst",
+      "definition": "A catalyst that is in a different phase from the reactants, usually a solid with gaseous or liquid reactants.",
+      "markScheme": "\"Different physical state (phase) from the reactants\" with an example such as iron in the Haber process."
+    },
+    {
+      "term": "successful (effective) collision",
+      "definition": "A collision between particles that have at least the activation energy and the correct orientation, so that a reaction occurs.",
+      "markScheme": "Both conditions: energy at least equal to Ea and the correct orientation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-kinetics-01",
+      "type": "mcq",
+      "q": "Which is the unit of rate of reaction when the rate is defined as the change in concentration per unit time?",
+      "options": [
+        "mol dm⁻³ s",
+        "mol dm⁻³ s⁻¹",
+        "mol s dm⁻³",
+        "dm³ mol⁻¹ s⁻¹"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Rate is concentration divided by time, so mol dm⁻³ s⁻¹. The first option multiplies by time instead of dividing, and the last is the unit of a second-order rate constant, a different quantity."
+    },
+    {
+      "id": "as-kinetics-02",
+      "type": "mcq",
+      "q": "A rise in temperature of about 10 K roughly doubles the rate of many reactions. What is the main reason?",
+      "options": [
+        "The activation energy of the reaction becomes lower",
+        "The particles collide with each other twice as often",
+        "A much larger proportion of collisions are between particles with at least the activation energy",
+        "The particles are more likely to collide with the right orientation"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The fraction of particles with energy of at least Ea is very sensitive to temperature, because Ea lies in the tail of the Boltzmann distribution. Collision frequency rises by only a few percent over 10 K, so 'twice as often' is wrong."
+    },
+    {
+      "id": "as-kinetics-03",
+      "type": "mcq",
+      "q": "The concentration of one reactant in a solution reaction is doubled at constant temperature. Which statement best explains why the rate increases?",
+      "options": [
+        "There are more particles in each unit volume, so collisions are more frequent; the proportion of particles with at least Ea is unchanged",
+        "The activation energy of the reaction decreases",
+        "Each particle has more kinetic energy, so a larger proportion of collisions are successful",
+        "The reaction takes a different pathway with a lower activation energy"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Concentration affects only the frequency of collisions. The energy distribution depends on temperature, and Ea depends on the pathway, so changing concentration alters neither."
+    },
+    {
+      "id": "as-kinetics-04",
+      "type": "mcq",
+      "q": "A Boltzmann distribution is drawn for a gas at temperature T, and a second curve for the same gas at a higher temperature. Which description of the second curve is correct?",
+      "options": [
+        "The peak is higher and moves to the left, and the area under the curve increases",
+        "The peak is lower and moves to the right, and the area under the curve decreases",
+        "The peak is higher and moves to the right, and the area under the curve is unchanged",
+        "The peak is lower and moves to the right, and the area under the curve is unchanged"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The total number of particles does not change, so the area is constant. The curve flattens: the peak moves to the right and drops, and more of the area is beyond Ea. A curve that is moved to the right and spread out while keeping the same area must have a lower peak, so a higher peak cannot be correct."
+    },
+    {
+      "id": "as-kinetics-05",
+      "type": "mcq",
+      "q": "Which of the following is an example of heterogeneous catalysis?",
+      "options": [
+        "Fe²⁺ ions catalysing the reaction between iodide ions and peroxodisulfate ions in aqueous solution",
+        "Solid vanadium(V) oxide catalysing the reaction of SO₂ gas with O₂ gas",
+        "Aqueous H⁺ ions catalysing the reaction of ethanoic acid with ethanol",
+        "Nitrogen monoxide gas catalysing the breakdown of ozone in the atmosphere"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A heterogeneous catalyst is in a different phase from the reactants: here a solid catalyst with gaseous reactants. In the other three examples the catalyst and reactants are in the same phase (aqueous or gaseous), so they are homogeneous."
+    },
+    {
+      "id": "as-kinetics-06",
+      "type": "numeric",
+      "q": "In a reaction between magnesium and excess hydrochloric acid, 45 cm³ of hydrogen is collected in the first 30 s. Calculate the average rate of reaction over this period in cm³ s⁻¹.",
+      "answer": 1.5,
+      "unit": "cm³ s⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "Average rate = volume of gas ÷ time",
+        "Average rate = 45 ÷ 30",
+        "Average rate = 1.5 cm³ s⁻¹"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rate is change per unit time.",
+        "Divide the volume by the time."
+      ],
+      "why": "The rate is how much gas is made each second. Turning the fraction upside down gives 0.67 s cm⁻³, a time per volume, not a rate."
+    },
+    {
+      "id": "as-kinetics-07",
+      "type": "numeric",
+      "q": "The concentration of a reactant falls from 0.80 mol dm⁻³ to 0.35 mol dm⁻³ in 90 s. Calculate the average rate of reaction in mol dm⁻³ s⁻¹. Give your answer in standard form, for example 2.5e-4.",
+      "answer": 0.005,
+      "unit": "mol dm⁻³ s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Change in concentration = 0.80 − 0.35 = 0.45 mol dm⁻³",
+        "Average rate = 0.45 ÷ 90",
+        "Average rate = 5.0 × 10⁻³ mol dm⁻³ s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract the final concentration from the initial one to get the change.",
+        "Divide the change by the time in seconds."
+      ],
+      "why": "The size of the change is 0.45 mol dm⁻³, and dividing by 90 s gives the average rate. Quoting the rate as negative is not required: a rate is a positive quantity."
+    },
+    {
+      "id": "as-kinetics-08",
+      "type": "numeric",
+      "q": "A tangent drawn to a concentration–time curve at t = 40 s passes through the points (10 s, 0.60 mol dm⁻³) and (70 s, 0.18 mol dm⁻³). Calculate the rate of reaction at 40 s, in mol dm⁻³ s⁻¹, as a positive number. Give your answer in standard form, for example 4.0e-5.",
+      "answer": 0.007,
+      "unit": "mol dm⁻³ s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Gradient = change in concentration ÷ change in time = (0.60 − 0.18) ÷ (70 − 10)",
+        "Gradient = 0.42 ÷ 60 = 0.0070 mol dm⁻³ s⁻¹ (the sign is negative because the concentration is falling)",
+        "Rate = 7.0 × 10⁻³ mol dm⁻³ s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rate at a time is the gradient of the tangent.",
+        "Use the two points on the tangent, not the points on the curve."
+      ],
+      "why": "The tangent's gradient, not the average over the whole experiment, gives the rate at 40 s. The usual slip is dividing by 40 s instead of the 60 s between the two points."
+    },
+    {
+      "id": "as-kinetics-09",
+      "type": "numeric",
+      "q": "In an experiment, calcium carbonate reacts with excess hydrochloric acid in an open flask on a balance. The mass of the flask falls by 0.44 g in 2.0 minutes because carbon dioxide escapes. Calculate the average rate at which carbon dioxide is produced, in mol s⁻¹. Give your answer in standard form, for example 6.1e-3. (Ar: C = 12.0, O = 16.0)",
+      "answer": 8.3333e-05,
+      "unit": "mol s⁻¹",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Mr of CO₂ = 12.0 + 2 × 16.0 = 44.0",
+        "Moles of CO₂ lost = 0.44 ÷ 44.0 = 0.0100 mol",
+        "Time = 2.0 × 60 = 120 s",
+        "Average rate = 0.0100 ÷ 120 = 8.3 × 10⁻⁵ mol s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the mass lost to moles of CO₂ first.",
+        "Convert minutes to seconds before dividing."
+      ],
+      "why": "Two conversions are needed: grams to moles using Mr, and minutes to seconds. Leaving the time in minutes gives 5.0 × 10⁻³ mol per minute, which is a valid rate but not in the unit requested."
+    },
+    {
+      "id": "as-kinetics-10",
+      "type": "short",
+      "q": "Explain, using collision theory, why powdered calcium carbonate reacts faster with dilute hydrochloric acid than the same mass of large marble chips.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Powder has a larger surface area, so more calcium carbonate particles are exposed to the acid.",
+          "any": [
+            "surface area",
+            "more particles exposed",
+            "more exposed",
+            "exposed"
+          ]
+        },
+        {
+          "text": "There are more frequent collisions between the acid particles and the solid, so the frequency of successful collisions (the rate) increases.",
+          "any": [
+            "more frequent",
+            "more collisions",
+            "collisions per second",
+            "frequency",
+            "greater rate",
+            "faster"
+          ]
+        }
+      ],
+      "model": "The powder has a much larger surface area than the chips, so more calcium carbonate is exposed to the acid at any time. This increases the frequency of collisions between acid particles and the solid, so there are more successful collisions per second and the reaction is faster.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link surface area to exposed particles, and exposed particles to the frequency of collisions. Answers that say 'the particles have more energy' do not earn marks, because the energy of the particles is unchanged."
+    },
+    {
+      "id": "as-kinetics-11",
+      "type": "short",
+      "q": "Explain, with reference to a Boltzmann distribution, how a catalyst increases the rate of a reaction.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The catalyst provides an alternative reaction pathway with a lower activation energy.",
+          "any": [
+            "alternative",
+            "lower activation energy",
+            "alternative pathway",
+            "alternative route",
+            "different pathway"
+          ]
+        },
+        {
+          "text": "On the Boltzmann distribution, a greater proportion (area) of particles has energy of at least the (lower) activation energy.",
+          "any": [
+            "greater proportion",
+            "more particles",
+            "larger area",
+            "greater area",
+            "area",
+            "proportion of"
+          ]
+        },
+        {
+          "text": "So there are more frequent successful collisions per second, so the rate increases.",
+          "any": [
+            "more frequent",
+            "more successful",
+            "rate increases",
+            "faster",
+            "frequency"
+          ]
+        }
+      ],
+      "model": "A catalyst provides an alternative pathway with a lower activation energy. On a Boltzmann distribution the activation energy line moves to the left, so a greater proportion of the particles have at least that energy. More collisions are successful in each second, so the reaction is faster.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The three points are the lower Ea, the larger fraction of particles above it, and the resulting increase in successful collisions. A catalyst does not shift or reshape the curve; only the Ea line moves."
+    }
+  ]
+}

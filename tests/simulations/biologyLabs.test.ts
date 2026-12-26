@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { subjectsCatalog } from "@/lib/subjects/catalog";
-import { activities, dnaComplement, heartRoute, immuneTurn, initialImmune, initialValues, logistic, mission, photosynthesis, predatorPrey, rechallenge, rnaTarget, proteinTarget, selection, sequenceMove, transport, validFoodEdges, type ImmuneAction, type Values } from "@/lib/simulations/biologyLabs/model";
+import { activities, bodyQuizOrder, dnaComplement, heartRoute, immuneTurn, initialImmune, initialValues, logistic, mission, photosynthesis, predatorPrey, rechallenge, rnaTarget, proteinTarget, selection, sequenceMove, transport, validFoodEdges, type ImmuneAction, type Values } from "@/lib/simulations/biologyLabs/model";
 
 const values=(slug:string,changes:Values={})=>({...initialValues(activities.find(a=>a.slug===slug)!),...changes});
 function immunity(){let state=initialImmune();for(const action of ["Activate B cells","Antibody strike","Antibody strike"] as ImmuneAction[])state=immuneTurn(state,action);state=rechallenge(state);for(const action of ["Antibody strike","Antibody strike"] as ImmuneAction[])state=immuneTurn(state,action);return state;}
@@ -10,7 +10,7 @@ describe("biology missions",()=>{
   const solutions:Record<string,{v?:Values;extra?:Parameters<typeof mission>[3]}>={
    "population-growth":{},"predator-prey":{},"animal-cell-3d":{v:{organelle:0,function:1}},"cell-membrane-transport":{},
    "mitosis-challenge":{extra:{sequence:{index:6,mistakes:0}}},"dna-replication":{extra:{dna:dnaComplement}},"protein-synthesis":{extra:{rna:rnaTarget,protein:proteinTarget}},
-   "human-heart-3d":{extra:{heart:heartRoute.length-1}},"natural-selection":{},"food-web-builder":{v:{removed:1,prediction:1},extra:{edges:validFoodEdges}},
+   "human-body-3d":{v:{identified:bodyQuizOrder.length}},"human-heart-3d":{extra:{heart:heartRoute.length-1}},"natural-selection":{},"food-web-builder":{v:{removed:1,prediction:1},extra:{edges:validFoodEdges}},
    "photosynthesis-lab":{v:{light:70,co2:600,temperature:25}},"immune-system-defense":{extra:{immune:immunity()}},
   };
   for(const a of activities){const x=solutions[a.slug];expect(mission(a.slug,values(a.slug,x.v),true,x.extra).ok,a.slug).toBe(true);}
@@ -29,6 +29,17 @@ describe("biology missions",()=>{
  it("changes trait frequency through differential fitness, not acquired change",()=>{const rise=selection(values("natural-selection")).at(-1)!.a,fall=selection(values("natural-selection",{darkFitness:.75,lightFitness:1.25})).at(-1)!.a;expect(rise).toBeGreaterThan(99);expect(fall).toBeLessThan(1);expect(selection(values("natural-selection",{darkFitness:1,lightFitness:1})).every(p=>p.a===50)).toBe(true);});
  it("combines limiting factors and honors the resource-budget target",()=>{const target={light:70,co2:600,temperature:25};expect(photosynthesis(target)).toBeGreaterThan(80);expect(photosynthesis({...target,light:0})).toBe(0);expect(photosynthesis({...target,co2:0})).toBe(0);expect(photosynthesis({...target,temperature:0})).toBeLessThan(photosynthesis(target));expect(mission("photosynthesis-lab",{...target,light:100},true).ok).toBe(false);});
  it("requires exact food-web direction and the trophic prediction",()=>{expect(mission("food-web-builder",{removed:1,prediction:1},false,{edges:validFoodEdges}).ok).toBe(true);expect(mission("food-web-builder",{removed:1,prediction:1},false,{edges:[...validFoodEdges,"Hawk→Rabbit"]}).ok).toBe(false);expect(mission("food-web-builder",{removed:1,prediction:2},false,{edges:validFoodEdges}).ok).toBe(false);});
+ it("delays antibody production and allows an innate-only clearance without memory",()=>{
+  const start=initialImmune();
+  expect(immuneTurn(start,"Antibody strike")).toBe(start);
+  const primed=immuneTurn(start,"Activate B cells");
+  expect(primed).toMatchObject({primed:true,antibodies:0,memory:0});
+  expect(immuneTurn(primed,"Antibody strike")).toMatchObject({primed:false,antibodies:15,memory:0});
+  let innate=start;
+  for(let i=0;i<4;i++)innate=immuneTurn(innate,"Innate cells");
+  expect(innate).toMatchObject({cleared:true,memory:0});
+  expect(rechallenge(innate)).toBe(innate);
+ });
  it("creates immune memory and clears a second exposure while preserving tissue",()=>{const won=immunity();expect(won).toMatchObject({exposure:2,cleared:true,won:true,memory:1});expect(won.tissue).toBeGreaterThan(80);expect(rechallenge(initialImmune())).toEqual(initialImmune());expect(immuneTurn({...initialImmune(),energy:0},"Innate cells")).toEqual({...initialImmune(),energy:0});});
  it("uses unique evidence stamps for all comparison missions",()=>{
   const cell=Array.from({length:6},(_,organelle)=>mission("animal-cell-3d",{organelle,function:organelle+1},false));expect(cell.every(r=>r.ok)).toBe(true);expect(new Set(cell.map(r=>r.step)).size).toBe(6);

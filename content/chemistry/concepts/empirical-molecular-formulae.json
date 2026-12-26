@@ -1,0 +1,349 @@
+{
+  "id": "empirical-molecular-formulae",
+  "title": "Empirical and molecular formulae",
+  "level": "igcse",
+  "summary": "Find an empirical formula from masses or percentages, turn it into a molecular formula using the relative formula mass, use combustion data for hydrocarbons, and find the formula of a hydrated salt from the mass of water lost.",
+  "sections": [
+    {
+      "heading": "Empirical formula and molecular formula",
+      "body": "The **empirical formula** shows the simplest whole-number ratio of the atoms of each element in a compound. The **molecular formula** shows the actual number of atoms of each element in one molecule. The molecular formula is always a whole-number multiple of the empirical formula.\n\nGlucose is C₆H₁₂O₆, and its empirical formula is CH₂O because the ratio 6 : 12 : 6 simplifies to 1 : 2 : 1. Ethene, C₂H₄, and propene, C₃H₆, both have the empirical formula CH₂, so two quite different compounds can share an empirical formula. Hydrogen peroxide is H₂O₂, with an empirical formula of HO, and benzene is C₆H₆, with an empirical formula of CH.\n\nFor ionic compounds such as NaCl or MgO the formula is the simplest ratio of ions, so the formula you write is already an empirical formula. Molecular formulae only apply to simple molecules."
+    },
+    {
+      "heading": "Empirical formula from masses or percentages",
+      "body": "An experiment can give the mass of each element in a sample, or an analysis can give the percentage by mass. Percentages are treated as masses by imagining a 100 g sample. Then:\n\n- **Step 1.** Write down the mass of each element.\n- **Step 2.** Divide each mass by the Ar of that element to get moles of atoms.\n- **Step 3.** Divide all the moles by the smallest of them to get the ratio.\n- **Step 4.** Write the formula using whole numbers.\n\nFor 11.2 g of iron combined with 4.8 g of oxygen: iron is 11.2 ÷ 56 = 0.20 mol and oxygen is 4.8 ÷ 16 = 0.30 mol. Dividing by 0.20 gives 1 : 1.5. The ratio must be whole numbers, so multiply both by 2 to get 2 : 3, giving Fe₂O₃. Always divide by the Ar of the element, not by the Mr of anything: you are counting atoms."
+    },
+    {
+      "heading": "Getting whole numbers from the ratio",
+      "body": "After dividing by the smallest number of moles, the ratio will be close to whole numbers but not exact, because of rounding in the data. A value within about 0.1 of a whole number can be rounded: 2.02 is 2 and 0.98 is 1.\n\nIf a value is near a half, a third or a quarter, do not round it. Multiply every number in the ratio by a small integer until all are whole:\n\n- 1 : 1.5 multiply by 2 to give 2 : 3\n- 1 : 1.33 multiply by 3 to give 3 : 4\n- 1 : 2.5 multiply by 2 to give 2 : 5\n- 1 : 1.25 multiply by 4 to give 4 : 5\n\nRounding 1.5 up to 2, for instance, gives the wrong formula, because it changes the ratio of atoms."
+    },
+    {
+      "heading": "From empirical formula to molecular formula",
+      "body": "The empirical formula tells you the ratio but not the size of the molecule. If you also know the relative formula mass of the actual compound, you can find the molecular formula:\n\n- work out the Mr of the empirical formula by adding the Ar values\n- divide the Mr of the compound by the Mr of the empirical formula to get a whole number, n\n- multiply every number in the empirical formula by n\n\nA hydrocarbon has empirical formula CH₂ (Mr = 14) and Mr = 56. Then n = 56 ÷ 14 = 4, so the molecular formula is C₄H₈. If n comes out as 1, the empirical and molecular formulae are the same."
+    },
+    {
+      "heading": "Combustion data for hydrocarbons",
+      "body": "A hydrocarbon contains only carbon and hydrogen. When it burns completely, all of its carbon ends up in carbon dioxide and all of its hydrogen in water. So the mass of carbon dioxide and the mass of water collected tell you how much carbon and hydrogen the sample had.\n\n- moles of carbon atoms = moles of CO₂ (each CO₂ has one C)\n- moles of hydrogen atoms = 2 × moles of H₂O (each H₂O has two H)\n\nFor example, a hydrocarbon that gives 0.44 g of CO₂ and 0.18 g of H₂O: n(CO₂) = 0.44 ÷ 44 = 0.010 mol, so 0.010 mol of C. n(H₂O) = 0.18 ÷ 18 = 0.010 mol, so 0.020 mol of H. The ratio C : H is 1 : 2, so the empirical formula is CH₂. Forgetting to double the moles of water is the usual error."
+    },
+    {
+      "heading": "Formula of a hydrated salt",
+      "body": "A hydrated salt has the formula salt·xH₂O. If it is heated gently, the water of crystallisation is driven off and the anhydrous salt is left. The loss in mass is the mass of water. Heating, cooling and reweighing is repeated until the mass stops changing, which is called heating to constant mass and shows that all of the water has gone.\n\nThe value of x is the ratio of moles of water to moles of anhydrous salt. Calculate the moles of the anhydrous salt from its mass and Mr, calculate the moles of water from the mass lost and Mr = 18, then divide the moles of water by the moles of salt. The result should be very close to a whole number, such as 5 for blue copper(II) sulfate crystals or 7 for magnesium sulfate crystals."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Empirical and molecular formula from percentages",
+      "problem": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its relative formula mass is 180. Find its empirical formula and its molecular formula. (Ar: C = 12, H = 1, O = 16)",
+      "steps": [
+        "In 100 g: C 40.0 g, H 6.7 g, O 53.3 g",
+        "Moles: C = 40.0 ÷ 12 = 3.33; H = 6.7 ÷ 1 = 6.7; O = 53.3 ÷ 16 = 3.33",
+        "Divide by the smallest (3.33): C : H : O = 1 : 2 : 1, so the empirical formula is CH₂O",
+        "Mr of CH₂O = 12 + 2 + 16 = 30, and 180 ÷ 30 = 6",
+        "Multiply by 6: molecular formula = C₆H₁₂O₆"
+      ],
+      "answer": "Empirical formula CH₂O; molecular formula C₆H₁₂O₆"
+    },
+    {
+      "title": "Formula of a hydrated salt",
+      "problem": "2.46 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated to constant mass and 1.20 g of anhydrous MgSO₄ is left. Find x. (Ar: Mg = 24, S = 32, O = 16, H = 1)",
+      "steps": [
+        "Mass of water lost = 2.46 − 1.20 = 1.26 g; moles of H₂O = 1.26 ÷ 18 = 0.070 mol",
+        "Mr of MgSO₄ = 24 + 32 + (4 × 16) = 120; moles of MgSO₄ = 1.20 ÷ 120 = 0.010 mol",
+        "Ratio water : salt = 0.070 ÷ 0.010 = 7",
+        "x = 7, so the formula is MgSO₄·7H₂O"
+      ],
+      "answer": "x = 7: MgSO₄·7H₂O"
+    },
+    {
+      "title": "Formula of a hydrocarbon from combustion data",
+      "problem": "0.28 g of a hydrocarbon burns completely to give 0.88 g of carbon dioxide and 0.36 g of water. Its relative formula mass is 56. Find the molecular formula. (Ar: H = 1, C = 12, O = 16)",
+      "steps": [
+        "n(CO₂) = 0.88 ÷ 44 = 0.020 mol, so n(C) = 0.020 mol",
+        "n(H₂O) = 0.36 ÷ 18 = 0.020 mol, so n(H) = 2 × 0.020 = 0.040 mol",
+        "Ratio C : H = 0.020 : 0.040 = 1 : 2, so the empirical formula is CH₂ (Mr = 14)",
+        "56 ÷ 14 = 4, so the molecular formula is C₄H₈"
+      ],
+      "answer": "C₄H₈"
+    }
+  ],
+  "mistakes": [
+    "Dividing the masses by the Mr of the compound, or by 12 for everything. → Divide each element's mass by that element's own Ar to get the moles of its atoms.",
+    "Skipping the step of dividing by the smallest number of moles, and using the mole values as they are. → Divide all values by the smallest to get the simplest ratio.",
+    "Rounding a ratio such as 1 : 1.5 up to 1 : 2. → A value near a half, a third or a quarter means every number must be multiplied by 2, 3 or 4 to give whole numbers.",
+    "Using the percentages directly as the ratio of atoms. → Percentages are masses. Convert to moles by dividing by the Ar before finding the ratio.",
+    "Using 32 for the Ar of oxygen in an oxide because oxygen gas is O₂. → In a compound the oxygen is counted as atoms, so use Ar = 16.",
+    "In combustion data, forgetting that each water molecule has two hydrogen atoms. → Moles of H atoms = 2 × moles of H₂O."
+  ],
+  "glossary": [
+    {
+      "term": "empirical formula",
+      "definition": "The simplest whole-number ratio of the atoms of each element in a compound.",
+      "markScheme": "Say \"simplest whole number ratio of atoms (or ions)\". Writing \"the smallest number of atoms\" is incomplete."
+    },
+    {
+      "term": "molecular formula",
+      "definition": "The actual number of atoms of each element in one molecule of a compound.",
+      "markScheme": "Say \"actual number of atoms of each element in a molecule\". Do not say it is the simplest ratio."
+    },
+    {
+      "term": "hydrocarbon",
+      "definition": "A compound that contains carbon and hydrogen only.",
+      "markScheme": "Say \"contains carbon and hydrogen only\". Writing \"contains carbon and hydrogen\" alone does not exclude other elements."
+    },
+    {
+      "term": "water of crystallisation",
+      "definition": "Water molecules that are part of the structure of a crystal, in a fixed ratio to the salt.",
+      "markScheme": "Say that the water is part of the crystal structure in a fixed ratio. \"Water that makes the crystal damp\" is wrong."
+    },
+    {
+      "term": "heating to constant mass",
+      "definition": "Heating, cooling and reweighing a sample until the mass stops changing, which shows that the reaction or the loss of water is complete.",
+      "markScheme": "Say the mass no longer changes, so all of the water (or the volatile product) has been removed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "empirical-molecular-formulae-01",
+      "type": "mcq",
+      "q": "Which molecular formula has CH₂ as its empirical formula?",
+      "options": [
+        "C₂H₆",
+        "C₃H₆",
+        "C₂H₂",
+        "C₆H₆"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "C₃H₆ has carbon and hydrogen in the ratio 1 : 2, which is CH₂. C₂H₆ simplifies to CH₃, C₂H₂ to CH and C₆H₆ to CH."
+    },
+    {
+      "id": "empirical-molecular-formulae-02",
+      "type": "mcq",
+      "q": "An oxide of iron contains 0.20 mol of iron atoms and 0.30 mol of oxygen atoms. What is its empirical formula?",
+      "options": [
+        "FeO",
+        "Fe₃O₂",
+        "Fe₂O₃",
+        "Fe₃O₄"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The ratio Fe : O is 0.20 : 0.30 = 2 : 3, giving Fe₂O₃. Fe₃O₂ has the numbers the wrong way round, FeO comes from rounding 1.5 down, and Fe₃O₄ is a real iron oxide but has a ratio of 3 : 4."
+    },
+    {
+      "id": "empirical-molecular-formulae-03",
+      "type": "mcq",
+      "q": "A hydrocarbon has the empirical formula CH₂ and a relative formula mass of 42. What is its molecular formula? (Ar: C = 12, H = 1)",
+      "options": [
+        "C₃H₆",
+        "C₂H₄",
+        "C₄H₈",
+        "CH₂"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Mr of CH₂ is 14 and 42 ÷ 14 = 3, so the formula is C₃H₆. C₂H₄ has Mr = 28 and C₄H₈ has Mr = 56, so neither fits. Giving CH₂ ignores the relative formula mass."
+    },
+    {
+      "id": "empirical-molecular-formulae-04",
+      "type": "mcq",
+      "q": "After dividing the moles of three elements by the smallest, a student finds the ratio X : Y : Z = 1 : 1.5 : 1. What should the student do next?",
+      "options": [
+        "Round 1.5 up to 2 to give XY₂Z",
+        "Round 1.5 down to 1 to give XYZ",
+        "Write the formula as XY₁.₅Z",
+        "Multiply all three numbers by 2 to give X₂Y₃Z₂"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A ratio containing 1.5 is really 2 : 3 : 2, so every number must be doubled to make whole numbers. Rounding 1.5 up or down changes the ratio of atoms, and a formula cannot contain a fraction of an atom."
+    },
+    {
+      "id": "empirical-molecular-formulae-05",
+      "type": "numeric",
+      "q": "2.50 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated to constant mass and 1.60 g of anhydrous copper(II) sulfate is left. Calculate the value of x. (Ar: Cu = 64, S = 32, O = 16, H = 1)",
+      "answer": 5,
+      "tolerance": 0.02,
+      "sf": 1,
+      "working": [
+        "Mass of water = 2.50 − 1.60 = 0.90 g; moles of H₂O = 0.90 ÷ 18 = 0.050 mol",
+        "Mr of CuSO₄ = 64 + 32 + (4 × 16) = 160; moles of CuSO₄ = 1.60 ÷ 160 = 0.010 mol",
+        "x = 0.050 ÷ 0.010 = 5"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The mass lost on heating is the mass of water.",
+        "x is the ratio of moles of water to moles of CuSO₄."
+      ],
+      "why": "The mass loss gives the water (0.050 mol) and the residue gives the salt (0.010 mol), so five water molecules go with each CuSO₄. Dividing the water mass by the salt mass instead of the moles is the slip."
+    },
+    {
+      "id": "empirical-molecular-formulae-06",
+      "type": "numeric",
+      "q": "A hydrocarbon contains 80.0% carbon and 20.0% hydrogen by mass. Its empirical formula is CHₓ. Calculate the value of x. (Ar: C = 12, H = 1)",
+      "answer": 3,
+      "tolerance": 0.02,
+      "sf": 1,
+      "working": [
+        "In 100 g: C = 80.0 ÷ 12 = 6.67 mol; H = 20.0 ÷ 1 = 20.0 mol",
+        "Divide by 6.67: C : H = 1 : 3.0",
+        "The empirical formula is CH₃, so x = 3"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Treat the percentages as masses in a 100 g sample.",
+        "Divide each mass by its own Ar, then divide by the smaller answer."
+      ],
+      "why": "Hydrogen has a very small Ar, so 20% hydrogen by mass is three times as many atoms as the 80% carbon. The compound is ethane, C₂H₆, whose empirical formula is CH₃."
+    },
+    {
+      "id": "empirical-molecular-formulae-07",
+      "type": "numeric",
+      "q": "Benzene has the empirical formula CH and a relative formula mass of 78. Calculate the number of carbon atoms in one molecule of benzene. (Ar: C = 12, H = 1)",
+      "answer": 6,
+      "tolerance": 0.02,
+      "sf": 1,
+      "working": [
+        "Mr of the empirical formula CH = 12 + 1 = 13",
+        "n = 78 ÷ 13 = 6",
+        "Molecular formula = C₆H₆, so there are 6 carbon atoms"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the Mr of the compound by the Mr of the empirical formula.",
+        "Multiply every number in CH by the result."
+      ],
+      "why": "The molecule is six times the empirical unit CH, so it has six carbon atoms and six hydrogen atoms."
+    },
+    {
+      "id": "empirical-molecular-formulae-08",
+      "type": "numeric",
+      "q": "0.58 g of a hydrocarbon burns completely to give 1.76 g of carbon dioxide and 0.90 g of water. Its relative formula mass is 58. Calculate the number of hydrogen atoms in one molecule. (Ar: H = 1, C = 12, O = 16)",
+      "answer": 10,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "n(CO₂) = 1.76 ÷ 44 = 0.040 mol, so n(C) = 0.040 mol",
+        "n(H₂O) = 0.90 ÷ 18 = 0.050 mol, so n(H) = 2 × 0.050 = 0.10 mol",
+        "C : H = 0.040 : 0.10 = 2 : 5, so the empirical formula is C₂H₅ (Mr = 29)",
+        "58 ÷ 29 = 2, so the molecular formula is C₄H₁₀, which has 10 hydrogen atoms"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Each CO₂ contains one carbon atom and each H₂O contains two hydrogen atoms.",
+        "Find the ratio C : H, then use the Mr to scale up the empirical formula."
+      ],
+      "why": "The empirical formula C₂H₅ has Mr = 29, exactly half of 58, so the molecule is C₄H₁₀ (butane). Using the moles of water as the moles of hydrogen would give a ratio of 4 : 5 and the wrong formula."
+    },
+    {
+      "id": "empirical-molecular-formulae-09",
+      "type": "numeric",
+      "q": "A compound of phosphorus and oxygen contains 43.7% phosphorus and 56.3% oxygen by mass. Its empirical formula is P₂Oₓ. Calculate the value of x. (Ar: P = 31, O = 16)",
+      "answer": 5,
+      "tolerance": 0.02,
+      "sf": 1,
+      "working": [
+        "In 100 g: P = 43.7 ÷ 31 = 1.41 mol; O = 56.3 ÷ 16 = 3.52 mol",
+        "Divide by 1.41: P : O = 1 : 2.5",
+        "Multiply by 2: P : O = 2 : 5, so the empirical formula is P₂O₅ and x = 5"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the ratio P : O first. It will not be a whole number.",
+        "Multiply both numbers by 2 to remove the half."
+      ],
+      "why": "The ratio 1 : 2.5 shows that a factor of 2 is needed, so P₂O₅. Rounding 2.5 to 2 or 3 would give PO₂ or PO₃, which are wrong."
+    },
+    {
+      "id": "empirical-molecular-formulae-10",
+      "type": "short",
+      "q": "Hydrogen peroxide has the molecular formula H₂O₂. State its empirical formula and explain how an empirical formula differs from a molecular formula.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The empirical formula of hydrogen peroxide is HO.",
+          "any": [
+            "ho",
+            "h1o1",
+            "h o"
+          ]
+        },
+        {
+          "text": "The empirical formula is the simplest whole number ratio of atoms, whereas the molecular formula shows the actual number of atoms in one molecule.",
+          "any": [
+            "simplest",
+            "ratio",
+            "actual number",
+            "number of atoms in a molecule",
+            "number of atoms in one molecule"
+          ]
+        }
+      ],
+      "model": "The empirical formula of hydrogen peroxide is HO. An empirical formula shows the simplest whole number ratio of atoms of each element, whereas the molecular formula shows the actual number of atoms of each element in one molecule.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The ratio of 2 hydrogen to 2 oxygen simplifies to 1 : 1. The molecule itself still contains two atoms of each, which is why the two formulae are different."
+    },
+    {
+      "id": "empirical-molecular-formulae-11",
+      "type": "short",
+      "q": "A student finds the empirical formula of magnesium oxide by heating magnesium ribbon strongly in a crucible with a lid, weighing before and after. Explain why the lid is lifted briefly from time to time but is not removed completely, and how the student can be sure the reaction is finished.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Lifting the lid lets air (oxygen) into the crucible so the magnesium can react.",
+          "any": [
+            "oxygen",
+            "air"
+          ]
+        },
+        {
+          "text": "The lid is kept on to stop magnesium oxide (white smoke) escaping, which would make the mass of the product too low.",
+          "any": [
+            "smoke",
+            "escape",
+            "lost",
+            "too low"
+          ]
+        },
+        {
+          "text": "Heat, cool and reweigh until the mass is constant (stops changing).",
+          "any": [
+            "constant mass",
+            "reweigh",
+            "stops changing",
+            "same mass"
+          ]
+        }
+      ],
+      "model": "Lifting the lid lets oxygen from the air enter so that the magnesium burns. The lid is kept on most of the time to stop some of the white magnesium oxide escaping as smoke, which would make the mass of product too low. The student heats, cools and reweighs until the mass is constant, which shows that all the magnesium has reacted.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The experiment needs oxygen to get in but no product to get out. A constant mass is the evidence that the reaction is complete."
+    }
+  ]
+}

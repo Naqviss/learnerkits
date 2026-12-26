@@ -1,0 +1,420 @@
+{
+  "id": "phy-resistance-ohms-law",
+  "title": "Resistance and Ohm's law",
+  "level": "igcse",
+  "summary": "Define resistance, use R = V ÷ I, describe and explain the I–V graphs of a resistor, a filament lamp and a diode, and explain what affects the resistance of a wire.",
+  "sections": [
+    {
+      "heading": "What resistance is",
+      "body": "When a p.d. is connected across a component, a current flows. How large that current is depends on the component. Some let a large current flow for a small p.d. and others allow very little. The property that tells you how hard it is for current to flow through a component is its **resistance**.\n\nIn a metal, the free electrons drifting through the wire keep colliding with the metal ions, which are fixed in place but vibrate. These collisions transfer energy to the ions, which is why a wire warms up, and they oppose the flow of charge. That opposition is resistance.\n\nThe resistance of a component is defined as the p.d. across it divided by the current through it:\n\n**R = V ÷ I**\n\nR is in **ohms** (Ω), V in volts and I in amperes. One ohm is the resistance of a component that has a current of one ampere when the p.d. across it is one volt, so 1 Ω = 1 V A⁻¹. The equation can be rearranged to V = I × R and I = V ÷ R. For a given p.d., a larger resistance means a smaller current. Large resistances are written in kilohms (1 kΩ = 10³ Ω) and megohms (1 MΩ = 10⁶ Ω), so convert before you calculate."
+    },
+    {
+      "heading": "Ohm's law and ohmic conductors",
+      "body": "Careful here: R = V ÷ I is the **definition** of resistance, and it applies to every component at every moment. **Ohm's law** is a different statement. It says that, for a conductor at **constant temperature**, the current through it is **directly proportional** to the p.d. across it.\n\nIn symbols, I ∝ V, so doubling the p.d. doubles the current, and V ÷ I stays constant. A component that obeys Ohm's law is called an **ohmic conductor**. A fixed resistor and a piece of metal wire at constant temperature are both ohmic. A graph of current against p.d. for an ohmic conductor is a **straight line through the origin**. The gradient of this graph is I ÷ V, which is 1 ÷ R, so a steeper line means a lower resistance.\n\nMany components are **non-ohmic**: the current is not proportional to the p.d., and the resistance changes as the p.d. changes. They still have a resistance at any point, given by V ÷ I at that point, but it is not constant."
+    },
+    {
+      "heading": "I–V characteristics",
+      "tier": "supplement",
+      "body": "An **I–V characteristic** is a graph of current (on the vertical axis) against p.d. (on the horizontal axis) for a component. The shape tells you how the resistance behaves. Here is each important case described in words.\n\n**Fixed resistor.** The graph is a straight line through the origin. When the p.d. is reversed, the line continues as a straight line into the negative region, so the graph is symmetrical about the origin. The resistance is constant.\n\n**Filament lamp.** The graph is an S-shaped curve through the origin, and it is also symmetrical for reversed p.d. As the p.d. increases the line gets flatter, so the current rises less and less for each extra volt. The resistance of the lamp **increases** as the current increases. The reason is temperature: a bigger current heats the thin tungsten filament to thousands of degrees. The metal ions vibrate with greater amplitude, so the free electrons collide with them more often, and it is harder for the current to flow.\n\n**Diode.** A diode allows current to flow in one direction only. In the forward direction, almost no current flows until the p.d. reaches a threshold of roughly 0.6 V (for a silicon diode), and then the current rises very steeply. In the reverse direction, the current is almost zero for any p.d., so the resistance is extremely high. A diode is useful for changing alternating current into direct current.\n\nFor a curve, you cannot use the gradient to get the resistance. Read off a pair of values of V and I at a point on the curve and divide: R = V ÷ I."
+    },
+    {
+      "heading": "What affects the resistance of a wire",
+      "body": "Four things affect the resistance of a metal wire.\n\n- **Length.** A longer wire has more ions for the electrons to collide with on the way through. The resistance is directly proportional to the length, if nothing else changes. Doubling the length doubles the resistance.\n- **Cross-sectional area.** A thicker wire gives the electrons more room, like a wide road compared with a narrow one. The resistance is inversely proportional to the cross-sectional area, so doubling the area halves the resistance. The area depends on the **square** of the diameter, because the area of a circle is π × (diameter ÷ 2)². Doubling the diameter makes the area four times bigger and the resistance a quarter of the original.\n- **Material.** Different metals have different resistances for the same size of wire. Copper is a very good conductor, so it is used for cables. Nichrome and constantan have a higher resistance, so they are used for heating elements and resistors.\n- **Temperature.** For a metal, the resistance increases as the temperature rises, because the ions vibrate more.\n\nThis is why long, thin wires get hot, and why a wire used to carry a large current must be thick enough: a thin one would have a large resistance and would transfer too much energy as heat. If two quantities are changed together, work out the effect of each in turn. A wire that is three times as long and has twice the cross-sectional area has a resistance of 3 ÷ 2 = 1.5 times the original."
+    },
+    {
+      "heading": "Variable resistors and sensors",
+      "body": "A **variable resistor** (rheostat) is a resistor whose resistance can be changed. Many have a long length of resistance wire or a carbon track with a sliding contact. Moving the contact changes the length of wire that the current must pass through, and so changes the resistance. Variable resistors control the brightness of a lamp, the speed of a motor, or the volume of a radio. In a circuit they are used to change the current, and to vary the p.d. across a component in experiments.\n\nTwo other components have a resistance that changes with the surroundings:\n\n- A **thermistor** is a resistor whose resistance changes with temperature. For the common kind, the resistance **falls** as the temperature rises, so it is used in temperature sensors such as thermostats and fire alarms.\n- A **light-dependent resistor (LDR)** has a resistance that **falls** as the light intensity increases. It is used in light sensors, such as automatic street lights that switch on at dusk.\n\nBoth are non-ohmic, because their resistance depends on conditions other than the current. They are mostly used in circuits that give an output p.d. that changes with temperature or light."
+    },
+    {
+      "heading": "Finding resistance by experiment",
+      "body": "To find the resistance of a component, you measure the p.d. across it and the current through it, and then divide. The circuit has the component in series with an ammeter and a power supply, and a voltmeter in parallel across the component only. A variable resistor, or a variable power supply, lets you change the p.d.\n\nA single reading is not enough to check Ohm's law. Take at least six pairs of readings, increasing the p.d. in equal steps from 0, and repeat them with the connections reversed to cover negative p.d.s. Plot a graph of I against V. If the graph is a straight line through the origin, the component is ohmic, and the resistance is 1 ÷ gradient. For a non-ohmic component such as a lamp, calculate V ÷ I at each reading and see how it changes.\n\nFor a wire, to investigate the length, keep the p.d. and temperature the same, change the length, and calculate R each time. A graph of R against length is a straight line through the origin. Switch off between readings, because the current heats the wire and changes its resistance, and the temperature must stay constant to give a fair test."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resistance from p.d. and current",
+      "problem": "A p.d. of 6.0 V across a resistor produces a current of 0.25 A. Calculate the resistance of the resistor.",
+      "steps": [
+        "R = V ÷ I",
+        "R = 6.0 ÷ 0.25",
+        "R = 24 Ω"
+      ],
+      "answer": "24 Ω"
+    },
+    {
+      "title": "Current through a large resistance",
+      "problem": "A 2.2 kΩ resistor is connected across a 9.0 V supply. Calculate the current in milliamperes.",
+      "steps": [
+        "R = 2.2 kΩ = 2200 Ω",
+        "I = V ÷ R = 9.0 ÷ 2200",
+        "I = 0.0041 A",
+        "I = 0.0041 × 1000 = 4.1 mA"
+      ],
+      "answer": "4.1 mA"
+    },
+    {
+      "title": "Changing the length of a wire",
+      "problem": "A length of 1.5 m of resistance wire has a resistance of 3.0 Ω. Calculate the resistance of 4.5 m of the same wire.",
+      "steps": [
+        "Resistance is directly proportional to length for the same wire.",
+        "4.5 m ÷ 1.5 m = 3, so the wire is three times as long",
+        "R = 3 × 3.0 Ω",
+        "R = 9.0 Ω"
+      ],
+      "answer": "9.0 Ω"
+    }
+  ],
+  "mistakes": [
+    "The resistance of a component is always the gradient of its I–V graph. → The gradient of I against V is 1 ÷ R, and only for a straight-line graph. For a curve, work out V ÷ I at the point you want.",
+    "A filament lamp does not obey V = I × R. → It does obey it at every point. What it does not obey is Ohm's law, because its resistance is not constant. The resistance rises as the filament gets hotter.",
+    "The resistance of a lamp goes down as it gets hotter. → In a metal the resistance goes up with temperature, because the ions vibrate more and the electrons collide with them more often.",
+    "Doubling the diameter of a wire halves its resistance. → The area depends on the square of the diameter. Doubling the diameter makes the area four times as large, so the resistance falls to a quarter.",
+    "A diode has no resistance when it conducts. → A diode has a changing resistance. In the forward direction it is low once the p.d. is above the threshold, and in the reverse direction it is extremely high.",
+    "A larger resistance means a larger current for the same p.d. → The reverse is true: I = V ÷ R, so a larger resistance gives a smaller current."
+  ],
+  "glossary": [
+    {
+      "term": "resistance",
+      "definition": "A measure of the opposition of a component to the flow of current, found from R = V ÷ I, in ohms.",
+      "markScheme": "Give it as the p.d. across the component divided by the current through it, R = V ÷ I, and the unit ohm."
+    },
+    {
+      "term": "ohm",
+      "definition": "The unit of resistance. A component has a resistance of one ohm if a p.d. of one volt across it causes a current of one ampere.",
+      "markScheme": "Link it to one volt and one ampere. The symbol is Ω."
+    },
+    {
+      "term": "Ohm's law",
+      "definition": "For a conductor at constant temperature, the current is directly proportional to the potential difference across it.",
+      "markScheme": "State constant temperature, and \"current directly proportional to p.d.\". \"V = IR\" alone does not earn the mark."
+    },
+    {
+      "term": "ohmic conductor",
+      "definition": "A conductor that obeys Ohm's law, with a constant resistance and a straight-line I–V graph through the origin.",
+      "markScheme": "Say straight line through the origin, or constant resistance. A fixed resistor at constant temperature is an example."
+    },
+    {
+      "term": "diode",
+      "definition": "A component that allows current to flow in one direction only. In the reverse direction its resistance is very high.",
+      "markScheme": "Say that current flows in one direction only. A full answer adds a high resistance in the reverse direction."
+    },
+    {
+      "term": "variable resistor",
+      "definition": "A resistor whose resistance can be adjusted, used to change the current in a circuit or the p.d. across a component.",
+      "markScheme": "Say that its resistance can be changed, and give a use such as controlling current or brightness."
+    }
+  ],
+  "practical": {
+    "title": "Investigating the I–V characteristics of a resistor and a filament lamp",
+    "steps": [
+      {
+        "do": "Connect the circuit: a variable power supply (or a cell with a variable resistor), the component, an ammeter and a switch, all in series. Then connect a voltmeter in parallel across the component only.",
+        "why": "The ammeter must carry the current of the component, so it is in series. The voltmeter measures the p.d. across the component, so it is in parallel with it and no other part of the circuit."
+      },
+      {
+        "do": "Set the power supply to 0 V. Close the switch and increase the p.d. in equal steps, such as 0.5 V from 0 V up to 6.0 V. At each step, read the p.d. from the voltmeter and the current from the ammeter, and record the values in a table with units.",
+        "why": "At least six pairs of values are needed to see the shape of the graph. Steps of equal size give evenly spaced points."
+      },
+      {
+        "do": "Open the switch after each pair of readings, or keep the supply on for only a short time, and wait before the next reading.",
+        "why": "A current heats the component. For a resistor that would change its resistance, and the temperature must stay constant for Ohm's law to apply."
+      },
+      {
+        "do": "Reverse the connections to the component (swap the leads at the power supply) and take the same readings. Record the p.d. and current as negative numbers.",
+        "why": "The reversed readings show whether the component behaves in the same way for both directions of current. A resistor and a lamp are symmetrical, but a diode is not."
+      },
+      {
+        "do": "Plot a graph of current (y-axis) against p.d. (x-axis) for each component. Draw a straight line through the points for the resistor, and a smooth curve for the lamp. Do not force the curve through the origin if the points show otherwise.",
+        "why": "A straight line through the origin shows that current is proportional to p.d., which is Ohm's law. A curve that flattens shows that the resistance is changing."
+      },
+      {
+        "do": "Calculate the resistance for each pair of readings using R = V ÷ I, and write it in a column. For the resistor, you can also find R = 1 ÷ gradient using a large triangle on the graph.",
+        "why": "For a straight-line graph, the resistance is constant, so the values should agree within the uncertainty of the readings. For the lamp, R = V ÷ I increases as the p.d. increases."
+      },
+      {
+        "do": "Evaluate the method. Meter readings have limited resolution (for example 0.01 A), so the readings at a low current have a large percentage uncertainty. The lamp temperature is not measured, so the cause of the change in resistance is inferred. Repeat the readings, and choose a suitable range on each meter.",
+        "why": "A good evaluation links each source of error to the result, and gives a specific improvement, such as using meters with a finer resolution."
+      },
+      {
+        "do": "Keep the p.d. within the rating of the component, and check the circuit before you switch on. Do not touch a lamp after use, because it will be hot.",
+        "why": "Too large a p.d. can burn out a lamp or a resistor, and a hot filament lamp can burn skin."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-resistance-ohms-law-01",
+      "type": "mcq",
+      "q": "Which statement is Ohm's law?",
+      "options": [
+        "For a conductor at constant temperature, the current is directly proportional to the potential difference",
+        "The potential difference across any component is always equal to the current multiplied by the resistance",
+        "For a conductor at constant temperature, the current is inversely proportional to the potential difference",
+        "The resistance of any conductor is directly proportional to the current through it"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Ohm's law is a statement about proportionality at constant temperature. The second option is the definition of resistance, V = I × R, which is true for every component including non-ohmic ones, so it is not Ohm's law."
+    },
+    {
+      "id": "phy-resistance-ohms-law-02",
+      "type": "mcq",
+      "q": "What happens to the resistance of a filament lamp as the p.d. across it is increased from a low value to its normal operating value, and why?",
+      "options": [
+        "It decreases, because the filament gets hotter and more electrons are freed",
+        "It stays the same, because the filament is made of metal",
+        "It increases, because the filament gets hotter and the ions vibrate more",
+        "It increases, because the larger p.d. pushes the electrons harder"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "A bigger current heats the filament and the metal ions vibrate with greater amplitude, so the electrons collide more often and the resistance rises. The option blaming the larger p.d. gets the direction right but the reason wrong: a larger p.d. drives a bigger current, yet it does not change the resistance by itself. The temperature rise is the cause."
+    },
+    {
+      "id": "phy-resistance-ohms-law-03",
+      "type": "mcq",
+      "q": "Which description matches the I–V graph of a silicon diode?",
+      "options": [
+        "A straight line through the origin in both directions",
+        "Almost no current in the reverse direction, and in the forward direction almost no current until about 0.6 V, then a steep rise",
+        "A curve that flattens as the p.d. increases, in both directions",
+        "Current that is high for a small forward p.d. and falls as the p.d. increases"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "A diode conducts in one direction only, and needs a threshold p.d. of a few tenths of a volt. The first option is a resistor, and the third is a filament lamp."
+    },
+    {
+      "id": "phy-resistance-ohms-law-04",
+      "type": "mcq",
+      "q": "A student replaces a copper wire with another copper wire of the same length that has double the diameter. How does the resistance change?",
+      "options": [
+        "It becomes half as large",
+        "It becomes a quarter as large",
+        "It becomes twice as large",
+        "It stays the same"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Doubling the diameter makes the cross-sectional area four times as big, because area depends on the square of the diameter. The resistance is inversely proportional to the area, so it becomes a quarter. The first option forgets to square the diameter."
+    },
+    {
+      "id": "phy-resistance-ohms-law-05",
+      "type": "numeric",
+      "q": "The p.d. across a lamp is 12 V and the current through it is 0.50 A. Calculate the resistance of the lamp.",
+      "answer": 24,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "R = V ÷ I",
+        "R = 12 ÷ 0.50",
+        "R = 24 Ω"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links resistance, p.d. and current?",
+        "Divide the p.d. by the current."
+      ],
+      "why": "Resistance is p.d. divided by current. Dividing the other way round, 0.50 ÷ 12, would give 0.042, which is the reciprocal of the resistance."
+    },
+    {
+      "id": "phy-resistance-ohms-law-06",
+      "type": "numeric",
+      "q": "A current of 35 mA flows through a resistor of resistance 120 Ω. Calculate the p.d. across the resistor.",
+      "answer": 4.2,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = 35 mA = 0.035 A",
+        "V = I × R",
+        "V = 0.035 × 120 = 4.2 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the current from milliamperes to amperes first.",
+        "Rearrange R = V ÷ I to make V the subject."
+      ],
+      "why": "Convert 35 mA to 0.035 A, then multiply by the resistance. Without the conversion you would get 4200 V, which is far too large for a 35 mA current."
+    },
+    {
+      "id": "phy-resistance-ohms-law-07",
+      "type": "numeric",
+      "q": "A 4.7 kΩ resistor is connected across a 9.0 V supply. Calculate the current through the resistor, in milliamperes.",
+      "answer": 1.9148936170212765,
+      "unit": "mA",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "R = 4.7 kΩ = 4700 Ω",
+        "I = V ÷ R = 9.0 ÷ 4700 = 0.00191 A",
+        "I = 1.9 mA"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the resistance to ohms first.",
+        "After finding the current in amperes, multiply by 1000 to get milliamperes."
+      ],
+      "why": "Convert kilohms to ohms, divide, then change amperes to milliamperes. Using 4.7 as the resistance would give a current of 1.9 A, 1000 times too big."
+    },
+    {
+      "id": "phy-resistance-ohms-law-08",
+      "type": "numeric",
+      "q": "A resistance wire is 2.0 m long and has a cross-sectional area of 0.50 mm². Its resistance is 6.0 Ω. A second wire is made of the same material. It is 3.0 m long and has a cross-sectional area of 1.5 mm². Calculate the resistance of the second wire.",
+      "answer": 3,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The length is 3.0 ÷ 2.0 = 1.5 times as long, so the resistance is 1.5 times as large",
+        "The area is 1.5 ÷ 0.50 = 3 times as large, so the resistance is 3 times smaller",
+        "R = 6.0 × 1.5 ÷ 3 = 3.0 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Resistance is proportional to length and inversely proportional to area.",
+        "Work out the effect of the length and the effect of the area separately, then combine them."
+      ],
+      "tier": "supplement",
+      "why": "Resistance rises with length and falls with area. The longer wire increases the resistance by 1.5, and the larger area reduces it by a factor of 3. Treating both changes as increases gives 27 Ω."
+    },
+    {
+      "id": "phy-resistance-ohms-law-09",
+      "type": "numeric",
+      "q": "A filament lamp has a current of 0.50 A when the p.d. across it is 2.0 V. When the p.d. is increased to 12 V, the current is 2.0 A. Calculate the increase in the resistance of the lamp between the two readings.",
+      "answer": 2,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "At 2.0 V: R = 2.0 ÷ 0.50 = 4.0 Ω",
+        "At 12 V: R = 12 ÷ 2.0 = 6.0 Ω",
+        "increase = 6.0 − 4.0 = 2.0 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the resistance for each reading separately using R = V ÷ I.",
+        "Subtract the smaller resistance from the larger."
+      ],
+      "why": "The p.d. increased six times but the current only increased four times, so the resistance has risen as the filament heated up. The resistance has to be calculated at each point, because the gradient of a curve is not the resistance."
+    },
+    {
+      "id": "phy-resistance-ohms-law-10",
+      "type": "short",
+      "q": "Explain why the resistance of a filament lamp increases as the current through it increases.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A larger current heats the filament, so its temperature rises.",
+          "any": [
+            "hotter",
+            "heats",
+            "heat up",
+            "temperature",
+            "gets hot",
+            "warms"
+          ]
+        },
+        {
+          "text": "The metal ions (atoms) in the filament vibrate with a bigger amplitude.",
+          "any": [
+            "vibrat",
+            "ions",
+            "atoms",
+            "amplitude"
+          ]
+        },
+        {
+          "text": "The free electrons collide more often with the ions, so there is more opposition to the current (a higher resistance).",
+          "any": [
+            "collide",
+            "collisions",
+            "collision",
+            "more often",
+            "more frequent",
+            "opposition",
+            "harder"
+          ]
+        }
+      ],
+      "model": "A larger current makes the filament hotter. The metal ions in the filament vibrate with a larger amplitude, so the free electrons collide with them more often. The flow of charge is opposed more, so the resistance goes up.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "The chain of reasoning is current, temperature, vibration, collisions, resistance. Answers that say only \"it gets hotter so resistance is higher\" miss two marks."
+    },
+    {
+      "id": "phy-resistance-ohms-law-11",
+      "type": "short",
+      "q": "Describe how to obtain readings to plot a graph of current against p.d. for a fixed resistor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Connect the resistor in series with an ammeter and a variable power supply (or cell and variable resistor), with a voltmeter in parallel across the resistor.",
+          "any": [
+            "series",
+            "parallel",
+            "ammeter",
+            "voltmeter"
+          ]
+        },
+        {
+          "text": "Change the p.d. in steps (using the variable supply or variable resistor) and record the p.d. and current at each step.",
+          "any": [
+            "change the p.d.",
+            "vary",
+            "variable resistor",
+            "variable supply",
+            "different p.d.",
+            "steps",
+            "record",
+            "readings"
+          ]
+        },
+        {
+          "text": "Plot a graph of current against p.d. (and repeat with the connections reversed to get negative values).",
+          "any": [
+            "plot",
+            "graph",
+            "reverse",
+            "reversed",
+            "swap"
+          ]
+        }
+      ],
+      "model": "Connect the resistor in series with an ammeter and a variable power supply, and a voltmeter in parallel with the resistor. Change the p.d. in steps, recording the p.d. and the current at each step. Plot a graph of current against p.d. It should be a straight line through the origin; the readings can be repeated with the connections reversed.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The method needs the correct meter connections, a way of varying the p.d., and the graph. A voltmeter in series, or no way of changing the p.d., loses the first two marks."
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "a2-rate-mechanisms",
+  "title": "Rate constants, half-life and reaction mechanisms",
+  "level": "a2",
+  "summary": "Use the constant half-life of a first-order reaction, link rate equations to reaction mechanisms through the rate-determining step, and use the Arrhenius equation and a ln k against 1/T graph to find the activation energy.",
+  "sections": [
+    {
+      "heading": "Half-life and first-order reactions",
+      "body": "The **half-life**, t½, is the time taken for the concentration of a reactant to fall to half of its value. For a **first-order** reaction (rate = k[A]) the half-life is **constant**: it takes the same time to fall from 0.80 to 0.40 mol dm⁻³ as from 0.10 to 0.05 mol dm⁻³. It does not depend on how much reactant there is at the start. For a first-order reaction the half-life and the rate constant are linked by\n\n**k = ln 2 ÷ t½ = 0.693 ÷ t½**\n\nIf t½ is in seconds, k is in s⁻¹. The same relationship governs radioactive decay.\n\nAfter n half-lives the fraction left is (½)ⁿ: after three half-lives one eighth (12.5%) remains, and after four, one sixteenth. This makes many first-order calculations possible without logarithms of concentrations.\n\nThe half-life behaves differently for other orders and this is how orders are recognised from a graph.\n\n- **Zero order:** the rate is constant, so half of the remaining reactant takes less time to react each time; successive half-lives get shorter.\n- **First order:** constant half-life.\n- **Second order:** successive half-lives get longer, doubling each time.\n\nTo measure k from a graph, read at least two half-lives starting from different concentrations, check that they agree, average them and then use k = ln 2 ÷ t½. In practical work a reactant is often used in large excess so that its concentration stays almost constant. The reaction then appears first order in the other reactant. This is called pseudo-first-order behaviour and it is a convenient way to isolate the order with respect to one species."
+    },
+    {
+      "heading": "Mechanisms and the rate-determining step",
+      "body": "A balanced equation shows the overall change, but most reactions happen in a sequence of simpler **steps**, each involving one or two particles colliding. Species formed in one step and used up in a later one are **intermediates**. They do not appear in the overall equation.\n\nSteps run at different speeds. The **rate-determining step** is the slowest step in the mechanism. It controls the overall rate in the way that the narrowest part of a pipe controls how fast water flows through it. Faster steps that come after it have no effect on the rate, however fast or slow they are made.\n\nThis gives the central rule for connecting a rate equation to a mechanism:\n\n**The rate equation contains the species that are in the rate-determining step, and any species that are involved in steps before it.**\n\n- A reactant that takes part only in a fast step after the slow step is zero order and does not appear in the rate equation.\n- A reactant that appears once in the slow step is first order. A reactant that appears twice (two molecules colliding) is second order.\n- A catalyst can appear in the rate equation even though it is not in the overall equation.\n- Intermediates do not appear in the rate equation of the overall reaction, because they are not present at the start.\n\nThe number of particles that collide in a single step is its molecularity. Steps with one or two particles are common; three-particle collisions are so unlikely that they are rarely proposed."
+    },
+    {
+      "heading": "Deducing a mechanism from a rate equation",
+      "body": "Working from a rate equation to a mechanism follows four checks.\n\n- The steps must add up, after cancelling intermediates and catalysts, to the overall balanced equation.\n- The slow step must contain exactly the species (and numbers of each) shown in the rate equation.\n- Reactants not in the rate equation must be used in a faster step after the slow step.\n- Each step should involve one or two particles.\n\nExamples:\n\n- **2NO₂ + F₂ → 2NO₂F, rate = k[NO₂][F₂].** Step 1 (slow): NO₂ + F₂ → NO₂F + F. Step 2 (fast): NO₂ + F → NO₂F. The slow step contains one NO₂ and one F₂, as the rate equation requires. The F atom is an intermediate.\n- **NO₂ + CO → NO + CO₂ at low temperature, rate = k[NO₂]².** Step 1 (slow): NO₂ + NO₂ → NO + NO₃. Step 2 (fast): NO₃ + CO → NO₂ + CO₂. Carbon monoxide is zero order because it reacts only after the slow step.\n- **Hydrolysis of 2-bromo-2-methylpropane, rate = k[(CH₃)₃CBr].** Step 1 (slow): (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻. Step 2 (fast): (CH₃)₃C⁺ + OH⁻ → (CH₃)₃COH. Hydroxide ions are zero order. In contrast, 1-bromobutane reacts with hydroxide ions with rate = k[C₄H₉Br][OH⁻], so both species collide in a single slow step.\n\nA mechanism that fits the rate equation is consistent with the data but is not proven by it, because different mechanisms can predict the same rate equation. Experiment can rule a mechanism out; it can never prove one."
+    },
+    {
+      "heading": "The effect of temperature on the rate constant",
+      "body": "Raising the temperature increases the rate constant k, and therefore the rate, because a greater **fraction** of molecules have energy equal to or greater than the **activation energy**, Ea. On the Boltzmann distribution curve the peak moves to a higher energy and flattens, and the area to the right of Ea becomes much larger. Collisions are also slightly more frequent, but that effect is small: frequency rises roughly with the square root of the temperature, whereas the number of successful collisions can rise by a factor of two or more for a 10 K rise.\n\nThe quantitative link is the **Arrhenius equation**:\n\n**k = A exp(−Ea ÷ RT)**\n\n- A is the pre-exponential factor, related to the frequency of collisions and the fraction with the correct orientation.\n- Ea is the activation energy in J mol⁻¹.\n- R is the gas constant, 8.31 J K⁻¹ mol⁻¹.\n- T is the temperature in kelvin.\n- The exponential term, exp(−Ea ÷ RT), is the fraction of molecules with energy of at least Ea.\n\nThe activation energy does not change when the temperature changes (only a catalyst changes it by providing a different route). Reactions with a high Ea are more sensitive to temperature. A rise from 300 K to 310 K increases k by a factor of about 1.7 for Ea = 40 kJ mol⁻¹ but by about 2.8 for Ea = 80 kJ mol⁻¹. So the often-quoted rule that the rate doubles for every 10 K rise is only a rough guide for reactions with an activation energy around 50 kJ mol⁻¹."
+    },
+    {
+      "heading": "ln k against 1/T and the activation energy",
+      "body": "Taking natural logarithms of the Arrhenius equation turns it into the equation of a straight line:\n\n**ln k = −(Ea ÷ R) × (1 ÷ T) + ln A**\n\nThis has the form y = mx + c with y = ln k and x = 1 ÷ T. A graph of ln k against 1/T is therefore a straight line with\n\n- a **gradient of −Ea ÷ R** (negative, with units of K), so **Ea = −gradient × R**;\n- an intercept on the ln k axis of ln A.\n\nUsing the graph: record the rate constant at several temperatures (each in kelvin, so add 273 to Celsius readings), calculate 1/T and ln k, and plot them. Choose two points on the line far apart for the gradient triangle, not two data points. Multiply the gradient by R in J K⁻¹ mol⁻¹ to get Ea in J mol⁻¹, then divide by 1000 for kJ mol⁻¹. A gradient of −7.2 × 10³ K gives Ea = 7.2 × 10³ × 8.31 = 59.8 kJ mol⁻¹. If the graph is plotted using logarithms to base 10, the gradient is −Ea ÷ (2.303R).\n\nIf only two temperatures are used, the same relationship can be written\n\n**ln(k₂ ÷ k₁) = (Ea ÷ R) × (1 ÷ T₁ − 1 ÷ T₂)**\n\nA line with a smaller gradient means a smaller activation energy. A catalysed reaction therefore gives a line with a less steep gradient than the uncatalysed reaction. The intercept is found by extrapolating a long way outside the data, so ln A is much less reliable than Ea."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Half-life, k and fraction remaining",
+      "problem": "A first-order reaction has a half-life of 24.0 minutes. Calculate k in s⁻¹ and the time taken for the concentration to fall to 12.5% of its initial value.",
+      "steps": [
+        "Convert the half-life to seconds: 24.0 × 60 = 1440 s.",
+        "k = ln 2 ÷ t½ = 0.693 ÷ 1440 = 4.81 × 10⁻⁴ s⁻¹.",
+        "12.5% is one eighth, which is (½)³, so three half-lives are needed.",
+        "Time = 3 × 24.0 = 72.0 minutes."
+      ],
+      "answer": "k = 4.81 × 10⁻⁴ s⁻¹; time = 72.0 minutes"
+    },
+    {
+      "title": "Activation energy from two rate constants",
+      "problem": "A first-order reaction has k = 2.4 × 10⁻⁴ s⁻¹ at 298 K and k = 1.10 × 10⁻³ s⁻¹ at 318 K. Calculate the activation energy in kJ mol⁻¹. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "ln(k₂ ÷ k₁) = ln(1.10 × 10⁻³ ÷ 2.4 × 10⁻⁴) = ln 4.583 = 1.522.",
+        "1 ÷ T₁ − 1 ÷ T₂ = 1 ÷ 298 − 1 ÷ 318 = 3.3557 × 10⁻³ − 3.1447 × 10⁻³ = 2.111 × 10⁻⁴ K⁻¹.",
+        "Ea = R × ln(k₂ ÷ k₁) ÷ (1 ÷ T₁ − 1 ÷ T₂) = 8.31 × 1.522 ÷ 2.111 × 10⁻⁴ = 5.99 × 10⁴ J mol⁻¹.",
+        "Ea = 59.9 kJ mol⁻¹."
+      ],
+      "answer": "Ea = 59.9 kJ mol⁻¹"
+    },
+    {
+      "title": "Proposing a mechanism",
+      "problem": "The reaction 2NO₂ + F₂ → 2NO₂F has the rate equation rate = k[NO₂][F₂]. Suggest a two-step mechanism and identify the intermediate.",
+      "steps": [
+        "The rate equation shows one NO₂ and one F₂ in or before the slow step, so the slow step is NO₂ + F₂ → NO₂F + F.",
+        "The second NO₂ is not in the rate equation, so it reacts after the slow step: NO₂ + F → NO₂F (fast).",
+        "Adding the steps: 2NO₂ + F₂ + F → 2NO₂F + F. Cancelling the F atom leaves 2NO₂ + F₂ → 2NO₂F, which matches the overall equation.",
+        "The fluorine atom, F, is made in step 1 and used up in step 2, so it is the intermediate."
+      ],
+      "answer": "Step 1 (slow): NO₂ + F₂ → NO₂F + F; step 2 (fast): NO₂ + F → NO₂F; the intermediate is F"
+    }
+  ],
+  "mistakes": [
+    "Using the temperature in °C in 1/T, or forgetting to take 1/T at all. → Convert to kelvin (add 273). The Arrhenius graph is ln k against 1/T, so a rise in temperature moves points to the left.",
+    "Giving Ea in J mol⁻¹ as if it were kJ mol⁻¹, or leaving out the minus sign. → Gradient × R is in J mol⁻¹, so divide by 1000. The gradient is negative and Ea = −gradient × R is positive.",
+    "Believing that the half-life of every reaction is constant. → Only first-order reactions have a constant half-life. Zero-order half-lives shorten as the reaction proceeds and second-order half-lives lengthen.",
+    "Saying that a higher temperature lowers the activation energy, or that it works mainly because of more frequent collisions. → Ea is unchanged by temperature. The key effect is that a larger fraction of molecules have energy of at least Ea.",
+    "Assuming that the first step of a mechanism is always the rate-determining step, or that all reactants must be in the rate equation. → The slowest step controls the rate. Reactants that take part only in later, faster steps are zero order and are not in the rate equation.",
+    "Claiming that a mechanism has been proved because it agrees with the rate equation. → Agreement means the mechanism is consistent. Different mechanisms can give the same rate equation, so the data can only rule a mechanism out."
+  ],
+  "glossary": [
+    {
+      "term": "half-life",
+      "definition": "The time taken for the concentration of a reactant to fall to half of its initial value. For a first-order reaction it is constant and equal to ln 2 ÷ k.",
+      "markScheme": "Say 'time for the concentration of a reactant to halve'. 'Time for the reaction to be half complete' is accepted, but 'half the time of the reaction' is wrong."
+    },
+    {
+      "term": "rate-determining step",
+      "definition": "The slowest step in a reaction mechanism, which controls the overall rate of the reaction.",
+      "markScheme": "State that it is the slowest step. Link it to the rate equation by saying that the species in the rate equation are in, or before, this step."
+    },
+    {
+      "term": "intermediate",
+      "definition": "A species formed in one step of a mechanism and used up in a later step, so it does not appear in the overall equation.",
+      "markScheme": "Say 'formed in one step and used in a later step'. A catalyst is regenerated, an intermediate is not; confusing the two loses the mark."
+    },
+    {
+      "term": "activation energy (Ea)",
+      "definition": "The minimum energy that colliding particles must have in order to react.",
+      "markScheme": "Say 'minimum energy' and 'colliding particles' (or molecules). The unit is kJ mol⁻¹ or J mol⁻¹. 'The energy needed to start a reaction' is too vague."
+    },
+    {
+      "term": "Arrhenius equation",
+      "definition": "k = A exp(−Ea ÷ RT), which shows how the rate constant depends on temperature and activation energy.",
+      "markScheme": "Give k = A exp(−Ea ÷ RT) with T in kelvin and R = 8.31 J K⁻¹ mol⁻¹. For the graph, state that ln k against 1/T has gradient −Ea ÷ R."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-rate-mechanisms-01",
+      "type": "mcq",
+      "q": "Which statement about the half-life of a first-order reaction is correct?",
+      "options": [
+        "The half-life doubles each time the concentration halves",
+        "The half-life is the same however much reactant there is at the start",
+        "The half-life is longer when the temperature is raised",
+        "The half-life is proportional to the initial concentration"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "For first order the half-life is constant at fixed temperature, equal to ln 2 ÷ k. A half-life that doubles each time is second order, and one proportional to the starting concentration is zero order. Raising the temperature increases k, which makes the half-life shorter, not longer."
+    },
+    {
+      "id": "a2-rate-mechanisms-02",
+      "type": "mcq",
+      "q": "The overall reaction 2A + B → C has the rate equation rate = k[A]². Which mechanism is consistent with this rate equation?",
+      "options": [
+        "Step 1: A + B → X (slow); Step 2: X + A → C (fast)",
+        "Step 1: A + A → X (fast); Step 2: X + B → C (slow)",
+        "Step 1: B → Y (slow); Step 2: Y + 2A → C (fast)",
+        "Step 1: A + A → X (slow); Step 2: X + B → C (fast)"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Only the mechanism with A + A → X as the slow step and X + B → C fast has B zero order, so rate = k[A]². All four add up to 2A + B → C. The mechanism with A + B → X slow gives rate = k[A][B]. The mechanism with A + A fast and X + B slow has B in the slow step, so the rate depends on [B] as well. The mechanism with B → Y slow gives rate = k[B]."
+    },
+    {
+      "id": "a2-rate-mechanisms-03",
+      "type": "mcq",
+      "q": "Which statement best explains why the rate constant of a reaction increases when the temperature is raised?",
+      "options": [
+        "The activation energy of the reaction is lowered",
+        "A greater proportion of collisions have the correct orientation",
+        "A greater fraction of molecules have energy equal to or greater than the activation energy",
+        "The concentration of the reactants rises with temperature"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Raising the temperature shifts the Boltzmann distribution so that more molecules have at least the activation energy, and k rises exponentially. The activation energy itself is unchanged, and orientation requirements do not change with temperature. Only a catalyst lowers the activation energy."
+    },
+    {
+      "id": "a2-rate-mechanisms-04",
+      "type": "mcq",
+      "q": "Two reactions, P and Q, have activation energies of 40 kJ mol⁻¹ and 80 kJ mol⁻¹. The temperature of each is raised from 300 K to 310 K. Which statement is correct?",
+      "options": [
+        "The rate constant of each reaction increases by the same factor because the temperature rise is the same",
+        "The rate constant of P increases by the larger factor because a lower activation energy makes a reaction more sensitive to temperature",
+        "The rate constant of Q increases by the larger factor because a higher activation energy makes a reaction more sensitive to temperature",
+        "Neither rate constant changes because the activation energy is not affected by temperature"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "In ln(k₂ ÷ k₁) = (Ea ÷ R)(1 ÷ T₁ − 1 ÷ T₂), a larger Ea gives a larger ratio: about 1.7 for P and 2.8 for Q. The activation energy stays constant, but k still changes with temperature. A lower activation energy means the reaction is less sensitive to temperature, not more."
+    },
+    {
+      "id": "a2-rate-mechanisms-05",
+      "type": "mcq",
+      "q": "The acid-catalysed reaction CH₃COCH₃ + I₂ → CH₃COCH₂I + HI has the rate equation rate = k[CH₃COCH₃][H⁺]. Which conclusion is correct?",
+      "options": [
+        "Iodine takes part only in a step after the rate-determining step",
+        "H⁺ ions are not involved because they are not in the overall equation",
+        "The reaction would be faster if the concentration of iodine were increased",
+        "The rate-determining step involves propanone and iodine"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Iodine is zero order, so it is not in or before the slow step and reacts afterwards. H⁺ is a catalyst: it is in the rate equation but not in the overall equation. Changing the concentration of iodine does not change the rate, and the slow step involves propanone and H⁺, not iodine."
+    },
+    {
+      "id": "a2-rate-mechanisms-06",
+      "type": "numeric",
+      "q": "A first-order reaction has a half-life of 35 s at 298 K. Calculate the rate constant k, to 3 significant figures.",
+      "answer": 0.019804205,
+      "unit": "s⁻¹",
+      "units": [
+        "s-1",
+        "per second",
+        "/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "k = ln 2 ÷ t½",
+        "k = 0.693 ÷ 35",
+        "k = 0.0198 s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For first order, k = ln 2 ÷ t½.",
+        "ln 2 = 0.693."
+      ],
+      "why": "For a first-order reaction k = ln 2 ÷ t½. With the half-life in seconds, k is in s⁻¹. The relationship does not apply to reactions of other orders."
+    },
+    {
+      "id": "a2-rate-mechanisms-07",
+      "type": "numeric",
+      "q": "The decomposition of a compound is first order, with k = 2.31 × 10⁻³ s⁻¹. The initial concentration is 0.480 mol dm⁻³. Calculate the concentration after 15.0 minutes, to 3 significant figures.",
+      "answer": 0.06,
+      "unit": "mol dm⁻³",
+      "units": [
+        "mol dm-3",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "t½ = ln 2 ÷ k = 0.693 ÷ 2.31 × 10⁻³ = 300 s",
+        "15.0 minutes = 900 s = 3 half-lives",
+        "Concentration = 0.480 × (½)³ = 0.480 ÷ 8 = 0.0600 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the half-life first, in seconds.",
+        "How many half-lives fit into 15.0 minutes?"
+      ],
+      "why": "The half-life is 300 s, and 15.0 minutes is exactly three half-lives, so the concentration falls to one eighth of its value. Leaving the time in minutes while k is per second gives a wrong number of half-lives."
+    },
+    {
+      "id": "a2-rate-mechanisms-08",
+      "type": "numeric",
+      "q": "A graph of ln k against 1/T for a reaction is a straight line with a gradient of −7.2 × 10³ K. Calculate the activation energy of the reaction in kJ mol⁻¹. (R = 8.31 J K⁻¹ mol⁻¹) Give your answer to 3 significant figures.",
+      "answer": 59.832,
+      "unit": "kJ mol⁻¹",
+      "units": [
+        "kJ mol-1",
+        "kJ/mol"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "gradient = −Ea ÷ R",
+        "Ea = 7.2 × 10³ × 8.31 = 59 832 J mol⁻¹",
+        "Ea = 59.8 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The gradient of ln k against 1/T is −Ea ÷ R.",
+        "Convert from J mol⁻¹ to kJ mol⁻¹ at the end."
+      ],
+      "why": "Ea = −gradient × R = 7.2 × 10³ × 8.31 J mol⁻¹ = 59.8 kJ mol⁻¹. A common slip is to leave the answer in J mol⁻¹, which is a thousand times too large for the stated unit."
+    },
+    {
+      "id": "a2-rate-mechanisms-09",
+      "type": "numeric",
+      "q": "The rate constant of a first-order reaction was measured at three temperatures.\n- 290 K: k = 9.14 × 10⁻³ s⁻¹\n- 310 K: k = 6.81 × 10⁻² s⁻¹\n- 330 K: k = 0.398 s⁻¹\nUse the values at 290 K and 330 K to calculate the activation energy in kJ mol⁻¹. (R = 8.31 J K⁻¹ mol⁻¹) Give your answer to 3 significant figures.",
+      "answer": 75.03,
+      "unit": "kJ mol⁻¹",
+      "units": [
+        "kJ mol-1",
+        "kJ/mol"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "ln(k₂ ÷ k₁) = ln(0.398 ÷ 9.14 × 10⁻³) = ln 43.55 = 3.774",
+        "1 ÷ T₁ − 1 ÷ T₂ = 1 ÷ 290 − 1 ÷ 330 = 3.4483 × 10⁻³ − 3.0303 × 10⁻³ = 4.180 × 10⁻⁴ K⁻¹",
+        "Ea = 8.31 × 3.774 ÷ 4.180 × 10⁻⁴ = 7.50 × 10⁴ J mol⁻¹",
+        "Ea = 75.0 kJ mol⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use ln(k₂ ÷ k₁) = (Ea ÷ R)(1 ÷ T₁ − 1 ÷ T₂), or work out ln k and 1/T and find the gradient.",
+        "Temperatures must be in kelvin; they already are.",
+        "Keep several figures on your calculator for the small difference in 1/T."
+      ],
+      "why": "The gradient between the two points is (ln 0.398 − ln 9.14 × 10⁻³) ÷ (1/330 − 1/290) = −9.03 × 10³ K, so Ea = 9.03 × 10³ × 8.31 = 75.0 kJ mol⁻¹. The difference in 1/T is small, so rounding too early gives a large error."
+    },
+    {
+      "id": "a2-rate-mechanisms-10",
+      "type": "short",
+      "q": "Explain why a rise in temperature of 10 K can double the rate constant of a reaction, even though the frequency of collisions increases by only a few per cent. Refer to the Boltzmann distribution.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Raising the temperature moves the Boltzmann distribution to higher energy and flattens it, so the area to the right of the activation energy is larger.",
+          "any": [
+            "boltzmann",
+            "distribution",
+            "curve",
+            "area",
+            "shifts",
+            "flatten"
+          ]
+        },
+        {
+          "text": "A much larger fraction of molecules have energy equal to or greater than the activation energy, so a larger proportion of collisions are successful.",
+          "any": [
+            "fraction",
+            "proportion",
+            "more molecules",
+            "greater than the activation",
+            "above the activation",
+            "successful"
+          ]
+        },
+        {
+          "text": "The increase in collision frequency is small, so the big increase in the fraction of molecules with at least Ea is the main reason that the rate rises.",
+          "any": [
+            "frequency",
+            "small",
+            "slightly",
+            "only a few",
+            "main reason",
+            "mainly"
+          ]
+        }
+      ],
+      "model": "A higher temperature moves the Boltzmann distribution to higher energies and flattens it, so the area to the right of the activation energy grows. A much larger fraction of molecules have energy equal to or greater than the activation energy, and so a larger proportion of collisions result in reaction. The collision frequency itself rises only slightly, so the increase in the fraction with enough energy is the main cause of the faster reaction.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners want the shift in the distribution, the fraction with E ≥ Ea, and the point that collision frequency alone cannot account for the increase. 'More collisions' on its own scores nothing."
+    },
+    {
+      "id": "a2-rate-mechanisms-11",
+      "type": "short",
+      "q": "The hydrolysis of 2-bromo-2-methylpropane, (CH₃)₃CBr + OH⁻ → (CH₃)₃COH + Br⁻, has the rate equation rate = k[(CH₃)₃CBr]. State what this shows about the rate-determining step and suggest the two steps of a mechanism that fit the rate equation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Hydroxide ions are zero order, so they are not involved in the rate-determining step; only the halogenoalkane is in it.",
+          "any": [
+            "zero order",
+            "not in the rate",
+            "not involved",
+            "only the halogenoalkane",
+            "only (ch₃)₃cbr",
+            "only 2-bromo"
+          ]
+        },
+        {
+          "text": "Step 1 (slow): (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻.",
+          "any": [
+            "(ch₃)₃c⁺",
+            "carbocation",
+            "br⁻",
+            "slow"
+          ]
+        },
+        {
+          "text": "Step 2 (fast): (CH₃)₃C⁺ + OH⁻ → (CH₃)₃COH.",
+          "any": [
+            "(ch₃)₃coh",
+            "fast",
+            "oh⁻ attacks",
+            "hydroxide attacks"
+          ]
+        }
+      ],
+      "model": "The rate depends only on the concentration of the halogenoalkane, so hydroxide ions are zero order and take part only after the rate-determining step. Step 1 (slow): (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻. Step 2 (fast): (CH₃)₃C⁺ + OH⁻ → (CH₃)₃COH. The carbocation is the intermediate.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The first mark is for linking zero order in OH⁻ to its absence from the slow step. The two steps must add up to the overall equation, and the slow step must contain only the halogenoalkane."
+    }
+  ]
+}

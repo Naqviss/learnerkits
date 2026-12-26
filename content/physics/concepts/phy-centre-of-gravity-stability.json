@@ -1,0 +1,377 @@
+{
+  "id": "phy-centre-of-gravity-stability",
+  "title": "Centre of gravity and stability",
+  "level": "igcse",
+  "summary": "Say what the centre of gravity is, find it for a flat irregular shape with a plumb line, and use its height and the width of the base to explain when an object is stable and when it topples.",
+  "sections": [
+    {
+      "heading": "What the centre of gravity is",
+      "body": "Gravity pulls on every particle of an object, so an object's weight is really a huge number of tiny forces. When we want to know how an object balances, tips or turns, we can replace all of them with one force, the weight W = m × g, acting at a single point. That point is the **centre of gravity**: the point where the whole weight of the object appears to act.\n\nThe **centre of mass** is the point where the whole mass appears to be concentrated. Near the surface of the Earth, where gravity is the same strength over the whole object, the two are in the same place, so at this level the two names describe the same point.\n\nFor a **uniform** object (the same material all the way through) with a regular shape, the centre of gravity is at its geometric centre. It is where the diagonals of a rectangle cross, the middle of a circular disc, the midpoint of a uniform rod, and the centre of a sphere or cube. Two things catch students out. First, the centre of gravity does not have to be inside the material: for a ring it is in the empty space at the centre. Second, if the object is not uniform, the centre of gravity moves towards the heavier part. A hammer has its centre of gravity close to the iron head, not the middle of the handle.\n\nTwo facts follow from the definition. An object supported at exactly its centre of gravity balances, because its weight then has no turning effect about the support. And an object hanging freely from a point comes to rest with its centre of gravity directly below that point."
+    },
+    {
+      "heading": "Finding the centre of gravity of a flat shape",
+      "body": "A thin, flat sheet of material is called a **lamina**. You can find the centre of gravity of an irregular lamina, such as a piece of card cut into a random shape, by hanging it up. The full method is set out in the practical section below, so here is the physics that makes it work.\n\nWhen the lamina hangs from a pin through a small hole, only two forces act on it: the upward force from the pin and the weight, which acts at the centre of gravity. If the centre of gravity is off to one side of the pin, the weight has a moment about the pin and the lamina swings. It stops swinging only when the weight acts along the same vertical line as the pin's force, which means the centre of gravity is directly below the pin. A **plumb line**, a small mass on a string, hangs exactly vertical, so hanging it from the same pin shows you where that vertical line runs across the lamina.\n\nOne hanging position tells you the centre of gravity is somewhere on the line. Hanging from a second hole gives a second line, and the centre of gravity must be on both, so it is where they cross. A third hole gives a check: the three lines should meet at one point, within the accuracy of your marking."
+    },
+    {
+      "heading": "Stable, unstable and neutral equilibrium",
+      "body": "An object is in **equilibrium** when there is no resultant force and no resultant turning effect on it. There are three kinds, and what separates them is what happens after a small push.\n\n- **Stable equilibrium:** the object returns to its original position. A ball in the bottom of a bowl is an example. Pushing it up the side raises its centre of gravity, and the weight then pulls it back.\n- **Unstable equilibrium:** the object moves further away. A pencil balanced on its point, or a ball on top of a hill, falls when nudged. The centre of gravity goes down as the object moves away.\n- **Neutral equilibrium:** the object stays in its new position. A ball on a flat table, or a cone lying on its side, can roll a little and then stays put, because the centre of gravity stays at the same height.\n\nThe pattern is that a displacement which raises the centre of gravity gives stability, and one that lowers it gives instability."
+    },
+    {
+      "heading": "Why a wide base and a low centre of gravity make an object stable",
+      "body": "Everyday objects stand on a base. When one is tilted, it pivots about the edge of its base that is still touching the ground. Its weight acts straight down through the centre of gravity, so what matters is where the vertical line through the centre of gravity (the line of action of the weight) meets the ground.\n\n- If the line still falls **inside the base**, the weight has a moment about the pivot edge that turns the object back towards upright. It returns when released.\n- If the line falls **outside the base**, the moment of the weight turns the object further over. It **topples**.\n- At the tipping point the centre of gravity is directly above the pivot edge.\n\nThis explains the two factors that make an object stable. A **wide base** gives the vertical line more room: the object can be tilted further before the line crosses the edge. A **low centre of gravity** means the object has to be tilted through a larger angle before the centre of gravity is above the edge, and the centre of gravity has to be lifted higher on the way, which takes more energy. Mass alone does not matter. A tall, heavy, narrow cabinet topples more easily than a light, wide, low stool.\n\nOn a slope, always draw the line of action of the weight vertically, not at right angles to the slope. A vehicle parked across a slope topples when the vertical line through its centre of gravity passes outside the wheels on the downhill side."
+    },
+    {
+      "heading": "Stability in everyday life",
+      "body": "Designers raise stability by lowering the centre of gravity, widening the base, or both.\n\n- A racing car is low and has a wide wheel track, so it can corner hard without tipping over.\n- A double-decker bus has heavy parts such as the engine and gearbox low down, and the heavy passengers are mostly seated downstairs. Buses go through a tilting test, because a bus with passengers upstairs has a much higher centre of gravity than an empty one.\n- A traffic cone, a Bunsen burner and a desk lamp all have a heavy, wide base so that the centre of gravity is low and the line of action stays inside the base.\n- A roly-poly toy cannot be knocked over. Its rounded base and a weight in the bottom mean that tilting it raises its centre of gravity, so the weight always turns it back upright.\n- The leaning tower of Pisa leans by a few degrees but stays up, because the vertical line through its centre of gravity still falls inside its base.\n\nIn an exam answer, name the factor (low centre of gravity or wide base), describe the object being tilted, and say what happens to the line of action of the weight relative to the base."
+    },
+    {
+      "heading": "Where a load moves the balance point",
+      "body": "Adding a load to an object moves the combined centre of gravity towards the load. You can find the new balance point with the principle of moments you met earlier: when the object balances on a pivot, the clockwise moment of the weights on one side equals the anticlockwise moment of the weights on the other, taking distances from the pivot. For a uniform rule, the weight of the rule itself acts at its midpoint, so it counts as a load at the 50 cm mark."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A loaded metre rule",
+      "problem": "A uniform metre rule of mass 200 g has a 100 g mass attached at the 80 cm mark. At which mark must a pivot be placed for the rule to balance?",
+      "steps": [
+        "The rule's own weight acts at its midpoint, the 50 cm mark. Let the pivot be at x cm, with x between 50 and 80.",
+        "Distance of rule's weight from pivot = x − 50. Distance of load from pivot = 80 − x.",
+        "Balance: clockwise moment = anticlockwise moment, so 200 × (x − 50) = 100 × (80 − x)",
+        "200x − 10 000 = 8000 − 100x",
+        "300x = 18 000",
+        "x = 60 cm"
+      ],
+      "answer": "The pivot must be at the 60 cm mark"
+    },
+    {
+      "title": "Which way will it fall?",
+      "problem": "A uniform bookcase of mass 25 kg is tipped about the front edge of its base. At one instant its centre of gravity is 0.08 m horizontally beyond that edge, outside the base. Calculate the moment of its weight about the edge and say what it does. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Weight W = m × g = 25 × 10 = 250 N",
+        "The line of action of the weight is 0.08 m from the pivot edge, so the perpendicular distance is 0.08 m",
+        "Moment = W × d = 250 × 0.08 = 20 N m",
+        "The line of action is outside the base, so this moment turns the bookcase further over and it topples"
+      ],
+      "answer": "20 N m, in the direction that topples the bookcase"
+    }
+  ],
+  "mistakes": [
+    "The centre of gravity is always at the middle of an object and always inside it. → That is only true for a uniform object with a regular shape. A ring has its centre of gravity in the hole, and a hammer's is near its heavy head.",
+    "A heavier object is always more stable. → Stability depends on the height of the centre of gravity and the width of the base. A heavy object with a high centre of gravity and a narrow base is easy to tip. Adding weight low down helps, but adding weight high up makes things worse.",
+    "An object topples when its centre of gravity is outside the object. → It topples when the vertical line through the centre of gravity falls outside the base, so the weight has a moment that turns it further over. The centre of gravity itself stays inside the object.",
+    "On a ramp, the weight is drawn at right angles to the slope. → Weight always acts vertically downwards towards the centre of the Earth. Draw the line of action vertically and check whether it falls inside the base.",
+    "Hanging a lamina from one hole is enough to find the centre of gravity. → One hole only gives a line through the centre of gravity. You need a second line, from a different hole, and the centre of gravity is where they cross."
+  ],
+  "glossary": [
+    {
+      "term": "centre of gravity",
+      "definition": "The point at which the whole weight of an object appears to act.",
+      "markScheme": "Say \"the point where the whole weight of the object acts (or seems to act)\". \"The middle of the object\" is wrong in general, because it is only true for uniform, regular shapes."
+    },
+    {
+      "term": "centre of mass",
+      "definition": "The point at which the whole mass of an object appears to be concentrated; in a uniform gravitational field it is at the same place as the centre of gravity.",
+      "markScheme": "Refer to mass, not weight. \"The point where the mass is concentrated\" earns the mark; \"the heaviest part\" does not."
+    },
+    {
+      "term": "lamina",
+      "definition": "A thin, flat sheet of material, such as a piece of card.",
+      "markScheme": "Say that it is thin and flat. Calling it \"a solid shape\" loses the mark."
+    },
+    {
+      "term": "plumb line",
+      "definition": "A small mass hanging on a string, which hangs exactly vertically and so marks a vertical line.",
+      "markScheme": "Say that it shows or marks the vertical. \"It measures the weight\" is wrong."
+    },
+    {
+      "term": "stable equilibrium",
+      "definition": "A state in which an object, after a small displacement, returns to its original position.",
+      "markScheme": "Say that it returns to its original position after a small push. \"It does not move\" describes any equilibrium and does not earn the mark."
+    },
+    {
+      "term": "line of action",
+      "definition": "The straight line along which a force acts, extended in both directions.",
+      "markScheme": "For weight, say it is the vertical line through the centre of gravity. For toppling, say whether it falls inside or outside the base."
+    }
+  ],
+  "practical": {
+    "title": "Finding the centre of gravity of an irregular lamina",
+    "steps": [
+      {
+        "do": "Cut an irregular shape from stiff card. Make three small holes close to its edge, well apart from each other and not in a straight line.",
+        "why": "Each hole gives one hanging position. Holes spread around the edge give lines that cross at a wide angle, so the crossing point is easy to see."
+      },
+      {
+        "do": "Push a pin through one hole and clamp it horizontally in a stand, so that the lamina can swing freely. The hole should be a little larger than the pin.",
+        "why": "A loose hole means very little friction, so the lamina settles with its centre of gravity directly below the pin. A tight hole could hold it away from the true position."
+      },
+      {
+        "do": "Hang a plumb line (a small mass on a thread) from the same pin so that the thread lies against the face of the lamina.",
+        "why": "The thread hangs exactly vertically, and the centre of gravity must lie on the vertical line through the pin."
+      },
+      {
+        "do": "Wait until the lamina and the thread are both completely still. Mark two points on the thread with a sharp pencil, one near the pin and one near the lower edge. Take the lamina down and join the marks with a ruler.",
+        "why": "A moving lamina has not settled. Two points and a ruler give a straight line, and a sharp pencil keeps the marking error small."
+      },
+      {
+        "do": "Repeat the hanging and marking using each of the other holes.",
+        "why": "Each position gives another line through the centre of gravity. Two lines fix a point and the third is a check on the work."
+      },
+      {
+        "do": "Mark where the lines cross. If three lines form a very small triangle, take the centre of the triangle as the centre of gravity.",
+        "why": "The centre of gravity is on every line, so it is where they cross. A small triangle shows small marking errors, which averaging reduces."
+      },
+      {
+        "do": "Test the result by balancing the lamina horizontally on the tip of a pencil or a finger at the marked point.",
+        "why": "An object supported at its centre of gravity balances. This is an independent check that does not use the plumb line."
+      },
+      {
+        "do": "Take care with pins and cut card: cover pin points when you are not using them and place the clamp stand where it will not be knocked.",
+        "why": "Sharp pins and falling masses cause cuts and bruises. Planning the layout avoids them."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-centre-of-gravity-stability-01",
+      "type": "mcq",
+      "q": "Which statement correctly defines the centre of gravity of an object?",
+      "options": [
+        "The point at the geometric centre of the object, whatever its shape",
+        "The point where the whole weight of the object appears to act",
+        "The point where the object is supported when it is at rest",
+        "The point of the object that has the greatest density"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The centre of gravity is the single point where all the weight can be taken to act. It is at the geometric centre only for a uniform, regular object, so \"the geometric centre\" is correct only in special cases. The support point equals the centre of gravity only if the object is balanced there."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-02",
+      "type": "mcq",
+      "q": "Four trolleys have the same mass and the same base area. Which trolley is least likely to topple when its handle is pushed sideways?",
+      "options": [
+        "The trolley with all its load packed at the bottom",
+        "The trolley with its load in a tall stack at the top",
+        "The trolley with the load on a high shelf",
+        "The trolley with the load hung from a pole above the handle"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Loading at the bottom gives the lowest centre of gravity, so the trolley has to be tilted further before the vertical line through the centre of gravity leaves the base. Raising the load raises the centre of gravity and makes toppling easier, even though the mass is the same."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-03",
+      "type": "mcq",
+      "q": "A flat card hangs freely from a pin through a hole near its edge. It comes to rest with its centre of gravity directly below the pin. Why?",
+      "options": [
+        "The pin is always at the centre of gravity of the card",
+        "The pin pulls the card down with a force equal to its weight",
+        "The weight then has no turning effect about the pin",
+        "Friction in the hole is largest when the card hangs vertically"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "While the centre of gravity is to one side of the pin, the weight has a moment about the pin and the card swings. It settles when the line of action of the weight passes through the pin, which means the centre of gravity is straight below. The pin is near the edge, so it cannot be at the centre of gravity."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-04",
+      "type": "mcq",
+      "q": "A tall box is tilted about one bottom edge and then released. In which situation will it fall back to its original position?",
+      "options": [
+        "The vertical line through its centre of gravity falls outside its base",
+        "The centre of gravity is directly above the pivot edge",
+        "The centre of gravity is lower than the pivot edge",
+        "The vertical line through its centre of gravity falls inside its base"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "If the vertical line through the centre of gravity is still inside the base, the weight turns the box back. Outside the base it turns the box further over. Directly above the edge is the tipping point, where a tiny push either way decides which happens. The centre of gravity cannot be below the pivot edge for a box standing on its base."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-05",
+      "type": "numeric",
+      "q": "A uniform metre rule of mass 100 g balances at its 50 cm mark. A 50 g mass is now fixed at the 90 cm mark. Calculate the distance from the zero end at which the loaded rule balances on a pivot. Give your answer in cm.",
+      "answer": 63.333333333333336,
+      "unit": "cm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Let the pivot be at x cm. The rule's weight acts at 50 cm: moment = 100 × (x − 50)",
+        "The load is at 90 cm: moment = 50 × (90 − x)",
+        "100 × (x − 50) = 50 × (90 − x), so 100x − 5000 = 4500 − 50x",
+        "150x = 9500, so x = 63.3 cm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The rule's weight is a load at 50 cm. Equating the moments about the pivot gives x = 9500 ÷ 150 = 63.3 cm. As a check, the pivot has moved from 50 cm towards the added mass, but not as far as 90 cm, which is what we expect.",
+      "hints": [
+        "Treat the rule's weight as a force at the 50 cm mark.",
+        "Write the moment of each weight about a pivot at x, using the distances (x − 50) and (90 − x).",
+        "You can use masses in grams for both sides because g cancels."
+      ]
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-06",
+      "type": "numeric",
+      "q": "A tilted shelf unit has a mass of 30 kg. At one moment its centre of gravity is 0.15 m horizontally beyond the bottom edge on which it pivots, so outside its base. Calculate the moment of the weight about that edge. (g = 10 N kg⁻¹)",
+      "answer": 45.0,
+      "unit": "N m",
+      "units": [
+        "Nm"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "W = m × g = 30 × 10 = 300 N",
+        "moment = W × perpendicular distance = 300 × 0.15",
+        "moment = 45 N m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The perpendicular distance from the pivot to the vertical line of action of the weight is 0.15 m. Because the line of action is outside the base, this moment tips the unit over rather than restoring it.",
+      "hints": [
+        "Find the weight first.",
+        "Which distance do you multiply by: the distance along the slope or the horizontal distance from the pivot to the vertical line through the centre of gravity?"
+      ]
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-07",
+      "type": "short",
+      "q": "Explain why a vehicle with a low centre of gravity and a wide wheel track is more stable than a tall, narrow one.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "When the vehicle tilts, it must be tilted through a larger angle before the vertical line through its centre of gravity falls outside the wheels (the base).",
+          "any": [
+            "larger angle",
+            "bigger angle",
+            "further",
+            "outside the base",
+            "outside the wheels",
+            "greater angle",
+            "more tilt"
+          ]
+        },
+        {
+          "text": "Until that happens, the weight has a moment that turns the vehicle back; a wider base and a lower centre of gravity both keep the line of action inside the base for longer.",
+          "any": [
+            "inside the base",
+            "turns it back",
+            "back upright",
+            "returns",
+            "restoring",
+            "moment",
+            "within the base"
+          ]
+        }
+      ],
+      "model": "Tilting a vehicle makes it pivot about the wheels on one side. While the vertical line through its centre of gravity stays inside the base, the moment of its weight turns it back. A wide track and a low centre of gravity mean the vehicle has to be tilted through a much larger angle before that line falls outside the wheels and the vehicle topples.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: the idea of the line of action of the weight relative to the base, and the fact that the wide base or low centre of gravity delays the tipping point. Saying only \"it is more balanced\" earns nothing."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-08",
+      "type": "short",
+      "q": "Describe how you would find the centre of gravity of an irregular piece of card.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Hang the card from a pin through a hole near the edge, letting it swing freely, and hang a plumb line from the same pin.",
+          "any": [
+            "pin",
+            "plumb line",
+            "hang",
+            "suspend",
+            "string"
+          ]
+        },
+        {
+          "text": "When everything is still, mark the vertical line of the plumb line on the card and repeat from at least one other hole.",
+          "any": [
+            "mark",
+            "draw",
+            "line",
+            "repeat",
+            "second hole",
+            "another hole",
+            "different hole"
+          ]
+        },
+        {
+          "text": "The centre of gravity is where the lines cross.",
+          "any": [
+            "cross",
+            "intersect",
+            "intersection",
+            "meet"
+          ]
+        }
+      ],
+      "model": "Make a small hole near the edge, hang the card from a pin so that it can swing freely, and hang a plumb line from the same pin. When both are still, draw along the thread. Repeat using at least one other hole. The centre of gravity is where the lines cross.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for hanging the card and the plumb line, one for marking the vertical line and repeating it from another position, and one for saying that the centre of gravity is where the lines cross. A common slip is to use only one hole."
+    },
+    {
+      "id": "phy-centre-of-gravity-stability-09",
+      "type": "short",
+      "q": "A bus is driven along a road that slopes sideways. Explain why the bus is more likely to topple when all of its passengers are upstairs than when they are all downstairs, and say what happens when it topples.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "With passengers upstairs the centre of gravity of the bus is higher.",
+          "any": [
+            "higher",
+            "raised",
+            "up higher",
+            "further up",
+            "raise the centre",
+            "raises the centre"
+          ]
+        },
+        {
+          "text": "The bus therefore has to tilt through a smaller angle before the vertical line through the centre of gravity falls outside the wheels.",
+          "any": [
+            "smaller angle",
+            "less tilt",
+            "outside the wheels",
+            "outside the base",
+            "sooner",
+            "less far"
+          ]
+        },
+        {
+          "text": "Once that line is outside the wheels, the moment of the weight about the downhill wheels turns the bus further over, so it topples.",
+          "any": [
+            "moment",
+            "turns",
+            "further over",
+            "tips over",
+            "falls over"
+          ]
+        }
+      ],
+      "model": "Passengers upstairs raise the centre of gravity of the bus. When the road tilts the bus, the vertical line through its centre of gravity reaches the edge of the base (the downhill wheels) at a smaller angle. Beyond that point the weight has a moment that turns the bus further over instead of back, so it topples.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas earn the marks: a higher centre of gravity, a smaller tilt angle to reach the edge of the base, and the weight's moment turning the bus over once its line of action is outside the wheels. Writing that the bus is \"heavier at the top\" without saying anything about the line of action earns at most one mark."
+    }
+  ]
+}

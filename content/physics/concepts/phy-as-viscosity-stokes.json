@@ -1,0 +1,419 @@
+{
+  "id": "phy-as-viscosity-stokes",
+  "title": "Viscosity and Stokes' law",
+  "level": "as",
+  "summary": "Describe viscosity and laminar flow, use Stokes' law for the drag on a sphere, and derive and apply the terminal velocity of a sphere falling through a liquid.",
+  "sections": [
+    {
+      "heading": "Viscosity: resistance to flow",
+      "body": "When a fluid flows, neighbouring layers slide over one another. The layer touching a surface is held back, and each layer drags on the next, so a fluid resists being made to flow. **Viscosity** is this resistance to flow, caused by friction between the layers of the fluid. Honey and glycerol are very viscous, water is not, and air is hardly viscous at all.\n\nViscosity is measured by the coefficient of viscosity η (Greek eta). Its unit is the pascal second, Pa s, which is the same as N s m⁻² and kg m⁻¹ s⁻¹. Typical values at room temperature are about 1 × 10⁻³ Pa s for water, 1.4 Pa s for glycerol at 20 °C and 1.8 × 10⁻⁵ Pa s for air. Viscosity is not the same as density: cooking oil floats on water, so it is less dense, yet it is far more viscous."
+    },
+    {
+      "heading": "Laminar and turbulent flow",
+      "body": "In **laminar flow**, also called streamline flow, the fluid moves in smooth layers that do not mix. A thread of dye released into the stream stays as a clean line. In a pipe the layers move at different speeds, fastest in the middle and slowest at the wall.\n\nIf the speed is high, or the fluid passes a rough or blunt obstacle, the smooth layers break up into swirling eddies. This is **turbulent flow**. The two regimes matter because the drag on an object is different in each. In laminar flow the drag force grows in direct proportion to the speed. In turbulent flow it grows faster, roughly with the square of the speed. That is why Stokes' law, described next, can be used for a ball bearing sinking slowly in syrup but not for a football flying through air."
+    },
+    {
+      "heading": "Stokes' law",
+      "body": "A sphere moving through a fluid feels a drag force that opposes its motion. For a small smooth sphere moving slowly enough for the flow to stay laminar, the drag is given by Stokes' law:\n\n**F = 6π η r v**\n\nwhere η is the viscosity of the fluid, r is the radius of the sphere (not the diameter) and v is its speed relative to the fluid. As a unit check, Pa s × m × m s⁻¹ = N s m⁻² × m² s⁻¹ = N.\n\nThree consequences are worth remembering. The drag is zero when the sphere is at rest and grows as it speeds up. It is proportional to r, not r², so doubling the radius doubles the drag. And it is proportional to η, so the same sphere feels ten times the drag in a liquid that is ten times as viscous.\n\nThe law needs conditions: a smooth sphere, a low speed, and a container much wider than the sphere. A narrow tube adds extra drag from the walls, and at higher speeds the flow becomes turbulent and the drag is larger than the law predicts. Fog droplets about 10 µm in radius sink at around 1 cm s⁻¹, so slowly that a fog seems to hang in the air."
+    },
+    {
+      "heading": "Terminal velocity of a sphere in a liquid",
+      "body": "Three forces act on a sphere released from rest in a liquid. Its **weight** W acts downwards. The **upthrust** U, equal to the weight of liquid displaced, acts upwards. The **drag** F acts upwards, opposing the motion. At the moment of release the speed is zero, so the drag is zero and the sphere accelerates because W is greater than U. As it speeds up the drag grows, the resultant force shrinks and the acceleration falls. When drag plus upthrust equals weight the resultant force is zero and the sphere falls at a constant speed, the **terminal velocity**. A speed–time graph curves over and levels out at that speed.\n\nFor a sphere of radius r, volume V = (4 ÷ 3) π r³. Writing ρ for the density of the sphere and ρ′ for the density of the liquid, W = (4 ÷ 3) π r³ ρ g and U = (4 ÷ 3) π r³ ρ′ g. At terminal velocity v, W = U + F, so\n\n6π η r v = (4 ÷ 3) π r³ (ρ − ρ′) g\n\n**v = 2 r² (ρ − ρ′) g ÷ (9 η)**\n\nSo the terminal velocity is proportional to r² (a sphere twice as wide falls four times as fast) and inversely proportional to η. If ρ is less than ρ′ the answer is negative: the sphere rises at its terminal speed, as an air bubble does in oil. For a dense droplet falling through air the upthrust is tiny, because air is about 1.2 kg m⁻³, and it can be left out."
+    },
+    {
+      "heading": "How temperature changes viscosity",
+      "body": "The viscosity of a liquid falls as its temperature rises. At higher temperature the molecules have more kinetic energy and break away from the attractions to their neighbours more easily, so the layers slide past each other with less resistance. Cold syrup barely pours; warm syrup runs. Engine oil thickens on a freezing morning, which is why oils are formulated to keep a usable viscosity over a wide range of temperature. For glycerol near room temperature, a rise of about 10 °C roughly halves the viscosity. Gases behave the other way: their viscosity rises with temperature.\n\nThis matters in any measurement. If the liquid warms by a few degrees during an experiment, η changes noticeably, so the temperature should be recorded and kept steady."
+    },
+    {
+      "heading": "Measuring viscosity with falling balls",
+      "body": "A tall, wide, transparent cylinder is filled with the liquid and left to reach room temperature. Steel ball bearings of known density ρ are used. The diameter of each ball is measured with a micrometer in several directions, and half the mean diameter is r. Two marks are made on the cylinder, the upper one far enough below the surface for the ball to have reached terminal velocity. The time for the ball to fall between the marks is measured, and v = distance ÷ time. Rearranging the terminal-velocity equation gives\n\n**η = 2 r² (ρ − ρ′) g ÷ (9 v)**\n\nA better method uses balls of several radii. A graph of v against r² is a straight line through the origin with gradient 2 (ρ − ρ′) g ÷ (9 η), so η = 2 (ρ − ρ′) g ÷ (9 × gradient). The main sources of error are timing by hand (use a long fall, a video or light gates), a ball that has not yet reached terminal velocity (v is then too small and η too large), warming of the liquid, wall effects in a narrow tube, and the uncertainty in r, which counts twice in the percentage uncertainty because v depends on r²."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Drag on a sphere",
+      "problem": "A steel sphere of radius 2.0 mm moves through glycerol of viscosity 1.4 Pa s at a speed of 0.15 m s⁻¹. Calculate the drag force on it.",
+      "steps": [
+        "r = 2.0 mm = 2.0 × 10⁻³ m",
+        "F = 6π η r v = 6π × 1.4 × 2.0 × 10⁻³ × 0.15",
+        "F = 7.9 × 10⁻³ N"
+      ],
+      "answer": "7.9 × 10⁻³ N"
+    },
+    {
+      "title": "Terminal velocity in oil",
+      "problem": "A steel ball of radius 1.5 mm and density 7800 kg m⁻³ falls through oil of density 900 kg m⁻³ and viscosity 0.80 Pa s. Calculate its terminal velocity. (g = 9.81 m s⁻².)",
+      "steps": [
+        "r = 1.5 × 10⁻³ m, so r² = 2.25 × 10⁻⁶ m²",
+        "ρ − ρ′ = 7800 − 900 = 6900 kg m⁻³",
+        "v = 2 r² (ρ − ρ′) g ÷ (9 η) = 2 × 2.25 × 10⁻⁶ × 6900 × 9.81 ÷ (9 × 0.80)",
+        "v = 0.0423 m s⁻¹",
+        "Check: W = 1.08 × 10⁻³ N, U = 1.25 × 10⁻⁴ N and F = 9.57 × 10⁻⁴ N, and U + F = W"
+      ],
+      "answer": "0.042 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Using the diameter in F = 6π η r v. → The r in Stokes' law is the radius. Halve a measured diameter before substituting, and convert mm to m.",
+    "Writing weight = drag at terminal velocity. → The upthrust also acts upwards, so weight = drag + upthrust. In a dense liquid such as glycerol the upthrust is a significant fraction of the weight (about 16 % for steel in glycerol) and cannot be ignored.",
+    "Saying the sphere stops accelerating because the drag has become larger than its weight. → At terminal velocity the drag plus the upthrust equals the weight; it does not exceed it. If the drag were larger the sphere would slow down. The resultant force is zero, so the speed is constant.",
+    "Thinking that a heavy sphere falls at constant speed from the moment of release. → At release the speed is zero, so the drag is zero and the sphere accelerates. It takes a certain distance to reach terminal velocity, and timing must start after that.",
+    "Believing a more viscous liquid is always a denser one. → Viscosity is resistance to flow and density is mass per unit volume. Oil is less dense than water but more viscous.",
+    "Using Stokes' law for any moving object. → It applies to small smooth spheres in slow, laminar flow in a wide container. A car, a parachutist or a football has turbulent flow around it and the drag does not follow F = 6π η r v."
+  ],
+  "glossary": [
+    {
+      "term": "viscosity",
+      "definition": "The resistance of a fluid to flow, caused by friction between its layers as they slide over one another.",
+      "markScheme": "Say \"resistance to flow\" or \"friction between layers\". \"How thick the liquid is\" on its own is too vague, and \"density\" is wrong."
+    },
+    {
+      "term": "coefficient of viscosity (η)",
+      "definition": "The constant in Stokes' law that measures how viscous a fluid is, with unit Pa s (kg m⁻¹ s⁻¹).",
+      "markScheme": "Give the unit as Pa s or N s m⁻². N m⁻² alone is a pressure unit and loses the mark."
+    },
+    {
+      "term": "laminar flow",
+      "definition": "Smooth flow in which the fluid moves in parallel layers that do not mix and there are no eddies.",
+      "markScheme": "Credit layers (or streamlines) that do not cross or mix. \"Slow flow\" alone does not define it."
+    },
+    {
+      "term": "Stokes' law",
+      "definition": "The drag force on a small smooth sphere moving slowly through a viscous fluid is F = 6π η r v.",
+      "markScheme": "Give the equation with r as the radius and v as the speed relative to the fluid, and state that the flow is laminar."
+    },
+    {
+      "term": "terminal velocity",
+      "definition": "The constant speed reached by a falling object when the drag plus the upthrust equals its weight, so that the resultant force is zero.",
+      "markScheme": "Say that the resultant force is zero (forces balanced) and the speed is constant. \"The maximum speed\" without the force balance is incomplete."
+    },
+    {
+      "term": "upthrust",
+      "definition": "The upward force on an object immersed in a fluid, equal to the weight of the fluid it displaces.",
+      "markScheme": "Credit \"weight of fluid displaced\". Do not describe it as a push from the bottom of the container."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-viscosity-stokes-01",
+      "type": "mcq",
+      "q": "Which of these is a correct unit for the coefficient of viscosity?",
+      "options": [
+        "N m⁻²",
+        "kg m⁻³",
+        "Pa s",
+        "N s⁻¹"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "From Stokes' law η = F ÷ (6π r v), which has the unit N ÷ (m × m s⁻¹) = N s m⁻² = Pa s. N m⁻² on its own is a pressure, and kg m⁻³ is a density."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-02",
+      "type": "mcq",
+      "q": "A beaker of engine oil is warmed from 20 °C to 60 °C. What happens to its viscosity?",
+      "options": [
+        "It increases, because the molecules move faster and collide more",
+        "It decreases, because the molecules can slip past each other more easily",
+        "It stays the same because the mass of the oil is unchanged",
+        "It doubles, because the volume of the oil increases"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "For a liquid the viscosity falls as the temperature rises, because the molecules have more energy to overcome the attractions to their neighbours. Increasing viscosity is the behaviour of a gas, which is the most tempting wrong answer."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-03",
+      "type": "mcq",
+      "q": "A steel sphere falls through oil and has reached its terminal velocity. Which statement about the forces on it is correct?",
+      "options": [
+        "The weight equals the drag, because the upthrust can be ignored in a liquid",
+        "The drag equals the upthrust",
+        "The drag is zero, because there is no resultant force",
+        "The weight equals the sum of the drag and the upthrust"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At constant velocity the resultant force is zero, so the downward weight balances the upward drag and upthrust together. Leaving out the upthrust is the most tempting slip, but in a liquid it is a significant fraction of the weight."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-04",
+      "type": "mcq",
+      "q": "Two steel balls fall at their terminal velocities through the same oil. The radius of ball B is three times the radius of ball A, and Stokes' law applies to both. What is the terminal speed of B divided by the terminal speed of A?",
+      "options": [
+        "9",
+        "3",
+        "27",
+        "1 ÷ 9"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The terminal velocity is proportional to r², so tripling the radius gives 3² = 9 times the speed. A factor of 3 forgets the square. A factor of 27 treats the speed as proportional to the volume, which is a mistake."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-05",
+      "type": "numeric",
+      "q": "A small sphere of radius 0.80 mm moves at a steady speed of 0.050 m s⁻¹ through a liquid of viscosity 0.85 Pa s. Calculate the drag force on the sphere, in millinewtons (mN).",
+      "answer": 0.6408849013323178,
+      "unit": "mN",
+      "units": [
+        "mN"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "r = 0.80 mm = 0.80 × 10⁻³ m",
+        "F = 6π η r v = 6π × 0.85 × 0.80 × 10⁻³ × 0.050",
+        "F = 6.4 × 10⁻⁴ N = 0.64 mN"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write down Stokes' law and check which radius it uses.",
+        "Convert 0.80 mm to metres before substituting."
+      ],
+      "why": "Convert the radius to metres first, then substitute into Stokes' law. The answer in newtons is 6.4 × 10⁻⁴ N, which is 0.64 mN."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-06",
+      "type": "numeric",
+      "q": "A steel ball of radius 1.0 mm and density 7800 kg m⁻³ falls through glycerol of density 1260 kg m⁻³ and viscosity 1.4 Pa s. Calculate its terminal velocity. (g = 9.81 m s⁻².)",
+      "answer": 0.010183714285714287,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "r² = (1.0 × 10⁻³)² = 1.0 × 10⁻⁶ m²",
+        "v = 2 r² (ρ − ρ′) g ÷ (9 η) = 2 × 1.0 × 10⁻⁶ × (7800 − 1260) × 9.81 ÷ (9 × 1.4)",
+        "v = 0.0102 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use v = 2 r² (ρ − ρ′) g ÷ (9 η).",
+        "The density difference is 7800 − 1260 = 6540 kg m⁻³."
+      ],
+      "why": "The upthrust is allowed for by using the density difference (ρ − ρ′). Using ρ alone would give a speed about 20 % too large."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-07",
+      "type": "numeric",
+      "q": "In a falling-ball experiment a steel ball of radius 1.2 mm and density 7800 kg m⁻³ takes 3.0 s to fall 0.50 m at its terminal velocity through a syrup of density 1260 kg m⁻³. Calculate the viscosity of the syrup. (g = 9.81 m s⁻².)",
+      "answer": 0.12318220799999997,
+      "unit": "Pa s",
+      "units": [
+        "kg m⁻¹ s⁻¹",
+        "N s m⁻²",
+        "Pa·s"
+      ],
+      "tolerance": 0.03,
+      "sf": 3,
+      "working": [
+        "v = distance ÷ time = 0.50 ÷ 3.0 = 0.167 m s⁻¹",
+        "η = 2 r² (ρ − ρ′) g ÷ (9 v) = 2 × (1.2 × 10⁻³)² × 6540 × 9.81 ÷ (9 × 0.167)",
+        "η = 0.123 Pa s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the terminal velocity from the distance and the time.",
+        "Rearrange v = 2 r² (ρ − ρ′) g ÷ (9 η) to make η the subject."
+      ],
+      "why": "First find the terminal speed from the timing, then rearrange the terminal-velocity equation for η. The speed is in the denominator, since a more viscous liquid gives a slower ball."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-08",
+      "type": "numeric",
+      "q": "A water droplet in a cloud falls at a steady terminal speed of 1.2 cm s⁻¹ through air of viscosity 1.8 × 10⁻⁵ Pa s. The density of water is 1000 kg m⁻³ and the upthrust of the air can be ignored. Calculate the radius of the droplet, in micrometres (µm). (g = 9.81 m s⁻².)",
+      "answer": 9.95402274496796,
+      "unit": "µm",
+      "units": [
+        "um",
+        "micrometres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Weight = drag: (4 ÷ 3) π r³ ρ g = 6π η r v",
+        "r² = 9 η v ÷ (2 ρ g) = 9 × 1.8 × 10⁻⁵ × 0.012 ÷ (2 × 1000 × 9.81) = 9.9 × 10⁻¹¹ m²",
+        "r = 9.95 × 10⁻⁶ m = 9.95 µm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Ignoring upthrust, set the weight equal to the Stokes drag.",
+        "The volume of the droplet is (4 ÷ 3) π r³ and its mass is volume × density.",
+        "Rearrange to find r² and then take the square root."
+      ],
+      "why": "With the upthrust ignored, weight equals drag, and r cancels from one side leaving r². Convert the speed to m s⁻¹ (1.2 cm s⁻¹ = 0.012 m s⁻¹) and take a square root at the end."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-09",
+      "type": "short",
+      "q": "A steel ball is released from rest just below the surface of a viscous liquid. Explain why the ball reaches a constant terminal velocity.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At first the weight is greater than the upthrust and the ball accelerates downwards.",
+          "any": [
+            "accelerat",
+            "weight is greater",
+            "weight greater",
+            "weight larger",
+            "speeds up",
+            "starts to fall"
+          ]
+        },
+        {
+          "text": "As the speed increases the drag (viscous force) increases, so the resultant force becomes smaller.",
+          "any": [
+            "drag increases",
+            "drag increase",
+            "drag rises",
+            "drag force increases",
+            "viscous force increases",
+            "friction increases",
+            "resistance increases",
+            "resultant force decreases",
+            "resultant force gets smaller",
+            "drag gets bigger",
+            "drag gets larger",
+            "drag grows"
+          ]
+        },
+        {
+          "text": "When drag plus upthrust equals the weight the resultant force is zero, so there is no more acceleration and the speed is constant.",
+          "any": [
+            "balanced",
+            "equal",
+            "zero resultant",
+            "no resultant",
+            "resultant force is zero",
+            "net force is zero",
+            "zero net",
+            "no acceleration",
+            "constant speed",
+            "constant velocity"
+          ]
+        }
+      ],
+      "model": "When the ball is released its speed is zero, so there is no drag and it accelerates because its weight is greater than the upthrust. As its speed increases the drag grows, so the resultant force falls. When drag plus upthrust equals the weight, the resultant force is zero, the acceleration is zero and the ball falls at constant terminal velocity.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three steps earn the marks: initial acceleration, drag growing with speed, and balanced forces giving zero acceleration. Saying that the ball stops accelerating because \"the drag is bigger than the weight\" is a common error."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-10",
+      "type": "short",
+      "q": "In a falling-ball experiment a student times a steel ball over the first 10 cm of its fall, starting at the surface of the liquid, and uses this speed as the terminal velocity to calculate the viscosity. Explain whether the calculated viscosity will be too large or too small.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The ball has not yet reached terminal velocity over the first 10 cm: it is still accelerating.",
+          "any": [
+            "not reached",
+            "not yet",
+            "still accelerating",
+            "has not reached",
+            "still speeding up",
+            "accelerating",
+            "not at terminal"
+          ]
+        },
+        {
+          "text": "The measured average speed is less than the terminal velocity.",
+          "any": [
+            "speed is lower",
+            "speed is less",
+            "speed is smaller",
+            "lower than the terminal",
+            "less than the terminal",
+            "slower than",
+            "too low",
+            "underestimate"
+          ]
+        },
+        {
+          "text": "Since η is inversely proportional to v (η = 2 r² (ρ − ρ′) g ÷ 9v), the calculated viscosity is too large.",
+          "any": [
+            "inversely",
+            "denominator",
+            "overestimate",
+            "over-estimate",
+            "too big",
+            "too high",
+            "larger than the true",
+            "larger than the actual",
+            "greater than the true",
+            "viscosity that is too large"
+          ]
+        }
+      ],
+      "model": "Over the first 10 cm the ball is still accelerating and has not reached terminal velocity, so the average speed measured is lower than the terminal velocity. The viscosity is calculated from η = 2 r² (ρ − ρ′) g ÷ (9 v), so a speed that is too small gives a viscosity that is too large.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The chain of reasoning matters: not terminal, so v too small, so η too large because v is in the denominator. Many answers stop after the first idea or say \"too small\" because they reverse the relationship."
+    },
+    {
+      "id": "phy-as-viscosity-stokes-11",
+      "type": "short",
+      "q": "State what is meant by the viscosity of a fluid, and describe how the viscosity of a liquid changes as its temperature increases.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Viscosity is the resistance of a fluid to flow (friction between its layers).",
+          "any": [
+            "resistance to flow",
+            "resists flow",
+            "friction between layers",
+            "internal friction",
+            "friction between the layers",
+            "resistance to movement",
+            "layers"
+          ]
+        },
+        {
+          "text": "The viscosity of a liquid decreases as its temperature rises.",
+          "any": [
+            "decreases",
+            "decrease",
+            "falls",
+            "less viscous",
+            "thinner",
+            "lower",
+            "reduces",
+            "gets runnier",
+            "runnier"
+          ]
+        }
+      ],
+      "model": "Viscosity is the resistance of a fluid to flow, caused by friction between its layers. For a liquid the viscosity decreases as the temperature increases.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Credit \"resistance to flow\" or \"friction between layers\". \"Thickness\" alone is too vague, and the effect of temperature must be a decrease for a liquid."
+    }
+  ]
+}

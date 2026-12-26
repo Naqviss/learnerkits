@@ -1,0 +1,398 @@
+{
+  "id": "phy-a2-practical-latent-heat",
+  "title": "Core practical: specific latent heat",
+  "level": "a2",
+  "summary": "Measure the specific latent heat of vaporisation or fusion electrically, remove the effect of heat loss with a control or the two-heater method, and process the results with uncertainties.",
+  "sections": [
+    {
+      "heading": "What latent heat is",
+      "body": "When a solid melts or a liquid boils, energy is supplied but the temperature does not change. A kettle at 100 °C keeps absorbing energy from the element and the water stays at 100 °C while it turns into steam. The energy goes into changing the arrangement of the particles. In the kinetic model, the average kinetic energy of the particles is set by the temperature, so it is unchanged. The internal energy increases because the potential energy of the particles increases as they are pulled apart against the attractive forces between them.\n\nThe **specific latent heat** of a substance is the thermal energy needed to change the state of 1 kg of the substance without any change of temperature:\n\n**E = m L**\n\nL is in J kg⁻¹. It is **specific latent heat of fusion** (L for melting or freezing) or **of vaporisation** (boiling or condensing). For water, L for fusion is 3.34 × 10⁵ J kg⁻¹ and L for vaporisation is 2.26 × 10⁶ J kg⁻¹, about seven times larger. Vaporisation needs more because the particles must be separated completely, not just freed to move past each other, and the vapour has to push back the atmosphere as it expands, which is work done by the system.\n\nDo not confuse this with the specific heat capacity, c, in E = m c Δθ, which is used when the temperature changes without a change of state."
+    },
+    {
+      "heading": "The electrical method",
+      "body": "An electric heater supplies energy at a known rate. If it runs for a time t with a potential difference V across it and a current I through it, the energy is E = V I t, and if all of it changes the state of a mass m of substance, V I t = m L, so that\n\n**L = V I t ÷ m**\n\nTo measure the specific latent heat of vaporisation, place an immersion heater in a beaker or flask of water on a top-pan balance. Bring the water to a steady boil, then record the mass reading as the steam escapes and measure the mass lost, m, during a measured time t, while noting V and I (or reading the power on a joulemeter). To measure the specific latent heat of fusion, put an immersion heater in the neck of a funnel containing crushed ice at 0 °C, and collect the melted water in a beaker underneath. After a measured time the mass of water collected, m, is the mass of ice melted. In both methods the substance must already be at its melting or boiling point, otherwise some of the energy raises its temperature instead.\n\nThe heater is run from a low-voltage supply, so an ammeter and voltmeter give the power as V I. The power must be kept constant by adjusting the supply, because the resistance of the heater changes as it warms."
+    },
+    {
+      "heading": "Heat loss and how to remove it",
+      "body": "The weakness of the simple method is that not all of the electrical energy goes into the change of state. Some is lost to the surroundings by conduction, convection and radiation from the apparatus, and in the ice experiment the ice also melts by absorbing energy from the room. Writing Q for the power lost, the real energy equation is\n\n**V I t = m L + Q t**\n\nSo the mass produced is smaller than expected, and if L is calculated as V I t ÷ m the value comes out too large, because the energy that was lost is counted as if it had changed the state.\n\nThere are two ways to correct for this. In the **control experiment** for ice, run the funnel for the same time with the heater off and measure the mass of water that melts from the room's heat. Subtract it from the mass collected with the heater on, and then L = V I t ÷ (m(heater on) − m(heater off)).\n\nIn the **two-heater (difference) method**, do two runs of the same duration t with different heater powers P₁ and P₂, with the substance at the same temperature so that the heat loss is the same in both runs. Then\n\nP₁ t = m₁ L + Q t and P₂ t = m₂ L + Q t\n\nSubtracting removes Q:\n\n**L = (P₁ − P₂) t ÷ (m₁ − m₂)**\n\nThe method works only if the loss is truly the same in both runs: the same apparatus, time and temperature. A graph can do the same job. The rate of loss of mass is (P − Q) ÷ L, so a graph of the rate of mass loss against power P is a straight line with gradient 1 ÷ L and an intercept on the P axis equal to the power lost."
+    },
+    {
+      "heading": "Measurements and uncertainties",
+      "body": "Use digital meters for V and I with a resolution that gives a small percentage uncertainty, such as 12.0 V to ±0.1 V (0.8%) and 4.60 A to ±0.05 A (1.1%), and a stopwatch for t. The time is long, about 5 to 10 minutes, so reaction time is a fraction of a percent. The mass is read on a balance with 0.1 g resolution. If the mass lost is 13.3 g, the 0.1 g resolution gives an uncertainty of 0.75%. In the two-heater method the quantity needed is the difference of two masses, 13.3 g − 8.2 g = 5.1 g, and the uncertainties of ±0.1 g in each add to ±0.2 g, which is 3.9% of 5.1 g and is the main limit on accuracy. Collect more mass by running for longer, or use a balance with a finer resolution.\n\nFor a result calculated as L = V I t ÷ m, the percentage uncertainties are added: %L = %V + %I + %t + %m. In the two-heater method the percentage uncertainty is the sum of those in (P₁ − P₂) and (t) and (m₁ − m₂), where the differences must be taken first and their absolute uncertainties added. The larger the difference between the two powers and the masses, the smaller the percentage uncertainty. Compare the result with the accepted values, 2.26 × 10⁶ J kg⁻¹ and 3.34 × 10⁵ J kg⁻¹, and judge whether the difference is greater than the uncertainty."
+    },
+    {
+      "heading": "Errors, improvements and safety",
+      "body": "The main sources of error in the vaporisation method are these. Heat loss is reduced by lagging the flask, fitting a lid, and using the two-heater method. If timing starts before the water is boiling steadily, some energy is still warming the water and the heater, so wait for a steady rate of loss of mass. Steam that condenses on the balance or on the lid gives a false mass reading, and droplets thrown out by vigorous boiling count as mass lost as steam. A heater that is not fully under the surface overheats and loses more energy. In the fusion method the ice must start at 0 °C and be in contact with the heater, and water that has already melted before the start should be allowed to drip away for a few minutes before the timing begins.\n\nThe hazards are specific. Steam and boiling water cause severe scalds, so keep your face and hands away from the steam, and do not move the apparatus while hot. The immersion heater gets very hot and must never be switched on in air, only when it is covered by the liquid, because it can overheat and fail. Keep mains and electrical connections away from spilled water, use a low-voltage supply and heater designed for it, and switch off and let the equipment cool before dismantling."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The two-heater method for vaporisation",
+      "problem": "In a vaporisation experiment, a heater of power 60.0 W (12.0 V, 5.00 A) boils water for 500 s and the mass of water lost is 12.4 g. A second heater of power 36.0 W is then used for 500 s and the mass lost is 7.1 g. Calculate the specific latent heat of vaporisation, and explain why the heat loss is not needed.",
+      "steps": [
+        "P₁ t = m₁ L + Q t and P₂ t = m₂ L + Q t; the heat loss Q is the same in both runs",
+        "Subtract: (P₁ − P₂) t = (m₁ − m₂) L",
+        "L = (60.0 − 36.0) × 500 ÷ ((12.4 − 7.1) × 10⁻³) = 12000 ÷ 0.0053",
+        "L = 2.26 × 10⁶ J kg⁻¹"
+      ],
+      "answer": "2.26 × 10⁶ J kg⁻¹"
+    },
+    {
+      "title": "Latent heat of fusion with a control",
+      "problem": "A 30.0 W heater (12.0 V, 2.50 A) is placed in crushed ice at 0 °C for 400 s, and 41.6 g of water is collected. With the heater off for 400 s, 6.0 g of water is collected. Calculate the specific latent heat of fusion of ice.",
+      "steps": [
+        "Energy supplied: E = V I t = 12.0 × 2.50 × 400 = 12 000 J",
+        "Mass melted by the heater = 41.6 − 6.0 = 35.6 g = 0.0356 kg",
+        "L = E ÷ m = 12 000 ÷ 0.0356",
+        "L = 3.37 × 10⁵ J kg⁻¹"
+      ],
+      "answer": "3.37 × 10⁵ J kg⁻¹"
+    }
+  ],
+  "mistakes": [
+    "The temperature stays constant during melting, so the energy supplied is not being stored. → The energy is stored as potential energy of the particles as they are pulled apart. Their average kinetic energy is unchanged, so the temperature stays constant, but the internal energy rises.",
+    "Using E = m c Δθ to find the energy to boil water at 100 °C. → There is no temperature change, so Δθ = 0 would give zero energy. During a change of state use E = m L.",
+    "Dividing the energy by the mass of water in the beaker. → m is the mass that changed state: the mass of steam produced (the loss of mass on the balance) or the mass of ice that melted, not the total mass of the substance.",
+    "The simple method gives a value too small, because some energy is lost. → The lost energy is counted as if it had been used to change the state, so VIt ÷ m is too large. A heat loss makes the calculated L too big.",
+    "Running the two heater experiments, or the control run, for different times. → The two-heater method needs the same time and temperature so that the heat loss is identical. A control experiment with the heater off must also last the same time as the main run."
+  ],
+  "glossary": [
+    {
+      "term": "specific latent heat",
+      "definition": "The thermal energy required to change the state of 1 kg of a substance without a change in temperature: L = E ÷ m, in J kg⁻¹.",
+      "markScheme": "Say \"change of state\" and \"without change of temperature\", per kilogram. \"The heat needed to melt a substance\" is incomplete."
+    },
+    {
+      "term": "specific latent heat of vaporisation",
+      "definition": "The energy needed to change 1 kg of a liquid into a gas at its boiling point, without a change in temperature.",
+      "markScheme": "Boiling point, 1 kg, no temperature change. For water 2.26 × 10⁶ J kg⁻¹."
+    },
+    {
+      "term": "specific latent heat of fusion",
+      "definition": "The energy needed to change 1 kg of a solid into a liquid at its melting point, without a change in temperature.",
+      "markScheme": "Melting point, 1 kg, no temperature change. For ice 3.34 × 10⁵ J kg⁻¹."
+    },
+    {
+      "term": "internal energy",
+      "definition": "The sum of the random kinetic and potential energies of all the particles in a body.",
+      "markScheme": "Both kinetic and potential energies of the particles. During a change of state the potential energy part changes."
+    },
+    {
+      "term": "control experiment (ice)",
+      "definition": "A run with the heater switched off for the same time to measure the mass of ice that melts because of the surroundings, which is then subtracted.",
+      "markScheme": "Heater off, same time, and subtract the mass collected from the main result."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the specific latent heat of vaporisation of water (two-heater method) and of fusion of ice",
+    "steps": [
+      {
+        "do": "Place a lagged flask or beaker of water on a top-pan balance (resolution 0.1 g). Put a 12 V immersion heater in the water, fully under the surface, with a lid that allows steam to escape. Connect it to a low-voltage supply with a digital ammeter in series and a digital voltmeter across it.",
+        "why": "Lagging reduces heat loss, a covered heater cannot overheat, and the meters give the power P = V I."
+      },
+      {
+        "do": "Switch on and bring the water to a steady boil. Watch the balance until it falls at a steady rate, and adjust the supply so V and I stay constant. Record V and I.",
+        "why": "Before the water boils, some energy heats the water, so it must be at its boiling point and a steady rate of loss of mass shows that energy is going into vaporisation."
+      },
+      {
+        "do": "Record the balance reading, start a stopwatch, and let the water boil for 600 s, noting the balance every minute and the V and I. Record the final balance reading and calculate the mass lost, m₁.",
+        "why": "A long time gives a large mass and so a small percentage uncertainty in the mass, and checking the readings every minute shows whether the rate of loss is constant."
+      },
+      {
+        "do": "Change the supply to a smaller power (for example 36 W), wait until the boiling is steady again, and repeat for exactly the same time to find m₂. Keep the same flask, the same volume of water and the same position of the heater.",
+        "why": "The heat loss is the same in both runs only if the apparatus, time and temperature are the same."
+      },
+      {
+        "do": "Calculate P₁ = V₁ I₁ and P₂ = V₂ I₂, and then L = (P₁ − P₂) t ÷ (m₁ − m₂). Calculate the percentage uncertainty from the uncertainties in V, I, t and the masses, taking the differences first.",
+        "why": "The subtraction removes the energy lost, which is the same in both runs, and the uncertainty in the mass difference is usually the largest."
+      },
+      {
+        "do": "Alternatively, plot the rate of loss of mass against the power for several powers. Find the gradient, which is 1 ÷ L, and the intercept on the power axis, which is the power lost.",
+        "why": "Using several powers averages out random errors, and the graph gives the heat loss as well as L."
+      },
+      {
+        "do": "For fusion, put a heater in a funnel of crushed ice at 0 °C over a beaker. Wait until water drips steadily, then replace the beaker with an empty one on the balance and run the heater for 300 s. Collect and weigh the water. Repeat with the heater off for 300 s as a control, and subtract.",
+        "why": "The ice must be at its melting point so that all the energy goes to melting, and the control gives the mass of ice that melts because of the room."
+      },
+      {
+        "do": "Calculate L = V I t ÷ (m(heater on) − m(heater off)) and compare it with 3.34 × 10⁵ J kg⁻¹, using the percentage uncertainty to decide whether they agree.",
+        "why": "Comparing with the accepted value tests the method, and a result that is too high would suggest that heat loss had not been removed."
+      },
+      {
+        "do": "Keep the face and hands away from steam, and never switch on the heater in air. Use a low-voltage supply, keep the electrical connections away from the water and allow the equipment to cool before dismantling.",
+        "why": "Steam causes severe scalds, a heater in air overheats and fails, and water and mains electricity are a dangerous combination."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-latent-heat-01",
+      "type": "mcq",
+      "q": "Water at 100 °C is boiling steadily on an electric heater. Why does its temperature stay constant?",
+      "options": [
+        "The energy supplied is all lost to the surroundings, so none heats the water",
+        "The energy supplied increases the molecules' potential energy as they separate, not their kinetic energy",
+        "The molecules gain kinetic energy but the temperature of a liquid does not depend on kinetic energy",
+        "The heater supplies less energy as the water boils, so the energy only just balances the losses"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "During a change of state the energy goes into the potential energy of the molecules as they are pulled apart. The average kinetic energy, which sets the temperature, is unchanged. Some energy is also lost to the surroundings but that is not the reason."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-02",
+      "type": "mcq",
+      "q": "A student calculates the specific latent heat of vaporisation of water as V I t ÷ m, where m is the mass of water boiled away, and ignores heat losses. How does the result compare with the true value?",
+      "options": [
+        "It is too large, because some of the energy supplied was lost, not used to boil water",
+        "It is too small, because some of the electrical energy was lost to the surroundings",
+        "It is correct, because the energy supplied is always equal to m L whatever the losses",
+        "It is too small, because the mass of steam that was produced is overestimated"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The energy supplied includes the energy lost to the surroundings, but m is smaller than it should be. Dividing a larger energy by the mass actually produced gives a value that is too large."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-03",
+      "type": "mcq",
+      "q": "In the electrical method for the specific latent heat of fusion of ice, why is a control run with the heater switched off included?",
+      "options": [
+        "To zero the balance before the main experiment, so that the mass readings start from nothing",
+        "To check that the heater supplies the power marked on it by the manufacturer, before the main run",
+        "To measure the specific heat capacity of the ice before it starts to melt in the funnel",
+        "To find the mass of ice melted by the warmth of the room, so that it can be subtracted"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Even with the heater off, the ice melts a little because of energy from the surroundings. The control gives that mass, which is subtracted from the mass collected with the heater on. The control is not a zero check on the balance."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-04",
+      "type": "numeric",
+      "q": "An immersion heater with a potential difference of 12.0 V across it and a current of 4.60 A is used to boil water for 10.0 minutes. Calculate the energy supplied by the heater in kilojoules.",
+      "answer": 33.12,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = V I t",
+        "E = 12.0 × 4.60 × (10.0 × 60)",
+        "E = 33120 J = 33.1 kJ"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation gives the electrical energy from V, I and t?",
+        "The time must be in seconds."
+      ],
+      "why": "Convert the time to seconds (10.0 min = 600 s) before multiplying. Using 10.0 as the time gives an answer 60 times too small."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-05",
+      "type": "numeric",
+      "q": "A 36.0 W heater (12.0 V, 3.00 A) is switched on for 300 s in a funnel of crushed ice at 0 °C, and 37.3 g of water is collected. With the heater off, 5.1 g of water is collected in 300 s. Calculate the specific latent heat of fusion of ice in J kg⁻¹. Give your answer in standard form.",
+      "answer": 335403.72670807457,
+      "unit": "J kg⁻¹",
+      "units": [
+        "J/kg"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "E = V I t = 12.0 × 3.00 × 300 = 10 800 J",
+        "Mass melted by the heater = 37.3 − 5.1 = 32.2 g = 0.0322 kg",
+        "L = E ÷ m = 10 800 ÷ 0.0322",
+        "L = 3.35 × 10⁵ J kg⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The mass melted by the heater alone is the difference between the two collected masses.",
+        "Convert the mass to kilograms."
+      ],
+      "why": "Subtract the control mass first, then divide the energy by it. Using 37.3 g gives 2.9 × 10⁵ J kg⁻¹, which is too small because the melting caused by the room is counted as melting caused by the heater. Convert grams to kilograms."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-06",
+      "type": "numeric",
+      "q": "In a two-heater experiment on boiling water, heater 1 has a power of 55.2 W and heater 2 has a power of 36.0 W. Each runs for 600 s with the water boiling steadily. The mass of water lost is 13.3 g with heater 1 and 8.2 g with heater 2. Calculate the specific latent heat of vaporisation of water in J kg⁻¹. Give your answer in standard form.",
+      "answer": 2258823.529411765,
+      "unit": "J kg⁻¹",
+      "units": [
+        "J/kg"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "P₁ t = m₁ L + Q t and P₂ t = m₂ L + Q t, with the same heat loss Q in each run",
+        "(P₁ − P₂) t = (m₁ − m₂) L",
+        "L = (55.2 − 36.0) × 600 ÷ ((13.3 − 8.2) × 10⁻³) = 11 520 ÷ 0.0051",
+        "L = 2.26 × 10⁶ J kg⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the energy equation for each run, including a heat loss term.",
+        "Subtract the equations so that the heat loss cancels.",
+        "Use the differences in power and mass."
+      ],
+      "why": "Subtracting the two energy equations removes the heat loss. The value of 2.26 × 10⁶ J kg⁻¹ is close to the accepted 2.26 × 10⁶, whereas ignoring the loss (using P₁ t ÷ m₁ only) would give 2.49 × 10⁶ J kg⁻¹, about 10% too large."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-07",
+      "type": "numeric",
+      "q": "The specific latent heat of vaporisation of water is determined from L = V I t ÷ m. The measurements are V = 12.0 ± 0.1 V, I = 4.60 ± 0.05 A, t = 600 ± 1 s and m = 13.3 ± 0.1 g. Calculate the percentage uncertainty in L.",
+      "answer": 2.8388362209872504,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in V = 0.1 ÷ 12.0 × 100 = 0.83%",
+        "Percentage uncertainty in I = 0.05 ÷ 4.60 × 100 = 1.09%",
+        "Percentage uncertainty in t = 1 ÷ 600 × 100 = 0.17%; in m = 0.1 ÷ 13.3 × 100 = 0.75%",
+        "L is a product and quotient, so add: 2.84%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in each of the four quantities.",
+        "Add them all, whether they are multiplied or divided."
+      ],
+      "why": "For a combination of multiplication and division the percentage uncertainties are all added. The current and the mass contribute the most. Adding the absolute uncertainties in different units would not make sense."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-08",
+      "type": "numeric",
+      "q": "In the boiling experiment, the power of heater 1 is 55.2 W and 13.3 g of water is lost in 600 s. Take the specific latent heat of vaporisation of water to be 2.26 × 10⁶ J kg⁻¹. Calculate the average power lost to the surroundings.",
+      "answer": 5.103333333333332,
+      "unit": "W",
+      "tolerance": 0.05,
+      "sf": 2,
+      "working": [
+        "Energy supplied = 55.2 × 600 = 33 120 J",
+        "Energy used to vaporise the water = m L = 0.0133 × 2.26 × 10⁶ = 30 058 J",
+        "Energy lost = 33 120 − 30 058 = 3062 J",
+        "Power lost = 3062 ÷ 600 = 5.1 W"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the energy supplied and the energy used to vaporise 13.3 g.",
+        "The difference is the energy lost over 600 s."
+      ],
+      "why": "Energy supplied minus energy used for the change of state gives the energy lost, and dividing by the time gives the power lost, about 5 W, around 9% of the supply. Forgetting to convert grams to kilograms gives a nonsense value."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-09",
+      "type": "short",
+      "q": "Explain how the two-heater method removes the effect of heat loss in an experiment to measure the specific latent heat of vaporisation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Two runs are done for the same time with different heater powers, so different masses of liquid are boiled away.",
+          "any": [
+            "two runs",
+            "two heaters",
+            "different power",
+            "same time",
+            "different mass",
+            "two experiments"
+          ]
+        },
+        {
+          "text": "The temperature, apparatus and time are the same, so the energy lost to the surroundings is the same in both runs.",
+          "any": [
+            "same heat loss",
+            "same energy lost",
+            "same loss",
+            "same amount of energy",
+            "energy lost is the same",
+            "loss is the same",
+            "same in both",
+            "equal heat loss"
+          ]
+        },
+        {
+          "text": "Subtracting the two energy equations cancels the loss, leaving (P₁ − P₂) t = (m₁ − m₂) L, so L = (P₁ − P₂) t ÷ (m₁ − m₂).",
+          "any": [
+            "subtract",
+            "cancel",
+            "(p₁ − p₂)",
+            "p₁ − p₂",
+            "eliminat"
+          ]
+        }
+      ],
+      "model": "In each run, electrical energy P t equals m L plus the energy lost. The two runs last the same time with the water boiling at the same temperature in the same apparatus, so the energy lost is the same in both. Subtracting the two equations cancels it, leaving (P₁ − P₂) t = (m₁ − m₂) L, so L = (P₁ − P₂) t ÷ (m₁ − m₂).",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The marks are for two runs, the same loss in each, and the subtraction. Answers that say the heat loss is \"small\" or \"ignored\" do not explain the method."
+    },
+    {
+      "id": "phy-a2-practical-latent-heat-10",
+      "type": "short",
+      "q": "A student measures the specific latent heat of vaporisation by boiling water with an immersion heater on a top-pan balance. Suggest three precautions that improve the accuracy of the result.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A valid precaution with the improvement it makes, for example: the heater is fully covered by water, so that it does not overheat and all of its energy goes into the water.",
+          "any": [
+            "fully covered",
+            "fully immersed",
+            "fully submerged",
+            "submerged",
+            "under the water",
+            "heater covered",
+            "heater is covered"
+          ]
+        },
+        {
+          "text": "A second, different valid precaution with its reason, for example: start timing only when the water is boiling steadily, so that no energy goes into warming the water; or lag the container or use a lid to reduce heat loss.",
+          "any": [
+            "boiling steadily",
+            "steady boil",
+            "already boiling",
+            "lag",
+            "insulat",
+            "lid"
+          ]
+        },
+        {
+          "text": "A third, different valid precaution with its reason, for example: keep the voltage and current constant, or run for long enough to lose a large mass of water, so that the percentage uncertainty in the mass is small.",
+          "any": [
+            "constant current",
+            "constant voltage",
+            "constant power",
+            "keep v and i",
+            "large mass",
+            "longer time",
+            "long time"
+          ]
+        }
+      ],
+      "model": "Make sure the heater is fully covered by water, so that it does not overheat. Start timing only when the water is boiling steadily, so that no energy goes into warming the water. Lag the container, keep the current and voltage constant and run for long enough that a large mass is lost, which makes the percentage uncertainty in the mass small.",
+      "command": "suggest",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "Any three different precautions, each linked to the improvement it makes, earn one mark each. \"Be careful\" is not credited."
+    }
+  ]
+}

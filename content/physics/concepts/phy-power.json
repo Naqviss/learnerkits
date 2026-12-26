@@ -1,0 +1,432 @@
+{
+  "id": "phy-power",
+  "title": "Power",
+  "level": "igcse",
+  "summary": "Define power as the rate of transferring energy, calculate it from work done or energy and time, and handle kW, MW and minutes with confidence.",
+  "sections": [
+    {
+      "heading": "Power is the rate of transferring energy",
+      "body": "Two students can do exactly the same job and yet one of them does it much faster. A lift that raises a load in 10 s and one that raises the same load in 20 s both do the same amount of work, but the first one is more powerful. **Power** is the rate at which energy is transferred, or the rate at which work is done:\n\n**power = energy transferred ÷ time taken**\n\n**power = work done ÷ time taken**\n\n**P = E ÷ t = W ÷ t**\n\nPower is measured in **watts (W)**. One watt is a transfer of one joule each second: 1 W = 1 J s⁻¹. A 60 W lamp transfers 60 J from the electrical supply every second. Energy or work is measured in joules (J) and time in seconds (s)."
+    },
+    {
+      "heading": "Rearranging the equation",
+      "body": "The equation links three quantities, so you can find any one of them from the other two:\n\n- **P = E ÷ t** to find the power (use W in place of E for work done).\n- **E = P × t** to find the energy transferred. A 2000 W kettle transfers 2000 J each second, so in 60 s it transfers 120 000 J.\n- **t = E ÷ P** to find the time. A motor with a power of 500 W takes 10 s to transfer 5000 J.\n\nThe triangle method works, but you must be sure of the picture: a high power with a short time and a low power with a long time can transfer exactly the same energy. A powerful device does not necessarily transfer more energy in total, only more energy per second.\n\nPower also fits with the work equations you already know. For a motor that lifts a load at a steady speed, the work done is the gain in gravitational potential energy, m × g × h, so the useful power is m × g × h ÷ t."
+    },
+    {
+      "heading": "Units and conversions",
+      "body": "The base equation needs energy in joules and time in seconds. Convert before you calculate:\n\n- 1 kilowatt (kW) = 1000 W, so 2.5 kW = 2500 W.\n- 1 megawatt (MW) = 1 000 000 W = 1000 kW. A power station might have an output of hundreds of megawatts.\n- 1 kilojoule (kJ) = 1000 J and 1 megajoule (MJ) = 1 000 000 J.\n- 1 minute = 60 s and 1 hour = 3600 s.\n\nThe commonest error is to use minutes or hours directly in the equation. If you give the time in minutes, you get a power in joules per minute, which is not a watt.\n\nElectricity is sold in **kilowatt-hours (kW h)**, which is a unit of energy: the energy transferred by a device with a power of 1 kW in 1 hour. Since 1 kW = 1000 J s⁻¹ and 1 h = 3600 s, 1 kW h = 3 600 000 J. Do not confuse it with a unit of power."
+    },
+    {
+      "heading": "Power of people, motors and lifts",
+      "body": "A person who climbs stairs does work against gravity. To find their power, work out the gain in gravitational potential energy and divide by the time taken. A person of mass 60 kg who climbs a vertical height of 3.0 m in 4.5 s does 60 × 10 × 3.0 = 1800 J of work and so has a power output of 400 W for that burst. People can sustain about 100 W for a long time, and several hundred watts for a few seconds, so a short sprint up stairs gives a larger power than a long walk up the same stairs.\n\nIn a motor or lift, the output power is the rate at which useful work is done on the load. If the motor is not perfectly efficient, the electrical input power must be greater than the output power. The ratio of the two is the efficiency.\n\nFor the climbing person, the vertical height is what matters, and not the distance walked along the stairs. The mass is also in kg, and weight is m × g."
+    },
+    {
+      "heading": "Power ratings of appliances",
+      "body": "The power rating printed on an appliance says how many joules it transfers every second when it is working normally. A kettle rated at 2.0 kW transfers 2000 J each second, a hair dryer rated at 1.5 kW slightly less, and a modern LED lamp may be rated at about 10 W.\n\nA higher power rating means a faster rate of energy transfer, not a better appliance. A 3 kW heater warms a room faster than a 1 kW heater, and a 2.0 kW kettle boils the same amount of water more quickly than a 1.0 kW kettle, because it transfers twice as much energy every second. But if the two appliances are used for the same time, the higher-powered one costs more to run, because the energy that you pay for is power × time.\n\nTwo appliances that give the same useful output may have very different power ratings. A 10 W LED lamp can give the same amount of light as a 60 W filament lamp, because more of its input power is transferred as light. It transfers one sixth of the energy every second from the electricity supply, so it is cheaper to run."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Power from work done",
+      "problem": "A student of mass 60 kg runs up a flight of stairs with a vertical height of 3.0 m in 4.5 s. Calculate the student's power. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Work done = gain in gravitational potential energy = m × g × h",
+        "W = 60 × 10 × 3.0 = 1800 J",
+        "P = W ÷ t = 1800 ÷ 4.5",
+        "P = 400 W"
+      ],
+      "answer": "400 W"
+    },
+    {
+      "title": "Energy from power, with unit conversions",
+      "problem": "A kettle has a power rating of 2.0 kW. It is switched on for 3.0 minutes. Calculate the energy that it transfers, in kJ.",
+      "steps": [
+        "P = 2.0 kW = 2000 W",
+        "t = 3.0 minutes = 3.0 × 60 = 180 s",
+        "E = P × t = 2000 × 180 = 360 000 J",
+        "E = 360 000 ÷ 1000 = 360 kJ"
+      ],
+      "answer": "360 kJ"
+    }
+  ],
+  "mistakes": [
+    "Power is the same as energy or work. → Energy is measured in joules; power is the rate of transfer, in joules per second (watts). A powerful machine transfers energy quickly.",
+    "Putting the time in minutes or hours into P = E ÷ t. → The watt is a joule per second. Convert minutes and hours to seconds first. 1 minute = 60 s, 1 hour = 3600 s.",
+    "Forgetting to convert kW or MW to W. → 1 kW = 1000 W and 1 MW = 1 000 000 W. If the energy is in joules and the time in seconds, the power must be in watts.",
+    "A more powerful device always uses more energy. → It transfers more energy per second. The total energy also depends on how long it is on. A 2 kW kettle used for 1 minute transfers less energy than a 100 W lamp left on for 2 hours.",
+    "Using the length of the stairs, not the vertical height, in m × g × h. → Gravitational potential energy depends on the vertical rise only.",
+    "A kilowatt-hour is a unit of power. → It is a unit of energy. 1 kW h = 3 600 000 J. The kilowatt is the unit of power."
+  ],
+  "glossary": [
+    {
+      "term": "power",
+      "definition": "The rate at which energy is transferred, or at which work is done: power = energy transferred ÷ time taken.",
+      "markScheme": "Say \"rate\" or \"energy ÷ time\". \"The energy used\" without a time is wrong."
+    },
+    {
+      "term": "watt",
+      "definition": "The unit of power. One watt is a rate of transfer of one joule per second.",
+      "markScheme": "Give the unit as W, equivalent to J s⁻¹. Do not write that a watt is an amount of energy."
+    },
+    {
+      "term": "kilowatt",
+      "definition": "A unit of power equal to 1000 watts.",
+      "markScheme": "Say 1 kW = 1000 W. Do not confuse it with the kilowatt-hour, which is a unit of energy."
+    },
+    {
+      "term": "kilowatt-hour",
+      "definition": "A unit of energy: the energy transferred by a 1 kW device in 1 hour, equal to 3 600 000 J.",
+      "markScheme": "Say that it is a unit of energy and give power × time. \"A kilowatt-hour is a unit of power\" loses the mark."
+    },
+    {
+      "term": "power rating",
+      "definition": "The power of an appliance when it is working normally, which tells you how many joules it transfers each second.",
+      "markScheme": "Say \"energy transferred per second\". Do not say that it tells you how much energy the appliance uses in total."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the power of a person climbing stairs",
+    "steps": [
+      {
+        "do": "Measure the mass of the student on bathroom scales, in kg. Convert the reading to a weight with W = m × g if needed, using g = 10 N kg⁻¹.",
+        "why": "The work done against gravity depends on the weight, so the mass must be accurate to about 0.5 kg or better."
+      },
+      {
+        "do": "Measure the vertical height of one step with a ruler (to the nearest millimetre) and count the number of steps. Multiply to give the total vertical height h.",
+        "why": "Only the vertical rise matters for the gain in gravitational potential energy. Using a whole flight gives a bigger height and a smaller percentage uncertainty than using one step."
+      },
+      {
+        "do": "A partner times the student climbing the flight at a fast, steady pace, using a stopwatch. The student starts when the timer says go and the timer stops when the student reaches the top.",
+        "why": "Power is energy ÷ time, so the time must be measured. A steady pace gives a power that is the same over the whole climb."
+      },
+      {
+        "do": "Calculate the work done, W = m × g × h, and the power, P = W ÷ t.",
+        "why": "These give the average power over the climb. Working in joules and seconds gives the answer in watts."
+      },
+      {
+        "do": "Repeat three times with a rest between runs and take the mean. Then repeat with a rucksack of known mass.",
+        "why": "Repeating reduces random error from the human reaction in starting and stopping the stopwatch. The extra mass is a variable to be tested."
+      },
+      {
+        "do": "State the main sources of error and how they could be reduced: the stopwatch reaction time (use a longer flight so that it is a smaller fraction of the time) and measuring h (measure a number of steps and divide).",
+        "why": "A reaction time of about 0.2 s is a larger percentage of a short time. A longer flight makes the effect smaller."
+      },
+      {
+        "do": "Do the experiment on dry, uncluttered stairs, and do not run the whole flight if you have any medical condition that could make it unsafe. Do not allow anyone to be put under pressure to go faster.",
+        "why": "Running on stairs risks falls, and strenuous exercise is a risk for some people."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-power-01",
+      "type": "mcq",
+      "q": "Which quantity is equivalent to one watt?",
+      "options": [
+        "One joule",
+        "One joule multiplied by one second",
+        "One joule per second",
+        "One newton multiplied by one metre"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Power is the rate of energy transfer, so a watt is a joule per second. A joule is the unit of energy, and a newton multiplied by a metre is also a joule. Joule × second is not a unit of power."
+    },
+    {
+      "id": "phy-power-02",
+      "type": "mcq",
+      "q": "Two students of the same mass climb the same flight of stairs. Student X takes 6 s and student Y takes 12 s. Which statement is correct?",
+      "options": [
+        "They do the same work, and X has twice the power of Y",
+        "X does twice the work of Y, and has twice the power",
+        "They do the same work and have the same power",
+        "They do the same work, and Y has twice the power of X"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The work done is m g h for both, which is the same. Power is work ÷ time, so the student who takes half the time has twice the power. The mistake is to think that more power means more work."
+    },
+    {
+      "id": "phy-power-03",
+      "type": "mcq",
+      "q": "Which appliance transfers the most energy in total? (Take 1 kW = 1000 W.)",
+      "options": [
+        "A 2.0 kW heater on for 5.0 minutes",
+        "An 800 W iron on for 10 minutes",
+        "A 1.5 kW toaster on for 6.0 minutes",
+        "A 60 W lamp left on for 3.0 hours"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The energies are: lamp 60 × 10 800 = 648 kJ; heater 2000 × 300 = 600 kJ; iron 800 × 600 = 480 kJ; toaster 1500 × 360 = 540 kJ. The lamp transfers the most, even though it has the lowest power, because it is on for far longer. The tempting answer is the heater, since it has the highest power."
+    },
+    {
+      "id": "phy-power-04",
+      "type": "numeric",
+      "q": "An electric motor transfers 4500 J of energy in 30 s. Calculate its power.",
+      "answer": 150.0,
+      "unit": "W",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "P = E ÷ t",
+        "P = 4500 ÷ 30",
+        "P = 150 W"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Power is energy divided by time. The time is already in seconds, so the answer is in watts.",
+      "hints": [
+        "Which equation links power, energy and time?"
+      ]
+    },
+    {
+      "id": "phy-power-05",
+      "type": "numeric",
+      "q": "A hair dryer has a power of 1.8 kW and is used for 2.5 minutes. Calculate the energy that it transfers. Give your answer in kJ.",
+      "answer": 270.0,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "P = 1.8 kW = 1800 W and t = 2.5 × 60 = 150 s",
+        "E = P × t = 1800 × 150 = 270 000 J",
+        "E = 270 kJ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert the power to watts and the time to seconds, then multiply. Using 2.5 minutes directly would give an energy 60 times too small.",
+      "hints": [
+        "Change the time into seconds.",
+        "Energy = power × time."
+      ]
+    },
+    {
+      "id": "phy-power-06",
+      "type": "numeric",
+      "q": "A student of mass 50 kg runs up a flight of stairs with a vertical height of 4.2 m in 5.0 s. Calculate the student's average power. (g = 10 N kg⁻¹)",
+      "answer": 420.0,
+      "unit": "W",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Work done = m × g × h = 50 × 10 × 4.2 = 2100 J",
+        "P = W ÷ t = 2100 ÷ 5.0",
+        "P = 420 W"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The work done is the gain in gravitational potential energy, and the power is that divided by the time.",
+      "hints": [
+        "First work out the work done against gravity.",
+        "Divide the work done by the time."
+      ]
+    },
+    {
+      "id": "phy-power-07",
+      "type": "numeric",
+      "q": "A lift of total mass 900 kg is raised through a vertical height of 24 m in 30 s at a steady speed. Calculate the useful power output of the lift motor. Give your answer in kW. (g = 10 N kg⁻¹)",
+      "answer": 7.2,
+      "unit": "kW",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Work done = m × g × h = 900 × 10 × 24 = 216 000 J",
+        "P = W ÷ t = 216 000 ÷ 30 = 7200 W",
+        "P = 7.2 kW"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "At a steady speed the motor does work equal to the gain in gravitational potential energy. Dividing by the time gives the power in watts, and dividing by 1000 gives kilowatts.",
+      "hints": [
+        "The work done is the gain in gravitational potential energy.",
+        "Divide by 1000 to change W into kW."
+      ]
+    },
+    {
+      "id": "phy-power-08",
+      "type": "numeric",
+      "q": "A crane motor has a useful power output of 12 kW. Calculate how long it takes to lift a load of mass 1500 kg through a vertical height of 20 m at a steady speed. (g = 10 N kg⁻¹)",
+      "answer": 25.0,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Work done on the load = m × g × h = 1500 × 10 × 20 = 300 000 J",
+        "Power = 12 kW = 12 000 W",
+        "t = W ÷ P = 300 000 ÷ 12 000",
+        "t = 25 s"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Rearrange P = W ÷ t to give t = W ÷ P. The power must be in watts, so 12 kW becomes 12 000 W. Using 12 would give a time 1000 times too long.",
+      "hints": [
+        "Find the work needed to lift the load.",
+        "Convert the power to watts.",
+        "Rearrange P = W ÷ t to find t."
+      ]
+    },
+    {
+      "id": "phy-power-09",
+      "type": "short",
+      "q": "Explain why a 2.0 kW kettle boils a full kettle of water faster than a 1.0 kW kettle that contains the same amount of water at the same starting temperature.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The 2.0 kW kettle transfers energy at a greater rate (twice as much energy every second).",
+          "any": [
+            "greater rate",
+            "higher rate",
+            "faster rate",
+            "twice as much energy every second",
+            "twice as much energy each second",
+            "twice as much energy per second",
+            "more energy per second",
+            "more energy every second",
+            "more energy each second",
+            "2000 j"
+          ]
+        },
+        {
+          "text": "The same amount of energy is needed to heat the water to boiling, so the higher-power kettle takes less time.",
+          "any": [
+            "same energy",
+            "same amount of energy",
+            "same quantity of energy",
+            "same total energy",
+            "energy needed is the same",
+            "energy required is the same",
+            "needs the same energy",
+            "same energy is needed",
+            "same energy is required"
+          ]
+        }
+      ],
+      "model": "Power is the rate of energy transfer. The 2.0 kW kettle transfers twice as much energy every second as the 1.0 kW kettle. The same energy is needed to heat the same water to the same temperature, so the more powerful kettle takes half the time.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link power to the rate of transfer and say that the energy needed is the same. The usual slip is to say that the more powerful kettle \"uses more energy\" overall."
+    },
+    {
+      "id": "phy-power-10",
+      "type": "short",
+      "q": "Two students of equal mass run up the same flight of stairs. Student A takes 5.0 s and student B takes 8.0 s. Compare the work done and the power of the two students.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The work done is the same for both, because they have the same weight and the same height gain.",
+          "any": [
+            "same work",
+            "work is the same",
+            "equal work",
+            "same weight",
+            "same height",
+            "work done is the same"
+          ]
+        },
+        {
+          "text": "Power = work done ÷ time taken.",
+          "any": [
+            "work ÷ time",
+            "work done ÷ time",
+            "work divided by time",
+            "work / time",
+            "energy ÷ time",
+            "p = w ÷ t",
+            "rate"
+          ]
+        },
+        {
+          "text": "Student A takes the shorter time, so A has the greater power.",
+          "any": [
+            "a has the greater",
+            "a has more",
+            "a has a higher",
+            "a has a greater",
+            "a has greater",
+            "a is more powerful",
+            "a's power is greater",
+            "shorter time",
+            "less time",
+            "greater power",
+            "more power",
+            "higher power"
+          ]
+        }
+      ],
+      "model": "Both students have the same weight and climb the same height, so they do the same work, m g h. Power is work done ÷ time. Student A takes a shorter time, so A has the greater power.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for the work being equal, one for the power equation, and one for the conclusion about A. Students sometimes say that A does more work because A is faster: the work is the same, but the rate is higher."
+    },
+    {
+      "id": "phy-power-11",
+      "type": "short",
+      "q": "A 60 W filament lamp and a 10 W LED lamp give the same amount of light. Explain why the LED lamp is cheaper to run.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The power rating tells us the energy transferred each second: the LED lamp transfers 10 J each second and the filament lamp 60 J each second.",
+          "any": [
+            "energy each second",
+            "energy per second",
+            "joules per second",
+            "j s",
+            "energy every second",
+            "rate of energy",
+            "10 j",
+            "60 j"
+          ]
+        },
+        {
+          "text": "The LED lamp therefore takes less energy from the electricity supply to give the same light, because it wastes less energy as thermal energy (more efficient).",
+          "any": [
+            "less energy",
+            "uses less",
+            "more efficient",
+            "wastes less",
+            "less wasted",
+            "less thermal",
+            "less heat"
+          ]
+        },
+        {
+          "text": "The cost of electricity depends on the energy used (power × time), so the lamp that uses less energy costs less to run.",
+          "any": [
+            "cost",
+            "pay",
+            "bill",
+            "energy used",
+            "power × time",
+            "power x time",
+            "kw h",
+            "kilowatt"
+          ]
+        }
+      ],
+      "model": "The power rating is the energy transferred every second. The LED lamp takes 10 J each second from the supply and the filament lamp takes 60 J, but both give the same light, so the LED lamp is more efficient and wastes much less energy. Electricity is paid for by the energy used, which is power × time, so the LED lamp is cheaper to run.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three steps: what the power rating means, why less energy is needed for the same light, and the link to cost. Saying that the LED is \"more powerful\" is wrong, as it has the smaller power rating."
+    }
+  ]
+}

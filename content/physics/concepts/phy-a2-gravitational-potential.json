@@ -1,0 +1,356 @@
+{
+  "id": "phy-a2-gravitational-potential",
+  "title": "Gravitational potential and potential energy",
+  "level": "a2",
+  "summary": "Use φ = −G M ÷ r to find potential and potential energy changes, interpret potential–distance graphs and equipotentials, link potential gradient to field strength, and calculate escape velocity.",
+  "sections": [
+    {
+      "heading": "Gravitational potential",
+      "body": "The gravitational field strength tells you the force per kilogram at a point. The **gravitational potential** φ (phi) tells you about energy. The gravitational potential at a point is the work done per unit mass in bringing a small test mass from infinity to that point. Infinity, far from every mass, is the place where the potential is taken to be zero. The unit is the joule per kilogram, J kg⁻¹.\n\nFor a point mass or a spherical mass M, at a distance r from its centre,\n\n**φ = −G M ÷ r**\n\nThe potential is negative. The reason is that gravity is attractive. As a test mass moves in from infinity, the field does positive work on it, so the work done by an outside agent is negative: energy has to be supplied to take the mass back out to infinity. The nearer to the mass you are, the more negative the potential. At the surface of the Earth φ = −6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ 6.37 × 10⁶ = −6.25 × 10⁷ J kg⁻¹, and at a great distance it has risen towards zero.\n\nPotential is a scalar, so potentials from several bodies are added as ordinary numbers, with signs. The change in potential between two points does not depend on the path taken."
+    },
+    {
+      "heading": "Gravitational potential energy and work done",
+      "body": "A mass m at a point where the potential is φ has gravitational potential energy\n\n**E(p) = m φ = −G M m ÷ r**\n\nThis is the work done by an external agent in bringing m from infinity to that point. When a mass moves between two points, the change in its potential energy is ΔE = m Δφ. Moving from r₁ out to r₂ (larger) the change is\n\nΔE = G M m × (1 ÷ r₁ − 1 ÷ r₂)\n\nwhich is positive, because the energy of the mass has become less negative. This is the work an external force must do to move the mass slowly from r₁ to r₂ with no change in its kinetic energy, and the same amount is gained as potential energy. A satellite changing between two circular orbits is different: its kinetic energy falls as its potential energy rises, so the energy its engines must supply is the change in total energy, which is half of this value (the orbits lesson shows why).\n\nNear the surface the formula reduces to the familiar one. If r₂ − r₁ = Δh is small, then 1 ÷ r₁ − 1 ÷ r₂ = Δh ÷ (r₁ r₂), which is close to Δh ÷ R². So ΔE ≈ G M m Δh ÷ R² = m g Δh. This approximation assumes g is constant. For large heights g falls, so m g Δh overestimates the change in energy, and the full expression has to be used.\n\nBe careful with signs and with the word \"potential\". The potential is energy per unit mass, in J kg⁻¹. The potential energy is that multiplied by the mass, in J."
+    },
+    {
+      "heading": "Graphs, field strength and equipotentials",
+      "body": "A graph of potential φ against distance r from the centre of a planet starts at the surface at a large negative value and rises, getting flatter, as r increases, approaching zero but never reaching it. Its gradient at any point is the field strength there. Since φ = −G M ÷ r, the gradient is G M ÷ r², which is the magnitude of g. In general\n\n**g = −Δφ ÷ Δr**\n\nThe minus sign shows that the field points in the direction in which the potential falls, which is towards the mass. The graph is steep near the surface, where the field is strong, and flat far away, where the field is weak. In a uniform field, such as near the Earth's surface, φ changes linearly with height: Δφ = g Δh.\n\nAn **equipotential** is a surface on which the potential has the same value everywhere. Around a point mass, the equipotentials are concentric spheres. The field lines are always perpendicular to the equipotentials, because the field has no component along a surface of constant potential. No work is done in moving a mass along an equipotential, since Δφ = 0. Moving between equipotential surfaces needs work, whatever path is taken. Equipotentials that are close together show a strong field."
+    },
+    {
+      "heading": "Escape velocity",
+      "body": "The **escape velocity** is the minimum speed with which an object must be projected from the surface of a planet so that it can reach infinity, ignoring air resistance and other bodies. At infinity it arrives with zero speed, so its total energy there is zero. At the surface the total energy must be zero too:\n\n½ m v² − G M m ÷ R = 0\n\nand therefore\n\n**v = √(2 G M ÷ R) = √(2 g R)**\n\nThe mass of the projectile cancels, so every object needs the same launch speed. For the Earth, v = √(2 × 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ 6.37 × 10⁶) = 1.12 × 10⁴ m s⁻¹, or 11.2 km s⁻¹. For the Moon it is only about 2.4 km s⁻¹. The direction of launch does not matter for the size of the speed required. A rocket under continuous thrust does not need to reach this speed at launch.\n\nIf the launch speed is less than the escape velocity, the object rises to a greatest distance and then falls back. Applying conservation of energy between the surface and the highest point, where the speed is zero, gives that distance: ½ v² − G M ÷ R = −G M ÷ r(max). Planets and moons with a low escape velocity cannot keep an atmosphere easily, because the fastest gas molecules can leave."
+    },
+    {
+      "heading": "Solving problems",
+      "body": "Begin by choosing between three types of question. If you are asked for a potential, use φ = −G M ÷ r, and remember the minus sign and that r is from the centre. If you are asked for the increase in potential energy (or the work done in lifting a mass slowly), use ΔE = m Δφ = G M m (1 ÷ r₁ − 1 ÷ r₂), unless the change in height is small enough for m g Δh. If you are asked for a speed, use energy conservation: kinetic energy gained or lost is equal to the potential energy lost or gained.\n\nWork in SI units, and add the radius of the planet to any height. A quick sense check: raising a 500 kg mass from the Earth's surface to a height of 400 km increases its gravitational potential energy by about 1.8 × 10⁹ J, and the potential at the surface of the Earth, −6.25 × 10⁷ J kg⁻¹, means that every kilogram would need about 62 MJ to be taken all the way to infinity. Giving a potential energy a positive sign for a mass near a planet is a sign that something has gone wrong."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Raising a satellite from the surface to 400 km",
+      "problem": "Calculate the increase in gravitational potential energy of a 500 kg satellite lifted from the surface of the Earth to a height of 400 km. Compare it with the value of m g Δh. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m; g = 9.81 N kg⁻¹)",
+      "steps": [
+        "r₁ = 6.37 × 10⁶ m and r₂ = 6.77 × 10⁶ m; G M = 3.982 × 10¹⁴ N m² kg⁻¹",
+        "ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂) = 3.982 × 10¹⁴ × 500 × (1.570 × 10⁻⁷ − 1.477 × 10⁻⁷)",
+        "ΔE = 1.85 × 10⁹ J",
+        "m g Δh = 500 × 9.81 × 4.00 × 10⁵ = 1.96 × 10⁹ J, which is 6.2 % too large because g falls with height"
+      ],
+      "answer": "1.8 × 10⁹ J (m g Δh would give 2.0 × 10⁹ J)"
+    },
+    {
+      "title": "Escape velocity from the Moon",
+      "problem": "Calculate the escape velocity from the surface of the Moon. (mass of the Moon = 7.35 × 10²² kg; radius of the Moon = 1.74 × 10⁶ m; G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+      "steps": [
+        "The total energy needed is zero at the surface: ½ m v² = G M m ÷ R",
+        "v = √(2 G M ÷ R)",
+        "v = √(2 × 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ 1.74 × 10⁶) = √5.635 × 10⁶",
+        "v = 2.37 × 10³ m s⁻¹ = 2.37 km s⁻¹"
+      ],
+      "answer": "2.37 km s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Writing the gravitational potential as positive. → φ = −G M ÷ r is negative everywhere, because it is zero at infinity and the potential falls as a mass moves closer. A positive value for a mass near a planet signals an error.",
+    "Using m g Δh for a large change in height. → g is constant only close to the surface. For a satellite, use ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂), which allows for the fall in g.",
+    "Confusing potential and potential energy. → Potential is energy per unit mass, in J kg⁻¹. Potential energy is the potential times the mass, in J.",
+    "Using the height above the surface for r. → r is the distance from the centre of the planet, so add the radius of the planet to the height.",
+    "Saying a mass in a higher orbit has less potential energy because it is further away. → The potential energy is less negative farther away, so it has more. It is zero at infinity and rises towards it.",
+    "Thinking the escape velocity depends on the mass of the object. → The mass cancels in ½ m v² = G M m ÷ R. A feather and a spacecraft need the same launch speed."
+  ],
+  "glossary": [
+    {
+      "term": "gravitational potential",
+      "definition": "The work done per unit mass in bringing a small mass from infinity to that point; φ = −G M ÷ r, in J kg⁻¹.",
+      "markScheme": "Say work done per unit mass, bringing a small mass from infinity (where the potential is zero). It is negative for an attractive field."
+    },
+    {
+      "term": "gravitational potential energy",
+      "definition": "The work done in bringing a mass from infinity to a point in the field, E = m φ = −G M m ÷ r.",
+      "markScheme": "Say energy of a mass because of its position in a gravitational field, equal to mφ, which is negative with zero at infinity."
+    },
+    {
+      "term": "equipotential",
+      "definition": "A surface on which the gravitational potential has the same value at every point; no work is done in moving a mass along it.",
+      "markScheme": "Say the potential is the same at all points on the surface, with field lines perpendicular to it. It is not a line along which the field is constant."
+    },
+    {
+      "term": "escape velocity",
+      "definition": "The minimum speed at which an object must be projected from the surface of a planet to reach infinity, v = √(2 G M ÷ R).",
+      "markScheme": "Say the minimum speed to escape to infinity from the surface (ignoring air resistance); it does not depend on the mass of the object."
+    },
+    {
+      "term": "potential gradient",
+      "definition": "The rate of change of potential with distance, Δφ ÷ Δr; its magnitude is the gravitational field strength.",
+      "markScheme": "Say Δφ ÷ Δr (gradient of the potential–distance graph), and link it to the field strength with g = −Δφ ÷ Δr."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-gravitational-potential-01",
+      "type": "mcq",
+      "q": "Why is the gravitational potential near a planet negative?",
+      "options": [
+        "The gravitational force between masses is repulsive",
+        "The distance r is measured inwards from infinity, so it is negative",
+        "It is defined as zero at infinity, and the field does positive work as a mass moves in, so the potential falls below zero",
+        "The mass of the planet is taken as negative in the formula"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Gravity is attractive, so energy must be supplied to pull a mass away to infinity, where the potential is taken as zero. The potential nearer the planet is lower than zero. The force is not repulsive, and r in φ = −G M ÷ r is a positive distance."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-02",
+      "type": "mcq",
+      "q": "A satellite is moved from a low circular orbit to a higher one. What happens to its gravitational potential energy?",
+      "options": [
+        "It increases, because it becomes less negative",
+        "It decreases, because the satellite is further from the Earth",
+        "It becomes more negative, because the satellite gains energy",
+        "It stays the same, because the satellite's mass is unchanged"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "E = −G M m ÷ r rises towards zero as r increases, so the potential energy increases. Saying the energy decreases because the force is weaker is the error here. The energy rises because work must be done against the attraction."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-03",
+      "type": "mcq",
+      "q": "A graph of gravitational potential φ against distance r from the centre of a planet is drawn for r larger than the radius of the planet. What does the gradient of the graph at a point represent?",
+      "options": [
+        "The gravitational potential at that point",
+        "The magnitude of the gravitational field strength at that point",
+        "The gravitational constant G",
+        "The gravitational potential energy of the planet"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "g = −Δφ ÷ Δr, so the gradient has the magnitude of the field strength. Here φ = −G M ÷ r has a gradient of +G M ÷ r², which is g. The value of φ at a point, not the gradient of the graph, gives the potential."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-04",
+      "type": "mcq",
+      "q": "Planet P has four times the mass of planet Q and the same radius. How does the escape velocity of P compare with that of Q?",
+      "options": [
+        "It is four times as large",
+        "It is √2 times as large",
+        "It is the same",
+        "It is twice as large"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "v = √(2 G M ÷ R), so v is proportional to √M. Four times the mass gives √4 = 2 times the escape velocity. Choosing four forgets the square root."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-05",
+      "type": "numeric",
+      "q": "Calculate the gravitational potential at a distance of 1.0 × 10⁷ m from the centre of the Earth. Include the sign. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg) Give your answer in standard form, for example −2.5 × 10⁶ or -2.5e6.",
+      "answer": -39819900.0,
+      "unit": "J kg⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "φ = −G M ÷ r",
+        "φ = −6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ 1.0 × 10⁷",
+        "φ = −3.98 × 10⁷ J kg⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use φ = −G M ÷ r.",
+        "Remember the minus sign."
+      ],
+      "why": "Substitute into φ = −G M ÷ r. The answer must be negative. Leaving out the sign would suggest the potential is above that at infinity."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-06",
+      "type": "numeric",
+      "q": "Calculate the increase in the gravitational potential energy of a satellite of mass 1200 kg when it moves from a circular orbit of radius 7.0 × 10⁶ m to one of radius 4.22 × 10⁷ m, both radii measured from the centre of the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg) Give your answer in standard form, for example 1.5 × 10⁹ or 1.5e9.",
+      "answer": 56939491401.4895,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂)",
+        "ΔE = 3.982 × 10¹⁴ × 1200 × (1 ÷ 7.0 × 10⁶ − 1 ÷ 4.22 × 10⁷)",
+        "ΔE = 4.778 × 10¹⁷ × 1.192 × 10⁻⁷ = 5.69 × 10¹⁰ J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂).",
+        "Both radii are from the centre of the Earth."
+      ],
+      "why": "The change in potential energy is G M m times the difference in 1 ÷ r. It is positive because the satellite ends at a higher, less negative potential energy. Using m g Δh would be badly wrong at this distance. The energy the engines supply to change orbit is the change in total energy, which is half of this value."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-07",
+      "type": "numeric",
+      "q": "Calculate the escape velocity from the surface of the Earth in km s⁻¹. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m)",
+      "answer": 11.18137889121678,
+      "unit": "km s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = √(2 G M ÷ R)",
+        "v = √(2 × 3.982 × 10¹⁴ ÷ 6.37 × 10⁶) = √1.250 × 10⁸",
+        "v = 1.118 × 10⁴ m s⁻¹ = 11.2 km s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The kinetic energy must equal the potential energy deficit: ½ v² = G M ÷ R.",
+        "Convert m s⁻¹ to km s⁻¹ at the end."
+      ],
+      "why": "Set the kinetic energy at the surface equal to the magnitude of the potential energy per unit mass. The result is 11.2 km s⁻¹. Remember to divide by 1000 to convert to km s⁻¹."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-08",
+      "type": "numeric",
+      "q": "The gravitational field strength at the surface of Mars is 3.7 N kg⁻¹ and its radius is 3.39 × 10⁶ m. Calculate the escape velocity from the surface of Mars, in m s⁻¹, using g R rather than the mass. Give your answer in standard form, for example 7.5 × 10³ or 7.5e3.",
+      "answer": 5008.592616693835,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "g = G M ÷ R², so G M = g R²",
+        "v = √(2 G M ÷ R) = √(2 g R)",
+        "v = √(2 × 3.7 × 3.39 × 10⁶) = √2.509 × 10⁷ = 5.01 × 10³ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use g = G M ÷ R² to replace G M.",
+        "v = √(2 g R)."
+      ],
+      "why": "Substituting G M = g R² into the escape velocity gives v = √(2 g R), so the mass is not needed. This is about 5.0 km s⁻¹."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-09",
+      "type": "numeric",
+      "q": "A probe is launched from the surface of the Earth with a speed of 8.0 km s⁻¹, which is less than the escape velocity. Ignoring air resistance and the rotation of the Earth, calculate the greatest distance from the centre of the Earth that it reaches. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m) Give your answer in standard form, for example 2.2 × 10⁷ or 2.2e7.",
+      "answer": 13050734.10544405,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Energy at the surface = energy at the highest point: ½ v² − G M ÷ R = −G M ÷ r",
+        "½ × (8.0 × 10³)² = 3.2 × 10⁷ J kg⁻¹; G M ÷ R = 6.251 × 10⁷ J kg⁻¹",
+        "G M ÷ r = 6.251 × 10⁷ − 3.2 × 10⁷ = 3.051 × 10⁷, so r = 3.982 × 10¹⁴ ÷ 3.051 × 10⁷",
+        "r = 1.31 × 10⁷ m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the total energy per unit mass at the surface and at the highest point, where v = 0.",
+        "½ v² − G M ÷ R = −G M ÷ r.",
+        "Solve for r."
+      ],
+      "why": "Conservation of energy per unit mass gives the highest point where the kinetic energy has all become potential energy. The distance from the centre is about 13 000 km, which is about 6700 km above the surface. Subtracting the radius would give the height, which is not what is asked."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-10",
+      "type": "short",
+      "q": "Define the gravitational potential at a point in a gravitational field.",
+      "points": [
+        {
+          "text": "The work done per unit mass.",
+          "any": [
+            "per unit mass",
+            "per kg",
+            "unit mass",
+            "per kilogram",
+            "work done"
+          ]
+        },
+        {
+          "text": "In bringing a small test mass from infinity to that point (where the potential is zero).",
+          "any": [
+            "infinity",
+            "from infinity",
+            "infinitely far"
+          ]
+        }
+      ],
+      "model": "The gravitational potential at a point is the work done per unit mass in bringing a small mass from infinity to that point.",
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "define",
+      "why": "Both parts are needed: work per unit mass, and the journey from infinity. \"Energy at a point\" is not enough."
+    },
+    {
+      "id": "phy-a2-gravitational-potential-11",
+      "type": "short",
+      "q": "Near the surface of the Earth, the increase in gravitational potential energy of a mass m raised through a height Δh is m g Δh. Explain why this approximation is not suitable for a satellite raised through several thousand kilometres, and say which expression should be used instead.",
+      "points": [
+        {
+          "text": "The expression m g Δh assumes the field strength g is constant over the change in height.",
+          "any": [
+            "constant",
+            "uniform",
+            "same g",
+            "g is the same",
+            "assumes g"
+          ]
+        },
+        {
+          "text": "Over thousands of kilometres g decreases (as 1 ÷ r²), so m g Δh overestimates the energy change.",
+          "any": [
+            "decreases",
+            "falls",
+            "inverse square",
+            "inverse-square",
+            "1/r",
+            "1 ÷ r",
+            "overestimate",
+            "too large",
+            "weaker"
+          ]
+        },
+        {
+          "text": "Use ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂), or m Δφ with φ = −G M ÷ r.",
+          "any": [
+            "gmm",
+            "g m m",
+            "gm",
+            "1/r1",
+            "1/r₁",
+            "1 ÷ r",
+            "m δφ",
+            "mδφ",
+            "−gmm",
+            "- gmm",
+            "m × δφ",
+            "φ",
+            "potential"
+          ]
+        }
+      ],
+      "model": "The expression m g Δh assumes that g is constant. Over thousands of kilometres g falls as 1 ÷ r², so m g Δh overestimates the energy change. The correct expression is ΔE = G M m (1 ÷ r₁ − 1 ÷ r₂), which equals m Δφ with φ = −G M ÷ r.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "Three ideas: the approximation needs constant g, g actually falls with distance, and the replacement expression uses the potential φ = −G M ÷ r."
+    }
+  ]
+}

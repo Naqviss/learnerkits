@@ -11,11 +11,14 @@ import { bestFit, graphPoints, markPractical, practicalKinds, takeReading } from
 import { getSimulationCard, visibleSubjectSlugs } from "@/lib/subjects/catalog";
 import ExamPrepPage, { generateMetadata as generateExamPrepMetadata } from "@/app/[locale]/exam-prep/page";
 import { StudyView } from "@/components/exam-prep/ExamStudy";
+import { chemistrySyllabi, getStudySyllabus, leavesOf } from "@/lib/content/syllabus";
 import { getBoardSeo } from "@/lib/exam-prep/seo";
 import { legacyExamPrepRedirect, readStudyTarget, studyHref } from "@/lib/exam-prep/study";
 import AnyBoardPage, { generateMetadata as generateAnyBoardMetadata } from "@/app/[locale]/exam-prep/any-board/page";
 
 const asPhysics = { board: "cambridge", level: "as", subject: "physics" };
+const igcse = { board: "cambridge", level: "igcse", subject: "chemistry" };
+const chemistryIgcse = getStudySyllabus("chemistry", "cambridge", "igcse")!;
 
 describe("exam prep catalog", () => {
   it("links only to simulations that exist", () => {
@@ -37,16 +40,20 @@ describe("exam prep catalog", () => {
 
   it("maps courses to the right syllabus, code and verification status", () => {
     expect(syllabusKey(asPhysics)).toBe("cambridge_as_physics");
-    expect(getSyllabus(asPhysics)).toHaveLength(11);
-    expect(getSyllabus({ ...asPhysics, level: "a" })).toHaveLength(25);
+    // Physics trees come from content/physics: the AS tree is topics 1 to 11 plus the practical-skills unit.
+    expect(getSyllabus(asPhysics)).toHaveLength(12);
+    expect(getSyllabus({ ...asPhysics, level: "a" })).toHaveLength(26);
     expect(getSyllabus({ board: "pearson", level: "ias", subject: "physics" })).toHaveLength(3);
     expect(getSyllabus({ board: "pearson", level: "ial", subject: "physics" })).toHaveLength(6);
     expect(subjectCode(asPhysics)).toBe("9702");
     expect(subjectCode({ board: "aqa", level: "gcse", subject: "physics" })).toBe("8463");
     expect(courseTitle(asPhysics)).toBe("Cambridge AS Level Physics 9702");
     expect(isVerified(asPhysics)).toBe(true);
-    expect(isVerified({ board: "cambridge", level: "olevel", subject: "physics" })).toBe(false);
-    expect(isVerified({ board: "cambridge", level: "as", subject: "chemistry" })).toBe(false);
+    expect(isVerified({ board: "cambridge", level: "olevel", subject: "physics" })).toBe(true);
+    expect(isVerified({ board: "cambridge", level: "olevel", subject: "biology" })).toBe(false);
+    // Chemistry trees are written from each board's published specification, so every Chemistry course is verified.
+    expect(isVerified({ board: "cambridge", level: "as", subject: "chemistry" })).toBe(true);
+    expect(isVerified({ board: "pearson", level: "ial", subject: "chemistry" })).toBe(true);
     expect(isVerified({ board: "aqa", level: "as", subject: "physics" })).toBe(false);
     expect(isVerified({ board: "cambridge", level: "igcse", subject: "biology" })).toBe(false);
     // AQA and IB stay mapped in the catalog but are switched off on the site for now.
@@ -56,7 +63,7 @@ describe("exam prep catalog", () => {
 
   it("keeps two lessons free per syllabus", () => {
     const topics = getSyllabus(asPhysics);
-    expect(topics.filter((topic, index) => isFreeTopic(asPhysics, topic, index)).map((topic) => topic.name)).toEqual(["Kinematics", "Dynamics"]);
+    expect(topics.filter((topic, index) => isFreeTopic(asPhysics, topic, index)).map((topic) => topic.name)).toEqual(["Physical quantities and units", "Kinematics"]);
     for (const course of courses) expect(getSyllabus(course).filter((topic, index) => isFreeTopic(course, topic, index)), coursePath(course)).toHaveLength(2);
   });
 
@@ -70,7 +77,8 @@ describe("exam prep catalog", () => {
     expect(getPapers({ board: "pearson", level: "ias", subject: "physics" })?.papers).toHaveLength(3);
     expect(getPapers({ board: "ib", level: "dp-sl", subject: "physics" })).toBeNull();
     expect(paperCatalog.cambridge9702.map((paper) => paper.marks)).toEqual(["40 marks", "60 marks", "40 marks", "100 marks", "30 marks"]);
-    expect(courses.filter((course) => getPapers(course))).toHaveLength(4);
+    // Paper guides exist for Physics only (Chemistry has none yet).
+    expect(courses.filter((course) => getPapers(course)).every((course) => course.subject === "physics")).toBe(true);
   });
 });
 
@@ -178,52 +186,60 @@ describe("exam prep pages", () => {
     expect(html).toContain(`<dd>${courses.length}</dd>`);
   });
 
-  it("renders a free lesson in full in the signed-in study view", () => {
-    const html = study({ ...asPhysics, topic: "kinematics" });
-    expect(html).toContain("v = u + at");
-    expect(html).toContain("Kinematics explained simply");
-    expect(html).toContain(lessonDetail.kinematics.explain[0]);
-    expect(html).toContain("Common mistake");
-    expect(html).toContain("Try it: interactive simulation");
-    expect(html).toContain("Your understanding of this topic");
-    expect(html).toContain("Start the topic test");
-    expect(html).toContain("Ask the AI tutor about Kinematics");
-    expect(html.indexOf("explained simply")).toBeLessThan(html.indexOf("Try it: interactive simulation"));
-    expect(html.indexOf("Try it: interactive simulation")).toBeLessThan(html.indexOf("Topic test"));
-    expect(html.indexOf("Topic test")).toBeLessThan(html.indexOf("Ask the AI tutor"));
-    expect(html).toContain("/en/simulations/projectile-lab");
+  it("renders a free Chemistry subtopic in the signed-in study view", () => {
+    const leaf = leavesOf(chemistryIgcse)[0];
+    const html = study({ ...igcse, topic: leaf.slug });
+    expect(html).toContain(leaf.title);
+    expect(html).toContain(leaf.unit.title);
+    expect(html).toContain(amp(studyHref({ ...igcse, topic: leavesOf(chemistryIgcse)[1].slug })));
+    expect(html).toContain("Loading this lesson");
+    expect(html).not.toContain("part of Premium");
     expect(html).not.toContain("application/ld+json");
   });
 
-  it("soft-locks a Premium lesson but keeps the concept and lab link", () => {
-    const html = study({ ...asPhysics, topic: "waves" });
-    expect(html).toContain(lessonContent.waves.brief);
-    expect(html).toContain(lessonDetail.waves.explain[0]);
-    expect(html).not.toContain("Your understanding of this topic");
-    expect(html).toContain("/en/simulations/pendulum-physics");
+  it("soft-locks a Premium Chemistry subtopic", () => {
+    const leaf = leavesOf(chemistryIgcse)[4];
+    const html = study({ ...igcse, topic: leaf.slug });
+    expect(html).toContain(leaf.title);
     expect(html).toContain("part of Premium");
-    expect(html).not.toContain(lessonContent.waves.example);
+    expect(html).not.toContain("Loading this lesson");
   });
 
-  it("labels illustrative syllabi with a visible notice", () => {
-    expect(study({ board: "cambridge", level: "olevel", subject: "physics" })).toContain("Illustrative topic list");
+  it("opens Physics and Chemistry and locks Biology and Mathematics", () => {
+    const html = study({ board: "cambridge", level: "igcse" });
+    expect(html.match(/Locked · coming soon/g)).toHaveLength(2);
+    expect(html).toContain(amp(studyHref(igcse)));
+    expect(html).toContain(amp(studyHref({ board: "cambridge", level: "igcse", subject: "physics" })));
+    for (const subject of ["biology", "maths"]) expect(html).not.toContain(amp(studyHref({ board: "cambridge", level: "igcse", subject })));
+    // A Biology address falls back to the subject list instead of opening a course.
+    expect(study({ board: "cambridge", level: "as", subject: "biology", topic: "cell-structure" })).toContain("What subject are you studying?");
   });
 
-  it("lists topics with free and Premium badges and links to papers and practicals", () => {
-    const html = study(asPhysics);
-    for (const topic of getSyllabus(asPhysics)) expect(html).toContain(amp(studyHref({ ...asPhysics, topic: topic.slug })));
-    expect(html).toContain(amp(studyHref({ ...asPhysics, view: "papers" })));
-    expect(html.match(/>Free</g)).toHaveLength(2);
-    const papers = study({ ...asPhysics, view: "papers" });
-    expect(papers).toContain("Planning, Analysis and Evaluation");
-    expect(papers).toContain(studyHref({ practical: "pendulum" }));
-    expect(study({ practical: "circuit" })).toContain("Determine the resistance of an unknown resistor");
+  it("lists every Chemistry subtopic with free and Premium badges and the board's specification", () => {
+    for (const syllabus of chemistrySyllabi.filter((item) => item.status === "current")) {
+      const course = { board: syllabus.board, level: syllabus.level, subject: "chemistry" };
+      const html = study(course);
+      for (const leaf of leavesOf(syllabus)) expect(html, `${syllabus.id}: ${leaf.title}`).toContain(amp(studyHref({ ...course, topic: leaf.slug })));
+      expect(html.match(/>Free</g), syllabus.id).toHaveLength(2);
+      expect(html, syllabus.id).toContain(syllabus.code);
+      expect(html, syllabus.id).toContain("Curriculum source");
+      expect(html, syllabus.id).toContain("not affiliated with");
+    }
+    const igcseHtml = study(igcse);
+    expect(igcseHtml).toContain("Core only");
+    expect(study({ board: "cambridge", level: "as", subject: "chemistry" })).not.toContain("Core only");
+  });
+
+  it("tells Pearson IAL students about the September 2027 specification", () => {
+    expect(study({ board: "pearson", level: "ial", subject: "chemistry" })).toContain("New specification from September 2027");
+    expect(study({ board: "pearson", level: "ias", subject: "chemistry" })).not.toContain("New specification from September 2027");
+    expect(study(igcse)).not.toContain("New specification from September 2027");
   });
 
   it("shows board guidance and falls back to the step above for unknown parts", () => {
     expect(study({ board: "cambridge" })).toContain(getBoardSeo("cambridge")!.lead);
     expect(study({ board: "nope" })).toContain("Another exam board");
-    expect(study({ board: "cambridge", level: "as", subject: "physics", topic: "not-a-topic" })).toContain(amp(studyHref({ ...asPhysics, topic: "kinematics" })));
+    expect(study({ ...igcse, topic: "not-a-topic" })).toContain(amp(studyHref({ ...igcse, topic: leavesOf(chemistryIgcse)[0].slug })));
   });
 
   it("gives the exam-prep hub useful answer content and matching structured data", async () => {
@@ -260,7 +276,7 @@ describe("exam prep for a student with a chosen board", () => {
     expect(html).toContain(amp(studyHref({ board: "cambridge", level: "igcse" })));
     expect(html).not.toContain(amp(studyHref({ board: "aqa", level: "gcse" })));
     const levels = renderToStaticMarkup(<StudyView target={{ board: "cambridge", level: "as" }} preferredBoard="cambridge" lockBoard />);
-    expect(levels).toContain(amp(studyHref({ board: "cambridge", level: "as", subject: "physics" })));
+    expect(levels).toContain(amp(studyHref({ board: "cambridge", level: "as", subject: "chemistry" })));
   });
 
   it("lets teachers and undecided students see every board", () => {

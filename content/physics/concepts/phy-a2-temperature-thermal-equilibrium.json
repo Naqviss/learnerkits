@@ -1,0 +1,356 @@
+{
+  "id": "phy-a2-temperature-thermal-equilibrium",
+  "title": "Temperature and thermal equilibrium",
+  "level": "a2",
+  "summary": "Explain temperature as the property that decides the direction of thermal energy flow, use the zeroth law, compare empirical thermometers, and convert between Celsius and thermodynamic temperatures including gas-thermometer calculations.",
+  "sections": [
+    {
+      "heading": "Temperature and thermal equilibrium",
+      "body": "Temperature tells you in which direction thermal energy will flow. When two objects are in contact, there is a net transfer of thermal energy from the one at the higher temperature to the one at the lower temperature, whatever the amounts of energy they contain. A bath of warm water holds far more thermal energy than a cup of boiling water, but the cup is at a higher temperature, so energy flows from the cup to the bath if they are in contact.\n\nIf two objects are in contact and there is no net flow of thermal energy between them, they are in **thermal equilibrium** and have the same temperature. Energy still passes in both directions between the particles, but the two flows are equal.\n\nThe **zeroth law of thermodynamics** says that if object A is in thermal equilibrium with object B, and B is in thermal equilibrium with object C, then A is in thermal equilibrium with C. This is why a thermometer works. The thermometer, B, is put in contact with A until the two are in equilibrium, and the reading is then the temperature of A. If the same thermometer reads the same value for C, A and C have the same temperature and would be in equilibrium with each other, without having to be brought into contact.\n\nAt the microscopic level, the temperature of a substance is linked to the average kinetic energy of its particles: hotter means more energetic. You will meet the exact link for an ideal gas in the kinetic theory topic."
+    },
+    {
+      "heading": "Empirical scales and thermometers",
+      "body": "To measure temperature you need a **thermometric property**: some physical property that changes in a measurable way with temperature. Examples are the length of a liquid column, the resistance of a thermistor or a platinum wire, the e.m.f. of a thermocouple, and the pressure of a gas at constant volume.\n\nAn **empirical temperature scale** is defined by choosing two fixed points, usually the ice point (0 °C) and the steam point (100 °C), and assuming that the property X varies linearly between them. The temperature on this scale is\n\nθ = 100 × (X(θ) − X(0)) ÷ (X(100) − X(0))\n\nwhere X(0) and X(100) are the values at the two fixed points. Because no property changes in exactly a linear way with temperature, two thermometers using different properties agree at the fixed points but may disagree by a degree or more between them.\n\nTypes of thermometer:\n\n- **Liquid-in-glass**: cheap, simple and direct to read. Slow to respond, fragile, limited range and cannot be read remotely.\n- **Thermistor**: a semiconductor whose resistance falls rapidly as temperature rises. Very sensitive and small, so it can be used with a data logger, but the response is far from linear, so it needs calibration, and its range is limited.\n- **Thermocouple**: a junction of two different metals gives an e.m.f. that depends on the temperature difference from a reference junction. It has a very wide range, a small thermal capacity so it responds quickly, and can measure a small flame or surface, but the e.m.f. is only a few millivolts.\n- **Platinum resistance thermometer**: accurate and stable over a wide range, but larger and slower than a thermocouple.\n\nChoose according to the range, sensitivity, response time, linearity and the need for remote or electrical reading."
+    },
+    {
+      "heading": "The thermodynamic scale and absolute zero",
+      "body": "An empirical scale depends on the substance and property chosen. The **thermodynamic temperature scale** does not. It is based on the energy of particles, not on any one material, so it is the same for all substances. On it, the lowest possible temperature is **absolute zero**, 0 K, where a system has the minimum possible internal energy. It is a limit that can be approached but never reached. The unit is the **kelvin**, K. The kelvin was for a long time defined using the triple point of water, taken as exactly 273.16 K; since 2019 it is defined by fixing the value of the Boltzmann constant. In both cases the interval of 1 K is the same size as 1 °C.\n\nTo convert between the scales:\n\n**θ ÷ °C = T ÷ K − 273.15**\n\nso 0 °C = 273.15 K and −273.15 °C = 0 K. Room temperature, 20 °C, is 293.15 K. A **change** in temperature is the same on both scales, so a rise of 15 °C is a rise of 15 K, and you do not add 273.15 to a difference.\n\nThe kelvin is the unit used in physical equations: the ideal gas equation, the relationship between temperature and the kinetic energy of molecules, and Stefan's law all need T in kelvin. Never write °K, and never use a Celsius temperature where a thermodynamic one is needed."
+    },
+    {
+      "heading": "The ideal-gas thermometer",
+      "body": "A gas at low pressure behaves almost as an ideal gas. If a fixed mass of gas is kept at constant volume, its pressure p is proportional to its thermodynamic temperature T. A **constant-volume gas thermometer** therefore measures T from a pressure ratio:\n\n**T = 273.16 K × p ÷ p(tp)**\n\nwhere p(tp) is the pressure at the triple point of water, 273.16 K. If the pressure p is plotted against the Celsius temperature θ, the points lie on a straight line. Extending the line backwards until the pressure is zero gives an intercept of −273.15 °C, which is absolute zero. Different low-pressure gases, even with different starting pressures, give lines that meet at this same point. This agreement is part of the evidence that the scale is independent of the gas.\n\nThe gas thermometer is large, slow and awkward, so it is used to calibrate other thermometers, not for everyday work. The extrapolation is needed because every real gas liquefies before 0 K is reached.\n\nWhen using the data, work out the temperature in kelvin first, then convert to degrees Celsius if the question needs it. In a calculation, check that the final temperature is sensible: the gas pressure doubling means the kelvin temperature doubles, not the Celsius temperature."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Temperature from a constant-volume gas thermometer",
+      "problem": "The pressure of the gas in a constant-volume gas thermometer is 80.0 kPa at the triple point of water (273.16 K). When the bulb is placed in a hot liquid, the pressure is 112 kPa. Calculate the temperature of the liquid in K and in °C.",
+      "steps": [
+        "T = 273.16 K × p ÷ p(tp)",
+        "T = 273.16 K × 112 kPa ÷ 80.0 kPa = 382.4 K",
+        "θ = T − 273.15 = 382.4 − 273.15 = 109.3 °C"
+      ],
+      "answer": "382 K, which is 109 °C"
+    },
+    {
+      "title": "An empirical scale from a thermocouple",
+      "problem": "A thermocouple gives an e.m.f. of 0.00 mV at the ice point and 4.00 mV at the steam point. In a warm bath its e.m.f. is 1.90 mV. What is the temperature of the bath on the thermocouple scale? Assume that e.m.f. varies linearly between the fixed points.",
+      "steps": [
+        "θ = 100 × (X − X(0)) ÷ (X(100) − X(0))",
+        "θ = 100 × (1.90 − 0.00) mV ÷ (4.00 − 0.00) mV",
+        "θ = 47.5 °C"
+      ],
+      "answer": "47.5 °C on the thermocouple scale"
+    }
+  ],
+  "mistakes": [
+    "Saying that temperature is the amount of thermal energy in an object. → Temperature decides the direction of net energy flow. A large cool object can contain much more thermal energy than a small hot one.",
+    "Converting a Celsius temperature to kelvin by adding 273 and then also adding it to a temperature change. → T = θ + 273.15 for a temperature. A change in temperature is the same in K and °C, so a rise of 15 °C is a rise of 15 K.",
+    "Using the Celsius temperature in the ideal-gas equations. → Pressure and volume of a gas are proportional to the kelvin temperature, not to the Celsius temperature. Doubling θ does not double p.",
+    "Assuming that all thermometers agree between the fixed points. → They agree only at the fixed points where they were calibrated. Different thermometric properties are not linear in the same way, so readings can differ in between.",
+    "Writing °K or saying \"degrees kelvin\". → The unit is the kelvin, K, with no degree sign.",
+    "Saying that absolute zero has been reached in laboratories. → It is the lowest temperature possible, but it can only be approached. A system at 0 K would have the minimum possible internal energy."
+  ],
+  "glossary": [
+    {
+      "term": "thermal equilibrium",
+      "definition": "The state of two or more objects in thermal contact in which there is no net transfer of thermal energy between them, because they are at the same temperature.",
+      "markScheme": "Say there is no net flow of thermal energy between the objects, and that their temperatures are equal. \"They have the same energy\" loses the mark."
+    },
+    {
+      "term": "zeroth law of thermodynamics",
+      "definition": "If A is in thermal equilibrium with B, and B with C, then A is in thermal equilibrium with C.",
+      "markScheme": "Give all three objects and say that A and C are also in equilibrium. It is what justifies the use of thermometers."
+    },
+    {
+      "term": "thermometric property",
+      "definition": "A physical property that varies with temperature in a measurable way and can be used to measure it, such as the resistance of a thermistor.",
+      "markScheme": "Say a property that changes with temperature and can be measured, with an example such as resistance or e.m.f."
+    },
+    {
+      "term": "absolute zero",
+      "definition": "The lowest possible temperature, 0 K or −273.15 °C, at which a system has the minimum possible internal energy.",
+      "markScheme": "Say the lowest possible temperature, 0 K. Add −273.15 °C. Do not say that the energy is zero unless it is stated to be a minimum."
+    },
+    {
+      "term": "thermodynamic temperature scale",
+      "definition": "The temperature scale, in kelvin, that does not depend on the properties of any particular substance and has absolute zero as 0 K.",
+      "markScheme": "Say that it is independent of the properties of any one substance and starts at absolute zero. The Celsius scale is a shifted version of it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-01",
+      "type": "mcq",
+      "q": "Two objects are in thermal equilibrium with each other. Which statement is correct?",
+      "options": [
+        "They contain equal amounts of thermal energy",
+        "They have the same mass",
+        "There is no net transfer of thermal energy between them",
+        "They are made of the same material"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Thermal equilibrium means no net energy flow, which happens when the temperatures are equal. Objects at the same temperature can have very different masses, materials and total thermal energies."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-02",
+      "type": "mcq",
+      "q": "A temperature is 25 °C. Which of these is its value on the thermodynamic scale?",
+      "options": [
+        "298 K",
+        "248 K",
+        "25 K",
+        "−248 K"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "T = θ + 273.15 = 25 + 273.15 = 298.15 K, which is about 298 K. Subtracting 273 gives a negative value, and leaving the number unchanged forgets the conversion altogether."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-03",
+      "type": "mcq",
+      "q": "A thermocouple is often chosen to measure the temperature of a small flame. What is the best reason?",
+      "options": [
+        "Its e.m.f. is exactly proportional to the temperature, so no calibration is needed",
+        "It is more accurate than any other thermometer",
+        "It needs no reference junction and so reads absolute temperature directly",
+        "It has a very small thermal capacity, so it responds quickly, and it works over a wide range of temperature"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The thermocouple junction is small, so it reaches the temperature of the flame quickly, and it works from very low to very high temperatures. Its e.m.f. is not exactly linear, it needs a reference junction, and a platinum resistance thermometer is more accurate."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-04",
+      "type": "mcq",
+      "q": "A liquid-in-glass thermometer and a thermistor circuit are both calibrated at 0 °C and 100 °C. In a water bath at about 50 °C they show 50.0 °C and 48.5 °C. What is the most likely explanation?",
+      "options": [
+        "One of them has a zero error at 0 °C",
+        "Their thermometric properties do not vary with temperature in exactly the same way, so they agree only at the fixed points",
+        "The temperature of the water cannot be defined, because it is not at a fixed point",
+        "Thermal energy flows from the water to the thermistor but not to the liquid-in-glass thermometer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Both were set to read correctly at the two fixed points, so a zero error is not the cause. The properties (expansion of a liquid, resistance of a semiconductor) vary differently between the fixed points, so empirical scales can disagree there. The water is in equilibrium with both."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-05",
+      "type": "numeric",
+      "q": "Convert a temperature of 20 °C to kelvin.",
+      "answer": 293.15,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T ÷ K = θ ÷ °C + 273.15",
+        "T = 20 + 273.15",
+        "T = 293.15 K"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The kelvin scale is the Celsius scale shifted by 273.15."
+      ],
+      "why": "Add 273.15 to the temperature in °C. The kelvin scale has the same interval as the Celsius scale, shifted by 273.15."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-06",
+      "type": "numeric",
+      "q": "Liquid helium boils at 4.2 K at atmospheric pressure. Calculate this temperature in °C. Include the sign.",
+      "answer": -268.95,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "θ ÷ °C = T ÷ K − 273.15",
+        "θ = 4.2 − 273.15",
+        "θ = −268.95 °C"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract 273.15 from the temperature in kelvin."
+      ],
+      "why": "Subtract 273.15 from the kelvin temperature. The answer is negative and very close to absolute zero."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-07",
+      "type": "numeric",
+      "q": "The pressure of the gas in a constant-volume gas thermometer is 86.0 kPa at the triple point of water (273.16 K) and 119.0 kPa when the bulb is in a hot oil bath. Calculate the temperature of the oil in °C.",
+      "answer": 104.82720930232568,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 4,
+      "working": [
+        "T = 273.16 K × p ÷ p(tp)",
+        "T = 273.16 × 119.0 ÷ 86.0 = 378.0 K",
+        "θ = 378.0 − 273.15 = 104.8 °C"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "T is proportional to p at constant volume.",
+        "Calculate T in kelvin first, then convert to °C."
+      ],
+      "why": "At constant volume the pressure is proportional to the kelvin temperature, so work out T first and then convert. Using the pressure ratio directly with Celsius temperatures would be wrong."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-08",
+      "type": "numeric",
+      "q": "A platinum resistance thermometer has a resistance of 100.0 Ω at 0 °C and 138.5 Ω at 100 °C. In a water bath its resistance is 119.2 Ω. Assuming that resistance changes linearly with temperature between the fixed points, calculate the temperature of the water.",
+      "answer": 49.87012987012987,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "θ = 100 × (R − R(0)) ÷ (R(100) − R(0))",
+        "θ = 100 × (119.2 − 100.0) ÷ (138.5 − 100.0) = 100 × 19.2 ÷ 38.5",
+        "θ = 49.87 °C"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What fraction of the interval between the fixed-point resistances has the resistance covered?",
+        "Multiply that fraction by 100 °C."
+      ],
+      "why": "The fraction of the way from the ice point to the steam point is (119.2 − 100.0) ÷ 38.5, which is about one half, so the temperature is about 50 °C."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-09",
+      "type": "numeric",
+      "q": "In a constant-volume gas thermometer experiment, the pressure of the gas is 100.0 kPa at 0 °C and 136.6 kPa at 100 °C. Assuming that the pressure varies linearly with Celsius temperature, find by extrapolation the temperature at which the pressure would fall to zero. Give your answer in °C.",
+      "answer": -273.224043715847,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 4,
+      "working": [
+        "Gradient = (136.6 − 100.0) kPa ÷ 100 °C = 0.366 kPa °C⁻¹",
+        "p = 100.0 + 0.366 θ, which is zero when 0.366 θ = −100.0",
+        "θ = −100.0 ÷ 0.366 = −273.2 °C"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the gradient of the pressure against temperature graph.",
+        "Write the equation of the line, p = p(0) + gradient × θ.",
+        "Set p = 0 and solve for θ."
+      ],
+      "why": "The line is extended backwards to p = 0. It meets the temperature axis at about −273 °C, which is absolute zero. The agreement with −273.15 °C confirms that the gas behaves nearly as an ideal gas."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-10",
+      "type": "short",
+      "q": "Explain what is meant by thermal equilibrium, and explain how the zeroth law of thermodynamics allows a thermometer to be used to compare the temperatures of two objects.",
+      "points": [
+        {
+          "text": "Two objects in thermal equilibrium have no net transfer of thermal energy between them (they are at the same temperature).",
+          "any": [
+            "no net",
+            "same temperature",
+            "equal temperature",
+            "no overall",
+            "no transfer",
+            "no flow"
+          ]
+        },
+        {
+          "text": "If a thermometer is in equilibrium with object A and with object C, it gives the same reading for both.",
+          "any": [
+            "same reading",
+            "reading",
+            "in equilibrium with"
+          ]
+        },
+        {
+          "text": "By the zeroth law, A and C are then in thermal equilibrium with each other, so they have the same temperature.",
+          "any": [
+            "a and c",
+            "equilibrium with each other",
+            "with each other",
+            "if a is in",
+            "never touched"
+          ]
+        }
+      ],
+      "model": "Thermal equilibrium means there is no net transfer of thermal energy between the objects, because they are at the same temperature. If a thermometer is in equilibrium with object A and gives the same reading when in equilibrium with object C, then by the zeroth law A and C are in equilibrium with each other, so they have the same temperature, even if they have never touched.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The zeroth law is the logic that links the readings on the thermometer to a comparison between two objects."
+    },
+    {
+      "id": "phy-a2-temperature-thermal-equilibrium-11",
+      "type": "short",
+      "q": "Explain what is meant by absolute zero, and state two reasons why the thermodynamic temperature scale is preferred to an empirical scale based on a thermometric property.",
+      "points": [
+        {
+          "text": "Absolute zero is the lowest possible temperature, 0 K (−273.15 °C), at which a system has minimum internal energy.",
+          "any": [
+            "lowest possible",
+            "0 k",
+            "−273",
+            "-273",
+            "minimum",
+            "lowest temperature",
+            "cannot go lower"
+          ]
+        },
+        {
+          "text": "The thermodynamic scale does not depend on the properties of any particular substance, whereas empirical scales rest on a property that is not exactly linear with temperature, so different thermometers give different readings between the fixed points.",
+          "any": [
+            "independent",
+            "does not depend",
+            "any substance",
+            "any particular",
+            "not depend on the property",
+            "same for all",
+            "any material",
+            "not linear",
+            "different readings",
+            "disagree"
+          ]
+        },
+        {
+          "text": "The thermodynamic scale has a true zero, absolute zero, fixed by theory and not by the arbitrary choice of a substance and fixed points, so ratios of temperatures are meaningful (the mean kinetic energy of the particles is proportional to T).",
+          "any": [
+            "true zero",
+            "fixed zero",
+            "arbitrary",
+            "ratio",
+            "twice",
+            "kinetic energy",
+            "proportional to the temperature",
+            "proportional to t"
+          ]
+        }
+      ],
+      "model": "Absolute zero is the lowest possible temperature, 0 K, where a system has the minimum possible internal energy. First, the thermodynamic scale does not depend on the properties of any particular substance, whereas an empirical scale depends on a property that is not exactly linear in temperature, so different thermometers disagree between the fixed points. Second, the thermodynamic scale has a true zero, absolute zero, fixed by theory and not by an arbitrary choice, so ratios of temperatures are meaningful: the mean kinetic energy of the particles is proportional to T.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "One mark for the meaning of absolute zero and one mark for each of two different reasons for the thermodynamic scale: it is independent of the substance (so thermometers agree), and it has a true zero set by theory, which makes ratios of temperatures meaningful. Independence from the substance and agreement between thermometers are one reason, so they earn a single mark."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "id": "phy-magnetic-effect-current",
+  "title": "The magnetic effect of a current",
+  "level": "igcse",
+  "summary": "Describe the magnetic fields round a straight wire, a coil and a solenoid, use the right-hand grip rule, and explain how electromagnets are used.",
+  "sections": [
+    {
+      "heading": "A current has a magnetic field",
+      "body": "In 1820 Hans Christian Ørsted noticed that a compass needle near a wire twitched when a current was switched on. A current produces a **magnetic field** around the wire, in the same way that a permanent magnet does. The field is the region where a magnetic material, or another current, feels a force.\n\nField lines are a way of drawing a magnetic field. They show the direction a free north pole would move, so a compass needle lines up with the field line at its position. Outside a bar magnet, field lines leave the north pole and enter the south pole. Field lines never cross. Where the lines are close together, the field is strong; where they spread out, the field is weak. A current in a wire has no poles, so its field lines are closed loops that go all the way round the wire."
+    },
+    {
+      "heading": "The field around a straight wire",
+      "body": "If a straight wire passes through a hole in a flat card and the card is sprinkled with iron filings, the filings arrange themselves in **concentric circles** centred on the wire. Plotting compasses placed round the wire point along the circles, showing the field direction.\n\nThe direction is given by the **right-hand grip rule**: point the thumb of your right hand in the direction of the conventional current, and the curl of your fingers shows the direction of the field lines round the wire."
+    },
+    {
+      "heading": "How the field strength changes with distance and with the current",
+      "body": "The circles are closer together near the wire and further apart away from it, so the field is strongest close to the wire and gets weaker with distance. A bigger current gives a stronger field. Reversing the current reverses the direction of the field.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Coils and solenoids",
+      "body": "Bending the wire into a loop makes the field inside the loop stronger, because the field from every part of the loop points the same way through the middle. A flat coil has a strong field through its centre, and the lines spread out and come back round the outside.\n\nA **solenoid** is a long coil of many turns. The field lines inside it are close together, straight and parallel, which means that the field is strong and uniform there. Outside the solenoid, the pattern is the same as for a bar magnet: the lines leave one end, which acts as a north pole, loop round the outside and return to the other end, the south pole. A solenoid carrying current behaves like a bar magnet that can be switched on and off.\n\nFor a coil the grip rule is turned round: curl the fingers of your right hand in the direction of the current in the turns, and your thumb points to the **north pole** end. Looking at one end of a coil, an anticlockwise current makes that end a north pole, and a clockwise current makes it a south pole.\n\nThe field of a solenoid is made stronger by:\n\n- increasing the **current**\n- increasing the number of **turns** (in the same length)\n- putting a **soft iron core** inside the coil. The iron is magnetised by the field of the coil and adds its own field, which can make the total field hundreds of times stronger.\n\nReversing the current swaps the north and south poles."
+    },
+    {
+      "heading": "Electromagnets",
+      "body": "A solenoid with a soft iron core is an **electromagnet**. The core must be **soft iron**, not steel. Soft iron is easily magnetised and loses almost all its magnetism when the current is switched off. Steel keeps its magnetism, so a steel core would stay magnetised and the electromagnet could not be switched off. Steel is used for permanent magnets for exactly that reason.\n\nComparing the two kinds of magnet:\n\n- A **permanent magnet** is always magnetic, its strength is fixed, and its poles cannot be reversed. It needs no power supply.\n- An **electromagnet** is magnetic only while there is a current. It can be switched on and off, its strength can be changed by changing the current, and its poles can be reversed by reversing the current. It needs a supply, and the coil gets warm."
+    },
+    {
+      "heading": "Uses of electromagnets",
+      "body": "**Scrap-yard crane.** A large electromagnet is lowered on to scrap metal. When the current is on, it lifts steel and iron, and leaves materials such as aluminium and copper behind. Switching the current off drops the load.\n\n**Relay.** A relay is a switch operated by an electromagnet, so that a small current in one circuit can switch a large current in another. A small current flows through the coil, which magnetises an iron core and pulls a pivoted iron armature towards it. The armature presses a pair of contacts together, which closes the second circuit, such as one for a mains motor or heater. The two circuits are electrically separate, so the user touches only the low-voltage circuit.\n\n**Circuit breaker.** The circuit current flows through an electromagnet. If the current is too large, the field becomes strong enough to pull a lever and open the switch, and the circuit is broken. It can be reset afterwards.\n\n**Electric bell.** When the push is pressed, current flows through the coil and magnetises the core. The core pulls an iron armature, and the hammer on the armature hits the gong. The movement of the armature opens a pair of contacts and breaks the circuit, so the electromagnet switches off. A spring pulls the armature back, the contacts close, and the cycle starts again. This repeats many times a second, so the bell rings continuously."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the pole at the end of a solenoid",
+      "problem": "Looking at the right-hand end of a solenoid, the current goes anticlockwise round the turns. What pole is that end? What happens if the current is reversed?",
+      "steps": [
+        "Use the right-hand grip rule for coils: curl the fingers in the direction of the current.",
+        "Fingers curling anticlockwise, seen from the right-hand end, make the thumb point towards the viewer, so the thumb points out of the right-hand end.",
+        "The thumb points to the north pole, so the right-hand end is a north pole (and the left-hand end is a south pole).",
+        "Reversing the current makes the current clockwise at that end, which swaps the poles: the right-hand end becomes a south pole."
+      ],
+      "answer": "North pole; reversing the current makes it a south pole"
+    },
+    {
+      "title": "A relay in a heater circuit",
+      "problem": "The coil of a relay has a resistance of 120 Ω and is connected to a 6.0 V supply. Its contacts switch a 2300 W heater on the 230 V mains. Calculate the current in the relay coil and the current in the heater circuit.",
+      "steps": [
+        "Coil: I = V ÷ R = 6.0 ÷ 120 = 0.050 A (50 mA)",
+        "Heater: I = P ÷ V = 2300 ÷ 230 = 10 A",
+        "The heater current is 10 ÷ 0.050 = 200 times the coil current, which is why a relay is needed: a small, safe current in one circuit switches a large current in another."
+      ],
+      "answer": "Coil: 0.050 A; heater: 10 A"
+    }
+  ],
+  "mistakes": [
+    "The field around a straight wire points along the wire, or away from it like spokes. → The field lines are circles round the wire. The direction round the circle is given by the right-hand grip rule, with the thumb along the conventional current.",
+    "Field lines can cross where two fields meet. → Field lines never cross, because at any point the field has only one direction.",
+    "Using the grip rule with the thumb along the current in a coil. → That is the rule for a straight wire. For a coil, the fingers follow the current round the turns and the thumb points to the north pole.",
+    "A steel core is better than a soft iron core because steel is stronger. → Steel stays magnetised when the current is switched off, so the electromagnet could not be turned off. Soft iron loses its magnetism quickly, which is why it is used.",
+    "The magnetic field of a coil is the same all around it. → It is strongest inside the coil, and the field lines spread out and become weaker outside. The coil has a north pole and a south pole at its ends.",
+    "A relay carries the large current through its coil. → The coil of a relay carries only the small switching current. The large current flows through the separate contacts that the electromagnet closes."
+  ],
+  "glossary": [
+    {
+      "term": "magnetic field",
+      "definition": "The region around a magnet or a current-carrying conductor in which a magnetic material or another current feels a force.",
+      "markScheme": "Say a region where a magnetic force is felt. Do not describe it as the space around the magnet in which the magnet works."
+    },
+    {
+      "term": "magnetic field line",
+      "definition": "A line showing the direction in which a free north pole would move. Its spacing shows the strength of the field.",
+      "markScheme": "Mention direction (north to south outside a magnet) and that closer lines mean a stronger field. Field lines never cross."
+    },
+    {
+      "term": "solenoid",
+      "definition": "A long coil of wire in which a current produces a magnetic field like that of a bar magnet.",
+      "markScheme": "Say a long coil carrying a current, with a field like a bar magnet. A coil without a current has no magnetic field."
+    },
+    {
+      "term": "electromagnet",
+      "definition": "A magnet made from a coil of wire with a soft iron core, which is magnetic only while a current flows.",
+      "markScheme": "Say it is magnetic only when a current flows and has a soft iron core. A steel core is wrong."
+    },
+    {
+      "term": "relay",
+      "definition": "An electromagnetic switch in which a small current in a coil closes the contacts of a second circuit.",
+      "markScheme": "Say a small current switches a larger current in a separate circuit. Do not describe it as a fuse."
+    },
+    {
+      "term": "soft iron",
+      "definition": "A magnetic material that is easily magnetised and demagnetised, so it is used for the cores of electromagnets.",
+      "markScheme": "Say it loses its magnetism easily. Steel is a hard magnetic material that keeps its magnetism."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-magnetic-effect-current-01",
+      "type": "mcq",
+      "q": "What is the shape of the magnetic field around a long straight wire that carries a current?",
+      "options": [
+        "Straight lines parallel to the wire",
+        "Circles centred on the wire, closer together near the wire",
+        "Straight lines pointing outwards from the wire like the spokes of a wheel",
+        "Circles centred on the wire, closer together far from the wire"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The field lines are closed circles round the wire and are most crowded where the field is strongest, close to the wire. The option with circles closer together far from the wire has the spacing reversed."
+    },
+    {
+      "id": "phy-magnetic-effect-current-02",
+      "type": "mcq",
+      "q": "Which change would make the magnetic field of an electromagnet stronger?",
+      "options": [
+        "Increasing the current in the coil",
+        "Reducing the number of turns of wire",
+        "Replacing the soft iron core with a copper core",
+        "Reversing the direction of the current"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A bigger current gives a stronger field. Fewer turns weaken it, copper is not magnetic and so gives no strengthening, and reversing the current swaps the poles without changing the strength."
+    },
+    {
+      "id": "phy-magnetic-effect-current-03",
+      "type": "mcq",
+      "q": "Why is soft iron, not steel, used for the core of an electromagnet?",
+      "options": [
+        "Steel cannot be magnetised by a current in a coil",
+        "Soft iron is a better electrical insulator than steel",
+        "Steel is too heavy to be used as a core",
+        "Soft iron loses its magnetism when the current is switched off, but steel stays magnetised"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "An electromagnet must switch off when the current stops. Soft iron demagnetises easily, so it does, and steel stays magnetised. Steel is easily magnetised, so the claim that it cannot be magnetised is false."
+    },
+    {
+      "id": "phy-magnetic-effect-current-04",
+      "type": "mcq",
+      "q": "Looking at the right-hand end of a solenoid, the current goes anticlockwise round the turns. Which pole is at that end?",
+      "options": [
+        "A north pole",
+        "A south pole",
+        "No pole, because the current alternates",
+        "A north pole when the current is switched on and a south pole when it is switched off"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "With the fingers of the right hand curling in the direction of the current, the thumb points towards the north pole. An anticlockwise current seen from one end makes that end a north pole. A clockwise current would give a south pole."
+    },
+    {
+      "id": "phy-magnetic-effect-current-05",
+      "type": "numeric",
+      "q": "The coil of a relay has a resistance of 400 Ω and is connected to a 12 V supply. Calculate the current in the coil. Give your answer in mA.",
+      "answer": 30.0,
+      "unit": "mA",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = V ÷ R = 12 ÷ 400",
+        "I = 0.030 A",
+        "I = 0.030 × 1000 = 30 mA"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use I = V ÷ R.",
+        "Convert amperes to milliamperes by multiplying by 1000."
+      ],
+      "why": "The current in the coil is 0.030 A. Multiplying by 1000 changes the amperes to milliamperes: 30 mA, a small current that is safe to switch with a low-voltage circuit."
+    },
+    {
+      "id": "phy-magnetic-effect-current-06",
+      "type": "numeric",
+      "q": "A relay has a coil current of 30 mA. Its contacts switch a 2.76 kW heater on the 230 V mains. How many times larger is the current in the heater than the current in the relay coil?",
+      "answer": 400.0,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Heater current I = P ÷ V = 2760 ÷ 230 = 12 A",
+        "Coil current = 30 mA = 0.030 A",
+        "Ratio = 12 ÷ 0.030 = 400"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the heater current from P = I × V, with the power in watts.",
+        "Convert the coil current to amperes before dividing."
+      ],
+      "why": "The heater draws 12 A and the coil only 0.030 A. The ratio is 400, which shows how a relay lets a tiny current control a much larger one. Leaving the coil current in mA would give a ratio 1000 times too large."
+    },
+    {
+      "id": "phy-magnetic-effect-current-07",
+      "type": "short",
+      "q": "State two differences between a permanent magnet and an electromagnet.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "An electromagnet can be switched on and off, but a permanent magnet is always magnetic.",
+          "any": [
+            "switched on",
+            "switch off",
+            "switched off",
+            "turned on",
+            "turned off",
+            "only when",
+            "always magnetic",
+            "when a current flows",
+            "on and off"
+          ]
+        },
+        {
+          "text": "The strength (or the poles) of an electromagnet can be changed by changing the current, but those of a permanent magnet are fixed.",
+          "any": [
+            "strength can be changed",
+            "change the current",
+            "reverse the current",
+            "poles can be reversed",
+            "varied",
+            "fixed",
+            "adjust",
+            "stronger or weaker",
+            "can be changed"
+          ]
+        }
+      ],
+      "model": "An electromagnet is magnetic only while a current flows, so it can be switched on and off, but a permanent magnet is always magnetic. The strength and the poles of an electromagnet can be changed by changing the current, but those of a permanent magnet cannot.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two different differences are needed. Saying that an electromagnet 'is stronger' is not always true and does not earn a mark.",
+      "hints": [
+        "What happens to each kind of magnet when there is no current?",
+        "What can you vary on one kind of magnet and not on the other?"
+      ]
+    },
+    {
+      "id": "phy-magnetic-effect-current-08",
+      "type": "short",
+      "q": "Explain how a relay allows a low-voltage circuit with a switch to turn on a mains-powered heater.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A small current in the coil of the relay magnetises the iron core (the coil becomes an electromagnet).",
+          "any": [
+            "coil",
+            "electromagnet",
+            "magnetises",
+            "magnetised",
+            "magnetic field"
+          ]
+        },
+        {
+          "text": "The core attracts an iron armature, which closes the contacts (a switch) in the second circuit.",
+          "any": [
+            "armature",
+            "closes the contacts",
+            "contacts close",
+            "closes the switch",
+            "pulls",
+            "attracts",
+            "switch closes"
+          ]
+        },
+        {
+          "text": "The second circuit carries the large current to the heater, and is separate from the low-voltage circuit, so the user does not touch the mains.",
+          "any": [
+            "separate",
+            "second circuit",
+            "large current",
+            "heater circuit",
+            "mains circuit",
+            "isolated",
+            "safe"
+          ]
+        }
+      ],
+      "model": "Closing the switch in the low-voltage circuit sends a small current through the relay coil, which magnetises its iron core. The core attracts an iron armature that closes a pair of contacts in the second circuit. This circuit carries the large current for the heater and is electrically separate from the low-voltage circuit, so the user does not touch the mains.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The chain is: small current, electromagnet, armature pulled, contacts closed in the separate circuit. The usual slip is to say that the relay 'increases the current', when it only switches a separate circuit.",
+      "hints": [
+        "What does the small current do to the core?",
+        "What does the core pull?"
+      ]
+    },
+    {
+      "id": "phy-magnetic-effect-current-09",
+      "type": "short",
+      "q": "Describe how an electric bell rings continuously while its push-button is held down.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Current flows through the coil, which becomes an electromagnet and pulls the iron armature, so the hammer hits the gong.",
+          "any": [
+            "electromagnet",
+            "armature",
+            "hammer",
+            "gong",
+            "attracts",
+            "pulls",
+            "magnetised"
+          ]
+        },
+        {
+          "text": "As the armature moves, it opens the contacts and breaks the circuit, so the electromagnet switches off.",
+          "any": [
+            "breaks the circuit",
+            "contacts open",
+            "circuit is broken",
+            "opens the contacts",
+            "switches off",
+            "contact is broken",
+            "demagnetis"
+          ]
+        },
+        {
+          "text": "A spring pulls the armature back, the contacts close again, and the cycle repeats rapidly.",
+          "any": [
+            "spring",
+            "repeats",
+            "again",
+            "closes the circuit",
+            "contacts close",
+            "remade",
+            "back to"
+          ]
+        }
+      ],
+      "model": "Current flows through the coil, which pulls the iron armature towards it, so the hammer strikes the gong. The armature's movement opens the contacts and breaks the circuit, so the electromagnet switches off. A spring pulls the armature back, the contacts close again and the cycle repeats many times a second.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three stages are needed: attraction and strike, the break in the circuit, and the return and repeat. The bell rings continuously only because the circuit keeps breaking itself.",
+      "hints": [
+        "What happens to the circuit when the armature moves towards the coil?"
+      ]
+    }
+  ]
+}

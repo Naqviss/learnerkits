@@ -1,0 +1,468 @@
+{
+  "id": "phy-practical-thermal-radiation-surfaces",
+  "title": "Core practical: thermal radiation and surfaces",
+  "level": "igcse",
+  "summary": "Investigate how the colour and finish of a surface affect the emission and absorption of infrared, with a fair test using cans of hot water or a Leslie cube, and draw conclusions from the data.",
+  "sections": [
+    {
+      "heading": "Thermal radiation",
+      "body": "Every object emits **infrared radiation**, part of the electromagnetic spectrum, and every object also absorbs it from its surroundings. The hotter an object is, the more infrared it emits each second. This is **thermal radiation**. It is how the Sun's energy crosses the empty space between the Sun and the Earth, and it is how you feel the warmth of a fire when you stand to one side of it, out of the rising hot air.\n\nThermal radiation is unlike conduction and convection in an important way. Conduction and convection need particles to carry the energy, but infrared is a wave that travels at the speed of light and needs no medium, so it can cross a vacuum. When infrared hits a surface, some is absorbed, which raises the thermal energy store of the surface, and some is reflected. An object that is hotter than its surroundings emits more than it absorbs, so it cools down; an object that is cooler than its surroundings absorbs more than it emits, so it warms up.\n\nHow much radiation an object emits depends on three things: its temperature, its surface area and the nature of its surface. This practical is about the last of these."
+    },
+    {
+      "heading": "Surfaces: emitters, absorbers and reflectors",
+      "body": "The surface of an object controls how well it emits, absorbs and reflects infrared:\n\n- A **dull (matt) black** surface is a good absorber and a good emitter, and a poor reflector.\n- A **shiny, silvery** surface is a poor absorber and a poor emitter, and a good reflector.\n- Other surfaces, such as dull white or grey, lie somewhere between.\n\nA surface that is good at absorbing infrared is also good at emitting it, so you do not need a separate rule for each. A dull black can filled with hot water loses energy by radiation faster than an identical shiny can, and an empty dull black can warms faster in sunlight than an identical shiny one.\n\nThere is one point to be careful about. These properties concern infrared, not visible colour. Many painted surfaces, including some white paints, are good emitters of infrared even though they look quite different from black. So you should base a conclusion on your measurements and not on how a surface looks. In an exam, matt black is taken as the best emitter and absorber and white or shiny surfaces are rated lower, but in the laboratory a white can may cool almost as fast as a black one.\n\nThe properties are put to use. Solar water heaters and the pipes on a roof are painted matt black to absorb as much of the Sun's radiation as possible. Marathon runners are given shiny foil blankets, and mountain rescue teams use them, to reduce the radiation lost by the body and to reflect some back. A vacuum flask has shiny, silvered walls so that little radiation crosses the vacuum. Light-coloured and shiny roofs reflect sunlight and keep buildings cooler in hot climates."
+    },
+    {
+      "heading": "Investigating emission: cans and the Leslie cube",
+      "body": "To compare how well different surfaces **emit**, you start with the same hot object in each case and see how fast it cools. There are two usual set-ups.\n\n**Cans of hot water.** Use identical metal cans (or beakers) with different outer surfaces: matt black, shiny silver, white and perhaps a dull grey. Fill each with the same volume of hot water at the same starting temperature, fit a lid with a hole for a thermometer, and record the temperature every minute for 10 to 15 minutes. The can that emits best cools fastest.\n\n**Leslie cube.** This is a hollow metal cube whose four vertical faces have different surfaces: matt black, shiny metal, white and dull metal. Fill it with hot water and place an infrared detector (a thermopile or an infrared thermometer) at the same distance from each face in turn. The reading on the detector shows how much infrared that face emits. Because the water inside is the same temperature for all four faces, any difference is due to the surface.\n\nAbsorption can be investigated too. Place two identical cans, one matt black and one shiny, with the same volume of cool water at the same distance from a lamp or radiant heater. Put a heat shield between the heater and the cans until you start timing, and record the temperature rise every minute. The better absorber warms faster."
+    },
+    {
+      "heading": "A fair test and sources of error",
+      "body": "The **independent variable** is the surface of the can (or the face of the cube). The **dependent variable** is the temperature (or the detector reading) measured over time. The following **control variables** must be kept the same, or the surface will not be the only thing that is different:\n\n- the volume (or mass) of water in each can\n- the starting temperature of the water\n- the size, shape and material of the cans, and whether they have lids\n- the distance from the detector or the heater\n- the position, away from draughts, and the room temperature\n\nPossible sources of error are heat lost by evaporation and convection from the open top of the water (use lids), heat lost by conduction through the base to the bench (stand the cans on an insulating mat), draughts and neighbouring hot cans, reading the thermometer from the wrong angle, and the thermometer touching the can wall instead of the water. The resolution of a thermometer is 1 °C, so use falls in temperature of at least ten degrees for a fair comparison. Repeat the experiment, and check anomalies, for example one thermometer that is slow to respond."
+    },
+    {
+      "heading": "Analysing results and drawing conclusions",
+      "body": "Plot all the cooling curves on one graph, with temperature on the vertical axis and time on the horizontal axis, and use a different symbol for each can. The curves are steepest at the start, when the water is much hotter than the room, and flatten as the water cools towards room temperature. The steeper the curve, the faster the can is cooling, and so the better its surface is at emitting.\n\nTo compare surfaces numerically, find the fall in temperature after the same time for each can, then the **average rate of cooling**:\n\n**rate of cooling = fall in temperature ÷ time taken**\n\nFor example, if a black can falls from 80 °C to 56 °C in 10 minutes, the fall is 24 °C and the rate is 2.4 °C per minute. A shiny can that falls from 80 °C to 68 °C in the same time is cooling at 1.2 °C per minute, half as fast. A conclusion should name the surfaces and use the data: \"The matt black can cooled twice as fast as the shiny can, so a matt black surface is a better emitter of infrared than a shiny surface.\" Comment on any result that does not fit and give possible reasons."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Comparing rates of cooling",
+      "problem": "Two identical cans each contain 200 cm³ of water at 80 °C. After 10 minutes the matt black can is at 56 °C and the shiny silver can is at 68 °C. Calculate the average rate of cooling of each can and compare them.",
+      "steps": [
+        "Black can: fall in temperature = 80 − 56 = 24 °C",
+        "Black can: rate of cooling = 24 ÷ 10 = 2.4 °C per minute",
+        "Silver can: fall in temperature = 80 − 68 = 12 °C, so rate of cooling = 12 ÷ 10 = 1.2 °C per minute",
+        "The black can cooled 2.4 ÷ 1.2 = 2.0 times as fast as the silver can, so a matt black surface emits infrared more strongly than a shiny surface."
+      ],
+      "answer": "Black: 2.4 °C per minute; silver: 1.2 °C per minute; the black can cooled twice as fast"
+    }
+  ],
+  "mistakes": [
+    "Thermal radiation needs air to carry it. → Infrared radiation travels through a vacuum, which is how the Sun's energy reaches us.",
+    "Shiny surfaces are good emitters because they look bright. → Shiny, silvery surfaces are poor emitters and absorbers and good reflectors. Dull black is the best emitter and absorber.",
+    "A hot object only emits radiation and a cold object only absorbs it. → Every object does both. The hotter object emits more than it absorbs, so it cools down.",
+    "Colour tells you everything about infrared. → The properties concern infrared, not visible light. Some pale paints emit infrared well, so rely on measurements.",
+    "Any difference in the cooling curves must be due to the surface. → Only if everything else is controlled: the same volume of water, the same starting temperature, lids on, and the same conditions around each can."
+  ],
+  "glossary": [
+    {
+      "term": "thermal radiation",
+      "definition": "Infrared radiation emitted by all objects, which increases with temperature and can travel through a vacuum.",
+      "markScheme": "Say it is infrared (electromagnetic) radiation emitted by all objects. Saying it \"needs particles\" is wrong."
+    },
+    {
+      "term": "emitter",
+      "definition": "An object or surface that gives out radiation; a good emitter gives out a lot of infrared at a given temperature.",
+      "markScheme": "Compare surfaces at the same temperature: dull black emits most, shiny silver least."
+    },
+    {
+      "term": "absorber",
+      "definition": "A surface that takes in the radiation that falls on it, transferring it to the thermal energy store of the object.",
+      "markScheme": "State that the radiation is absorbed and that this heats the object. Dull black surfaces are good absorbers."
+    },
+    {
+      "term": "Leslie cube",
+      "definition": "A hollow metal cube whose faces have different surfaces, filled with hot water to compare how much infrared each face emits.",
+      "markScheme": "Mention that the faces have different surfaces and the same temperature of water inside, so the detector reading compares emission."
+    },
+    {
+      "term": "control variable",
+      "definition": "A quantity that is kept constant in an investigation so that only the independent variable affects the result.",
+      "markScheme": "Name what is kept the same, such as the volume of water and the starting temperature."
+    },
+    {
+      "term": "rate of cooling",
+      "definition": "The fall in temperature divided by the time taken.",
+      "markScheme": "Give temperature fall ÷ time, with a unit such as °C per minute."
+    }
+  ],
+  "practical": {
+    "title": "Comparing how surfaces emit infrared with cooling cans",
+    "steps": [
+      {
+        "do": "Choose four identical metal cans with different outer surfaces (matt black, shiny silver, white and dull grey). Stand them on an insulating mat, well apart, away from draughts.",
+        "why": "Using identical cans means that only the outer surface differs. The mat reduces loss of energy by conduction to the bench."
+      },
+      {
+        "do": "Measure the same volume of hot water, for example 200 cm³, into each can using a measuring cylinder. Use water at the same temperature, such as 80 °C, in each can, and put a lid with a thermometer in each can.",
+        "why": "The volume and the starting temperature are control variables. Lids reduce loss by evaporation and convection."
+      },
+      {
+        "do": "Start a stopwatch when all the thermometers show the starting temperature and record the temperature of each can every minute for 15 minutes in a table with headings time / min and temperature / °C.",
+        "why": "Readings at regular intervals let you plot a cooling curve. A table set out in advance makes the recording clear."
+      },
+      {
+        "do": "Keep your eye level with each thermometer when you read it, and read all four in the same order each minute.",
+        "why": "Looking from one side causes parallax, and reading in the same order keeps the time delay the same for each can."
+      },
+      {
+        "do": "Repeat the investigation if time allows, using fresh hot water at the same starting temperature, and check any result that looks anomalous.",
+        "why": "Repeats show the effect of random errors and help to decide if an odd result is anomalous."
+      },
+      {
+        "do": "Plot the cooling curves for the four cans on one graph, with temperature on the vertical axis and time on the horizontal axis. Draw a smooth curve for each can.",
+        "why": "The steepness of each curve shows how fast the can cools and the curves can be compared on the same axes."
+      },
+      {
+        "do": "Work out the fall in temperature after 10 minutes for each can and the average rate of cooling = fall in temperature ÷ time.",
+        "why": "A number lets you compare the surfaces directly and say how many times faster one cooled than another."
+      },
+      {
+        "do": "Write a conclusion that names the best and worst emitters and uses the data, then say how the test could be improved, for example with a data logger, repeats and better lids.",
+        "why": "A conclusion must be supported by data, and a suggestion for improvement should be specific."
+      },
+      {
+        "do": "Use a stable surface for the cans, handle the kettle and hot water carefully, wear eye protection if the water is near boiling, and clear spills at once.",
+        "why": "Hot water can scald, and spills on a floor can cause falls."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-01",
+      "type": "mcq",
+      "q": "Which surface is the best emitter of infrared radiation when it is at the same temperature as the others?",
+      "options": [
+        "A shiny silver surface",
+        "A polished copper surface",
+        "A dull (matt) black surface",
+        "A shiny aluminium surface"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A dull black surface is the best emitter, and the best absorber. Shiny and polished metal surfaces reflect infrared and emit it poorly, which is why they are used on flasks and survival blankets."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-02",
+      "type": "mcq",
+      "q": "How does thermal radiation from the Sun reach the Earth?",
+      "options": [
+        "By convection currents in the space between them",
+        "By conduction through the particles of the gas in space",
+        "As waves that need air to carry them",
+        "As infrared waves, which can travel through a vacuum"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Thermal radiation is infrared, an electromagnetic wave, and it needs no medium. Conduction and convection both need particles, and there are almost none in space."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-03",
+      "type": "mcq",
+      "q": "A student compares how fast four cans of hot water cool when the cans have different outer surfaces. Which quantity is the independent variable?",
+      "options": [
+        "The temperature of the water after 10 minutes",
+        "The surface of each can",
+        "The volume of water in each can",
+        "The time that it takes the water to cool to 40 °C"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The independent variable is the quantity that is deliberately changed: the surface of the can. The temperature (or time to cool) is the dependent variable, which is measured, and the volume of water is a control variable."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-04",
+      "type": "mcq",
+      "q": "Two identical cans hold the same volume of water at 80 °C in the same room. One can has a matt black surface and the other a shiny silver surface. Which description of the temperature graphs is best?",
+      "options": [
+        "Both temperatures fall, the black can faster; each graph is steepest at the start and flattens as the water approaches room temperature",
+        "Both temperatures fall in straight lines, the black can faster",
+        "Both graphs are the same, because the water started at the same temperature",
+        "The silver can cools faster because it is shinier"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The rate of cooling depends on the temperature difference between the water and its surroundings, so each curve is steepest at first and gets shallower. The matt black surface emits more, so its curve falls faster. Straight lines ignore the changing rate."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-05",
+      "type": "numeric",
+      "q": "The water in a can cools from 82 °C to 61 °C in 7.0 minutes. Calculate the average rate of cooling, in °C per minute.",
+      "answer": 3.0,
+      "unit": "°C min⁻¹",
+      "units": [
+        "°C/min",
+        "°C per minute"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "fall in temperature = 82 − 61 = 21 °C",
+        "rate of cooling = fall in temperature ÷ time = 21 ÷ 7.0",
+        "rate of cooling = 3.0 °C min⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the fall in temperature.",
+        "Divide the fall by the time in minutes."
+      ],
+      "why": "Divide the fall in temperature by the time taken: 21 °C in 7.0 minutes is 3.0 °C every minute. The rate is an average, because the actual rate is higher at the start."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-06",
+      "type": "numeric",
+      "q": "Two identical cans of water start at 80 °C. After 10 minutes the matt black can is at 54 °C and the shiny can is at 69 °C. Calculate how many times greater the fall in temperature of the black can is than that of the shiny can. Give your answer to 2 significant figures.",
+      "answer": 2.36363636364,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "fall for the black can = 80 − 54 = 26 °C",
+        "fall for the shiny can = 80 − 69 = 11 °C",
+        "ratio = 26 ÷ 11 = 2.4"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the fall in temperature for each can.",
+        "Divide the larger fall by the smaller fall."
+      ],
+      "why": "Find each fall in temperature and divide. The black can's temperature falls about 2.4 times as much. The answer is a ratio, so it has no unit."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-07",
+      "type": "short",
+      "q": "Describe how you would compare the rates at which cans with different surfaces emit infrared radiation, using hot water. Include what you would measure and how you would use your results.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Use identical cans with different outer surfaces (for example matt black and shiny silver), each with the same volume of hot water at the same starting temperature.",
+          "any": [
+            "identical",
+            "same volume",
+            "same size",
+            "different surface",
+            "different outer"
+          ]
+        },
+        {
+          "text": "Fit a lid with a thermometer to each can and place them where they will cool under the same conditions (on an insulating mat, away from draughts).",
+          "any": [
+            "lid",
+            "thermometer",
+            "insulating mat",
+            "mat",
+            "draught",
+            "same conditions",
+            "same place"
+          ]
+        },
+        {
+          "text": "Record the temperature at regular intervals (for example each minute) for the same time, using a stopwatch.",
+          "any": [
+            "every minute",
+            "regular interval",
+            "each minute",
+            "stopwatch",
+            "intervals",
+            "every 30"
+          ]
+        },
+        {
+          "text": "Plot cooling curves or compare the fall in temperature in the same time: the can that cools fastest has the surface that emits best.",
+          "any": [
+            "cooling curve",
+            "graph",
+            "fall in temperature",
+            "compare",
+            "cools fastest",
+            "steepest",
+            "drop in temperature"
+          ]
+        }
+      ],
+      "model": "Fill identical cans with surfaces of different colour and finish with equal volumes of hot water at the same starting temperature. Put a lid and thermometer on each can and stand them on an insulating mat in the same conditions. Record the temperature every minute for 10 to 15 minutes and plot cooling curves. The can whose temperature falls fastest has the surface that is the best emitter of infrared.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The marks are for the control of the cans (same volume, temperature and conditions), the measurement at regular intervals, and a comparison that links the fastest cooling to the best emitter."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-08",
+      "type": "short",
+      "q": "State three control variables that should be kept the same when comparing how fast cans with different surfaces cool.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "One control variable kept the same, named clearly (for example the volume or mass of water, the starting temperature of the water, the size, shape or material of the cans, lids, the distance and position of the cans, or the room conditions).",
+          "any": [
+            "volume",
+            "mass of water",
+            "amount of water",
+            "same water",
+            "starting temperature",
+            "initial temperature",
+            "same temperature",
+            "temperature of the water at the start",
+            "start temperature",
+            "size",
+            "shape",
+            "material",
+            "thickness",
+            "lid",
+            "draught",
+            "room temperature",
+            "same conditions",
+            "surroundings",
+            "same type of can",
+            "same cans",
+            "position",
+            "distance"
+          ]
+        },
+        {
+          "text": "A second control variable, different from the first.",
+          "any": [
+            "volume",
+            "mass of water",
+            "amount of water",
+            "same water",
+            "starting temperature",
+            "initial temperature",
+            "same temperature",
+            "temperature of the water at the start",
+            "start temperature",
+            "size",
+            "shape",
+            "material",
+            "thickness",
+            "lid",
+            "draught",
+            "room temperature",
+            "same conditions",
+            "surroundings",
+            "same type of can",
+            "same cans",
+            "position",
+            "distance"
+          ]
+        },
+        {
+          "text": "A third control variable, different from the first two.",
+          "any": [
+            "volume",
+            "mass of water",
+            "amount of water",
+            "same water",
+            "starting temperature",
+            "initial temperature",
+            "same temperature",
+            "temperature of the water at the start",
+            "start temperature",
+            "size",
+            "shape",
+            "material",
+            "thickness",
+            "lid",
+            "draught",
+            "room temperature",
+            "same conditions",
+            "surroundings",
+            "same type of can",
+            "same cans",
+            "position",
+            "distance"
+          ]
+        }
+      ],
+      "model": "Any three of: the volume of water, the starting temperature of the water, the size and material of the cans, the use of lids, and the position and room conditions (for example away from draughts).",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each answer must name something that is kept the same. Writing \"the temperature\" is too vague: say the starting temperature of the water."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-09",
+      "type": "short",
+      "q": "A student leaves the tops of the cans open while collecting results. Explain how this could make the conclusion less reliable, and suggest an improvement.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Energy is also lost from the open top by evaporation and by convection, not only by radiation from the surface of the can.",
+          "any": [
+            "evaporat",
+            "convection",
+            "steam",
+            "open top",
+            "not only radiation",
+            "other ways"
+          ]
+        },
+        {
+          "text": "This extra cooling can hide or exaggerate the difference between the surfaces, so the cooling cannot be put down to the surface alone.",
+          "any": [
+            "hide",
+            "mask",
+            "exaggerat",
+            "not just the surface",
+            "unfair",
+            "not only due",
+            "not due to the surface",
+            "affect",
+            "less reliable"
+          ]
+        },
+        {
+          "text": "Put a lid on each can (with a hole for the thermometer), or an insulating cover over the top.",
+          "any": [
+            "lid",
+            "cover",
+            "insulat",
+            "cap",
+            "bung"
+          ]
+        }
+      ],
+      "model": "Open tops allow energy to be lost by evaporation and convection as well as by radiation. This extra cooling is not caused by the surface of the can, so it may hide the real differences between the surfaces. Fitting a lid with a hole for the thermometer to each can reduces this loss.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name the other way energy escapes (evaporation or convection), say why it matters to the conclusion, and give a specific improvement such as a lid."
+    },
+    {
+      "id": "phy-practical-thermal-radiation-surfaces-10",
+      "type": "short",
+      "q": "Marathon runners are given a shiny foil blanket when they finish a race. Explain how the blanket helps to keep them warm.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The shiny surface is a poor emitter of infrared, so less thermal energy is radiated away from the runner.",
+          "any": [
+            "poor emitter",
+            "emits less",
+            "less radiation",
+            "reduces radiation",
+            "reduces the radiation",
+            "less energy is radiated"
+          ]
+        },
+        {
+          "text": "The shiny surface is a good reflector, so infrared from the runner's body is reflected back towards them.",
+          "any": [
+            "reflect",
+            "good reflector",
+            "reflects"
+          ]
+        }
+      ],
+      "model": "The foil is a poor emitter of infrared, so little thermal energy is radiated away from the blanket. It is also a good reflector, so much of the infrared radiation from the runner's body is reflected back instead of escaping.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Use both ideas: poor emission and good reflection. Saying that the foil \"traps heat\" is too vague and does not mention infrared radiation."
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "id": "phy-a2-practical-analysis-evaluation",
+  "title": "Practical skills: analysis and evaluation of data",
+  "level": "a2",
+  "summary": "Use logarithmic and linear forms, gradients with worst-acceptable lines, and percentage uncertainties to analyse results, judge whether data support a conclusion, and evaluate a method.",
+  "sections": [
+    {
+      "heading": "Linear forms and logarithms",
+      "body": "A straight line is the easiest shape to judge by eye, so the standard way to test a relationship is to rearrange it into the form **y = m x + c** and plot a graph that should be straight. The gradient m and the intercept c then give the constants of the physics.\n\nLogarithms are needed whenever the unknown is in a power or an exponent.\n\n- A power law, y = a xⁿ, becomes lg y = n lg x + lg a. A graph of lg y against lg x has gradient n and intercept lg a, so a = 10 to the power of the intercept.\n- An exponential, y = y₀ exp(−k x), becomes ln y = ln y₀ − k x. A graph of ln y against x has gradient −k and intercept ln y₀.\n\nThe base of the logarithm matters. If you use lg (base 10) on an exponential relationship, the gradient is −k ÷ 2.30 (since lg e = 0.434), so the natural logarithm is simpler for exponentials, and lg is natural for power laws. Take the logarithm of the number only, so that for a pressure of 2.4 × 10⁵ Pa you take lg of 2.4 × 10⁵; the units appear in the intercept, not the log. Label the axes as lg (p ÷ Pa) or ln (I ÷ A) so that it is clear what has been taken.\n\nThe number of decimal places in a logarithm should match the significant figures in the original number: a reading of 4.8 (two significant figures) has ln 4.8 = 1.57 (two decimal places), and writing 1.5686 overstates the precision."
+    },
+    {
+      "heading": "Gradients, intercepts and their uncertainties",
+      "body": "To find a gradient, use a large triangle that covers at least half of the line, and read two points from the line itself, not from the data. Points chosen from the data are usually off the line and introduce an error. The best-fit line should have points scattered roughly equally on both sides of it. If the line is meant to pass through the origin, check whether it does, because an intercept that is significantly different from zero shows a systematic error or a relationship that is not simple proportion.\n\nThe uncertainty in a gradient comes from **error bars** and the **worst-acceptable line**. Draw a vertical bar through each point to show the uncertainty in y (and a horizontal bar for x if it matters). The worst-acceptable line is the steepest, or shallowest, straight line that still passes through all of the error bars (or very nearly all of them). Then\n\n**percentage uncertainty in the gradient = |m(best) − m(worst)| ÷ m(best) × 100**\n\nThe same method gives the uncertainty in the intercept. A constant calculated from the gradient carries the same percentage uncertainty: if g = 4π² ÷ gradient, a 5% uncertainty in the gradient is a 5% uncertainty in g. A constant that depends on the gradient squared has double the percentage uncertainty.\n\nFor a logarithm, the absolute uncertainty in ln y is the fractional uncertainty in y: a reading of 4.8 ± 0.2 has ln 4.8 = 1.57 with an uncertainty of 0.2 ÷ 4.8 = 0.04. That is how the error bars on a ln graph are drawn, and they are longer for small values of y."
+    },
+    {
+      "heading": "Combining percentage uncertainties",
+      "body": "Most results are calculated from several measurements. The rules are:\n\n- Adding or subtracting quantities: add the **absolute** uncertainties. A length found as the difference of two readings, each ±1 mm, has an uncertainty of ±2 mm.\n- Multiplying or dividing quantities: add the **percentage** uncertainties.\n- A quantity raised to a power n: multiply its percentage uncertainty by n. A square doubles it and a square root halves it.\n\nFor g = 4π² l ÷ T², the percentage uncertainty in g is the percentage uncertainty in l plus twice the percentage uncertainty in T. The 4π² has none. The absolute uncertainty is then the percentage times the value. The measurement with the largest percentage uncertainty (after allowing for powers) is the one that limits the experiment, and is the one to improve first.\n\nThe spread of repeats gives an uncertainty directly: take half the range of the repeated readings, or the largest deviation from the mean. If this is smaller than the resolution of the instrument, use the resolution (half the smallest division for an analogue scale, or one digit for a digital display) as the minimum uncertainty."
+    },
+    {
+      "heading": "Do the data support the conclusion?",
+      "body": "A conclusion must follow from the evidence, and be stated with its limits. Some ways to judge:\n\n- **Comparison with an accepted value.** The percentage difference is |measured − accepted| ÷ accepted × 100. The result is consistent with the accepted value if the accepted value lies within the range measured value ± uncertainty. A result of 9.62 ± 0.25 m s⁻² spans 9.37 to 9.87, so it is consistent with 9.81 m s⁻². If the discrepancy is larger than the uncertainty, there is probably a systematic error.\n- **Proportionality.** If y ∝ x², the ratio y ÷ x² should be constant, and a graph of y against x² should be a straight line through the origin. Decide whether the variation in the ratio is smaller than the uncertainty in each value. A line that can be drawn through every error bar supports the relationship.\n- **A straight line is not proof.** Data over a limited range can fit several relationships. Say that the data \"support\" or are \"consistent with\" a relationship over the range tested, never that they \"prove\" it, and state the range.\n\nThe percentage uncertainty in the final result also gives a reality check: a result with 40% uncertainty cannot discriminate between values that differ by 10%."
+    },
+    {
+      "heading": "Limitations, improvements and significant figures",
+      "body": "To evaluate a method, name the biggest limitation, say how it affects the result, and suggest a specific improvement with a reason. Find the biggest limitation from the percentage uncertainties: the quantity with the largest one is the weak point. Use these terms carefully. A **random error** scatters readings both ways and is reduced by repeats or a larger sample. A **systematic error** shifts all readings the same way, such as a zero error or the length of a pendulum measured to the top of the bob, and repeating does not remove it. \"Human error\" is not an acceptable answer: say what the person did (for example, reaction time in starting a stopwatch) and what replaces it (a light gate and a data logger, which removes the reaction time).\n\nGood improvements are specific. \"Take more readings\" is weak; \"take readings at 8 values of l from 0.20 m to 1.00 m and plot a graph, so that a line of best fit reduces the effect of random errors in individual readings\" is better. Extending the range, using a more precise instrument, controlling a variable more tightly, or repeating and averaging are all valid when linked to a named uncertainty.\n\nFinally, significant figures. Quote a final result to the same number of significant figures as the least precise data, usually 2 or 3. Give the uncertainty to 1 significant figure (2 at most), and write the value to the same decimal place as the uncertainty: g = 9.9 ± 0.2 m s⁻² and not 9.857 ± 0.2445 m s⁻². In a table of raw data, every value in a column has the same number of decimal places, set by the resolution of the instrument."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Constants from a log-log graph",
+      "problem": "The relationship between two quantities is y = a xⁿ. A graph of lg y against lg x has a best-fit line through the points (0.30, 0.95) and (0.90, 2.15). Find n and a.",
+      "steps": [
+        "lg y = n lg x + lg a, so the gradient is n",
+        "n = (2.15 − 0.95) ÷ (0.90 − 0.30) = 1.20 ÷ 0.60 = 2.00",
+        "The intercept is lg a: lg a = 0.95 − 2.00 × 0.30 = 0.35",
+        "a = 10 to the power 0.35 = 2.24"
+      ],
+      "answer": "n = 2.0, a = 2.24"
+    },
+    {
+      "title": "Percentage uncertainty in a calculated result",
+      "problem": "g is found from g = 4π² l ÷ T². A student measures l = 0.800 ± 0.002 m and T = 1.79 ± 0.02 s. Calculate g, its percentage and absolute uncertainty, and write the result with sensible precision.",
+      "steps": [
+        "g = 4π² × 0.800 ÷ 1.79² = 9.857 m s⁻²",
+        "Percentage uncertainty in l = 0.002 ÷ 0.800 × 100 = 0.25%",
+        "Percentage uncertainty in T = 0.02 ÷ 1.79 × 100 = 1.12%",
+        "T is squared, so percentage uncertainty in g = 0.25 + 2 × 1.12 = 2.48%",
+        "Absolute uncertainty = 2.48% of 9.857 = 0.24 m s⁻²",
+        "The uncertainty to 1 significant figure is 0.2, so g = 9.9 ± 0.2 m s⁻²"
+      ],
+      "answer": "g = 9.9 ± 0.2 m s⁻² (2.5% uncertainty)"
+    }
+  ],
+  "mistakes": [
+    "Taking the gradient from two of the plotted data points. → Read two well-separated points from the best-fit line itself. Data points scatter about the line, and using them adds an error to the gradient.",
+    "Adding absolute uncertainties when multiplying or dividing, or adding percentages when subtracting. → For products and quotients add the percentage uncertainties; for sums and differences add the absolute uncertainties. A power multiplies the percentage by the power.",
+    "Forgetting to double the percentage uncertainty in T when T is squared. → g depends on T², so a 1% uncertainty in T gives a 2% uncertainty in g. The squared term is often the one that dominates.",
+    "Writing the result as 9.857 ± 0.2445 m s⁻². → Quote the uncertainty to 1 significant figure and the value to the same decimal place: 9.9 ± 0.2 m s⁻².",
+    "Saying \"human error\" or \"the equipment was not accurate\" as an evaluation. → Name the specific source (for example reaction time when starting and stopping a stopwatch), say whether it is random or systematic, and give a specific improvement such as light gates.",
+    "The data fit a straight line, so the relationship is proved. → The data are consistent with the relationship over the range tested. A narrow range or few points cannot rule out other relationships."
+  ],
+  "glossary": [
+    {
+      "term": "worst-acceptable line",
+      "definition": "The steepest or shallowest straight line that passes through all (or nearly all) of the error bars on a graph; the difference in gradient from the best-fit line gives the uncertainty in the gradient.",
+      "markScheme": "Refer to a line of maximum or minimum gradient that still passes through the error bars. \"A line that fits badly\" is not enough."
+    },
+    {
+      "term": "random error",
+      "definition": "An error that scatters repeated measurements about the true value, sometimes above and sometimes below it; it can be reduced by repeating and averaging.",
+      "markScheme": "Say that readings vary in both directions and that averaging reduces the effect. Do not mix it up with a zero error."
+    },
+    {
+      "term": "systematic error",
+      "definition": "An error that moves all measurements in the same direction by the same or a related amount, so that repeating does not remove it.",
+      "markScheme": "Give an example, such as a zero error, and say that the error is always in the same direction."
+    },
+    {
+      "term": "percentage difference",
+      "definition": "The difference between a measured and an accepted value as a percentage of the accepted value: |measured − accepted| ÷ accepted × 100.",
+      "markScheme": "Divide the difference by the accepted value, not by the measured value, and give the result as a percentage."
+    },
+    {
+      "term": "consistent (with an accepted value)",
+      "definition": "A result is consistent with an accepted value when the accepted value lies within the range of the measured value plus or minus its uncertainty.",
+      "markScheme": "Compare the accepted value with the range from the uncertainty, in numbers. \"Close\" is not enough."
+    },
+    {
+      "term": "linear form",
+      "definition": "A relationship rearranged to y = m x + c so that a graph of suitable quantities is a straight line, with the constants found from the gradient and intercept.",
+      "markScheme": "Give y = m x + c and say what is plotted on each axis and what the gradient and intercept are equal to."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-practical-analysis-evaluation-01",
+      "type": "mcq",
+      "q": "The quantities y and x are related by y = a xⁿ, where a and n are constants. Which graph is a straight line with a gradient equal to n?",
+      "options": [
+        "y plotted against x",
+        "lg y plotted against lg x",
+        "lg y plotted against x",
+        "y plotted against lg x"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Taking logarithms of both sides gives lg y = n lg x + lg a, so lg y against lg x is a straight line with gradient n. A plot of lg y against x is straight only for an exponential, y = a bˣ."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-02",
+      "type": "mcq",
+      "q": "A student measures g = 9.62 ± 0.25 m s⁻². The accepted value is 9.81 m s⁻². Which conclusion is correct?",
+      "options": [
+        "The result is consistent with the accepted value, because 9.81 lies within the range 9.37 to 9.87 m s⁻²",
+        "The result is not consistent, because it is not equal to 9.81 m s⁻²",
+        "The result is not consistent, because the percentage uncertainty (2.6%) is larger than the percentage difference (1.9%)",
+        "The result proves that the accepted value is correct"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The accepted value lies inside the range of the measurement, so the two are consistent. When the percentage difference is smaller than the percentage uncertainty the result is consistent, not inconsistent; the second option reverses the logic. No single experiment proves a value."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-03",
+      "type": "mcq",
+      "q": "A calculation gives g = 9.857 m s⁻² with an absolute uncertainty of 0.2445 m s⁻². Which way of stating the result follows the usual rules?",
+      "options": [
+        "9.857 ± 0.2445 m s⁻²",
+        "9.86 ± 0.2 m s⁻²",
+        "9.9 ± 0.24 m s⁻²",
+        "9.9 ± 0.2 m s⁻²"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Round the uncertainty to 1 significant figure (0.2), then round the value to the same decimal place (9.9). The other options keep more digits than the uncertainty justifies, or mismatch the decimal places of the value and its uncertainty."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-04",
+      "type": "numeric",
+      "q": "For a relationship y = a xⁿ, a student plots lg y against lg x. The best-fit line passes through the points (1.20, 0.80) and (2.40, 2.60). Calculate n.",
+      "answer": 1.5,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "lg y = n lg x + lg a, so n is the gradient of the line",
+        "n = (2.60 − 0.80) ÷ (2.40 − 1.20) = 1.80 ÷ 1.20",
+        "n = 1.50"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of a lg-lg graph represent?",
+        "Gradient = change in lg y ÷ change in lg x."
+      ],
+      "why": "The gradient of a log-log graph is the power. A power of 1.5 is the one in Kepler's third law, T² ∝ r³. Subtracting in the wrong order for only one axis gives a negative gradient."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-05",
+      "type": "numeric",
+      "q": "For y = a xⁿ, a graph of lg y against lg x has a gradient of 2.00 and passes through the point (0.50, 1.80). Calculate the value of a.",
+      "answer": 6.309573444801933,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "lg y = n lg x + lg a, so lg a = lg y − n lg x",
+        "lg a = 1.80 − 2.00 × 0.50 = 0.80",
+        "a = 10 to the power 0.80 = 6.31"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the equation of the line to find the intercept lg a.",
+        "Convert from lg a to a using a power of 10."
+      ],
+      "why": "The intercept is lg a, not a. After finding lg a = 0.80, undo the logarithm with 10 to the power of it. Giving a = 0.80 forgets this step."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-06",
+      "type": "numeric",
+      "q": "The count rate A from a radioactive source decreases exponentially. A graph of ln A against time t (in minutes) has a best-fit line through (0, 6.90) and (120, 5.10). Calculate the half-life of the source in minutes. (ln 2 = 0.693)",
+      "answer": 46.20981203732967,
+      "unit": "min",
+      "units": [
+        "minutes"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "ln A = ln A₀ − λ t, so the gradient is −λ",
+        "Gradient = (5.10 − 6.90) ÷ 120 = −0.0150 min⁻¹, so λ = 0.0150 min⁻¹",
+        "t½ = ln 2 ÷ λ = 0.693 ÷ 0.0150 = 46.2 min"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of ln A against t represent?",
+        "Half-life = ln 2 ÷ decay constant."
+      ],
+      "why": "The gradient of a ln graph is −λ. The half-life is ln 2 ÷ λ, about 46 minutes. Using lg instead of ln would need a conversion by 2.30, so check which logarithm is used."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-07",
+      "type": "numeric",
+      "q": "The best-fit line of a graph of force against extension has a gradient of 25.0 N m⁻¹. The worst-acceptable line, which still passes through all of the error bars, has a gradient of 23.0 N m⁻¹. Calculate the percentage uncertainty in the spring constant found from the gradient.",
+      "answer": 8.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Uncertainty in gradient = 25.0 − 23.0 = 2.0 N m⁻¹",
+        "Percentage uncertainty = 2.0 ÷ 25.0 × 100",
+        "Percentage uncertainty = 8.0%"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the difference between the two gradients.",
+        "Express it as a percentage of the best-fit gradient."
+      ],
+      "why": "The difference between the best and worst gradients, divided by the best gradient, gives the percentage uncertainty in the gradient and so in k. Dividing by the worst gradient gives 8.7% and is not the standard method."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-08",
+      "type": "numeric",
+      "q": "A student calculates g from g = 4π² l ÷ T² using l = 1.250 ± 0.005 m and T = 2.24 ± 0.03 s. Calculate the absolute uncertainty in g in m s⁻².",
+      "answer": 0.30277704600303446,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.03,
+      "sf": 2,
+      "working": [
+        "g = 4π² × 1.250 ÷ 2.24² = 9.835 m s⁻²",
+        "Percentage uncertainty in l = 0.005 ÷ 1.250 × 100 = 0.40%",
+        "Percentage uncertainty in T = 0.03 ÷ 2.24 × 100 = 1.34%; T is squared so this is doubled to 2.68%",
+        "Percentage uncertainty in g = 0.40 + 2.68 = 3.08%",
+        "Absolute uncertainty = 0.0308 × 9.835 = 0.30 m s⁻²"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out g first.",
+        "T is squared, so double its percentage uncertainty.",
+        "Absolute uncertainty = percentage uncertainty ÷ 100 × value."
+      ],
+      "why": "Three steps are needed: g itself, the combined percentage uncertainty (with the T² doubling) and the conversion to an absolute uncertainty. Leaving out the doubling gives about 0.17 m s⁻², which underestimates the uncertainty."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-09",
+      "type": "short",
+      "q": "A student tests whether y is proportional to x². She records x = 1.0, 2.0, 3.0, 4.0 and 5.0 cm and y = 2.1, 8.3, 18.2, 33.4 and 51.2 units. Each y is uncertain by ±0.5 units, and the uncertainty in x is negligible. Evaluate whether the data support the conclusion that y is proportional to x², and state one limitation of the test.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Calculates y ÷ x² for each reading: 2.1, 2.08, 2.02, 2.09 and 2.05 (approximately constant, about 2.07).",
+          "any": [
+            "y ÷ x²",
+            "y/x²",
+            "2.08",
+            "2.09",
+            "2.02",
+            "2.05",
+            "ratio of y to x"
+          ]
+        },
+        {
+          "text": "The variation in y ÷ x² is no greater than the uncertainty in the values (for example ±0.5 on y is ±0.02 on y ÷ x² at x = 5.0), so all the ratios are consistent with one constant value.",
+          "any": [
+            "within the uncertaint",
+            "consistent with one constant",
+            "consistent with a constant",
+            "error bar",
+            "overlap",
+            "within the error",
+            "smaller than the uncertaint",
+            "less than the uncertaint"
+          ]
+        },
+        {
+          "text": "Conclusion: the data support y ∝ x² over the range 1.0 to 5.0 cm (not \"prove\").",
+          "any": [
+            "over the range",
+            "1.0 to 5.0",
+            "between 1.0 and 5.0",
+            "range tested",
+            "not prove",
+            "does not prove"
+          ]
+        },
+        {
+          "text": "Limitation: only five points over a narrow range (a factor of five), so another power close to 2 cannot be ruled out; a lg-lg graph could find the power n with its uncertainty.",
+          "any": [
+            "five points",
+            "narrow range",
+            "few readings",
+            "only five",
+            "more readings",
+            "lg-lg",
+            "log-log",
+            "another power",
+            "power close",
+            "lg y"
+          ]
+        }
+      ],
+      "model": "The ratio y ÷ x² is 2.1, 2.08, 2.02, 2.09 and 2.05, which is about 2.07 for every reading. Each ratio has an uncertainty of 0.5 ÷ x², from ±0.5 at x = 1.0 to ±0.02 at x = 5.0, and every range includes the mean ratio, 2.067, so the ratio is constant within the uncertainties. The data support y ∝ x² over the range 1.0 to 5.0 cm. The test uses only five points over a narrow range, so a power close to 2, such as 2.1, cannot be ruled out; a lg-lg graph would give n and its uncertainty.",
+      "command": "evaluate",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The marks are for the calculation, for comparing the spread with the uncertainties, for a limited conclusion (\"support\", with the range) and for a limitation. A bare statement that \"the results are close to a straight line\" is not enough."
+    },
+    {
+      "id": "phy-a2-practical-analysis-evaluation-10",
+      "type": "short",
+      "q": "A student finds g = 9.2 ± 0.1 m s⁻² using a pendulum, and the accepted value is 9.81 m s⁻². Deduce what type of error this suggests, give one possible cause and suggest how the method could be changed to remove it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The accepted value is outside the range 9.1 to 9.3 m s⁻², so the difference is larger than the random uncertainty: a systematic error is present.",
+          "any": [
+            "systematic",
+            "outside the range",
+            "not within",
+            "larger than the uncertainty",
+            "not consistent"
+          ]
+        },
+        {
+          "text": "A cause of a result that is too low: for example the length l measured to the top of the bob (too short), or a large amplitude of swing, which makes the period T longer than 2π √(l ÷ g) predicts.",
+          "any": [
+            "top of the bob",
+            "length too short",
+            "l too short",
+            "zero error",
+            "amplitude",
+            "large angle",
+            "angle was large",
+            "angle too large"
+          ]
+        },
+        {
+          "text": "Change: measure l to the centre of the bob, or plot T² against l for several lengths and use the gradient, which is not affected by a constant offset in l.",
+          "any": [
+            "centre of the bob",
+            "center of the bob",
+            "centre of mass",
+            "gradient",
+            "several lengths",
+            "plot t²",
+            "t² against l",
+            "add the radius"
+          ]
+        }
+      ],
+      "model": "The accepted value lies outside the measured range, 9.1 to 9.3 m s⁻², so there must be a systematic error as well as random error. One cause is measuring the length l to the top of the bob instead of its centre, which makes l too short and g too low. Measuring l to the centre of the bob, or plotting T² against l for several lengths and using the gradient, which is not changed by a constant offset in l, removes the error.",
+      "command": "deduce",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The reasoning needs the comparison of the accepted value with the range of the result, a cause consistent with the direction of the error, and a method that removes it."
+    }
+  ]
+}

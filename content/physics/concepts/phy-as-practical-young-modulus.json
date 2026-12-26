@@ -1,0 +1,423 @@
+{
+  "id": "phy-as-practical-young-modulus",
+  "title": "Core practical: Young modulus of a wire",
+  "level": "as",
+  "summary": "Measure the extension of a long thin wire under load, find its cross-sectional area from the diameter, and use the gradient of a force–extension graph to find the Young modulus and its uncertainty.",
+  "sections": [
+    {
+      "heading": "Stress, strain and the Young modulus",
+      "body": "You met stress and strain in the main topic on materials; here is the short version needed for the experiment. The **tensile stress** in a wire is the force per unit cross-sectional area, σ = F ÷ A, measured in pascals (Pa, the same as N m⁻²). The **tensile strain** is the extension divided by the original length, ε = ΔL ÷ L. It is a ratio, so it has no unit.\n\nFor many materials, up to the limit of proportionality, stress is proportional to strain. The constant of proportionality is the **Young modulus**, E = stress ÷ strain = (F ÷ A) ÷ (ΔL ÷ L), which rearranges to\n\n**E = F L ÷ (A ΔL)**\n\nThe unit of E is the pascal, because strain has no unit. Unlike the stiffness of a particular wire, which depends on its length and thickness, the Young modulus is a property of the material. Steel is about 2 × 10¹¹ Pa and aluminium about 7 × 10¹⁰ Pa. A larger E means a stiffer material.\n\nBeyond the limit of proportionality the line of force against extension curves. Past the elastic limit the wire stays permanently longer when the load is removed. The experiment must stay below that point."
+    },
+    {
+      "heading": "Why the wire is long and thin, and what is measured",
+      "body": "Metals are very stiff, so the extensions are tiny. A steel wire 2.0 m long and 0.30 mm in diameter has a cross-sectional area of about 7.1 × 10⁻⁸ m². With a load of 10 N the stress is 1.4 × 10⁸ Pa, the strain is about 7 × 10⁻⁴, and the extension is only 1.4 mm. A short, thick wire would stretch by a fraction of a millimetre, far too little to measure on a ruler.\n\nA long wire gives a larger extension for the same load, and a thin wire gives a large stress from a modest load, so the percentage uncertainty in the extension is smaller and the masses used are safe to handle.\n\nFour quantities are measured. The original length L is the distance from the fixed clamp to the marker where the extension is read, measured with a metre rule or tape. The diameter d is measured with a micrometer at several points along the wire, and at right angles at each point, after checking the zero error. The area is A = π d² ÷ 4, with d converted to metres. The load is F = m g from the masses on the hanger. The extension is read from a marker on the wire moving along a scale, or with a vernier scale or travelling microscope."
+    },
+    {
+      "heading": "Collecting the data and plotting the graph",
+      "body": "The wire is clamped firmly at one end and carries a hanger at the other. A small initial load of about 1 N is added first to straighten any kinks, and the marker position with this load is taken as zero extension. Masses are then added in equal steps and the marker position is recorded for each load, up to a maximum chosen to stay below the elastic limit. The masses are then removed one at a time to check that the wire returns to its original reading.\n\nFor each load calculate F = m g, and the extension as the change in marker reading from the zero position. Plot the force F on the vertical axis against the extension x on the horizontal axis. Since F = (E A ÷ L) x, the graph is a straight line through the origin with gradient E A ÷ L, so\n\n**E = gradient × L ÷ A**\n\nThe extension must be in metres in the gradient, so convert from millimetres. Using the gradient of the whole line is better than using one load, because it averages the readings and is not affected by a constant error in the zero. You can also calculate stress and strain for each point and plot stress against strain, whose gradient is E directly."
+    },
+    {
+      "heading": "Uncertainties in the result",
+      "body": "E depends on the gradient, L and on d², because A ∝ d². So the percentage uncertainty in E is the percentage uncertainty in the gradient plus the percentage uncertainty in L plus twice that in d.\n\nThe length, about 2 m read to 1 mm, has a percentage uncertainty near 0.05 %, which is negligible. The diameter is usually the biggest problem. A micrometer reading to 0.01 mm on a wire of 0.30 mm gives a percentage uncertainty of 3.3 % in d, which doubles to 6.7 % in A, and so in E. Taking the mean of ten readings at different places reduces the random error and shows whether the wire has a uniform diameter. The extension readings carry a percentage uncertainty of up to 10 % at low loads, but plotting many points and drawing best-fit and worst-fit lines handles that.\n\nTo improve the result, use a thicker wire only if a larger load can be applied, use a longer wire for larger extensions, and use a vernier scale or travelling microscope rather than a ruler, so that the extension is read with better than 0.1 mm resolution."
+    },
+    {
+      "heading": "Errors, evaluation and safety",
+      "body": "A wire from a reel is often kinked, and straightening it gives a false extension at low loads. The initial load removes most of this. If the support is not rigid, it moves when loaded and the apparent extension is wrong. The marker may slip, and the scale must be parallel to the wire to avoid cosine errors and parallax. Temperature changes alter the length of a metal wire, so keep the room steady and do not touch the wire.\n\nStay within the limit of proportionality: if the graph begins to curve, the later points should not be used. Unloading and getting back to the starting reading confirms that the wire was elastic.\n\nSafety: wear eye protection, because a wire that snaps can whip. Place a box of sand, or a cushion, on the floor beneath the hanger to catch falling masses. Do not go beyond the load you have been told is safe for the wire, and keep your face and feet clear of the hanger. Do not hold the wire under tension."
+    }
+  ],
+  "worked": [
+    {
+      "title": "E from the gradient of a force–extension graph",
+      "problem": "A copper wire of length 2.00 m and diameter 0.31 mm is loaded. The graph of force against extension is a straight line through the origin passing through (2.70 × 10⁻³ m, 12.0 N). Calculate the Young modulus of the wire.",
+      "steps": [
+        "Gradient = 12.0 N ÷ 2.70 × 10⁻³ m = 4440 N m⁻¹",
+        "A = π d² ÷ 4 = π × (0.31 × 10⁻³ m)² ÷ 4 = 7.55 × 10⁻⁸ m²",
+        "E = gradient × L ÷ A",
+        "E = 4440 N m⁻¹ × 2.00 m ÷ 7.55 × 10⁻⁸ m²",
+        "E = 1.2 × 10¹¹ Pa"
+      ],
+      "answer": "1.2 × 10¹¹ Pa"
+    },
+    {
+      "title": "Stress, strain and E at one load",
+      "problem": "A steel wire of length 1.50 m and diameter 0.40 mm carries a load of 40 N and extends by 2.4 mm. Calculate the stress, the strain and the Young modulus.",
+      "steps": [
+        "A = π × (0.40 × 10⁻³ m)² ÷ 4 = 1.26 × 10⁻⁷ m²",
+        "Stress = F ÷ A = 40 N ÷ 1.26 × 10⁻⁷ m² = 3.18 × 10⁸ Pa",
+        "Strain = ΔL ÷ L = 2.4 × 10⁻³ m ÷ 1.50 m = 1.6 × 10⁻³",
+        "E = stress ÷ strain = 3.18 × 10⁸ Pa ÷ 1.6 × 10⁻³ = 2.0 × 10¹¹ Pa"
+      ],
+      "answer": "stress 3.2 × 10⁸ Pa, strain 1.6 × 10⁻³, E = 2.0 × 10¹¹ Pa"
+    }
+  ],
+  "mistakes": [
+    "Using the new total length of the stretched wire as the extension. → The extension is the increase in length, a few millimetres, found as the change in the marker reading. Strain uses the original length.",
+    "Putting the diameter into A = π r² without halving it. → Use A = π d² ÷ 4 with d in metres. Remember to convert 0.30 mm to 0.30 × 10⁻³ m before squaring.",
+    "Leaving the extension in millimetres when the gradient is used in E = gradient × L ÷ A. → Convert to metres so the gradient is in N m⁻¹. Otherwise E is wrong by a factor of 1000.",
+    "Plotting the mass on the force axis. → F = m g. Either plot F in newtons, or remember to multiply the gradient by g.",
+    "Using every point, including ones after the graph curves, to find the gradient. → Stress is proportional to strain only up to the limit of proportionality. Use only the straight part of the graph.",
+    "Reading the diameter once, in one direction. → The wire may not be uniform or exactly circular. Measure at several places and at right angles, and take a mean."
+  ],
+  "glossary": [
+    {
+      "term": "tensile stress",
+      "definition": "The force applied to a material divided by its cross-sectional area, σ = F ÷ A, in pascals.",
+      "markScheme": "Say force per unit cross-sectional area. Giving the unit as pascal or N m⁻² earns the unit mark; \"force per unit length\" loses it."
+    },
+    {
+      "term": "tensile strain",
+      "definition": "The extension of a material divided by its original length; it has no unit.",
+      "markScheme": "Say extension ÷ original length. \"Change in length\" alone is the extension, not the strain, and strain has no unit."
+    },
+    {
+      "term": "Young modulus",
+      "definition": "The ratio of tensile stress to tensile strain for a material, within the limit of proportionality; the unit is the pascal.",
+      "markScheme": "Say stress ÷ strain, and mention the region of proportionality. \"Force ÷ extension\" is the spring constant, not the Young modulus."
+    },
+    {
+      "term": "limit of proportionality",
+      "definition": "The point beyond which stress is no longer proportional to strain, so that the force–extension graph stops being a straight line.",
+      "markScheme": "Credit the point where the graph stops being a straight line or Hooke's law stops applying. It is not the same as the elastic limit, though they are often close."
+    },
+    {
+      "term": "elastic deformation",
+      "definition": "A change in shape that disappears completely when the load is removed.",
+      "markScheme": "Say the material returns to its original length when the force is removed. \"It stretches\" alone does not earn the mark."
+    },
+    {
+      "term": "plastic deformation",
+      "definition": "A change in shape that remains, at least in part, after the load is removed.",
+      "markScheme": "Say a permanent extension remains after unloading. Do not describe it as the wire breaking."
+    }
+  ],
+  "practical": {
+    "title": "Determining the Young modulus of a metal wire",
+    "steps": [
+      {
+        "do": "Clamp one end of a long thin wire, 2 m or more, firmly to the bench. Pass the other end over a pulley at the edge of the bench and attach a mass hanger. Fix a marker (a small flag of tape) to the wire near the pulley and put a metre rule, or a vernier scale, beside it.",
+        "why": "A long wire gives a large extension, and a rigid clamp stops movement of the support from adding to the measured extension."
+      },
+      {
+        "do": "Measure the diameter of the wire with a micrometer at five places along the wire and at right angles at each place, after checking the zero error. Take the mean and calculate A = π d² ÷ 4.",
+        "why": "The wire may be non-uniform or not exactly circular. A is calculated from d², so the diameter is the largest source of uncertainty."
+      },
+      {
+        "do": "Add a small initial load, such as the hanger and one mass of about 0.1 kg, to remove any kinks. Measure the length L from the clamp to the marker with a metre rule or tape, then read the marker position as the zero for extension.",
+        "why": "Kinks give a false extension at low load. The length is used for the strain, and a 1 mm reading on about 2 m is a negligible percentage uncertainty."
+      },
+      {
+        "do": "Add masses in equal steps, such as 0.20 kg at a time, and after each wait a few seconds and record the marker reading. Stop at a load known to be below the limit of proportionality for your wire.",
+        "why": "Equal steps give evenly spaced points on the graph. Staying within the limit of proportionality means the wire is not permanently stretched."
+      },
+      {
+        "do": "Remove the masses one at a time and record the readings again. Check that the marker returns to its starting position.",
+        "why": "A return to the original reading shows that the deformation was elastic. Comparing the loading and unloading readings reveals friction or slipping."
+      },
+      {
+        "do": "Calculate the force F = m g and the extension x (in metres) for each load. Plot F against x and draw a best-fit straight line through the origin.",
+        "why": "F = (E A ÷ L) x, so the gradient is E A ÷ L. Using all the points averages out random errors in single readings."
+      },
+      {
+        "do": "Find the gradient using a large triangle on the line, then calculate E = gradient × L ÷ A. Draw a worst-fit line to find the uncertainty in the gradient.",
+        "why": "A large triangle reduces the effect of reading errors, and the worst-fit line gives the uncertainty in the gradient."
+      },
+      {
+        "do": "Find the percentage uncertainty in E: add the percentage uncertainty in the gradient, in L, and twice the percentage uncertainty in d.",
+        "why": "A is proportional to d², so the diameter counts twice. This usually shows that the diameter measurement is the limiting factor."
+      },
+      {
+        "do": "Wear eye protection, put a box of sand or a cushion under the hanger, keep your face and feet clear, and never load beyond the safe limit.",
+        "why": "A stretched metal wire can snap and whip, and falling masses can injure feet."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-young-modulus-01",
+      "type": "mcq",
+      "q": "Which is the correct SI unit of the Young modulus?",
+      "options": [
+        "N m⁻¹",
+        "N",
+        "N m⁻²",
+        "It has no unit, because strain has no unit"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "E = stress ÷ strain. Stress has the unit N m⁻² (the pascal) and strain has no unit, so E is in N m⁻². The stiffness of a wire or spring, with unit N m⁻¹, is a different quantity. The no-unit option is the slip of treating E like the strain."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-02",
+      "type": "mcq",
+      "q": "A student measures the diameter of a wire at several places along its length and takes the mean. Why is this good practice?",
+      "options": [
+        "It removes the zero error of the micrometer",
+        "The wire may not have the same diameter everywhere, so a single reading may not represent it",
+        "The diameter of the wire changes as the load is added",
+        "A micrometer has a poorer resolution than a ruler, so the mean makes up for it"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Wire is not perfectly uniform or circular, and the area used in E = F L ÷ (A ΔL) should be representative of the whole wire. Averaging does not remove a systematic zero error: that must be checked separately by closing the jaws."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-03",
+      "type": "mcq",
+      "q": "Two wires are made of the same metal and have the same length. The second wire has twice the diameter of the first. The same load is hung on each. How does the extension of the second compare with that of the first?",
+      "options": [
+        "One half",
+        "Twice",
+        "Four times",
+        "One quarter"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "ΔL = F L ÷ (A E). The area is proportional to d², so doubling d makes A four times as large and the extension a quarter. Choosing one half comes from forgetting that area depends on the square of the diameter."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-04",
+      "type": "mcq",
+      "q": "A student's micrometer has a positive zero error: it reads +0.02 mm with the jaws closed, and the student does not notice. The student uses the readings directly. What is the effect on the value of E found from the experiment?",
+      "options": [
+        "E is too small, because the diameter and so the area are too large",
+        "E is too large, because the diameter and so the area are too large",
+        "E is too small, because the strain is too small",
+        "E is not affected, because the diameter cancels in stress ÷ strain"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Every diameter reading is 0.02 mm too large, so A is overestimated. E = gradient × L ÷ A, so overestimating A makes E too small. The diameter does not cancel: it appears in the stress through A."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-05",
+      "type": "numeric",
+      "q": "A wire has a diameter of 0.30 mm. Calculate its cross-sectional area in m². Give your answer in standard form, for example 4.6 × 10⁻⁶ or 4.6e-6.",
+      "answer": 7.068583470577033e-08,
+      "unit": "m²",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 0.30 mm = 0.30 × 10⁻³ m",
+        "A = π d² ÷ 4",
+        "A = π × (0.30 × 10⁻³ m)² ÷ 4 = 7.07 × 10⁻⁸ m²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Convert 0.30 mm to metres.",
+        "Area of a circle = π d² ÷ 4 when you have the diameter."
+      ],
+      "why": "The diameter must be in metres before squaring. Using the diameter as the radius gives an area four times too large."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-06",
+      "type": "numeric",
+      "q": "A copper wire of length 2.10 m and diameter 0.32 mm is loaded. The gradient of the graph of force against extension is 4.6 × 10³ N m⁻¹. Calculate the Young modulus of the wire. Give your answer in standard form, for example 3.4 × 10¹⁰ or 3.4e10.",
+      "answer": 120112246114.66475,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "A = π × (0.32 × 10⁻³ m)² ÷ 4 = 8.04 × 10⁻⁸ m²",
+        "E = gradient × L ÷ A",
+        "E = 4.6 × 10³ × 2.10 ÷ 8.04 × 10⁻⁸ = 1.20 × 10¹¹ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of F against x equal in terms of E, A and L?",
+        "Work out A from the diameter, in m²."
+      ],
+      "why": "The gradient of F against x equals E A ÷ L, so E = gradient × L ÷ A. The area comes from the diameter in metres. The result is typical of a metal."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-07",
+      "type": "numeric",
+      "q": "A copper wire of Young modulus 1.2 × 10¹¹ Pa has an original length of 2.50 m and a diameter of 0.28 mm. Calculate its extension, in mm, when a load of 8.0 N is applied. Assume the limit of proportionality is not exceeded.",
+      "answer": 2.7067167192499206,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "A = π × (0.28 × 10⁻³ m)² ÷ 4 = 6.16 × 10⁻⁸ m²",
+        "ΔL = F L ÷ (A E)",
+        "ΔL = 8.0 × 2.50 ÷ (6.16 × 10⁻⁸ × 1.2 × 10¹¹) = 2.71 × 10⁻³ m",
+        "ΔL = 2.71 mm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Rearrange E = F L ÷ (A ΔL) to make ΔL the subject.",
+        "Find A first, in m²."
+      ],
+      "why": "Rearrange E = F L ÷ (A ΔL) for ΔL. The extension is under 3 mm, which shows why a ruler needs a long wire to read it with a reasonable percentage uncertainty."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-08",
+      "type": "numeric",
+      "q": "A Young modulus is found from E = gradient × L ÷ A with A = π d² ÷ 4. The gradient has a percentage uncertainty of 4.0 %, the length is 2.10 m ± 0.01 m and the diameter is 0.32 mm ± 0.01 mm. Calculate the percentage uncertainty in E.",
+      "answer": 10.726190476190476,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in L = 0.01 ÷ 2.10 × 100 = 0.476 %",
+        "Percentage uncertainty in d = 0.01 ÷ 0.32 × 100 = 3.125 %, so in A it is 2 × 3.125 % = 6.25 %",
+        "Percentage uncertainty in E = 4.0 % + 0.476 % + 6.25 % = 10.7 %"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in L and in d.",
+        "A depends on d², so double the percentage uncertainty in d.",
+        "Add the three percentages."
+      ],
+      "why": "The percentage uncertainties of quantities that are multiplied or divided are added, and the diameter counts twice because it is squared. The diameter is the biggest contributor, as expected for a thin wire."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-09",
+      "type": "numeric",
+      "q": "A wire of original length 1.80 m and diameter 0.25 mm is loaded. With a load of 2.0 N the marker reads 0.8 mm beyond its starting position. With 10.0 N it reads 4.9 mm beyond. Use the change between the two loads to calculate the Young modulus of the wire. Give your answer in standard form, for example 2.5 × 10¹⁰ or 2.5e10.",
+      "answer": 71549851489.50768,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Change in force = 10.0 − 2.0 = 8.0 N",
+        "Change in extension = 4.9 − 0.8 = 4.1 mm = 4.1 × 10⁻³ m",
+        "Gradient = 8.0 ÷ 4.1 × 10⁻³ = 1950 N m⁻¹, A = 4.91 × 10⁻⁸ m²",
+        "E = gradient × L ÷ A = 1950 × 1.80 ÷ 4.91 × 10⁻⁸ = 7.15 × 10¹⁰ Pa"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Use changes: Δ force and Δ extension between the two loads.",
+        "Convert the extension change to metres.",
+        "E = (Δ force ÷ Δ extension) × L ÷ A."
+      ],
+      "why": "Using the differences in force and extension removes any constant error in the zero reading, such as one caused by the initial kinks. The result is close to the value for aluminium."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-10",
+      "type": "short",
+      "q": "Explain why a long, thin wire is used in an experiment to measure the Young modulus of a metal.",
+      "points": [
+        {
+          "text": "For a given load, a long wire gives a larger extension (extension is proportional to length).",
+          "any": [
+            "longer",
+            "long wire",
+            "larger extension",
+            "bigger extension",
+            "greater extension",
+            "more extension",
+            "extension is proportional to length"
+          ]
+        },
+        {
+          "text": "The larger extension has a smaller percentage uncertainty when measured with a ruler or scale.",
+          "any": [
+            "percentage uncertainty",
+            "smaller uncertainty",
+            "more precise",
+            "easier to measure",
+            "measurable",
+            "resolution"
+          ]
+        },
+        {
+          "text": "A thin wire has a small cross-sectional area, so a modest load gives a large stress and an extension that can be measured.",
+          "any": [
+            "thin",
+            "small area",
+            "smaller area",
+            "cross-sectional",
+            "large stress",
+            "greater stress",
+            "higher stress"
+          ]
+        }
+      ],
+      "model": "Metals extend very little. A long wire gives a larger extension for the same load, because the extension is proportional to the length, so the reading has a smaller percentage uncertainty. A thin wire has a small cross-sectional area, so a modest load produces a large stress and a measurable extension.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "explain",
+      "why": "Link the choice to the size of the extension and the percentage uncertainty in measuring it. \"So that it is easier\" with no reason scores nothing."
+    },
+    {
+      "id": "phy-as-practical-young-modulus-11",
+      "type": "short",
+      "q": "Describe two checks that a student can make to be sure a wire has not been stretched beyond the limit of proportionality or beyond its elastic limit during the experiment, and explain why this matters for the value of E found.",
+      "points": [
+        {
+          "text": "Unload the wire step by step and check that the marker returns to its zero reading; if it does not, the wire has been deformed permanently (its elastic limit was exceeded).",
+          "any": [
+            "unload",
+            "remove the load",
+            "remove the masses",
+            "return",
+            "original reading",
+            "zero reading",
+            "original length",
+            "back to"
+          ]
+        },
+        {
+          "text": "Plot force against extension (or check that equal added loads give equal extra extensions) and check that the points lie on a straight line through the origin, which shows the force is proportional to the extension.",
+          "any": [
+            "straight line",
+            "through the origin",
+            "through zero",
+            "linear",
+            "equal increments",
+            "equal extra",
+            "same extra extension"
+          ]
+        },
+        {
+          "text": "Beyond the limit of proportionality the graph curves, so the gradient no longer gives E; only the straight part of the graph may be used.",
+          "any": [
+            "curve",
+            "bends",
+            "no longer",
+            "only the straight",
+            "straight part",
+            "gradient changes",
+            "not constant"
+          ]
+        }
+      ],
+      "model": "Unload the wire in steps and check that the marker returns to its zero reading; if it does not, the wire has been deformed permanently and its elastic limit was exceeded. Also plot force against extension and check that the points lie on a straight line through the origin, which shows that the extension is proportional to the load. Beyond the limit of proportionality the graph curves, so the gradient no longer gives E and only the straight part may be used.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "describe",
+      "why": "These are two different checks. Returning to the zero reading on unloading shows the wire is still elastic, and a straight force–extension line through the origin shows the readings are within the limit of proportionality; a wire can return to its original length even after the graph has begun to curve. The check matters because E = stress ÷ strain is meaningful only where the two are proportional."
+    }
+  ]
+}

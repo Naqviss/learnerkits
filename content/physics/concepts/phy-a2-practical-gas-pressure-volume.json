@@ -1,0 +1,404 @@
+{
+  "id": "phy-a2-practical-gas-pressure-volume",
+  "title": "Core practical: gas pressure and volume",
+  "level": "a2",
+  "summary": "Test Boyle's law with a gas syringe or Boyle's law apparatus, take account of temperature, absolute pressure and dead volume, and extrapolate constant-volume gas data to absolute zero.",
+  "sections": [
+    {
+      "heading": "Boyle's law and the ideal gas",
+      "body": "For a fixed mass of gas at a constant temperature, the pressure is inversely proportional to the volume:\n\n**p V = constant**, or p₁ V₁ = p₂ V₂\n\nThis is **Boyle's law**. In the ideal-gas equation p V = n R T, the constant is nRT, where n is the amount of gas in moles and R = 8.31 J K⁻¹ mol⁻¹, so the law holds when n and T are both fixed. The kinetic model explains it: if the same number of molecules is squeezed into half the volume, each molecule hits the walls twice as often, so the pressure doubles.\n\nUse SI units in equations: pressure in pascals (1 kPa = 10³ Pa; atmospheric pressure is about 1.01 × 10⁵ Pa), volume in m³ (1 cm³ = 10⁻⁶ m³) and temperature in kelvin (T = θ + 273). When only a ratio is used, as in p₁ V₁ = p₂ V₂, any consistent units may be used on both sides, so cm³ and kPa can be left as they are. Pressure gauges often read the pressure above atmospheric, the **gauge pressure**, so the absolute pressure in the gas is the gauge reading plus atmospheric pressure. Boyle's law needs the absolute pressure."
+    },
+    {
+      "heading": "Apparatus and method",
+      "body": "There are two common arrangements. A **Boyle's law apparatus** has a column of dry air trapped in a thick-walled glass tube of uniform bore above a reservoir of oil. A foot pump or hand pump raises the pressure on the oil, which compresses the air, and a Bourdon gauge measures the pressure. As the tube has a uniform cross-section, the volume of the air is proportional to the length of the column read on the scale, so the length can stand in for V. A **gas syringe** arrangement uses a sealed syringe connected by a short tube to a pressure sensor or gauge, and the volume is read from the syringe scale as the plunger is pushed in or pulled out.\n\nIn either case, adjust the pressure in steps and record the pressure and the volume (or length) after each, taking at least six pairs of readings over as wide a range as the apparatus allows, for example a volume from about 20 cm³ to 50 cm³. The independent variable is the volume (or the pressure), the dependent variable is the other quantity, and the control variables are the mass of gas, the temperature, and the apparatus. Repeat while increasing and decreasing the volume, as a check that the readings do not depend on the direction (a sign of leaks or friction).\n\nTo test the law, plot p against 1 ÷ V. If pV is constant the graph is a straight line through the origin. A plot of p against V is a curve, which is hard to judge."
+    },
+    {
+      "heading": "Constant temperature, fixed mass and other precautions",
+      "body": "The law holds only if the temperature does not change, and compressing a gas heats it. If the volume is changed quickly the gas has no time to lose the extra energy to its surroundings, so the pressure measured is higher than it would be at room temperature, and pV appears to rise as the gas is compressed. Change the volume slowly, then wait for a minute or so before reading, so that the gas returns to room temperature. Do not hold the syringe with warm hands; hold the plunger, or use a clamp. If you move to a larger volume, the gas cools, and you should wait there too.\n\nThe mass of gas must be fixed, so there must be no leaks. Check that the pressure reading stays steady when the plunger is held, and that there are no bubbles in the oil. A smear of silicone grease on the plunger seals the syringe and reduces friction.\n\nThe syringe, the connecting tube and the sensor contain gas that is not shown on the syringe scale. This **dead volume** V₀ means that the volume of gas is V = V(syringe) + V₀. If it is ignored, a plot of p against 1 ÷ V(syringe) does not pass through the origin. Rearranging p (V(syringe) + V₀) = constant gives 1 ÷ p proportional to V(syringe) + V₀, so a graph of 1 ÷ p against V(syringe) is a straight line with an intercept on the volume axis at −V₀. The dead volume can be read from there and corrected, or kept very small by using a short tube."
+    },
+    {
+      "heading": "Processing the results and uncertainties",
+      "body": "Calculate 1 ÷ V for each reading and plot p (vertical) against 1 ÷ V. The gradient of the straight line through the origin is p V = nRT, and it can be used to find the amount of gas n if T is known, or T if n is known. For 30 cm³ of air at 101 kPa and 293 K, pV = 101 × 10³ × 30 × 10⁻⁶ = 3.03 J, so n = 3.03 ÷ (8.31 × 293) = 1.24 × 10⁻³ mol.\n\nThe uncertainties come from the scales. A syringe read to ±0.5 cm³ at 24 cm³ has an uncertainty of 2.1%. A gauge reading to ±4 kPa at 252 kPa has 1.6%. The uncertainty in the product p V is the sum, 3.7%, so a test of Boyle's law cannot show variations in pV smaller than that. The percentage uncertainty in V is largest at small volumes, so those points have the longest error bars. Draw the best-fit line and a worst-acceptable line, and use them to find the uncertainty in the gradient.\n\nCompare the values of pV. If they are constant within their uncertainties, the data agree with the law. A steady rise as the volume falls suggests that the gas was still warm, because compression was too quick. A steady fall suggests a leak."
+    },
+    {
+      "heading": "Absolute zero from a constant-volume gas thermometer",
+      "body": "If the volume and the mass of an ideal gas are fixed, the pressure is directly proportional to the thermodynamic temperature: p ∝ T. This can be tested with a sealed flask of air, connected by a short tube to a pressure gauge, immersed in a water bath of known temperature. Read the pressure at several temperatures from room temperature to about 90 °C, stirring the bath and waiting for the gas to reach the temperature of the bath each time. Plot p against θ in °C. The graph is a straight line that does not pass through the origin, since θ = 0 is not absolute zero.\n\nExtend the line backwards until it reaches p = 0, where the ideal gas would exert no pressure. The temperature at that point is absolute zero, which is −273 °C. With readings of 100.0 kPa at 20.0 °C and 120.5 kPa at 80.0 °C, the gradient is 0.3417 kPa per °C, and the intercept on the temperature axis is 20.0 − 100.0 ÷ 0.3417 = −272.7 °C, about −273 °C.\n\nThe result is only approximate, because the extrapolation is long: the data cover 60 °C, but the line is extended by almost 300 °C, so a small error in the gradient gives a large change in the intercept. Real gases would also liquefy before reaching absolute zero, and the gas in the tube outside the bath is at a different temperature from the gas in the flask. The flask must be fully under water and the tube volume kept small.\n\nSafety: the glass tubes in Boyle's law apparatus are pressurised, so do not exceed the maximum pressure marked, and use a safety screen or eye protection. Hot water can scald. Do not let a syringe plunger spring out when pressure is released, and keep oil away from the floor."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Boyle's law with a column of air",
+      "problem": "A column of air trapped in a Boyle's law tube has a length of 12.0 cm at an absolute pressure of 101 kPa. The pressure is raised to 189 kPa at constant temperature. Calculate the new length.",
+      "steps": [
+        "The tube has a uniform bore, so the volume is proportional to the length",
+        "p₁ l₁ = p₂ l₂",
+        "l₂ = p₁ l₁ ÷ p₂ = 101 × 12.0 ÷ 189",
+        "l₂ = 6.41 cm"
+      ],
+      "answer": "6.41 cm"
+    },
+    {
+      "title": "Temperature from the gradient",
+      "problem": "A graph of p (in Pa) against 1 ÷ V (in m⁻³) for 1.20 × 10⁻³ mol of air is a straight line through the origin with a gradient of 2.92 Pa m³. Calculate the temperature of the gas. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "p = nRT × (1 ÷ V), so the gradient is nRT",
+        "T = gradient ÷ (n R) = 2.92 ÷ (1.20 × 10⁻³ × 8.31)",
+        "T = 293 K",
+        "θ = 293 − 273 = 20 °C, which is room temperature"
+      ],
+      "answer": "293 K (20 °C)"
+    }
+  ],
+  "mistakes": [
+    "Using the gauge reading as the pressure in p V = constant. → Boyle's law needs the absolute pressure. If a gauge reads the excess over the atmosphere, add atmospheric pressure (about 101 kPa) to it.",
+    "Taking readings immediately after compressing the gas. → Compression warms the gas, so the pressure is higher than at room temperature. Wait for the gas to cool to room temperature before reading.",
+    "Plotting p against V and expecting a straight line. → p V = constant gives a hyperbola. Plot p against 1 ÷ V, which is a straight line through the origin.",
+    "Ignoring the volume of the tube between the syringe and the gauge. → The gas in the tube also takes part. V = V(syringe) + V₀, and if V₀ is ignored the p against 1 ÷ V graph misses the origin.",
+    "The absolute-zero experiment gives exactly −273 °C when carried out carefully. → The line is extrapolated a long way beyond the measured range, so the result is only approximate, with an uncertainty of several kelvin."
+  ],
+  "glossary": [
+    {
+      "term": "Boyle's law",
+      "definition": "For a fixed mass of gas at constant temperature, the pressure is inversely proportional to the volume, so pV is constant.",
+      "markScheme": "Include fixed mass and constant temperature, and \"inversely proportional\" (or pV = constant). Leaving out the conditions loses the mark."
+    },
+    {
+      "term": "absolute pressure",
+      "definition": "The total pressure of the gas: the gauge reading plus atmospheric pressure when the gauge reads the excess over the atmosphere.",
+      "markScheme": "Say that the gauge pressure has atmospheric pressure added to it."
+    },
+    {
+      "term": "dead volume",
+      "definition": "The volume of gas in the connecting tube, gauge or sensor that is not shown on the volume scale of the syringe, so it is an unknown part of V.",
+      "markScheme": "Say it is part of the trapped gas that is not read on the scale, and give the effect on the graph."
+    },
+    {
+      "term": "absolute zero",
+      "definition": "The lowest possible temperature, 0 K or −273 °C, at which an ideal gas would exert no pressure.",
+      "markScheme": "Give 0 K and −273 °C and link it to the extrapolation of pressure to zero for an ideal gas."
+    },
+    {
+      "term": "constant-volume gas thermometer",
+      "definition": "A thermometer in which the pressure of a fixed mass of gas at a fixed volume is used to measure temperature, as p ∝ T.",
+      "markScheme": "Fixed mass and fixed volume, with pressure proportional to the kelvin temperature."
+    }
+  ],
+  "practical": {
+    "title": "Investigating pressure and volume of a gas (Boyle's law) and extrapolating to absolute zero",
+    "steps": [
+      {
+        "do": "Connect a 60 cm³ gas syringe to a pressure sensor (or a Bourdon gauge) with the shortest possible tube. Lightly lubricate the plunger with silicone grease, set the volume to 50 cm³, and check that the pressure reading is steady and equal to atmospheric pressure (about 101 kPa).",
+        "why": "A short tube keeps the dead volume small, the grease seals the syringe so that the mass of gas is fixed, and the starting check shows the equipment works."
+      },
+      {
+        "do": "Record the room temperature. Hold the plunger (not the barrel) and push it in slowly to 45 cm³. Wait about a minute, then record the volume to ±0.5 cm³ and the pressure from the sensor.",
+        "why": "Compression warms the gas, so waiting allows it to return to room temperature, and holding the plunger avoids warming the gas with the hand."
+      },
+      {
+        "do": "Continue to reduce the volume in 5 cm³ steps to about 20 cm³, with a wait before each reading, so that you have at least six pairs of readings. Then increase the volume in steps and record the pressure readings again.",
+        "why": "A wide range gives a reliable gradient, and agreement between the compression and expansion readings shows that there are no leaks or friction effects."
+      },
+      {
+        "do": "If the gauge reads the excess over atmospheric pressure, add the atmospheric pressure, read from a barometer, to each reading to get the absolute pressure p.",
+        "why": "Boyle's law applies to the absolute pressure."
+      },
+      {
+        "do": "Calculate p V for each reading and 1 ÷ V, and plot p (vertical) against 1 ÷ V (horizontal). Draw error bars, a line of best fit through the origin and a worst-acceptable line, and find the gradient.",
+        "why": "A straight line through the origin shows that pV is constant, and the gradient is nRT. Error bars show whether the variation in pV is greater than the uncertainty."
+      },
+      {
+        "do": "If the line does not pass through the origin, plot 1 ÷ p against the syringe volume, and read the dead volume from the intercept on the volume axis, which is at −V₀.",
+        "why": "The dead volume adds to the volume of gas, and p(V + V₀) = constant gives a straight line with an intercept of −V₀."
+      },
+      {
+        "do": "Constant-volume thermometer: connect a sealed 250 cm³ flask of dry air to a pressure gauge by a short, narrow tube, and immerse the flask fully in a stirred water bath with a thermometer. Record the pressure at 20 °C, and at about 10 °C intervals up to about 90 °C, stirring and waiting for the readings to become steady each time.",
+        "why": "The flask must be completely in the bath at the temperature of the water, and the narrow tube keeps the gas outside the bath to a minimum. The volume and mass of gas are fixed."
+      },
+      {
+        "do": "Plot p against θ in °C, draw the best-fit line and extend it back to p = 0. Read the intercept on the temperature axis, and estimate its uncertainty from a worst-acceptable line.",
+        "why": "The intercept at zero pressure is an estimate of absolute zero, −273 °C, with a large uncertainty because the extrapolation is long."
+      },
+      {
+        "do": "Wear eye protection and use a safety screen with pressurised glass apparatus. Do not exceed the pressure on the gauge or tube, handle hot water with care, and hold the plunger when releasing the pressure.",
+        "why": "Glass under pressure can shatter, a plunger can spring out, and hot water can scald."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-01",
+      "type": "mcq",
+      "q": "A pressure gauge on a gas sample reads 135 kPa above the atmospheric pressure of 101 kPa. Which value should be used for p in Boyle's law?",
+      "options": [
+        "135 kPa",
+        "34 kPa",
+        "236 kPa",
+        "101 kPa"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Boyle's law needs the absolute pressure, which is the gauge reading plus the atmospheric pressure: 135 + 101 = 236 kPa. Using 135 kPa treats the gauge pressure as absolute."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-02",
+      "type": "mcq",
+      "q": "In an experiment to test Boyle's law, why should the student wait for a minute after each change in the volume of the gas before taking the readings?",
+      "options": [
+        "Compression warms the gas and expansion cools it, so it must return to room temperature",
+        "The mass of gas increases as it is compressed, so it must be left to settle before the reading",
+        "The pressure gauge needs time to warm up and settle after each change in the volume",
+        "The gas needs time to become less dense after the compression has stopped"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Boyle's law applies at constant temperature. A rapid change leaves the gas warmer (or cooler) than its surroundings, so pV would not be the same constant. The mass of gas must stay fixed throughout."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-03",
+      "type": "mcq",
+      "q": "A fixed mass of gas is kept at constant temperature while its pressure p and volume V are changed. Which graph is a straight line through the origin?",
+      "options": [
+        "p plotted against V",
+        "1 ÷ p plotted against 1 ÷ V",
+        "V plotted against p",
+        "p plotted against 1 ÷ V"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "p = constant × (1 ÷ V), so p against 1 ÷ V is a straight line through the origin. p against V is a hyperbola, and 1 ÷ p against 1 ÷ V is also a curve. Plotting V against p gives a hyperbola as well."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-04",
+      "type": "numeric",
+      "q": "A sealed syringe contains 60 cm³ of air at a pressure of 101 kPa. The plunger is pushed in slowly, so that the temperature stays constant, until the volume is 24 cm³. Calculate the new pressure in kPa.",
+      "answer": 252.5,
+      "unit": "kPa",
+      "units": [
+        "kilopascals"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "p₁ V₁ = p₂ V₂",
+        "p₂ = p₁ V₁ ÷ V₂ = 101 × 60 ÷ 24",
+        "p₂ = 252.5 kPa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use p₁V₁ = p₂V₂.",
+        "Volume decreases, so pressure must increase."
+      ],
+      "why": "The volume falls by a factor of 2.5, so the pressure rises by the same factor. Because the volumes are in the same unit on both sides, no conversion to m³ is needed. Inverting the ratio gives 40 kPa, which is less than the starting pressure."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-05",
+      "type": "numeric",
+      "q": "A syringe contains air at 293 K. A graph of p (in Pa) against 1 ÷ V (in m⁻³) is a straight line through the origin with a gradient of 3.03 Pa m³. Calculate the amount of air in the syringe in moles. (R = 8.31 J K⁻¹ mol⁻¹) Give your answer in standard form.",
+      "answer": 0.0012444400635773338,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "p V = n R T, so p = n R T × (1 ÷ V) and the gradient = n R T",
+        "n = gradient ÷ (R T) = 3.03 ÷ (8.31 × 293)",
+        "n = 1.24 × 10⁻³ mol"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the gradient of a p against 1 ÷ V graph equal to?",
+        "The temperature must be in kelvin."
+      ],
+      "why": "The gradient of p against 1 ÷ V is nRT, so n is the gradient divided by R T. The result, about 1.2 millimoles, matches 30 cm³ of air at atmospheric pressure. Using the temperature in °C would give a result that is wrong by a factor of about 15."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-06",
+      "type": "numeric",
+      "q": "In a Boyle's law experiment the volume reading is 24.0 ± 0.5 cm³ and the pressure reading is 252 ± 4 kPa. Calculate the percentage uncertainty in the product p V.",
+      "answer": 3.67063492063492,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in V = 0.5 ÷ 24.0 × 100 = 2.08%",
+        "Percentage uncertainty in p = 4 ÷ 252 × 100 = 1.59%",
+        "For a product add the percentage uncertainties: 3.67%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in each reading.",
+        "Add them for a product."
+      ],
+      "why": "The uncertainties in p and V are added as percentages because pV is a product. The result, about 3.7%, is the smallest change in pV that the experiment could detect."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-07",
+      "type": "numeric",
+      "q": "A syringe is connected to a pressure sensor by a tube of unknown volume V₀. With the syringe reading 40.0 cm³ the pressure is 100 kPa, and with the syringe reading 20.0 cm³ the pressure is 190 kPa. The temperature is constant. Calculate V₀ in cm³.",
+      "answer": 2.2222222222222223,
+      "unit": "cm³",
+      "units": [
+        "cm3"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "The total volume is V(syringe) + V₀, so p₁(V₁ + V₀) = p₂(V₂ + V₀)",
+        "100 × (40.0 + V₀) = 190 × (20.0 + V₀)",
+        "4000 + 100 V₀ = 3800 + 190 V₀",
+        "200 = 90 V₀, so V₀ = 2.22 cm³"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Apply p V = constant to the total volume of gas.",
+        "Write the total volume as the syringe reading plus V₀ in both equations."
+      ],
+      "why": "Boyle's law applies to the total volume of gas, which includes the dead volume of the tube. Halving the syringe volume would double the pressure if V₀ were zero, but the pressure rose only by a factor of 1.9 because the gas in the tube is compressed much less. Using V₀ = 0 gives p₂ = 200 kPa."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-08",
+      "type": "numeric",
+      "q": "A fixed mass of gas at constant volume has a pressure of 100.0 kPa at 20.0 °C and 120.5 kPa at 80.0 °C. Assume the pressure is a linear function of the Celsius temperature. Extrapolate the straight line through these two points to find the temperature at which the pressure would be zero, in °C.",
+      "answer": -272.6829268292683,
+      "unit": "°C",
+      "units": [
+        "C",
+        "degrees C"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (120.5 − 100.0) ÷ (80.0 − 20.0) = 0.3417 kPa per °C",
+        "The pressure falls by 100.0 kPa from 20.0 °C to reach zero: change in temperature = 100.0 ÷ 0.3417 = 292.7 °C",
+        "Zero pressure at θ = 20.0 − 292.7 = −272.7 °C, about −273 °C"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the gradient in kPa per °C.",
+        "How far must the temperature fall from 20 °C for the pressure to fall by 100.0 kPa?"
+      ],
+      "why": "The extrapolated temperature is close to absolute zero, −273 °C. The result is very sensitive to the gradient because the line is extended almost five times beyond the data. Giving +273 °C instead is a sign error in the final step."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-09",
+      "type": "short",
+      "q": "Describe how you would test Boyle's law using a sealed syringe connected to a pressure sensor, and how you would analyse the results.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Vary the volume in steps (at least six values), and read the volume from the syringe scale and the pressure from the sensor each time.",
+          "any": [
+            "at least six",
+            "six values",
+            "read the volume",
+            "pressure from the sensor",
+            "read the pressure"
+          ]
+        },
+        {
+          "text": "Move the plunger slowly and wait for the gas to return to room temperature before each reading, so the temperature is constant.",
+          "any": [
+            "slowly",
+            "wait for",
+            "room temperature",
+            "constant temperature",
+            "to cool"
+          ]
+        },
+        {
+          "text": "Check for leaks so that the mass of gas is fixed (and use the absolute pressure, or allow for the dead volume).",
+          "any": [
+            "leak",
+            "fixed mass",
+            "mass of gas",
+            "absolute pressure",
+            "dead volume"
+          ]
+        },
+        {
+          "text": "Plot p against 1 ÷ V, which should be a straight line through the origin if pV is constant.",
+          "any": [
+            "1/v",
+            "1 ÷ v",
+            "through the origin",
+            "pv = constant",
+            "pv is constant"
+          ]
+        }
+      ],
+      "model": "Push the plunger in steps and, for at least six values of the volume, read the volume from the scale and the pressure from the sensor. Move the plunger slowly and wait for the gas to return to room temperature before each reading, so that the temperature is constant, and check that there are no leaks so that the mass of gas is fixed. Plot p against 1 ÷ V. A straight line through the origin shows that pV is constant, and in that case the gradient is nRT.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Marks go for the measurements, the constant-temperature and fixed-mass conditions, and the graph. Plotting p against V alone would not give a straight line to test."
+    },
+    {
+      "id": "phy-a2-practical-gas-pressure-volume-10",
+      "type": "short",
+      "q": "A student uses a constant-volume gas thermometer and extrapolates a graph of pressure against temperature in °C back to zero pressure. Explain how this gives an estimate of absolute zero, and give one reason why the result may not be exactly −273 °C.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "For a fixed mass of gas at constant volume, p is proportional to the thermodynamic temperature, so p against θ is a straight line.",
+          "any": [
+            "straight line",
+            "kelvin",
+            "thermodynamic",
+            "proportional to the thermodynamic",
+            "proportional to the absolute"
+          ]
+        },
+        {
+          "text": "Extending the line back to p = 0 gives the temperature at which the ideal gas would exert no pressure, which is absolute zero (about −273 °C).",
+          "any": [
+            "p = 0",
+            "extend",
+            "no pressure",
+            "intercept",
+            "temperature axis",
+            "where the line meets",
+            "where the line crosses"
+          ]
+        },
+        {
+          "text": "Reason: the extrapolation is long (a small error in the gradient changes it a lot), or the gas in the tube outside the bath is at a different temperature, or real gases are not ideal at low temperatures.",
+          "any": [
+            "long extrapolation",
+            "extrapolation is long",
+            "small error in the gradient",
+            "outside the bath",
+            "gas in the tube",
+            "not ideal",
+            "liquefy",
+            "different temperature"
+          ]
+        }
+      ],
+      "model": "For a fixed mass of gas at constant volume, p is proportional to the thermodynamic temperature, so a graph of p against θ in °C is a straight line. Extending the line back to zero pressure gives the temperature at which an ideal gas would exert no pressure, which is absolute zero, about −273 °C. The result is only approximate, because the extrapolation is much longer than the range of the data, so a small error in the gradient causes a large change in the intercept.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Marks are for the proportionality, the extrapolation to zero pressure, and a specific limitation. Saying only that the experiment is \"not perfect\" earns nothing."
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "id": "phy-as-practical-diffraction-grating",
+  "title": "Core practical: wavelength of light with a diffraction grating",
+  "level": "as",
+  "summary": "Use a laser and a diffraction grating to measure the angles of several orders, plot sin θ against n to find the wavelength from d sin θ = n λ, and explain white-light spectra and laser safety.",
+  "sections": [
+    {
+      "heading": "How a diffraction grating works",
+      "body": "A **diffraction grating** is a plate with a very large number of equally spaced, narrow slits, typically 100 to 1000 per millimetre. Light passing through each slit spreads out by diffraction, and the waves from neighbouring slits overlap and interfere. In a direction at angle θ to the straight-through beam, the waves from two adjacent slits, a distance d apart, differ in path by d sin θ. Where this path difference is a whole number of wavelengths, all the waves arrive in phase and reinforce, giving a bright maximum. So maxima occur when\n\n**d sin θ = n λ**\n\nwhere n = 0, ±1, ±2 and so on is the **order** of the maximum. The n = 0 maximum is straight through. The grating spacing d is the distance between the centres of adjacent slits, which is 1 divided by the number of lines per metre. A grating with 500 lines per millimetre has 5.0 × 10⁵ lines per metre, so d = 1 ÷ (5.0 × 10⁵ m⁻¹) = 2.0 × 10⁻⁶ m.\n\nWith many slits the maxima are narrow, bright and widely spaced. This makes the angles easier to measure than with a double slit, so a grating gives a more precise value for a wavelength."
+    },
+    {
+      "heading": "Using the equation",
+      "body": "Rearranged, sin θ = n λ ÷ d. The sine of an angle cannot exceed 1, so the highest order that can be seen has n less than d ÷ λ, rounded down to a whole number. If both sides of the centre are counted, the total number of maxima is 2 × n(max) + 1.\n\nWith a fixed grating, a longer wavelength gives a larger angle, so red light is deviated more than blue. With a fixed wavelength, a grating with more lines per millimetre has a smaller d and gives larger angles and fewer orders.\n\nIf the screen is a distance D from the grating and the spot of order n is a distance x from the central maximum, then tan θ = x ÷ D. For a small angle, sin θ and tan θ are almost equal, but at larger angles they are not, so work out θ first with an inverse tangent (or use sin θ = x ÷ √(x² + D²)). Do not simply use x ÷ D as the sine for angles above about 10°."
+    },
+    {
+      "heading": "The experiment with a laser",
+      "body": "A laser beam is passed through a grating held perpendicular to the beam, and the pattern of bright spots is seen on a screen several metres away. Place the screen at a distance D of 1.5 m to 3 m so that the spots are widely separated. Measure D with a tape from the grating to the screen.\n\nFor each order n that can be seen, measure the distance between the n-th spot on the left and the n-th spot on the right of the central maximum. This is 2x. Halve it to get x. Then find tan θ = x ÷ D, θ, and sin θ. Plot sin θ on the vertical axis against n on the horizontal axis. Because sin θ = (λ ÷ d) n, the graph is a straight line through the origin with gradient λ ÷ d, so\n\n**λ = gradient × d**\n\nThe independent variable is the order n, the dependent variable is sin θ, and the controls are the laser, the grating and the distance D. Measuring more than one order and plotting a graph is better than using a single order, because it averages out the errors and shows whether the equation is obeyed. The experiment can be reversed: with a laser of known wavelength it gives the spacing d of an unknown grating.\n\nThe angle can also be measured directly instead of from a distance on a screen. With a spectrometer (or a protractor and a rotating arm), read the angle θ of each order on both sides of the centre, halve the difference between the two readings, and plot sin θ against n in exactly the same way. D and tan θ are then not needed."
+    },
+    {
+      "heading": "White light and spectra",
+      "body": "With white light the central maximum (n = 0) is white, because all wavelengths are in phase straight through. In each higher order the colours separate into a spectrum, with violet nearest the centre and red furthest, since red has the longest wavelength and so the largest θ for the same n. The wavelength of the edge of a colour can be estimated from the angle of that edge in first order.\n\nThe higher-order spectra are wider and begin to overlap. In an ordinary grating, the third-order violet (3 × 400 nm = 1200 nm) lies at a smaller angle than the second-order red (2 × 700 nm = 1400 nm), so the second and third orders overlap, while the first and second do not. A student should always say which order is being considered.\n\nThe spectrum of a gas discharge lamp shows separate bright lines, each corresponding to a particular wavelength emitted by the atoms, and a grating makes it possible to measure these wavelengths."
+    },
+    {
+      "heading": "Uncertainties, improvements and safety",
+      "body": "The spots have width, so the position of the centre of each spot is uncertain by perhaps 1 to 2 mm. Measuring the distance between orders on opposite sides makes the quantity 2x larger, so the percentage uncertainty is smaller. Increasing D also makes x larger. A reading of D by tape to ±2 mm on 2 m is about 0.1 %, which is small. If the grating is not perpendicular to the beam, the left and right spots are not equally spaced about the centre; check that the distances to the left and right are the same. Calculating the angle with tan θ and then sin θ, rather than assuming sin θ = x ÷ D, avoids a systematic error at large angles.\n\nThe percentage uncertainty in λ is the percentage uncertainty in the gradient plus that in d. The quoted lines per millimetre on a grating may be uncertain by 1 % or more, and this limits the accuracy.\n\nSafety: a laser can cause permanent damage to the eye. Never look into the beam or at a reflection from a shiny surface. Use a low-power (class 2) laser, keep the beam below eye level, stop it with a screen at the end of its path, remove reflective objects, and switch it off when not in use. Do not shine it at anyone."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Wavelength from a first-order spot",
+      "problem": "A grating with 600 lines per millimetre is placed 1.50 m from a screen. The first-order bright spot is 0.614 m from the central maximum. Calculate the wavelength of the light.",
+      "steps": [
+        "d = 1 ÷ (600 × 10³ m⁻¹) = 1.67 × 10⁻⁶ m",
+        "tan θ = x ÷ D = 0.614 ÷ 1.50 = 0.409, so θ = 22.3°",
+        "sin θ = 0.3788",
+        "d sin θ = n λ with n = 1, so λ = 1.67 × 10⁻⁶ m × 0.3788",
+        "λ = 6.31 × 10⁻⁷ m = 631 nm"
+      ],
+      "answer": "631 nm"
+    },
+    {
+      "title": "How many orders can be seen?",
+      "problem": "Green light of wavelength 532 nm is incident normally on a grating with 300 lines per millimetre. What is the highest order, and how many maxima are seen in total?",
+      "steps": [
+        "d = 1 ÷ (300 × 10³ m⁻¹) = 3.33 × 10⁻⁶ m",
+        "sin θ ≤ 1, so n ≤ d ÷ λ = 3.33 × 10⁻⁶ ÷ 532 × 10⁻⁹ = 6.27",
+        "The highest whole-number order is n = 6",
+        "The maxima are n = −6 to +6, which is 2 × 6 + 1 = 13"
+      ],
+      "answer": "highest order 6, 13 maxima in total"
+    }
+  ],
+  "mistakes": [
+    "Using the number of lines per millimetre as the spacing d. → d is the distance between slits, the reciprocal. 500 lines per mm gives d = 1 ÷ 500 mm = 2.0 × 10⁻³ mm = 2.0 × 10⁻⁶ m.",
+    "Using the angle between the two second-order spots as θ. → The angle measured across the centre is 2θ. Halve it, or halve the distance between the spots to find x, before using d sin θ = n λ.",
+    "Writing sin θ = x ÷ D for a large angle. → x ÷ D is tan θ. Find θ with an inverse tangent, then take its sine. The two are close only for small angles.",
+    "Forgetting the factor n for the second and higher orders. → d sin θ = n λ. For the second order, λ = d sin θ ÷ 2.",
+    "Giving the number of maxima as the highest order. → The maxima appear on both sides of the central one, so the total is 2n + 1 for a highest order n.",
+    "Looking along the beam to see whether the laser is on. → Never look into a laser beam or at its reflection. Use the screen to check the beam."
+  ],
+  "glossary": [
+    {
+      "term": "diffraction grating",
+      "definition": "A plate with a large number of equally spaced parallel slits, used to produce sharp interference maxima at angles given by d sin θ = n λ.",
+      "markScheme": "Say many equally spaced slits (or lines) and refer to the interference of light from them. \"A prism that splits light\" loses the mark."
+    },
+    {
+      "term": "order of a maximum",
+      "definition": "The integer n in d sin θ = n λ; the n = 0 maximum is straight through and n = ±1, ±2 are the first and second orders on each side.",
+      "markScheme": "Say the whole number n that gives the path difference in wavelengths. The central maximum is order zero."
+    },
+    {
+      "term": "path difference",
+      "definition": "The difference in the distances travelled by two waves from their sources to the same point.",
+      "markScheme": "Say difference in distance travelled by two waves. Constructive interference needs a path difference of a whole number of wavelengths."
+    },
+    {
+      "term": "monochromatic light",
+      "definition": "Light of a single wavelength (a single colour).",
+      "markScheme": "Say single wavelength. \"Light from a laser\" is not a definition."
+    },
+    {
+      "term": "coherent sources",
+      "definition": "Sources that emit waves of the same frequency with a constant phase difference between them.",
+      "markScheme": "Credit the same frequency and constant phase difference. \"The same wavelength\" alone does not earn the mark."
+    },
+    {
+      "term": "spectrum",
+      "definition": "The separation of light into its component wavelengths, spread out in order of wavelength.",
+      "markScheme": "Say separated into its different wavelengths or colours. Violet is deviated least, and red most, by a grating."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the wavelength of laser light with a diffraction grating",
+    "steps": [
+      {
+        "do": "Clamp a diffraction grating in a stand so that it is perpendicular to the beam of a low-power laser, with the beam horizontal and below eye level. Record the number of lines per millimetre printed on the grating and calculate d.",
+        "why": "d sin θ = n λ needs the spacing d. A grating at right angles to the beam gives a symmetrical pattern. A low beam stops the laser from being at eye level."
+      },
+      {
+        "do": "Place a screen 2.0 m or more from the grating and measure the distance D from the grating to the screen with a tape.",
+        "why": "A large D spreads the spots out, so the distances x are large compared with the uncertainty in reading them."
+      },
+      {
+        "do": "Switch on the laser, check that the spots to the left and right of the centre are at equal distances, and adjust the grating if they are not.",
+        "why": "Unequal distances mean the grating is not perpendicular to the beam, which would give a systematic error."
+      },
+      {
+        "do": "Mark the centre of each bright spot on a sheet of paper taped to the screen. Measure the distance between the n-th spot on the left and the n-th spot on the right, for each order that is visible, and halve it to find x.",
+        "why": "The spots have width, so marking the centre carefully matters. Measuring across the centre makes the distance twice as large, so the percentage uncertainty is smaller."
+      },
+      {
+        "do": "For each order calculate tan θ = x ÷ D, find θ, and then sin θ.",
+        "why": "Using tan θ and an inverse tangent avoids the error of treating x ÷ D as sin θ at large angles."
+      },
+      {
+        "do": "Plot sin θ on the vertical axis against n. Draw a best-fit line through the origin and find the gradient with a large triangle.",
+        "why": "sin θ = (λ ÷ d) n, so the gradient is λ ÷ d. A line through the origin confirms the equation."
+      },
+      {
+        "do": "Calculate λ = gradient × d. Draw a worst-fit line to find the uncertainty in the gradient and add the percentage uncertainty in d to get the percentage uncertainty in λ.",
+        "why": "A result needs an uncertainty so that it can be compared with the wavelength of the laser quoted by the maker."
+      },
+      {
+        "do": "Repeat with the screen at a different distance D and check that the result for λ is the same.",
+        "why": "Agreement shows that the method has no large systematic error in D."
+      },
+      {
+        "do": "Replace the laser with a white-light source behind a slit. Observe the central maximum and the spectra on each side, and note the order and the colours at the edges of each spectrum.",
+        "why": "The central maximum is white, and violet is nearest the centre in each spectrum. The pattern shows that longer wavelengths are diffracted through larger angles."
+      },
+      {
+        "do": "Never look into the laser beam or at a reflection. Stop the beam with a screen, remove shiny objects and switch the laser off when not in use.",
+        "why": "A laser beam can permanently damage the retina of the eye."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-diffraction-grating-01",
+      "type": "mcq",
+      "q": "A diffraction grating has 500 lines per millimetre. What is the spacing d between the centres of adjacent slits?",
+      "options": [
+        "2.0 × 10⁻³ m",
+        "5.0 × 10⁵ m",
+        "5.0 × 10⁻⁴ m",
+        "2.0 × 10⁻⁶ m"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "d = 1 ÷ (5.0 × 10⁵ m⁻¹) = 2.0 × 10⁻⁶ m. The answer 2.0 × 10⁻³ m is the spacing in millimetres, not converted. The value 5.0 × 10⁵ m is the number of lines per metre, with the reciprocal not taken."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-02",
+      "type": "mcq",
+      "q": "A student replaces a diffraction grating with another that has more lines per millimetre. The same laser is used. What happens to the first-order maximum?",
+      "options": [
+        "It moves closer to the central maximum, because there are more slits",
+        "It moves further from the central maximum, because d is smaller",
+        "It stays where it was, because the wavelength has not changed",
+        "It moves further from the central maximum, because d is larger"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "sin θ = λ ÷ d. More lines per millimetre means a smaller d, so sin θ and θ are larger. The wavelength does not change, but d does, and it is d that sets the angle."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-03",
+      "type": "mcq",
+      "q": "White light passes through a diffraction grating. Which colour appears closest to the central white maximum in the first-order spectrum?",
+      "options": [
+        "Red",
+        "Green",
+        "Violet",
+        "All colours appear at the same angle"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "sin θ = n λ ÷ d, so the shortest wavelength has the smallest angle. Violet has the shortest wavelength of visible light, so it is deviated least. Red, with the longest wavelength, is deviated most."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-04",
+      "type": "mcq",
+      "q": "In an experiment with a laser and a grating of known spacing d, a student plots sin θ on the vertical axis against the order n and obtains a straight line through the origin. How is the wavelength found from the gradient?",
+      "options": [
+        "λ = gradient × d",
+        "λ = gradient ÷ d",
+        "λ = d ÷ gradient",
+        "λ = 1 ÷ (gradient × d)"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "From d sin θ = n λ, sin θ = (λ ÷ d) n, so the gradient is λ ÷ d and λ = gradient × d. The other expressions result from rearranging the gradient incorrectly."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-05",
+      "type": "numeric",
+      "q": "A diffraction grating has 300 lines per millimetre. Calculate the spacing d of its slits in metres. Give your answer in standard form, for example 8.5 × 10⁻⁷ or 8.5e-7.",
+      "answer": 3.3333333333333333e-06,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "300 lines per mm = 300 × 10³ lines per metre",
+        "d = 1 ÷ (300 × 10³ m⁻¹)",
+        "d = 3.33 × 10⁻⁶ m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Convert lines per millimetre to lines per metre.",
+        "d is 1 divided by that number."
+      ],
+      "why": "d is the reciprocal of the number of lines per metre. A common slip is to leave out the conversion from millimetres to metres."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-06",
+      "type": "numeric",
+      "q": "Light is incident normally on a grating with 500 lines per millimetre. The first-order maximum is at an angle of 18.4° to the straight-through direction. Calculate the wavelength of the light in nm.",
+      "answer": 631.2980738942049,
+      "unit": "nm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (5.00 × 10⁵ m⁻¹) = 2.00 × 10⁻⁶ m",
+        "d sin θ = n λ with n = 1",
+        "λ = 2.00 × 10⁻⁶ m × sin 18.4° = 6.31 × 10⁻⁷ m = 631 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find d in metres.",
+        "Use d sin θ = n λ with n = 1."
+      ],
+      "why": "For first order, λ = d sin θ. The wavelength is about 630 nm, which is red light, so the result is sensible."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-07",
+      "type": "numeric",
+      "q": "A grating with 600 lines per millimetre is 2.00 m from a screen. The first-order spot is 0.85 m from the central maximum. Calculate the wavelength of the light in nm.",
+      "answer": 651.9010672414195,
+      "unit": "nm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (600 × 10³ m⁻¹) = 1.67 × 10⁻⁶ m",
+        "tan θ = 0.85 ÷ 2.00 = 0.425, so θ = 23.0°",
+        "λ = d sin θ = 1.67 × 10⁻⁶ × 0.3911 = 652 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find θ from tan θ = x ÷ D.",
+        "Then use d sin θ = n λ with n = 1."
+      ],
+      "why": "The angle is large enough that sin θ and tan θ differ noticeably. Using 0.425 as sin θ would give 708 nm, which is too large by about 9 %."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-08",
+      "type": "numeric",
+      "q": "Light is incident normally on a grating with 400 lines per millimetre. The angle between the two second-order maxima, one on each side of the centre, is 62.0°. Calculate the wavelength of the light in nm.",
+      "answer": 643.7975936375677,
+      "unit": "nm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (400 × 10³ m⁻¹) = 2.50 × 10⁻⁶ m",
+        "The angle between the two second-order maxima is 2θ, so θ = 31.0°",
+        "d sin θ = n λ with n = 2: λ = 2.50 × 10⁻⁶ × sin 31.0° ÷ 2 = 644 nm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "The 62.0° is measured across the central maximum.",
+        "What is n for a second-order maximum?"
+      ],
+      "why": "Two traps are present: the angle across the centre is twice the angle θ, and the maximum is the second order, so n = 2. Using 62.0° as θ with n = 1 would give 2.2 µm, outside the visible range."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-09",
+      "type": "numeric",
+      "q": "Light of wavelength 589 nm is incident normally on a grating with 250 lines per millimetre. Calculate the total number of bright maxima, including the central one, that can be observed.",
+      "answer": 13,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (250 × 10³ m⁻¹) = 4.00 × 10⁻⁶ m",
+        "n(max) < d ÷ λ = 4.00 × 10⁻⁶ ÷ 589 × 10⁻⁹ = 6.79, so the highest order is 6",
+        "Orders from −6 to +6, so total = 2 × 6 + 1 = 13"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What is the largest value sin θ can have?",
+        "Find d ÷ λ and round down to a whole number.",
+        "Count both sides and the central maximum."
+      ],
+      "why": "sin θ cannot exceed 1, so n cannot exceed d ÷ λ. The highest whole-number order is 6. Counting both sides and the central maximum gives 13."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-10",
+      "type": "short",
+      "q": "State three safety precautions to be taken when using a laser in an experiment with a diffraction grating.",
+      "points": [
+        {
+          "text": "Never look directly into the laser beam, or at a reflection of it.",
+          "any": [
+            "look",
+            "eye",
+            "reflection",
+            "directly",
+            "into the beam"
+          ]
+        },
+        {
+          "text": "Use a low-power laser and keep the beam below eye level, or stop it with a screen or beam stop at the end of its path.",
+          "any": [
+            "low power",
+            "low-power",
+            "class 2",
+            "below eye",
+            "eye level",
+            "screen",
+            "beam stop",
+            "stop the beam",
+            "block"
+          ]
+        },
+        {
+          "text": "Remove shiny, reflective objects from the path, and switch the laser off when it is not in use.",
+          "any": [
+            "reflective",
+            "shiny",
+            "mirror",
+            "watch",
+            "switch off",
+            "switched off",
+            "warning",
+            "not in use",
+            "remove"
+          ]
+        }
+      ],
+      "model": "Never look into the laser beam or at its reflection. Use a low-power laser, keep the beam below eye level and stop it with a screen at the end of its path. Remove shiny objects, and switch the laser off when it is not in use.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "state",
+      "why": "The central point is protecting the eye: do not look at the beam or a reflection, keep it away from eye level, and prevent stray reflections."
+    },
+    {
+      "id": "phy-as-practical-diffraction-grating-11",
+      "type": "short",
+      "q": "A student measures the distance between the first-order spots on opposite sides of the central maximum, and halves it to find x. Explain two advantages of doing this rather than measuring from the central maximum to one spot, and state what unequal distances to the left and right would show.",
+      "points": [
+        {
+          "text": "The distance measured is 2x, which is larger, so the percentage uncertainty from reading the ruler and from the width of the spots is smaller.",
+          "any": [
+            "larger",
+            "twice",
+            "2x",
+            "percentage uncertainty",
+            "smaller uncertainty",
+            "bigger distance",
+            "greater distance"
+          ]
+        },
+        {
+          "text": "The position of the centre of the central maximum, which is a broad bright spot, does not have to be found.",
+          "any": [
+            "central maximum",
+            "centre of the",
+            "does not need",
+            "don't need",
+            "not need to find",
+            "bright spot",
+            "centre spot"
+          ]
+        },
+        {
+          "text": "If the distances to the left and right spots are unequal, the grating is not perpendicular to the beam, so the pattern also checks the alignment.",
+          "any": [
+            "perpendicular",
+            "symmetrical",
+            "equal",
+            "alignment",
+            "aligned",
+            "unequal",
+            "right angles",
+            "square"
+          ]
+        }
+      ],
+      "model": "Measuring across both sides gives a distance of 2x, which is larger, so the percentage uncertainty in reading it is smaller. It also means that the centre of the broad central spot need not be located. Unequal distances to the left and right would show that the grating is not perpendicular to the beam.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "explain",
+      "why": "One mark each for three ideas: a larger distance gives a smaller percentage uncertainty; the position of the central spot is not needed; unequal left and right distances show that the grating is not perpendicular."
+    }
+  ]
+}

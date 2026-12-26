@@ -1,0 +1,380 @@
+{
+  "id": "phy-as-stationary-waves",
+  "title": "Stationary waves",
+  "level": "as",
+  "summary": "Explain how stationary waves form by superposition, describe nodes, antinodes and phase, find harmonics on strings and in open and closed pipes, and use stationary waves to measure wavelength and the speed of sound.",
+  "sections": [
+    {
+      "heading": "How a stationary wave forms",
+      "body": "When a progressive wave meets a boundary it reflects, and the reflected wave travels back through the incident wave. If the two have the same frequency and similar amplitude, the principle of superposition (the resultant displacement is the sum of the individual displacements) gives a pattern that does not move along: a **stationary wave**. It forms on a plucked string, in a pipe that is sounding a note, and between a microwave transmitter and a metal plate.\n\nAt some points the two waves are always in antiphase, so they cancel and the displacement is always zero. These points are **nodes**. At other points the two waves are always in phase, so they add to give the largest oscillation: **antinodes**. Between these, the amplitude has intermediate values. The distance between two adjacent nodes, or two adjacent antinodes, is **λ ÷ 2**. The distance from a node to the next antinode is λ ÷ 4.\n\nA stationary wave does not transfer energy along its length. The energy is stored in the oscillation, passing between the kinetic energy of the moving parts and the potential energy, in each loop separately. Every point oscillates at the same frequency as the two waves that formed the pattern."
+    },
+    {
+      "heading": "Comparing stationary and progressive waves",
+      "body": "- **Amplitude**: in a progressive wave every point has the same amplitude. In a stationary wave the amplitude varies from zero at a node to a maximum at an antinode.\n- **Phase**: in a progressive wave the phase changes continuously along the wave. In a stationary wave all points between two adjacent nodes (in one loop) oscillate in phase. Points in neighbouring loops, on either side of a node, are in antiphase, with a phase difference of π rad.\n- **Energy**: a progressive wave transfers energy along its length. A stationary wave does not.\n- **Wavelength**: in a progressive wave it is the distance between adjacent points in phase. In a stationary wave it is twice the distance between adjacent nodes.\n- **Frequency**: it is the same for every point in the stationary wave, and equal to the frequency of the waves that form it."
+    },
+    {
+      "heading": "Stationary waves on a string",
+      "body": "A string fixed at both ends has a node at each end, because the ends cannot move. The simplest pattern is one loop, with a node at each end and an antinode in the middle. This is the **fundamental** (first harmonic). Its wavelength is twice the length, λ = 2L, so\n\n**f₁ = v ÷ (2L)**\n\nwhere v is the speed of waves on the string. The next patterns have 2, 3, 4 ... loops, with wavelengths λ = 2L ÷ n, and frequencies **f = n v ÷ (2L)** for n = 1, 2, 3 ... These are the **harmonics**, which are whole-number multiples of the fundamental. A real note is usually a mixture of the fundamental and several harmonics, and the mixture gives an instrument its quality or timbre.\n\nThe speed on a stretched string is v = √(T ÷ μ), where T is the tension and μ is the mass per unit length. So the fundamental is f₁ = (1 ÷ 2L) √(T ÷ μ). Tightening the string, shortening it or using a lighter string raises the pitch, as a guitarist knows. A string driven by a vibrator at one of these natural frequencies shows a large amplitude: this is **resonance**."
+    },
+    {
+      "heading": "Air columns: open and closed pipes",
+      "body": "In a sounding pipe the stationary wave is in the air. At a **closed end** the air cannot move along the pipe, so there is a displacement node. At an **open end** the air is free to move, so there is a displacement antinode (a pressure node).\n\n- **Pipe open at both ends**: an antinode at each end. The fundamental has one node in the middle, so L = λ ÷ 2 and f₁ = v ÷ (2L). All harmonics are possible: f = n v ÷ (2L).\n- **Pipe closed at one end**: a node at the closed end and an antinode at the open end. The fundamental has L = λ ÷ 4, so f₁ = v ÷ (4L), which is half that of an open pipe of the same length. The next resonance has L = 3λ ÷ 4, which is 3 f₁, then 5 f₁. Only **odd harmonics** are present, because the length has to hold an odd number of quarter-wavelengths.\n\nThe antinode at an open end is slightly beyond the end of the tube. The distance is called the **end correction**, about 0.3 times the diameter of the tube at each open end. It means the effective length is a little larger than the measured length, so formulae using L give slightly high frequencies unless it is allowed for."
+    },
+    {
+      "heading": "Microwaves and measuring the speed of sound",
+      "body": "**Microwaves.** A microwave transmitter aimed at a metal plate sets up a stationary wave between them. A small receiver moved along the line between them gives a signal that rises and falls: minima at the nodes and maxima at the antinodes. The distance between adjacent minima is λ ÷ 2. Knowing the frequency f of the transmitter, the speed is c = f λ.\n\n**Resonance tube.** A tuning fork of known frequency is held above a vertical tube partly filled with water, so the tube has a closed end at the water surface. The water level is lowered until the loudest sound is heard, the fundamental, at length L₁. Lowering it further gives a second resonance, at L₂, where the length is 3λ ÷ 4. Subtracting, L₂ − L₁ = λ ÷ 2, which removes the end correction altogether, and so\n\n**v = f λ = 2 f (L₂ − L₁)**\n\nOther methods include two microphones connected to an oscilloscope that measure the time for sound to travel a known distance, and standing waves in a pipe or in a tube of powder where the nodes show as small heaps."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Harmonics on a string",
+      "problem": "A string of length 0.80 m is fixed at both ends. Waves travel along it at 160 m s⁻¹. Calculate the fundamental frequency, the frequency of the third harmonic and the wavelength of the third harmonic.",
+      "steps": [
+        "f₁ = v ÷ (2L) = 160 ÷ (2 × 0.80) = 100 Hz",
+        "Third harmonic: f₃ = 3 f₁ = 300 Hz",
+        "λ = 2L ÷ 3 = 2 × 0.80 ÷ 3 = 0.53 m (check: v ÷ f = 160 ÷ 300 = 0.53 m)"
+      ],
+      "answer": "f₁ = 100 Hz, third harmonic 300 Hz, λ = 0.53 m"
+    },
+    {
+      "title": "Open and closed pipes",
+      "problem": "A pipe of length 0.425 m is closed at one end. Calculate its fundamental frequency and the next resonant frequency, and compare the fundamental with that of a similar pipe open at both ends. Take the speed of sound as 340 m s⁻¹ and ignore end corrections.",
+      "steps": [
+        "Closed pipe: L = λ ÷ 4, so f₁ = v ÷ (4L) = 340 ÷ (4 × 0.425) = 200 Hz",
+        "The next resonance is the third harmonic: 3 × 200 = 600 Hz",
+        "Open pipe: f₁ = v ÷ (2L) = 340 ÷ (2 × 0.425) = 400 Hz, twice that of the closed pipe"
+      ],
+      "answer": "200 Hz and 600 Hz; the open pipe's fundamental, 400 Hz, is twice as high"
+    }
+  ],
+  "mistakes": [
+    "The wavelength of a stationary wave is the distance between adjacent nodes. → Adjacent nodes are λ ÷ 2 apart. Double the node spacing to find the wavelength.",
+    "Every point on a stationary wave oscillates with the same amplitude. → The amplitude is zero at a node and greatest at an antinode, varying smoothly between them. Only the frequency is the same for every point.",
+    "A stationary wave carries energy along the string or pipe. → The incident and reflected waves carry equal energy in opposite directions, so there is no net transfer of energy. It is stored in the oscillating medium.",
+    "Points on opposite sides of a node are in phase. → Points in neighbouring loops are in antiphase. Points within the same loop, between two adjacent nodes, are in phase.",
+    "For a pipe closed at one end, the fundamental has L = λ ÷ 2. → The closed end is a node and the open end is an antinode, a distance of λ ÷ 4 apart. So the fundamental is f₁ = v ÷ (4L), with only odd harmonics.",
+    "A closed pipe produces all the harmonics, like an open pipe. → Only odd multiples of the fundamental fit, so the harmonics are f₁, 3f₁, 5f₁ ..."
+  ],
+  "glossary": [
+    {
+      "term": "stationary wave",
+      "definition": "A wave pattern formed by the superposition of two waves of the same frequency travelling in opposite directions, with nodes and antinodes at fixed positions and no net transfer of energy.",
+      "markScheme": "Say it is formed by superposition of two waves travelling in opposite directions. Mention nodes and antinodes and no net energy transfer."
+    },
+    {
+      "term": "node",
+      "definition": "A point on a stationary wave where the amplitude is always zero.",
+      "markScheme": "Credit \"zero amplitude\" or \"no oscillation\", with destructive interference as the reason."
+    },
+    {
+      "term": "antinode",
+      "definition": "A point on a stationary wave where the amplitude is a maximum.",
+      "markScheme": "Credit \"maximum amplitude\". The two waves are in phase there."
+    },
+    {
+      "term": "fundamental frequency",
+      "definition": "The lowest frequency at which a stationary wave can form on a string or in a pipe of a given length; also called the first harmonic.",
+      "markScheme": "Say it is the lowest natural frequency of the system, with one loop (or one half-wavelength) between nodes on a string."
+    },
+    {
+      "term": "harmonic",
+      "definition": "A stationary-wave pattern whose frequency is a whole-number multiple of the fundamental frequency.",
+      "markScheme": "State that the frequencies are whole-number multiples of the fundamental. In a closed pipe only the odd multiples occur."
+    },
+    {
+      "term": "resonance",
+      "definition": "The large-amplitude oscillation produced when a system is driven at one of its natural frequencies.",
+      "markScheme": "Say the driving frequency equals a natural frequency of the system, giving a large amplitude."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-stationary-waves-01",
+      "type": "mcq",
+      "q": "Which statement about a stationary wave on a string is correct?",
+      "options": [
+        "All the points on the string oscillate with the same amplitude",
+        "All the points between two adjacent nodes oscillate in phase",
+        "Energy is transferred along the string from one end to the other",
+        "Points in neighbouring loops oscillate in phase with each other"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Within one loop all the points move up and down together, reaching their maxima at the same time. The amplitude varies from zero to a maximum, a stationary wave has no net transfer of energy, and neighbouring loops are in antiphase."
+    },
+    {
+      "id": "phy-as-stationary-waves-02",
+      "type": "mcq",
+      "q": "At a node of a stationary wave on a string, how do the incident and reflected waves compare?",
+      "options": [
+        "They are always in phase, so the resultant displacement is the largest",
+        "They are in phase at some instants and in antiphase at others",
+        "They have different frequencies, so they cancel",
+        "They are always in antiphase, so the resultant displacement is always zero"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "At a node the two waves always arrive with opposite displacements, so they cancel at every instant. At an antinode they are always in phase. The two waves must have the same frequency to form a stationary pattern."
+    },
+    {
+      "id": "phy-as-stationary-waves-03",
+      "type": "mcq",
+      "q": "A pipe closed at one end has a fundamental frequency of 150 Hz. Which of these frequencies is also a resonant frequency of the pipe?",
+      "options": [
+        "300 Hz",
+        "450 Hz",
+        "600 Hz",
+        "225 Hz"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A closed pipe supports only odd harmonics: 150 Hz, 450 Hz, 750 Hz and so on. Doubling the fundamental to 300 Hz or 600 Hz would be correct for an open pipe, but there is no even harmonic in a closed one. 225 Hz is not a multiple of 150 Hz."
+    },
+    {
+      "id": "phy-as-stationary-waves-04",
+      "type": "mcq",
+      "q": "Two points on a stationary wave lie close together on opposite sides of a node. Which statement describes how they oscillate?",
+      "options": [
+        "They oscillate in phase",
+        "They oscillate 90° out of phase",
+        "They oscillate in antiphase",
+        "Neither oscillates because they are close to a node"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Adjacent loops of a stationary wave are in antiphase, so two points on opposite sides of a node always move in opposite directions. Both points do oscillate, with a small amplitude, because they are not exactly at the node."
+    },
+    {
+      "id": "phy-as-stationary-waves-05",
+      "type": "numeric",
+      "q": "A microwave transmitter of frequency 10.7 GHz faces a metal plate. A small receiver is moved along the line between them and detects successive minima of signal 1.4 cm apart. Use these results to calculate the speed of the microwaves.",
+      "answer": 299600000.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Adjacent minima (nodes) are λ ÷ 2 apart, so λ = 2 × 1.4 cm = 2.8 cm = 0.028 m",
+        "v = f λ = 10.7 × 10⁹ × 0.028",
+        "v = 3.0 × 10⁸ m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the distance between adjacent nodes in terms of λ?",
+        "Convert GHz to Hz and cm to m."
+      ],
+      "why": "The spacing of the minima is half a wavelength, so double it, convert to metres and multiply by the frequency in hertz. The result agrees with the speed of light."
+    },
+    {
+      "id": "phy-as-stationary-waves-06",
+      "type": "numeric",
+      "q": "A string of length 0.65 m is fixed at both ends. Waves travel along the string at 260 m s⁻¹. Calculate the frequency of the fundamental vibration.",
+      "answer": 200.0,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "For the fundamental, λ = 2L = 1.30 m",
+        "f₁ = v ÷ λ = 260 ÷ 1.30",
+        "f₁ = 200 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many half-wavelengths fit on the string for the fundamental?"
+      ],
+      "why": "The fundamental has one loop, so the wavelength is twice the length. Then f = v ÷ λ."
+    },
+    {
+      "id": "phy-as-stationary-waves-07",
+      "type": "numeric",
+      "q": "A pipe of length 0.30 m is closed at one end. Calculate the fundamental frequency of the air column. Take the speed of sound as 340 m s⁻¹ and ignore end corrections.",
+      "answer": 283.33333333333337,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Closed at one end: L = λ ÷ 4, so λ = 4L = 1.20 m",
+        "f₁ = v ÷ λ = 340 ÷ 1.20",
+        "f₁ = 283 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Where are the node and the antinode for a closed pipe?",
+        "L = λ ÷ 4 for the fundamental."
+      ],
+      "why": "The pipe holds a quarter of a wavelength (node at the closed end, antinode at the open end), so λ = 4L. Using λ = 2L would be the open-pipe result."
+    },
+    {
+      "id": "phy-as-stationary-waves-08",
+      "type": "numeric",
+      "q": "In a resonance-tube experiment a tuning fork of frequency 512 Hz is held above a tube partly filled with water. The first resonance is found when the air column is 16.0 cm long, and the second when it is 49.5 cm long. Calculate the speed of sound in air, using the two lengths so that the end correction does not matter.",
+      "answer": 343.03999999999996,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The two resonances are λ ÷ 2 apart: λ ÷ 2 = 49.5 − 16.0 = 33.5 cm",
+        "λ = 2 × 0.335 = 0.670 m",
+        "v = f λ = 512 × 0.670 = 343 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the difference between successive resonant lengths in terms of λ?",
+        "Then use v = f λ."
+      ],
+      "why": "The difference between two successive resonant lengths is half a wavelength, which cancels the unknown end correction. Using only the first length and assuming L = λ ÷ 4 would give 328 m s⁻¹, which is too low."
+    },
+    {
+      "id": "phy-as-stationary-waves-09",
+      "type": "numeric",
+      "q": "A string of length 0.90 m, fixed at both ends, vibrates in its third harmonic at a frequency of 360 Hz. Calculate the speed of waves along the string.",
+      "answer": 216.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "For the third harmonic L = 3λ ÷ 2, so λ = 2L ÷ 3 = 2 × 0.90 ÷ 3 = 0.60 m",
+        "v = f λ = 360 × 0.60",
+        "v = 216 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many half-wavelengths fit on the string in the third harmonic?"
+      ],
+      "why": "The third harmonic has three half-wavelengths on the string, so λ = 2L ÷ 3. Using λ = 2L would give a speed three times too large."
+    },
+    {
+      "id": "phy-as-stationary-waves-10",
+      "type": "short",
+      "q": "Explain how a stationary wave is formed on a stretched string that is fixed at both ends.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A progressive wave travels along the string and is reflected at the fixed end, so two waves of the same frequency travel in opposite directions.",
+          "any": [
+            "reflect",
+            "opposite directions",
+            "two waves",
+            "travel in opposite",
+            "reflected wave",
+            "same frequency"
+          ]
+        },
+        {
+          "text": "The two waves superpose (the resultant displacement is the sum of the displacements).",
+          "any": [
+            "superpos",
+            "superimpos",
+            "add",
+            "sum",
+            "interfere"
+          ]
+        },
+        {
+          "text": "Where the waves are always in antiphase there are nodes (destructive interference), and where they are always in phase there are antinodes (constructive interference).",
+          "any": [
+            "antiphase",
+            "destructive",
+            "node",
+            "antinode",
+            "constructive",
+            "in phase",
+            "cancel"
+          ]
+        }
+      ],
+      "model": "A wave sent along the string is reflected at the fixed end, so two waves of the same frequency travel in opposite directions along the string and superpose. At some points they are always in antiphase and cancel, giving nodes. At others they are always in phase and reinforce, giving antinodes. The pattern stays in the same place, so it is a stationary wave.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three ideas are reflection giving two opposite waves, superposition, and nodes and antinodes from destructive and constructive interference. Saying only that the wave \"bounces back\" is incomplete."
+    },
+    {
+      "id": "phy-as-stationary-waves-11",
+      "type": "short",
+      "q": "Explain why only odd harmonics can be produced in a pipe that is closed at one end.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "There is a displacement node at the closed end and an antinode at the open end.",
+          "any": [
+            "node at the closed",
+            "closed end is a node",
+            "antinode at the open",
+            "open end is an antinode",
+            "node",
+            "antinode"
+          ]
+        },
+        {
+          "text": "The distance from a node to the nearest antinode is λ ÷ 4 (or an odd number of quarter-wavelengths), so L must equal an odd number of quarter-wavelengths.",
+          "any": [
+            "quarter",
+            "λ ÷ 4",
+            "λ/4",
+            "odd number",
+            "wavelength/4",
+            "wavelength ÷ 4"
+          ]
+        },
+        {
+          "text": "So the possible frequencies are f₁, 3f₁, 5f₁ ...: even multiples of the fundamental do not fit.",
+          "any": [
+            "3f",
+            "3 f",
+            "three times",
+            "5f",
+            "even multiples",
+            "not fit",
+            "cannot fit"
+          ]
+        }
+      ],
+      "model": "A closed pipe has a displacement node at the closed end and an antinode at the open end. These are λ ÷ 4 apart, so the length of the pipe must contain an odd number of quarter-wavelengths. The resonant frequencies are therefore f₁, 3f₁, 5f₁ and so on, and even multiples of the fundamental cannot occur.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The reasoning is node at one end and antinode at the other, then an odd number of quarter-wavelengths, then odd harmonics only. Stating that \"closed pipes only give odd harmonics\" without the reason earns one mark at most."
+    }
+  ]
+}

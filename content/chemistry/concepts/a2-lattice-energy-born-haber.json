@@ -1,0 +1,354 @@
+{
+  "id": "a2-lattice-energy-born-haber",
+  "title": "Lattice energy, Born-Haber cycles and enthalpies of solution",
+  "level": "a2",
+  "summary": "Calculate lattice energies from Born-Haber cycles, explain the trends in lattice energy and enthalpy of solution, and use polarisation to explain the thermal stability of Group 2 carbonates.",
+  "sections": [
+    {
+      "heading": "The enthalpy changes that appear in a Born-Haber cycle",
+      "body": "A Born-Haber cycle is an application of Hess's law to the formation of an ionic solid. The formation of the compound from its elements is split into a series of small steps whose enthalpy changes are known, so that the one step you cannot measure directly, the lattice energy, can be found by difference. Every step is defined for gaseous particles under standard conditions (298 K and a pressure of about 100 kPa), so precise definitions matter.\n\n- **Lattice energy** (lattice enthalpy of formation): the enthalpy change when one mole of an ionic solid is formed from its constituent gaseous ions, for example Ca²⁺(g) + 2Cl⁻(g) → CaCl₂(s). It is always exothermic, so its sign is negative. Some textbooks define it in the opposite direction (dissociation), which gives a positive value, so always check which definition a question uses.\n- **Enthalpy of atomisation**: the enthalpy change when one mole of gaseous atoms is formed from the element in its standard state, for example Na(s) → Na(g) or ½Cl₂(g) → Cl(g). It is endothermic. For a diatomic element it is half the bond enthalpy.\n- **First ionisation energy**: M(g) → M⁺(g) + e⁻, endothermic. The second ionisation energy, M⁺(g) → M²⁺(g) + e⁻, is always larger because the electron is removed from a positive ion.\n- **First electron affinity**: X(g) + e⁻ → X⁻(g). It is usually exothermic (chlorine is −349 kJ mol⁻¹). The **second electron affinity**, X⁻(g) + e⁻ → X²⁻(g), is endothermic because the incoming electron is repelled by the negative charge already there (oxygen is about +798 kJ mol⁻¹).\n- **Enthalpy of formation**: one mole of the compound formed from its elements in their standard states.\n- **Enthalpy of hydration**: one mole of gaseous ions dissolving in water to form one mole of aqueous ions. It is exothermic.\n- **Enthalpy of solution**: one mole of a substance dissolving in so much water that further dilution produces no more enthalpy change."
+    },
+    {
+      "heading": "Building and reading a Born-Haber cycle",
+      "body": "Take sodium chloride. The direct route is Na(s) + ½Cl₂(g) → NaCl(s), with ΔHf = −411 kJ mol⁻¹. The indirect route goes up through the gaseous atoms and gaseous ions and then down into the lattice:\n\n- Atomisation of sodium, Na(s) → Na(g): +107 kJ mol⁻¹\n- Atomisation of chlorine, ½Cl₂(g) → Cl(g): +122 kJ mol⁻¹ (half of the Cl-Cl bond enthalpy of 244)\n- First ionisation energy of sodium, Na(g) → Na⁺(g) + e⁻: +496 kJ mol⁻¹\n- First electron affinity of chlorine, Cl(g) + e⁻ → Cl⁻(g): −349 kJ mol⁻¹\n- Lattice energy, Na⁺(g) + Cl⁻(g) → NaCl(s): the unknown\n\nHess's law says the two routes have the same total enthalpy change, so −411 = 107 + 122 + 496 + (−349) + lattice energy. The four known steps add up to +376, so the lattice energy is −411 − 376 = −787 kJ mol⁻¹.\n\nWhen you draw the cycle, put the elements at the bottom and the compound beside them with the formation arrow pointing down. Arrows pointing up are endothermic steps and arrows pointing down are exothermic, which helps you spot a sign error: the lattice energy arrow must always point down."
+    },
+    {
+      "heading": "Cycles with 2+ ions and 2− ions",
+      "body": "The method does not change, but you must count particles carefully. For magnesium chloride, MgCl₂, every step is scaled to match the formula:\n\n- Mg(s) → Mg(g): +148\n- Mg(g) → Mg⁺(g): +738 (first ionisation energy)\n- Mg⁺(g) → Mg²⁺(g): +1451 (second ionisation energy, which must not be left out)\n- Cl₂(g) → 2Cl(g): +244 (the full bond enthalpy, because two chlorine atoms are needed)\n- 2Cl(g) + 2e⁻ → 2Cl⁻(g): 2 × (−349) = −698\n\nThese steps total +1883 kJ mol⁻¹. With ΔHf(MgCl₂) = −641 kJ mol⁻¹, the lattice energy is −641 − 1883 = −2524 kJ mol⁻¹.\n\nFor an oxide such as MgO, the oxygen steps are ½O₂(g) → O(g) (+249), then O(g) + e⁻ → O⁻(g) (−141) and O⁻(g) + e⁻ → O²⁻(g) (+798). The two electron affinities together are +657, which is endothermic. Gaseous O²⁻ is therefore unstable on its own. MgO exists as an ionic solid only because the lattice energy (about −3845 kJ mol⁻¹ from these data) is so large and exothermic that it more than pays for the whole route."
+    },
+    {
+      "heading": "What makes lattice energy more or less exothermic",
+      "body": "Lattice energy is a measure of the strength of the electrostatic attraction between the ions in a giant lattice. Two factors control it:\n\n- **Ionic charge.** The attraction is proportional to the product of the charges. Doubling both charges, as in MgO compared with NaCl, makes the lattice energy several times more exothermic.\n- **Ionic radius.** The attraction is proportional to 1 ÷ (radius of cation + radius of anion), the inverse of the distance between ion centres. Smaller ions sit closer together and attract more strongly. NaCl (−787) is more exothermic than KCl (−718) because K⁺ is bigger than Na⁺.\n\nCharge usually has the larger effect, which is why a 2+/2− compound with large ions can still beat a 1+/1− compound with small ions. In an exam, always name both factors, and say which ions have the higher charge density.\n\nA theoretical lattice energy can be calculated from the **ionic model**, which treats ions as perfect, non-overlapping spheres. For compounds such as NaCl it agrees closely with the experimental value from the Born-Haber cycle. When the experimental value is noticeably more exothermic than the theoretical one, the bonding has some covalent character. A small, highly charged cation has polarised the electron cloud of a large anion, creating extra attraction that the ionic model does not include."
+    },
+    {
+      "heading": "Enthalpy of solution, hydration and solubility",
+      "body": "When an ionic solid dissolves, it can be imagined as two steps: the lattice is broken into gaseous ions, and the gaseous ions are hydrated by water molecules. This gives a second cycle:\n\n**ΔH(solution) = −(lattice energy) + ΔH(hydration of the cation) + ΔH(hydration of the anion)**\n\nBecause the lattice energy is defined for formation, the negative sign turns it into the positive energy needed to break the lattice. For sodium chloride: +787 + (−406) + (−364) = +17 kJ mol⁻¹. The measured value is only about +4 kJ mol⁻¹. The small difference is normal, because the answer is a small difference between three large numbers that each carry some uncertainty.\n\nHydration enthalpy is more exothermic for small, highly charged ions because water molecules are attracted more strongly to a high charge density. Mg²⁺ (−1920) is far more exothermic than Na⁺ (−406).\n\nEnthalpy of solution is not the only factor that decides solubility, because dissolving usually increases entropy and a slightly endothermic dissolving process, like NaCl, can still go ahead. The trends in Group 2 compounds are explained by comparing how fast the two big terms change:\n\n- **Sulfates become less soluble down the group.** The sulfate ion is large, so the lattice energy hardly changes as the cation gets bigger, but the hydration enthalpy of the cation becomes much less exothermic. The enthalpy of solution becomes less favourable, so BaSO₄ is almost insoluble.\n- **Hydroxides become more soluble down the group.** The hydroxide ion is small, so the lattice energy falls steeply as the cation grows, by more than the hydration enthalpy falls. Ba(OH)₂ dissolves much more than Mg(OH)₂."
+    },
+    {
+      "heading": "Thermal stability of Group 2 carbonates and polarisation",
+      "body": "Group 2 carbonates decompose on heating: MCO₃(s) → MO(s) + CO₂(g). Magnesium carbonate breaks down at a few hundred degrees Celsius, calcium carbonate needs strong heating at around 800 to 900 °C, and barium carbonate is stable to above 1300 °C. The stability increases down the group.\n\nThe explanation uses **polarisation**. The carbonate ion is large, with a diffuse electron cloud that is easy to distort. A small, highly charged cation attracts this electron cloud towards itself, pulling electron density from the C-O bond nearest to it and weakening it. When that bond breaks, CO₂ is released and the oxygen that stays behind forms the oxide ion in the lattice.\n\nThe ability of a cation to polarise an anion is its **polarising power**, which depends on its charge density (charge ÷ radius). Mg²⁺ is small, so its charge density is highest in the group and it polarises carbonate most. Down the group the cations get bigger with the same 2+ charge, so charge density falls, polarisation is less, the carbonate ion is less distorted, and more heat is needed to decompose it.\n\nThe same argument explains why Group 1 carbonates (except lithium carbonate) are stable at Bunsen burner temperatures: the 1+ ions have lower charge density, so they polarise carbonate much less. A good answer always links radius to charge density, then to polarisation, then to the weakening of the C-O bond."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Lattice energy of lithium fluoride",
+      "problem": "Use the data to calculate the lattice energy of lithium fluoride, LiF. ΔHf(LiF) = −617 kJ mol⁻¹; atomisation of Li = +159; first ionisation energy of Li = +520; atomisation of ½F₂(g) → F(g) = +79; first electron affinity of F = −328 (all kJ mol⁻¹).",
+      "steps": [
+        "Hess's law: ΔHf = atomisation(Li) + ionisation(Li) + atomisation(F) + electron affinity(F) + lattice energy",
+        "Sum of the known steps = 159 + 520 + 79 + (−328) = +430 kJ mol⁻¹",
+        "Lattice energy = ΔHf − sum of known steps = −617 − 430",
+        "Lattice energy = −1047 kJ mol⁻¹"
+      ],
+      "answer": "−1047 kJ mol⁻¹"
+    },
+    {
+      "title": "Lattice energy of magnesium bromide",
+      "problem": "Calculate the lattice energy of magnesium bromide, MgBr₂. ΔHf(MgBr₂) = −524; atomisation of Mg = +148; first and second ionisation energies of Mg = +738 and +1451; atomisation of ½Br₂(l) → Br(g) = +112 per mole of Br atoms; first electron affinity of Br = −325 (all kJ mol⁻¹).",
+      "steps": [
+        "The formula has two Br, so the bromine steps are doubled: atomisation 2 × 112 = +224 and electron affinity 2 × (−325) = −650",
+        "Sum of known steps = 148 + 738 + 1451 + 224 − 650 = +1911 kJ mol⁻¹",
+        "Lattice energy = ΔHf − sum = −524 − 1911",
+        "Lattice energy = −2435 kJ mol⁻¹"
+      ],
+      "answer": "−2435 kJ mol⁻¹"
+    },
+    {
+      "title": "Enthalpy of solution of sodium chloride",
+      "problem": "Calculate the enthalpy of solution of NaCl. Lattice energy = −787; ΔH(hydration) of Na⁺ = −406; ΔH(hydration) of Cl⁻ = −364 (all kJ mol⁻¹). Suggest why the answer differs slightly from the measured value of about +4 kJ mol⁻¹.",
+      "steps": [
+        "ΔH(solution) = −(lattice energy) + ΔH(hyd, Na⁺) + ΔH(hyd, Cl⁻)",
+        "ΔH(solution) = +787 + (−406) + (−364)",
+        "ΔH(solution) = +17 kJ mol⁻¹ (slightly endothermic)",
+        "The result is a small difference between three large numbers, so a small error in any data value shows up as a large relative difference."
+      ],
+      "answer": "+17 kJ mol⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Giving the lattice energy of NaCl as +787 kJ mol⁻¹, or leaving the sign out. → With the formation definition, forming a lattice from gaseous ions releases energy, so the value is negative. If a question defines lattice energy as dissociation, the value is positive, so read the definition first.",
+    "Using the full Cl-Cl bond enthalpy (244) for one chlorine atom, or forgetting to double the chlorine steps for MgCl₂. → Atomisation is per mole of gaseous atoms, so ½Cl₂ → Cl is +122. In MgCl₂ you need two Cl atoms and two electron affinities, so double them.",
+    "Leaving out the second ionisation energy of Mg or Ca, or the second electron affinity of oxygen. → Count the charge on each ion in the formula. Mg²⁺ needs both ionisation energies, and O²⁻ needs both electron affinities, the second of which is endothermic.",
+    "Writing that hydration enthalpies are positive, or adding +lattice energy in the enthalpy of solution cycle. → Hydration is exothermic (negative). Because the lattice energy is negative for formation, ΔH(solution) = −(lattice energy) + hydration terms.",
+    "Explaining the decomposition of MgCO₃ at a lower temperature than BaCO₃ by saying Mg is more reactive. → Use polarisation: Mg²⁺ has a higher charge density, so it distorts the carbonate ion more and weakens the C-O bond more.",
+    "Confusing the lattice energy with the enthalpy of solution. → Lattice energy is for gaseous ions forming a solid. Enthalpy of solution is for the solid dissolving in water, and it also depends on the hydration enthalpies of both ions."
+  ],
+  "glossary": [
+    {
+      "term": "lattice energy",
+      "definition": "The enthalpy change when one mole of an ionic solid is formed from its gaseous ions under standard conditions. It is exothermic, so negative.",
+      "markScheme": "Say 'one mole of the ionic compound formed from its gaseous ions'. Marks are lost for 'from its elements', for omitting the gaseous state, or for describing the reverse change without saying that it is the dissociation value."
+    },
+    {
+      "term": "enthalpy of atomisation",
+      "definition": "The enthalpy change when one mole of gaseous atoms is formed from the element in its standard state.",
+      "markScheme": "The product must be one mole of gaseous atoms. For Cl₂ this is ½Cl₂(g) → Cl(g), not Cl₂(g) → 2Cl(g) unless the question asks for the bond enthalpy."
+    },
+    {
+      "term": "first electron affinity",
+      "definition": "The enthalpy change when one mole of gaseous atoms each gain one electron to form one mole of gaseous 1− ions.",
+      "markScheme": "State 'gaseous atoms', 'one mole', and 'gain an electron to form 1− ions'. A common slip is describing the energy released when an electron is added to an ion, which is the second electron affinity."
+    },
+    {
+      "term": "enthalpy of hydration",
+      "definition": "The enthalpy change when one mole of a gaseous ion dissolves in water to form one mole of aqueous ions. It is exothermic.",
+      "markScheme": "Say 'gaseous ion' becoming 'aqueous ion'. Give the process per mole of ions, and say that it is exothermic because ion-dipole attractions to water molecules form."
+    },
+    {
+      "term": "enthalpy of solution",
+      "definition": "The enthalpy change when one mole of a substance dissolves in enough solvent that no further enthalpy change occurs on further dilution.",
+      "markScheme": "Include 'one mole of solute' and 'so much solvent that further dilution has no effect on the enthalpy change'. It can be exothermic or endothermic."
+    },
+    {
+      "term": "polarising power",
+      "definition": "The ability of a cation to distort the electron cloud of a neighbouring anion. It increases with the charge density of the cation (high charge, small radius).",
+      "markScheme": "Link a high charge and a small radius (high charge density) to distortion of the anion's electron cloud. 'Smaller ions are stronger' without mentioning polarisation does not earn the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-lattice-energy-born-haber-01",
+      "type": "mcq",
+      "q": "Which equation represents the lattice energy (the lattice enthalpy of formation) of calcium chloride, CaCl₂?",
+      "options": [
+        "Ca²⁺(g) + 2Cl⁻(g) → CaCl₂(s)",
+        "CaCl₂(s) → Ca²⁺(g) + 2Cl⁻(g)",
+        "Ca(s) + Cl₂(g) → CaCl₂(s)",
+        "Ca²⁺(aq) + 2Cl⁻(aq) → CaCl₂(s)"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Lattice energy is defined for one mole of the solid forming from its gaseous ions. The reverse equation is the lattice dissociation enthalpy, and the elements-to-compound equation is the enthalpy of formation. Aqueous ions are involved in enthalpies of solution and hydration, not in the lattice energy.",
+      "hints": [
+        "Lattice energy involves gaseous ions only.",
+        "Which way does the energy flow when a lattice forms?"
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-02",
+      "type": "mcq",
+      "q": "The second electron affinity of oxygen, O⁻(g) + e⁻ → O²⁻(g), is endothermic (about +798 kJ mol⁻¹). What is the reason?",
+      "options": [
+        "The O⁻ ion already has a full outer shell, so the electron must go into a new shell",
+        "Energy is needed to break the O=O double bond before the electron is added",
+        "The incoming electron is repelled by the negative charge that is already on the O⁻ ion",
+        "Oxygen atoms have a higher nuclear charge than O⁻ ions"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "An electron approaching a negative ion is repelled, so energy must be supplied. O⁻ has seven outer electrons, so the added electron completes the 2p subshell rather than starting a new shell. Breaking O=O is a separate step, the atomisation of oxygen, and is already counted in the cycle.",
+      "hints": [
+        "Think about the charge on the particle the electron is joining."
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-03",
+      "type": "numeric",
+      "q": "Calculate the lattice energy of potassium chloride, KCl, using these data (all in kJ mol⁻¹): ΔHf(KCl) = −437; atomisation of K = +89; atomisation of ½Cl₂(g) → Cl(g) = +122; first ionisation energy of K = +419; first electron affinity of Cl = −349.",
+      "answer": -718.0,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Sum of the known steps = 89 + 122 + 419 + (−349) = +281",
+        "Lattice energy = ΔHf − sum of known steps = −437 − 281",
+        "Lattice energy = −718 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Hess's law: the formation enthalpy equals the sum of the five steps, so the lattice energy is whatever is left over after subtracting the four known steps. The answer is negative because forming the lattice releases energy. Adding the steps instead of subtracting would give −156, which is not a sensible lattice energy for an ionic solid.",
+      "hints": [
+        "Write ΔHf as the sum of all five steps.",
+        "Add the four known steps first, being careful with the negative electron affinity."
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-04",
+      "type": "numeric",
+      "q": "Calculate the lattice energy of calcium chloride, CaCl₂, using these data (all in kJ mol⁻¹): ΔHf(CaCl₂) = −796; atomisation of Ca = +178; first ionisation energy of Ca = +590; second ionisation energy of Ca = +1145; atomisation of ½Cl₂(g) → Cl(g) = +122 per mole of Cl atoms; first electron affinity of Cl = −349.",
+      "answer": -2255.0,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 4,
+      "working": [
+        "Two Cl atoms are needed: atomisation 2 × 122 = +244 and electron affinity 2 × (−349) = −698",
+        "Sum of known steps = 178 + 590 + 1145 + 244 − 698 = +1459",
+        "Lattice energy = −796 − 1459",
+        "Lattice energy = −2255 kJ mol⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The traps are the second ionisation energy of calcium and doubling both chlorine steps. The correct sum of known steps is +1459, so the lattice energy is −2255 kJ mol⁻¹. Forgetting to double the chlorine terms gives −2482 kJ mol⁻¹.",
+      "hints": [
+        "Calcium forms Ca²⁺, so use both ionisation energies.",
+        "Double the atomisation and electron affinity of chlorine."
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-05",
+      "type": "numeric",
+      "q": "Calculate the enthalpy of solution of magnesium chloride, MgCl₂. Lattice energy of MgCl₂ = −2526; ΔH(hydration) of Mg²⁺ = −1920; ΔH(hydration) of Cl⁻ = −364 (all kJ mol⁻¹). Give the sign in your answer.",
+      "answer": -122.0,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔH(solution) = −(lattice energy) + ΔH(hyd, Mg²⁺) + 2 × ΔH(hyd, Cl⁻)",
+        "ΔH(solution) = +2526 + (−1920) + 2 × (−364)",
+        "ΔH(solution) = 2526 − 1920 − 728 = −122 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Two chloride ions are hydrated for each Mg²⁺, so the Cl⁻ term is doubled. Using the lattice energy with its negative sign instead of reversing it would give −5174, which is far too exothermic for a dissolving process. The result is negative, so MgCl₂ dissolves exothermically.",
+      "hints": [
+        "Reverse the sign of the lattice energy to break the lattice.",
+        "How many chloride ions are hydrated per formula unit?"
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-06",
+      "type": "mcq",
+      "q": "Which compound has the most exothermic lattice energy?",
+      "options": [
+        "CaO",
+        "NaCl",
+        "KBr",
+        "MgO"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Mg²⁺ and O²⁻ carry the highest charges and are small, so MgO has the strongest attraction between ions. CaO has the same charges but Ca²⁺ is larger, so the ions are further apart and the lattice energy is less exothermic. NaCl and KBr have 1+/1− charges, so charge outweighs size."
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-07",
+      "type": "numeric",
+      "q": "Calculate the first electron affinity of bromine from these data for sodium bromide, NaBr (all in kJ mol⁻¹): ΔHf(NaBr) = −361; atomisation of Na = +107; first ionisation energy of Na = +496; atomisation of ½Br₂(l) → Br(g) = +112; lattice energy of NaBr = −751.",
+      "answer": -325.0,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔHf = atomisation(Na) + ionisation(Na) + atomisation(Br) + electron affinity(Br) + lattice energy",
+        "−361 = 107 + 496 + 112 + EA + (−751)",
+        "−361 = −36 + EA",
+        "EA = −361 + 36 = −325 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The unknown is a different step this time, but Hess's law works in the same way. The known steps and lattice energy add to −36, so the electron affinity is −325 kJ mol⁻¹. It is negative because bromine atoms release energy when they gain an electron.",
+      "hints": [
+        "Write the full equation for ΔHf and put in everything you know.",
+        "Rearrange for the electron affinity."
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-08",
+      "type": "mcq",
+      "q": "Group 2 sulfates become less soluble in water down the group from MgSO₄ to BaSO₄. Which statement gives the correct explanation?",
+      "options": [
+        "The lattice energy becomes much more exothermic down the group while the hydration enthalpy stays constant",
+        "The hydration enthalpy of the cation becomes less exothermic by more than the lattice energy does, so the enthalpy of solution becomes less favourable",
+        "The larger cations polarise the sulfate ion more, so the compounds become more covalent and insoluble",
+        "The cations become more reactive down the group, so they bind more strongly to the sulfate ion"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The sulfate ion is large, so the lattice energy changes little as the cation gets bigger, but the hydration enthalpy of the cation falls markedly. The lattice energy becomes less exothermic, not more. Larger cations polarise less, not more, and reactivity of the metal does not control the strength of ionic attraction.",
+      "hints": [
+        "Compare how quickly the lattice energy and the hydration enthalpy change with the cation radius."
+      ]
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-09",
+      "type": "short",
+      "q": "Explain why barium carbonate decomposes at a higher temperature than magnesium carbonate.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The Ba²⁺ ion is larger than Mg²⁺ (so it has a lower charge density).",
+          "any": [
+            "larger",
+            "bigger",
+            "lower charge density",
+            "less charge density",
+            "smaller charge density"
+          ]
+        },
+        {
+          "text": "Ba²⁺ polarises the carbonate ion less (it distorts the electron cloud of the carbonate ion less).",
+          "any": [
+            "polaris",
+            "distort"
+          ]
+        },
+        {
+          "text": "The C-O bond is weakened less, so more energy (a higher temperature) is needed to decompose the carbonate.",
+          "any": [
+            "more energy",
+            "higher temperature",
+            "weakened less",
+            "less weakened",
+            "stronger bond",
+            "more heat"
+          ]
+        }
+      ],
+      "model": "Both ions have a 2+ charge, but Ba²⁺ is much larger than Mg²⁺, so its charge density is lower. It therefore polarises the carbonate ion less and weakens the C-O bond less. More heat energy is needed to break the bond and release carbon dioxide, so barium carbonate decomposes at a higher temperature.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three links earn the marks: radius and charge density, polarisation of the anion, and the effect on the C-O bond. Saying only that barium is more stable, or more reactive, scores nothing."
+    },
+    {
+      "id": "a2-lattice-energy-born-haber-10",
+      "type": "short",
+      "q": "The experimental lattice energy of an ionic compound MX, found from a Born-Haber cycle, is −905 kJ mol⁻¹. The value calculated from the ionic model is −770 kJ mol⁻¹. Suggest what this difference shows about the bonding in MX and why it arises.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The experimental value is more exothermic than the ionic model value, so there is extra attraction (stronger bonding) than a purely ionic structure predicts.",
+          "any": [
+            "more exothermic",
+            "extra",
+            "stronger",
+            "greater",
+            "larger"
+          ]
+        },
+        {
+          "text": "The bonding in MX has some covalent character (it is not purely ionic).",
+          "any": [
+            "covalent"
+          ]
+        },
+        {
+          "text": "The cation polarises (distorts) the electron cloud of the anion, drawing electron density between the ions.",
+          "any": [
+            "polaris",
+            "distort"
+          ]
+        }
+      ],
+      "model": "The experimental value is more exothermic than the value predicted by the ionic model, so the ions are held together more strongly than the model of perfect spheres allows. The bonding therefore has some covalent character. This arises because the cation polarises the electron cloud of the anion, drawing electron density towards itself and into the region between the ions.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The ionic model assumes no distortion of ions, so any extra exothermic contribution points to polarisation and covalent character. A frequent error is to say the compound is 'more ionic' than predicted, which reverses the argument."
+    }
+  ]
+}

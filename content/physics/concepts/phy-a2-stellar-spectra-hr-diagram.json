@@ -1,0 +1,330 @@
+{
+  "id": "phy-a2-stellar-spectra-hr-diagram",
+  "title": "Stellar spectra, classification and the Hertzsprung–Russell diagram",
+  "level": "a2",
+  "summary": "Explain how absorption lines reveal the composition and temperature of a star, classify stars by spectral class, and use the Hertzsprung–Russell diagram to describe stellar types and evolution and to estimate radii.",
+  "sections": [
+    {
+      "heading": "Absorption spectra and what they reveal",
+      "body": "The light from a star is made in its dense, hot photosphere, which produces a continuous spectrum very like that of a black body. On the way out, the light passes through the star's thinner, cooler atmosphere. Atoms in that gas can absorb a photon only if its energy matches the energy difference between two of the atom's energy levels exactly, so the photon energy E = h f = h c ÷ λ must equal the gap ΔE. Photons of those particular wavelengths are taken out of the beam. The atoms re-emit the energy later, but in random directions, so far less of it reaches the observer. The result is a continuous spectrum crossed by dark **absorption lines** at the wavelengths that the atoms in the atmosphere can absorb.\n\nEvery element has its own pattern of energy levels and therefore its own pattern of lines, like a fingerprint. Compare the positions of the dark lines in a star's spectrum with the lines measured in the laboratory for each element, and the match tells you which elements are in the star's atmosphere. This is how helium was first identified, in the Sun, before it was found on the Earth. The strength of a line also depends on how much of the element is present. Most stars turn out to be about three-quarters hydrogen and a quarter helium by mass, with a small fraction of heavier elements."
+    },
+    {
+      "heading": "Temperature and the strength of lines",
+      "body": "The pattern of lines also depends on the temperature, and this is why stars are classified by their spectra. The hydrogen Balmer lines are a good example. They are made by hydrogen atoms whose electrons are in the second energy level (n = 2) and absorb photons that raise them to a higher level. In a cool star, below about 5000 K, almost every hydrogen atom has its electron in the lowest level, so few atoms can absorb Balmer photons and the lines are weak. In a very hot star, above about 20 000 K, collisions and radiation ionise most of the hydrogen, so there are not enough neutral atoms to absorb. The lines are strongest at around 10 000 K, where a good fraction of atoms is in the n = 2 level and few are ionised.\n\nThat is a warning for anyone reading a spectrum. A weak hydrogen line does not mean a star has little hydrogen; it may be too hot or too cool for the lines to form. Helium lines need a still higher temperature to appear. Cool stars have molecules in their atmospheres, and the bands of titanium oxide are a mark of the coolest. Because the line pattern depends on temperature in this predictable way, it can be used as a temperature scale that does not depend on the distance of the star."
+    },
+    {
+      "heading": "The spectral classes O B A F G K M",
+      "body": "Stars are sorted into seven spectral classes by the lines they show. In order from the hottest to the coolest they are O, B, A, F, G, K and M (a common memory aid is \"Oh Be A Fine Girl, Kiss Me\"). Each class is divided into subclasses 0 to 9, and the Sun is a G2 star.\n\n- O: above about 30 000 K. Blue. Lines of ionised helium.\n- B: 10 000 to 30 000 K. Blue-white. Lines of neutral helium.\n- A: 7500 to 10 000 K. White. Strongest hydrogen Balmer lines.\n- F: 6000 to 7500 K. Yellow-white. Weaker hydrogen, lines of calcium and other metals.\n- G: 5200 to 6000 K. Yellow. Lines of ionised calcium and many metals. The Sun is here.\n- K: 3700 to 5200 K. Orange. Strong metal lines and the first molecules.\n- M: below 3700 K. Red. Molecular bands, such as titanium oxide.\n\nThe colour follows from Wien's law: a hotter star has its peak at a shorter wavelength and looks bluer. You do not need to remember the exact temperature boundaries, but you should know the order, the colours at the two ends and the reason the order is a temperature sequence."
+    },
+    {
+      "heading": "The Hertzsprung–Russell diagram",
+      "body": "A **Hertzsprung–Russell (HR) diagram** is a graph with one point for each star. The vertical axis is luminosity (in units of the Sun's luminosity, or as absolute magnitude), drawn on a logarithmic scale that runs over many powers of ten. The horizontal axis is the surface temperature, or equivalently the spectral class, and by convention it increases to the left: the hottest stars are on the left and the coolest on the right.\n\nThe stars do not fill the graph at random. They fall into regions.\n\n- The **main sequence** is a broad band from the top left (hot, luminous, massive stars) to the bottom right (cool, dim, low-mass stars). About nine in ten stars lie here. A main-sequence star is fusing hydrogen into helium in its core.\n- **Red giants** lie in the upper right. They are cool, so each square metre of surface radiates little, and yet they are luminous, so their surface area must be enormous.\n- **Supergiants** lie across the top. They are among the most luminous stars, with radii tens to hundreds of times that of the Sun.\n- **White dwarfs** lie at the bottom left. They are hot but very faint, so their surface area must be tiny, about the size of the Earth.\n\nBecause L = 4π r² σ T⁴, position on the diagram gives the radius. Lines of constant radius run diagonally across the diagram, and a star that lies above such a line, at the same temperature, has a larger radius. With luminosity and temperature in solar units, r ÷ r☉ = √(L ÷ L☉) × (T☉ ÷ T)²."
+    },
+    {
+      "heading": "Stellar evolution on the diagram",
+      "body": "A star's position changes as it ages, and the HR diagram is a map of those changes.\n\nA cloud of gas collapses under gravity and heats up, and when the core is hot enough for hydrogen fusion the star settles on the main sequence. Its position along the sequence is set by its mass: a massive star sits at the top left and a low-mass star at the bottom right. It stays there for most of its life, which is about ten billion years for the Sun but only a few million years for a very massive star, because a massive star uses up its fuel far faster.\n\nWhen the hydrogen in the core runs out, fusion continues in a shell around the core, and the star expands and its surface cools. On the diagram it moves up and to the right, into the red giant region (or, for a massive star, the supergiant region). A star like the Sun then loses its outer layers as a planetary nebula and leaves behind a hot, dense core. That core is a white dwarf, at the lower left, which then cools and fades and moves slowly down and to the right. A star of more than about eight solar masses ends in a supernova, leaving a neutron star or a black hole that does not appear as an ordinary point on the diagram."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Radius of a star from the HR diagram",
+      "problem": "A star on an HR diagram has a luminosity of 400 times that of the Sun and a surface temperature of 4000 K. The Sun's surface temperature is 5800 K. Estimate the radius of the star in solar radii and in metres. (Radius of the Sun = 6.96 × 10⁸ m)",
+      "steps": [
+        "L ÷ L☉ = (r ÷ r☉)² × (T ÷ T☉)⁴, so r ÷ r☉ = √(L ÷ L☉) × (T☉ ÷ T)²",
+        "√400 = 20",
+        "(T☉ ÷ T)² = (5800 ÷ 4000)² = 2.103",
+        "r ÷ r☉ = 20 × 2.103 = 42",
+        "r = 42.0 × 6.96 × 10⁸ = 2.93 × 10¹⁰ m"
+      ],
+      "answer": "About 42 solar radii, 2.9 × 10¹⁰ m. It lies in the red giant region."
+    }
+  ],
+  "mistakes": [
+    "Dark absorption lines are formed when electrons fall to lower energy levels. → Falling down gives emission lines. Dark lines are produced when atoms absorb photons whose energy matches the gap between two levels, taking those wavelengths out of the continuous spectrum.",
+    "A star with weak hydrogen lines has little hydrogen. → Line strength depends on temperature as well as abundance. In very hot stars the hydrogen is ionised and in cool stars few atoms are in the right energy level, so the lines are weak even when hydrogen is plentiful.",
+    "On an HR diagram temperature increases to the right, like an ordinary graph. → The temperature axis is reversed by convention: the hot O stars are on the left and the cool M stars on the right. Read the axis labels every time.",
+    "Red giants are cool, so they must be dim. → Luminosity depends on the surface area as well as on T⁴. A red giant's very large radius more than makes up for its low temperature per unit area.",
+    "A white dwarf is a dying star running out of fuel and is cooler than the Sun. → A new white dwarf is hot, often well above the Sun's temperature, but it is faint because it is so small. It is a cooling remnant, not a star burning fuel."
+  ],
+  "glossary": [
+    {
+      "term": "absorption spectrum",
+      "definition": "A continuous spectrum crossed by dark lines at the wavelengths absorbed by atoms in a cooler gas that the light has passed through.",
+      "markScheme": "Mention a continuous spectrum with dark lines caused by absorption of photons whose energies match energy-level differences in the gas. \"A spectrum with gaps\" alone is too vague."
+    },
+    {
+      "term": "spectral class",
+      "definition": "A category of star, labelled O, B, A, F, G, K or M in order of decreasing surface temperature, based on the pattern of lines in its spectrum.",
+      "markScheme": "State that the classes run from hottest (O) to coolest (M) and are based on the lines seen. The order of the letters needs to be correct."
+    },
+    {
+      "term": "main sequence",
+      "definition": "The band on the HR diagram from hot luminous stars to cool dim stars, occupied by stars that are fusing hydrogen in their cores.",
+      "markScheme": "Link the main sequence to hydrogen fusion in the core. \"Stars in the middle of their lives\" is acceptable only if hydrogen fusion is mentioned."
+    },
+    {
+      "term": "red giant",
+      "definition": "A large, cool and luminous star, found in the upper right of the HR diagram, that has used up the hydrogen in its core.",
+      "markScheme": "Say cool (red) surface, large radius, and high luminosity. \"A large red star\" earns only part of it."
+    },
+    {
+      "term": "white dwarf",
+      "definition": "The small, hot, dense remnant core of a star of low mass, found at the bottom left of the HR diagram. It no longer fuses hydrogen and slowly cools.",
+      "markScheme": "Give a high surface temperature, low luminosity and a small radius. Say it is a remnant that no longer fuses."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-01",
+      "type": "mcq",
+      "q": "Which list gives the spectral classes in order from the hottest stars to the coolest stars?",
+      "options": [
+        "M, K, G, F, A, B, O",
+        "O, A, B, F, G, M, K",
+        "O, B, A, F, G, K, M",
+        "B, O, A, F, G, K, M"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The standard sequence runs O B A F G K M from hottest to coolest. The reversed list, starting with M, runs from the coolest to the hottest, which is the wrong way round."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-02",
+      "type": "mcq",
+      "q": "Which process produces a dark absorption line in the spectrum of a star?",
+      "options": [
+        "Electrons in the photosphere fall to a lower energy level and emit photons of one wavelength",
+        "The atmosphere of the star reflects light of one wavelength back into the star",
+        "Atoms in the star's atmosphere are ionised by photons of every wavelength",
+        "Atoms in the star's cooler atmosphere absorb photons whose energy matches the gap between two energy levels"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Absorption removes photons of exactly the energies that excite the atoms. Electrons falling to a lower level describe emission, which would add a bright line, not a dark one."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-03",
+      "type": "mcq",
+      "q": "A star has a high surface temperature but a very low luminosity. In which region of the HR diagram does it lie?",
+      "options": [
+        "White dwarf, at the bottom left",
+        "Red giant, at the upper right",
+        "Main sequence, at the top left",
+        "Supergiant, along the top"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Hot but faint means a tiny surface area (L = 4π r² σ T⁴ with a small r), which is a white dwarf. Red giants and supergiants are luminous, and the top-left main sequence is both hot and luminous."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-04",
+      "type": "mcq",
+      "q": "A star like the Sun finishes fusing hydrogen in its core and becomes a red giant. Which statement describes the changes in the star?",
+      "options": [
+        "Luminosity increases, surface temperature increases, radius decreases",
+        "Luminosity increases, surface temperature decreases, radius increases",
+        "Luminosity decreases, surface temperature decreases, radius increases",
+        "Luminosity decreases, surface temperature increases, radius decreases"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A red giant lies up and to the right on the diagram: more luminous, cooler and much bigger. Its surface is cooler, but its area increases so much that L = 4π r² σ T⁴ still goes up."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-05",
+      "type": "numeric",
+      "q": "An absorption line in the spectrum of a star is at a wavelength of 656 nm, caused by hydrogen atoms absorbing photons. Calculate the energy difference, in electronvolts, between the two energy levels involved. (h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹; 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 1.8950076219512195,
+      "unit": "eV",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔE = h c ÷ λ",
+        "ΔE = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ (656 × 10⁻⁹) = 3.03 × 10⁻¹⁹ J",
+        "ΔE = 3.03 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 1.90 eV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The photon energy equals the energy difference between the levels.",
+        "Use E = h c ÷ λ with the wavelength in metres.",
+        "Divide the energy in joules by 1.60 × 10⁻¹⁹ to get electronvolts."
+      ],
+      "why": "An absorbed photon has exactly the energy of the gap, so ΔE = h c ÷ λ, then divide by the charge of the electron to convert to eV. The answer, 1.90 eV, is the n = 2 to n = 3 gap in hydrogen. Forgetting to convert 656 nm to metres is the usual slip."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-06",
+      "type": "numeric",
+      "q": "A white dwarf has a luminosity of 2.5 × 10⁻³ times that of the Sun and a surface temperature of 12 000 K. The Sun's surface temperature is 5800 K. Calculate the radius of the white dwarf as a fraction of the Sun's radius.",
+      "answer": 0.011680555555555555,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "L ÷ L☉ = (r ÷ r☉)² × (T ÷ T☉)⁴",
+        "r ÷ r☉ = √(L ÷ L☉) × (T☉ ÷ T)²",
+        "r ÷ r☉ = √(2.5 × 10⁻³) × (5800 ÷ 12 000)² = 0.0500 × 0.2336",
+        "r ÷ r☉ = 0.0117"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the white dwarf's L = 4π r² σ T⁴ by the Sun's.",
+        "Rearrange for r ÷ r☉: the temperature ratio is inverted and squared."
+      ],
+      "why": "The star is hotter than the Sun, so the temperature factor (T☉ ÷ T)² is less than 1 and reduces the radius further. The result, about 1 % of the Sun's radius, is similar to the size of the Earth. Using (T ÷ T☉)² instead of its inverse is the common slip."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-07",
+      "type": "short",
+      "q": "Explain how the dark lines in the spectrum of a star can be used to find out which elements are in its atmosphere.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Light from the hot interior (continuous spectrum) passes through the cooler atmosphere, where atoms absorb photons whose energies match the differences between their energy levels.",
+          "any": [
+            "absorb",
+            "energy level",
+            "continuous spectrum",
+            "cooler outer",
+            "cooler atmosphere"
+          ]
+        },
+        {
+          "text": "Those wavelengths are missing from the light we receive, giving dark lines.",
+          "any": [
+            "missing",
+            "removed",
+            "absorption line",
+            "absorption spectrum",
+            "wavelengths are missing",
+            "not present"
+          ]
+        },
+        {
+          "text": "Each element has its own unique pattern of lines, so matching the wavelengths with laboratory spectra identifies the elements.",
+          "any": [
+            "unique",
+            "fingerprint",
+            "own pattern",
+            "laboratory",
+            "comparing the wavelengths",
+            "compare the wavelengths",
+            "match the wavelengths",
+            "matching the wavelengths"
+          ]
+        }
+      ],
+      "model": "The continuous spectrum from the hot photosphere passes through the cooler atmosphere, where atoms absorb photons whose energies equal the gaps between their energy levels. Those wavelengths are removed and appear as dark lines. Each element has its own pattern of lines, so comparing the wavelengths of the dark lines with laboratory spectra identifies which elements are present.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks go for the absorption mechanism, the dark lines, and the unique pattern for each element. Saying that the star \"emits\" these elements' lines is a common slip."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-08",
+      "type": "short",
+      "q": "Describe how the position on the HR diagram of a star like the Sun changes during its life, from the main sequence onwards.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "It spends most of its life on the main sequence, fusing hydrogen in its core.",
+          "any": [
+            "hydrogen fusion",
+            "fusing hydrogen",
+            "fuses hydrogen",
+            "fusion of hydrogen",
+            "burning hydrogen",
+            "fusion in its core"
+          ]
+        },
+        {
+          "text": "When the core hydrogen is used up it expands and cools, moving up and to the right to the red giant region.",
+          "any": [
+            "red giant",
+            "up and to the right",
+            "upper right",
+            "expands and cools",
+            "expand and cool",
+            "moves right"
+          ]
+        },
+        {
+          "text": "It then ejects its outer layers (planetary nebula), leaving a core that becomes a white dwarf at the bottom left, which cools and fades.",
+          "any": [
+            "white dwarf",
+            "planetary nebula",
+            "bottom left",
+            "lower left",
+            "outer layers"
+          ]
+        }
+      ],
+      "model": "A Sun-like star spends most of its life on the main sequence fusing hydrogen. When the hydrogen in the core runs out it expands and cools, moving up and to the right to become a red giant. It then sheds its outer layers as a planetary nebula, and the remaining core is a white dwarf at the bottom left that cools and fades.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Credit goes for the sequence of three stages and for the direction of movement. Stating that the Sun will end as a black hole or a supernova is wrong, because its mass is too low."
+    },
+    {
+      "id": "phy-a2-stellar-spectra-hr-diagram-09",
+      "type": "short",
+      "q": "A red giant has a lower surface temperature than the Sun, yet it is much more luminous. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Each square metre of a cooler surface radiates less power, because the power per unit area is proportional to T⁴.",
+          "any": [
+            "t⁴",
+            "fourth power",
+            "per unit area",
+            "per square metre",
+            "less power",
+            "σt⁴",
+            "σ t⁴"
+          ]
+        },
+        {
+          "text": "The red giant has a much larger radius, so its surface area (4π r²) is far greater.",
+          "any": [
+            "larger radius",
+            "greater radius",
+            "surface area",
+            "greater area",
+            "4π r²",
+            "4πr²",
+            "larger surface",
+            "bigger radius"
+          ]
+        },
+        {
+          "text": "The large increase in area outweighs the decrease in power per unit area, so the total luminosity is greater.",
+          "any": [
+            "outweigh",
+            "more than makes up",
+            "more than compensat",
+            "compensat",
+            "total luminosity",
+            "total power"
+          ]
+        }
+      ],
+      "model": "The power radiated per unit area is σ T⁴, which is lower for a cooler star. But the red giant's radius is tens of times greater, so its surface area, 4π r², is thousands of times greater. The increase in area outweighs the fall in power per unit area, so the total power, the luminosity, is greater.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Both factors must be named, with the conclusion that the area effect wins. Saying only that it is bigger is not enough."
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "id": "phy-dispersion-colour",
+  "title": "Dispersion and colour",
+  "level": "igcse",
+  "summary": "Explain how a prism splits white light into a spectrum, name the colours in order, and predict the colour of filters, objects and mixtures of coloured light.",
+  "sections": [
+    {
+      "heading": "White light is a mixture of colours",
+      "body": "Sunlight and the light from an ordinary lamp look white, but white light is a mixture of many colours. In the seventeenth century Isaac Newton showed this by passing a narrow beam of sunlight through a glass prism. A band of colours came out on the other side. He then used a second prism to bring the colours back together, and white light was produced again. This proved that the prism had not added the colours. It had separated colours that were already in the light.\n\nThe band of colours is called a **spectrum**. In order, starting from the end that is bent least, the colours are red, orange, yellow, green, blue, indigo and violet. There is no sharp boundary between one colour and the next: the spectrum changes smoothly, and indigo is so narrow that many people cannot pick it out. A memory aid is \"Richard Of York Gave Battle In Vain\".\n\nThe splitting of white light into its colours is called **dispersion**. A rainbow is dispersion by water droplets. Sunlight enters each raindrop, is split into colours as it is refracted, reflects off the back of the drop, and is refracted again as it leaves. Each colour comes out at a slightly different angle, so you see the bands of colours of the rainbow, with red on the outside edge and violet on the inside."
+    },
+    {
+      "heading": "Why a prism disperses light",
+      "body": "Light slows down when it enters glass, and it bends towards the normal. The key fact is that **different colours slow down by different amounts**. In glass, red light travels the fastest and violet light travels the slowest. The material has a slightly different refractive index for each colour: the lowest for red and the highest for violet.\n\nThe colours therefore bend by different amounts. Red, slowed least, is refracted least. Violet, slowed most, is refracted most. After the first refraction the colours are already travelling in slightly different directions. In a triangular prism the two faces are not parallel, so the second refraction, as the light leaves, bends all the colours in the same sense again and spreads them further apart. The result is a clear spectrum.\n\nIn a rectangular glass block the two faces are parallel. The bend on leaving is equal and opposite to the bend on entering, so every colour emerges in the original direction, shifted sideways. The colours overlap again, and only a thin coloured fringe shows at the edges of the beam.\n\nIn a vacuum, and almost exactly in air, all colours travel at the same speed, 3 × 10⁸ m s⁻¹. Dispersion happens only in materials. What makes colours different is their frequency and wavelength: red light has the longest wavelength in the visible spectrum (about 700 nm) and the lowest frequency, and violet has the shortest wavelength (about 400 nm) and the highest frequency."
+    },
+    {
+      "heading": "Monochromatic light",
+      "tier": "supplement",
+      "body": "**Monochromatic light** has a single frequency, and therefore a single wavelength and colour. A laser gives light that is very nearly monochromatic. A white light passed through a good colour filter is monochromatic only roughly, because the filter lets through a narrow band of frequencies and not a single one.\n\nMonochromatic light is useful in experiments. If you shine a red laser through a glass block there is no dispersion, because there is only one colour, so the ray stays narrow and sharp. This is one reason lasers are used in refraction experiments. A ray of white light in a glass block would show a slightly coloured, blurred edge.\n\nBecause a single frequency does not change when light passes into a new material, monochromatic light keeps its colour when it enters glass or water. Only its speed and wavelength change."
+    },
+    {
+      "heading": "Primary and secondary colours of light",
+      "body": "Our eyes detect colour using three kinds of cells that respond mainly to red, green and blue light. Because of this, any colour can be made by mixing red, green and blue light in the right amounts. These are called the **primary colours** of light.\n\nMixing coloured lights **adds** them together. Mixing two primary colours in equal amounts gives a **secondary colour**:\n\n- red + green = yellow\n- green + blue = cyan (a greenish blue)\n- red + blue = magenta (a purplish pink)\n- red + green + blue = white\n\nThis is how a television screen or a phone makes all its colours, from tiny red, green and blue dots of light. Notice that it is the opposite of mixing paints: mixing coloured lights gets brighter and ends in white, whereas mixing coloured paints removes more and more colours and ends in a dark brown. For the filter and object rules below, a useful picture is that yellow is red and green, cyan is green and blue, and magenta is blue and red."
+    },
+    {
+      "heading": "Filters and coloured objects",
+      "body": "A **filter** is a piece of coloured transparent plastic or glass. It transmits (lets through) light of its own colour and absorbs the other colours. A red filter transmits red light and absorbs all the others, so white light passing through it comes out red. A filter that is a secondary colour transmits its two primaries: a yellow filter transmits red and green, and a cyan filter transmits green and blue. If light of a colour the filter does not transmit arrives, nothing comes out and it looks black.\n\nAn **opaque coloured object** works by reflection. The surface reflects (scatters) light of its own colour and absorbs the rest. A red apple looks red in white light because it reflects the red and absorbs the green and blue. In green light, the apple has no red to reflect, so it looks black. A white object reflects all the colours and a black object absorbs all of them.\n\nSo the colour that you see depends on both the colour of the light and the colour of the object. To predict it, work through the colours that are present in the light and ask which of them the object or filter can reflect or transmit. If none of them, it is black. Stage lighting uses this: a performer wearing a bright red costume can seem to vanish under green light.\n\nA caution: the colours that you see in real life often come from a mixture, and a real yellow object may reflect some orange and green as well. At this level, use the simple rule that a yellow surface reflects red and green."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A coloured object in coloured light",
+      "problem": "A red book is lit only by green light. What colour does it appear?",
+      "steps": [
+        "A red surface reflects red light and absorbs the other colours, including green.",
+        "The light shining on it is green only, so there is no red light to reflect.",
+        "The book absorbs the green light and reflects nothing."
+      ],
+      "answer": "Black"
+    },
+    {
+      "title": "Two filters in a row",
+      "problem": "White light passes through a yellow filter and then through a cyan filter. What colour of light emerges?",
+      "steps": [
+        "White light contains red, green and blue.",
+        "A yellow filter transmits red and green and absorbs blue.",
+        "A cyan filter transmits green and blue and absorbs red.",
+        "Only green gets through both filters: the red is absorbed by the cyan filter and the blue by the yellow filter."
+      ],
+      "answer": "Green"
+    }
+  ],
+  "mistakes": [
+    "The prism adds the colours to the light. → The colours are already in white light. The prism only separates them, because each colour is refracted by a different amount. Newton's second prism recombined them into white.",
+    "Violet light is bent the least. → Red is bent the least and violet the most, because violet is slowed the most in glass. The order of colours from the least bent is red, orange, yellow, green, blue, indigo, violet.",
+    "A red object absorbs red light, which is why it looks red. → A red object reflects red light and absorbs the other colours. Your eye sees the light that is reflected.",
+    "Mixing red and green light gives brown, as mixing paints does. → Mixing coloured light adds the colours. Red light plus green light gives yellow light, and the three primaries together make white.",
+    "Different colours of light travel at different speeds in a vacuum. → In a vacuum all colours travel at 3 × 10⁸ m s⁻¹. The speeds differ only in a material such as glass, which is why dispersion happens there.",
+    "A filter adds colour to the light. → A filter works by absorbing: it subtracts colours and transmits only those matching its own colour."
+  ],
+  "glossary": [
+    {
+      "term": "dispersion",
+      "definition": "The splitting of white light into its separate colours, because each colour is refracted by a different amount.",
+      "markScheme": "Say that white light is separated into colours (a spectrum), and give the reason: different colours are refracted by different amounts. \"Light bending\" alone is not enough."
+    },
+    {
+      "term": "spectrum",
+      "definition": "The band of colours, from red to violet, that is produced when white light is dispersed.",
+      "markScheme": "Give the colours in order from red (least bent) to violet (most bent)."
+    },
+    {
+      "term": "monochromatic light",
+      "definition": "Light of a single frequency, and so a single wavelength and colour.",
+      "markScheme": "Say \"one frequency (or wavelength)\" or \"one colour\". \"One colour\" is accepted, but \"light from one source\" loses the mark."
+    },
+    {
+      "term": "primary colours of light",
+      "definition": "Red, green and blue: three colours of light that can be mixed to make any other colour.",
+      "markScheme": "Name red, green and blue. Red, yellow and blue are the primary colours of paint, not of light."
+    },
+    {
+      "term": "secondary colour",
+      "definition": "A colour made by mixing two primary colours of light in equal amounts: yellow, cyan or magenta.",
+      "markScheme": "Give the mixture, such as red + green = yellow."
+    },
+    {
+      "term": "filter",
+      "definition": "A transparent coloured material that transmits light of its own colour and absorbs the other colours.",
+      "markScheme": "Say it transmits its own colour AND absorbs the others. \"Colours the light\" does not earn the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-dispersion-colour-01",
+      "type": "mcq",
+      "q": "When white light passes through a glass prism, which colour is refracted the most?",
+      "options": [
+        "Red",
+        "Green",
+        "Yellow",
+        "Violet"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Violet light is slowed the most in glass, so it is bent the most. The slip is to think that red is bent the most because it comes first in the usual order of the spectrum. Red is bent the least."
+    },
+    {
+      "id": "phy-dispersion-colour-02",
+      "type": "mcq",
+      "q": "Which statement about visible light in a vacuum is correct?",
+      "options": [
+        "Red light travels faster than violet light",
+        "Violet light travels faster than red light",
+        "All colours travel at the same speed",
+        "The speed of each colour depends on its brightness"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a vacuum all electromagnetic waves, including every colour of light, travel at 3 × 10⁸ m s⁻¹. The speeds differ only inside materials such as glass, which is why a prism disperses light but empty space does not."
+    },
+    {
+      "id": "phy-dispersion-colour-03",
+      "type": "mcq",
+      "q": "A red apple is placed in a room lit only by green light. What colour does the apple appear to be?",
+      "options": [
+        "Red",
+        "Green",
+        "Black",
+        "Yellow"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The apple reflects only red light and absorbs the other colours. There is no red in the green light, so no light comes back to your eye and the apple looks black. Choosing red forgets that an object can only reflect the colours that actually arrive."
+    },
+    {
+      "id": "phy-dispersion-colour-04",
+      "type": "mcq",
+      "q": "White light passes first through a cyan filter and then through a yellow filter. What colour emerges?",
+      "options": [
+        "Blue",
+        "Green",
+        "Red",
+        "White"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Cyan transmits green and blue, and yellow transmits red and green. The only colour that passes through both filters is green. Blue is the tempting answer: it passes the cyan filter but the yellow filter absorbs it."
+    },
+    {
+      "id": "phy-dispersion-colour-05",
+      "type": "mcq",
+      "q": "Which two primary colours of light are mixed to make yellow light?",
+      "options": [
+        "Red and blue",
+        "Green and blue",
+        "Red and green",
+        "Blue and yellow"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Red light plus green light is seen as yellow. Red and blue make magenta and green and blue make cyan. The fourth option is wrong because yellow is itself a mixture and is not a primary colour of light."
+    },
+    {
+      "id": "phy-dispersion-colour-06",
+      "type": "numeric",
+      "q": "A red laser emits monochromatic light of wavelength 650 nm. The speed of light in air is 3.0 × 10⁸ m s⁻¹. Calculate the frequency of the light. Give your answer in hertz in standard form, for example 8.0 × 10¹⁴ or 8.0e14.",
+      "answer": 461538461538461.5,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "v = f × λ, so f = v ÷ λ",
+        "λ = 650 nm = 650 × 10⁻⁹ m = 6.5 × 10⁻⁷ m",
+        "f = 3.0 × 10⁸ ÷ 6.5 × 10⁻⁷ = 4.6 × 10¹⁴ Hz"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the speed, frequency and wavelength of a wave?",
+        "Convert the wavelength from nanometres to metres first: 1 nm = 10⁻⁹ m."
+      ],
+      "why": "Rearrange v = f × λ to f = v ÷ λ, after converting the wavelength to metres. Using 650 as if it were metres gives a frequency of about 4.6 × 10⁵ Hz, far too low for visible light."
+    },
+    {
+      "id": "phy-dispersion-colour-07",
+      "type": "short",
+      "q": "Explain why a triangular glass prism splits a beam of white light into a spectrum.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "White light is a mixture of colours (different frequencies).",
+          "any": [
+            "mixture",
+            "different colours",
+            "different frequencies",
+            "different wavelengths",
+            "made up of",
+            "contains"
+          ]
+        },
+        {
+          "text": "Each colour travels at a different speed in glass, so each is refracted by a different amount (violet most, red least).",
+          "any": [
+            "different speed",
+            "different amount",
+            "different angle",
+            "violet is slowed",
+            "violet is bent",
+            "violet most",
+            "red least",
+            "different refractive index",
+            "slows by different",
+            "slowed by different"
+          ]
+        }
+      ],
+      "model": "White light is a mixture of different colours. The colours travel at different speeds in the glass, so they are refracted by different amounts: violet is bent most and red least. The colours leave the prism in different directions and form a spectrum.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both ideas are needed: white light is a mixture, and the glass slows each colour by a different amount. Saying only that \"the prism splits the light\" repeats the question."
+    },
+    {
+      "id": "phy-dispersion-colour-08",
+      "type": "short",
+      "q": "A student wears a bright green shirt on a stage that is lit only by red light. State the colour the shirt appears to be and explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The shirt appears black.",
+          "any": [
+            "black"
+          ]
+        },
+        {
+          "text": "A green shirt reflects green light only (and absorbs the other colours).",
+          "any": [
+            "reflects green",
+            "reflects only green",
+            "reflect green",
+            "only green",
+            "green light only"
+          ]
+        },
+        {
+          "text": "There is no green light to reflect; the red light is absorbed, so no light is reflected to the eye.",
+          "any": [
+            "absorbs the red",
+            "absorbs red",
+            "absorbed",
+            "red light is absorbed",
+            "no green",
+            "no light reflected",
+            "no light is reflected",
+            "no light comes",
+            "does not reflect red",
+            "doesn't reflect red"
+          ]
+        }
+      ],
+      "model": "The shirt appears black. A green shirt reflects only green light and absorbs the other colours. The stage light is red only, so there is no green light for it to reflect. The red light is absorbed and no light is reflected to the eye.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Colour of an object is about the colours it can reflect. A common slip is to say the shirt looks green because \"it is a green shirt\". An object cannot reflect a colour that is not in the light shining on it."
+    },
+    {
+      "id": "phy-dispersion-colour-09",
+      "type": "short",
+      "q": "A ray of white light passes through a rectangular glass block and emerges as a ray that shows almost no spectrum, but a ray of white light through a triangular prism produces a wide spectrum. Explain the difference.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "In a rectangular block the two faces are parallel, so the bending on leaving is equal and opposite to the bending on entering, and all the colours emerge parallel.",
+          "any": [
+            "parallel",
+            "opposite",
+            "cancel",
+            "undo",
+            "equal and opposite",
+            "same direction"
+          ]
+        },
+        {
+          "text": "In a prism the faces are not parallel, so the two refractions bend the colours in the same sense and spread them further apart.",
+          "any": [
+            "not parallel",
+            "same sense",
+            "adds",
+            "add together",
+            "increases the",
+            "spread",
+            "further apart",
+            "same way",
+            "angle between the faces",
+            "faces are at an angle"
+          ]
+        }
+      ],
+      "model": "A rectangular block has parallel faces, so the bend on leaving cancels the bend on entering and the colours emerge in the same direction, overlapping. A prism has faces that are not parallel, so the second refraction adds to the first and spreads the colours further apart.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The key is the geometry of the faces. Every glass block disperses light slightly, but only a prism turns the colours in the same sense at both faces so that the spreading builds up and becomes visible."
+    }
+  ]
+}

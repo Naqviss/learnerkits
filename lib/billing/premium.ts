@@ -8,12 +8,13 @@ export { premiumEnabled } from "./flags";
 import { premiumEnabled } from "./flags";
 
 /**
- * Paddle has not enabled checkouts on the live account yet (transaction_checkout_not_enabled), so the
- * Subscribe button shows "Coming soon" and is disabled. Set to false once Paddle approves the account.
+ * Paddle approved checkout on the live account (2026-12-27), so the Subscribe button and the Exam Prep buy screens take real payments.
+ * Setting this to true shows "Coming soon" and disables the Premium button again; the Exam Prep buy screens follow it on the live
+ * account only, because the sandbox account needs no approval.
  */
-export const checkoutComingSoon = true;
+export const checkoutComingSoon = false;
 
-export type BillingConfig = { mode: "sandbox" | "live"; clientToken: string | null; ready: boolean };
+export type BillingConfig = { mode: "sandbox" | "live"; clientToken: string | null; ready: boolean; /** Exam Prep subject passes and packages can be bought (lib/billing/study.ts). */ study?: boolean };
 let billingConfig: Promise<BillingConfig | null> | undefined;
 
 /** Active Paddle environment (sandbox = test cards) from the server; fetched once per page. */

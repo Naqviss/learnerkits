@@ -1,0 +1,394 @@
+{
+  "id": "as-yield-atom-economy",
+  "title": "Percentage yield, purity and atom economy",
+  "level": "as",
+  "summary": "Calculate percentage yield (including multi-step syntheses), percentage purity from titration data and atom economy, and explain why actual yields fall short and why atom economy matters.",
+  "sections": [
+    {
+      "heading": "Theoretical yield and percentage yield",
+      "body": "The **theoretical yield** is the mass of product that would form if the reaction went exactly as the balanced equation says: all of the limiting reactant converted into the desired product and nothing lost. The **actual yield** is the mass you collect. The **percentage yield** compares them:\n\npercentage yield = actual yield ÷ theoretical yield × 100\n\nTo find the theoretical yield, convert the mass of the limiting reactant to moles, use the equation ratio to find the moles of product, and convert to a mass. If two reactants are given, work out which one is limiting before doing anything else, because the other is in excess and the product is controlled by the limiting reactant.\n\nA percentage yield is always between 0% and 100% if the product is pure and dry. An answer above 100% is a warning sign: usually the product is still wet or contains impurities such as unreacted starting material or solvent."
+    },
+    {
+      "heading": "Why the actual yield is less than the theoretical yield",
+      "body": "In a real preparation some product is always lost or never formed. The main reasons are:\n\n- the reaction is **reversible** and does not go to completion, so some reactants remain at equilibrium\n- **side reactions** produce other products, so less of the desired product is made\n- **losses during handling**: product left on filter paper or in the beaker, lost in transfers, or lost in solution during crystallisation\n- **purification** removes impurities but also some of the product, for example when a solid is recrystallised\n- reactants that are impure, so the amount of reactant is smaller than the mass suggests\n\nWhen an exam asks for reasons, give specific ones tied to the experiment (for example, \"some solid remained dissolved in the filtrate\") rather than the vague \"human error\" or \"the reaction was not efficient\". Mistakes in weighing are errors in measurement, not reasons why chemistry produces less than the theoretical amount."
+    },
+    {
+      "heading": "Percentage yield over several steps",
+      "body": "A multi-step synthesis converts a starting material to the final product in two or more reactions. Each step has its own yield, and the yields **multiply** to give the overall yield:\n\noverall yield = yield 1 × yield 2 × yield 3\n\nWith yields of 80%, 75% and 50%, the overall yield is 0.80 × 0.75 × 0.50 = 0.30, or 30%. This is not the average (68%): each step starts with only the product that survived the previous one. It is why long syntheses of complex molecules, such as medicines, are so expensive; a ten-step route with 90% in each step gives only 35% overall.\n\nTo calculate the mass of final product, either work step by step (moles of intermediate × yield, then moles of next compound × yield) or find the theoretical mass of the final product from the starting amount, and multiply by the overall yield. This works only if the equation ratios are used at each step."
+    },
+    {
+      "heading": "Percentage purity",
+      "body": "A sample is rarely 100% pure. The **percentage purity** is the mass of the pure substance divided by the mass of the sample, times 100. If the substance can be titrated, the titration gives the amount of pure substance directly, and the other ingredients, which do not react, are ignored.\n\nA typical route is: titration result → moles of reacting substance in the aliquot → scale up to the full sample if only a portion (for example, 25.0 cm³ of 250.0 cm³) was used → mass of pure substance using the molar mass → purity. Do not forget the scale-up factor when only part of the sample was titrated: it is a favourite source of lost marks.\n\nA measured purity also tells you how much to expect: if a reactant is only 90% pure, the theoretical yield is calculated from 90% of the mass you weighed out."
+    },
+    {
+      "heading": "Atom economy",
+      "body": "Percentage yield tells you how well an experiment worked. **Atom economy** tells you how efficient the reaction is in principle, by showing what proportion of the mass of the reactants ends up in the desired product:\n\natom economy = (Mr of the desired product ÷ sum of the Mr of all the products) × 100\n\nUse the equation with the correct coefficients: multiply each Mr by its coefficient before adding. For the fermentation of glucose, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, the desired product is 2 × 46.0 = 92.0 and the total of the products is 92.0 + 2 × 44.0 = 180.0, so the atom economy is 51.1%. For the hydration of ethene, C₂H₄ + H₂O → C₂H₅OH, there is only one product, so the atom economy is 100%.\n\nAddition and rearrangement reactions can reach 100% atom economy. Substitution, elimination and condensation reactions produce by-products and are always lower. Atom economy is calculated from the equation alone and does not depend on the yield: a reaction can have an atom economy of 100% but a yield of 40%, or an atom economy of 30% and a yield of 95%."
+    },
+    {
+      "heading": "Why atom economy matters: green chemistry",
+      "body": "A low atom economy means that a large part of the reactant mass becomes waste. Waste has to be separated, treated, stored or disposed of, which costs money and can harm the environment. Raw materials are used up faster, and more energy is needed to make and move them. High atom economy means fewer raw materials for the same amount of product, less waste to dispose of, and lower costs.\n\nThere are ways to improve a process whose atom economy is low: choose a different route (hydration of ethene instead of fermentation, for example), find a use for the by-product (the hydrogen chloride from some reactions can be sold), or recycle unreacted reactants. The greenest process is not always the one with the best yield; it is the one that wastes the least overall, uses less hazardous materials, and needs the least energy.\n\nWhen an exam asks you to evaluate two processes, compare atom economy and yield separately, and say what each tells you: atom economy shows the waste built into the equation, yield shows how much of the possible product was obtained."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Percentage yield",
+      "problem": "5.00 g of salicylic acid, C₇H₆O₃, is converted to aspirin, C₉H₈O₄, in a 1 : 1 reaction. 5.10 g of pure aspirin is obtained. Calculate the percentage yield. (Ar: C = 12.0, H = 1.0, O = 16.0)",
+      "steps": [
+        "Mr of salicylic acid = 84.0 + 6.0 + 48.0 = 138.0; Mr of aspirin = 108.0 + 8.0 + 64.0 = 180.0",
+        "n(salicylic acid) = 5.00 ÷ 138.0 = 0.03623 mol, so n(aspirin) = 0.03623 mol (1 : 1)",
+        "Theoretical yield = 0.03623 × 180.0 = 6.522 g",
+        "Percentage yield = 5.10 ÷ 6.522 × 100 = 78.2%"
+      ],
+      "answer": "78.2%"
+    },
+    {
+      "title": "Atom economy of two routes to ethanol",
+      "problem": "Calculate the atom economy for ethanol, C₂H₅OH, in the fermentation of glucose, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, and comment on the hydration C₂H₄ + H₂O → C₂H₅OH. (Ar: C = 12.0, H = 1.0, O = 16.0)",
+      "steps": [
+        "Fermentation: Mr of C₂H₅OH = 46.0 and Mr of CO₂ = 44.0.",
+        "Desired product = 2 × 46.0 = 92.0; all products = 92.0 + 2 × 44.0 = 180.0.",
+        "Atom economy = 92.0 ÷ 180.0 × 100 = 51.1%.",
+        "Hydration: the only product is ethanol, so the atom economy is 100%."
+      ],
+      "answer": "51.1% for fermentation; 100% for hydration"
+    },
+    {
+      "title": "A two-step synthesis",
+      "problem": "20.0 g of compound A (Mr 80.0) is converted into compound B (Mr 120.0) with a yield of 90%. B is then converted to compound C (Mr 100.0) with a yield of 70%. Each step has a 1 : 1 ratio. Calculate the mass of C obtained.",
+      "steps": [
+        "n(A) = 20.0 ÷ 80.0 = 0.250 mol",
+        "n(B) = 0.250 × 0.90 = 0.225 mol",
+        "n(C) = 0.225 × 0.70 = 0.1575 mol",
+        "Mass of C = 0.1575 × 100.0 = 15.75 g (overall yield 0.90 × 0.70 = 63%)"
+      ],
+      "answer": "15.8 g (3 s.f.)"
+    },
+    {
+      "title": "Percentage purity from a titration of a portion",
+      "problem": "1.40 g of impure sodium hydroxide is dissolved in water and made up to 250.0 cm³. 25.0 cm³ of the solution needs 31.5 cm³ of 0.100 mol dm⁻³ hydrochloric acid for neutralisation. Calculate the percentage purity of the sodium hydroxide. (Ar: Na = 23.0, O = 16.0, H = 1.0)",
+      "steps": [
+        "n(HCl) = 0.0315 × 0.100 = 3.15 × 10⁻³ mol, so n(NaOH) in 25.0 cm³ = 3.15 × 10⁻³ mol (1 : 1)",
+        "In the whole 250.0 cm³: 3.15 × 10⁻³ × 10 = 0.0315 mol",
+        "Mass of NaOH = 0.0315 × 40.0 = 1.26 g",
+        "Purity = 1.26 ÷ 1.40 × 100 = 90.0%"
+      ],
+      "answer": "90.0%"
+    }
+  ],
+  "mistakes": [
+    "Calculating the percentage yield from the mass of the starting material instead of the theoretical yield of product. → Compare the actual mass of product with the theoretical mass of product, found from the equation.",
+    "Averaging the yields of the steps in a multi-step synthesis. → Multiply them: 80% then 50% gives 40% overall, not 65%.",
+    "Using the Mr of only one product, or forgetting the coefficients, in the atom economy. → Atom economy = Mr of desired product (× its coefficient) ÷ sum of Mr of all products (each × its coefficient).",
+    "Saying that a high atom economy means a high yield. → They are independent. Atom economy is fixed by the equation. Yield measures how well the experiment worked.",
+    "Giving \"human error\" or \"impure chemicals\" as the whole explanation for a yield below 100%. → Give chemistry reasons: incomplete or reversible reaction, side reactions, losses in filtering, transferring or recrystallising.",
+    "Forgetting to scale up to the whole sample after titrating a portion. → If 25.0 cm³ of 250.0 cm³ was titrated, multiply the moles found by 10 before working out the mass."
+  ],
+  "glossary": [
+    {
+      "term": "percentage yield",
+      "definition": "The actual mass of product obtained as a percentage of the theoretical mass of product.",
+      "markScheme": "Say \"actual yield ÷ theoretical yield × 100\". Use masses (or moles) of the same substance in both."
+    },
+    {
+      "term": "theoretical yield",
+      "definition": "The maximum mass of product that could form, calculated from the balanced equation and the limiting reactant, assuming complete reaction and no losses.",
+      "markScheme": "Say \"maximum\" and \"calculated from the equation\". It is not the amount measured in the experiment."
+    },
+    {
+      "term": "atom economy",
+      "definition": "The percentage of the total mass of the products that is the desired product: Mr of desired product ÷ sum of Mr of all products × 100.",
+      "markScheme": "Use \"relative formula mass of the desired product divided by the sum of the relative formula masses of all the products\". It uses coefficients from the equation."
+    },
+    {
+      "term": "percentage purity",
+      "definition": "The mass of the pure substance as a percentage of the total mass of the sample.",
+      "markScheme": "Say \"mass of pure substance ÷ mass of sample × 100\". Do not confuse it with percentage yield."
+    },
+    {
+      "term": "limiting reactant",
+      "definition": "The reactant that is completely used up first and so determines the amount of product formed.",
+      "markScheme": "Say that it is used up first and limits the amount of product. The reactant with the smaller mass is not necessarily the limiting one."
+    },
+    {
+      "term": "green chemistry",
+      "definition": "Designing chemical processes to reduce waste, hazards and energy use, for example by choosing reactions with a high atom economy.",
+      "markScheme": "Link it to atom economy, less waste, and fewer hazardous substances or lower energy use."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-yield-atom-economy-01",
+      "type": "mcq",
+      "q": "Which statement about atom economy and percentage yield is correct?",
+      "options": [
+        "A reaction with a 100% atom economy must give a 100% yield",
+        "Atom economy is calculated from the mass of product collected in an experiment",
+        "A reaction can have a high atom economy but a low percentage yield",
+        "Percentage yield is calculated from the equation only, without any experimental mass"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Atom economy comes from the equation and shows how much of the reactant mass ends up in the desired product. Yield depends on how well the experiment is carried out, so a reaction with a 100% atom economy can still give a low yield if it is incomplete or product is lost."
+    },
+    {
+      "id": "as-yield-atom-economy-02",
+      "type": "mcq",
+      "q": "Which reaction has an atom economy of 100% for the organic product?",
+      "options": [
+        "Substitution of a hydrogen atom in an alkane by chlorine",
+        "Addition of hydrogen to an alkene",
+        "Elimination of water from an alcohol",
+        "Neutralising an acid with an alkali to form a salt and water"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In an addition reaction every atom of the reactants appears in the single product, so the atom economy is 100%. Chlorination of an alkane forms HCl, elimination of water forms water, and neutralisation forms water as well as the salt, so in each of those the desired product is only part of the total mass."
+    },
+    {
+      "id": "as-yield-atom-economy-03",
+      "type": "mcq",
+      "q": "A three-step synthesis has step yields of 80%, 75% and 50%. What is the overall percentage yield?",
+      "options": [
+        "30%",
+        "50%",
+        "68%",
+        "80%"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The yields multiply: 0.80 × 0.75 × 0.50 = 0.30 = 30%. The value 68% is the mean of the three yields, which is not how yields combine, because each step starts with only the product that survived the step before."
+    },
+    {
+      "id": "as-yield-atom-economy-04",
+      "type": "mcq",
+      "q": "A student calculates a percentage yield of 112% for a crystalline product. Which is the most likely explanation?",
+      "options": [
+        "The reaction produced a side product that weighs more than the desired product",
+        "The reaction was reversible and went in the forward direction",
+        "The product was not completely dry or contained impurities",
+        "Some product was left in the filtrate"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A yield above 100% is impossible for a pure, dry product, so the solid must have contained water, solvent or impurities, which adds to the mass. A side product or a reversible reaction would lower the yield, and so would product left behind in the filtrate."
+    },
+    {
+      "id": "as-yield-atom-economy-05",
+      "type": "numeric",
+      "q": "4.60 g of ethanol, C₂H₅OH, is reacted with an excess of ethanoic acid to make the ester ethyl ethanoate, C₄H₈O₂, in a 1 : 1 reaction. 5.72 g of the pure ester is obtained. Calculate the percentage yield. (Ar: C = 12.0, H = 1.0, O = 16.0)",
+      "answer": 65.0,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of C₂H₅OH = 24.0 + 6.0 + 16.0 = 46.0, so n = 4.60 ÷ 46.0 = 0.100 mol",
+        "n(ester) = 0.100 mol (1 : 1), Mr of C₄H₈O₂ = 48.0 + 8.0 + 32.0 = 88.0",
+        "Theoretical yield = 0.100 × 88.0 = 8.80 g",
+        "Percentage yield = 5.72 ÷ 8.80 × 100 = 65.0%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which reactant is limiting?",
+        "Theoretical yield = moles of ethanol × Mr of ester."
+      ],
+      "why": "The ethanoic acid is in excess, so the ethanol is the limiting reactant. Compare the actual mass with the theoretical mass of ester, not with the mass of ethanol."
+    },
+    {
+      "id": "as-yield-atom-economy-06",
+      "type": "numeric",
+      "q": "5.00 g of calcium carbonate is heated strongly: CaCO₃ → CaO + CO₂. 2.40 g of calcium oxide is collected. Calculate the percentage yield of calcium oxide. (Ar: Ca = 40.1, C = 12.0, O = 16.0)",
+      "answer": 85.647,
+      "unit": "%",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of CaCO₃ = 100.1; n = 5.00 ÷ 100.1 = 0.04995 mol",
+        "n(CaO) = 0.04995 mol; Mr of CaO = 40.1 + 16.0 = 56.1",
+        "Theoretical yield = 0.04995 × 56.1 = 2.802 g",
+        "Percentage yield = 2.40 ÷ 2.802 × 100 = 85.6%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many moles of CaO should one mole of CaCO₃ give?",
+        "Percentage yield = actual ÷ theoretical × 100."
+      ],
+      "why": "The ratio is 1 : 1, so the theoretical mass of CaO is 5.00 × 56.1 ÷ 100.1 = 2.80 g. The actual yield is a little over 85% of this."
+    },
+    {
+      "id": "as-yield-atom-economy-07",
+      "type": "numeric",
+      "q": "Hydrogen can be made by steam reforming of methane: CH₄ + H₂O → CO + 3H₂. Calculate the atom economy for the production of hydrogen. Give your answer to 3 significant figures. (Ar: H = 1.0, C = 12.0, O = 16.0)",
+      "answer": 17.647,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of H₂ = 2.0, so the desired product = 3 × 2.0 = 6.0",
+        "Mr of CO = 12.0 + 16.0 = 28.0, so total mass of products = 28.0 + 6.0 = 34.0",
+        "Atom economy = 6.0 ÷ 34.0 × 100 = 17.6%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Multiply each Mr by its coefficient.",
+        "The total mass of products equals the total mass of the reactants."
+      ],
+      "why": "The desired product is 3 mol of hydrogen, so multiply its Mr by 3 before dividing by the total of all products. Using the Mr of H₂ alone (2.0) gives a wrong answer of 5.9%."
+    },
+    {
+      "id": "as-yield-atom-economy-08",
+      "type": "numeric",
+      "q": "A tablet contains aspirin, a monobasic acid HA with Mr = 180.0, and other substances that do not react with alkali. A 0.500 g sample of the tablet is dissolved and titrated with 0.100 mol dm⁻³ sodium hydroxide, needing 24.5 cm³ for neutralisation. Calculate the percentage purity of the aspirin in the tablet.",
+      "answer": 88.2,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(NaOH) = 0.0245 × 0.100 = 2.45 × 10⁻³ mol",
+        "HA + NaOH → NaA + H₂O (1 : 1), so n(aspirin) = 2.45 × 10⁻³ mol",
+        "Mass of aspirin = 2.45 × 10⁻³ × 180.0 = 0.441 g",
+        "Purity = 0.441 ÷ 0.500 × 100 = 88.2%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find n(NaOH) first; the ratio is 1 : 1.",
+        "Convert moles of aspirin to a mass, then divide by 0.500 g."
+      ],
+      "why": "Titration gives the amount of the acid, which converts to a mass with Mr = 180.0. Dividing that by the mass of the whole sample gives the purity."
+    },
+    {
+      "id": "as-yield-atom-economy-09",
+      "type": "numeric",
+      "q": "Compound A (Mr = 100.0) is converted to compound B (Mr = 150.0) with a yield of 80%. B is then converted to compound C (Mr = 120.0) with a yield of 70%. Every step is 1 : 1. Calculate the mass of C obtained from 10.0 g of A.",
+      "answer": 6.72,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(A) = 10.0 ÷ 100.0 = 0.100 mol",
+        "n(B) = 0.100 × 0.80 = 0.0800 mol",
+        "n(C) = 0.0800 × 0.70 = 0.0560 mol",
+        "Mass of C = 0.0560 × 120.0 = 6.72 g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work in moles through both steps.",
+        "The overall yield is 0.80 × 0.70 = 56%."
+      ],
+      "why": "Apply each yield in turn to the moles, then convert to a mass using the Mr of the final product only at the end. Using the Mr of B by mistake gives 8.40 g."
+    },
+    {
+      "id": "as-yield-atom-economy-10",
+      "type": "short",
+      "q": "Give three reasons why the actual yield of a product is less than the theoretical yield in a laboratory preparation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The reaction may be reversible or may not go to completion, so some reactants are left.",
+          "any": [
+            "reversible",
+            "equilibrium",
+            "not go to completion",
+            "incomplete",
+            "does not go to completion",
+            "not complete"
+          ]
+        },
+        {
+          "text": "Side reactions may produce other products, so less of the desired product forms.",
+          "any": [
+            "side reaction",
+            "other product",
+            "by-product",
+            "unwanted product",
+            "different product"
+          ]
+        },
+        {
+          "text": "Some product is lost during transfers, filtering or purification (for example in recrystallisation, product stays in solution).",
+          "any": [
+            "lost",
+            "transfer",
+            "filter",
+            "filtration",
+            "recrystallis",
+            "purification",
+            "left in",
+            "stays in solution"
+          ]
+        }
+      ],
+      "model": "Any three of: the reaction is reversible or incomplete; side reactions form other products; product is lost when it is transferred between containers, left on filter paper or remains dissolved in the filtrate; some is lost when the product is purified.",
+      "command": "give",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Credit goes for chemical reasons tied to the preparation. \"Human error\" and \"inaccurate balance\" do not score, because they are errors in measurement rather than reasons why less product forms."
+    },
+    {
+      "id": "as-yield-atom-economy-11",
+      "type": "short",
+      "q": "Process A makes a compound with a percentage yield of 90% but an atom economy of 45%. Process B makes the same compound with a yield of 75% and an atom economy of 100%. Explain why process B might be considered more sustainable.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Process B has an atom economy of 100%: all the atoms of the reactants end up in the desired product, so there is no waste by-product.",
+          "any": [
+            "100%",
+            "all the atoms",
+            "no by-product",
+            "no waste",
+            "all of the reactants",
+            "no waste product"
+          ]
+        },
+        {
+          "text": "Process A makes a large mass of by-product (more than half of the product mass is waste) that has to be separated and disposed of or treated.",
+          "any": [
+            "by-product",
+            "waste",
+            "disposal",
+            "dispose"
+          ]
+        },
+        {
+          "text": "A high yield only shows how much of the possible product was obtained; it does not show how much waste the reaction creates, and unreacted reactant in B can be recycled.",
+          "any": [
+            "yield does not",
+            "yield only",
+            "recycle",
+            "recycled",
+            "unreacted",
+            "yield doesn't",
+            "does not show"
+          ]
+        }
+      ],
+      "model": "Process B has an atom economy of 100%, so every atom of the reactants goes into the desired product and no waste by-product is formed. Process A has a high yield but its atom economy is only 45%, so most of the mass of products is a waste by-product that must be disposed of. Yield does not measure waste, and in B the unreacted starting material can be recycled to improve the use of resources.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Keep atom economy and yield separate. The strongest answers explain that the lower yield of B is a different problem, one that can be addressed by recycling, while the waste in A is built into the equation."
+    }
+  ]
+}

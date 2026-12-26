@@ -1,0 +1,414 @@
+{
+  "id": "as-organic-synthesis",
+  "title": "Organic synthesis pathways",
+  "level": "as",
+  "summary": "Link the functional groups of AS organic chemistry into routes of up to three steps, giving reagents, conditions, intermediate structures and the reaction type for each step, and compare routes by yield and atom economy.",
+  "sections": [
+    {
+      "heading": "The reaction map: what turns into what",
+      "body": "Every route in organic synthesis is a chain of single-step conversions you already know. Learn them as a map, grouped by the compound you start with. Each line below gives the reagent and conditions, and the reaction type.\n\n**Alkanes**\n\n- alkane → halogenoalkane: Cl₂ or Br₂ with UV light (free-radical substitution). It gives a mixture of products, so it is a poor step in a planned route.\n\n**Alkenes**\n\n- alkene → halogenoalkane: HBr or HCl at room temperature (electrophilic addition, Markovnikov orientation).\n- alkene → dibromoalkane: Br₂ at room temperature (electrophilic addition).\n- alkene → alcohol: steam with a phosphoric acid catalyst, about 300 °C and 60 to 70 atm (hydration).\n- alkene → diol: cold dilute acidified KMnO₄ (oxidation).\n- alkene → alkane: H₂ with a nickel catalyst at about 150 °C (hydrogenation).\n\n**Halogenoalkanes**\n\n- → alcohol: NaOH(aq), heat under reflux (nucleophilic substitution, hydrolysis).\n- → alkene: ethanolic KOH or NaOH, heat under reflux (elimination).\n- → nitrile: KCN in ethanol, heat under reflux (nucleophilic substitution, adds one carbon).\n- → primary amine: excess NH₃ in ethanol, heated in a sealed tube (nucleophilic substitution).\n\n**Alcohols**\n\n- → alkene: concentrated H₂SO₄ or H₃PO₄ at about 170 °C (elimination).\n- → bromoalkane: NaBr with concentrated H₂SO₄ under reflux, or PCl₅ at room temperature for a chloroalkane (substitution).\n- primary → aldehyde: acidified K₂Cr₂O₇, warm and distil off the product (oxidation).\n- primary → carboxylic acid: acidified K₂Cr₂O₇, heat under reflux with excess oxidant (oxidation).\n- secondary → ketone: acidified K₂Cr₂O₇, heat (oxidation).\n- + carboxylic acid → ester: a few drops of concentrated H₂SO₄, heat (esterification).\n\n**Carbonyl compounds**\n\n- aldehyde → carboxylic acid: acidified K₂Cr₂O₇ (oxidation).\n- aldehyde or ketone → alcohol: NaBH₄ or LiAlH₄ (reduction).\n- aldehyde or ketone → hydroxynitrile: HCN with a little KCN (nucleophilic addition, adds one carbon).\n\n**Nitriles, esters and others**\n\n- nitrile → carboxylic acid: dilute HCl or H₂SO₄, heat under reflux (hydrolysis).\n- nitrile → primary amine: LiAlH₄ in dry ether, or H₂ with a nickel catalyst (reduction).\n- ester → carboxylic acid and alcohol: dilute acid under reflux, or → carboxylate and alcohol with NaOH(aq) under reflux (hydrolysis)."
+    },
+    {
+      "heading": "Planning a route",
+      "body": "Use the same plan for every synthesis question.\n\n- **Compare the starting material and the target.** Write down the functional group and the number of carbon atoms in each. If the target has **more carbons**, the route must include a nitrile step (halogenoalkane + KCN) or HCN addition to a carbonyl, because they are the only chain-lengthening reactions at this level. If the carbon count is the same, choose from the other reactions.\n- **Work backwards from the target.** Ask what single reaction could make the target. Then ask what could make that compound, and continue until you reach the starting material. Check the forward direction when you finish.\n- **Allow one reagent for each step.** A step is a single reaction, not a combined sequence. Write the intermediate compound between each pair of steps.\n- **Give complete conditions.** Examiners expect 'aqueous' or 'ethanolic', 'reflux' or 'distil', 'excess', 'room temperature', 'concentrated' or 'dilute', and catalysts where they are needed.\n- **Name the reaction type** for each step if the question asks for it: substitution, addition, elimination, hydrolysis, oxidation, reduction, with 'nucleophilic', 'electrophilic' or 'free-radical' where appropriate.\n\nCheck that each step is realistic. Propene and HBr give mainly 2-bromopropane, so adding HBr to propene is not a good way to make 1-bromopropane. Free-radical substitution gives mixtures. An alkene made from an alcohol by dehydration can be used as the start of a new route, which is how functional groups are moved from one carbon to another."
+    },
+    {
+      "heading": "Routes worth knowing",
+      "body": "These six routes combine several reactions and appear in different forms in exams.\n\n- **Ethene → ethanol → ethanal → ethanoic acid.** Steam and H₃PO₄ (hydration), then acidified dichromate with distillation (oxidation), then acidified dichromate under reflux (oxidation). Alternatively, go directly from ethanol to the acid by reflux with excess oxidant.\n- **Ethene → bromoethane → propanenitrile → propanoic acid.** HBr (addition), KCN in ethanol under reflux (substitution, one carbon added), dilute HCl under reflux (hydrolysis).\n- **Ethanol → ethene → 1,2-dibromoethane → ethane-1,2-diol.** Concentrated H₃PO₄ at about 170 °C (elimination), Br₂ at room temperature (addition), then aqueous NaOH under reflux (substitution).\n- **Propan-1-ol → propene → 2-bromopropane → propan-2-ol.** This moves the OH group from carbon 1 to carbon 2. Concentrated H₃PO₄ at about 170 °C (elimination), HBr (addition, with 2-bromopropane the major product), then aqueous NaOH under reflux (substitution).\n- **Propan-2-ol → propanone → 2-hydroxy-2-methylpropanenitrile → 2-hydroxy-2-methylpropanoic acid.** Acidified dichromate (oxidation), HCN with KCN (nucleophilic addition, one carbon added), then dilute HCl under reflux (hydrolysis).\n- **Ethene → ethanol and ethanoic acid → ethyl ethanoate.** Ethene is hydrated to ethanol; part of the ethanol is oxidised to ethanoic acid by reflux with excess acidified dichromate; the acid and the remaining ethanol are heated with concentrated H₂SO₄ to form the ester."
+    },
+    {
+      "heading": "Comparing routes: yield, atom economy and hazards",
+      "body": "Often there is more than one way of making the same compound, and a question may ask you to choose or compare.\n\n**Overall yield.** The yield of a multi-step synthesis is the product of the yields of the steps, so it falls quickly as steps are added. A three-step route with yields of 80%, 70% and 90% has an overall yield of 0.80 × 0.70 × 0.90 = 0.504, which is 50.4%. A route with fewer steps is usually better.\n\n**Atom economy** compares the mass of the desired product with the total mass of all the products. It is 100% for any addition reaction, because there is only one product, but is much less for substitution reactions that produce a by-product such as NaBr. Ethanol from ethene and steam has an atom economy of 100%. Ethanol from ethene by HBr addition followed by NaOH(aq) uses two steps, and the second step has the by-product NaBr, so it is much lower.\n\n**Other factors** include the hazards (KCN and HCN are extremely toxic, LiAlH₄ reacts violently with water, dichromate(VI) is toxic and a suspected carcinogen), the cost of reagents, the energy needed, whether the starting materials are renewable, and how easy the product is to separate. Fermentation of sugars gives ethanol from a renewable source, while hydration of ethene uses a non-renewable one but is faster and continuous."
+    },
+    {
+      "heading": "Practical aspects of making an organic liquid",
+      "body": "A synthesis ends in the lab with a sequence of standard techniques, and examiners expect you to know why each is used.\n\n- **Reflux** keeps a mixture hot for a long time without losing volatile reagents or product.\n- **Distillation** separates a liquid with a distinct boiling point from the mixture as it forms or after it has formed.\n- **A separating funnel** separates two liquids that do not mix. Know which layer is which: halogenoalkanes (apart from the lightest) are denser than water and form the lower layer, while esters and hydrocarbons are less dense and form the upper layer.\n- **Washing** with sodium hydrogencarbonate solution removes acidic impurities (with effervescence, so release the pressure), and washing with water removes soluble impurities.\n- **Drying** with an anhydrous salt such as calcium chloride or magnesium sulfate removes traces of water. The liquid is dry when it is clear and the drying agent no longer clumps.\n- **Final distillation** collects the product over a narrow range of boiling points, which is also a check on its purity.\n\nThe identity of the product is confirmed by its boiling point, by chemical tests, and by infrared spectroscopy, for example by checking that an O–H absorption has gone or a C=O absorption has appeared."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Ethene to propanoic acid in three steps",
+      "problem": "Suggest a three-step synthesis of propanoic acid from ethene. For each step give the reagent and conditions, the product and the type of reaction.",
+      "steps": [
+        "Step 1: ethene + HBr at room temperature gives bromoethane, CH₃CH₂Br. Electrophilic addition.",
+        "Step 2: heat bromoethane under reflux with KCN in ethanol to give propanenitrile, CH₃CH₂CN. Nucleophilic substitution. The chain is now three carbons long.",
+        "Step 3: heat propanenitrile under reflux with dilute hydrochloric acid to give propanoic acid, CH₃CH₂COOH. Hydrolysis."
+      ],
+      "answer": "HBr → KCN/ethanol, reflux → dilute HCl, reflux; CH₃CH₂Br, CH₃CH₂CN, CH₃CH₂COOH"
+    },
+    {
+      "title": "Moving an OH group",
+      "problem": "Convert propan-1-ol into propan-2-ol.",
+      "steps": [
+        "Step 1: heat with concentrated phosphoric acid at about 170 °C. Elimination gives propene, CH₃CH=CH₂.",
+        "Step 2: add HBr at room temperature. Electrophilic addition gives 2-bromopropane as the major product (via the secondary carbocation).",
+        "Step 3: heat under reflux with aqueous NaOH. Nucleophilic substitution gives propan-2-ol, CH₃CH(OH)CH₃."
+      ],
+      "answer": "propan-1-ol → propene → 2-bromopropane → propan-2-ol"
+    },
+    {
+      "title": "Comparing two routes to ethanol",
+      "problem": "Route A: C₂H₄ + H₂O → C₂H₅OH. Route B: C₂H₄ + HBr → C₂H₅Br, then C₂H₅Br + NaOH → C₂H₅OH + NaBr. Compare them. (Ar: C = 12.0, H = 1.0, O = 16.0, Na = 23.0, Br = 79.9)",
+      "steps": [
+        "Route A is a single addition step, so every atom of the reactants is in the product: atom economy 100%.",
+        "Route B has two steps. The first is an addition (100% atom economy), but the second step forms NaBr as waste.",
+        "Atom economy of the second step = 46.0 ÷ (108.9 + 40.0) × 100 = 30.9%.",
+        "Route A is quicker, has fewer steps, a higher possible yield and produces no waste salt."
+      ],
+      "answer": "Route A is better: fewer steps, 100% atom economy, no NaBr by-product"
+    }
+  ],
+  "mistakes": [
+    "Giving a route with more than one reaction in a single step, for example 'heat with KCN then acid' as one step. → Each step is one reaction with its own reagent and conditions, and an intermediate compound should be written between them.",
+    "Leaving out the solvent or conditions, such as writing 'NaOH' for hydrolysis and elimination alike. → Aqueous NaOH under reflux for substitution to an alcohol; ethanolic NaOH or KOH under reflux for elimination to an alkene.",
+    "Suggesting propene + HBr for making 1-bromopropane. → Markovnikov addition gives 2-bromopropane as the major product. Make 1-bromopropane from propan-1-ol instead, using NaBr and concentrated sulfuric acid.",
+    "Trying to lengthen a carbon chain with a reaction that cannot do it, such as hydrolysis or oxidation. → Only the nitrile route (halogenoalkane + KCN) and HCN addition to a carbonyl compound add a carbon at this level.",
+    "Using distillation to make a carboxylic acid from a primary alcohol. → Heat under reflux with excess oxidant. Distillation removes the aldehyde and stops at that stage.",
+    "Forgetting the reaction type when it is asked for, or saying 'substitution' when the mechanism is nucleophilic substitution. → Name the attacking species: nucleophilic substitution, electrophilic addition, free-radical substitution."
+  ],
+  "glossary": [
+    {
+      "term": "reflux",
+      "definition": "Heating a reaction mixture in a flask fitted with a vertical condenser so that vapours condense and return to the flask.",
+      "markScheme": "Say that vapour is condensed and returns to the flask, so that heating can continue without loss of volatile reagents or products."
+    },
+    {
+      "term": "atom economy",
+      "definition": "The mass of the desired product divided by the total mass of all the products, as a percentage.",
+      "markScheme": "Give the formula using the Mr values of the desired product and of all the products from the balanced equation. Addition reactions have 100% atom economy."
+    },
+    {
+      "term": "percentage yield",
+      "definition": "The actual mass of product obtained divided by the maximum theoretical mass, as a percentage.",
+      "markScheme": "Actual yield divided by theoretical yield times 100. For a multi-step synthesis the overall yield is the product of the step yields."
+    },
+    {
+      "term": "chain-lengthening reaction",
+      "definition": "A reaction that forms a new C–C bond and increases the number of carbon atoms in the molecule, such as the reaction of a halogenoalkane with cyanide ions.",
+      "markScheme": "Give a reaction that makes a new C–C bond (halogenoalkane + KCN, or carbonyl + HCN) and say that the chain is one carbon longer."
+    },
+    {
+      "term": "intermediate",
+      "definition": "A compound formed in one step of a multi-step synthesis and used as the reactant in the next.",
+      "markScheme": "Name or draw the compound formed between the steps. Do not confuse it with a reaction intermediate such as a carbocation."
+    }
+  ],
+  "practical": {
+    "title": "Preparing and purifying 1-bromobutane from butan-1-ol",
+    "steps": [
+      {
+        "do": "Place butan-1-ol, sodium bromide and a few anti-bumping granules in a round-bottomed flask. Cool in iced water and add concentrated sulfuric acid slowly, a little at a time, with swirling. Wear gloves and eye protection and work in a fume cupboard.",
+        "why": "The acid reacts with sodium bromide to make HBr in the flask. The mixing is very exothermic, and a hot, concentrated acid could oxidise bromide to bromine, so it must be added slowly with cooling."
+      },
+      {
+        "do": "Fit a vertical condenser and heat the mixture under reflux for about 45 minutes.",
+        "why": "The substitution of OH by Br is slow. Reflux lets the mixture be heated for long without losing volatile reactants or the product."
+      },
+      {
+        "do": "Reassemble the apparatus for distillation and collect the distillate until no more oily drops come over.",
+        "why": "1-Bromobutane (boiling point about 102 °C) distils out of the acidic mixture, along with water and some unreacted butan-1-ol."
+      },
+      {
+        "do": "Put the distillate in a separating funnel and add water. Shake, release the pressure, and run off the lower layer, which is the 1-bromobutane.",
+        "why": "1-Bromobutane is denser than water and does not mix with it, so it forms the lower layer. Washing with water removes water-soluble impurities such as acid and butan-1-ol."
+      },
+      {
+        "do": "Wash the organic layer with sodium hydrogencarbonate solution, releasing the pressure often, and then with water.",
+        "why": "The hydrogencarbonate neutralises any remaining acid. The effervescence of carbon dioxide would build up pressure in a closed funnel."
+      },
+      {
+        "do": "Run the product into a dry flask and add anhydrous calcium chloride (or magnesium sulfate), swirling until the liquid is clear and the solid no longer clumps.",
+        "why": "The anhydrous salt takes up the last traces of water from the organic liquid. A cloudy liquid still contains water."
+      },
+      {
+        "do": "Decant the dried liquid into a clean, dry flask and redistil it, collecting the fraction that boils at about 100 to 104 °C.",
+        "why": "A final distillation separates the 1-bromobutane from any non-volatile impurities. Boiling over a narrow range close to the known boiling point shows that the product is pure."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "as-organic-synthesis-01",
+      "type": "mcq",
+      "q": "Which reaction increases the number of carbon atoms in the carbon chain?",
+      "options": [
+        "CH₃CH₂Br heated under reflux with NaOH(aq)",
+        "CH₃CHO with HCN and a little KCN",
+        "CH₃CH₂OH heated under reflux with acidified K₂Cr₂O₇",
+        "CH₃CH=CH₂ with H₂ and a nickel catalyst"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Adding HCN to a carbonyl compound forms a new C–C bond, giving CH₃CH(OH)CN with one more carbon. Substitution by hydroxide, oxidation of an alcohol and hydrogenation all keep the same number of carbons."
+    },
+    {
+      "id": "as-organic-synthesis-02",
+      "type": "mcq",
+      "q": "Which sequence converts propan-1-ol into 2-bromopropane in two steps?",
+      "options": [
+        "Heat with concentrated phosphoric acid, then add HBr",
+        "Reflux with NaBr and concentrated sulfuric acid",
+        "Reflux with acidified K₂Cr₂O₇, then add HBr",
+        "Pass over hot aluminium oxide, then reflux with ethanolic KOH"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Dehydration gives propene, and HBr then adds to give 2-bromopropane as the major product. Refluxing with NaBr and sulfuric acid is tempting but replaces OH directly, giving 1-bromopropane. Oxidation gives propanoic acid, which does not react with HBr to give a bromoalkane. Ethanolic KOH needs a halogenoalkane, not an alkene."
+    },
+    {
+      "id": "as-organic-synthesis-03",
+      "type": "mcq",
+      "q": "Ethene is converted to bromoethane, then to ethanol, then to ethanal. What are the types of reaction in the three steps?",
+      "options": [
+        "nucleophilic addition, elimination, oxidation",
+        "electrophilic addition, elimination, reduction",
+        "free-radical substitution, nucleophilic substitution, oxidation",
+        "electrophilic addition, nucleophilic substitution, oxidation"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "HBr adds to the C=C by electrophilic addition. Hydroxide replaces bromine by nucleophilic substitution. Oxidising the primary alcohol with distillation gives the aldehyde. Alkenes react by electrophilic, not nucleophilic, addition, and the ethanol step is substitution, not elimination."
+    },
+    {
+      "id": "as-organic-synthesis-04",
+      "type": "mcq",
+      "q": "Which two-step route converts 1-bromopropane into butanoic acid?",
+      "options": [
+        "NaOH(aq) under reflux, then acidified K₂Cr₂O₇ under reflux",
+        "Excess NH₃ in a sealed tube, then dilute HCl",
+        "KCN in ethanol under reflux, then dilute HCl under reflux",
+        "KCN in ethanol under reflux, then LiAlH₄ in dry ether"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Butanoic acid has four carbons, so the chain must be lengthened with cyanide, and then the nitrile is hydrolysed to the acid with dilute acid. The route via NaOH and dichromate gives propanoic acid with only three carbons, and LiAlH₄ would reduce the nitrile to an amine."
+    },
+    {
+      "id": "as-organic-synthesis-05",
+      "type": "mcq",
+      "q": "Why is free-radical bromination of butane not a good first step for making pure 2-bromobutane?",
+      "options": [
+        "Butane does not react with bromine under any conditions",
+        "It gives a mixture of 1-bromobutane, 2-bromobutane and more highly substituted products",
+        "It is an addition reaction that is reversible",
+        "It needs a nickel catalyst that is expensive"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Any C–H bond can be attacked by a bromine radical, and the products can react again, so several compounds form. Butane does react with bromine in UV light, the reaction is a substitution rather than an addition, and no nickel catalyst is involved."
+    },
+    {
+      "id": "as-organic-synthesis-06",
+      "type": "numeric",
+      "q": "A three-step synthesis has step yields of 80.0%, 70.0% and 90.0%. Calculate the overall percentage yield.",
+      "answer": 50.4,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Convert each yield to a fraction: 0.800, 0.700, 0.900",
+        "overall yield = 0.800 × 0.700 × 0.900 = 0.504",
+        "percentage = 50.4%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Yields multiply from one step to the next.",
+        "Do not add or average them."
+      ],
+      "why": "Each step only has the product of the previous step to work with, so the yields multiply. Averaging the three gives 80%, which is far too high."
+    },
+    {
+      "id": "as-organic-synthesis-07",
+      "type": "numeric",
+      "q": "Ethanol can be made by CH₃CH₂Br + NaOH → CH₃CH₂OH + NaBr. Calculate the percentage atom economy for making ethanol by this reaction. (Ar: C = 12.0, H = 1.0, O = 16.0, Na = 23.0, Br = 79.9.)",
+      "answer": 30.893,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of CH₃CH₂OH = 24.0 + 6.0 + 16.0 = 46.0",
+        "Mr of reactants: CH₃CH₂Br = 24.0 + 5.0 + 79.9 = 108.9; NaOH = 23.0 + 16.0 + 1.0 = 40.0; total = 148.9",
+        "atom economy = 46.0 ÷ 148.9 × 100 = 30.9%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Add the Mr of both reactants for the denominator.",
+        "Only ethanol is the desired product."
+      ],
+      "why": "Most of the mass of the reactants ends up in the by-product NaBr, so the atom economy is only 30.9%. This is why hydration of ethene (100%) is preferred industrially."
+    },
+    {
+      "id": "as-organic-synthesis-08",
+      "type": "short",
+      "q": "Propanoic acid can be made from ethene in three steps. For each step, give the reagent and conditions, and the structural formula of the product.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Step 1: HBr at room temperature gives CH₃CH₂Br.",
+          "any": [
+            "hbr",
+            "ch₃ch₂br"
+          ]
+        },
+        {
+          "text": "Step 2: KCN in ethanol, heated under reflux, gives CH₃CH₂CN.",
+          "any": [
+            "kcn",
+            "cyanide",
+            "ch₃ch₂cn",
+            "ethanolic"
+          ]
+        },
+        {
+          "text": "Step 3: heated under reflux with dilute hydrochloric (or sulfuric) acid gives CH₃CH₂COOH.",
+          "any": [
+            "dilute hcl",
+            "dilute acid",
+            "hydrochloric",
+            "sulfuric",
+            "ch₃ch₂cooh"
+          ]
+        },
+        {
+          "text": "Correct conditions stated for every step (room temperature; ethanol and reflux; reflux with dilute acid) and intermediates in order.",
+          "any": [
+            "reflux",
+            "room temperature"
+          ]
+        }
+      ],
+      "model": "Step 1: ethene and HBr at room temperature give bromoethane, CH₃CH₂Br. Step 2: heat bromoethane under reflux with potassium cyanide in ethanol to give propanenitrile, CH₃CH₂CN. Step 3: heat propanenitrile under reflux with dilute hydrochloric acid to give propanoic acid, CH₃CH₂COOH.",
+      "command": "give",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The product has three carbons and the starting alkene has two, so the cyanide step is the only way to add the carbon. The fourth mark is for stating the conditions correctly in all three steps. Aqueous KCN, or LiAlH₄ in the last step, are the common errors."
+    },
+    {
+      "id": "as-organic-synthesis-09",
+      "type": "short",
+      "q": "Describe a two-step synthesis of 2-hydroxy-2-methylpropanenitrile, (CH₃)₂C(OH)CN, from propan-2-ol. State the reagents and conditions and give the intermediate.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Step 1: heat with acidified potassium dichromate(VI) (oxidation of the secondary alcohol).",
+          "any": [
+            "dichromate",
+            "k₂cr₂o₇",
+            "oxidis"
+          ]
+        },
+        {
+          "text": "The intermediate is propanone, CH₃COCH₃.",
+          "any": [
+            "propanone",
+            "ch₃coch₃"
+          ]
+        },
+        {
+          "text": "Step 2: HCN with a little KCN (or NaCN) at room temperature (nucleophilic addition).",
+          "any": [
+            "hcn",
+            "kcn",
+            "cyanide",
+            "nucleophilic addition"
+          ]
+        }
+      ],
+      "model": "Heat propan-2-ol with acidified potassium dichromate(VI) to oxidise it to propanone, CH₃COCH₃. Then add hydrogen cyanide with a little potassium cyanide at room temperature, a nucleophilic addition to the C=O group, giving (CH₃)₂C(OH)CN.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The secondary alcohol must first be oxidised to a ketone, because HCN adds to the C=O group and not to an alcohol. The product has one more carbon than the starting alcohol."
+    },
+    {
+      "id": "as-organic-synthesis-10",
+      "type": "short",
+      "q": "Ethanol can be made from ethene by direct hydration with steam, or in two steps by adding HBr and then heating the product with aqueous NaOH. Give two reasons why the direct route is better.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "It has fewer steps (one step instead of two), so it is quicker and less costly with a higher overall yield.",
+          "any": [
+            "one step",
+            "fewer steps",
+            "quicker",
+            "overall yield",
+            "cheaper",
+            "cost"
+          ]
+        },
+        {
+          "text": "It has 100% atom economy and produces no waste by-product, whereas the second route produces NaBr.",
+          "any": [
+            "atom economy",
+            "no waste",
+            "nabr",
+            "by-product",
+            "waste"
+          ]
+        }
+      ],
+      "model": "The direct route has only one step instead of two, so it is quicker and the overall yield is higher. It also has an atom economy of 100% because there is no by-product, whereas the two-step route produces waste sodium bromide.",
+      "command": "give",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two distinct reasons are needed: the number of steps or yield, and the atom economy or waste. Repeating 'it is cheaper' in two different ways counts as one point."
+    },
+    {
+      "id": "as-organic-synthesis-11",
+      "type": "short",
+      "q": "A student suggests making 1-bromopropane by adding HBr to propene. Explain why this is not a good method and suggest a better one starting from propan-1-ol.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Addition of HBr to propene follows Markovnikov's rule: the secondary carbocation is more stable.",
+          "any": [
+            "markovnikov",
+            "secondary carbocation",
+            "more stable"
+          ]
+        },
+        {
+          "text": "So 2-bromopropane is the major product and 1-bromopropane is only the minor product.",
+          "any": [
+            "2-bromopropane",
+            "major",
+            "minor"
+          ]
+        },
+        {
+          "text": "Better method: heat propan-1-ol under reflux with sodium bromide and concentrated sulfuric acid (or use PBr₃, or red phosphorus and bromine).",
+          "any": [
+            "nabr",
+            "sodium bromide",
+            "sulfuric acid",
+            "reflux",
+            "pbr₃",
+            "red phosphorus"
+          ]
+        }
+      ],
+      "model": "The addition of HBr to propene proceeds through the more stable secondary carbocation, so the major product is 2-bromopropane and 1-bromopropane is only a minor product. A better method is to heat propan-1-ol under reflux with sodium bromide and concentrated sulfuric acid, which replaces the OH with Br directly on carbon 1.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the carbocation stability to the major and minor products, then offer a route that does not involve an alkene. A substitution of OH in the primary alcohol keeps the halogen on carbon 1."
+    }
+  ]
+}

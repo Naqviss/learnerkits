@@ -1,0 +1,392 @@
+{
+  "id": "phy-as-si-units-homogeneity",
+  "title": "SI units and homogeneity of equations",
+  "level": "as",
+  "summary": "Know the SI base units, express derived units in base units, convert units with prefixes, test equations for homogeneity and find the unit of a constant.",
+  "sections": [
+    {
+      "heading": "The seven SI base quantities and units",
+      "body": "All physical units can be built from a small set of **base units** in the International System of Units (SI). There are seven base quantities, and each has a base unit:\n\n- length: metre (m)\n- mass: kilogram (kg)\n- time: second (s)\n- electric current: ampere (A)\n- thermodynamic temperature: kelvin (K)\n- amount of substance: mole (mol)\n- luminous intensity: candela (cd)\n\nThe kilogram is the only base unit that already includes a prefix. Since 2019, SI units have been defined by fixing the values of constants of nature, such as the speed of light and the Planck constant, but you can work with the base units without using those definitions. At this level the first five are the ones you will meet most often, and you should know them without hesitation. In particular, the **newton, joule, watt, pascal, volt, ohm, coulomb and hertz are not base units**. They are derived units, each defined by an equation from other quantities."
+    },
+    {
+      "heading": "Derived units written in base units",
+      "body": "A **derived unit** is a combination of base units found by following the defining equation. The method is always the same: write the equation, put the units of each quantity in, and simplify. You should be able to produce these results:\n\n- Force: F = m × a, so 1 N = kg × m s⁻² = **kg m s⁻²**\n- Work or energy: W = F × s, so 1 J = N × m = **kg m² s⁻²**\n- Power: P = W ÷ t, so 1 W = J ÷ s = **kg m² s⁻³**\n- Pressure: p = F ÷ A, so 1 Pa = N ÷ m² = **kg m⁻¹ s⁻²**\n- Charge: Q = I × t, so 1 C = **A s**\n- Potential difference: V = W ÷ Q, so 1 V = J ÷ C = kg m² s⁻² ÷ (A s) = **kg m² s⁻³ A⁻¹**\n- Resistance: R = V ÷ I, so 1 Ω = V ÷ A = **kg m² s⁻³ A⁻²**\n- Frequency: f = 1 ÷ T, so 1 Hz = **s⁻¹**\n\nNotice how each result is built up from the previous one, so that if you remember the equations you do not have to memorise the units. The order in which you write the base units does not matter, but the powers do. A moment is measured in N m, which has the same base units as the joule (kg m² s⁻²) even though a moment is not an energy."
+    },
+    {
+      "heading": "Prefixes and converting units",
+      "body": "Prefixes from pico to tera are used with all units: pico (p) 10⁻¹², nano (n) 10⁻⁹, micro (µ) 10⁻⁶, milli (m) 10⁻³, centi (c) 10⁻², deci (d) 10⁻¹, kilo (k) 10³, mega (M) 10⁶, giga (G) 10⁹ and tera (T) 10¹². A prefix belongs to the unit, so it is raised to the same power as the unit: 1 cm³ = (10⁻² m)³ = 10⁻⁶ m³, and 1 N cm⁻² = 1 N ÷ (10⁻² m)² = 1 N ÷ 10⁻⁴ m² = 10⁴ Pa.\n\nTo convert, replace each unit by its equivalent and simplify. For example, 1 kW h = 10³ W × 3600 s = 3.6 × 10⁶ J. For a speed, 1 km h⁻¹ = 10³ m ÷ 3600 s = (1 ÷ 3.6) m s⁻¹. When the answer needs the unit in a different prefix, check by considering whether the number should get larger or smaller: a bigger unit needs a smaller number to describe the same quantity."
+    },
+    {
+      "heading": "Checking equations for homogeneity",
+      "body": "An equation is **homogeneous** if every term has the same base units on both sides. If you add terms, they must all have the same units; if you equate two sides, the units must be the same. Numerical factors such as ½, 2 and 2π have no units, and arguments of sin, cos, exp and ln must have no units either.\n\nTo test an equation, replace each quantity by its base units, simplify each term, and compare. For s = u t + ½ a t², the unit of s is m. The unit of u t is m s⁻¹ × s = m. The unit of ½ a t² is m s⁻² × s² = m. All three terms are metres, so the equation is homogeneous. For the period of a pendulum, T = 2π √(l ÷ g): the unit of l ÷ g is m ÷ m s⁻² = s², and the square root has the unit s, which matches T.\n\nThe test has a limit that you must remember. A **non-homogeneous equation is certainly wrong**, but a homogeneous equation is not necessarily right, because the test cannot detect a missing or wrong numerical factor. E = m v² is homogeneous (its units are kg m² s⁻², like energy), yet the kinetic energy is ½ m v². Homogeneity also cannot tell you which of two homogeneous forms is correct, as in T = √(l ÷ g) and T = 2π √(l ÷ g)."
+    },
+    {
+      "heading": "Finding the unit of a constant",
+      "body": "Constants in equations carry units that make the equation homogeneous. To find the unit of a constant, rearrange the equation to make the constant the subject, substitute the units and simplify.\n\nFor Newton's law of gravitation, F = G m₁ m₂ ÷ r², the constant is G = F r² ÷ (m₁ m₂). Its unit is N m² ÷ kg² = N m² kg⁻². Writing N as kg m s⁻² gives kg m s⁻² × m² × kg⁻² = **kg⁻¹ m³ s⁻²**. For the drag force on an object moving through air, F = k v², the constant k = F ÷ v² has the unit N ÷ (m s⁻¹)² = kg m s⁻² ÷ m² s⁻² = **kg m⁻¹**. For a spring, F = k x, the spring constant has the unit N m⁻¹ = kg m s⁻² ÷ m = **kg s⁻²**.\n\nThe unit you find has to be consistent with the quantity it represents. If you find that a constant that should be a pure number has a unit, then there is a mistake in the equation or in your algebra."
+    },
+    {
+      "heading": "Habits that avoid mistakes",
+      "body": "Write units on every line of a calculation and carry them through; a missing unit is the first place an error can hide. Use negative powers for division, such as m s⁻¹ and not m/s, so that units combine correctly. Check that the units on both sides of any rearranged equation still match, because this will catch a misplaced power. When an answer comes out with a strange unit, such as kg m² s⁻⁴, look for a step where you forgot to square or invert a quantity. Convert to base SI units, metres, kilograms and seconds, before you start a multi-step calculation, and convert back at the end if the question asks for it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The ohm in base units",
+      "problem": "Show that the unit of resistance, the ohm (Ω), can be written as kg m² s⁻³ A⁻².",
+      "steps": [
+        "R = V ÷ I, so 1 Ω = 1 V ÷ 1 A",
+        "V = W ÷ Q = J ÷ C, and 1 J = kg m² s⁻² and 1 C = A s, so 1 V = kg m² s⁻² ÷ (A s) = kg m² s⁻³ A⁻¹",
+        "1 Ω = (kg m² s⁻³ A⁻¹) ÷ A = kg m² s⁻³ A⁻²"
+      ],
+      "answer": "1 Ω = kg m² s⁻³ A⁻²"
+    },
+    {
+      "title": "Testing an equation for homogeneity",
+      "problem": "A student suggests that the speed v of a wave on a stretched string is given by v = √(T ÷ μ), where T is the tension in the string (a force) and μ is its mass per unit length. Show that the equation is homogeneous.",
+      "steps": [
+        "Unit of T = N = kg m s⁻²; unit of μ = kg m⁻¹",
+        "Unit of T ÷ μ = kg m s⁻² ÷ kg m⁻¹ = m² s⁻²",
+        "Unit of √(T ÷ μ) = the square root of m² s⁻² = m s⁻¹, which is the unit of speed, so the equation is homogeneous"
+      ],
+      "answer": "the equation is homogeneous (both sides have the unit m s⁻¹)"
+    }
+  ],
+  "mistakes": [
+    "The newton, joule and pascal are base units. → They are derived units. The base units are the metre, kilogram, second, ampere, kelvin, mole and candela.",
+    "A homogeneous equation must be correct. → Homogeneity only shows that the units match. It cannot detect a missing factor such as ½ or 2π, so E = m v² passes the test but is wrong.",
+    "1 cm² = 10⁻² m². → The prefix is squared as well, so 1 cm² = (10⁻² m)² = 10⁻⁴ m².",
+    "The unit of pressure in base units is kg m s⁻². → That is the newton. Pressure is force ÷ area, so its unit is kg m s⁻² ÷ m² = kg m⁻¹ s⁻².",
+    "A constant such as ½ or 2π has to have a unit. → Pure numerical factors have no unit. The unit of a constant like G comes from rearranging the equation."
+  ],
+  "glossary": [
+    {
+      "term": "base unit",
+      "definition": "One of the seven fundamental units of the SI from which all other units are built: m, kg, s, A, K, mol and cd.",
+      "markScheme": "Name the unit and the quantity: for example, the kilogram is the base unit of mass. A newton or a joule is not a base unit."
+    },
+    {
+      "term": "derived unit",
+      "definition": "A unit defined in terms of base units by the equation that defines the quantity, such as the newton, kg m s⁻².",
+      "markScheme": "Express it in base units using a defining equation."
+    },
+    {
+      "term": "homogeneous equation",
+      "definition": "An equation in which every term has the same base units, so that both sides agree.",
+      "markScheme": "Say that the base units of each term (or of both sides) are the same."
+    },
+    {
+      "term": "prefix",
+      "definition": "A symbol placed before a unit that multiplies it by a power of ten, from pico (10⁻¹²) to tera (10¹²).",
+      "markScheme": "Give the symbol and the power of ten, and apply the power to the whole unit, such as cm² = 10⁻⁴ m²."
+    },
+    {
+      "term": "dimensionless quantity",
+      "definition": "A quantity with no unit, such as a ratio of two like quantities.",
+      "markScheme": "Say it is a ratio or pure number. Efficiency and refractive index are examples."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-si-units-homogeneity-01",
+      "type": "mcq",
+      "q": "Which of the following is an SI base unit?",
+      "options": [
+        "The newton",
+        "The joule",
+        "The kilogram",
+        "The volt"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The kilogram is the base unit of mass. The newton, joule and volt are derived units: kg m s⁻², kg m² s⁻² and kg m² s⁻³ A⁻¹ respectively."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-02",
+      "type": "mcq",
+      "q": "Which gives the pascal, the unit of pressure, in SI base units?",
+      "options": [
+        "kg m s⁻²",
+        "kg m⁻¹ s⁻²",
+        "kg m² s⁻²",
+        "kg m⁻² s⁻²"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Pressure = force ÷ area, so 1 Pa = kg m s⁻² ÷ m² = kg m⁻¹ s⁻². The unit kg m s⁻² is the newton, which would mean the division by area was forgotten, and kg m² s⁻² is the joule."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-03",
+      "type": "mcq",
+      "q": "A student writes four equations, where P is power, F is force, v is speed, E is energy, m is mass, s is distance and t is time. Which equation is homogeneous?",
+      "options": [
+        "F = m × v ÷ t²",
+        "E = m × v",
+        "P = F × v",
+        "s = ½ × a × t, where a is acceleration"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "P = F × v has the units N × m s⁻¹ = kg m² s⁻³, which is the watt. The others fail: m v ÷ t² has units kg m s⁻³, not newtons; m v is kg m s⁻¹, not joules; and ½ a t has units m s⁻¹, not metres."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-04",
+      "type": "mcq",
+      "q": "Which statement about testing an equation for homogeneity is correct?",
+      "options": [
+        "If an equation is homogeneous, it must be correct",
+        "If an equation is not homogeneous, it must be wrong",
+        "Homogeneity can show whether a numerical factor such as ½ is correct",
+        "A homogeneous equation has the same numerical value on both sides"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A mismatch of units proves that an equation is wrong. A match of units shows only that it could be right, because pure numbers such as ½ and 2π have no units and cannot be checked. For example, E = m v² has the right units but the wrong factor."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-05",
+      "type": "numeric",
+      "q": "An electric heater transfers 7.2 MJ of energy. Express this energy in kW h. (1 kW h = 3.6 × 10⁶ J.)",
+      "answer": 2.0,
+      "unit": "kW h",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "7.2 MJ = 7.2 × 10⁶ J",
+        "number of kW h = (7.2 × 10⁶) ÷ (3.6 × 10⁶)",
+        "energy = 2.00 kW h"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 7.2 MJ to joules.",
+        "Divide by 3.6 × 10⁶ J per kW h."
+      ],
+      "why": "Divide the energy in joules by the number of joules in one kilowatt-hour. A kilowatt-hour is a large unit, so the number is smaller than in joules."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-06",
+      "type": "numeric",
+      "q": "A pressure is stated as 2.5 N cm⁻². Calculate the pressure in pascals (N m⁻²).",
+      "answer": 25000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "1 cm² = (10⁻² m)² = 10⁻⁴ m²",
+        "1 N cm⁻² = 1 N ÷ 10⁻⁴ m² = 10⁴ N m⁻²",
+        "pressure = 2.5 × 10⁴ N m⁻² = 25000 Pa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is 1 cm² in m²?",
+        "Dividing by a number smaller than one makes the pressure larger."
+      ],
+      "why": "The area unit is squared, so 1 cm² = 10⁻⁴ m² and the pressure becomes 10⁴ times bigger in N m⁻². Using only 10² would give 250 Pa, a factor of 100 too small."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-07",
+      "type": "numeric",
+      "q": "The drag force on a cyclist is given by F = k v². When v = 6.0 m s⁻¹ the force is 18 N. Calculate the value of k and give your answer in base units (kg m⁻¹).",
+      "answer": 0.5,
+      "unit": "kg m⁻¹",
+      "units": [
+        "N s² m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "k = F ÷ v² = 18 ÷ 6.0²",
+        "k = 18 ÷ 36 = 0.50",
+        "unit of k = N ÷ (m s⁻¹)² = kg m s⁻² ÷ m² s⁻² = kg m⁻¹, so k = 0.50 kg m⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange F = k v² to make k the subject.",
+        "Remember to square the speed."
+      ],
+      "why": "Rearrange to k = F ÷ v², substitute, and find the unit by simplifying N ÷ (m s⁻¹)². Forgetting to square the speed would give 3.0."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-08",
+      "type": "numeric",
+      "q": "A hot object has a surface area of 0.50 m² and a thermodynamic temperature of 400 K. It radiates energy at a rate of 726 W. The power is given by P = σ A T⁴, where σ is a constant. Calculate the value of σ, and give its unit in base units (kg s⁻³ K⁻⁴). Give your answer in standard form, for example 2.5 × 10⁻⁶ or 2.5e-6.",
+      "answer": 5.671875e-08,
+      "unit": "kg s⁻³ K⁻⁴",
+      "units": [
+        "W m⁻² K⁻⁴"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "σ = P ÷ (A × T⁴) = 726 ÷ (0.50 × 400⁴)",
+        "σ = 726 ÷ (1.28 × 10¹⁰) = 5.67 × 10⁻⁸",
+        "unit = W ÷ (m² K⁴) = kg m² s⁻³ ÷ (m² K⁴) = kg s⁻³ K⁻⁴"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange P = σ A T⁴ to make σ the subject.",
+        "Calculate 400⁴ = 2.56 × 10¹⁰ before dividing."
+      ],
+      "why": "Rearrange for σ, and remember that the temperature is raised to the power four. The unit is W m⁻² K⁻⁴, and in base units W = kg m² s⁻³, so the m² cancels to leave kg s⁻³ K⁻⁴."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-09",
+      "type": "short",
+      "q": "Show that the unit of power, the watt, can be written in SI base units as kg m² s⁻³.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Power is energy transferred per unit time, so 1 W = 1 J s⁻¹.",
+          "any": [
+            "energy ÷ time",
+            "energy per second",
+            "joule per second",
+            "j s⁻¹",
+            "j s-1",
+            "work ÷ time",
+            "p = w",
+            "p = e",
+            "per unit time",
+            "j ÷ s",
+            "j/s"
+          ]
+        },
+        {
+          "text": "Energy is work done = force × distance, so 1 J = 1 N m, and 1 N = 1 kg m s⁻² (from F = m a), so 1 J = kg m² s⁻².",
+          "any": [
+            "force × distance",
+            "n m",
+            "kg m s⁻²",
+            "kg m s-2",
+            "f = m a",
+            "f = ma",
+            "kg m² s⁻²",
+            "kg m2 s-2"
+          ]
+        },
+        {
+          "text": "Dividing by time, 1 W = kg m² s⁻² ÷ s = kg m² s⁻³.",
+          "any": [
+            "kg m² s⁻³",
+            "kg m2 s-3",
+            "s⁻³",
+            "s-3"
+          ]
+        }
+      ],
+      "model": "Power = energy ÷ time, so 1 W = 1 J s⁻¹. Energy = force × distance, so 1 J = 1 N m = 1 kg m s⁻² × m = 1 kg m² s⁻². Dividing by one second, 1 W = kg m² s⁻³.",
+      "command": "show",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Work from definitions: P = E ÷ t, E = F × s, F = m × a. The marks are for the chain, not for quoting the answer."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-10",
+      "type": "short",
+      "q": "A student suggests that the period T of a pendulum of length l is given by T = 2π √(g ÷ l), where g is the acceleration of free fall. Use the units of the quantities to show that this equation cannot be correct.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The unit of g ÷ l is m s⁻² ÷ m = s⁻².",
+          "any": [
+            "s⁻²",
+            "s-2",
+            "m s⁻² ÷ m",
+            "m s-2"
+          ]
+        },
+        {
+          "text": "The unit of √(g ÷ l) is s⁻¹ (and 2π has no unit), so the right-hand side has the unit s⁻¹.",
+          "any": [
+            "s⁻¹",
+            "s-1",
+            "per second",
+            "square root"
+          ]
+        },
+        {
+          "text": "The left-hand side T has the unit s, so the units do not match and the equation is not homogeneous.",
+          "any": [
+            "do not match",
+            "not the same",
+            "not homogeneous",
+            "different units",
+            "inhomogeneous",
+            "unit of t is s",
+            "should be s",
+            "not correct"
+          ]
+        }
+      ],
+      "model": "The unit of g ÷ l is m s⁻² ÷ m = s⁻². The square root has the unit s⁻¹, and 2π has no unit, so the right-hand side has the unit s⁻¹. The period T is in seconds, so the two sides do not match and the equation is not homogeneous, so it cannot be correct (the correct equation has l ÷ g).",
+      "command": "show",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Work out the unit of each side separately, then compare. A mismatch proves that the equation is wrong, which is the one conclusion that homogeneity allows."
+    },
+    {
+      "id": "phy-as-si-units-homogeneity-11",
+      "type": "short",
+      "q": "Explain why an equation that is homogeneous is not necessarily correct. Use an example.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The test compares units only. Numerical factors such as ½ or 2π have no units, so a missing or wrong factor is not detected.",
+          "any": [
+            "no units",
+            "no unit",
+            "numerical factor",
+            "constant",
+            "pure number",
+            "dimensionless",
+            "½",
+            "factor",
+            "cannot detect",
+            "does not check"
+          ]
+        },
+        {
+          "text": "Example: E = m v² has the units kg m² s⁻², which are the units of energy, but the correct equation for kinetic energy is E = ½ m v².",
+          "any": [
+            "e = m v²",
+            "e = mv²",
+            "½ m v²",
+            "kinetic energy",
+            "e = m × v²",
+            "m v²",
+            "mv²",
+            "t = √",
+            "t = 2π"
+          ]
+        }
+      ],
+      "model": "Homogeneity checks only that the units on both sides match. Numerical factors such as ½ or 2π have no units, so a missing or incorrect factor goes undetected. For example, E = m v² has the units of energy (kg m² s⁻²) but the correct equation is E = ½ m v².",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what the test cannot detect (dimensionless factors) and give an example. \"It might have wrong numbers\" is too vague."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "a2-optical-isomerism",
+  "title": "Stereochemistry and optical isomerism",
+  "level": "a2",
+  "summary": "Find chiral centres, draw enantiomers in three dimensions, explain optical activity and racemic mixtures, and say why single enantiomers matter in medicine.",
+  "sections": [
+    {
+      "heading": "Chiral centres and enantiomers",
+      "body": "Stereoisomers have the same structural formula but a different arrangement of their atoms in space. **Optical isomerism** is the stereoisomerism shown by a **chiral** molecule: one that cannot be superposed on its mirror image, in the same way that a left hand cannot be placed over a right hand so that every finger matches. The two mirror-image forms of a chiral molecule are called **enantiomers**.\n\nAt this level almost all chirality comes from a **chiral centre** (an asymmetric carbon): a carbon atom bonded to **four different atoms or groups**. Test every sp³ carbon in turn. Write down its four attachments and ask whether any two are identical. Groups count as a whole, so CH₃ and CH₂CH₃ are different even though both begin with a carbon.\n\n- Butan-2-ol, CH₃CH(OH)CH₂CH₃, is chiral: carbon 2 carries H, OH, CH₃ and CH₂CH₃.\n- Propan-2-ol, (CH₃)₂CHOH, is not chiral: carbon 2 carries two identical CH₃ groups.\n- Pentan-3-ol is not chiral: carbon 3 carries two identical ethyl groups, however long the chain is.\n- Lactic acid, CH₃CH(OH)COOH, and alanine, CH₃CH(NH₂)COOH, are both chiral.\n\nA carbon with a double bond, or with two identical atoms such as CH₂ or CH₃, can never be a chiral centre. A molecule with one chiral centre has exactly two enantiomers. With n chiral centres there are at most 2ⁿ stereoisomers. The number is smaller when the molecule has a plane of symmetry: 2,3-dibromobutane has two identical chiral centres and only three stereoisomers, not four."
+    },
+    {
+      "heading": "Drawing three-dimensional structures",
+      "body": "A chiral carbon is tetrahedral, so enantiomers must be drawn in three dimensions. The convention is a solid wedge for a bond pointing out of the page towards you, a hashed (dashed) wedge for a bond pointing back behind the page, and plain lines for the two bonds lying in the plane of the page. Draw the two plane bonds first, then put the wedge and the hash on the remaining two groups.\n\nTo draw the other enantiomer, draw the mirror image: swap any two of the four groups. For 2-chlorobutane, draw the central carbon with CH₃ on the left and CH₂CH₃ on the right, both in the plane. In one enantiomer Cl is on the wedge and H is on the hash. In the other enantiomer H is on the wedge and Cl is on the hash. If you swap two groups a second time you return to the first structure, which is a useful check on your drawing.\n\nIn an examination, show all four bonds at the chiral carbon, label all four groups, and make sure the second drawing really is the mirror image (not just the same molecule turned over). Two drawings that can be rotated into each other show the same molecule, not two enantiomers."
+    },
+    {
+      "heading": "Optical activity and the polarimeter",
+      "body": "Ordinary light vibrates in every plane at right angles to its direction of travel. A polarising filter lets through light vibrating in only one plane: **plane-polarised light**. When this light passes through a solution of a chiral compound the plane of polarisation is rotated, so the compound is **optically active**. A polarimeter measures the angle of rotation.\n\nThe two enantiomers of a compound rotate the plane by exactly the same angle but in opposite directions. The one that rotates it clockwise, as seen by an observer looking towards the light source, is called **dextrorotatory** and labelled (+). The other is **laevorotatory** and labelled (−). Which enantiomer is (+) cannot be worked out from a drawing; it has to be measured.\n\nThe angle observed depends on the compound, its concentration, the length of the sample tube, the wavelength of the light, the temperature and the solvent. With everything else fixed, the rotation is proportional to concentration, so a polarimeter can follow a reaction in which a chiral compound is used up or made.\n\nApart from the direction in which they rotate light, enantiomers have identical physical properties (melting point, boiling point, density, solubility in an achiral solvent) and react identically with achiral reagents. They only behave differently when they meet another chiral object, such as a chiral catalyst, a chiral reagent, or the enzymes and receptors in a living body."
+    },
+    {
+      "heading": "Racemic mixtures and why many reactions make them",
+      "body": "A **racemic mixture** (racemate) contains equal amounts of two enantiomers. Their rotations are equal and opposite, so they cancel exactly and the mixture is **optically inactive**, even though every molecule in it is chiral. It is written (±).\n\nA racemate is what you obtain when a new chiral centre is created from reactants that contain no chirality and with no chiral reagent, catalyst or solvent present. Nothing makes one mirror-image product more likely than the other, so they form in equal amounts. The usual reason is that the carbon being attacked is **trigonal planar** before the attack, so the reagent can approach from either face with equal probability.\n\n- Nucleophilic addition of HCN to an aldehyde or unsymmetrical ketone. The C=O carbon is planar and CN⁻ attacks from above or below the plane equally often. Ethanal gives racemic 2-hydroxypropanenitrile, CH₃CH(OH)CN. Propanone gives (CH₃)₂C(OH)CN, which has two identical methyl groups on the new carbon, so it is not chiral and there is no racemate at all.\n- SN1 substitution at a chiral tertiary halogenoalkane, because the carbocation intermediate is planar.\n- Reduction of an unsymmetrical ketone such as butanone with NaBH₄, which gives (±)-butan-2-ol.\n- Electrophilic addition of HBr to but-1-ene, which gives (±)-2-bromobutane through a planar carbocation.\n\nA one-step reaction that always attacks from the same side, such as SN2, converts one enantiomer into a single enantiomer of the product (with the arrangement inverted), so optical activity is kept."
+    },
+    {
+      "heading": "Why chirality matters in medicine",
+      "body": "Living things are built from chiral molecules. Natural amino acids are almost all one enantiomer, so enzymes and receptors are chiral too. A receptor acts like a glove that fits one hand: the two enantiomers of a drug can bind differently and have different effects.\n\n- Only one enantiomer of ibuprofen is the effective anti-inflammatory. The medicine is commonly sold as the racemate because the body converts part of the inactive form into the active one.\n- L-dopa, used to treat Parkinson's disease, is given as the single L enantiomer, so that none of the dose is the unwanted mirror image.\n- The two enantiomers of carvone smell different: one of spearmint, the other of caraway.\n\nA pure single enantiomer can allow a smaller dose and fewer side effects, but it costs more to make. Chemists use several approaches. **Chiral catalysts** and **enzymes** are chiral themselves, so they can steer a reaction to one enantiomer. A synthesis can start from a natural chiral compound such as an amino acid. A racemate can also be separated (resolved) by reacting it with a pure enantiomer of another chiral compound. This gives two products that are no longer mirror images, which have different solubilities and can be separated by crystallisation, and the single enantiomer is then regenerated."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Which isomers of C₄H₁₀O are chiral?",
+      "problem": "Four alcohols have the molecular formula C₄H₁₀O: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol. Decide which one shows optical isomerism.",
+      "steps": [
+        "Butan-1-ol, CH₃CH₂CH₂CH₂OH: no carbon has four different groups (the carbons are CH₃ or CH₂), so it is not chiral.",
+        "Butan-2-ol, CH₃CH(OH)CH₂CH₃: carbon 2 carries H, OH, CH₃ and CH₂CH₃, all different, so it is chiral.",
+        "2-Methylpropan-1-ol, (CH₃)₂CHCH₂OH: carbon 2 carries H, CH₂OH and two identical CH₃ groups, so it is not chiral.",
+        "2-Methylpropan-2-ol, (CH₃)₃COH: the central carbon carries three identical CH₃ groups, so it is not chiral."
+      ],
+      "answer": "Only butan-2-ol is chiral; it exists as a pair of enantiomers."
+    },
+    {
+      "title": "Counting stereoisomers",
+      "problem": "How many stereoisomers does CH₃CHBrCHClCH₃ (2-bromo-3-chlorobutane) have?",
+      "steps": [
+        "Carbon 2 carries H, Br, CH₃ and CHClCH₃, so it is a chiral centre.",
+        "Carbon 3 carries H, Cl, CH₃ and CHBrCH₃, so it is also a chiral centre.",
+        "The two ends of the molecule are not identical (one side has Br, the other Cl), so there is no plane of symmetry and no meso form.",
+        "Number of stereoisomers = 2ⁿ = 2² = 4, which is two pairs of enantiomers."
+      ],
+      "answer": "4 stereoisomers (two enantiomeric pairs)"
+    },
+    {
+      "title": "Why ethanal and HCN give a racemic mixture",
+      "problem": "Explain, arrow by arrow, why the product of the reaction of ethanal with HCN does not rotate plane-polarised light, even though it contains a chiral centre.",
+      "steps": [
+        "The carbonyl carbon of CH₃CHO is trigonal planar, with a δ+ charge because oxygen is more electronegative.",
+        "The lone pair on the carbon of CN⁻ attacks this carbon. Nothing prefers one face of the plane, so CN⁻ attacks from above and from below with equal probability.",
+        "The C=O π electrons move onto oxygen, giving an anion CH₃CH(O⁻)CN. Attack from above and from below give the two mirror-image forms.",
+        "The O⁻ takes H⁺ from HCN (or water) to give CH₃CH(OH)CN. The carbon now has H, OH, CH₃ and CN, so it is chiral.",
+        "Equal amounts of both enantiomers form, their rotations cancel, and the mixture is optically inactive."
+      ],
+      "answer": "A racemic mixture of the two enantiomers of 2-hydroxypropanenitrile"
+    }
+  ],
+  "mistakes": [
+    "Saying a chiral centre is any carbon with four single bonds. → The four groups must all be different. A carbon in propan-2-ol or pentan-3-ol has four bonds but two identical groups, so it is not chiral. List the four groups and compare them whole, including long identical chains.",
+    "Explaining that a racemic mixture is inactive because its molecules are not chiral. → Every molecule in a racemate is chiral. The mixture is inactive because equal amounts of the two enantiomers rotate the plane of polarised light by equal angles in opposite directions, so the effects cancel.",
+    "Assuming the (+) enantiomer is the one with the group on the wedge, or that the sign can be worked out from the structure. → The sign of rotation (+ or −) must be measured with a polarimeter. It is not predictable from a drawing, and it is not the same thing as the D/L or R/S labels.",
+    "Claiming that enantiomers have different melting points or react at different rates with ordinary reagents. → Their physical properties and chemical reactions with achiral reagents are identical. They differ only in the direction of rotation and in how they react with other chiral substances, such as enzymes.",
+    "Saying a reaction of achiral reactants can give mostly one enantiomer. → Without a chiral influence (catalyst, reagent or enzyme) the two faces of a planar carbon are attacked equally, so a racemate forms."
+  ],
+  "glossary": [
+    {
+      "term": "chiral centre",
+      "definition": "A carbon atom bonded to four different atoms or groups, so that the molecule cannot be superposed on its mirror image.",
+      "markScheme": "Say 'four different groups (or atoms) attached to the same carbon'. 'Four different atoms' is accepted only if you mean the groups are all different; 'four bonds' on its own gains nothing."
+    },
+    {
+      "term": "enantiomers",
+      "definition": "Two stereoisomers that are non-superposable mirror images of each other.",
+      "markScheme": "Include both 'mirror images' and 'non-superposable'. Mention that they rotate plane-polarised light in opposite directions if the question is about optical activity."
+    },
+    {
+      "term": "optically active",
+      "definition": "Able to rotate the plane of plane-polarised light.",
+      "markScheme": "State that the plane of polarised light is rotated. Saying a compound 'bends' or 'absorbs' the light loses the mark."
+    },
+    {
+      "term": "racemic mixture",
+      "definition": "A mixture containing equal amounts of the two enantiomers of a chiral compound, which has no effect on plane-polarised light.",
+      "markScheme": "Say 'equimolar mixture of two enantiomers' and 'no net rotation because the rotations cancel'. 'A 50:50 mixture of two isomers' without the word enantiomers is not enough."
+    },
+    {
+      "term": "plane-polarised light",
+      "definition": "Light in which the waves vibrate in one plane only.",
+      "markScheme": "Say that the vibrations (oscillations of the electric field) are in a single plane. 'Light that travels in one direction' is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-optical-isomerism-01",
+      "type": "mcq",
+      "q": "Which of these alcohols, all with the molecular formula C₅H₁₂O, shows optical isomerism?",
+      "options": [
+        "Pentan-3-ol",
+        "2-Methylbutan-2-ol",
+        "Pentan-2-ol",
+        "3-Methylbutan-1-ol"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Pentan-2-ol, CH₃CH(OH)CH₂CH₂CH₃, has a carbon with H, OH, CH₃ and CH₂CH₂CH₃, which are all different. Pentan-3-ol is the tempting wrong answer: the carbon bearing OH has two identical ethyl groups, so it is not chiral however long the chain. 2-Methylbutan-2-ol has two CH₃ groups on its central carbon, and 3-methylbutan-1-ol has no carbon with four different groups."
+    },
+    {
+      "id": "a2-optical-isomerism-02",
+      "type": "mcq",
+      "q": "Which statement about a racemic mixture is correct?",
+      "options": [
+        "It contains one enantiomer only, and its rotation is too small to measure",
+        "It contains equal amounts of two enantiomers and does not rotate plane-polarised light",
+        "It contains two non-chiral isomers that cancel each other's effect",
+        "It rotates plane-polarised light twice as far as either pure enantiomer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The enantiomers are present in equal amounts and rotate the plane by equal angles in opposite directions, so the net rotation is zero. It is not a mixture of non-chiral molecules: every molecule in a racemate is chiral, which is the slip behind the third option."
+    },
+    {
+      "id": "a2-optical-isomerism-03",
+      "type": "numeric",
+      "q": "2-Bromo-3-methylpentane has the structure CH₃CHBrCH(CH₃)CH₂CH₃. Work out the number of chiral centres and hence the maximum number of stereoisomers of this compound. Enter the maximum number of stereoisomers.",
+      "answer": 4,
+      "tolerance": 0.01,
+      "working": [
+        "Carbon 2 carries H, Br, CH₃ and CH(CH₃)CH₂CH₃: chiral",
+        "Carbon 3 carries H, CH₃, CH₂CH₃ and CHBrCH₃: chiral",
+        "Two chiral centres, no plane of symmetry: number of stereoisomers = 2² = 4"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "deduce",
+      "why": "Both carbon 2 and carbon 3 have four different groups, so n = 2 and the maximum is 2ⁿ = 4 stereoisomers. Counting only one chiral centre gives 2, the usual slip when the second centre is hidden inside a branch.",
+      "hints": [
+        "Write the four groups on carbon 2, then on carbon 3.",
+        "The number of stereoisomers is 2 raised to the number of chiral centres."
+      ]
+    },
+    {
+      "id": "a2-optical-isomerism-04",
+      "type": "numeric",
+      "q": "The compound CH₃CH(OH)CH(Cl)CH(Br)CH₃ (4-bromo-3-chloropentan-2-ol) has no plane of symmetry. Determine the number of stereoisomers it has.",
+      "answer": 8,
+      "tolerance": 0.01,
+      "working": [
+        "Carbon 2: H, OH, CH₃, CH(Cl)CH(Br)CH₃, all different: chiral",
+        "Carbon 3: H, Cl, CH(OH)CH₃, CH(Br)CH₃, all different: chiral",
+        "Carbon 4: H, Br, CH₃, CH(Cl)CH(OH)CH₃, all different: chiral",
+        "Three chiral centres: 2³ = 8 stereoisomers (four pairs of enantiomers)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "determine",
+      "why": "The OH at one end and the Br at the other make the two ends different, so there is no symmetry to reduce the count. Three independent chiral centres give 2 × 2 × 2 = 8 stereoisomers. Answering 4 comes from missing one of the three centres, and no meso form can exist here because the two ends of the molecule are different.",
+      "hints": [
+        "Check carbons 2, 3 and 4 in turn.",
+        "Is the molecule the same from either end?"
+      ]
+    },
+    {
+      "id": "a2-optical-isomerism-05",
+      "type": "mcq",
+      "q": "Which reaction produces a racemic mixture of a chiral product from achiral starting materials?",
+      "options": [
+        "Propanone with HCN",
+        "Ethene with steam",
+        "Ethanal with HCN",
+        "1-Bromobutane with aqueous NaOH"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Ethanal and HCN give CH₃CH(OH)CN. The new carbon has H, OH, CH₃ and CN, so it is chiral, and CN⁻ attacks the planar C=O carbon from either face equally, so both enantiomers form. Propanone with HCN is the tempting option: it follows the same mechanism, but its product, (CH₃)₂C(OH)CN, has two methyl groups on the new carbon and is not chiral. Ethanol and butan-1-ol are not chiral either."
+    },
+    {
+      "id": "a2-optical-isomerism-06",
+      "type": "short",
+      "q": "Explain why the product of the reaction between ethanal and hydrogen cyanide is a racemic mixture.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The carbonyl carbon is trigonal planar (so the nucleophile can approach from either side).",
+          "any": [
+            "planar",
+            "either side",
+            "both sides",
+            "above and below",
+            "either face"
+          ]
+        },
+        {
+          "text": "The cyanide ion attacks from both faces with equal probability (equally likely).",
+          "any": [
+            "equal",
+            "same probability",
+            "equally likely",
+            "50"
+          ]
+        },
+        {
+          "text": "Equal amounts of the two enantiomers form, so the rotations cancel and the mixture is optically inactive.",
+          "any": [
+            "enantiomer",
+            "cancel",
+            "optically inactive",
+            "no net rotation",
+            "racemic"
+          ]
+        }
+      ],
+      "model": "The carbonyl carbon of ethanal is trigonal planar, so the cyanide ion can attack it from either face with equal probability. This produces equal amounts of the two enantiomers of 2-hydroxypropanenitrile. Their rotations of plane-polarised light cancel, so the mixture is optically inactive.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three linked ideas earn the marks: a planar carbonyl carbon, attack from either face equally, and equal amounts of enantiomers so no net rotation. Writing only that 'the product is a mixture of isomers' misses all three.",
+      "hints": [
+        "What shape is the carbon of C=O?",
+        "From which direction can CN⁻ approach?"
+      ]
+    },
+    {
+      "id": "a2-optical-isomerism-07",
+      "type": "mcq",
+      "q": "Which property would be different for the two enantiomers of 2-chlorobutane, measured in an ordinary achiral solvent?",
+      "options": [
+        "Boiling point",
+        "The direction in which the plane of plane-polarised light is rotated",
+        "Density",
+        "The rate of reaction with aqueous sodium hydroxide"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Enantiomers rotate plane-polarised light by equal angles in opposite directions. Boiling point, density and the rate of reaction with an achiral reagent are identical for both. Choosing the reaction rate is tempting because the molecules have different shapes, but the achiral reagent cannot tell the two shapes apart."
+    },
+    {
+      "id": "a2-optical-isomerism-08",
+      "type": "short",
+      "q": "A drug is made as a racemic mixture, but only one enantiomer is therapeutically useful and the other causes harmful side effects. Explain why the manufacturer may need to produce the drug as a single enantiomer, and suggest one way of doing so.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Receptors and enzymes in the body are chiral, so the two enantiomers interact differently (bind differently) with them.",
+          "any": [
+            "chiral",
+            "receptor",
+            "enzyme",
+            "bind",
+            "interact differently"
+          ]
+        },
+        {
+          "text": "The unwanted enantiomer may cause side effects or be wasted (inactive), so a racemate gives a larger dose and a risk of harm.",
+          "any": [
+            "side effect",
+            "harm",
+            "wasted",
+            "inactive",
+            "dose",
+            "unwanted"
+          ]
+        },
+        {
+          "text": "A method such as using a chiral catalyst or enzyme, starting from a natural chiral molecule, or separating (resolving) the enantiomers.",
+          "any": [
+            "catalyst",
+            "enzyme",
+            "resol",
+            "separat",
+            "chiral pool",
+            "natural chiral",
+            "asymmetric"
+          ]
+        }
+      ],
+      "model": "Receptors and enzymes in the body are chiral, so the two enantiomers bind differently and have different effects. The unwanted enantiomer may be inactive, which wastes half of the dose, or harmful, causing side effects. The single enantiomer can be made using a chiral catalyst or an enzyme, by starting from a naturally occurring chiral compound, or by separating the enantiomers of the racemate.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the biology (chiral receptors) to the consequence (side effects or waste) and then give a genuine method. 'Use a catalyst' alone, without saying that it has to be chiral, does not earn the third mark.",
+      "hints": [
+        "Why can the body tell enantiomers apart?",
+        "Name a chiral substance that can steer a reaction."
+      ]
+    },
+    {
+      "id": "a2-optical-isomerism-09",
+      "type": "numeric",
+      "q": "A solution of the pure (+) enantiomer of a chiral compound rotates plane-polarised light by +8.0° in a polarimeter tube. A mixture of the (+) and (−) enantiomers with the same total concentration, in the same tube, contains 70 % of the (+) form and 30 % of the (−) form by amount of substance. Calculate the observed rotation in degrees (give the magnitude, which is positive).",
+      "answer": 3.2,
+      "unit": "°",
+      "units": [
+        "degrees",
+        "deg"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Rotation from each enantiomer is proportional to its concentration",
+        "Net rotation = (0.70 × (+8.0°)) + (0.30 × (−8.0°))",
+        "= 5.6° − 2.4° = +3.2°"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The 30 % of (−) enantiomer cancels an equal amount of the (+) form (30 %), so the mixture behaves like a sample that is only 40 % pure (+). 40 % of 8.0° is 3.2°. Forgetting that the minor enantiomer subtracts gives 5.6°, the usual slip.",
+      "hints": [
+        "Rotations from the two enantiomers have opposite signs.",
+        "Work out the net percentage of (+) left after cancelling."
+      ]
+    },
+    {
+      "id": "a2-optical-isomerism-10",
+      "type": "mcq",
+      "q": "Which of these amino acids is not optically active?",
+      "options": [
+        "Alanine, CH₃CH(NH₂)COOH",
+        "Serine, HOCH₂CH(NH₂)COOH",
+        "Glycine, H₂NCH₂COOH",
+        "Phenylalanine, C₆H₅CH₂CH(NH₂)COOH"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In glycine the carbon next to the COOH group carries H, H, NH₂ and COOH, so two of its four groups are identical and it is not chiral. In alanine, serine and phenylalanine the same carbon carries H, NH₂, COOH and a different side chain (CH₃, CH₂OH or CH₂C₆H₅), so each is chiral."
+    }
+  ]
+}

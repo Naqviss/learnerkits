@@ -1,0 +1,389 @@
+{
+  "id": "phy-as-moments-couples",
+  "title": "Turning effects: moments, torque and couples",
+  "level": "as",
+  "summary": "Define the moment of a force, the centre of gravity, a couple and its torque, and use the principle of moments to solve problems on beams, levers and cranes.",
+  "sections": [
+    {
+      "heading": "Centre of gravity and turning effects",
+      "body": "You met moments at IGCSE: a force can turn an object about a pivot as well as push it along. At AS level the ideas are made precise. Gravity pulls on every part of an object, but all those small weights can be replaced by one force, the weight of the whole object, acting at a single point. That point is the **centre of gravity**: the point at which the entire weight of the object may be considered to act. For a uniform object with a symmetrical shape it is at the geometric centre, so the weight of a uniform beam of length L acts at its midpoint, L ÷ 2 from either end.\n\nFor an irregular flat shape such as a piece of card, hang it from a pin and let a plumb line hang from the same pin. The centre of gravity lies on the vertical line below the pin. Repeat from a second pin, and the centre of gravity is where the two lines cross. The centre of gravity need not be inside the object: for a ring it is in the empty space."
+    },
+    {
+      "heading": "The moment of a force",
+      "body": "The turning effect of a force about a point is called its **moment**. The moment of a force about a point is the force multiplied by the perpendicular distance from the point to the line of action of the force:\n\n**moment = F × d**\n\nwhere d is measured at right angles to the line along which the force acts. The unit is the newton metre (N m). The joule is dimensionally the same, but a moment is not an energy, so do not write J. A moment has a sense, clockwise or anticlockwise, and you must keep track of it when you add moments.\n\nThe word 'perpendicular' matters. Suppose a force F acts on a spanner of length L at an angle θ to the handle. Only the component of the force at right angles to the spanner turns the nut, so the moment is F × L × sin θ. Equivalently, the perpendicular distance from the pivot to the line of action is L sin θ. A force whose line of action passes through the pivot has zero moment, which is why pushing on a door at its hinge does nothing. For the largest moment from a given force, apply it as far from the pivot as possible and at 90° to the line joining it to the pivot."
+    },
+    {
+      "heading": "The principle of moments",
+      "body": "The **principle of moments** states that, for a body in rotational equilibrium, the sum of the clockwise moments about any point is equal to the sum of the anticlockwise moments about the same point. In other words, the resultant moment is zero.\n\nThe words 'any point' are the great advantage. Choose the point at which an unknown force acts, such as the pivot or a hinge. That force has no moment about its own point, so it drops out of the equation and you can solve for the others. The routine is: draw every force acting on the body, including the weight at the centre of gravity and any reaction at a support; choose a point and say which you have chosen; write the clockwise and anticlockwise moments; equate them and solve.\n\nThe principle of moments gives only the condition for no turning. To find the force at a pivot or support, you also need the condition that the resultant force is zero. For a see-saw that balances, the upward force at the pivot equals the sum of the downward forces, and the moments of the two people about the pivot are equal."
+    },
+    {
+      "heading": "Couples and torque",
+      "body": "A **couple** is a pair of forces that are equal in size, parallel and opposite in direction, with lines of action that do not coincide. Because the two forces are equal and opposite, their resultant is zero, so a couple does not produce any linear acceleration. It produces only a turning effect. The **torque of a couple** is the size of one of the forces multiplied by the perpendicular distance between the lines of action of the two forces:\n\n**torque = F × d**\n\nThe unit is again N m. The torque of a couple has the same value about every point. Take moments about a point that is a distance x from one line of action and d − x from the other: the two moments add to Fx + F(d − x) = Fd, whatever x is. Everyday couples include turning a tap or a bottle top between finger and thumb, and a driver turning a steering wheel with equal and opposite pushes on opposite sides of the rim.\n\nIf a driver turns a wheel with one hand, the single force is not a couple. The axle has to supply an opposite force to hold the wheel in place, and this loads the axle sideways. A true couple loads the pivot not at all, which is why designers like it. The moment of a single force depends on the point chosen, whereas the torque of a couple does not."
+    },
+    {
+      "heading": "Levers, balances and cranes",
+      "body": "A lever uses the principle of moments to let a small force balance or move a large one. A wheelbarrow, a claw hammer, a pair of scissors and a crowbar all place the load close to the pivot and the effort far from it, so effort × distance from the pivot equals load × distance from the pivot, and a small effort balances a heavy load.\n\nA tower crane carries a heavy counterweight on the short arm of its horizontal jib, balancing the moment of the load on the long arm about the tower. The load can move out along the jib, and a lifted load of mass m at distance x gives a moment mgx about the tower. The counterweight stops the crane tipping forwards when a heavy load is far out, but it must not tip the empty crane backwards.\n\nTo measure the mass of a uniform metre rule, balance it on a knife edge at its centre, hang a known mass at a measured distance on one side and move the knife edge until it balances again. Taking moments about the new pivot then gives the unknown weight of the rule."
+    },
+    {
+      "heading": "Definitions, units and presenting the working",
+      "body": "Mark schemes expect precise wording for the key terms. The moment of a force about a point is the force multiplied by the perpendicular distance from the point to the line of action of the force. A couple is a pair of equal, parallel, opposite forces whose lines of action do not coincide. The torque of a couple is one of the forces multiplied by the perpendicular distance between the lines of action. The centre of gravity is the point where the whole weight can be considered to act. Each definition earns a mark for the product of force and distance and another for the word perpendicular and what it is measured to.\n\nIn a calculation, state the point about which you take moments, list the moments with their senses, and show the equation of clockwise equal to anticlockwise. A useful check is to try a second point: the unknown must come out the same. Finally, check the size of the result: a heavier sibling sitting 1.6 m from the pivot of a see-saw is sensible, but 16 m away is not."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A beam balanced on a pivot",
+      "problem": "A uniform plank of length 6.0 m and mass 30 kg rests horizontally on a pivot placed 1.0 m from one end. A load of mass M is placed on the end nearer to the pivot, and the plank balances. Calculate M and the force exerted by the pivot (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "The weight of the plank acts at its centre, 3.0 m from the end, which is 3.0 − 1.0 = 2.0 m from the pivot, on the side of the longer part.",
+        "Take moments about the pivot. Anticlockwise (load on the short side): M × 9.81 × 1.0",
+        "Clockwise (plank on the long side): 30 × 9.81 × 2.0",
+        "Equate: M × 9.81 × 1.0 = 30 × 9.81 × 2.0, so M = 60 kg",
+        "Resultant force is zero, so the pivot force equals the total weight: (30 + 60) × 9.81 = 883 N upwards"
+      ],
+      "answer": "M = 60 kg; pivot force 883 N upwards"
+    },
+    {
+      "title": "Moment of an angled force and torque of a couple",
+      "problem": "(a) A force of 80 N is applied at the end of a 0.30 m spanner, at an angle of 60° to the spanner. Calculate its moment about the nut. (b) A driver pushes the steering wheel with forces of 12 N, equal and opposite, at two ends of a diameter of 0.38 m. Calculate the torque of the couple.",
+      "steps": [
+        "(a) The component of the force perpendicular to the spanner is 80 sin 60° = 69.3 N",
+        "Moment = 69.3 × 0.30 = 20.8 N m",
+        "(b) The forces are equal, parallel and opposite, so they form a couple",
+        "Torque = F × perpendicular distance between the forces = 12 × 0.38 = 4.56 N m"
+      ],
+      "answer": "(a) 20.8 N m, (b) 4.56 N m"
+    }
+  ],
+  "mistakes": [
+    "Measuring the distance along the line of the force, or to the wrong point, instead of the perpendicular distance. → The moment is the force multiplied by the perpendicular distance from the pivot to the line of action of the force. If the force is at an angle to the beam, use F sin θ or L sin θ.",
+    "Calling a single force at the rim of a wheel a couple. → A couple needs two equal, opposite, parallel forces. A single force has a resultant, so it can also push the wheel sideways.",
+    "Writing the unit of moment as J. → Use N m. A moment is a turning effect and a joule measures energy, even though the units multiply out the same way.",
+    "Forgetting to include the weight of the beam. → A uniform beam has its weight at its midpoint. Include it in the moments, unless the question says that the beam is light or its weight is negligible.",
+    "Adding all the moments together without regard to their sense. → Clockwise and anticlockwise moments have opposite signs. Write 'clockwise = anticlockwise' or give each a sign.",
+    "Taking moments about a point and also leaving out a force that acts there. → A force acting at the chosen point has zero moment about it, which is useful, but you must still include it when you balance the forces."
+  ],
+  "glossary": [
+    {
+      "term": "centre of gravity",
+      "definition": "The point at which the entire weight of an object may be considered to act.",
+      "markScheme": "Say 'point' and 'weight' of the whole object. 'The centre of the object' is not enough: it is only the centre of gravity for a uniform, symmetrical object."
+    },
+    {
+      "term": "moment of a force",
+      "definition": "The product of the force and the perpendicular distance from the point to the line of action of the force.",
+      "markScheme": "Say 'force × perpendicular distance' and say from what to what: from the pivot (point) to the line of action of the force. 'Force × distance' alone loses the mark."
+    },
+    {
+      "term": "principle of moments",
+      "definition": "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.",
+      "markScheme": "Mention equilibrium, 'clockwise equals anticlockwise' and the same point. Leaving out 'about the same point' loses the mark."
+    },
+    {
+      "term": "couple",
+      "definition": "A pair of forces that are equal in size, parallel and opposite in direction, whose lines of action do not coincide.",
+      "markScheme": "Credit needs equal, parallel, opposite and 'not along the same line'. Two equal and opposite forces along the same line is not a couple."
+    },
+    {
+      "term": "torque of a couple",
+      "definition": "The size of one of the forces of the couple multiplied by the perpendicular distance between the lines of action of the two forces.",
+      "markScheme": "Say 'one of the forces' and 'perpendicular distance between the lines of action'. Using the sum of the two forces doubles the answer and loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-moments-couples-01",
+      "type": "mcq",
+      "q": "A force of 20 N acts at right angles to a spanner, at a point 0.50 m from the nut. What is the moment of the force about the nut?",
+      "options": [
+        "40 N m",
+        "20.5 N m",
+        "10 N m",
+        "0.025 N m"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Moment = force × perpendicular distance = 20 × 0.50 = 10 N m. The answer 40 N m divides the force by the distance, and 0.025 N m divides the distance by the force. Adding the numbers (20.5) shows the equation has not been recalled."
+    },
+    {
+      "id": "phy-as-moments-couples-02",
+      "type": "mcq",
+      "q": "Which description is a couple?",
+      "options": [
+        "Two equal forces that are parallel and in opposite directions, acting along different lines",
+        "Two equal forces in opposite directions acting along the same line",
+        "Two equal forces in the same direction, acting along different parallel lines",
+        "Two unequal forces in opposite directions, acting along different parallel lines"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Does a couple have a resultant force?",
+        "What must be true about the lines of action if there is to be a turning effect?"
+      ],
+      "why": "A couple has equal, parallel, opposite forces whose lines of action are separated. If the forces were along the same line there would be no turning effect. Two equal forces in the same direction have a non-zero resultant, and unequal opposite forces also have a resultant, so neither is a pure couple."
+    },
+    {
+      "id": "phy-as-moments-couples-03",
+      "type": "mcq",
+      "q": "A force of 30 N acts on a plank at a point 0.80 m from a pivot. The force makes an angle of 30° with the plank. What is the moment of the force about the pivot?",
+      "options": [
+        "20.8 N m",
+        "12 N m",
+        "24 N m",
+        "48 N m"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Which component of the force turns the plank?",
+        "Resolve the force at right angles to the plank first."
+      ],
+      "why": "Only the component of force perpendicular to the plank turns it: 30 sin 30° = 15 N, and 15 × 0.80 = 12 N m. The answer 24 N m ignores the angle, 20.8 N m uses the cosine so it gives the component along the plank, and 48 N m divides by sin 30° instead of multiplying."
+    },
+    {
+      "id": "phy-as-moments-couples-04",
+      "type": "numeric",
+      "q": "A force of 25 N acts at right angles to a door, at a point 0.90 m from the hinge. Calculate the moment of the force about the hinge.",
+      "answer": 22.5,
+      "unit": "N m",
+      "tolerance": 0.025,
+      "sf": 3,
+      "working": [
+        "Moment = force × perpendicular distance",
+        "Moment = 25 × 0.90",
+        "Moment = 22.5 N m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which two quantities do you multiply to get a moment?"
+      ],
+      "why": "The force is perpendicular to the door, so the distance from the hinge is the perpendicular distance. The unit is N m, not J. If the force were applied closer to the hinge, the moment would be smaller and the door would be harder to open."
+    },
+    {
+      "id": "phy-as-moments-couples-05",
+      "type": "numeric",
+      "q": "A girl of mass 28 kg sits 2.4 m from the pivot of a uniform see-saw. Her brother, of mass 42 kg, sits on the other side so that the see-saw balances horizontally. The pivot is at the centre of the see-saw, so the weight of the see-saw has no moment about it. Calculate the distance of the brother from the pivot.",
+      "answer": 1.6,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Take moments about the pivot: clockwise moment = anticlockwise moment",
+        "28 × g × 2.4 = 42 × g × d (g cancels)",
+        "d = 28 × 2.4 ÷ 42 = 1.6 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write down the moment of each child about the pivot.",
+        "Which quantity cancels from both sides?"
+      ],
+      "why": "The weight of each child is mg and g appears on both sides, so only the masses are needed. The heavier child sits closer to the pivot, as expected. Taking the ratio the wrong way up gives 3.6 m, which is unreasonable for a heavier child."
+    },
+    {
+      "id": "phy-as-moments-couples-06",
+      "type": "numeric",
+      "q": "Two equal and opposite forces of 15 N are applied to the two sides of a tap head, and act along parallel lines that are 6.0 cm apart. Calculate the torque of the couple.",
+      "answer": 0.9,
+      "unit": "N m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Torque = one force × perpendicular distance between the forces",
+        "Distance = 6.0 cm = 0.060 m",
+        "Torque = 15 × 0.060 = 0.90 N m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the separation into metres.",
+        "Use the size of one force, not the total."
+      ],
+      "why": "Use one of the two forces, not the sum of both, and convert the distance to metres. Using the sum (30 N) would double the answer, and leaving the distance in centimetres would give an answer that is 100 times too large."
+    },
+    {
+      "id": "phy-as-moments-couples-07",
+      "type": "numeric",
+      "q": "A uniform beam of length 6.0 m and mass 80 kg rests on two supports, one at each end. A person of mass 60 kg stands 2.0 m from the left-hand end. Calculate the upward force exerted by the right-hand support on the beam. Take g = 9.81 N kg⁻¹.",
+      "answer": 588.6,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Take moments about the left-hand support, so its force has no moment",
+        "Clockwise: 80 × 9.81 × 3.0 + 60 × 9.81 × 2.0 = 3531.6 N m",
+        "Anticlockwise: R × 6.0",
+        "R = 3531.6 ÷ 6.0 = 589 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Choose a point where an unknown force acts.",
+        "The weight of the beam acts at its midpoint.",
+        "Equate the clockwise and anticlockwise moments about that point."
+      ],
+      "why": "Choosing the left-hand support as the point removes its unknown force from the equation. The weight of the beam acts at its midpoint, 3.0 m from the end. Leaving out the beam's weight gives 196 N, which is the commonest slip. As a check, the left support carries the rest of the total weight, 1373 − 589 = 784 N."
+    },
+    {
+      "id": "phy-as-moments-couples-08",
+      "type": "numeric",
+      "q": "A horizontal uniform beam of length 20 m and mass 2000 kg is pivoted at a point 6.0 m from its left-hand end. A counterweight of mass 3000 kg is fixed at the left-hand end. Calculate the mass of the load that must hang from the right-hand end to balance the beam horizontally.",
+      "answer": 714.2857143,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The weight of the beam acts at its midpoint, 10 m from the left-hand end, which is 4.0 m to the right of the pivot",
+        "The load is 14 m to the right of the pivot",
+        "Anticlockwise moment (counterweight) = 3000 × g × 6.0",
+        "Clockwise moment = 2000 × g × 4.0 + M × g × 14",
+        "18 000 = 8000 + 14M, so M = 714 kg"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Where is the centre of the beam relative to the pivot?",
+        "Write the moments of all three weights about the pivot.",
+        "g cancels from each term."
+      ],
+      "why": "The beam is pivoted off-centre, so its own weight gives a clockwise moment as well as the load. Ignoring the weight of the beam would give 1290 kg, which is far too much. Taking the pivot as the point removes the unknown pivot force, and g cancels."
+    },
+    {
+      "id": "phy-as-moments-couples-09",
+      "type": "short",
+      "q": "Define the moment of a force about a point.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The moment is the force multiplied by a distance (force × distance).",
+          "any": [
+            "force × distance",
+            "force x distance",
+            "force multiplied",
+            "product of force",
+            "force times"
+          ]
+        },
+        {
+          "text": "The distance is the perpendicular distance from the point to the line of action of the force.",
+          "any": [
+            "perpendicular",
+            "right angle",
+            "line of action",
+            "at 90",
+            "normal distance"
+          ]
+        }
+      ],
+      "model": "The moment of a force about a point is the force multiplied by the perpendicular distance from the point to the line of action of the force.",
+      "command": "define",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The mark scheme looks for 'force × perpendicular distance' and the line of action. A common loss of marks is 'force × distance from the pivot' with no mention of perpendicular."
+    },
+    {
+      "id": "phy-as-moments-couples-10",
+      "type": "short",
+      "q": "State the principle of moments.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "For a body in equilibrium, the sum of the clockwise moments is equal to the sum of the anticlockwise moments.",
+          "any": [
+            "clockwise",
+            "anticlockwise",
+            "anti-clockwise",
+            "equilibrium",
+            "sum of the moments",
+            "resultant moment is zero",
+            "total moment is zero"
+          ]
+        },
+        {
+          "text": "These moments are taken about the same point (and the point can be any point).",
+          "any": [
+            "same point",
+            "any point",
+            "about a point",
+            "about the same",
+            "about any"
+          ]
+        }
+      ],
+      "model": "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for equating clockwise and anticlockwise moments for a body in equilibrium and one for specifying that they are about the same point."
+    },
+    {
+      "id": "phy-as-moments-couples-11",
+      "type": "short",
+      "q": "Explain why a couple produces rotation but no change in the linear motion of the object it acts on.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The two forces are equal in size and opposite in direction, so the resultant force is zero and the centre of mass has no linear acceleration.",
+          "any": [
+            "resultant force is zero",
+            "no resultant force",
+            "forces cancel",
+            "equal and opposite",
+            "net force is zero",
+            "resultant is zero",
+            "no linear acceleration",
+            "does not accelerate",
+            "no translational"
+          ]
+        },
+        {
+          "text": "The forces do not act along the same line: their lines of action are separated by a perpendicular distance d.",
+          "any": [
+            "lines of action",
+            "different lines",
+            "separated",
+            "perpendicular distance",
+            "not along the same line",
+            "not in line",
+            "different line"
+          ]
+        },
+        {
+          "text": "Each force turns the object in the same sense about any point, so the total moment (torque) is F × d, which is not zero, and this turns the object.",
+          "any": [
+            "same sense",
+            "same way",
+            "clockwise",
+            "anticlockwise",
+            "torque",
+            "turning effect",
+            "total moment",
+            "f × d"
+          ]
+        }
+      ],
+      "model": "The forces of a couple are equal and opposite, so their resultant is zero and the object does not accelerate in a straight line. But the forces act along different lines, separated by a perpendicular distance d, so each has a moment in the same sense about any point and the total turning effect is the torque F × d.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners look for the zero resultant force and the non-zero torque from separated lines of action. A frequent slip is to say that the forces 'cancel out' without noting that they do not cancel in their turning effect."
+    }
+  ]
+}

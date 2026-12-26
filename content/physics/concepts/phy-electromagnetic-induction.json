@@ -1,0 +1,362 @@
+{
+  "id": "phy-electromagnetic-induction",
+  "title": "Electromagnetic induction",
+  "level": "igcse",
+  "summary": "Explain how an e.m.f. is induced by a moving magnet or conductor, state the factors that change its size, and describe its direction and uses.",
+  "sections": [
+    {
+      "heading": "Making a voltage from magnetism",
+      "body": "In 1831 Michael Faraday discovered that a magnet can be used to make an electric current, with no cell at all. The effect is called **electromagnetic induction**: an e.m.f. is induced in a conductor when the conductor moves across a magnetic field, or when the magnetic field through the conductor changes. The e.m.f. (electromotive force) is the electrical energy given to each coulomb of charge by the source, measured in volts. If the conductor is part of a complete circuit, the induced e.m.f. drives a current, called an **induced current**. If the circuit is not complete there is an induced e.m.f. but no current.\n\nThis is the opposite of what you met with the motor effect, where a current in a magnetic field produces a force. Here, movement in a magnetic field produces an e.m.f. Almost all the electricity we use is made this way, in generators."
+    },
+    {
+      "heading": "Demonstrating induction with a galvanometer",
+      "body": "The e.m.f. induced in a laboratory is tiny, so it is detected with a sensitive meter called a **galvanometer**, which has its zero in the centre of the scale so that the needle can swing either way and show the direction of the current. Two standard demonstrations are used.\n\n**A magnet and a coil.** Connect a coil of many turns to the galvanometer. Push one pole of a bar magnet into the coil: the needle deflects. Hold the magnet still inside the coil: the needle returns to zero. Pull the magnet out: the needle deflects the opposite way. Push in the other pole instead, and the deflection is the opposite way to the one you got from pushing in the first pole. Keeping the magnet still and moving the coil gives the same results, because only relative movement matters.\n\n**A wire and a magnet.** Connect a length of wire to the galvanometer and move it between the poles of a horseshoe magnet. Moving the wire up or down, across the field lines, deflects the needle. Moving it along the field lines, or holding it still, gives no deflection.\n\nIn every case an e.m.f. appears only while the magnetic field through the circuit is changing."
+    },
+    {
+      "heading": "Faraday's idea: cutting field lines",
+      "body": "Faraday's way of explaining this was to picture the magnetic field as lines. An e.m.f. is induced when a conductor **cuts** the field lines, or, equivalently, when the number of field lines passing through a coil changes. A wire moving along the field lines cuts none, and a stationary wire cuts none, so there is no e.m.f. in either case.\n\nThe size of the induced e.m.f. depends on how fast the field lines are being cut. It is increased by:\n\n- moving the magnet or wire **faster**, so that lines are cut at a higher rate\n- using a **stronger** magnet, because there are more lines to cut\n- using **more turns** in the coil, because each turn gains an e.m.f. and the e.m.f.s add\n- using a coil with a larger area, or placing a soft iron core in it, so that more field lines pass through\n\nUnder simple conditions the e.m.f. is proportional to the speed and to the number of turns, so doubling either one doubles the e.m.f. Reversing the direction of the movement, or swapping the poles of the magnet, reverses the direction of the e.m.f. but does not change its size."
+    },
+    {
+      "heading": "The direction of the induced e.m.f.",
+      "body": "The induced current flows in the direction that **opposes the change that causes it**. This is **Lenz's law**. If the north pole of a magnet is pushed into a coil, the current in the coil flows so that the end of the coil nearest the magnet becomes a north pole too, which repels the magnet. If the magnet is pulled out, that end becomes a south pole, which attracts it and resists its removal. In both cases the induced current makes the motion harder.\n\nThis follows from the conservation of energy. You have to do work to push the magnet against the repulsion, and this work is the source of the electrical energy that appears in the circuit. If the induced current helped the motion instead, the magnet would speed up by itself and give out electrical energy as well, which would create energy from nothing.\n\nFor a straight wire moving across a magnetic field, some courses use **Fleming's right-hand rule** to find the direction of the induced current: the first finger points along the field (north to south), the thumb along the motion, and the second finger shows the direction of the induced current.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Uses of electromagnetic induction",
+      "body": "**Generators.** A coil rotating in a magnetic field, or a magnet rotating inside a coil, produces an e.m.f. that supplies electricity. Power stations and bicycle dynamos work this way.\n\n**Dynamic microphones.** A coil is attached to a thin diaphragm and placed in the field of a permanent magnet. Sound waves make the diaphragm vibrate, which moves the coil in the field. The induced e.m.f. varies in the same pattern as the sound wave: it has the same frequency, and a louder sound gives a larger movement and a larger e.m.f. The electrical signal can then be amplified and recorded.\n\n**Transformers.** The changing current in one coil produces a changing magnetic field, which induces an e.m.f. in a second coil.\n\n**Induction hobs and wireless chargers.** A coil carrying alternating current produces a changing magnetic field. In a hob this induces currents in the metal pan, which heats it. In a phone charger it induces an e.m.f. in a coil inside the phone, with no wires between the two.\n\nThe pattern is always the same: a magnetic field that is changing relative to a conductor produces an e.m.f. in it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Predicting the e.m.f. when things change",
+      "problem": "A bar magnet is pushed into a coil of 200 turns at a steady speed, and the galvanometer shows an induced e.m.f. of 0.50 mV. Assume that the e.m.f. is proportional to the speed of the magnet and to the number of turns. Predict the e.m.f. if (a) the speed is doubled, (b) the same magnet is pushed in at the original speed into a coil of 600 turns, (c) the magnet is held still inside the coil.",
+      "steps": [
+        "(a) The e.m.f. is proportional to the speed, so doubling the speed doubles the e.m.f.: 2 × 0.50 = 1.0 mV",
+        "(b) The number of turns is multiplied by 600 ÷ 200 = 3, so the e.m.f. is multiplied by 3: 3 × 0.50 = 1.5 mV",
+        "(c) The magnet is not moving, so the field through the coil is not changing and no field lines are being cut. The e.m.f. is zero."
+      ],
+      "answer": "(a) 1.0 mV; (b) 1.5 mV; (c) 0 V"
+    },
+    {
+      "title": "Direction of the induced current",
+      "problem": "The north pole of a bar magnet is pushed towards one end of a coil. What pole forms at that end of the coil, and what happens when the magnet is pulled away again? Explain in terms of the direction of the induced current.",
+      "steps": [
+        "The change is a north pole approaching the coil. The induced current must oppose this change.",
+        "To oppose the approach, the end of the coil nearest the magnet becomes a north pole, which repels the magnet.",
+        "When the magnet is pulled away, the induced current reverses. The end nearest the magnet becomes a south pole, which attracts the magnet and opposes its removal.",
+        "In both cases work has to be done against the force, and this work is the energy transferred to the electrical circuit."
+      ],
+      "answer": "A north pole forms when the magnet approaches; a south pole forms when it is withdrawn"
+    }
+  ],
+  "mistakes": [
+    "A magnet inside a coil makes an e.m.f. because the magnetic field is there. → There must be a change. A stationary magnet in a stationary coil gives no e.m.f., however strong it is. The field lines must be cut, or the field through the coil must change.",
+    "Moving a wire in any direction in a magnetic field induces an e.m.f. → The wire must cut the field lines. Moving along the field lines cuts none and induces nothing.",
+    "The induced current flows in a direction that helps the movement that caused it. → It opposes the movement (Lenz's law). If it helped, energy would be created from nothing.",
+    "A stronger magnet always induces a bigger e.m.f., even if it is still. → Strength matters only when there is movement. With no relative movement the e.m.f. is zero, whatever the strength.",
+    "Electromagnetic induction and the motor effect are the same. → They are linked, but they work in opposite directions. Induction turns movement in a field into an e.m.f. The motor effect turns a current in a field into a force.",
+    "An e.m.f. is the same thing as a current. → An e.m.f. is energy supplied per unit charge, measured in volts. It can exist with no current if the circuit is not complete."
+  ],
+  "glossary": [
+    {
+      "term": "electromagnetic induction",
+      "definition": "The production of an e.m.f. in a conductor when the conductor cuts magnetic field lines, or when the magnetic field through it changes.",
+      "markScheme": "Say an e.m.f. is induced when there is relative movement between conductor and field (cutting field lines) or the field changes. \"A magnet makes a current\" with no mention of movement loses the mark."
+    },
+    {
+      "term": "induced e.m.f.",
+      "definition": "The e.m.f. produced in a conductor by electromagnetic induction. It drives a current if the circuit is complete.",
+      "markScheme": "Say it is produced by changing field or cutting field lines. It is measured in volts, not amperes."
+    },
+    {
+      "term": "galvanometer",
+      "definition": "A sensitive centre-zero meter used to detect very small currents and show their direction.",
+      "markScheme": "Say that it detects small currents and that its zero is in the centre. It is not the same as an ammeter, which has a zero at one end."
+    },
+    {
+      "term": "Lenz's law",
+      "definition": "The direction of an induced e.m.f. or current is such that it opposes the change that produces it.",
+      "markScheme": "Say it opposes the change (or motion) that causes it. \"The current goes the opposite way\" with no mention of the change loses the mark."
+    },
+    {
+      "term": "dynamic microphone",
+      "definition": "A microphone in which a coil attached to a diaphragm moves in the field of a magnet, so sound makes an e.m.f. by induction.",
+      "markScheme": "Mention a coil moving in a magnetic field and the induced e.m.f. Saying that the microphone makes the sound is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-electromagnetic-induction-01",
+      "type": "mcq",
+      "q": "A bar magnet is held still inside a coil that is connected to a sensitive centre-zero meter. What does the meter show?",
+      "options": [
+        "Zero, because the magnetic field through the coil is not changing",
+        "A steady reading, because the magnet is strong",
+        "A reading that slowly grows, because the field builds up inside the coil",
+        "A reading that alternates, because the magnet has two poles"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An e.m.f. is induced only while the field through the coil changes or field lines are cut. A stationary magnet gives none. The idea of a steady reading mistakes the presence of a magnetic field for a change in it."
+    },
+    {
+      "id": "phy-electromagnetic-induction-02",
+      "type": "mcq",
+      "q": "In which situation is no e.m.f. induced in a straight wire?",
+      "options": [
+        "The wire is moved quickly at right angles to the field lines",
+        "The wire is moved slowly at right angles to the field lines",
+        "The wire is moved at right angles to the field in the opposite direction",
+        "The wire is moved along the direction of the magnetic field lines"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Moving along the field lines cuts none, so no e.m.f. is induced. Any movement across the lines, at any speed or direction, induces an e.m.f.: a slower movement gives a smaller one, and the opposite direction reverses it."
+    },
+    {
+      "id": "phy-electromagnetic-induction-03",
+      "type": "mcq",
+      "q": "A magnet is pushed into a coil and a small e.m.f. is induced. Which change would NOT increase the size of the induced e.m.f.?",
+      "options": [
+        "Pushing the magnet in faster",
+        "Using a stronger magnet",
+        "Reversing the magnet so that the other pole goes in first",
+        "Using a coil with more turns of wire"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Reversing the poles reverses the direction of the induced e.m.f. but its size stays the same. A faster movement, a stronger field and more turns each increase the rate at which field lines are cut and so increase the e.m.f."
+    },
+    {
+      "id": "phy-electromagnetic-induction-04",
+      "type": "mcq",
+      "q": "The north pole of a bar magnet is pushed towards one end of a coil that is part of a complete circuit. What happens at that end of the coil?",
+      "options": [
+        "It becomes a south pole, which attracts the magnet",
+        "It becomes a north pole, which attracts the magnet",
+        "It stays unmagnetised until the magnet stops moving",
+        "It becomes a north pole, which repels the magnet"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The induced current opposes the approach of the magnet, so the near end becomes a north pole and repels it. If the end became a south pole it would pull the magnet in, which would create energy from nothing.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-electromagnetic-induction-05",
+      "type": "mcq",
+      "q": "How does a dynamic microphone change sound into an electrical signal?",
+      "options": [
+        "Sound makes a coil attached to a diaphragm move in a magnetic field, which induces an e.m.f.",
+        "A varying current in a coil makes the diaphragm move, which produces sound",
+        "Sound waves heat the coil, so its resistance changes",
+        "Sound waves charge a metal plate, which produces a steady direct current"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The vibrating diaphragm moves the coil through the field of a magnet and so induces an e.m.f. that follows the sound. Using a varying current to move the diaphragm and make sound describes a loudspeaker, where the process runs the other way."
+    },
+    {
+      "id": "phy-electromagnetic-induction-06",
+      "type": "numeric",
+      "q": "A magnet pushed into a coil at 0.20 m s⁻¹ induces an e.m.f. of 0.80 mV. Assume that the e.m.f. is proportional to the speed of the magnet and to the number of turns. The speed is increased to 0.50 m s⁻¹ and the coil is replaced by one with three times as many turns. Calculate the new e.m.f. in mV.",
+      "answer": 6.0,
+      "unit": "mV",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Speed is multiplied by 0.50 ÷ 0.20 = 2.5",
+        "Turns are multiplied by 3",
+        "New e.m.f. = 0.80 × 2.5 × 3 = 6.0 mV"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the factor by which the speed changes, and the factor by which the number of turns changes.",
+        "Multiply the original e.m.f. by both factors."
+      ],
+      "why": "Each change multiplies the e.m.f. by its own factor, and the factors multiply together: 2.5 × 3 = 7.5, so the e.m.f. is 7.5 × 0.80 = 6.0 mV. Adding the factors instead of multiplying them is the usual slip."
+    },
+    {
+      "id": "phy-electromagnetic-induction-07",
+      "type": "numeric",
+      "q": "A coil of 250 turns has an e.m.f. of 1.5 mV induced in it when a magnet is moved past it at a certain speed. How many turns would be needed to induce 4.5 mV with the same magnet moved at the same speed? Assume the e.m.f. is proportional to the number of turns.",
+      "answer": 750.0,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The e.m.f. is proportional to the number of turns",
+        "Turns needed = 250 × (4.5 ÷ 1.5)",
+        "Turns needed = 250 × 3 = 750"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "By what factor must the e.m.f. increase?"
+      ],
+      "why": "The e.m.f. has to be 3 times larger, and with the same magnet and speed that needs 3 times as many turns: 750."
+    },
+    {
+      "id": "phy-electromagnetic-induction-08",
+      "type": "short",
+      "q": "Describe an experiment to demonstrate electromagnetic induction.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Connect a coil of wire to a sensitive centre-zero meter (galvanometer).",
+          "any": [
+            "galvanometer",
+            "sensitive meter",
+            "centre-zero",
+            "center-zero",
+            "coil"
+          ]
+        },
+        {
+          "text": "Move a magnet into and out of the coil (or move the coil over the magnet).",
+          "any": [
+            "move the magnet",
+            "push the magnet",
+            "push a magnet",
+            "move a magnet",
+            "into the coil",
+            "in and out",
+            "pull"
+          ]
+        },
+        {
+          "text": "The meter deflects while the magnet is moving, goes back to zero when it stops, and deflects the other way when the magnet is pulled out.",
+          "any": [
+            "deflect",
+            "needle moves",
+            "reading",
+            "zero when",
+            "opposite",
+            "reverses"
+          ]
+        }
+      ],
+      "model": "Connect a coil to a sensitive centre-zero meter. Push one end of a bar magnet into the coil and then pull it out. The meter deflects while the magnet is moving, returns to zero when the magnet is still and deflects in the opposite direction when the magnet is pulled out.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "One mark each for the circuit, the movement and the observation. A common slip is to leave out the movement, which is the essential part of the experiment.",
+      "hints": [
+        "What must be in the circuit to detect a tiny current?",
+        "What must happen to the magnet?"
+      ]
+    },
+    {
+      "id": "phy-electromagnetic-induction-09",
+      "type": "short",
+      "q": "State three ways of increasing the e.m.f. induced in a coil when a magnet is moved into it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Move the magnet faster.",
+          "any": [
+            "faster",
+            "quicker",
+            "higher speed",
+            "more quickly",
+            "increase the speed",
+            "greater speed"
+          ]
+        },
+        {
+          "text": "Use a stronger magnet.",
+          "any": [
+            "stronger",
+            "more powerful",
+            "greater field",
+            "stronger field",
+            "bigger magnet"
+          ]
+        },
+        {
+          "text": "Use a coil with more turns.",
+          "any": [
+            "more turns",
+            "more coils",
+            "more loops",
+            "greater number of turns",
+            "increase the number of turns"
+          ]
+        }
+      ],
+      "model": "The e.m.f. can be increased by moving the magnet faster, by using a stronger magnet, or by using a coil with more turns.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Any three different factors score: moving the magnet faster, using a stronger magnet, using more turns, using a larger coil area, or putting a soft iron core in the coil. If you gave a valid factor that is not listed above (a larger area or an iron core), tick the point it takes the place of. A bigger meter, thicker wire or a longer lead does not increase the e.m.f.",
+      "hints": [
+        "Think about the speed, the magnet and the coil."
+      ]
+    },
+    {
+      "id": "phy-electromagnetic-induction-10",
+      "type": "short",
+      "q": "Explain, using the idea of conservation of energy, why the current induced in a coil by a magnet that is being pushed in must flow in a direction that opposes the motion of the magnet.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The induced current opposes the motion, so a force acts against the magnet and work has to be done to push it in.",
+          "any": [
+            "opposing force",
+            "repel",
+            "work",
+            "force against",
+            "resist"
+          ]
+        },
+        {
+          "text": "This work is the source of the electrical energy in the circuit.",
+          "any": [
+            "source of the electrical",
+            "electrical energy",
+            "energy transferred",
+            "energy comes from",
+            "converted",
+            "transferred"
+          ]
+        },
+        {
+          "text": "If the current helped the motion, the magnet would speed up and also provide electrical energy, so energy would be created from nothing.",
+          "any": [
+            "created",
+            "from nothing",
+            "not conserved",
+            "gain energy",
+            "free energy",
+            "speed up",
+            "accelerate"
+          ]
+        }
+      ],
+      "model": "The induced current opposes the motion, so there is a force against the magnet and work must be done to push it into the coil. That work is the source of the electrical energy. If the current helped the motion instead, the magnet would speed up and the circuit would also gain energy, so energy would be created from nothing, which cannot happen.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The three ideas are the opposing force, the work done being the source of the electrical energy, and the contradiction that energy would be created. Saying only 'it obeys Lenz's law' repeats the question.",
+      "hints": [
+        "Where does the electrical energy come from?",
+        "What would happen to the magnet if the force helped its motion?"
+      ],
+      "tier": "supplement"
+    }
+  ]
+}

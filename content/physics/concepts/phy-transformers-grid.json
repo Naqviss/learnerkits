@@ -1,0 +1,430 @@
+{
+  "id": "phy-transformers-grid",
+  "title": "Transformers and the National Grid",
+  "level": "igcse",
+  "summary": "Describe how a transformer works, use the turns and power equations, and explain why the National Grid transmits electricity at a very high p.d.",
+  "sections": [
+    {
+      "heading": "The structure of a transformer",
+      "body": "A **transformer** changes the p.d. of an alternating supply. It has two separate coils of insulated wire, the **primary coil** (connected to the input supply) and the **secondary coil** (connected to the output), wound on a common **core** of soft iron. The core is laminated, which means it is made of thin insulated sheets, to reduce wasteful currents in the iron. The two coils are not connected to each other electrically. The only link between them is the magnetic field in the core."
+    },
+    {
+      "heading": "How a transformer works",
+      "body": "It works by electromagnetic induction. An alternating current in the primary coil produces a magnetic field in the iron core that is also continually changing, rising, falling and reversing. The soft iron core carries nearly all of this changing field through the secondary coil. The changing field through the secondary induces an alternating e.m.f. in it, with the same frequency as the input. If the secondary is part of a complete circuit, a current flows.\n\nA transformer does not work on direct current. A steady current gives a steady magnetic field, so the field through the secondary does not change and no e.m.f. is induced, except for a brief moment when the current is switched on or off.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Step-up and step-down: the turns equation",
+      "body": "Each turn of the secondary coil has the same e.m.f. induced in it, so the total e.m.f. is proportional to the number of turns. The relationship between the p.d.s and the numbers of turns is\n\n**Vp ÷ Vs = Np ÷ Ns**\n\nwhere Vp and Vs are the p.d.s across the primary and secondary coils and Np and Ns are their numbers of turns.\n\n- A **step-up transformer** has more turns on the secondary than on the primary (Ns > Np), so the output p.d. is greater than the input p.d.\n- A **step-down transformer** has fewer turns on the secondary than on the primary (Ns < Np), so the output p.d. is smaller than the input p.d.\n\nThe equation can be rearranged as Vs = Vp × Ns ÷ Np and Ns = Np × Vs ÷ Vp. The units of p.d. cancel in the ratio, so you may use V or kV on both sides, as long as they are the same. A phone charger is a step-down transformer, with many more turns on the primary than on the secondary."
+    },
+    {
+      "heading": "The ideal transformer and efficiency",
+      "body": "A transformer does not create energy. If it is **100 % efficient**, which is called an **ideal transformer**, the electrical power out equals the electrical power in:\n\n**Vp × Ip = Vs × Is**\n\nwhere Ip and Is are the currents in the primary and secondary coils. So when the p.d. is stepped up, the current is stepped down in the same proportion, and the other way round. A transformer that doubles the p.d. halves the current.\n\nReal transformers are very efficient, often 95 % to 99 % or more for a large one, but not perfect. Energy is lost as heat in the resistance of the coils, as heat from currents that are induced in the iron core (which lamination reduces), and because a little of the magnetic field of the primary does not pass through the secondary. The efficiency is the output power divided by the input power, multiplied by 100 to give a percentage.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "The National Grid",
+      "body": "The **National Grid** is the network of cables and transformers that carries electricity from power stations to homes, shops and factories. It uses alternating current, because transformers work only with a.c.\n\nThe main stages are:\n\n- A power station generates electricity at about 25 000 V.\n- **Step-up transformers** at the power station raise the p.d. to a very high value, typically 275 000 V or 400 000 V, for long-distance transmission through cables hung from pylons. Overhead cables are bare, light, and cheaper than burying them. Underground cables are insulated and cost much more.\n- **Step-down transformers** at substations reduce the p.d. in stages, to 33 000 V and 11 000 V for towns and factories, and finally to 230 V for homes.\n\nThe grid is a connected network, so power stations can share the load, and if one fails or is shut for maintenance, others can fill the gap.\n\nThe p.d. is stepped down before the electricity reaches homes because voltages of tens or hundreds of kilovolts are far too dangerous to use in buildings, and appliances are designed to run at 230 V."
+    },
+    {
+      "heading": "Why electricity is transmitted at high voltage",
+      "body": "The power delivered is P = I × V. To send a given power, you can use a large current at a low p.d., or a small current at a high p.d. The cables have resistance, so some energy is always transferred to heat in them, and the bigger the current, the more heat is produced. Sending the power at a very high p.d. means that the current is small, so much less energy is wasted as heat in the cables.\n\nThe alternative of making the cables thicker, to lower R, would need a lot more metal, and stronger pylons to carry the weight. Using a high voltage is much cheaper, and it is practical only because transformers make changing the p.d. so efficient.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Calculating the power lost in the cables",
+      "body": "The cables lose power as heat in their resistance. The power wasted in a cable of resistance R carrying a current I is\n\n**power loss = I² × R**\n\nBecause the current is squared, a small current is much better. If the p.d. is raised by a factor of 10, the current falls by a factor of 10 for the same power, and the power wasted falls by a factor of 100.\n\nFor example, a power of 2.0 MW is sent through cables of total resistance 5.0 Ω. At 10 000 V the current is 2.0 × 10⁶ ÷ 10 000 = 200 A, and the power lost is 200² × 5.0 = 200 000 W, which is 10 % of the power. At 100 000 V the current is 20 A and the power lost is 20² × 5.0 = 2000 W, which is only 0.1 % of the power.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the turns on the secondary coil",
+      "problem": "A transformer has 1150 turns on its primary coil, which is connected to the 230 V mains. The secondary coil must give 12 V. Calculate the number of turns on the secondary coil.",
+      "steps": [
+        "Vp ÷ Vs = Np ÷ Ns, so Ns = Np × Vs ÷ Vp",
+        "Ns = 1150 × 12 ÷ 230",
+        "Ns = 60 turns (a step-down transformer: 60 is fewer than 1150)"
+      ],
+      "answer": "60 turns"
+    },
+    {
+      "title": "Current in an ideal transformer",
+      "problem": "An ideal step-down transformer changes 230 V to 12 V. The current in the secondary coil is 5.0 A. Calculate the current in the primary coil.",
+      "steps": [
+        "For an ideal transformer, Vp × Ip = Vs × Is",
+        "Ip = Vs × Is ÷ Vp = 12 × 5.0 ÷ 230",
+        "Ip = 60 ÷ 230 = 0.26 A (a smaller current at the higher p.d., as expected)"
+      ],
+      "answer": "0.26 A"
+    },
+    {
+      "title": "Power loss in a transmission cable",
+      "problem": "A power station sends 100 kW through cables of total resistance 8.0 Ω. Calculate the power lost in the cables when the power is transmitted at (a) 20 000 V and (b) 2000 V.",
+      "steps": [
+        "(a) I = P ÷ V = 100 000 ÷ 20 000 = 5.0 A",
+        "Power loss = I² × R = 5.0² × 8.0 = 25 × 8.0 = 200 W",
+        "(b) I = 100 000 ÷ 2000 = 50 A",
+        "Power loss = 50² × 8.0 = 2500 × 8.0 = 20 000 W (20 kW)",
+        "The p.d. is 10 times smaller, so the current is 10 times larger and the loss is 100 times larger."
+      ],
+      "answer": "(a) 200 W; (b) 20 000 W"
+    }
+  ],
+  "mistakes": [
+    "A transformer works on d.c. as well as a.c. → A steady current gives a steady magnetic field and so no e.m.f. is induced in the secondary. A transformer needs a changing field, which means a.c.",
+    "A step-up transformer gives more power out than in. → It gives a higher p.d. but a smaller current. For an ideal transformer the output power equals the input power. No transformer can give out more energy than it takes in.",
+    "Putting the turns the wrong way round in Vp ÷ Vs = Np ÷ Ns. → The primary p.d. goes with the primary turns. Check the answer: step-up means more turns on the secondary and a larger output p.d.",
+    "The p.d. is raised for transmission so that the current is larger and more energy is delivered. → The power sent is fixed. A higher p.d. means a smaller current, and a smaller current wastes much less energy as heat, because the loss is I² × R.",
+    "Power loss is I × R. → It is I² × R. Halving the current cuts the loss to one quarter, not one half.",
+    "Current flows from the primary coil through the core into the secondary coil. → The coils are electrically separate, and the iron core is not a path for the current. The only link between the coils is the changing magnetic field in the core."
+  ],
+  "glossary": [
+    {
+      "term": "transformer",
+      "definition": "A device with a primary and a secondary coil on an iron core that changes the p.d. of an alternating supply by electromagnetic induction.",
+      "markScheme": "Mention two coils, an iron core and a.c. input. Say it works by a changing magnetic field inducing an e.m.f."
+    },
+    {
+      "term": "step-up transformer",
+      "definition": "A transformer with more turns on the secondary coil than on the primary, so the output p.d. is greater than the input p.d.",
+      "markScheme": "Say the secondary has more turns and so a higher p.d. The current is smaller."
+    },
+    {
+      "term": "step-down transformer",
+      "definition": "A transformer with fewer turns on the secondary coil than on the primary, so the output p.d. is smaller than the input p.d.",
+      "markScheme": "Say fewer turns on the secondary and a lower p.d. Do not say it gives out less energy because that is only due to losses."
+    },
+    {
+      "term": "National Grid",
+      "definition": "The network of power stations, transformers and cables that distributes electricity at high p.d. across the country.",
+      "markScheme": "Mention step-up transformers, high-voltage cables and step-down transformers to homes."
+    },
+    {
+      "term": "ideal transformer",
+      "definition": "A transformer that is 100 % efficient, so the power in the secondary coil equals the power in the primary: Vp × Ip = Vs × Is.",
+      "markScheme": "State that the power in equals the power out, or give the equation. Do not say that the p.d. is the same on each side."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-transformers-grid-01",
+      "type": "mcq",
+      "q": "Why can a transformer not be used to change the p.d. of a steady direct current?",
+      "options": [
+        "A steady current produces a steady magnetic field, so there is no changing field to induce an e.m.f. in the secondary coil",
+        "A direct current cannot flow through coils of wire",
+        "The iron core would melt with a direct current",
+        "A direct current always has too high a p.d. for the coils"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A transformer works by electromagnetic induction, and an e.m.f. is induced only when the magnetic field through the secondary changes. A steady current gives a steady field, so no e.m.f. is induced.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-transformers-grid-02",
+      "type": "mcq",
+      "q": "Which statement about a step-up transformer is correct?",
+      "options": [
+        "The secondary coil has more turns than the primary, so the output power is greater than the input power",
+        "The secondary coil has more turns than the primary, so the output p.d. is greater than the input p.d.",
+        "The primary coil has more turns than the secondary, so the output p.d. is greater than the input p.d.",
+        "The secondary coil has more turns than the primary, so the output current is greater than the input current"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The p.d. is proportional to the number of turns, so more turns on the secondary give a higher p.d. The power cannot be greater than the input, and for an ideal transformer the current falls as the p.d. rises."
+    },
+    {
+      "id": "phy-transformers-grid-03",
+      "type": "mcq",
+      "q": "Why is electricity transmitted through the National Grid at a very high p.d.?",
+      "options": [
+        "A higher p.d. lowers the resistance of the cables",
+        "A higher p.d. makes the current larger, so more energy is delivered",
+        "A higher p.d. means the cables do not need to be insulated",
+        "For the same power, a higher p.d. means a smaller current, so less energy is wasted as heat in the cables"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The power sent is P = I × V, so a bigger p.d. gives a smaller current, and the heating in the cables is much less. The p.d. does not change the cable resistance, and raising it does not make the current larger for a fixed power."
+    },
+    {
+      "id": "phy-transformers-grid-04",
+      "type": "numeric",
+      "q": "A transformer has 2000 turns on its primary coil and 100 turns on its secondary coil. The primary coil is connected to a 230 V a.c. supply. Calculate the p.d. across the secondary coil.",
+      "answer": 11.5,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Vp ÷ Vs = Np ÷ Ns, so Vs = Vp × Ns ÷ Np",
+        "Vs = 230 × 100 ÷ 2000",
+        "Vs = 11.5 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the transformer equation and rearrange it to make Vs the subject.",
+        "Check that the answer is smaller than 230 V, as it should be."
+      ],
+      "why": "The secondary has one twentieth of the turns of the primary, so the output p.d. is one twentieth of 230 V, which is 11.5 V. The answer is smaller than the input, as expected for a step-down transformer."
+    },
+    {
+      "id": "phy-transformers-grid-05",
+      "type": "numeric",
+      "q": "A step-up transformer raises a p.d. of 25 kV to 400 kV. The secondary coil has 8000 turns. Calculate the number of turns on the primary coil.",
+      "answer": 500.0,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Vp ÷ Vs = Np ÷ Ns, so Np = Ns × Vp ÷ Vs",
+        "Np = 8000 × 25 ÷ 400",
+        "Np = 500"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange the equation to make Np the subject.",
+        "The units of p.d. cancel, so you can leave them in kV."
+      ],
+      "why": "The p.d. is stepped up by a factor of 16, so the primary has one sixteenth of the turns: 500. The kilovolt units cancel in the ratio, so there is no need to convert them."
+    },
+    {
+      "id": "phy-transformers-grid-06",
+      "type": "numeric",
+      "q": "An ideal transformer has an input of 12 V and 5.0 A and steps the p.d. up to 240 V. Calculate the current in the secondary coil.",
+      "answer": 0.25,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "For an ideal transformer, Vp × Ip = Vs × Is",
+        "Is = Vp × Ip ÷ Vs = 12 × 5.0 ÷ 240",
+        "Is = 0.25 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For an ideal transformer, the power in the primary equals the power in the secondary.",
+        "Find the power in, and then the current from I = P ÷ V."
+      ],
+      "tier": "supplement",
+      "why": "The power in is 60 W, so the power out is 60 W. At 240 V this is a current of 0.25 A. The p.d. is stepped up by 20 times and the current is stepped down by 20 times."
+    },
+    {
+      "id": "phy-transformers-grid-07",
+      "type": "numeric",
+      "q": "A power station sends 100 kW of electrical power through cables of total resistance 8.0 Ω at a p.d. of 20 kV. Calculate the power lost as heat in the cables.",
+      "answer": 200.0,
+      "unit": "W",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = P ÷ V = 100 000 ÷ 20 000 = 5.0 A",
+        "Power loss = I² × R = 5.0² × 8.0",
+        "Power loss = 200 W"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the quantities to watts and volts, then find the current.",
+        "The power lost is I² × R."
+      ],
+      "tier": "supplement",
+      "why": "First find the current, 5.0 A, from the power and the p.d. Then use I² × R. The loss of 200 W is only 0.2 % of the power sent. Using I × R instead of I² × R would give 40 W."
+    },
+    {
+      "id": "phy-transformers-grid-08",
+      "type": "numeric",
+      "q": "The primary coil of a transformer takes 0.50 A from a 230 V supply. The secondary coil delivers 9.8 A at 11.0 V. Calculate the efficiency of the transformer as a percentage.",
+      "answer": 93.73913043,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Power in = Vp × Ip = 230 × 0.50 = 115 W",
+        "Power out = Vs × Is = 11.0 × 9.8 = 107.8 W",
+        "Efficiency = 107.8 ÷ 115 × 100 = 94 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the power in the primary and the power in the secondary.",
+        "Divide the power out by the power in and multiply by 100."
+      ],
+      "tier": "supplement",
+      "why": "The efficiency is the output power divided by the input power. About 6 % of the input power is wasted as heat in the coils and the core. A value above 100 % would show that the powers had been swapped over."
+    },
+    {
+      "id": "phy-transformers-grid-09",
+      "type": "short",
+      "q": "Describe how a transformer changes the p.d. of an alternating supply.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The alternating current in the primary coil produces a changing magnetic field in the iron core.",
+          "any": [
+            "changing magnetic field",
+            "changing field",
+            "alternating magnetic field",
+            "magnetic field",
+            "iron core"
+          ]
+        },
+        {
+          "text": "The changing field passes through the secondary coil, and induces an alternating e.m.f. in it (electromagnetic induction).",
+          "any": [
+            "secondary",
+            "induces",
+            "induced",
+            "e.m.f",
+            "electromagnetic induction",
+            "emf"
+          ]
+        },
+        {
+          "text": "The p.d. of the output depends on the ratio of the turns on the two coils (more turns on the secondary gives a higher p.d.).",
+          "any": [
+            "ratio of",
+            "number of turns",
+            "more turns",
+            "fewer turns",
+            "turns ratio",
+            "turns on"
+          ]
+        }
+      ],
+      "model": "The alternating current in the primary coil produces a changing magnetic field in the iron core. This changing field passes through the secondary coil and induces an alternating e.m.f. in it. The output p.d. depends on the ratio of the numbers of turns: more turns on the secondary than on the primary give a higher p.d.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Three marks: the changing field from the primary, the induced e.m.f. in the secondary, and the turns ratio. A transformer needs an alternating input.",
+      "hints": [
+        "What is produced by an alternating current in the primary coil?",
+        "What does a changing field do to the secondary coil?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-transformers-grid-10",
+      "type": "short",
+      "q": "Explain why transmitting electricity at a very high p.d. reduces the power wasted in the cables.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "For a given power, P = I × V, so a higher p.d. means a smaller current.",
+          "any": [
+            "smaller current",
+            "lower current",
+            "less current",
+            "current decreases",
+            "current is smaller",
+            "p = iv",
+            "i × v",
+            "i x v",
+            "current falls",
+            "current is reduced"
+          ]
+        },
+        {
+          "text": "The power lost in the cables is I² × R, so it depends on the square of the current.",
+          "any": [
+            "i²",
+            "i squared",
+            "squared",
+            "square of the current",
+            "i2r"
+          ]
+        },
+        {
+          "text": "So much less energy is wasted as heat in the cables (for example, 10 times the p.d. gives 100 times less power loss).",
+          "any": [
+            "heating in the cables",
+            "less heat",
+            "less energy wasted",
+            "less energy is wasted",
+            "less power lost",
+            "smaller power loss",
+            "loss is much smaller",
+            "100 times",
+            "hundred times",
+            "one hundredth",
+            "1/100",
+            "factor of 100"
+          ]
+        }
+      ],
+      "model": "The power transmitted is P = I × V, so for the same power a higher p.d. means a smaller current. The power wasted as heat in the cables is I² × R, so it depends on the square of the current. A smaller current therefore means much less energy is wasted as heat in the cables: if the p.d. is 10 times larger, the current is 10 times smaller and the power loss is 100 times smaller.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The key steps are a higher p.d. giving a lower current, and the loss depending on the square of the current. Saying that a higher p.d. 'reduces resistance' is wrong.",
+      "hints": [
+        "How does the current change if the p.d. rises and the power stays the same?",
+        "What does the power lost in a cable depend on?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-transformers-grid-11",
+      "type": "short",
+      "q": "Explain why step-down transformers are used near towns in the National Grid.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The p.d. in the transmission cables is far too high (tens or hundreds of kilovolts) to be safe for use in homes.",
+          "any": [
+            "dangerous",
+            "unsafe",
+            "too high",
+            "not safe",
+            "safety",
+            "hazard",
+            "kilovolts",
+            "400 000",
+            "275 000"
+          ]
+        },
+        {
+          "text": "Appliances in homes are designed to work at about 230 V, so the p.d. must be reduced to that value.",
+          "any": [
+            "230",
+            "appliances",
+            "lower p.d.",
+            "lower voltage",
+            "reduce the p.d",
+            "reduce the voltage",
+            "step down the voltage",
+            "usable"
+          ]
+        }
+      ],
+      "model": "The transmission cables are at a p.d. of hundreds of kilovolts, which is far too dangerous to use in homes. Appliances are designed to work at about 230 V, so step-down transformers reduce the p.d. to that value.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two reasons are needed: the high p.d. is unsafe, and the appliances need a lower p.d. Saying 'to save energy' is wrong, because a step-down transformer does not save energy.",
+      "hints": [
+        "What would happen to a kettle connected to 400 000 V?"
+      ]
+    }
+  ]
+}

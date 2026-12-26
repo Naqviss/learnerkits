@@ -1,0 +1,460 @@
+{
+  "id": "phy-practical-heating-melting-water-ice",
+  "title": "Core practical: specific heat capacity and melting ice",
+  "level": "igcse",
+  "summary": "Measure the specific heat capacity of water with an immersion heater, use Q = m c Δθ and Q = m L, and interpret the temperature–time graph for ice melting, including the constant-temperature stage.",
+  "sections": [
+    {
+      "heading": "Specific heat capacity",
+      "body": "When a substance is heated, its temperature rises by an amount that depends on the energy supplied, the mass of the substance and what it is made of. The **specific heat capacity** c of a substance is the energy needed to raise the temperature of 1 kg of the substance by 1 °C. The relationship is\n\n**Q = m × c × Δθ**\n\nwhere Q is the energy transferred in joules (J), m is the mass in kilograms, c is the specific heat capacity in J kg⁻¹ °C⁻¹ and Δθ is the change in temperature in °C. (A change of 1 °C is the same size as a change of 1 K, so J kg⁻¹ K⁻¹ means the same.) Rearranged, c = Q ÷ (m × Δθ).\n\nWater has an unusually high specific heat capacity, 4200 J kg⁻¹ °C⁻¹: it takes 4200 J to warm 1 kg of water by 1 °C. Metals are much lower; aluminium is about 900 J kg⁻¹ °C⁻¹. This is why a kilogram of water in a radiator or a hot-water bottle stores much more energy than a kilogram of metal at the same temperature, and why the sea warms up and cools down slowly."
+    },
+    {
+      "heading": "Measuring c with an immersion heater",
+      "body": "The aim is to measure how much electrical energy raises the temperature of a known mass of water by a measured amount. You need a beaker (or a polystyrene cup), a balance, an immersion heater with a power supply, a thermometer or temperature probe, a stirrer, a stopwatch, and an ammeter and a voltmeter or a joulemeter.\n\nMeasure the mass of water, place the heater and thermometer in it so that the heating element is fully covered, and lag the container with a lid and insulation. Note the starting temperature. Switch on the heater and start the stopwatch together, and record the ammeter and voltmeter readings. Stir gently and read the temperature every minute for about ten minutes. The energy supplied is\n\n**E = V × I × t** (or E = P × t, where P is the power of the heater in watts and t is in seconds)\n\nand with E equal to Q, the specific heat capacity is c = E ÷ (m × Δθ).\n\nA more reliable value comes from the graph. Plot temperature (vertical axis) against time (horizontal axis). The line should be nearly straight. Its gradient is the rise in temperature per second, which equals P ÷ (m × c), so c = P ÷ (m × gradient). This uses all the readings and reduces the effect of a single poor reading."
+    },
+    {
+      "heading": "Why the result is too high, and how to reduce the error",
+      "body": "The value of c from this experiment is nearly always **higher** than the accepted value. Some of the energy that the heater supplies does not go into the water. Some warms the beaker, the thermometer and the heater element itself, and some escapes to the surroundings, because the container is hotter than the air around it. Since less than E has actually raised the temperature of the water, Δθ is smaller than it should be, and c = E ÷ (m × Δθ) comes out too large.\n\nTo reduce this: **lag** the container with insulation (a polystyrene cup or felt jacket) and cover it with a lid; **stir** gently so that the temperature is the same throughout and the thermometer reads the true temperature; start a few degrees below room temperature so that the average temperature is close to the surroundings; and take the highest reading after the heater is switched off, because the hot element carries on warming the water for a short time. Use a larger mass of water so that the loss is a smaller fraction of the energy, and a thermometer with a fine resolution."
+    },
+    {
+      "heading": "Heating ice: the constant-temperature stage",
+      "body": "In the second part you heat crushed ice from below 0 °C with an immersion heater or in a warm room, stirring gently, and record the temperature at regular intervals. The temperature–time graph has three stages:\n\n1. The temperature of the ice rises, in a straight line, up to 0 °C.\n2. The temperature **stays at 0 °C** while the ice melts, even though energy is still being supplied. The graph is flat.\n3. When all the ice has melted, the temperature of the water rises again.\n\nThe flat stage is a **change of state**. The energy supplied goes into breaking the bonds that hold the particles in the ice structure, which increases their potential energy, and not into making them move faster, so the temperature does not rise. The energy needed to melt 1 kg of a solid at its melting point is the **specific latent heat of fusion** L, and\n\n**Q = m × L**\n\nFor ice, L is about 3.34 × 10⁵ J kg⁻¹. In the experiment you can find L from the flat section: the energy supplied in that time is P × t, and the mass that melts is m, so L = P × t ÷ m. Note that the graph in stage 3 is less steep than in stage 1 for the same heater, because water has a higher specific heat capacity (4200 J kg⁻¹ °C⁻¹) than ice (about 2100 J kg⁻¹ °C⁻¹), so each degree of warming needs more energy."
+    },
+    {
+      "heading": "Improving the experiment and working safely",
+      "body": "Errors include heat transfer to the surroundings, energy absorbed by the container and thermometer, ice that melts from the warm room at the start (so keep the ice crushed and use a control sample without the heater), unstirred ice where some parts are warmer than others, and the resolution of the thermometer (usually 1 °C or 0.5 °C). To improve the results: use a lid and lagging, stir regularly, use a data logger and temperature probe for readings at short intervals, and repeat the investigation and compare the values.\n\nSafety: make sure the heating element is fully covered by water before switching on, because heating in air can ruin it and crack the container. Do not touch the heater or the hot water; the element stays hot for some time after switching off. Keep mains leads and connections well away from water and dry the outside of the beaker. Take care that hot water is not spilled, and clear spills of melted ice from the floor."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Specific heat capacity from heater data",
+      "problem": "A 50 W immersion heater is used for 6.0 minutes to warm 0.40 kg of water. The temperature of the water rises by 10.0 °C. Calculate the specific heat capacity of the water from these results and say how it compares with 4200 J kg⁻¹ °C⁻¹.",
+      "steps": [
+        "Time t = 6.0 × 60 = 360 s",
+        "Energy supplied E = P × t = 50 × 360 = 18 000 J",
+        "c = E ÷ (m × Δθ) = 18 000 ÷ (0.40 × 10.0)",
+        "c = 4500 J kg⁻¹ °C⁻¹, which is higher than 4200 because some of the energy was lost to the surroundings and the container."
+      ],
+      "answer": "c = 4500 J kg⁻¹ °C⁻¹"
+    },
+    {
+      "title": "Energy and time to melt ice",
+      "problem": "Calculate the energy needed to melt 0.20 kg of ice at 0 °C, and the time that a 100 W heater would take to supply it. (Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹)",
+      "steps": [
+        "Q = m × L = 0.20 × 3.34 × 10⁵ = 6.68 × 10⁴ J",
+        "t = E ÷ P = 6.68 × 10⁴ ÷ 100",
+        "t = 668 s, which is about 11 minutes"
+      ],
+      "answer": "Q = 6.68 × 10⁴ J; t = 668 s (about 11 minutes)"
+    }
+  ],
+  "mistakes": [
+    "The temperature of ice keeps rising while it melts, because it is being heated. → The temperature stays at 0 °C during melting. The energy supplied breaks bonds between particles and increases their potential energy, not their kinetic energy.",
+    "The value of c from the experiment is lower than the accepted value because energy was lost. → Lost energy means a smaller rise in temperature than expected, so c = E ÷ (m × Δθ) comes out higher than it should.",
+    "Specific heat capacity is the energy needed to heat any amount of a substance by 1 °C. → It is for 1 kg of the substance. A bigger mass needs more energy, which is why m is in the equation.",
+    "The time is taken in minutes in E = P × t. → Power is in watts (joules per second), so t must be in seconds. 6.0 minutes is 360 s.",
+    "Stirring is only done to make the water mix. → Stirring also makes the temperature uniform, so that the thermometer shows the temperature of all the water and not just that near the heater."
+  ],
+  "glossary": [
+    {
+      "term": "specific heat capacity",
+      "definition": "The energy needed to raise the temperature of 1 kg of a substance by 1 °C.",
+      "markScheme": "Include 1 kg and 1 °C (or 1 K). Leaving out the mass loses the mark."
+    },
+    {
+      "term": "specific latent heat of fusion",
+      "definition": "The energy needed to change 1 kg of a solid into a liquid at its melting point without a change in temperature.",
+      "markScheme": "Say 1 kg, melting (solid to liquid) and \"without a change of temperature\"."
+    },
+    {
+      "term": "lagging",
+      "definition": "Insulating material around a container that reduces the transfer of thermal energy to the surroundings.",
+      "markScheme": "Say that it reduces energy transfer to the surroundings, so more of the energy goes into the water."
+    },
+    {
+      "term": "immersion heater",
+      "definition": "An electric heater with a heating element that is placed in a liquid; electrical energy is transferred to thermal energy in the liquid.",
+      "markScheme": "Mention that it transfers electrical energy to thermal energy and must be fully covered."
+    },
+    {
+      "term": "change of state",
+      "definition": "A change between solid, liquid and gas, during which the temperature stays constant.",
+      "markScheme": "Link it to energy being used to break or form bonds, not to raise the temperature."
+    },
+    {
+      "term": "power",
+      "definition": "The rate of transfer of energy, in watts: P = E ÷ t.",
+      "markScheme": "Energy per second. 1 W = 1 J s⁻¹."
+    }
+  ],
+  "practical": {
+    "title": "Specific heat capacity of water and the heating of ice",
+    "steps": [
+      {
+        "do": "Measure the mass of an empty insulated beaker, add about 0.40 kg of water, and measure the mass again. Subtract to find the mass of water.",
+        "why": "The mass of water is needed in c = E ÷ (m × Δθ), and measuring it as a difference removes the mass of the container."
+      },
+      {
+        "do": "Stand the beaker in a lagged jacket, put on a lid with holes, and place the immersion heater and the thermometer in the water so that the heating element is fully covered. Connect the heater to a low-voltage supply through an ammeter, and put a voltmeter across the heater.",
+        "why": "Lagging and a lid reduce the loss of energy to the surroundings. A covered element protects the heater, and the meters measure the electrical power."
+      },
+      {
+        "do": "Stir and record the starting temperature. Switch on the supply and start the stopwatch together, and record the voltmeter and ammeter readings.",
+        "why": "The energy supplied is V × I × t, so the time must start exactly when the heater is switched on."
+      },
+      {
+        "do": "Stir gently and record the temperature every minute for about 10 minutes in a table headed time / s and temperature / °C. Check the meter readings during the experiment.",
+        "why": "Regular readings give a graph, and stirring keeps the temperature uniform. The supply might drift, so the meter readings are checked."
+      },
+      {
+        "do": "Switch off the heater and continue stirring, then record the highest temperature reached.",
+        "why": "The element is still hot and keeps warming the water for a short time, so the true temperature rise includes this."
+      },
+      {
+        "do": "Plot temperature against time and draw a line of best fit. Find the gradient with a large triangle, and calculate c = P ÷ (m × gradient). Compare with 4200 J kg⁻¹ °C⁻¹ and calculate the percentage difference.",
+        "why": "The gradient uses every reading. A value higher than 4200 is expected because energy is lost, and the percentage difference measures the effect."
+      },
+      {
+        "do": "For the ice, crush it and place about 0.1 kg in a beaker with a thermometer. Heat steadily with the immersion heater at constant power, stirring gently, and record the temperature every 30 seconds until all the ice has melted and the water has warmed by a further 10 °C.",
+        "why": "Crushed ice melts evenly and quickly, and regular readings show the stages of the change."
+      },
+      {
+        "do": "Plot temperature against time. Identify the horizontal section at 0 °C, and use its duration with the power to find the energy that melted the ice. Calculate L = P × t ÷ m, where m is the mass of ice, and compare with 3.34 × 10⁵ J kg⁻¹.",
+        "why": "The flat section is the change of state, and the energy supplied during it is the energy needed to melt the ice."
+      },
+      {
+        "do": "Make sure the heater is covered by water before it is switched on, do not touch the element or hot water, keep mains leads away from water, and mop spills at once.",
+        "why": "A heater in air overheats, hot water scalds, and water near mains electricity is dangerous."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-heating-melting-water-ice-01",
+      "type": "mcq",
+      "q": "Crushed ice at −10 °C is heated steadily. What happens to the temperature while the ice is melting?",
+      "options": [
+        "It keeps rising steadily",
+        "It falls slightly because the ice is changing state",
+        "It rises faster than before",
+        "It stays at 0 °C until all the ice has melted"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "During a change of state the energy supplied is used to break bonds between particles, not to raise the temperature, so the temperature stays at the melting point, 0 °C, until all the ice has melted."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-02",
+      "type": "mcq",
+      "q": "In an experiment to find the specific heat capacity of water, the beaker is surrounded by insulating material (lagging). What is the purpose of this?",
+      "options": [
+        "To increase the power of the heater",
+        "To reduce the transfer of energy to the surroundings so that more of the energy supplied heats the water",
+        "To increase the specific heat capacity of the water",
+        "To stop the water from boiling"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Lagging reduces energy transfer to the surroundings. Without it, some of the energy supplied is lost, so the temperature rise is smaller than it should be and the value of c is too high."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-03",
+      "type": "mcq",
+      "q": "What happens to the energy that is supplied to ice at 0 °C while it is melting?",
+      "options": [
+        "It is used to break bonds between particles, increasing their potential energy",
+        "It increases the kinetic energy of the particles, so they move faster",
+        "It is destroyed as the ice changes state",
+        "It increases the mass of the water"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Melting needs energy to overcome the forces holding the particles in the solid structure. That raises their potential energy but not their average kinetic energy, so there is no temperature rise. Energy is conserved, never destroyed."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-04",
+      "type": "numeric",
+      "q": "An immersion heater of power 60 W is switched on for 5.0 minutes. Calculate the energy transferred by the heater in joules.",
+      "answer": 18000.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = 5.0 minutes = 5.0 × 60 = 300 s",
+        "E = P × t = 60 × 300",
+        "E = 18000 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the time to seconds.",
+        "Use E = P × t."
+      ],
+      "why": "Time must be in seconds when power is in watts. 60 W for 300 s transfers 18 000 J. Using 5.0 minutes directly would give 300 J, which is far too small."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-05",
+      "type": "numeric",
+      "q": "A 50 W heater is used for 10 minutes to heat a 1.0 kg block of aluminium. The temperature of the block rises by 34 °C. Assume that all of the energy goes into the block. Calculate the specific heat capacity of aluminium. Give your answer in J kg⁻¹ °C⁻¹.",
+      "answer": 882.352941176,
+      "unit": "J kg⁻¹ °C⁻¹",
+      "units": [
+        "J kg⁻¹ K⁻¹"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "energy E = P × t = 50 × (10 × 60) = 30 000 J",
+        "c = E ÷ (m × Δθ) = 30 000 ÷ (1.0 × 34)",
+        "c = 880 J kg⁻¹ °C⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy supplied, with the time in seconds.",
+        "Rearrange Q = m × c × Δθ to make c the subject."
+      ],
+      "why": "Find the energy in joules, converting 10 minutes to 600 s, and divide by mass × temperature rise. The answer, about 880 J kg⁻¹ °C⁻¹, is close to the accepted value for aluminium of about 900."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-06",
+      "type": "numeric",
+      "q": "Calculate the energy needed to melt 0.30 kg of ice at 0 °C. (Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹.) Give your answer in standard form, for example 2.5 × 10⁴ or 2.5e4.",
+      "answer": 100200.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Q = m × L",
+        "Q = 0.30 × 3.34 × 10⁵",
+        "Q = 1.00 × 10⁵ J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, mass and specific latent heat?"
+      ],
+      "why": "Use Q = m × L. The temperature does not change, so there is no m × c × Δθ term. The answer is about 1.0 × 10⁵ J."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-07",
+      "type": "numeric",
+      "q": "A 150 W heater melts 250 g of crushed ice that is already at 0 °C. Assume that all the energy goes into melting the ice. Calculate the time taken in minutes. (Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹.)",
+      "answer": 9.27777777778,
+      "unit": "min",
+      "units": [
+        "minutes"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "m = 250 g = 0.25 kg",
+        "Q = m × L = 0.25 × 3.34 × 10⁵ = 8.35 × 10⁴ J",
+        "t = Q ÷ P = 8.35 × 10⁴ ÷ 150 = 557 s = 9.28 min"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 250 g to kilograms.",
+        "Find the energy needed, then use t = E ÷ P.",
+        "Divide the time in seconds by 60 to get minutes."
+      ],
+      "why": "Convert grams to kilograms, find the energy from Q = m × L, then divide by the power to get the time in seconds and convert to minutes. The answer is about 9.3 minutes."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-08",
+      "type": "numeric",
+      "q": "A student heats 0.40 kg of water with a 60 W heater for 5.0 minutes. The temperature of the water rises by 9.0 °C. (Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹.) Calculate the percentage of the energy supplied by the heater that did not go into the water.",
+      "answer": 16.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "energy supplied = 60 × (5.0 × 60) = 18 000 J",
+        "energy gained by the water = m × c × Δθ = 0.40 × 4200 × 9.0 = 15 120 J",
+        "percentage not gained = (18 000 − 15 120) ÷ 18 000 × 100 = 16 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy supplied, using time in seconds.",
+        "Find the energy gained by the water using Q = m × c × Δθ.",
+        "Express the difference as a percentage of the energy supplied."
+      ],
+      "why": "The energy that reached the water is m × c × Δθ. The rest, 2880 J, went to the beaker, the heater and the surroundings. That is 16 % of the supply, which is why the measured c in the experiment is too high."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-09",
+      "type": "short",
+      "q": "A student finds that the specific heat capacity of water from an immersion-heater experiment is 4700 J kg⁻¹ °C⁻¹, higher than the accepted value of 4200 J kg⁻¹ °C⁻¹. Explain why the result is too high and suggest one way to improve the experiment.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Some of the energy supplied by the heater was transferred to the surroundings, the beaker or the thermometer, instead of heating the water.",
+          "any": [
+            "surroundings",
+            "lost",
+            "beaker",
+            "container",
+            "thermometer",
+            "not all the energy",
+            "escape",
+            "transferred to"
+          ]
+        },
+        {
+          "text": "The temperature rise of the water is therefore smaller than expected, so c = E ÷ (m × Δθ) comes out too large.",
+          "any": [
+            "smaller temperature rise",
+            "temperature rise is smaller",
+            "temperature rise is less",
+            "smaller rise",
+            "too small",
+            "c = e",
+            "energy supplied is too large",
+            "bigger than it should"
+          ]
+        },
+        {
+          "text": "Improvement: lag the beaker with insulation and fit a lid, or use a larger mass of water, or stir.",
+          "any": [
+            "lag",
+            "insulat",
+            "lid",
+            "cover",
+            "polystyrene",
+            "larger mass",
+            "more water",
+            "stir"
+          ]
+        }
+      ],
+      "model": "Some of the electrical energy supplied was transferred to the surroundings, the beaker and the thermometer, so less than E heated the water. The temperature rise was smaller than it should be, and c = E ÷ (m × Δθ) is then too large. The beaker could be wrapped in insulation and covered with a lid to reduce the energy lost.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The chain is: energy lost, smaller temperature rise, c too large. An answer that simply says \"heat is lost\" without linking it to the temperature rise and to the equation scores fewer marks."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-10",
+      "type": "short",
+      "q": "Crushed ice at −10 °C is heated steadily until it has become warm water. Describe the shape of the graph of temperature against time and explain the horizontal section.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "The temperature of the ice rises until it reaches 0 °C.",
+          "any": [
+            "rises to 0",
+            "increases to 0",
+            "rises until 0",
+            "up to 0",
+            "reaches 0",
+            "0 °c",
+            "0 degrees"
+          ]
+        },
+        {
+          "text": "The graph is horizontal at 0 °C while the ice is melting.",
+          "any": [
+            "horizontal",
+            "flat",
+            "constant",
+            "stays at 0",
+            "remains at 0",
+            "does not change",
+            "plateau"
+          ]
+        },
+        {
+          "text": "The energy supplied is used to break the bonds between particles (increase their potential energy), not to raise the temperature.",
+          "any": [
+            "break",
+            "bonds",
+            "potential energy",
+            "overcome",
+            "forces between",
+            "change of state",
+            "latent"
+          ]
+        },
+        {
+          "text": "When all the ice has melted, the temperature of the water rises again.",
+          "any": [
+            "rises again",
+            "then rises",
+            "increases again",
+            "water rises",
+            "all the ice has melted",
+            "all melted",
+            "after it has melted"
+          ]
+        }
+      ],
+      "model": "The temperature of the ice rises in a straight line until it reaches 0 °C. The graph is then horizontal while the ice melts, because the energy supplied is used to break the bonds between the particles and increase their potential energy, not to raise the temperature. When all the ice has melted, the temperature of the water rises again.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Describe the three stages in order and give a reason for the flat part. Saying that \"the temperature stays the same because it is melting\" is incomplete without the idea that the energy increases potential energy."
+    },
+    {
+      "id": "phy-practical-heating-melting-water-ice-11",
+      "type": "short",
+      "q": "In the experiment to find the specific heat capacity of water, the water is stirred and the beaker is covered with a lid. Explain why each of these is done.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Stirring makes the temperature the same throughout the water, so the thermometer shows the true temperature of the water.",
+          "any": [
+            "same temperature",
+            "evenly",
+            "uniform",
+            "throughout",
+            "mix",
+            "true temperature",
+            "even"
+          ]
+        },
+        {
+          "text": "The lid reduces energy loss by evaporation and convection from the surface of the water, so more of the energy supplied heats the water.",
+          "any": [
+            "evaporation",
+            "convection",
+            "reduces energy loss",
+            "less energy is lost",
+            "reduces heat loss",
+            "reduce heat loss",
+            "loses less",
+            "less energy escapes"
+          ]
+        }
+      ],
+      "model": "Stirring spreads the thermal energy through the water, so that the temperature is the same everywhere and the thermometer reads the true value. The lid reduces energy lost by evaporation and convection from the surface, so more of the energy supplied is used to heat the water.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Each device needs its own reason: stirring for an even temperature, the lid for less energy lost. \"To make it a fair test\" is too vague."
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "phy-a2-practical-capacitor-discharge",
+  "title": "Core practical: capacitor discharge",
+  "level": "a2",
+  "summary": "Plan, carry out and analyse a capacitor discharge experiment: find the time constant from a ln V against t graph, vary R and C, deal with the uncertainties and use large capacitors safely.",
+  "sections": [
+    {
+      "heading": "The physics: exponential discharge",
+      "body": "A capacitor of capacitance C that holds charge Q has a potential difference V = Q ÷ C across it. When it is discharged through a resistor of resistance R, the current is I = V ÷ R, and that current is the rate at which the charge falls. As the charge leaks away V drops, so the current drops, so the charge leaks away more slowly. The rate of change is always proportional to the amount left, which is the signature of an exponential decay:\n\n**V = V₀ exp(−t ÷ RC)**\n\nwhere V₀ is the initial p.d. The charge Q and the current I have the same form. The product RC is called the **time constant** τ. It has the unit of a second (a resistance in ohms times a capacitance in farads), and it is the time for V to fall to 1 ÷ e of its starting value, about 37%. After 2τ it is about 14%, and after 5τ below 1%. The **half-life** t½, the time for V to halve, is related to it by t½ = RC ln 2 = 0.693 RC, and the half-life is constant: it takes the same time to fall from 6 V to 3 V as from 3 V to 1.5 V. Checking this constancy is a quick test for exponential decay.\n\nWith R = 100 kΩ and C = 470 µF the time constant is 100 × 10³ × 470 × 10⁻⁶ = 47 s. That is long enough to time with a stopwatch and read a voltmeter, which is why large capacitors and large resistors are used in this experiment."
+    },
+    {
+      "heading": "From curve to straight line",
+      "body": "A graph of V against t is a curve, and it is hard to read the time constant from a curve. Taking natural logarithms of the equation gives\n\n**ln V = ln V₀ − t ÷ RC**\n\nwhich is the equation of a straight line, y = m x + c, with ln V on the y axis and t on the x axis. The gradient is −1 ÷ RC and the intercept on the ln V axis is ln V₀. So the time constant is τ = −1 ÷ gradient. For example, a line through (0, 1.79) and (100, −0.34) has a gradient of −2.13 ÷ 100 = −0.0213 s⁻¹, so τ = 47 s.\n\nA straight line is also a test: if the points curve, the decay is not a simple exponential, and the circuit has some other effect, such as a leakage current that is not proportional to the p.d. Take ln of the numerical value of V in volts, and use the logarithm of the readings to the same number of decimal places as the significant figures in the voltage. The uncertainty in ln V is the fractional uncertainty in V: a reading of 0.50 V with a resolution of ±0.01 V gives ln V = −0.69 ± 0.02, but 5.00 V ± 0.01 V gives ln V = 1.61 ± 0.002. So the error bars on the ln V graph are longest for the smallest voltages, at the end of the discharge, which should be taken into account when the line of best fit is drawn.\n\nThe time constant can also be checked by varying R or C. Since τ = RC, a graph of τ against R, for a fixed capacitor, is a straight line through the origin with gradient C, and a graph of τ against C for a fixed resistor has gradient R."
+    },
+    {
+      "heading": "Choosing the circuit and the readings",
+      "body": "The circuit has a d.c. supply, a two-way switch that connects the capacitor either to the supply (charging) or to the resistor (discharging), and a voltmeter connected across the capacitor. To make the time constant easy to time, use a time constant of tens of seconds: R of about 100 kΩ and C of several hundred microfarads. Large-value capacitors are electrolytic, which are polarised and must be connected with the positive terminal to the positive side. Take readings of V every 10 s or 20 s, starting when the switch is changed, and continue for three or four time constants, until V is about 5% of V₀. If the time constant is only a fraction of a second, a data logger with a voltage sensor samples far faster than a person can and also removes the timing error.\n\nThe voltmeter must have a resistance very much greater than R. A voltmeter across the capacitor is in parallel with the resistor, so it provides a second path for the discharge and the effective resistance becomes smaller than R. A digital multimeter of resistance 10 MΩ with R = 100 kΩ changes the effective resistance by 1%, which is small. An analogue meter of resistance 100 kΩ would halve the effective resistance and make the discharge twice as fast."
+    },
+    {
+      "heading": "Uncertainties and sources of error",
+      "body": "The main sources of uncertainty are the following.\n\n- **Timing.** A stopwatch has a reaction time of about 0.2 s. With readings 20 s apart and a time constant of 47 s, that is about 1% of an interval. It is small compared with other errors, but it can be removed with a data logger or by recording a video of the voltmeter and a clock.\n- **Voltage readings.** The resolution of a digital meter is fixed, so the percentage uncertainty grows as V falls. Stop collecting data where it is too small, or take repeat measurements.\n- **Component tolerance.** Electrolytic capacitors often have a tolerance of ±20%, and resistors of ±5%. The marked value of RC can therefore differ from the true value. Measure R with an ohmmeter before connecting it. A measured time constant can be compared with the marked value only to within the combined tolerance, and the graph itself gives a better value.\n- **Leakage.** A real electrolytic capacitor has a leakage current that slowly discharges it through its insulation, which shortens the apparent time constant, because the leak acts like an extra resistor in parallel with the capacitor.\n- **Meter loading.** The voltmeter's own resistance reduces the effective R, as above, a systematic error that makes τ too short.\n- **Starting conditions.** If the capacitor is not fully discharged before it is charged, or not fully charged before the discharge, V₀ is wrong. Wait until the voltmeter reading is steady.\n\nThe uncertainty in τ can be found from the gradient: draw the best-fit line through the ln V points and a worst-acceptable line, then use the percentage uncertainty in the gradient. When using C = τ ÷ R, add the percentage uncertainty in τ to that in R."
+    },
+    {
+      "heading": "Safety",
+      "body": "The voltages used in school experiments are low, but large capacitors store enough energy to cause problems. An electrolytic capacitor connected the wrong way round, or charged to more than its rated voltage, can get hot and burst or vent, so check the polarity, use a supply voltage well below the rating printed on the capacitor, and wear eye protection. Never short a charged large capacitor directly with a wire: the current surges briefly to a very large value, with sparks, and may damage the capacitor or the wire. Discharge it through a resistor, or through the circuit, and check that the voltmeter reads zero before disconnecting or touching any terminals. Capacitors used in mains equipment can hold a dangerous charge for a long time after switching off and should never be opened or touched in school."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Time constant and capacitance from readings",
+      "problem": "A capacitor is discharged through a 100 kΩ resistor. The p.d. is 6.00 V at t = 0 and 0.71 V at t = 100 s. Use a ln V graph to find the time constant and the capacitance.",
+      "steps": [
+        "ln V = ln V₀ − t ÷ RC, so a ln V against t graph has gradient −1 ÷ RC",
+        "ln 6.00 = 1.792 and ln 0.71 = −0.342",
+        "Gradient = (−0.342 − 1.792) ÷ 100 = −0.02134 s⁻¹",
+        "τ = −1 ÷ gradient = 46.9 s",
+        "C = τ ÷ R = 46.9 ÷ (100 × 10³) = 4.69 × 10⁻⁴ F = 469 µF"
+      ],
+      "answer": "τ = 47 s and C = 469 µF"
+    },
+    {
+      "title": "Time for a p.d. to fall",
+      "problem": "A 220 µF capacitor is charged to 9.0 V and discharged through a 68 kΩ resistor. How long does the p.d. take to fall to 1.5 V?",
+      "steps": [
+        "τ = R C = 68 × 10³ × 220 × 10⁻⁶ = 14.96 s",
+        "V = V₀ exp(−t ÷ RC), so t = RC × ln(V₀ ÷ V)",
+        "t = 14.96 × ln(9.0 ÷ 1.5) = 14.96 × ln 6",
+        "t = 14.96 × 1.792 = 26.8 s"
+      ],
+      "answer": "26.8 s"
+    }
+  ],
+  "mistakes": [
+    "Plotting V against t and reading the gradient to find the time constant. → The V–t graph is a curve, so its gradient changes. Plot ln V against t, which is a straight line, and use τ = −1 ÷ gradient.",
+    "Using the gradient of the ln V graph as RC. → The gradient is −1 ÷ RC. The time constant is the reciprocal of its magnitude: a gradient of −0.0213 s⁻¹ means τ = 47 s, not 0.0213 s.",
+    "Using the capacitance in µF in τ = RC with R in Ω. → Convert to farads: 470 µF = 470 × 10⁻⁶ F. With R in kΩ, C in µF the product is in milliseconds, so check the units each time.",
+    "The time constant is the time for the capacitor to discharge completely. → An exponential decay never quite reaches zero. τ is the time to fall to 37% (1 ÷ e) of the starting value, and the half-life is 0.69 τ.",
+    "Any voltmeter will do, because it measures the p.d. without affecting the circuit. → A voltmeter in parallel with the capacitor is a second discharge path. Use a high-resistance digital voltmeter, much greater than R, to make this effect small."
+  ],
+  "glossary": [
+    {
+      "term": "time constant (RC)",
+      "definition": "The product of resistance and capacitance in a discharge circuit, which is the time for the charge, current or p.d. to fall to 1 ÷ e (about 37%) of its initial value.",
+      "markScheme": "Say \"time for it to fall to 1 ÷ e (37%) of its initial value\". \"Time for the capacitor to discharge\" loses the mark, and the unit is seconds."
+    },
+    {
+      "term": "exponential decay",
+      "definition": "A decrease in which the rate of change is proportional to the amount remaining, so that equal time intervals produce equal fractional (percentage) falls.",
+      "markScheme": "Mention the constant fractional (or ratio) change in equal time intervals, or a constant half-life. \"It decreases quickly at first\" is incomplete."
+    },
+    {
+      "term": "half-life of the discharge",
+      "definition": "The time for the p.d. across the capacitor to fall to half its value; for a capacitor discharging through a resistor, t½ = 0.693 R C.",
+      "markScheme": "Give the time to halve and note it is constant for an exponential. Quote 0.693 RC (ln 2 × RC)."
+    },
+    {
+      "term": "electrolytic capacitor",
+      "definition": "A capacitor with a large capacitance that is polarised: it must be connected with the correct polarity and used below its rated voltage.",
+      "markScheme": "State that it is polarised (positive and negative terminals) and why this matters for safety. \"A big capacitor\" alone is not enough."
+    },
+    {
+      "term": "worst-acceptable line",
+      "definition": "The straight line of maximum or minimum gradient that still passes through the error bars on a graph; it is used to find the uncertainty in a gradient.",
+      "markScheme": "Refer to the line of greatest (or least) gradient consistent with the error bars, and say it gives the range of the gradient."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the time constant of a capacitor discharging through a resistor",
+    "steps": [
+      {
+        "do": "Connect in series a 6.0 V d.c. supply, a two-way switch, a 470 µF electrolytic capacitor (positive terminal towards the positive side of the supply) and a 100 kΩ resistor, so that the switch can connect the capacitor either to the supply or across the resistor. Connect a digital voltmeter of 10 MΩ input resistance across the capacitor. Measure R with an ohmmeter, with the resistor out of the circuit, and note the marked tolerances.",
+        "why": "Electrolytic capacitors are polarised, a 6.0 V supply is well below the capacitor's rating, and a voltmeter resistance far greater than R keeps its effect on the discharge small. The measured R is more reliable than the marked value."
+      },
+      {
+        "do": "Discharge the capacitor completely by closing the switch to the resistor, and check that the voltmeter reads zero. Note any zero error.",
+        "why": "The experiment must start from zero charge, and a zero error would be a systematic error in every reading."
+      },
+      {
+        "do": "Move the switch to the supply until the voltmeter reading is steady. Record this initial p.d. V₀ to the resolution of the meter.",
+        "why": "V₀ is the starting value of the exponential, and a steady reading shows the capacitor is fully charged."
+      },
+      {
+        "do": "Move the switch to the discharge position and start the stopwatch at the same moment. Read the p.d. every 20 s for 200 s (about four time constants), using a second person or a video of the meter and clock.",
+        "why": "Time intervals are long compared with the reaction time of about 0.2 s, and four time constants cover the whole of the exponential decay while the readings remain above the resolution of the meter."
+      },
+      {
+        "do": "Repeat the whole discharge at least three times and calculate the mean p.d. at each time. Repeat any run that is very different from the others.",
+        "why": "Repeating reduces random error and shows up anomalies."
+      },
+      {
+        "do": "Calculate ln V for each mean reading and plot ln V (vertical) against t (horizontal). Draw error bars from the fractional uncertainty in V, which are longer for small V. Draw the line of best fit and a worst-acceptable line.",
+        "why": "The decay is exponential, so ln V against t is a straight line, which is easy to test by eye. The error bars give a fair weight to the late readings."
+      },
+      {
+        "do": "Find the gradient with a large triangle, calculate τ = −1 ÷ gradient, and its percentage uncertainty from the two lines. Compare it with R × C from the measured resistance and the marked capacitance, allowing for the ±20% tolerance of the capacitor.",
+        "why": "The gradient is −1 ÷ RC, so the reciprocal gives the time constant. The comparison tests the theory within the component tolerances."
+      },
+      {
+        "do": "Change only R (for example 47 kΩ, 68 kΩ, 100 kΩ, 150 kΩ, 220 kΩ and 330 kΩ) with the same capacitor and V₀, and find τ for each. Plot τ against R and find the gradient. Repeat the procedure for several values of C with a fixed resistor.",
+        "why": "Since τ = RC, the graph is a straight line through the origin with gradient C (or R). Changing one factor at a time makes the test a fair one."
+      },
+      {
+        "do": "Keep the supply at 6.0 V, below the capacitor's rated voltage, check the polarity, wear eye protection and discharge the capacitor through the resistor before disconnecting anything. Never short-circuit it with a bare wire.",
+        "why": "A reversed or over-volted electrolytic capacitor can burst, and a direct short makes a very large surge of current with sparks."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-capacitor-discharge-01",
+      "type": "mcq",
+      "q": "A capacitor discharges through a resistor of resistance R. Why is a graph of ln V against t plotted to find the time constant?",
+      "options": [
+        "ln V = ln V₀ − t ÷ RC is a straight line with a gradient of −1 ÷ RC",
+        "ln V = ln V₀ − t ÷ RC is a straight line with a gradient of RC",
+        "V against t is already a straight line, and ln V only changes the units",
+        "ln V = ln V₀ + t ÷ RC is a straight line with a gradient of +1 ÷ RC"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The decay V = V₀ exp(−t ÷ RC) becomes a straight line when the natural logarithm is taken, with gradient −1 ÷ RC. A gradient of RC would be the reciprocal, and V against t is a curve, not a straight line."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-02",
+      "type": "mcq",
+      "q": "In a capacitor discharge experiment, the resistance R is doubled and everything else is unchanged. How does the straight line on the graph of ln V against t change?",
+      "options": [
+        "Its gradient is doubled and the intercept is the same",
+        "Its gradient is the same and the intercept is doubled",
+        "Its gradient has half the magnitude and the intercept is halved",
+        "Its gradient has half the magnitude and the intercept on the ln V axis is the same"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The gradient is −1 ÷ RC, so doubling R halves its magnitude. The intercept is ln V₀, which depends on the starting p.d. and not on R. A steeper line (a doubled gradient) would mean a shorter time constant."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-03",
+      "type": "mcq",
+      "q": "Which precaution is correct when using a large electrolytic capacitor in this experiment?",
+      "options": [
+        "Connect it either way round, since a capacitor has no polarity and the readings will be the same",
+        "Connect it with the correct polarity, keep the supply below its rated voltage and discharge it before handling",
+        "Charge it to the highest p.d. the supply can provide so that the readings are as large and as precise as possible",
+        "Short its terminals with a bare wire to discharge it quickly after use, so that it is safe to handle"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Electrolytic capacitors are polarised and can burst if they are reversed or over-volted. A direct short circuit produces a large surge and sparks, so discharge it through a resistor instead."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-04",
+      "type": "numeric",
+      "q": "A capacitor of capacitance 1000 µF is discharged through a resistor of resistance 22 kΩ. Calculate the time constant of the circuit.",
+      "answer": 22.0,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "τ = R C",
+        "τ = 22 × 10³ × 1000 × 10⁻⁶",
+        "τ = 22 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use τ = R C.",
+        "Convert kΩ to Ω and µF to F before multiplying."
+      ],
+      "why": "Convert to ohms and farads (22 kΩ = 22 000 Ω, 1000 µF = 1.0 × 10⁻³ F) and multiply. Leaving the capacitance in µF would give an answer a million times too large."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-05",
+      "type": "numeric",
+      "q": "In a discharge circuit the time constant is 47 s. The p.d. across the capacitor is initially 6.0 V. Calculate the time taken for the p.d. to fall to 2.0 V.",
+      "answer": 51.63477756740116,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = V₀ exp(−t ÷ RC), so t = RC ln(V₀ ÷ V)",
+        "t = 47 × ln(6.0 ÷ 2.0) = 47 × ln 3",
+        "t = 47 × 1.0986 = 51.6 s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Take natural logs of both sides of the decay equation.",
+        "t = RC × ln(V₀ ÷ V)."
+      ],
+      "why": "Rearrange V = V₀ exp(−t ÷ RC) using the natural logarithm. The p.d. falls to a third, which takes a little longer than one time constant (ln 3 = 1.10). Using the 1 ÷ e fraction instead of the actual ratio gives exactly 47 s."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-06",
+      "type": "numeric",
+      "q": "A capacitor discharges through a resistor of 120 kΩ. The best-fit line on a graph of ln V against t passes through (0, 1.79) and (150 s, −0.87). Calculate the capacitance of the capacitor in microfarads.",
+      "answer": 469.9248120300752,
+      "unit": "µF",
+      "units": [
+        "uF",
+        "μF"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (−0.87 − 1.79) ÷ 150 = −0.0177 s⁻¹",
+        "Gradient = −1 ÷ RC, so RC = 56.4 s",
+        "C = τ ÷ R = 56.4 ÷ (120 × 10³) = 470 × 10⁻⁶ F",
+        "C = 470 µF"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Calculate the gradient from the two points.",
+        "τ = 1 ÷ |gradient|.",
+        "C = τ ÷ R, with R in ohms."
+      ],
+      "why": "The gradient of the ln V line is −1 ÷ RC, so τ is the reciprocal of its magnitude, about 56 s. Dividing by R in ohms (not kilohms) gives C in farads. Using the gradient directly as RC would give about 0.15 µF, roughly 3000 times too small."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-07",
+      "type": "numeric",
+      "q": "A 470 µF capacitor discharges through a 100 kΩ resistor. A voltmeter of resistance 10 MΩ is connected across the capacitor. The effective resistance in the discharge circuit is the 100 kΩ resistor and the voltmeter in parallel. Calculate the percentage by which the time constant is reduced from its value without the voltmeter.",
+      "answer": 0.9900990099010132,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Effective resistance: 1 ÷ R = 1 ÷ 100 000 + 1 ÷ 10 000 000",
+        "R(effective) = 99010 Ω",
+        "τ is proportional to R, so the fractional reduction is the same as the fractional reduction in R",
+        "Percentage reduction = (100 000 − 99010) ÷ 100 000 × 100 = 0.99%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Combine the two resistors in parallel.",
+        "τ is proportional to the effective resistance."
+      ],
+      "why": "The voltmeter lowers the effective resistance by about 1%, so τ falls by the same amount. This is a systematic error that is small for a 10 MΩ meter but would be about 50% for a meter of resistance 100 kΩ. Capacitance 470 µF is not needed."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-08",
+      "type": "numeric",
+      "q": "The time constant of a discharge circuit is found from the gradient of a ln V graph to be τ = 47 ± 2 s. The resistance is 100 kΩ with a tolerance of ±5%. Calculate the percentage uncertainty in the capacitance C = τ ÷ R.",
+      "answer": 9.25531914893617,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in τ = 2 ÷ 47 × 100 = 4.26%",
+        "Percentage uncertainty in R = 5%",
+        "C = τ ÷ R is a quotient, so add the percentage uncertainties",
+        "Percentage uncertainty in C = 4.26 + 5 = 9.26%"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in τ.",
+        "For a quotient, add the percentage uncertainties."
+      ],
+      "why": "For a quotient the percentage uncertainties add, so C is uncertain by about 9.3%. Subtracting them, because the quantity is divided, is a common slip."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-09",
+      "type": "short",
+      "q": "Describe how the time constant of a capacitor discharging through a resistor can be found from measurements of p.d. and time, and explain why the graph you draw is a straight line.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the p.d. across the capacitor at regular time intervals as it discharges, from the initial p.d. V₀ for about three time constants.",
+          "any": [
+            "voltmeter",
+            "stopwatch",
+            "data logger",
+            "regular intervals",
+            "regular times",
+            "time intervals",
+            "measure the p.d."
+          ]
+        },
+        {
+          "text": "Plot ln V against t and draw a line of best fit.",
+          "any": [
+            "ln v",
+            "ln(v)",
+            "natural log",
+            "ln of v",
+            "logarithm"
+          ]
+        },
+        {
+          "text": "Because V = V₀ exp(−t ÷ RC), ln V = ln V₀ − t ÷ RC, which is of the form y = m x + c with a gradient of −1 ÷ RC, so τ = −1 ÷ gradient.",
+          "any": [
+            "−1/rc",
+            "-1/rc",
+            "−1 ÷ rc",
+            "-1 ÷ rc",
+            "1/gradient",
+            "1 ÷ gradient",
+            "y = mx",
+            "y = m x",
+            "reciprocal of the gradient"
+          ]
+        }
+      ],
+      "model": "Charge the capacitor to V₀, discharge it through the resistor, and record the p.d. across the capacitor at regular times, for example every 20 s, for three or four time constants. Calculate ln V and plot it against t. Since V = V₀ exp(−t ÷ RC), ln V = ln V₀ − t ÷ RC, which is a straight line with a gradient of −1 ÷ RC. The time constant is the reciprocal of the magnitude of the gradient, τ = −1 ÷ gradient.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Marks are for the measurement, the ln V against t graph and the link between the gradient and RC, with the reason for the straight line. A V–t curve has no constant gradient to use."
+    },
+    {
+      "id": "phy-a2-practical-capacitor-discharge-10",
+      "type": "short",
+      "q": "A student calculates RC from the marked values of a resistor and a capacitor and finds that the time constant measured from a ln V graph is 12% shorter. Suggest two reasons for the difference and one way of reducing each.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Reason: the voltmeter has a finite resistance in parallel with the resistor (the effective resistance is lower, so the discharge is quicker).",
+          "any": [
+            "voltmeter",
+            "parallel",
+            "meter resistance",
+            "effective resistance",
+            "loading",
+            "lower resistance"
+          ]
+        },
+        {
+          "text": "Reduction: use a voltmeter of much higher resistance (such as a digital meter of 10 MΩ or more), or a data logger with a high-resistance input.",
+          "any": [
+            "higher resistance",
+            "high resistance",
+            "digital",
+            "10 mω",
+            "mω",
+            "data logger",
+            "larger resistance"
+          ]
+        },
+        {
+          "text": "Reason: the capacitor (or resistor) has a tolerance, for example ±20%, so the marked value differs from the true value, or the electrolytic capacitor leaks.",
+          "any": [
+            "tolerance",
+            "leak",
+            "±20",
+            "20%",
+            "manufactur",
+            "true value",
+            "true rc"
+          ]
+        },
+        {
+          "text": "Reduction: measure R with an ohmmeter, and find C from the gradient (or measure C with a capacitance meter), rather than relying on the marked values.",
+          "any": [
+            "ohmmeter",
+            "capacitance meter",
+            "measure r with",
+            "measure the resistance",
+            "measure c directly",
+            "measure the capacitance",
+            "use the measured",
+            "from the gradient",
+            "using the gradient"
+          ]
+        }
+      ],
+      "model": "The voltmeter is in parallel with the resistor, so the effective resistance is smaller and the discharge is faster. Using a voltmeter with a much higher resistance, such as a digital meter or a data logger, reduces this. The marked values have tolerances, so the true RC may differ by 20% or more, and an electrolytic capacitor also leaks. Measuring R with an ohmmeter, and measuring C directly or using the gradient of the graph, avoids relying on the marked values.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Each reason is paired with a way of reducing it. A bare statement such as \"human error\" earns nothing, and a reason without a reduction earns only the first mark of each pair."
+    }
+  ]
+}

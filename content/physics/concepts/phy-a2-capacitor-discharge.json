@@ -1,0 +1,354 @@
+{
+  "id": "phy-a2-capacitor-discharge",
+  "title": "Capacitor discharge",
+  "level": "a2",
+  "summary": "Use the exponential equations for a capacitor discharging through a resistor, work with the time constant RC and the half-time, and find C or R from ln graphs.",
+  "sections": [
+    {
+      "heading": "Discharging a capacitor through a resistor",
+      "body": "Charge a capacitor to a p.d. V₀ and then connect a resistor R across it. Charge flows from one plate through the resistor to the other, and the capacitor discharges. At the start the p.d. across the resistor is V₀, so the current is I₀ = V₀ ÷ R. As charge flows away, the p.d. across the capacitor falls, so the current falls too. A smaller current means a slower loss of charge.\n\nThis is the key idea: **the rate at which the charge falls is proportional to the charge that remains**. At any moment V = Q ÷ C is the p.d. across the resistor, so the current is I = V ÷ R = Q ÷ RC, and this current is the rate of loss of charge, I = −dQ ÷ dt. So dQ ÷ dt = −Q ÷ RC.\n\nA quantity that decreases at a rate proportional to its value decays exponentially, and the solution is\n\n**Q = Q₀ exp(−t ÷ RC)**\n\nwhere exp(x) means e raised to the power x and e = 2.718. Since V = Q ÷ C and I = V ÷ R, the p.d. and the current follow the same law:\n\n**V = V₀ exp(−t ÷ RC) and I = I₀ exp(−t ÷ RC)**\n\nThe three graphs (Q, V and I against time) have the same shape: a curve that starts at its maximum value, falls steeply at first, and becomes flatter, approaching zero but never reaching it. The size of the gradient at any instant is proportional to the value at that instant."
+    },
+    {
+      "heading": "The time constant and the half-time",
+      "body": "The product RC has the unit of time (ohm × farad = second) and is called the **time constant**, τ = RC. It tells you how fast the discharge happens. Putting t = RC into the equation gives exp(−1) = 1 ÷ e = 0.37, so:\n\n- after one time constant, Q, V and I have fallen to 37% of their starting values (they have fallen by 63%)\n- after two time constants, they are at 0.37² = 14% (0.135) of their starting values\n- after five time constants they are less than 1% of their starting values, so the capacitor is regarded as discharged\n\nOn the graph, the tangent to the curve at t = 0 hits the time axis at t = RC. A larger R or a larger C gives a larger time constant and a slower discharge. With R = 47 kΩ and C = 100 µF, τ = 47 000 × 100 × 10⁻⁶ = 4.7 s.\n\nThe **half-time** t½ is the time for the quantity to fall to half its value. Put Q = ½Q₀ in the equation, take natural logs and you get ln 2 = t½ ÷ RC, so\n\n**t½ = RC ln 2 = 0.69 RC**\n\nEvery time interval of t½ halves the value again, so after three half-times a quantity is (½)³ = 1 ÷ 8 of its starting value. This constant-ratio property is the signature of exponential decay, and you can use it to check whether data are exponential: the time to halve should be the same wherever you start on the curve."
+    },
+    {
+      "heading": "Straight-line graphs with natural logarithms",
+      "body": "To find RC from measurements, turn the exponential into a straight line. Take natural logarithms of V = V₀ exp(−t ÷ RC):\n\n**ln V = ln V₀ − t ÷ RC**\n\nThis has the form y = mx + c. A graph of ln V against t is a straight line with a **gradient of −1 ÷ RC** and an intercept of ln V₀ on the vertical axis. Once you have the gradient you can find the time constant, τ = −1 ÷ gradient, and then C if you know R (or R if you know C). The same applies to ln Q and ln I.\n\nTo use the graph well:\n\n- Plot ln V against t, with V in volts, and give the ln values to 3 significant figures.\n- Draw the best straight line through the points and use a large triangle to find the gradient. It will be negative.\n- Remember that the unit of the gradient is s⁻¹, so RC = 1 ÷ |gradient| is in seconds.\n- If the points curve, the circuit is not behaving as a simple RC circuit (for instance, the capacitor is leaky, or its capacitance changes with the p.d.). A low-resistance voltmeter does not curve the line: it keeps it straight but makes the gradient steeper, so the RC you read is too small.\n\nThe point of using ln is that a straight line is the easiest shape to judge and to fit by eye, and the gradient is found from the whole data set, not from a single reading."
+    },
+    {
+      "heading": "Charging curves",
+      "body": "When a capacitor is charged from a battery of emf V₀ through a resistor R, the same time constant RC controls the process. The charge and the capacitor p.d. start at zero and rise to their maximum values. The current is largest at the start, when the p.d. across the resistor is the full V₀, and falls as the capacitor charges:\n\n- Q = Q₀ (1 − exp(−t ÷ RC)) and V (across the capacitor) = V₀ (1 − exp(−t ÷ RC)), a rising curve that approaches its final value\n- I = I₀ exp(−t ÷ RC) with I₀ = V₀ ÷ R, a falling curve like that for discharge\n\nThe p.d. across the capacitor and the p.d. across the resistor always add up to the battery p.d. After one time constant the capacitor p.d. is 63% of its final value. After about five time constants it is within 1% of the final value.\n\nThe discharge curve and the current curve while charging are the same shape, so a question that asks for the current as a function of time can use I = I₀ exp(−t ÷ RC) for either process. Be careful to say which quantity is rising and which is falling when you describe the graphs."
+    },
+    {
+      "heading": "Using the equations",
+      "body": "A few habits make the calculations reliable.\n\n- Convert to base units first: µF to F, kΩ to Ω, MΩ to Ω, mA to A. Check that RC comes out as a sensible time.\n- To find a value at a given time, find RC first and then evaluate exp(−t ÷ RC) with your calculator in the correct mode.\n- To find the **time** for a quantity to fall to a given fraction, use logarithms: t = RC ln(Q₀ ÷ Q). For example, the time to fall to a quarter is RC ln 4 = 1.39 RC.\n- The **energy** stored is proportional to Q² (or V²), so it decays twice as fast. After one time constant the energy has fallen to 0.37² = 0.135 of its original value.\n\nTo explain a graph in words, give the initial value, say that the decay is exponential (a constant fraction in equal time intervals) and refer to the time constant or half-time. The initial current is I₀ = V₀ ÷ R, not infinite, because of the series resistance."
+    },
+    {
+      "heading": "Experiments and uses",
+      "body": "A discharge experiment uses a capacitor charged through a switch from a supply to a known p.d. The switch is flipped so that the capacitor discharges through a resistor, and the p.d. across the capacitor is recorded against time with a voltmeter and a stopwatch, or with a data logger. The voltmeter must have a very high resistance, such as a digital meter of 10 MΩ, because otherwise it forms a second discharge path and the measured time constant is too short. The resistance of the discharge resistor should be much smaller than that of the meter.\n\nTiming circuits use the time constant as a clock. A capacitor charges or discharges through a resistor until its p.d. reaches a threshold that makes a switching circuit change state. Changing R or C changes the delay. Intermittent windscreen wipers, simple pulse generators and many electronic timers use this method. The same RC time constant is used in the design of circuits that smooth a rectified signal: a longer time constant compared with the period of the signal gives a steadier output."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Discharge through a resistor",
+      "problem": "A 2200 µF capacitor charged to 12 V is discharged through a 4.7 kΩ resistor. Calculate the time constant, the initial current and the p.d. across the capacitor after 20 s.",
+      "steps": [
+        "τ = RC = 4.7 × 10³ × 2200 × 10⁻⁶ = 10.34 s",
+        "I₀ = V₀ ÷ R = 12 ÷ 4.7 × 10³ = 2.55 × 10⁻³ A = 2.55 mA",
+        "V = V₀ exp(−t ÷ RC) = 12 × exp(−20 ÷ 10.34) = 12 × exp(−1.934)",
+        "V = 12 × 0.1445 = 1.73 V"
+      ],
+      "answer": "τ = 10.3 s; I₀ = 2.55 mA; V = 1.73 V"
+    },
+    {
+      "title": "Finding C from a ln graph",
+      "problem": "A student discharges a capacitor through a 100 kΩ resistor and plots ln V against t, where V is in volts and t is in seconds. The graph is a straight line with a gradient of −0.050 s⁻¹. Calculate the capacitance and the half-time.",
+      "steps": [
+        "ln V = ln V₀ − t ÷ RC, so the gradient is −1 ÷ RC",
+        "RC = 1 ÷ 0.050 = 20.0 s",
+        "C = RC ÷ R = 20.0 ÷ (1.0 × 10⁵) = 2.00 × 10⁻⁴ F = 200 µF",
+        "t½ = 0.693 × RC = 0.693 × 20.0 = 13.9 s"
+      ],
+      "answer": "C = 200 µF; t½ = 13.9 s"
+    }
+  ],
+  "mistakes": [
+    "Using V = V₀ exp(t ÷ RC) with a positive exponent, or forgetting the minus sign. → The quantity decays, so the exponent is −t ÷ RC. If you get a value greater than V₀, the sign is wrong.",
+    "Saying the capacitor is completely discharged after one time constant. → After one time constant the charge is still 37% of the starting value. It falls to about 1% after five time constants and never reaches exactly zero.",
+    "Saying the time constant is the time for the charge to fall to half its value. → That is the half-time, t½ = 0.69RC. The time constant RC is the time to fall to 1 ÷ e, which is 37%.",
+    "Forgetting to convert µF or kΩ to base units. → R × C is in seconds only when R is in ohms and C is in farads. 47 kΩ and 100 µF give 4.7 s, not 4.7 × 10⁶ or 4.7 × 10⁻³.",
+    "Taking the gradient of ln V against t as +1 ÷ RC. → The graph slopes downwards, so the gradient is negative: −1 ÷ RC. Take care with the sign when finding RC.",
+    "Using a voltmeter of low resistance across the capacitor. → The voltmeter then discharges the capacitor as well, so the measured time constant is too short. Use a high-resistance meter or a data logger."
+  ],
+  "glossary": [
+    {
+      "term": "time constant",
+      "definition": "The product RC of the resistance and capacitance in a circuit; it is the time for the charge (or p.d., or current) of a discharging capacitor to fall to 1 ÷ e (about 37%) of its initial value.",
+      "markScheme": "Give τ = RC and the 1 ÷ e or 37% fall. The unit is the second (Ω F = s)."
+    },
+    {
+      "term": "half-time",
+      "definition": "The time taken for the charge (or p.d., or current) in a discharging capacitor to fall to half its value; t½ = RC ln 2.",
+      "markScheme": "Give t½ = 0.69RC or RC ln 2, and say that the quantity halves. Do not confuse it with the time constant."
+    },
+    {
+      "term": "exponential decay",
+      "definition": "A decrease in which the rate of fall of a quantity is proportional to the quantity itself, so it falls by the same fraction in equal time intervals.",
+      "markScheme": "Say the rate of change is proportional to the quantity, or that it falls by a constant fraction in equal times."
+    },
+    {
+      "term": "natural logarithm",
+      "definition": "The logarithm to base e, written ln. If y = exp(x) then ln y = x.",
+      "markScheme": "Say that ln is the log to base e. It is used to turn an exponential decay into a straight-line graph."
+    },
+    {
+      "term": "discharging",
+      "definition": "The flow of charge from the plates of a capacitor through a conducting path, which reduces the stored charge and the p.d.",
+      "markScheme": "Say that charge flows off the plates through the circuit, so the stored charge and p.d. fall."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-capacitor-discharge-01",
+      "type": "mcq",
+      "q": "A capacitor discharges through a resistor. What fraction of its initial charge remains after a time equal to one time constant?",
+      "options": [
+        "0.50",
+        "0.63",
+        "0.14",
+        "0.37"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "After a time RC the charge is Q₀ exp(−1) = 0.37Q₀. The value 0.50 belongs to the half-time, 0.63 is the fraction that has been lost (or the fraction gained while charging), and 0.14 is the fraction remaining after two time constants."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-02",
+      "type": "mcq",
+      "q": "A capacitor discharges through a resistor of resistance R. Which graph is a straight line with a gradient of magnitude 1 ÷ RC?",
+      "options": [
+        "The p.d. across the capacitor against time",
+        "The natural logarithm of the p.d. against time",
+        "The p.d. against the natural logarithm of time",
+        "The natural logarithm of the p.d. against 1 ÷ time"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Taking logarithms of V = V₀ exp(−t ÷ RC) gives ln V = ln V₀ − t ÷ RC. Plotting ln V against t is a straight line of gradient −1 ÷ RC, with magnitude 1 ÷ RC. A graph of V against t is an exponential curve."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-03",
+      "type": "mcq",
+      "q": "A capacitor is charged to a p.d. V₀ and then discharged through a resistor. The experiment is repeated with the resistance doubled and the capacitance halved, with the same initial p.d. Which statement is correct?",
+      "options": [
+        "The time constant is doubled and the initial current is halved",
+        "The time constant is unchanged and the initial current is unchanged",
+        "The time constant is unchanged and the initial current is halved",
+        "The time constant is four times as large and the initial current is halved"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Work out the new product RC.",
+        "The initial current depends only on V₀ and R."
+      ],
+      "why": "The time constant RC is (2R) × (C ÷ 2) = RC, so it is unchanged. The initial current is V₀ ÷ R, so doubling R halves it. The discharge takes the same time, but starts with a smaller current."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-04",
+      "type": "numeric",
+      "q": "A 100 µF capacitor discharges through a 47 kΩ resistor. Calculate the time constant of the circuit.",
+      "answer": 4.7,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "τ = RC",
+        "τ = 47 × 10³ × 100 × 10⁻⁶",
+        "τ = 4.70 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the units to ohms and farads."
+      ],
+      "why": "Convert kΩ to Ω and µF to F, then multiply. The unit of RC is the second."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-05",
+      "type": "numeric",
+      "q": "A 470 µF capacitor is charged to 9.0 V and then discharged through a 22 kΩ resistor. Calculate the p.d. across the capacitor 5.0 s after discharging begins.",
+      "answer": 5.549265535964495,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "RC = 22 × 10³ × 470 × 10⁻⁶ = 10.34 s",
+        "V = V₀ exp(−t ÷ RC) = 9.0 × exp(−5.0 ÷ 10.34)",
+        "V = 9.0 × 0.6166 = 5.55 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the time constant in seconds.",
+        "Use V = V₀ exp(−t ÷ RC) with your calculator carefully."
+      ],
+      "why": "Find the time constant first, then evaluate the exponential. The exponent is negative because the p.d. falls. A quick check is that after 5.0 s, which is about half a time constant, the p.d. should have fallen to about 60%."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-06",
+      "type": "numeric",
+      "q": "A 1000 µF capacitor discharges through a 47 kΩ resistor. Calculate the half-time of the discharge, that is the time taken for the p.d. across the capacitor to fall to half its initial value.",
+      "answer": 32.577909,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "t½ = RC ln 2",
+        "RC = 47 × 10³ × 1000 × 10⁻⁶ = 47 s",
+        "t½ = 0.693 × 47 = 32.6 s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How is the half-time related to the time constant?"
+      ],
+      "why": "The half-time is 0.69 times the time constant, because ln 2 = 0.693. It is shorter than RC, not longer."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-07",
+      "type": "numeric",
+      "q": "A 220 µF capacitor discharges through a 33 kΩ resistor. Calculate the time taken for the charge on the capacitor to fall to 25% of its initial value.",
+      "answer": 10.064497061730407,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "RC = 33 × 10³ × 220 × 10⁻⁶ = 7.260 s",
+        "Q = Q₀ exp(−t ÷ RC), so Q ÷ Q₀ = 0.25 = exp(−t ÷ RC)",
+        "t = RC ln(Q₀ ÷ Q) = RC ln 4",
+        "t = 7.260 × 1.386 = 10.1 s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the equation for Q ÷ Q₀ and take natural logs of both sides.",
+        "ln(1 ÷ 0.25) = ln 4."
+      ],
+      "why": "Rearrange the exponential equation with natural logarithms: t = RC ln(Q₀ ÷ Q). A quarter is two half-times, so the answer is 2 × 0.693 × RC."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-08",
+      "type": "numeric",
+      "q": "A capacitor is charged to 10.0 V and then discharged through a 150 kΩ resistor. After 30 s the p.d. across it is 2.5 V. Calculate the capacitance of the capacitor, in µF.",
+      "answer": 144.26950408889635,
+      "unit": "µF",
+      "units": [
+        "uF"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = V₀ exp(−t ÷ RC), so ln(V₀ ÷ V) = t ÷ RC",
+        "RC = t ÷ ln(V₀ ÷ V) = 30 ÷ ln(10.0 ÷ 2.5) = 30 ÷ ln 4 = 30 ÷ 1.386",
+        "RC = 21.64 s",
+        "C = RC ÷ R = 21.64 ÷ (1.5 × 10⁵) = 1.44 × 10⁻⁴ F = 144 µF"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange the exponential equation to give RC in terms of t, V₀ and V.",
+        "Then use C = RC ÷ R."
+      ],
+      "why": "The p.d. has quartered in 30 s, which is two half-times, so t½ = 15 s and RC = 15 ÷ 0.693 = 21.6 s. Dividing by R gives the capacitance in farads, which is then converted to µF."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-09",
+      "type": "short",
+      "q": "Describe how a student could determine the capacitance of an unknown capacitor by discharging it through a resistor of known resistance, and how the readings are analysed.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Charge the capacitor to a known p.d., then discharge it through the resistor, measuring the p.d. across the capacitor at regular time intervals (with a high-resistance voltmeter and stopwatch, or a data logger).",
+          "any": [
+            "voltmeter",
+            "data logger",
+            "stopwatch",
+            "regular intervals",
+            "time intervals",
+            "record the p.d.",
+            "measure the p.d."
+          ]
+        },
+        {
+          "text": "Plot a graph of ln V against t, which should be a straight line of negative gradient.",
+          "any": [
+            "ln v",
+            "ln(v)",
+            "natural log",
+            "ln of",
+            "logarithm",
+            "straight line"
+          ]
+        },
+        {
+          "text": "The gradient equals −1 ÷ RC, so C = −1 ÷ (R × gradient).",
+          "any": [
+            "gradient",
+            "1/rc",
+            "1 ÷ rc",
+            "−1",
+            "c = "
+          ]
+        }
+      ],
+      "model": "Charge the capacitor to a known p.d. and discharge it through the resistor, recording the p.d. across the capacitor at regular intervals using a high-resistance voltmeter and a stopwatch (or a data logger). Plot ln V against t, which gives a straight line with a negative gradient equal to −1 ÷ RC. The capacitance is C = −1 ÷ (R × gradient).",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Marks are for the measurements, the ln V against t graph and using the gradient to find C. A voltmeter of low resistance would discharge the capacitor as well, so mention the high resistance if asked about errors."
+    },
+    {
+      "id": "phy-a2-capacitor-discharge-10",
+      "type": "short",
+      "q": "The current in a capacitor discharging through a resistor decreases by the same fraction in each equal time interval, and not by the same amount. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The p.d. across the capacitor, which is also the p.d. across the resistor, is proportional to the charge on the capacitor, so the current I = V ÷ R is proportional to the charge remaining.",
+          "any": [
+            "proportional to the charge",
+            "proportional to charge",
+            "v = q/c",
+            "i = v/r",
+            "p.d. across the resistor",
+            "proportional to the p.d."
+          ]
+        },
+        {
+          "text": "The current is the rate of loss of charge, so the rate of decrease of charge is proportional to the charge remaining.",
+          "any": [
+            "rate of loss",
+            "rate of change of charge",
+            "rate of decrease",
+            "rate at which charge",
+            "dq/dt",
+            "rate of flow"
+          ]
+        },
+        {
+          "text": "A quantity whose rate of decrease is proportional to its size decays exponentially, falling by a constant fraction in equal times.",
+          "any": [
+            "exponential",
+            "constant fraction",
+            "same fraction",
+            "same proportion",
+            "same percentage"
+          ]
+        }
+      ],
+      "model": "The p.d. across the capacitor equals the p.d. across the resistor and is proportional to the charge on the capacitor, so the current I = V ÷ R is proportional to the charge remaining. The current is also the rate at which the charge decreases, so the rate of loss of charge is proportional to the charge left. This gives an exponential decay, in which the quantity falls by the same fraction in equal time intervals.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the current to the remaining charge through the p.d., then link the current to the rate of change of charge, and then name the result as exponential decay."
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "phy-a2-wave-particle-duality",
+  "title": "Wave–particle duality and electron diffraction",
+  "level": "a2",
+  "summary": "Use the de Broglie relation λ = h ÷ p, including electrons accelerated through a potential difference, and explain how electron diffraction and electron microscopes show the wave nature of matter.",
+  "sections": [
+    {
+      "heading": "The de Broglie wavelength",
+      "body": "Light, a wave, turned out to have particle-like properties: photons with momentum p = h ÷ λ. In 1924 de Broglie suggested that the relationship works the other way round. Any moving particle has a wavelength given by\n\n**λ = h ÷ p = h ÷ (m v)**\n\nwhere p is the momentum of the particle and h is the Planck constant. This is the **de Broglie wavelength**. It is inversely proportional to momentum: a heavier or faster particle has a shorter wavelength.\n\nThe size of h, 6.63 × 10⁻³⁴ J s, means the wavelength of everyday objects is astonishingly small. A 0.058 kg tennis ball at 30 m s⁻¹ has a momentum of 1.74 kg m s⁻¹, so λ = 6.63 × 10⁻³⁴ ÷ 1.74 = 3.8 × 10⁻³⁴ m, about 10¹⁹ times smaller than an atomic nucleus. A person of mass 70 kg walking at 1.5 m s⁻¹ has a wavelength of about 6 × 10⁻³⁶ m. No gap or obstacle in the everyday world is small enough to diffract waves like these, which is why a ball does not diffract through a doorway. Only particles with tiny masses, such as electrons, have wavelengths large enough for the wave behaviour to be observed."
+    },
+    {
+      "heading": "Electron diffraction by graphite",
+      "body": "The best evidence that matter has wave properties is that electrons diffract. In the standard experiment an **electron gun** in an evacuated tube has a heated filament that releases electrons by thermionic emission, and an accelerating potential difference V (a few kilovolts) gives them a narrow beam of equal kinetic energy. The beam passes through a very thin film of polycrystalline **graphite** and falls on a fluorescent screen.\n\nIf the electrons were only particles, you would expect a central bright spot, perhaps broadened by scattering. What is seen is a pattern of **concentric bright rings** around the central spot. This is a diffraction pattern. The spaces between the layers of carbon atoms in graphite are about 10⁻¹⁰ m, similar to the wavelength of the electrons, so the atoms act as a diffraction grating. The pattern forms rings because the graphite consists of many tiny crystals in random orientations, so the diffracted beams are spread round the whole circle.\n\nDiffraction and interference only happen to waves, so the electrons must be behaving as waves. If the accelerating p.d. is increased, the electrons gain momentum, their wavelength falls, the diffraction angle becomes smaller, and the **rings shrink** towards the centre. This shows quantitatively that the pattern depends on the wavelength λ = h ÷ p."
+    },
+    {
+      "heading": "Wavelength of accelerated electrons",
+      "body": "An electron released from rest and accelerated through a potential difference V gains kinetic energy equal to the work done by the field, eV:\n\n½ m v² = e V\n\nso the momentum is p = m v = √(2 m e V). Putting this in the de Broglie relation gives\n\n**λ = h ÷ √(2 m e V)**\n\nThe wavelength is inversely proportional to the square root of the accelerating voltage. Quadrupling the p.d. halves the wavelength. For V = 100 V the result is 1.23 × 10⁻¹⁰ m. In general, λ ≈ 1.23 ÷ √V nanometres, with V in volts. This equation uses the non-relativistic kinetic energy, so it is accurate when the electron speed is much less than the speed of light, which means up to a few tens of kilovolts. In calculations, check that you have converted the momentum and the energy in the same way: eV in joules, m in kilograms.\n\nTo compare particles accelerated through the same voltage, note that they have the same kinetic energy eV for equal charges, so the wavelength h ÷ √(2 m × kinetic energy) varies as 1 ÷ √m. A proton is about 1840 times the mass of an electron, so its wavelength is about 43 times smaller."
+    },
+    {
+      "heading": "Electron microscopes",
+      "body": "A microscope cannot resolve details much smaller than the wavelength of the radiation that it uses, because diffraction blurs the image. Visible light has a wavelength of about 500 nm, so a light microscope resolves detail down to a few hundred nanometres. An electron accelerated through 50 kV has a wavelength of about 5 × 10⁻¹² m, roughly 100 000 times smaller. This is the reason for using an **electron microscope**. In practice, defects of the lenses limit the resolution to about 0.1 nm, still hundreds of times better than a light microscope, and sufficient to image individual atoms in a thin crystal.\n\nIn a **transmission electron microscope** (TEM) the beam passes through a very thin specimen, and the image is formed on a screen or detector from the electrons that get through. In a **scanning electron microscope** (SEM) a fine beam scans across the surface and the electrons emitted from it build up a three-dimensional-looking image. The beam is focused by magnetic lenses, coils which deflect the electrons as you saw in the magnetic-field lesson, and the whole instrument is in a vacuum so that the electrons are not scattered by air. A higher accelerating p.d. gives a smaller wavelength and a better resolving power, but it also risks damaging the specimen."
+    },
+    {
+      "heading": "Waves or particles? Probability and duality",
+      "body": "Electrons are detected as single points: a Geiger counter clicks for one electron, and a screen flashes at one place. Yet the places where they land form an interference pattern. In the double-slit experiment run with electrons one at a time, each electron lands at a single point, but after thousands of electrons the dots build up into fringes. The pattern is described by a wave: the intensity at any place is proportional to the square of the amplitude of the wave, and this gives the **probability** of finding an electron there.\n\nThis is **wave-particle duality**. Particles of matter and quanta of radiation have both wave-like and particle-like behaviour. The wave model describes how they travel and spread, interfering with themselves, and the particle model describes how they are detected and exchange energy and momentum. Always choose the model that fits what is being asked. Do not try to picture an electron as a small ball which somehow moves in waves; a physical object that has both properties does not have an everyday equivalent."
+    }
+  ],
+  "worked": [
+    {
+      "title": "De Broglie wavelength of an accelerated electron",
+      "problem": "Calculate the de Broglie wavelength of an electron accelerated from rest through a potential difference of 250 V. (h = 6.63 × 10⁻³⁴ J s, electron mass 9.11 × 10⁻³¹ kg, e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "Kinetic energy = e V = 1.60 × 10⁻¹⁹ × 250 = 4.0 × 10⁻¹⁷ J",
+        "p = √(2 m e V) = √(2 × 9.11 × 10⁻³¹ × 4.0 × 10⁻¹⁷)",
+        "p = 8.54 × 10⁻²⁴ kg m s⁻¹",
+        "λ = h ÷ p = 6.63 × 10⁻³⁴ ÷ 8.54 × 10⁻²⁴ = 7.77 × 10⁻¹¹ m"
+      ],
+      "answer": "λ = 7.77 × 10⁻¹¹ m (0.0776 nm)"
+    },
+    {
+      "title": "Accelerating voltage for a given wavelength",
+      "problem": "What accelerating potential difference gives electrons a de Broglie wavelength of 0.050 nm? (h = 6.63 × 10⁻³⁴ J s, electron mass 9.11 × 10⁻³¹ kg, e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "Rearrange λ = h ÷ √(2 m e V): V = h² ÷ (2 m e λ²)",
+        "λ = 0.050 × 10⁻⁹ m = 5.0 × 10⁻¹¹ m",
+        "V = (6.63 × 10⁻³⁴)² ÷ (2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × (5.0 × 10⁻¹¹)²)",
+        "V = 603 V"
+      ],
+      "answer": "V ≈ 600 V (603 V)"
+    }
+  ],
+  "mistakes": [
+    "Using the mass of a ball and its speed in λ = h ÷ p gives a wavelength you could measure. → The wavelength of everyday objects is 10⁻³⁴ m or less, far too small to detect or diffract. Wave behaviour appears when the wavelength is comparable to the size of the obstacles or spacings.",
+    "The electrons in a diffraction tube are waves, not particles. → They show both. They are produced and detected as single particles but travel and diffract like waves. Neither description is complete on its own.",
+    "A bigger accelerating voltage makes a longer wavelength. → More energy means more momentum, and λ = h ÷ p falls. The diffraction rings get smaller. λ is proportional to 1 ÷ √V, so multiplying V by 4 only halves the wavelength.",
+    "Using λ = h ÷ √(2 m e V) with the electron's mass in grams or the p.d. in kilovolts. → Convert to kg and V. Check that eV is in joules: V is in volts, e in coulombs.",
+    "Electron diffraction rings are caused by electrons colliding with the carbon atoms. → Collisions would scatter the electrons randomly. A regular ring pattern is an interference effect, produced by the regular spacing of the atoms and the wave nature of the electrons.",
+    "Electron microscopes use electrons because electrons are smaller than photons. → The point is the wavelength. The electrons have a much shorter de Broglie wavelength than visible light, so there is less diffraction and better resolution."
+  ],
+  "glossary": [
+    {
+      "term": "de Broglie wavelength",
+      "definition": "The wavelength associated with a moving particle, λ = h ÷ p, where p is the momentum of the particle.",
+      "markScheme": "Give λ = h ÷ p (or h ÷ m v) and say p is the momentum. \"The wavelength of the electron\" alone is not a definition."
+    },
+    {
+      "term": "electron diffraction",
+      "definition": "The spreading and interference of a beam of electrons as it passes through a thin crystal or a gap with spacings comparable to the electron wavelength.",
+      "markScheme": "Say the electrons form a diffraction pattern, such as rings, because of their wave nature, and that the spacings are about 10⁻¹⁰ m."
+    },
+    {
+      "term": "wave-particle duality",
+      "definition": "The fact that matter and radiation both show wave-like behaviour (diffraction, interference) and particle-like behaviour (localised detection, quantised energy and momentum).",
+      "markScheme": "Mention both behaviours and give an example of each. Saying that it is 'sometimes a wave, sometimes a particle' without an example is weak."
+    },
+    {
+      "term": "thermionic emission",
+      "definition": "The release of electrons from the surface of a heated metal, used in an electron gun.",
+      "markScheme": "The heated filament gives the electrons enough energy to escape from the metal. 'The electrons are boiled off' is not enough without the heating idea."
+    },
+    {
+      "term": "resolving power (resolution)",
+      "definition": "The ability of an instrument to show two close objects as separate; it is limited by diffraction and improves as the wavelength of the radiation used is made smaller.",
+      "markScheme": "Link a smaller wavelength to better resolution through reduced diffraction. 'More magnification' is not the same thing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-wave-particle-duality-01",
+      "type": "mcq",
+      "q": "A beam of electrons passes through a very thin film of graphite and a pattern of concentric rings forms on a fluorescent screen. What does this show?",
+      "options": [
+        "The electrons have mass",
+        "The electrons have wave properties",
+        "The electrons carry electric charge",
+        "The energy of electrons in atoms is quantised"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Rings are a diffraction pattern, and only waves diffract and interfere. The electrons also have mass and charge, but those properties do not produce rings."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-02",
+      "type": "mcq",
+      "q": "In an electron diffraction tube the accelerating potential difference is increased. What happens to the diameters of the diffraction rings?",
+      "options": [
+        "They decrease, because the electrons have a shorter wavelength",
+        "They increase, because the electrons have a shorter wavelength",
+        "They increase, because the electrons have gained kinetic energy",
+        "They stay the same, because the spacing of the atoms is unchanged"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A larger p.d. gives the electrons more momentum, so λ = h ÷ p is smaller. A smaller wavelength is diffracted through smaller angles, and the rings shrink. The last option forgets that the diffraction angle depends on the wavelength as well as the spacing."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-03",
+      "type": "mcq",
+      "q": "Electrons are accelerated from rest through a potential difference V. The p.d. is increased to 4V. How does the de Broglie wavelength of the electrons change?",
+      "options": [
+        "It becomes one quarter of the original value",
+        "It becomes one half of the original value",
+        "It doubles",
+        "It quadruples"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "p = √(2 m e V), so p is proportional to √V and λ is proportional to 1 ÷ √V. Quadrupling V doubles p and halves λ. The option of one quarter treats λ as inversely proportional to V."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-04",
+      "type": "mcq",
+      "q": "Why can an electron microscope resolve much finer detail than a light microscope?",
+      "options": [
+        "Electrons travel faster than light",
+        "Electrons can be given a much shorter wavelength than visible light",
+        "Electrons are not deflected by magnetic fields, so the lenses can be larger",
+        "Electrons have mass, so they are easier to detect than photons"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The resolution is limited by diffraction, which depends on the wavelength. Electrons accelerated through tens of kilovolts have wavelengths of order 10⁻¹¹ m, about 10⁵ times shorter than visible light. Electrons do not travel faster than light."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-05",
+      "type": "numeric",
+      "q": "An electron has a momentum of 4.0 × 10⁻²⁴ kg m s⁻¹. Calculate its de Broglie wavelength in metres. (h = 6.63 × 10⁻³⁴ J s.) Give your answer in standard form.",
+      "answer": 1.6575000000000002e-10,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = h ÷ p",
+        "λ = 6.63 × 10⁻³⁴ ÷ (4.0 × 10⁻²⁴)",
+        "λ = 1.66 × 10⁻¹⁰ m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links wavelength and momentum?"
+      ],
+      "why": "The de Broglie relation is λ = h ÷ p. The result is about 1.7 × 10⁻¹⁰ m, comparable to the spacing of atoms in a crystal, which is why electrons can be diffracted."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-06",
+      "type": "numeric",
+      "q": "A dust particle of mass 1.0 × 10⁻⁹ kg drifts at 2.0 mm s⁻¹. Calculate its de Broglie wavelength in metres. (h = 6.63 × 10⁻³⁴ J s.) Give your answer in standard form.",
+      "answer": 3.314999999999999e-22,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = 2.0 mm s⁻¹ = 2.0 × 10⁻³ m s⁻¹",
+        "p = m v = 1.0 × 10⁻⁹ × 2.0 × 10⁻³ = 2.0 × 10⁻¹² kg m s⁻¹",
+        "λ = h ÷ p = 6.63 × 10⁻³⁴ ÷ (2.0 × 10⁻¹²) = 3.31 × 10⁻²² m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the momentum in kg m s⁻¹ first.",
+        "Convert mm s⁻¹ to m s⁻¹."
+      ],
+      "why": "Convert the speed to m s⁻¹ before finding the momentum. The wavelength is about 10⁻²² m, which is about 10¹¹ times smaller than an atom, so no wave effects of the dust can be seen."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-07",
+      "type": "numeric",
+      "q": "Electrons are accelerated from rest through a potential difference of 150 V. Calculate the de Broglie wavelength of the electrons in nanometres. (h = 6.63 × 10⁻³⁴ J s, electron mass 9.11 × 10⁻³¹ kg, e = 1.60 × 10⁻¹⁹ C.)",
+      "answer": 0.10026138998997712,
+      "unit": "nm",
+      "units": [
+        "nm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Kinetic energy = e V = 1.60 × 10⁻¹⁹ × 150 = 2.4 × 10⁻¹⁷ J",
+        "p = √(2 m e V) = √(2 × 9.11 × 10⁻³¹ × 2.4 × 10⁻¹⁷) = 6.61 × 10⁻²⁴ kg m s⁻¹",
+        "λ = h ÷ p = 1.00 × 10⁻¹⁰ m = 0.100 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Equate the kinetic energy to e V.",
+        "Convert the kinetic energy to momentum with p = √(2 m E)."
+      ],
+      "why": "Use the kinetic energy to find the momentum and then the de Broglie relation. Remember to take the square root, and convert metres to nanometres at the end."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-08",
+      "type": "numeric",
+      "q": "What accelerating potential difference gives electrons a de Broglie wavelength of 0.080 nm, a value similar to the spacing of atoms in a crystal? (h = 6.63 × 10⁻³⁴ J s, electron mass 9.11 × 10⁻³¹ kg, e = 1.60 × 10⁻¹⁹ C.) Give your answer in volts.",
+      "answer": 235.6018669388035,
+      "unit": "V",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Rearrange λ = h ÷ √(2 m e V) to make V the subject: V = h² ÷ (2 m e λ²)",
+        "λ = 0.080 × 10⁻⁹ m = 8.0 × 10⁻¹¹ m",
+        "V = (6.63 × 10⁻³⁴)² ÷ (2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × (8.0 × 10⁻¹¹)²)",
+        "V = 236 V"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Square both sides of the equation before rearranging.",
+        "Convert nm to m, and remember to square the wavelength."
+      ],
+      "why": "Square both sides to remove the square root, and square the wavelength in the denominator. Forgetting to square the wavelength is the most common slip."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-09",
+      "type": "numeric",
+      "q": "An electron and a proton are accelerated from rest through the same potential difference. Calculate the ratio of the de Broglie wavelength of the electron to that of the proton. (Electron mass 9.11 × 10⁻³¹ kg, proton mass 1.67 × 10⁻²⁷ kg.)",
+      "answer": 42.815305489896886,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Both particles have charge of magnitude e, so both gain the same kinetic energy e V",
+        "λ = h ÷ √(2 m e V), so λ is proportional to 1 ÷ √m",
+        "λ(electron) ÷ λ(proton) = √(m(proton) ÷ m(electron)) = √(1.67 × 10⁻²⁷ ÷ 9.11 × 10⁻³¹)",
+        "ratio = 42.8"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Do both particles gain the same kinetic energy?",
+        "How does λ depend on the mass when the kinetic energy is fixed?"
+      ],
+      "why": "The wavelength depends on the inverse square root of the mass for equal kinetic energy, so the lighter electron has the longer wavelength. Quoting the plain mass ratio, 1830, forgets the square root."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-10",
+      "type": "short",
+      "q": "Describe the pattern formed on the screen when a beam of electrons is directed at a thin sheet of polycrystalline graphite, and explain how this is evidence for the wave nature of electrons.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A pattern of concentric bright rings is seen (round a central spot).",
+          "any": [
+            "ring",
+            "rings",
+            "concentric",
+            "circle"
+          ]
+        },
+        {
+          "text": "Rings are a diffraction (interference) pattern, and diffraction only happens to waves, so electrons show wave behaviour.",
+          "any": [
+            "diffraction",
+            "interference",
+            "wave"
+          ]
+        },
+        {
+          "text": "The wavelength of the electrons is similar to the atomic spacing in the graphite, so the atoms diffract the beam (the rings come from randomly oriented crystals).",
+          "any": [
+            "similar",
+            "comparable",
+            "spacing",
+            "atoms",
+            "10⁻¹⁰",
+            "10-10",
+            "random",
+            "crystal",
+            "gaps"
+          ]
+        }
+      ],
+      "model": "A series of concentric bright rings appears on the screen. This is a diffraction pattern, and diffraction and interference only occur with waves, so the electrons are behaving as waves. The electrons have a wavelength comparable to the spacing of the carbon atoms, which therefore act as a diffraction grating, and the many crystal orientations give rings instead of spots.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: the rings, the link to diffraction being a wave property, and the wavelength matching the atomic spacing. A pattern of spots is wrong for polycrystalline graphite."
+    },
+    {
+      "id": "phy-a2-wave-particle-duality-11",
+      "type": "short",
+      "q": "Explain why an electron microscope can resolve smaller detail than a light microscope.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The resolution is limited by diffraction, which is less with a smaller wavelength.",
+          "any": [
+            "diffraction",
+            "resolution",
+            "resolv",
+            "limited by wavelength",
+            "smaller wavelength",
+            "shorter wavelength"
+          ]
+        },
+        {
+          "text": "Electrons are accelerated through a large potential difference, so they have large momentum and a very small de Broglie wavelength (λ = h ÷ p), about 10⁻¹¹ m.",
+          "any": [
+            "de broglie",
+            "momentum",
+            "h ÷ p",
+            "h/p",
+            "accelerated",
+            "p.d.",
+            "potential difference",
+            "10⁻¹¹",
+            "10-11"
+          ]
+        },
+        {
+          "text": "This wavelength is much smaller than that of visible light (about 500 nm), so much finer detail can be seen.",
+          "any": [
+            "much smaller",
+            "visible light",
+            "500 nm",
+            "finer detail",
+            "smaller than light",
+            "less than light",
+            "shorter than light"
+          ]
+        }
+      ],
+      "model": "Resolution is limited by diffraction, which gets less as the wavelength gets smaller. Electrons accelerated through a high potential difference have a large momentum and hence, from λ = h ÷ p, a de Broglie wavelength of about 10⁻¹¹ m. That is far smaller than the wavelength of visible light, so the electron microscope can resolve detail that a light microscope cannot.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three links: diffraction limit, the small de Broglie wavelength from the accelerating p.d., and the comparison with the wavelength of light. Saying only that electrons are 'smaller' than photons scores no marks."
+    }
+  ]
+}

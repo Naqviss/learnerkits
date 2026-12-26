@@ -1,0 +1,436 @@
+{
+  "id": "phy-as-practical-viscosity",
+  "title": "Core practical: viscosity of a liquid",
+  "level": "as",
+  "summary": "Measure the terminal velocity of steel balls falling through glycerol and use Stokes' law, with a graph of v against r², to find the viscosity of the liquid and its uncertainty.",
+  "sections": [
+    {
+      "heading": "Viscosity and Stokes' law",
+      "body": "When an object moves through a fluid, the layer of fluid touching it is dragged along and slides over the layers beyond. The resistance to this sliding is **viscosity**, and the force it produces on the moving object is **viscous drag**. The viscosity η (eta) of a fluid says how strongly it resists flow: water is runny and has a low viscosity of about 1 × 10⁻³ Pa s, while glycerol at 20 °C is about 1.4 Pa s. The SI unit is the pascal second, Pa s, which is the same as kg m⁻¹ s⁻¹.\n\nFor a small smooth sphere moving slowly through a fluid with smooth, layered (laminar) flow, the drag is given by **Stokes' law**: F = 6π η r v, where r is the radius of the sphere and v its speed relative to the fluid. The law fails for a fast or large sphere, because the flow becomes turbulent and the drag then grows faster than v. A small ball bearing in glycerol falls slowly enough for Stokes' law to hold. The same ball in water does not.\n\nThe viscosity of a liquid falls steeply as it warms. Glycerol at 30 °C has less than half the viscosity it has at 20 °C, so the temperature must always be recorded with the result."
+    },
+    {
+      "heading": "Terminal velocity of a sphere in a liquid",
+      "body": "Three forces act on a ball falling through a liquid. The weight W = (4/3)π r³ ρ g acts downward, where ρ is the density of the ball. The upthrust U = (4/3)π r³ σ g acts upward; it equals the weight of liquid displaced, where σ is the density of the liquid. The viscous drag F = 6π η r v acts upward, opposing the motion.\n\nAt release the speed is zero, so the drag is zero and the ball accelerates. As the speed rises the drag rises, until the upward forces balance the weight. The resultant force is then zero and the ball falls at constant speed: the terminal velocity.\n\nAt terminal velocity W = U + F, so\n\n(4/3)π r³ ρ g = (4/3)π r³ σ g + 6π η r v\n\nSubtracting the upthrust and rearranging for the viscosity gives\n\n**η = 2 r² (ρ − σ) g ÷ (9 v)**\n\nwhich can also be written v = 2 r² (ρ − σ) g ÷ (9 η). For balls of the same material in the same liquid, v is proportional to r². A bigger ball falls faster, and the speed rises with the square of the radius, not in direct proportion. A steel ball in glycerol (ρ = 7800 kg m⁻³, σ = 1260 kg m⁻³) has an upthrust about 16 % of its weight, so the upthrust must not be left out."
+    },
+    {
+      "heading": "The experiment and the graph",
+      "body": "A tall, wide, transparent cylinder is filled with the liquid. Two marks, a known distance s apart, are fixed to it, with the upper mark well below the surface so that the ball has reached terminal velocity before the timing starts. Several ball bearings of different diameters are released down the middle of the cylinder. For each, the time t to fall between the marks gives v = s ÷ t.\n\nThe independent variable is the radius of the ball, found as half the mean diameter measured with a micrometer. The dependent variable is the terminal velocity. The controls are the liquid, its temperature, the material of the ball and the distance between the marks.\n\nBecause v ∝ r², plot v on the vertical axis against r² on the horizontal axis. The graph should be a straight line through the origin with gradient 2(ρ − σ) g ÷ (9 η). Then\n\n**η = 2 (ρ − σ) g ÷ (9 × gradient)**\n\nUsing a graph averages out random errors in individual balls, shows whether v really is proportional to r², and exposes anomalies. Drawing a worst-fit line gives the uncertainty in the gradient and hence in η."
+    },
+    {
+      "heading": "Uncertainties and calculation",
+      "body": "The micrometer reads to 0.01 mm. For a ball of diameter 3.00 mm that is a percentage uncertainty of about 0.3 % in d and in r. Because r is squared, the contribution to η is 2 × 0.3 % ≈ 0.7 %. For timing, a reaction time of about 0.2 s on a fall of 5 s is 4 %, and this is usually the largest uncertainty. A mark-to-mark distance read to ±1 mm on 0.200 m is only 0.5 %.\n\nFor a single measurement, η ∝ r² ÷ v, so the percentage uncertainty in η is 2 × (percentage in r) plus the percentage in v, and v = s ÷ t adds the percentages in s and t. The uncertainties in the densities are small and are usually neglected.\n\nWork in SI units: r in m, not mm, v in m s⁻¹, not cm s⁻¹, and densities in kg m⁻³. Check that your value of η is sensible: glycerol at room temperature should be of the order of 1 Pa s."
+    },
+    {
+      "heading": "Errors, improvements and safety",
+      "body": "If the ball is still accelerating when timed, its mean speed is lower than the terminal velocity, so v is too small and η is too large. Place the first mark lower, and check by timing two equal intervals: equal times show the speed is constant.\n\nThe cylinder has walls, and a ball close to them feels extra drag. This lowers v and makes η too large, so use a wide cylinder (many times wider than the ball) and release the ball at the centre.\n\nThe temperature of the liquid affects the result strongly. Let the liquid reach room temperature, avoid holding the cylinder, and measure the temperature before and after. To study the temperature effect, repeat with the same ball at several temperatures: the terminal velocity increases as the liquid warms because η falls.\n\nA dry ball may carry air bubbles that change the upthrust and the drag, so dip it in the liquid before release. Parallax when judging the ball passing a mark can be reduced by viewing at eye level, or filming against a ruler. Hand timing can be replaced by a video or light gates.\n\nSafety: spilt glycerol is slippery, so wipe it up at once. Use a tray under the cylinder and take care with glass. Retrieve steel balls with a magnet or a small net."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Viscosity from one ball",
+      "problem": "A steel ball of diameter 4.0 mm falls at terminal velocity through glycerol. It takes 4.9 s to fall between two marks 0.200 m apart. The density of steel is 7800 kg m⁻³ and of glycerol is 1260 kg m⁻³. Calculate the viscosity of the glycerol. (g = 9.81 m s⁻²)",
+      "steps": [
+        "r = d ÷ 2 = 4.0 mm ÷ 2 = 2.0 × 10⁻³ m",
+        "v = s ÷ t = 0.200 m ÷ 4.9 s = 0.0408 m s⁻¹",
+        "η = 2 r² (ρ − σ) g ÷ (9 v)",
+        "η = 2 × (2.0 × 10⁻³ m)² × (7800 − 1260) kg m⁻³ × 9.81 m s⁻² ÷ (9 × 0.0408 m s⁻¹)",
+        "η = 0.5133 ÷ 0.3673 = 1.4 Pa s"
+      ],
+      "answer": "1.4 Pa s"
+    },
+    {
+      "title": "Viscosity from a graph of v against r²",
+      "problem": "A graph of terminal velocity v (in m s⁻¹) against r² (in m²) for steel balls in a liquid is a straight line through the origin with gradient 1.02 × 10⁴ m⁻¹ s⁻¹. The density of steel is 7800 kg m⁻³ and of the liquid is 1260 kg m⁻³. Find the viscosity. (g = 9.81 m s⁻²)",
+      "steps": [
+        "v = [2 (ρ − σ) g ÷ (9 η)] × r², so gradient = 2 (ρ − σ) g ÷ (9 η)",
+        "η = 2 (ρ − σ) g ÷ (9 × gradient)",
+        "η = 2 × 6540 kg m⁻³ × 9.81 m s⁻² ÷ (9 × 1.02 × 10⁴ m⁻¹ s⁻¹)",
+        "η = 128300 ÷ 91800 = 1.4 Pa s"
+      ],
+      "answer": "1.4 Pa s"
+    }
+  ],
+  "mistakes": [
+    "Leaving out the upthrust and writing weight = drag. → The ball displaces liquid, so there is an upthrust upward as well as the drag. At terminal velocity weight = upthrust + drag, which is why the formula contains ρ − σ and not ρ alone.",
+    "Using the diameter of the ball in Stokes' law or in r². → Halve the micrometer reading to get the radius. Using d instead of r makes r² four times too large.",
+    "Timing the ball as soon as it enters the liquid and assuming it is already at terminal velocity. → A ball needs some distance to reach terminal speed. Put the first mark well below the surface and check with two equal intervals.",
+    "Plotting v against r and expecting a straight line. → Stokes' law gives v ∝ r², so plot v against r². The graph of v against r is a curve.",
+    "Treating the viscosity of a liquid as a fixed constant. → The viscosity falls steeply as temperature rises, so measure and quote the temperature, and keep it constant during the experiment."
+  ],
+  "glossary": [
+    {
+      "term": "viscosity",
+      "definition": "A measure of a fluid's resistance to flow, caused by friction between its layers; it is the quantity η in Stokes' law, measured in Pa s.",
+      "markScheme": "Say resistance of a fluid to flow (between layers moving past each other) and give the unit Pa s. \"How thick the fluid is\" on its own is too vague."
+    },
+    {
+      "term": "viscous drag",
+      "definition": "The force that opposes the motion of an object through a fluid because of the viscosity of the fluid.",
+      "markScheme": "Credit \"force opposing motion through a fluid\". Do not describe it as friction with the container wall."
+    },
+    {
+      "term": "Stokes' law",
+      "definition": "For a small sphere moving slowly through a fluid with laminar flow, the viscous drag is F = 6π η r v.",
+      "markScheme": "Give F = 6π η r v and say what each symbol is. State the conditions: small sphere, low speed, laminar flow."
+    },
+    {
+      "term": "terminal velocity",
+      "definition": "The constant velocity reached when the resultant force on a falling object is zero because drag and upthrust balance the weight.",
+      "markScheme": "Say the resultant force is zero (forces balanced) so the velocity is constant. \"The maximum speed\" without the balance of forces loses the mark."
+    },
+    {
+      "term": "upthrust",
+      "definition": "The upward force on an object in a fluid, equal to the weight of the fluid displaced.",
+      "markScheme": "Say it equals the weight of fluid displaced. \"The force of the water pushing up\" with no link to displaced fluid is incomplete."
+    },
+    {
+      "term": "laminar flow",
+      "definition": "Smooth flow in which layers of fluid slide past one another without mixing or eddies.",
+      "markScheme": "Credit smooth layers without turbulence or mixing. Turbulent flow is the opposite and loses the mark."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the viscosity of glycerol from the terminal velocity of steel balls",
+    "steps": [
+      {
+        "do": "Fill a tall, wide, transparent measuring cylinder with glycerol and leave it for some hours so it reaches room temperature and air bubbles rise out. Record the temperature with a thermometer.",
+        "why": "Viscosity depends strongly on temperature, so the result must be quoted at a known temperature. Bubbles that stick to a ball change its drag and upthrust."
+      },
+      {
+        "do": "Fix two elastic bands round the cylinder as marks, the upper one well below the liquid surface. Measure the distance s between the same edges of the two bands with a ruler.",
+        "why": "The ball must have reached terminal velocity before it passes the upper mark. Measuring between the same edges of the bands avoids adding a band width to s."
+      },
+      {
+        "do": "Measure the diameter of each of five or six steel balls of different sizes with a micrometer, at several places and in perpendicular directions, after checking the zero error. Take the mean and halve it to find r.",
+        "why": "Balls are not perfect spheres. A mean of several readings reduces the random error, and r must be used in the equation, not d."
+      },
+      {
+        "do": "Look up or measure the density of the steel and of the glycerol, for example by weighing a measured volume of the liquid on a balance.",
+        "why": "Both densities appear in η = 2 r² (ρ − σ) g ÷ (9 v). The difference ρ − σ is large, so small errors in σ matter little."
+      },
+      {
+        "do": "Dip a ball in the glycerol, then release it at the centre of the surface so that it falls down the axis of the cylinder.",
+        "why": "Wetting the ball removes air bubbles. Falling down the middle keeps the ball away from the wall, which would add extra drag."
+      },
+      {
+        "do": "Start the stopwatch when the ball passes the upper mark and stop it when it passes the lower mark, with your eye level with each mark. Repeat three times for each ball and take the mean time.",
+        "why": "Eye level avoids parallax. Repeating shows up anomalies and reduces the effect of random reaction-time errors."
+      },
+      {
+        "do": "For one ball, add a third mark an equal distance below the second and time both intervals. The two times should be equal.",
+        "why": "Equal times for equal distances show that the speed is constant, which confirms that terminal velocity has been reached."
+      },
+      {
+        "do": "Calculate v = s ÷ t for each ball. Plot v against r², draw a best-fit line through the origin and find its gradient. Then use η = 2 (ρ − σ) g ÷ (9 × gradient).",
+        "why": "Stokes' law gives v ∝ r², so a straight line through the origin supports the model. A graph averages out random errors in single measurements."
+      },
+      {
+        "do": "Estimate the uncertainty: draw a worst-fit line for the gradient, and find the percentage uncertainty in r², s and t. The timing usually dominates.",
+        "why": "A result without an uncertainty cannot be compared with a data-book value. Knowing which measurement dominates shows which improvement matters."
+      },
+      {
+        "do": "Optional: repeat with one ball in glycerol warmed in a water bath to about 30 °C and 40 °C, measuring the temperature each time.",
+        "why": "It shows that terminal velocity rises as the liquid warms because the viscosity falls. The liquid cools quickly once removed, so measure the temperature at the time of each timing."
+      },
+      {
+        "do": "Retrieve the balls with a magnet or a small net, wipe any spilt glycerol and keep the cylinder in a tray.",
+        "why": "Glycerol on the floor is slippery, and a glass cylinder can break if knocked."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-viscosity-01",
+      "type": "mcq",
+      "q": "A steel ball falls at a constant, terminal velocity through glycerol. Which statement about the forces on the ball is correct?",
+      "options": [
+        "The weight equals the upthrust plus the viscous drag",
+        "The weight equals the viscous drag, so the upthrust can be ignored",
+        "The viscous drag equals the upthrust, and the weight does not affect the motion",
+        "The resultant force equals the weight, because the ball is moving at constant speed"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "At constant velocity the resultant force is zero, so the upward forces (upthrust and drag) balance the weight. Ignoring the upthrust is the most common slip: for steel in glycerol it is about 16 % of the weight, which is not negligible."
+    },
+    {
+      "id": "phy-as-practical-viscosity-02",
+      "type": "mcq",
+      "q": "In an experiment on a falling ball, the upper timing mark is placed well below the surface of the liquid. What is the main reason?",
+      "options": [
+        "The upthrust only reaches its full value once the ball is deep in the liquid",
+        "Viscous drag does not act on the ball until it is well below the surface",
+        "The percentage uncertainty from reaction time is smaller deeper down",
+        "The ball must reach its terminal velocity before the timing starts"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Stokes' law is used with the ball at constant speed, so the first mark must be far enough down for the speed to have stopped changing. The upthrust is constant once the ball is fully submerged, viscous drag acts at any depth, and moving the mark has no effect on the reaction-time uncertainty."
+    },
+    {
+      "id": "phy-as-practical-viscosity-03",
+      "type": "mcq",
+      "q": "The same steel ball is released in glycerol that has been warmed by 10 °C. Compared with the cooler glycerol, what happens to its terminal velocity, and why?",
+      "options": [
+        "It is smaller, because the warmer glycerol is less dense so the upthrust is smaller",
+        "It is greater, because the viscosity of the glycerol has decreased",
+        "It is the same, because the weight of the ball has not changed",
+        "It is smaller, because the viscosity of the glycerol has increased"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Viscosity falls steeply as a liquid warms, so the drag at a given speed is smaller and the ball must go faster before the forces balance. The small change in density of the glycerol has a much smaller effect than the change in viscosity."
+    },
+    {
+      "id": "phy-as-practical-viscosity-04",
+      "type": "mcq",
+      "q": "Two steel balls fall at terminal velocity through the same glycerol. The radius of the second ball is twice that of the first. How does its terminal velocity compare?",
+      "options": [
+        "It is twice as great",
+        "It is eight times as great",
+        "It is four times as great",
+        "It is the same"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The terminal velocity is v = 2 r² (ρ − σ) g ÷ (9 η), so v ∝ r². Doubling r multiplies v by 2² = 4. Choosing eight confuses v with the mass, which depends on r³."
+    },
+    {
+      "id": "phy-as-practical-viscosity-05",
+      "type": "numeric",
+      "q": "A steel ball falls between two marks 25.0 cm apart in 6.1 s at terminal velocity. Calculate its terminal velocity in m s⁻¹.",
+      "answer": 0.04098360655737705,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "v = s ÷ t",
+        "s = 25.0 cm = 0.250 m",
+        "v = 0.250 m ÷ 6.1 s = 0.0410 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Convert the distance to metres first.",
+        "Use v = s ÷ t."
+      ],
+      "why": "The speed is the distance divided by the time. The distance must be converted from centimetres to metres first."
+    },
+    {
+      "id": "phy-as-practical-viscosity-06",
+      "type": "numeric",
+      "q": "A steel ball of diameter 3.0 mm falls at a terminal velocity of 0.0229 m s⁻¹ through a liquid. The density of steel is 7800 kg m⁻³ and of the liquid is 1260 kg m⁻³. Calculate the viscosity of the liquid. Use η = 2 r² (ρ − σ) g ÷ (9 v) and g = 9.81 m s⁻².",
+      "answer": 1.400816593886463,
+      "unit": "Pa s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "r = d ÷ 2 = 1.5 × 10⁻³ m",
+        "2 r² (ρ − σ) g = 2 × (1.5 × 10⁻³)² × 6540 × 9.81 = 0.2887",
+        "η = 0.2887 ÷ (9 × 0.0229) = 1.40 Pa s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What is the radius of the ball?",
+        "ρ − σ = 7800 − 1260 kg m⁻³.",
+        "Substitute into η = 2 r² (ρ − σ) g ÷ (9 v)."
+      ],
+      "why": "Convert the diameter to a radius first, then substitute in SI units. Using the diameter instead of the radius gives an answer four times too large."
+    },
+    {
+      "id": "phy-as-practical-viscosity-07",
+      "type": "numeric",
+      "q": "In a viscosity experiment a ball of diameter 3.00 mm ± 0.01 mm falls between marks 0.300 m ± 0.001 m apart in a time of 5.2 s ± 0.2 s. The viscosity is found from η = 2 r² (ρ − σ) g ÷ (9 v) with v = s ÷ t. Ignoring uncertainties in the densities and g, calculate the percentage uncertainty in η.",
+      "answer": 4.846153846153847,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in d (and r) = 0.01 ÷ 3.00 × 100 = 0.333 %",
+        "r² doubles this: 2 × 0.333 % = 0.667 %",
+        "Percentage uncertainty in s = 0.001 ÷ 0.300 × 100 = 0.333 %; in t = 0.2 ÷ 5.2 × 100 = 3.85 %",
+        "η ∝ r² ÷ v ∝ r² t ÷ s, so add all: 0.667 % + 0.333 % + 3.85 %",
+        "Total = 4.85 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in d, s and t separately.",
+        "r² counts twice.",
+        "v = s ÷ t, so s and t each contribute once. Add everything."
+      ],
+      "why": "The viscosity depends on r² and on 1 ÷ v = t ÷ s. For products and quotients the percentage uncertainties add, with the radius counted twice. The timing dominates."
+    },
+    {
+      "id": "phy-as-practical-viscosity-08",
+      "type": "numeric",
+      "q": "A student measures v in mm s⁻¹ and r² in mm² for steel balls falling through a liquid. The graph of v against r² is a straight line through the origin with a gradient of 9.60 mm⁻¹ s⁻¹. The density of steel is 7800 kg m⁻³ and of the liquid is 1260 kg m⁻³. Calculate the viscosity of the liquid in Pa s. (g = 9.81 m s⁻²)",
+      "answer": 1.4851250000000003,
+      "unit": "Pa s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Convert the gradient to SI: 9.60 mm⁻¹ s⁻¹ = 9.60 × 10³ m⁻¹ s⁻¹ (v is 10³ times smaller in m s⁻¹ and r² is 10⁶ times smaller in m²)",
+        "η = 2 (ρ − σ) g ÷ (9 × gradient)",
+        "η = 2 × 6540 × 9.81 ÷ (9 × 9.60 × 10³) = 1.49 Pa s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "The gradient has units mm⁻¹ s⁻¹. Convert to m⁻¹ s⁻¹.",
+        "1 mm = 10⁻³ m, so 1 mm⁻¹ = 10³ m⁻¹.",
+        "Use η = 2 (ρ − σ) g ÷ (9 × gradient)."
+      ],
+      "why": "The units of the gradient must be converted before use: 1 mm s⁻¹ per mm² is 10³ m s⁻¹ per m². Then η = 2 (ρ − σ) g ÷ (9 × gradient)."
+    },
+    {
+      "id": "phy-as-practical-viscosity-09",
+      "type": "numeric",
+      "q": "A steel ball of diameter 5.0 mm is released in glycerol of viscosity 1.4 Pa s. The density of steel is 7800 kg m⁻³ and of glycerol is 1260 kg m⁻³. Calculate the terminal velocity of the ball. (g = 9.81 m s⁻²)",
+      "answer": 0.0636482142857143,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "r = 5.0 mm ÷ 2 = 2.5 × 10⁻³ m",
+        "v = 2 r² (ρ − σ) g ÷ (9 η)",
+        "v = 2 × (2.5 × 10⁻³)² × 6540 × 9.81 ÷ (9 × 1.4)",
+        "v = 0.8020 ÷ 12.6 = 0.0636 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Use the radius, not the diameter.",
+        "Rearrange η = 2 r² (ρ − σ) g ÷ (9 v) to make v the subject."
+      ],
+      "why": "Rearrange Stokes' balance for v, using the radius (half the diameter) and the density difference. This is about 6 cm per second, so the ball takes a few seconds to fall 20 cm, which is easy to time."
+    },
+    {
+      "id": "phy-as-practical-viscosity-10",
+      "type": "short",
+      "q": "A student wants to be sure that a steel ball has reached terminal velocity before it passes the first timing mark. Explain why this matters for the calculation of the viscosity, and describe how the student can check it.",
+      "points": [
+        {
+          "text": "Stokes' law and the force balance apply only when the ball moves at constant velocity (forces balanced). If it is still accelerating, the mean speed measured is less than the terminal velocity.",
+          "any": [
+            "constant",
+            "terminal",
+            "balanced",
+            "accelerating",
+            "less than"
+          ]
+        },
+        {
+          "text": "The viscosity would then come out too large, because v is too small in η = 2 r² (ρ − σ) g ÷ (9 v).",
+          "any": [
+            "too large",
+            "too big",
+            "too high",
+            "overestimate",
+            "v is too small",
+            "smaller v",
+            "lower v"
+          ]
+        },
+        {
+          "text": "Check by timing the ball over two or more equal distances below the first mark; equal times show constant speed.",
+          "any": [
+            "equal",
+            "same time",
+            "two intervals",
+            "equal distances",
+            "equal intervals",
+            "third mark",
+            "additional mark",
+            "another mark"
+          ]
+        }
+      ],
+      "model": "The equation for η assumes the forces are balanced and the ball moves at constant velocity. If it is still accelerating its mean speed is lower than the terminal velocity, so v is too small and η is too large. To check, add a third mark an equal distance below and time both intervals; if the times are equal the speed is constant.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "explain",
+      "why": "Two ideas need linking: the speed used in the equation must be the terminal speed, and a slower measured speed gives a larger viscosity. A method for the check earns the last mark."
+    },
+    {
+      "id": "phy-as-practical-viscosity-11",
+      "type": "short",
+      "q": "A student finds that the viscosity of glycerol from the experiment is about 10 % higher than the value in a data book for the temperature of the room. Suggest two possible causes in the experiment and explain how each makes the viscosity too large.",
+      "points": [
+        {
+          "text": "The cylinder was narrow, or the ball fell close to the wall, so the wall added to the drag.",
+          "any": [
+            "wall",
+            "narrow",
+            "close to the side",
+            "off-centre",
+            "off centre",
+            "not central",
+            "not in the middle",
+            "width of the cylinder"
+          ]
+        },
+        {
+          "text": "The extra drag slows the ball, so the measured v is too small and η = 2 r² (ρ − σ) g ÷ (9 v) is too large.",
+          "any": [
+            "extra drag",
+            "slower",
+            "v is too small",
+            "speed is too small",
+            "lower speed",
+            "smaller speed",
+            "too small",
+            "too slow"
+          ]
+        },
+        {
+          "text": "The timing began before the ball reached terminal velocity, or the ball was still accelerating.",
+          "any": [
+            "before terminal",
+            "still accelerating",
+            "not reached terminal",
+            "accelerating",
+            "too early",
+            "not at terminal",
+            "before it reached"
+          ]
+        },
+        {
+          "text": "The mean speed measured is lower than the terminal velocity, so v is too small and η is too large.",
+          "any": [
+            "lower than the terminal",
+            "less than the terminal",
+            "mean speed",
+            "average speed"
+          ]
+        }
+      ],
+      "model": "First, a narrow cylinder or a ball near the wall adds extra drag, so the ball falls more slowly, v is too small and η is too large. Second, if timing began before terminal velocity was reached, the ball was still accelerating, so the mean speed was below the terminal velocity, v was too small and η too large.",
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "suggest",
+      "why": "Each cause needs its effect: a cause that makes the ball fall more slowly than it should makes v too small and so η too large. Other valid causes, such as the glycerol being cooler than assumed, also earn credit if explained."
+    }
+  ]
+}

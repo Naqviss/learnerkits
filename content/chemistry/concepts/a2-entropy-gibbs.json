@@ -1,0 +1,352 @@
+{
+  "id": "a2-entropy-gibbs",
+  "title": "Entropy and Gibbs free energy",
+  "level": "a2",
+  "summary": "Predict the sign of an entropy change, calculate ΔS and ΔG, find the temperature at which a reaction becomes feasible, and explain why a feasible reaction may still not happen.",
+  "sections": [
+    {
+      "heading": "Entropy: counting the ways energy can be shared",
+      "body": "Enthalpy change alone cannot tell you whether a reaction will happen. Ice melts at room temperature even though melting is endothermic, and many exothermic reactions never start. The missing idea is **entropy**, S, which measures how many different ways the particles and their energy can be arranged. The more ways there are, the higher the entropy. Chemists often picture this as 'disorder', but the more precise statement is that entropy rises when energy can be spread over more particles and more energy levels.\n\nEntropy is measured in J K⁻¹ mol⁻¹. Unlike enthalpy of formation, the standard molar entropy S° of an element is not zero. Entropy is zero only for a perfect crystal at 0 K, so every substance at 298 K has a positive value.\n\nTypical values at 298 K show the pattern:\n\n- Solids are low: diamond 2.4, magnesium 33, sodium chloride 72\n- Liquids are higher: water 70\n- Gases are much higher: hydrogen 131, nitrogen 192, oxygen 205, carbon dioxide 214, water vapour 189\n\nEntropy also rises with temperature, because more energy levels become occupied, and it is higher for molecules with more atoms, because there are more ways of storing energy in vibrations and rotations. Methane (186) has more entropy than helium (126) for this reason."
+    },
+    {
+      "heading": "Predicting the sign of ΔS",
+      "body": "You can usually predict whether the entropy change of a reaction, ΔS, is positive or negative without any calculation. Look for these changes, in this order:\n\n- **Change in the number of moles of gas.** This is the biggest effect. More moles of gas on the product side means ΔS is positive; fewer means it is negative. CaCO₃(s) → CaO(s) + CO₂(g) makes one mole of gas from none, so ΔS is strongly positive. 2SO₂(g) + O₂(g) → 2SO₃(g) goes from three moles of gas to two, so ΔS is negative.\n- **Change of state.** Melting, boiling and sublimation increase entropy; freezing, condensing and deposition decrease it. Boiling gives a much larger increase than melting.\n- **Dissolving.** An ionic solid dissolving usually increases entropy, because the ions are free to move and spread through the solution. If the ions are small and highly charged, such as Al³⁺, they can order the surrounding water so strongly that the gain is smaller.\n- **No change in gas moles.** If the number of moles of gas is the same, ΔS is small and its sign is harder to predict; look at the complexity of the molecules or at any solids and liquids that are involved.\n\nWhen you explain your prediction in an exam, state the numbers of moles of gas before and after, and link the result to the number of ways of distributing energy."
+    },
+    {
+      "heading": "Calculating the standard entropy change",
+      "body": "The standard entropy change of a reaction is the difference between the total entropy of the products and of the reactants, each substance counted according to its coefficient in the balanced equation:\n\n**ΔS° = ΣS°(products) − ΣS°(reactants)**\n\nFor N₂(g) + 3H₂(g) → 2NH₃(g), with S° values of 192, 131 and 193 J K⁻¹ mol⁻¹, the products total 2 × 193 = 386 and the reactants total 192 + 3 × 131 = 585, so ΔS° = 386 − 585 = −199 J K⁻¹ mol⁻¹. The sign agrees with the prediction, because four moles of gas become two.\n\nTwo details cost marks. Multiply every S° by its coefficient, and do not give elements a value of zero. The unit is joules, not kilojoules, which becomes important in the next section. This ΔS° describes the system only: the entropy change of the substances in the reaction vessel."
+    },
+    {
+      "heading": "Gibbs free energy decides feasibility",
+      "body": "The second law of thermodynamics says that a process can happen spontaneously only if the **total** entropy change is positive. The total includes the surroundings:\n\n**ΔS(total) = ΔS(system) + ΔS(surroundings)**, where **ΔS(surroundings) = −ΔH ÷ T**\n\nAn exothermic reaction (ΔH negative) releases heat to the surroundings and raises their entropy; the effect is bigger at low temperature. Multiplying through by −T gives the **Gibbs free energy change**:\n\n**ΔG = ΔH − TΔS**, with ΔG = −T × ΔS(total)\n\nA reaction is feasible when ΔG is negative. Use these units every time: ΔH in kJ mol⁻¹, T in kelvin, and ΔS divided by 1000 to convert J K⁻¹ mol⁻¹ into kJ K⁻¹ mol⁻¹. The Haber reaction has ΔH = −92.0 kJ mol⁻¹ and ΔS = −199 J K⁻¹ mol⁻¹, so at 298 K, ΔG = −92.0 − 298 × (−0.199) = −92.0 + 59.3 = −32.7 kJ mol⁻¹. It is feasible at 298 K.\n\nThe signs of ΔH and ΔS give four cases:\n\n- ΔH negative, ΔS positive: ΔG is negative at every temperature, so the reaction is always feasible.\n- ΔH positive, ΔS negative: ΔG is positive at every temperature, so the reaction is never feasible.\n- ΔH negative, ΔS negative: feasible only at low temperatures, where the −TΔS term is small.\n- ΔH positive, ΔS positive: feasible only at high temperatures, where the −TΔS term is large enough to win."
+    },
+    {
+      "heading": "The temperature at which a reaction becomes feasible",
+      "body": "At the changeover temperature ΔG = 0, so ΔH = TΔS and **T = ΔH ÷ ΔS**. Use ΔH in J mol⁻¹, or divide ΔS by 1000 to convert it to kJ.\n\nFor the thermal decomposition CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ mol⁻¹ and ΔS = +160.4 J K⁻¹ mol⁻¹. The reaction is endothermic with a positive ΔS, so it becomes feasible only above T = 178 000 ÷ 160.4 = 1110 K (about 837 °C). Below that temperature the unfavourable enthalpy term wins and limestone does not decompose; above it, the entropy gain from releasing a gas wins.\n\nA graph of ΔG against T is a straight line. Its gradient is −ΔS and its intercept on the ΔG axis is ΔH. For a reaction with positive ΔS the line slopes downwards and crosses zero at the changeover temperature; for negative ΔS it slopes upwards.\n\nThese calculations assume that ΔH and ΔS stay constant as T changes, which is a reasonable approximation but not exact, and they only work while the substances do not change state in the temperature range. This is also why the melting point is given by T = ΔH(fusion) ÷ ΔS(fusion)."
+    },
+    {
+      "heading": "ΔG and K, and why feasible does not mean fast",
+      "body": "The standard free energy change is linked to the equilibrium constant by **ΔG° = −RT ln K**. You need only the sign relationship at first:\n\n- ΔG° negative: K is greater than 1, and the products are favoured at equilibrium.\n- ΔG° = 0: K = 1.\n- ΔG° positive: K is less than 1, and the reactants are favoured at equilibrium. Some products still form, so a positive ΔG° does not mean that nothing happens.\n\nFor a more quantitative link, ΔG° = −32.7 kJ mol⁻¹ at 298 K gives ln K = 32 700 ÷ (8.31 × 298) = 13.2, so K is about 5 × 10⁵. The more negative ΔG°, the larger K.\n\nΔG tells you whether a reaction can happen, never how fast. Diamond turning into graphite has ΔG° = −2.9 kJ mol⁻¹, yet diamonds last because the activation energy is enormous. A mixture of hydrogen and oxygen is stable for years at room temperature even though forming water has a hugely negative ΔG, until a spark supplies the activation energy. Feasibility is also a statement about standard conditions: ΔG changes with concentration and pressure, and the calculation uses ΔH and ΔS values that are really only exact at 298 K. In an exam, say that a reaction is thermodynamically feasible but may be prevented by a high activation energy, and that the rate depends on kinetics."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Entropy change for the combustion of methane",
+      "problem": "Calculate ΔS° for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). Standard entropies (J K⁻¹ mol⁻¹): CH₄(g) 186, O₂(g) 205, CO₂(g) 214, H₂O(l) 70. Explain the sign.",
+      "steps": [
+        "ΣS°(products) = 214 + 2 × 70 = 354",
+        "ΣS°(reactants) = 186 + 2 × 205 = 596",
+        "ΔS° = 354 − 596 = −242 J K⁻¹ mol⁻¹",
+        "The sign is negative because three moles of gas become one mole of gas, and the water formed is a liquid."
+      ],
+      "answer": "−242 J K⁻¹ mol⁻¹"
+    },
+    {
+      "title": "Feasibility at two temperatures",
+      "problem": "For 2NO₂(g) → N₂O₄(g), ΔH = −57 kJ mol⁻¹ and ΔS = −176 J K⁻¹ mol⁻¹. Calculate ΔG at 298 K and at 400 K, and decide whether the reaction is feasible at each temperature.",
+      "steps": [
+        "Convert ΔS: −176 J K⁻¹ mol⁻¹ = −0.176 kJ K⁻¹ mol⁻¹",
+        "At 298 K: ΔG = ΔH − TΔS = −57 − 298 × (−0.176) = −57 + 52.4 = −4.6 kJ mol⁻¹, which is negative, so the reaction is feasible",
+        "At 400 K: ΔG = −57 − 400 × (−0.176) = −57 + 70.4 = +13.4 kJ mol⁻¹, which is positive, so the reaction is not feasible",
+        "Both ΔH and ΔS are negative, so the reaction is feasible only below ΔH ÷ ΔS = 57 000 ÷ 176 = 324 K"
+      ],
+      "answer": "ΔG = −4.6 kJ mol⁻¹ at 298 K (feasible); ΔG = +13.4 kJ mol⁻¹ at 400 K (not feasible)"
+    },
+    {
+      "title": "Decomposition of ammonium chloride",
+      "problem": "NH₄Cl(s) → NH₃(g) + HCl(g) has ΔH = +176 kJ mol⁻¹. Standard entropies (J K⁻¹ mol⁻¹): NH₄Cl(s) 95, NH₃(g) 193, HCl(g) 187. Calculate ΔS° and the temperature above which the reaction becomes feasible.",
+      "steps": [
+        "ΔS° = (193 + 187) − 95 = +285 J K⁻¹ mol⁻¹",
+        "At the changeover, ΔG = 0, so T = ΔH ÷ ΔS",
+        "T = 176 000 J mol⁻¹ ÷ 285 J K⁻¹ mol⁻¹ = 618 K (about 345 °C)",
+        "Above 618 K the −TΔS term outweighs the positive ΔH, so ΔG is negative"
+      ],
+      "answer": "ΔS° = +285 J K⁻¹ mol⁻¹; feasible above about 618 K"
+    }
+  ],
+  "mistakes": [
+    "Mixing units: calculating ΔG = −92.0 − 298 × (−199) = +59 000. → ΔH is in kJ and ΔS is in J. Convert ΔS to kJ K⁻¹ mol⁻¹ by dividing by 1000 (or convert ΔH to J) before using ΔG = ΔH − TΔS.",
+    "Using a temperature in °C in ΔG = ΔH − TΔS or T = ΔH ÷ ΔS. → The equations need kelvin. Add 273 to the Celsius temperature, and convert the final answer back to °C only if asked.",
+    "Giving elements a standard entropy of zero. → Only enthalpies of formation of elements are zero. Every substance at 298 K has a positive S°, and gases have much larger values than solids.",
+    "Writing that a reaction with negative ΔG 'will happen' or 'will be fast'. → ΔG negative means the reaction is thermodynamically feasible. The rate depends on the activation energy, so a feasible reaction may be too slow to see.",
+    "Judging feasibility from ΔS of the system alone, or from ΔH alone. → The total entropy change includes the surroundings, ΔS(surroundings) = −ΔH ÷ T. Use ΔG = ΔH − TΔS, which combines both.",
+    "Forgetting the coefficients when finding ΔS°. → Multiply each S° by its number in the balanced equation, as with 2NH₃ and 3H₂, before adding the totals."
+  ],
+  "glossary": [
+    {
+      "term": "entropy",
+      "definition": "A measure of the number of ways in which the particles of a substance, and their energy, can be arranged. A greater number of arrangements means a higher entropy.",
+      "markScheme": "Link entropy to 'the number of ways of arranging particles and energy' or 'dispersal of energy'. 'Disorder' alone is accepted by some boards but a reference to the distribution of energy is safer."
+    },
+    {
+      "term": "standard molar entropy",
+      "definition": "The entropy of one mole of a substance in its standard state at 298 K and standard pressure, in J K⁻¹ mol⁻¹.",
+      "markScheme": "Say 'one mole of a substance' and 'standard conditions'. State the unit as J K⁻¹ mol⁻¹ and do not say it is zero for elements."
+    },
+    {
+      "term": "Gibbs free energy change",
+      "definition": "ΔG = ΔH − TΔS. A reaction is thermodynamically feasible when ΔG is zero or negative.",
+      "markScheme": "Give the equation with T in kelvin and state that a negative ΔG means the reaction is feasible. Do not say that it means the reaction is fast."
+    },
+    {
+      "term": "total entropy change",
+      "definition": "The sum of the entropy change of the system and the entropy change of the surroundings. It must be positive for a spontaneous change.",
+      "markScheme": "Write ΔS(total) = ΔS(system) + ΔS(surroundings) and quote ΔS(surroundings) = −ΔH ÷ T when asked for the surroundings."
+    },
+    {
+      "term": "thermodynamically feasible",
+      "definition": "A reaction with a negative free energy change under the stated conditions, so that the products are favoured over the reactants.",
+      "markScheme": "Say 'ΔG is negative' or 'total entropy change is positive'. Add that feasibility says nothing about the rate of reaction, and mention activation energy if asked about a feasible reaction that does not occur."
+    },
+    {
+      "term": "changeover temperature",
+      "definition": "The temperature at which ΔG = 0, found from T = ΔH ÷ ΔS. A reaction with positive ΔH and positive ΔS is feasible above it, and one with negative ΔH and negative ΔS is feasible below it.",
+      "markScheme": "Use kelvin, keep ΔH and ΔS in matching energy units, and state whether the reaction is feasible above or below the temperature."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-entropy-gibbs-01",
+      "type": "mcq",
+      "q": "Which change has the most positive entropy change, ΔS?",
+      "options": [
+        "2NO₂(g) → N₂O₄(g)",
+        "CaCO₃(s) → CaO(s) + CO₂(g)",
+        "H₂O(g) → H₂O(l)",
+        "N₂(g) + 3H₂(g) → 2NH₃(g)"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The decomposition makes one mole of gas from a solid, so the number of ways of arranging energy rises sharply. The other three changes all reduce the number of moles of gas or condense a gas to a liquid, so their entropy changes are negative. Choosing H₂O(g) → H₂O(l) is a sign slip: condensing a gas makes the entropy fall, not rise."
+    },
+    {
+      "id": "a2-entropy-gibbs-02",
+      "type": "mcq",
+      "q": "Which reaction has a negative entropy change, ΔS?",
+      "options": [
+        "2H₂O₂(l) → 2H₂O(l) + O₂(g)",
+        "NH₄Cl(s) → NH₃(g) + HCl(g)",
+        "2SO₂(g) + O₂(g) → 2SO₃(g)",
+        "C(s) + H₂O(g) → CO(g) + H₂(g)"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Three moles of gas become two moles of gas, so entropy falls. Each of the other reactions produces more moles of gas than it uses, so ΔS is positive. The tempting last option has two reactant species and two product species, but only one mole of gas on the left and two on the right, so counting species instead of moles of gas leads to the wrong sign."
+    },
+    {
+      "id": "a2-entropy-gibbs-03",
+      "type": "mcq",
+      "q": "Which statement about standard molar entropy, S°, at 298 K is correct?",
+      "options": [
+        "Water vapour has a greater S° than liquid water",
+        "Every element in its standard state has S° = 0",
+        "S° of a substance decreases as the temperature is raised",
+        "Solid sodium chloride has a greater S° than the same amount of its ions in aqueous solution"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Gases have far more ways of arranging energy than liquids, so S° of water vapour (189) is much greater than that of the liquid (70). Elements are not given a standard entropy of zero; that convention applies only to enthalpies of formation. Entropy rises with temperature, and ions free to move in solution have more entropy than a fixed crystal lattice."
+    },
+    {
+      "id": "a2-entropy-gibbs-04",
+      "type": "numeric",
+      "q": "Calculate ΔS° for N₂(g) + 3H₂(g) → 2NH₃(g). Standard entropies (J K⁻¹ mol⁻¹): N₂ 192, H₂ 131, NH₃ 193. Include the sign.",
+      "answer": -199.0,
+      "unit": "J K⁻¹ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔS° = ΣS°(products) − ΣS°(reactants)",
+        "Products: 2 × 193 = 386; reactants: 192 + 3 × 131 = 585",
+        "ΔS° = 386 − 585 = −199 J K⁻¹ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Multiplying each S° by its coefficient is the main step. The negative sign is expected because four moles of gas become two. Forgetting the coefficient of H₂ gives 386 − 323 = +63, which has the wrong sign.",
+      "hints": [
+        "Use the coefficients in the balanced equation.",
+        "Products minus reactants."
+      ]
+    },
+    {
+      "id": "a2-entropy-gibbs-05",
+      "type": "numeric",
+      "q": "The synthesis of ammonia has ΔH = −92.0 kJ mol⁻¹ and ΔS = −199 J K⁻¹ mol⁻¹. Calculate ΔG at 298 K, in kJ mol⁻¹, to three significant figures.",
+      "answer": -32.698,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Convert ΔS to kJ: −199 J K⁻¹ mol⁻¹ = −0.199 kJ K⁻¹ mol⁻¹",
+        "ΔG = ΔH − TΔS = −92.0 − 298 × (−0.199)",
+        "ΔG = −92.0 + 59.3 = −32.7 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The units are the trap: ΔS must be divided by 1000 before using it with a ΔH in kJ. Leaving it in J gives an answer near +59 000, which is not a sensible free energy change. The negative result shows the reaction is feasible at 298 K, even though ΔS is negative, because the enthalpy term is large enough.",
+      "hints": [
+        "Change J K⁻¹ mol⁻¹ to kJ K⁻¹ mol⁻¹ first.",
+        "Subtract TΔS from ΔH."
+      ]
+    },
+    {
+      "id": "a2-entropy-gibbs-06",
+      "type": "mcq",
+      "q": "A reaction has ΔH = −46 kJ mol⁻¹ and ΔS = −120 J K⁻¹ mol⁻¹. Which statement is correct?",
+      "options": [
+        "It is feasible at all temperatures",
+        "It is feasible only above about 383 K",
+        "It is not feasible at any temperature",
+        "It is feasible only below about 383 K"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "With both ΔH and ΔS negative, ΔG = ΔH − TΔS = −46 + 0.120T becomes positive above T = 46 ÷ 0.120 = 383 K. At low temperature the enthalpy term wins and ΔG is negative. Choosing 'above 383 K' confuses this case with the one where ΔH and ΔS are both positive."
+    },
+    {
+      "id": "a2-entropy-gibbs-07",
+      "type": "numeric",
+      "q": "Calculate the temperature, in K, above which the decomposition CaCO₃(s) → CaO(s) + CO₂(g) becomes feasible. ΔH = +178 kJ mol⁻¹. Standard entropies (J K⁻¹ mol⁻¹): CaCO₃ 92.9, CaO 39.7, CO₂ 213.6.",
+      "answer": 1109.725686,
+      "unit": "K",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "ΔS° = (39.7 + 213.6) − 92.9 = +160.4 J K⁻¹ mol⁻¹",
+        "At the changeover ΔG = 0, so T = ΔH ÷ ΔS",
+        "T = 178 000 ÷ 160.4 = 1110 K (about 837 °C)"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "First find ΔS° (positive, because a gas is made), then set ΔG = 0 using matching units. Using ΔH in kJ with ΔS in J gives 1.11, which is not a plausible temperature. Above 1110 K the entropy term outweighs the positive ΔH.",
+      "hints": [
+        "Find ΔS° from the entropies first.",
+        "Set ΔG = 0 and rearrange to T = ΔH ÷ ΔS.",
+        "Convert 178 kJ to J."
+      ]
+    },
+    {
+      "id": "a2-entropy-gibbs-08",
+      "type": "numeric",
+      "q": "The synthesis of ammonia at 298 K has ΔH = −92.0 kJ mol⁻¹ and an entropy change of the system ΔS(system) = −199 J K⁻¹ mol⁻¹. Calculate the total entropy change, in J K⁻¹ mol⁻¹.",
+      "answer": 109.7248322,
+      "unit": "J K⁻¹ mol⁻¹",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "ΔS(surroundings) = −ΔH ÷ T = +92 000 J mol⁻¹ ÷ 298 K = +308.7 J K⁻¹ mol⁻¹",
+        "ΔS(total) = ΔS(system) + ΔS(surroundings) = −199 + 308.7",
+        "ΔS(total) = +110 J K⁻¹ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The system loses entropy, but the heat released raises the entropy of the surroundings by more, so the total is positive and the reaction is feasible. The answer agrees with ΔG = −T × ΔS(total) = −298 × 0.110 = −32.7 kJ mol⁻¹. Forgetting to convert ΔH to joules gives a surroundings value of only 0.31.",
+      "hints": [
+        "ΔS(surroundings) = −ΔH ÷ T, with ΔH in joules.",
+        "Add the system and the surroundings."
+      ]
+    },
+    {
+      "id": "a2-entropy-gibbs-09",
+      "type": "mcq",
+      "q": "A reaction has ΔG° = +25 kJ mol⁻¹ at 298 K. Which statement about its equilibrium constant is correct?",
+      "options": [
+        "K is less than 1, but some products are still present at equilibrium",
+        "K is greater than 1, because the reaction needs energy",
+        "K = 1, because ΔG° is not zero",
+        "K = 0, so no products form at all"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A positive ΔG° means the products are less stable than the reactants, so K is less than 1. The relationship ΔG° = −RT ln K means that K is small but never exactly zero, so there will be a small amount of product. Saying that no reaction takes place confuses an unfavourable equilibrium position with a complete absence of reaction."
+    },
+    {
+      "id": "a2-entropy-gibbs-10",
+      "type": "short",
+      "q": "Calcium carbonate does not decompose at room temperature but does decompose at 1200 K, although the reaction CaCO₃(s) → CaO(s) + CO₂(g) has the same ΔH and ΔS at both temperatures. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "ΔH is positive (endothermic) and ΔS is positive (a gas is produced).",
+          "any": [
+            "positive",
+            "endothermic",
+            "gas"
+          ]
+        },
+        {
+          "text": "ΔG = ΔH − TΔS: at low temperature the TΔS term is too small, so ΔG is positive and the reaction is not feasible.",
+          "any": [
+            "δg",
+            "tδs",
+            "δg",
+            "positive",
+            "not feasible"
+          ]
+        },
+        {
+          "text": "At high temperature TΔS becomes larger than ΔH, so ΔG becomes negative and the reaction is feasible.",
+          "any": [
+            "negative",
+            "feasible",
+            "larger than"
+          ]
+        }
+      ],
+      "model": "The reaction is endothermic with a positive entropy change because a gas is formed. In ΔG = ΔH − TΔS, the TΔS term is small at room temperature, so ΔG is positive and the reaction is not feasible. At high temperature TΔS grows until it is larger than ΔH, so ΔG is negative and the decomposition is feasible.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three points earn the marks: the signs of ΔH and ΔS, the use of ΔG = ΔH − TΔS, and the idea that the TΔS term grows with temperature. A common slip is to say that the reaction needs heat to 'start' it, which is about activation energy, not feasibility."
+    },
+    {
+      "id": "a2-entropy-gibbs-11",
+      "type": "short",
+      "q": "The reaction between diamond and oxygen has a negative ΔG at 298 K, but diamonds do not burn in air at room temperature. Explain why a reaction with a negative ΔG may not occur.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A negative ΔG shows only that the reaction is thermodynamically feasible; it says nothing about the rate.",
+          "any": [
+            "feasible",
+            "thermodynamic",
+            "rate",
+            "kinetic"
+          ]
+        },
+        {
+          "text": "The activation energy is very high, so at room temperature too few particles have enough energy to react (the rate is effectively zero).",
+          "any": [
+            "activation energy",
+            "high",
+            "too few",
+            "enough energy"
+          ]
+        }
+      ],
+      "model": "ΔG gives only the thermodynamic feasibility of a reaction, not its rate. The reaction of diamond with oxygen has a very high activation energy, so at room temperature almost no collisions have enough energy to break the bonds, and the rate is effectively zero.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners want the contrast between thermodynamic feasibility (ΔG) and kinetics (activation energy). Saying that the reaction 'does not happen because ΔG is positive' would be wrong, since the ΔG is negative here."
+    }
+  ]
+}

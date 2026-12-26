@@ -1,0 +1,394 @@
+{
+  "id": "phy-a2-practical-oscillation-frequency",
+  "title": "Core practical: oscillation frequency",
+  "level": "a2",
+  "summary": "Investigate the period of a pendulum or a mass on a spring, plot T² against l or m to find g or k, and deal with the timing and measurement uncertainties.",
+  "sections": [
+    {
+      "heading": "The physics behind the two oscillators",
+      "body": "A **simple pendulum** is a small, dense bob on a light, inextensible string. For small angles of swing its period is\n\n**T = 2π √(l ÷ g)**\n\nwhere l is the distance from the pivot to the centre of mass of the bob and g is the gravitational field strength. A **mass on a spring** hanging vertically has a period\n\n**T = 2π √(m ÷ k)**\n\nwhere m is the mass and k is the spring constant. Both equations come from simple harmonic motion, in which the acceleration is proportional to the displacement and directed towards the equilibrium position. The frequency is f = 1 ÷ T.\n\nSquaring both equations gives straight-line forms with T² on the vertical axis: T² = (4π² ÷ g) l for the pendulum and T² = (4π² ÷ k) m for the spring. The gradient of the first is 4π² ÷ g, which gives g = 4π² ÷ gradient. The gradient of the second is 4π² ÷ k, so k = 4π² ÷ gradient. In both, the line should pass through the origin. For a real spring the line has a positive intercept on the T² axis, because the spring itself has mass and about one third of it moves with the load, so the effective mass is m + m(spring) ÷ 3.\n\nThe pendulum equation has two surprising features: the period does not depend on the mass of the bob, and for small angles it does not depend on the amplitude. You can test both, but you should expect no trend. The spring equation has no g in it, so the oscillations of a spring in a lift or on the Moon would have the same period."
+    },
+    {
+      "heading": "Method for the pendulum",
+      "body": "Clamp the string between two small pieces of wood or cork, so that the pivot point is fixed and the string cannot slide, and hang a small, dense bob. The length l is the distance from the pivot to the centre of the bob. Measure it with a metre rule to the top of the bob and add the radius of the bob, found from its diameter with a micrometer or calipers. Pull the bob aside by a small angle (about 10° or less, so a horizontal displacement of roughly one-sixth of the length) and release it without pushing, so that it swings in a single plane and does not spin or trace an ellipse.\n\nPlace a fiducial marker, such as a pin, behind the string at the equilibrium position and time 20 complete oscillations, starting the count at zero as the bob passes the marker. Timing at the centre is best, because the bob moves fastest there and spends the least time near the marker, so the moment of crossing is the clearest. Divide the total time by 20 to get T. Repeat the timing and take a mean. Then change l in steps from about 0.20 m to 1.00 m, with at least six lengths, keeping the same bob, the same small angle and the same way of timing.\n\nThe independent variable is l, the dependent variable is T, and the controls are the bob, the amplitude (small), the same pivot and the same place."
+    },
+    {
+      "heading": "Method for the mass on a spring",
+      "body": "Hang a spring from a rigid clamp and attach a hanger. For the lightest load the spring should be stretched slightly so that its coils do not touch, since touching coils would change the effective spring constant. Add masses in equal steps, for example from 100 g to 500 g, and for each mass pull the load down about 2 cm or 3 cm, release, and time 20 oscillations. Use a fiducial marker at the equilibrium position and check the load moves vertically, because a sideways swing mixes pendulum motion into the oscillation. Take the mean of repeated timings, divide by 20 to give T, calculate T² and plot it against m.\n\nThe gradient gives k. If the line has a positive intercept on the T² axis, it shows the spring's own mass. The intercept on the m axis is −m(spring) ÷ 3. For a large range of masses make sure that the spring is never stretched beyond its limit of proportionality, because then it no longer obeys Hooke's law and the motion is not simple harmonic."
+    },
+    {
+      "heading": "Processing the data and uncertainties",
+      "body": "Calculate T from each total time, then T². The percentage uncertainty in T² is twice that in T. If the timing uncertainty in the total of 20 oscillations is ±0.2 s (reaction time) and the total is 32.3 s, the percentage uncertainty in T is 0.2 ÷ 32.3 = 0.62%, and that in T² is 1.2%. For short lengths the percentage uncertainty in l is larger, for example ±0.002 m on 0.200 m is 1%. Draw error bars on the T² points, a best-fit line, and a worst-acceptable line. Find the gradient with a large triangle, then g = 4π² ÷ gradient, with the same percentage uncertainty as the gradient. Compare g with 9.81 m s⁻²: if the accepted value lies within the range, the result is consistent.\n\nA line that does not pass through the origin is informative. If l was measured to the top of the bob, so that l measured is shorter than the true length by the bob's radius r, then T² = (4π² ÷ g)(l + r), which has the same gradient but a positive intercept on the T² axis, (4π² ÷ g) r. The gradient still gives the right g, which is why drawing a graph is better than calculating g from a single reading, where such an error would make g too low. For the spring, the intercept shows the effect of the spring's mass.\n\nIt is also good to test that T is independent of mass and amplitude: at one fixed length, time the period for two or three different bobs and for two or three different small amplitudes, and check that the changes are smaller than the uncertainty."
+    },
+    {
+      "heading": "Evaluating the experiment",
+      "body": "The biggest uncertainty is usually the timing, and counting a large number of oscillations reduces it. Other sources of error are:\n\n- **Parallax and judging the equilibrium position.** Use a fiducial marker and look at it at the same height as the bob, and perhaps record a video with a scale, or use a light gate connected to a data logger that records the period directly.\n- **Large amplitude.** At 30°, T is about 1.7% longer than the small-angle value, and at 10° only 0.2%, so keep the angle small (a systematic error).\n- **Length measurement.** Measuring to the top of the bob instead of its centre gives an intercept on the graph. A pivot that slips as the string moves changes l during the swing.\n- **Damping.** Air resistance reduces the amplitude but has almost no effect on the period. A bob with a large surface area changes the result more, so use a small, dense bob.\n- **String that stretches**, or a bob with a large radius compared with the length, so that the string is no longer a good model of a point mass on a light string.\n\nThe safety points are modest: clamp the stand firmly to the bench with a G-clamp so that it cannot topple, keep feet away from the area below hanging masses (a tray of sand or a cushion can catch them), and take care with trailing strings."
+    }
+  ],
+  "worked": [
+    {
+      "title": "g from a single length",
+      "problem": "A pendulum has length l = 0.800 m (measured to the centre of the bob). 20 oscillations take 35.9 s. Calculate T and g.",
+      "steps": [
+        "T = 35.9 ÷ 20 = 1.795 s",
+        "T = 2π √(l ÷ g), so g = 4π² l ÷ T²",
+        "g = 4π² × 0.800 ÷ 1.795² = 31.58 ÷ 3.222",
+        "g = 9.80 m s⁻²"
+      ],
+      "answer": "T = 1.795 s (1.80 s to 3 significant figures), g = 9.80 m s⁻²"
+    },
+    {
+      "title": "Spring constant from the period",
+      "problem": "A 0.250 kg mass hangs from a spring. 15 oscillations take 9.4 s. Calculate the spring constant.",
+      "steps": [
+        "T = 9.4 ÷ 15 = 0.627 s",
+        "T = 2π √(m ÷ k), so k = 4π² m ÷ T²",
+        "k = 4π² × 0.250 ÷ 0.627² = 9.870 ÷ 0.3927",
+        "k = 25.1 N m⁻¹"
+      ],
+      "answer": "25.1 N m⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Timing one swing, because the period is the time for one swing. → One swing of about 1 s has an uncertainty of 0.2 s from reaction time, or 20%. Time 20 oscillations and divide: the same 0.2 s is then only about 0.6% of the total.",
+    "Counting an oscillation as the time for the bob to go from one side to the other. → A complete oscillation is there and back again, returning to the same position moving in the same direction. Counting half-swings makes T too short by half.",
+    "Plotting T against l and expecting a straight line. → T ∝ √l, so T against l is a curve. Plot T² against l, which is a straight line through the origin with gradient 4π² ÷ g.",
+    "Using a large amplitude to make the swings easier to time. → The formula T = 2π √(l ÷ g) holds only for small angles (about 10° or less). A larger amplitude makes T slightly longer and the result a systematic error.",
+    "The period of a pendulum depends on the mass of the bob. → T = 2π √(l ÷ g) has no mass in it. A heavier bob has the same period, although a denser one is less affected by air resistance.",
+    "Taking l as the length of the string alone. → l is measured from the pivot to the centre of mass of the bob, so the radius of the bob must be added. Leaving it out does not change the gradient of the T² against l graph, but gives a positive intercept."
+  ],
+  "glossary": [
+    {
+      "term": "period",
+      "definition": "The time taken for one complete oscillation, T, in seconds; the frequency is f = 1 ÷ T.",
+      "markScheme": "\"Time for one complete oscillation\" (a full cycle). \"Time for one swing\" is ambiguous and may lose the mark."
+    },
+    {
+      "term": "simple harmonic motion",
+      "definition": "Oscillation in which the acceleration is proportional to the displacement from the equilibrium position and is always directed towards it.",
+      "markScheme": "Both the proportionality and the direction (towards equilibrium, or the minus sign) are needed."
+    },
+    {
+      "term": "fiducial marker",
+      "definition": "A fixed reference mark, placed at the equilibrium position, against which the position of a moving object is judged when timing.",
+      "markScheme": "Say it is a fixed marker at the centre of the oscillation used to judge when the object passes, which reduces the timing error."
+    },
+    {
+      "term": "small-angle approximation",
+      "definition": "The condition, an amplitude of about 10° or less, for which a pendulum's motion is simple harmonic and its period is independent of amplitude.",
+      "markScheme": "Give the size of the angle (about 10° or less) and state that the period is then independent of amplitude."
+    },
+    {
+      "term": "effective mass of a spring",
+      "definition": "The extra mass, about one third of the spring's own mass, that must be added to the load because part of the spring itself moves.",
+      "markScheme": "Quote one third of the mass of the spring and link it to a positive intercept on the T² axis."
+    }
+  ],
+  "practical": {
+    "title": "Investigating the period of a simple pendulum (and a mass on a spring) to find g and k",
+    "steps": [
+      {
+        "do": "Fix a stand firmly to the bench with a G-clamp. Clamp the end of a 1.2 m string between two small pieces of wood or cork so that the pivot is fixed, and attach a small, dense bob. Place a pin on a second stand, behind the string, as a fiducial marker at the equilibrium position.",
+        "why": "A clamped pivot cannot slide and so does not change the length during the swing. A dense bob is less affected by air resistance, and the marker gives a clear reference for timing."
+      },
+      {
+        "do": "Measure the length from the pivot to the top of the bob with a metre rule (resolution 1 mm). Measure the diameter of the bob with a micrometer and add half of it to find l to the centre of mass. Set the first length to about 1.00 m.",
+        "why": "l in T = 2π √(l ÷ g) is to the centre of mass, so measuring only to the top would introduce a systematic error."
+      },
+      {
+        "do": "Pull the bob aside by about one-sixth of the length (an angle of about 10° or less) and release it from rest without pushing, so that it swings in one plane.",
+        "why": "The small-angle condition makes the motion simple harmonic, and releasing from rest prevents the bob from tracing an ellipse."
+      },
+      {
+        "do": "Start a stopwatch as the bob passes the marker, counting that pass as zero, and stop it after 20 complete oscillations. Repeat twice more and find the mean of the three times; divide by 20 to give T.",
+        "why": "Timing 20 oscillations makes the reaction-time uncertainty (about 0.2 s) a small fraction of the total, and timing at the centre, where the bob is fastest, gives the sharpest start and finish."
+      },
+      {
+        "do": "Shorten the string in steps to give at least six lengths from 1.00 m down to about 0.20 m, using the same bob and a small amplitude each time, and record l, the total time and T each time.",
+        "why": "A wide range with at least six values gives a gradient with a small uncertainty and shows if the points are not on a straight line."
+      },
+      {
+        "do": "Calculate T² for each length and plot T² (vertical) against l (horizontal). The percentage uncertainty in T² is twice that in T, so draw error bars. Draw the best-fit line and a worst-acceptable line, and find the gradient using a large triangle.",
+        "why": "T² = (4π² ÷ g) l is a straight line through the origin, so the gradient is 4π² ÷ g and the worst-acceptable line gives the uncertainty."
+      },
+      {
+        "do": "Calculate g = 4π² ÷ gradient and its percentage uncertainty. Compare it with 9.81 m s⁻² to see whether the accepted value lies in the range. If the line has a non-zero intercept, find what it shows (for example the radius of the bob if l was measured to the top).",
+        "why": "A comparison tests the method, and an intercept shows a systematic error in l, which does not alter the gradient."
+      },
+      {
+        "do": "For a spring version, hang a spring from a clamp, add 100 g to 500 g in 100 g steps, displace about 2 cm to 3 cm, time 20 oscillations for each, and plot T² against m. Find k = 4π² ÷ gradient.",
+        "why": "T² = (4π² ÷ k) m, and a small amplitude keeps the spring within Hooke's law with the coils separate; any positive intercept is caused by the spring's own mass."
+      },
+      {
+        "do": "Keep feet clear of the area under any hanging mass, put a tray of sand or a cushion under it, and keep the clamp stand secured to the bench.",
+        "why": "A mass that falls from a clamp can hurt, and a tall stand may topple if it is not fixed."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-oscillation-frequency-01",
+      "type": "mcq",
+      "q": "Why is the time for 20 oscillations measured, rather than the time for a single oscillation?",
+      "options": [
+        "The period of a pendulum is longer when it is measured over many oscillations",
+        "It removes the zero error of the stopwatch",
+        "The reaction-time uncertainty is then a much smaller percentage of the measured time",
+        "It makes the amplitude of the swing larger, which is easier to see"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A fixed uncertainty of about 0.2 s is a far smaller fraction of 20 oscillations than of one. The timing does not change the period, and repeating a measurement does not remove a zero error. A systematic zero error is not reduced by counting more oscillations."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-02",
+      "type": "mcq",
+      "q": "A student measures the length of a pendulum from the pivot to the top of the bob, not to its centre, and plots T² against this length. Compared with the correct graph, what does the line look like?",
+      "options": [
+        "It has a smaller gradient and passes through the origin",
+        "It has the same gradient but a positive intercept on the T² axis",
+        "It has the same gradient but a negative intercept on the T² axis",
+        "It has a larger gradient and passes through the origin"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The measured length is too short by the bob's radius r, so T² = (4π² ÷ g)(l measured + r). The gradient is unchanged and the intercept is positive. The tempting alternative with a negative intercept has the sign the wrong way round."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-03",
+      "type": "mcq",
+      "q": "The mass on a vertical spring is increased from 0.20 kg to 0.80 kg. By what factor does the period change?",
+      "options": [
+        "It doubles",
+        "It is multiplied by 4",
+        "It is multiplied by √2",
+        "It is halved"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "T ∝ √m, and the mass has increased by a factor of 4, so T increases by √4 = 2. A factor of 4 comes from treating T as proportional to m."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-04",
+      "type": "numeric",
+      "q": "A student times 20 oscillations of a mass on a spring and records 11.3 s. Calculate the period of the oscillation.",
+      "answer": 0.5650000000000001,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = total time ÷ number of oscillations",
+        "T = 11.3 ÷ 20",
+        "T = 0.565 s"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the total time by the number of oscillations."
+      ],
+      "why": "The period is the total time divided by the number of complete oscillations. Dividing by 21 or 19 is a common miscounting slip (it is easy to count the starting position as zero or as one)."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-05",
+      "type": "numeric",
+      "q": "A student plots T² (in s²) against l (in m) for a simple pendulum. Two points on the best-fit line are (0.300, 1.22) and (1.000, 4.05). Use T = 2π √(l ÷ g) to calculate g.",
+      "answer": 9.764979619452367,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (4.05 − 1.22) ÷ (1.000 − 0.300) = 4.04 s² m⁻¹",
+        "T² = (4π² ÷ g) l, so gradient = 4π² ÷ g",
+        "g = 4π² ÷ 4.043 = 9.76 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Square the equation to find what the gradient equals.",
+        "Find the gradient from the two points."
+      ],
+      "why": "Take the gradient from two points on the line, not from data points, then g = 4π² ÷ gradient. Using g = gradient (or 2π ÷ gradient) are the typical slips."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-06",
+      "type": "numeric",
+      "q": "A graph of T² (in s²) against m (in kg) for a mass on a spring is a straight line with a gradient of 1.62 s² kg⁻¹. Use T = 2π √(m ÷ k) to calculate the spring constant k.",
+      "answer": 24.369393582936684,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m",
+        "kg s⁻²"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T² = (4π² ÷ k) m, so the gradient = 4π² ÷ k",
+        "k = 4π² ÷ gradient = 39.48 ÷ 1.62",
+        "k = 24.4 N m⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which quantity is the gradient equal to?",
+        "Rearrange 4π² ÷ k = gradient."
+      ],
+      "why": "The gradient of the T² against m graph is 4π² ÷ k, so k is 4π² divided by it. Using the gradient itself as 4π² k gives a very different number."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-07",
+      "type": "numeric",
+      "q": "A student calculates g using g = 4π² l ÷ T² with l = 0.650 ± 0.002 m. The time for 20 oscillations is 32.3 ± 0.2 s. Calculate the percentage uncertainty in g.",
+      "answer": 1.546082400571565,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in l = 0.002 ÷ 0.650 × 100 = 0.31%",
+        "Percentage uncertainty in T = 0.2 ÷ 32.3 × 100 = 0.62% (the division by 20 does not change it)",
+        "T is squared, so the percentage uncertainty in T² = 2 × 0.62 = 1.24%",
+        "Percentage uncertainty in g = 0.31 + 1.24 = 1.55%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the percentage uncertainty in l and in T.",
+        "T² doubles the percentage uncertainty in T.",
+        "Add percentage uncertainties for a quotient."
+      ],
+      "why": "The percentage uncertainty in T is doubled because of the square, and added to that in l. The timing is the larger contribution, about four times the contribution from l. Forgetting the doubling gives about 0.9%."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-08",
+      "type": "numeric",
+      "q": "A student measures the length l of a pendulum to the top of the bob, not to its centre. Her graph of T² (in s²) against l (in m) has a best-fit line through (0.200, 0.865) and (1.000, 4.085). Calculate the radius of the bob in centimetres.",
+      "answer": 1.490683229813666,
+      "unit": "cm",
+      "tolerance": 0.03,
+      "sf": 3,
+      "working": [
+        "Gradient = (4.085 − 0.865) ÷ (1.000 − 0.200) = 4.025 s² m⁻¹",
+        "Intercept on the T² axis = 0.865 − 4.025 × 0.200 = 0.0600 s²",
+        "T² = (4π² ÷ g)(l + r), so intercept = gradient × r",
+        "r = 0.0600 ÷ 4.025 = 0.0149 m = 1.49 cm"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rewrite T² = (4π² ÷ g)(l + r) in the form y = m x + c.",
+        "Find the gradient, then the intercept on the T² axis.",
+        "The intercept equals the gradient multiplied by r."
+      ],
+      "why": "The intercept divided by the gradient gives the missing length, which is the radius of the bob (about 1.5 cm). The intercept alone is in s², not a length, so it must be divided by the gradient."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-09",
+      "type": "short",
+      "q": "Describe how you would use a simple pendulum to obtain a value for g, including how you would reduce the main sources of uncertainty.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Measure l from the pivot to the centre of the bob (using a metre rule, and the diameter of the bob) for at least six different lengths.",
+          "any": [
+            "centre of the bob",
+            "centre of mass",
+            "at least six",
+            "different lengths",
+            "metre rule"
+          ]
+        },
+        {
+          "text": "Time 20 oscillations for each length using a fiducial marker at the equilibrium position, with a small angle (10° or less), and repeat to get a mean.",
+          "any": [
+            "20 oscillations",
+            "twenty",
+            "fiducial",
+            "marker",
+            "small angle",
+            "10°",
+            "repeat and",
+            "take a mean",
+            "average"
+          ]
+        },
+        {
+          "text": "Calculate T and T² and plot T² against l.",
+          "any": [
+            "t² against l",
+            "t² vs l",
+            "t² on",
+            "plot t²",
+            "t² and l"
+          ]
+        },
+        {
+          "text": "g = 4π² ÷ gradient of the line of best fit.",
+          "any": [
+            "4π² ÷ gradient",
+            "4π²/gradient",
+            "4π² / gradient",
+            "g = 4π²",
+            "4pi"
+          ]
+        }
+      ],
+      "model": "Measure the length l from the pivot to the centre of the bob for at least six lengths between about 0.20 m and 1.00 m. For each, displace the bob by a small angle of about 10° or less, release it, and time 20 oscillations as the bob passes a fiducial marker at the equilibrium position. Repeat and take a mean, then calculate T. Plot T² against l, draw the line of best fit and find its gradient, which is 4π² ÷ g, so that g = 4π² ÷ gradient.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Marks are for the measurement of l, the timing method that reduces uncertainty, the graph of T² against l and the use of the gradient. Single readings of a short pendulum would not score on the timing mark."
+    },
+    {
+      "id": "phy-a2-practical-oscillation-frequency-10",
+      "type": "short",
+      "q": "Explain why the amplitude of oscillation should be kept small in (a) a simple pendulum experiment and (b) a vertical mass–spring experiment.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Pendulum: T = 2π √(l ÷ g) is valid only for small angles (about 10° or less); at larger angles the period is longer and depends on amplitude.",
+          "any": [
+            "small angle",
+            "10°",
+            "valid only",
+            "not simple harmonic",
+            "approximation",
+            "depends on amplitude",
+            "not independent of amplitude"
+          ]
+        },
+        {
+          "text": "Spring: a small amplitude keeps the spring within its limit of proportionality (Hooke's law), with the coils not touching and the load not swinging sideways, so the motion stays simple harmonic.",
+          "any": [
+            "hooke",
+            "limit of proportionality",
+            "coils",
+            "sideways"
+          ]
+        }
+      ],
+      "model": "A pendulum obeys T = 2π √(l ÷ g) only for small angles, about 10° or less. At large angles the restoring force is no longer proportional to the displacement, so the motion is not simple harmonic and the period depends on the amplitude. For a spring, a small amplitude means that the extension stays within the limit of proportionality, so that Hooke's law holds, the coils never touch and the load does not swing from side to side. In each case the motion remains simple harmonic.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "One mark for each experiment, with a physical reason. \"It is easier to count\" is not a reason."
+    }
+  ]
+}

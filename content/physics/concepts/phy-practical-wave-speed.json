@@ -1,0 +1,454 @@
+{
+  "id": "phy-practical-wave-speed",
+  "title": "Core practical: wave speed, frequency and wavelength",
+  "level": "igcse",
+  "summary": "Measure the frequency, wavelength and speed of waves on water, in air and on a spring, and use v = f × λ and v = distance ÷ time with sensible apparatus.",
+  "sections": [
+    {
+      "heading": "Wave speed, frequency and wavelength",
+      "body": "Three quantities describe a regular wave. The **wavelength** λ is the distance from one point on the wave to the next identical point, for example from one crest to the next, measured in metres. The **frequency** f is the number of complete waves passing a point each second, measured in hertz (Hz). The **wave speed** v is the distance that the wave pattern travels each second, in m s⁻¹. They are linked by the **wave equation**\n\n**v = f × λ**\n\nwhich can be rearranged to f = v ÷ λ and λ = v ÷ f. If a wave source produces f waves each second, each of length λ, the wave advances by f × λ in one second, which is its speed. The speed can also be found from the definition v = distance ÷ time, by timing the wave over a measured distance.\n\nFor a given type of wave in a given medium, the speed is fixed by the medium and its conditions, not by how the wave is generated. If you raise the frequency, the wavelength must shrink so that f × λ stays the same. For ripples on water, the speed depends on the depth of the water, which therefore has to be a control variable. Sound travels at about 330 m s⁻¹ in air, around 1500 m s⁻¹ in water and about 5000 m s⁻¹ in steel, so it is generally fastest in solids and slowest in gases. In this core practical you measure the speed of waves in a fluid (ripples on water), in air (sound) and, if there is time, on a stretched spring or rope."
+    },
+    {
+      "heading": "Method 1: ripples in a ripple tank",
+      "body": "A ripple tank holds a shallow layer of water, with a lamp above and a white screen or sheet of paper below. A motor-driven bar or dipper makes straight waves. The crests act as lenses, so the screen shows a pattern of bright and dark lines, one pair for each wavelength. The motor's frequency is read from its setting or checked by counting.\n\nThe pattern moves too fast to measure, so it is \"frozen\" with a **strobe light** that flashes at the same frequency as the waves (the pattern then appears to stand still) or by filming it and playing the video frame by frame. With the pattern still, lay a ruler on the screen along the direction of travel, at right angles to the wavefronts, and measure the distance across **ten wavelengths**. Divide by ten to get λ. A single wavelength is only about a centimetre, so one reading error of 1 mm would be a 10 % error; measuring ten wavelengths makes the same 1 mm only a 1 % error.\n\nIf the image on the screen is larger than the tank, find the scale factor by measuring the width of the tank and the width of its image, and divide your wavelength by the scale factor. Then calculate v = f × λ. Typical speeds are 0.1 to 0.3 m s⁻¹ in a shallow tank. Keep the depth of water constant and the tank level, because both change the speed."
+    },
+    {
+      "heading": "Method 2: the speed of sound in air",
+      "body": "There are several ways to measure the speed of sound, and they use both forms of the wave equation.\n\n**Echo method (v = distance ÷ time).** Stand a measured distance d from a large wall and make a sharp noise, for example by clapping two wooden blocks. The sound travels to the wall and back, a distance of 2d, in the time t between the clap and the echo, so v = 2d ÷ t. Timing a single echo by hand is poor because your reaction time is about 0.2 s, which is a large fraction of the time. Better ways are to time a series of claps, where each clap is made as the previous echo is heard and you time many round trips, or to use a longer distance.\n\n**Two-microphone method.** Place two microphones a measured distance apart on a line from a loudspeaker or a starter source. A timer or data logger records the interval between the sound reaching the first and the second microphone, so v = distance between microphones ÷ time interval. The electronic timing removes reaction time.\n\n**Signal generator and oscilloscope.** A loudspeaker driven at a known frequency f sends a steady note towards two microphones, each connected to a channel of an oscilloscope. Move one microphone away from the other until the two traces are in step again. The distance moved is one wavelength. Measure over ten such positions to find λ accurately, then use v = f × λ."
+    },
+    {
+      "heading": "Method 3: waves on a spring or rope, and comparing media",
+      "body": "Stretch a long spring (a slinky) or rope along the floor between two people. Give one end a sideways jerk to send a pulse along it, and time the pulse over a measured distance with a stopwatch: v = distance ÷ time. A longer distance, or timing several return trips, reduces the effect of reaction time. If you shake one end regularly, you can count the frequency and measure the wavelength of the repeating shape, and then use v = f × λ.\n\nWith these measurements you can compare the waves in a **solid** (the spring or rope under tension) with those in a **fluid** (the water in the ripple tank, or the air). The speeds are very different, and the comparison shows that the speed is a property of the medium and its conditions. Sound is faster in solids than in gases because the particles in a solid are close together and strongly bonded, so a disturbance passes between them more quickly."
+    },
+    {
+      "heading": "Choosing apparatus and judging the results",
+      "body": "Choose the instrument by looking at the size of the quantity: a ruler (resolution 1 mm) is suitable for ten ripple wavelengths of 0.14 m but not for a single wavelength of 1.4 cm. Use a stopwatch only for long times, and use electronic timing for short ones. Use a stroboscope or a video to freeze fast patterns. Repeat each measurement, average, and for ripples measure at different frequencies. If you plot λ against 1 ÷ f, the points lie on a straight line through the origin, because λ = v × (1 ÷ f), and the gradient is the wave speed.\n\nCompare your values with accepted ones: air at about 20 °C gives 343 m s⁻¹ for sound. A difference of a few per cent, explained by a limited resolution and by reaction time, is acceptable. A difference of a factor of two usually means a mistake such as using the wrong distance (one trip instead of two in the echo method) or forgetting the scale factor.\n\nSafety: keep mains leads and sockets away from the water and mop up spills at once, because wet floors cause falls and water and mains electricity are a dangerous mix. Stroboscopes can trigger seizures in people who are sensitive to flashing lights, so warn the class before using one. Loud noises should be short and not near ears."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Speed of ripples from frequency and wavelength",
+      "problem": "A ripple tank dipper vibrates at 12 Hz. On the screen, the distance across ten wavelengths is 0.140 m, and the image is the same size as the tank. Calculate the speed of the ripples.",
+      "steps": [
+        "Wavelength λ = 0.140 ÷ 10 = 0.0140 m",
+        "v = f × λ = 12 × 0.0140",
+        "v = 0.17 m s⁻¹"
+      ],
+      "answer": "v = 0.17 m s⁻¹"
+    },
+    {
+      "title": "Speed of sound by the echo method",
+      "problem": "A student stands 60 m from a large wall and claps. The echo is heard 0.36 s later. Calculate the speed of sound.",
+      "steps": [
+        "The sound travels to the wall and back: distance = 2 × 60 = 120 m",
+        "v = distance ÷ time = 120 ÷ 0.36",
+        "v = 330 m s⁻¹ (to 2 significant figures)"
+      ],
+      "answer": "v = 330 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "The wave speed changes when the frequency is changed. → In a given medium the speed is fixed, so raising the frequency makes the wavelength shorter. v = f × λ stays constant.",
+    "Use the distance from the student to the wall as the distance sound travels in the echo method. → The sound goes there and back, so the distance travelled is 2d.",
+    "Measure one wavelength on the screen and use it directly. → A single wavelength is small, so the reading error is a big percentage. Measure across ten and divide, and correct for any magnification of the image.",
+    "A strobe light slows down the waves. → It does not change the waves. It flashes at the same frequency as the waves, so the pattern appears still and can be measured.",
+    "The number of waves you can see on the screen is the frequency. → Frequency is the number of waves produced per second by the source. Use the dipper or generator frequency, not a count of the waves in the picture."
+  ],
+  "glossary": [
+    {
+      "term": "wavelength",
+      "definition": "The distance between a point on a wave and the next identical point, such as from crest to crest, measured in metres.",
+      "markScheme": "Say \"distance between two adjacent crests (or identical points)\". \"The length of a wave\" is too vague."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of complete waves passing a point (or produced by the source) each second, in hertz.",
+      "markScheme": "Include \"per second\". Frequency is not the time for one wave; that is the period."
+    },
+    {
+      "term": "wave speed",
+      "definition": "The distance travelled by a wave (a crest, for example) each second, v = f × λ.",
+      "markScheme": "Give it as distance ÷ time or as f × λ, with the unit m s⁻¹."
+    },
+    {
+      "term": "wave equation",
+      "definition": "v = f × λ: the speed of a wave equals its frequency multiplied by its wavelength.",
+      "markScheme": "Write the equation with the correct quantities. Giving it as v = f ÷ λ loses the mark."
+    },
+    {
+      "term": "ripple tank",
+      "definition": "A shallow tank of water with a source of waves, used to show the behaviour of water waves by projecting their shadows onto a screen.",
+      "markScheme": "Mention shallow water, the generated waves and the pattern seen on a screen below."
+    },
+    {
+      "term": "echo",
+      "definition": "A reflection of sound from a hard surface that returns to the listener after a short delay.",
+      "markScheme": "Say that the sound is reflected from a surface. Remember the sound travels to the wall and back."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the speed of ripples in a ripple tank",
+    "steps": [
+      {
+        "do": "Set up the ripple tank on a level bench with a shallow layer of water (about 5 mm deep). Place the lamp above the tank and a white screen or paper below it. Make sure that all mains leads are well away from the water.",
+        "why": "A level tank and constant depth give waves of constant speed. Keeping electrics clear of water prevents a shock and slips."
+      },
+      {
+        "do": "Switch on the motor-driven dipper at a known frequency, for example 10 Hz, and record that frequency.",
+        "why": "The frequency of the source is the f in v = f × λ, so it must be known."
+      },
+      {
+        "do": "Adjust a strobe light (or record a video of the screen) until the wave pattern appears to stand still.",
+        "why": "A frozen image lets you measure the wavelength accurately instead of trying to read a moving pattern. Warn the class first, because flashing lights can affect some people."
+      },
+      {
+        "do": "Lay a ruler along the screen at right angles to the wavefronts and measure the distance across ten wavelengths. Divide by ten to find the wavelength.",
+        "why": "Measuring many wavelengths makes the 1 mm reading error a smaller fraction of the distance, so the wavelength is more precise."
+      },
+      {
+        "do": "Measure the width of the tank and the width of its image on the screen, and divide your wavelength by the scale factor if the image is larger than the tank.",
+        "why": "The screen shows a magnified shadow; without this correction the wavelength, and so the speed, would be too large."
+      },
+      {
+        "do": "Repeat the measurement at three or more places on the screen and take the mean wavelength. Record f, the distance across ten wavelengths and the mean in a table with units.",
+        "why": "Repeats reduce random errors, and a table makes the data clear."
+      },
+      {
+        "do": "Calculate v = f × λ. Then repeat with at least four more frequencies, keeping the depth the same, and plot λ against 1 ÷ f. Draw a line of best fit and find its gradient.",
+        "why": "If the speed is constant, the points lie on a straight line through the origin, and the gradient equals the wave speed. This uses all the data."
+      },
+      {
+        "do": "Compare the speed with a second method, such as timing a single pulse along a stretched slinky over a measured distance (v = distance ÷ time) or the echo method for sound. State which method gave the smaller percentage uncertainty.",
+        "why": "Using two methods checks for systematic errors, and comparing media shows that the speed depends on the medium."
+      },
+      {
+        "do": "Wipe up any spilled water immediately and switch off the lamp and the motor before moving the tank.",
+        "why": "Wet floors cause falls, and water near mains equipment is dangerous."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-wave-speed-01",
+      "type": "mcq",
+      "q": "Which equation correctly links the speed v, frequency f and wavelength λ of a wave?",
+      "options": [
+        "v = f ÷ λ",
+        "v = λ ÷ f",
+        "v = f × λ",
+        "v = f + λ"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Each second the source sends out f waves of length λ, so the wave advances f × λ every second. Choosing f ÷ λ or λ ÷ f inverts the ratio; the units of the correct answer, Hz × m = m s⁻¹, give a speed."
+    },
+    {
+      "id": "phy-practical-wave-speed-02",
+      "type": "mcq",
+      "q": "In a ripple-tank experiment a student measures the distance across ten wavelengths on the screen rather than one. Why?",
+      "options": [
+        "The waves slow down after the first wavelength, so one is too fast to measure",
+        "The same reading error with the ruler is a smaller percentage of the longer distance",
+        "Ten wavelengths make the frequency ten times larger",
+        "The strobe only works if ten wavelengths are visible"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A ruler reading is uncertain by about 1 mm whatever the length. That is a large percentage of one wavelength of 1.4 cm, but only a small percentage of ten wavelengths, 14 cm. The speed and the frequency are not changed by the way the wavelength is measured."
+    },
+    {
+      "id": "phy-practical-wave-speed-03",
+      "type": "mcq",
+      "q": "In a ripple tank the depth of water is kept constant. A student increases the frequency of the dipper. What happens to the ripples?",
+      "options": [
+        "The wave speed increases and the wavelength stays the same",
+        "The wave speed stays the same and the wavelength decreases",
+        "The wave speed decreases and the wavelength increases",
+        "The wave speed and wavelength both stay the same"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The speed is set by the depth of water, which has not changed. Since v = f × λ, a larger f must go with a smaller λ. The first option forgets that the speed is a property of the medium and not of the source."
+    },
+    {
+      "id": "phy-practical-wave-speed-04",
+      "type": "mcq",
+      "q": "A note of frequency 500 Hz passes from air into steel, where sound travels faster. Which statement is correct?",
+      "options": [
+        "The frequency stays at 500 Hz and the wavelength increases",
+        "The frequency increases and the wavelength stays the same",
+        "The frequency stays at 500 Hz and the wavelength decreases",
+        "The frequency and the wavelength both decrease"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The frequency is fixed by the source and does not change at a boundary. The speed increases, and λ = v ÷ f, so the wavelength increases. Students who think the wavelength decreases have the ratio the wrong way round."
+    },
+    {
+      "id": "phy-practical-wave-speed-05",
+      "type": "numeric",
+      "q": "Ripples on water have a frequency of 12 Hz and a wavelength of 0.015 m. Calculate the speed of the ripples.",
+      "answer": 0.18,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "v = f × λ",
+        "v = 12 × 0.015",
+        "v = 0.18 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, frequency and wavelength?"
+      ],
+      "why": "Substitute into v = f × λ. The speed of 0.18 m s⁻¹ is typical of ripples in a shallow tank."
+    },
+    {
+      "id": "phy-practical-wave-speed-06",
+      "type": "numeric",
+      "q": "A loudspeaker produces sound of frequency 2.5 kHz. The speed of sound in air is 340 m s⁻¹. Calculate the wavelength of the sound in metres.",
+      "answer": 0.136,
+      "unit": "m",
+      "tolerance": 0.03,
+      "sf": 2,
+      "working": [
+        "f = 2.5 kHz = 2500 Hz",
+        "λ = v ÷ f = 340 ÷ 2500",
+        "λ = 0.14 m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the frequency from kilohertz to hertz first.",
+        "Rearrange v = f × λ to make λ the subject."
+      ],
+      "why": "Convert the frequency to hertz, then rearrange v = f × λ to λ = v ÷ f. Forgetting the conversion from kilohertz would give 136 m, which is much too large for a note you can hear in a room."
+    },
+    {
+      "id": "phy-practical-wave-speed-07",
+      "type": "numeric",
+      "q": "A student stands 85 m from a large wall and makes a sharp sound. The echo is heard 0.50 s later. Calculate the speed of sound.",
+      "answer": 340.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The sound travels to the wall and back, so the distance = 2 × 85 = 170 m",
+        "v = distance ÷ time = 170 ÷ 0.50",
+        "v = 340 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the sound travel before the student hears the echo?",
+        "Use speed = distance ÷ time."
+      ],
+      "why": "Because the sound goes to the wall and returns, the distance is twice the distance to the wall. Using 85 m would give 170 m s⁻¹, half the accepted value."
+    },
+    {
+      "id": "phy-practical-wave-speed-08",
+      "type": "numeric",
+      "q": "A loudspeaker emits a steady note of frequency 2.0 kHz. One microphone is moved away from another along the line towards the loudspeaker. The two traces on an oscilloscope are back in step each time the microphone has moved a further wavelength, and the microphone moves a total of 1.68 m while the traces go through ten such repeats. Calculate the speed of the sound.",
+      "answer": 336.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.015,
+      "sf": 3,
+      "working": [
+        "λ = 1.68 ÷ 10 = 0.168 m",
+        "f = 2.0 kHz = 2000 Hz",
+        "v = f × λ = 2000 × 0.168 = 336 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find one wavelength from the distance measured across ten wavelengths.",
+        "Convert kilohertz to hertz, then use v = f × λ."
+      ],
+      "why": "Ten wavelengths measured together are divided by ten to give a precise value of λ. The frequency must be in hertz, 2000 Hz. Then v = f × λ = 336 m s⁻¹, a reasonable value for the speed of sound in air."
+    },
+    {
+      "id": "phy-practical-wave-speed-09",
+      "type": "short",
+      "q": "Describe how a student can measure the wavelength of ripples in a ripple tank as accurately as possible.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Freeze the pattern so that it appears still, using a strobe light or a video.",
+          "any": [
+            "strobe",
+            "stroboscope",
+            "video",
+            "camera",
+            "freeze",
+            "photograph",
+            "stationary",
+            "appears still"
+          ]
+        },
+        {
+          "text": "Measure the distance across a number of wavelengths (for example ten) with a ruler, at right angles to the wavefronts, and divide by the number of wavelengths.",
+          "any": [
+            "ten wavelengths",
+            "10 wavelengths",
+            "several wavelengths",
+            "number of wavelengths",
+            "divide",
+            "many wavelengths",
+            "across 10",
+            "across ten"
+          ]
+        },
+        {
+          "text": "Allow for any magnification, by comparing the width of the tank with its image, and repeat at different places.",
+          "any": [
+            "magnif",
+            "scale",
+            "real width",
+            "repeat",
+            "different places",
+            "average",
+            "mean"
+          ]
+        }
+      ],
+      "model": "Use a strobe light (or a video) to make the wave pattern appear to stand still. Lay a ruler on the screen at right angles to the wavefronts and measure the distance across ten wavelengths, then divide by ten. Correct for any magnification of the image by comparing the real width of the tank with its width on the screen, and repeat at different places to find a mean.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas score: freezing the pattern, measuring many wavelengths and dividing, and correcting for the scale of the image. A single wavelength read with a ruler is too imprecise."
+    },
+    {
+      "id": "phy-practical-wave-speed-10",
+      "type": "short",
+      "q": "A student times a single echo with a hand-held stopwatch and gets a poor value for the speed of sound. Suggest two different ways to improve the method.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One improvement that removes a named error, for example a longer distance or timing many successive echoes and dividing, so that reaction time is a smaller fraction of the time; or electronic timing with microphones and a data logger; or repeating the measurement and taking a mean.",
+          "any": [
+            "longer distance",
+            "further from the wall",
+            "many echoes",
+            "ten echoes",
+            "several echoes",
+            "10 echoes",
+            "series of claps",
+            "number of echoes",
+            "greater distance",
+            "microphone",
+            "data logger",
+            "datalogger",
+            "electronic",
+            "light gate",
+            "sensor",
+            "repeat",
+            "mean",
+            "average"
+          ]
+        },
+        {
+          "text": "A second, different improvement that removes a named error (any one from the same range of ideas, but not the first idea again).",
+          "any": [
+            "longer distance",
+            "further from the wall",
+            "many echoes",
+            "ten echoes",
+            "several echoes",
+            "10 echoes",
+            "series of claps",
+            "number of echoes",
+            "greater distance",
+            "microphone",
+            "data logger",
+            "datalogger",
+            "electronic",
+            "light gate",
+            "sensor",
+            "repeat",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Time a series of echoes (say ten round trips) and divide the total by ten, or stand further from the wall, so that reaction time of about 0.2 s is a smaller fraction of the time. Alternatively use microphones and a data logger to time the sound electronically, and repeat the readings to find a mean.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The main fault is reaction time. A good improvement either makes the time longer or removes human timing. \"Use a better stopwatch\" is not credited because the stopwatch is not the limit."
+    },
+    {
+      "id": "phy-practical-wave-speed-11",
+      "type": "short",
+      "q": "The frequency of the dipper in a ripple tank is doubled while the depth of the water stays the same. Explain what happens to the wavelength of the ripples.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The speed of the ripples stays the same because it depends on the depth of the water (the medium), not on the frequency.",
+          "any": [
+            "speed stays",
+            "speed is the same",
+            "speed does not change",
+            "same speed",
+            "speed unchanged",
+            "speed is constant",
+            "depends on the depth",
+            "depends on the medium"
+          ]
+        },
+        {
+          "text": "Applies v = f × λ with the speed constant, so the wavelength is inversely proportional to the frequency.",
+          "any": [
+            "v = f",
+            "f × λ",
+            "inversely",
+            "λ ∝",
+            "1 ÷ f",
+            "proportional to 1"
+          ]
+        },
+        {
+          "text": "The wavelength therefore becomes half of its original value.",
+          "any": [
+            "half",
+            "halve",
+            "halved",
+            "÷ 2",
+            "divided by 2",
+            "0.5"
+          ]
+        }
+      ],
+      "model": "The speed is set by the depth of the water, so the speed stays the same. Since v = f × λ, doubling f means the wavelength must halve, so the new wavelength is half of the original.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the unchanged speed to the wave equation, then state the result: half the wavelength. Answers that only say \"the wavelength gets shorter\" do not use the equation and lose marks."
+    }
+  ]
+}

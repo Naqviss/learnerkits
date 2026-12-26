@@ -1,0 +1,396 @@
+{
+  "id": "phy-as-elastic-plastic-strain-energy",
+  "title": "Elastic and plastic behaviour and strain energy",
+  "level": "as",
+  "summary": "Distinguish the limit of proportionality from the elastic limit, describe plastic deformation and hysteresis, and calculate strain energy from the area under a force–extension graph, including energy per unit volume.",
+  "sections": [
+    {
+      "heading": "From Hooke's law to the limit of proportionality",
+      "body": "At IGCSE you met Hooke's law for a spring: the extension is directly proportional to the force, F = k x, provided the spring is not overstretched. Here the story is extended to wires, to rubber and to the energy stored in them all.\n\nFor a wire or spring, the force–extension graph starts as a straight line through the origin. The point where the line stops being straight is the **limit of proportionality**. Up to that point the gradient is constant (it is the stiffness k) and the material is said to obey Hooke's law.\n\nA different question is whether the material returns to its original length when the force is taken away. The **elastic limit** is the largest force (or stress) that can be applied so that the material still returns to its original length when the force is removed. For many metals the elastic limit and the limit of proportionality are so close that an exam question may treat them as one point, but they are different ideas: one is about the shape of the loading graph, the other is about what happens on unloading. Rubber shows the difference clearly. It has no limit of proportionality at all, yet it is elastic over a very large range of extension."
+    },
+    {
+      "heading": "Elastic and plastic deformation",
+      "body": "In **elastic deformation** the force pulls the atoms slightly further apart against the bonds between them. Remove the force and the bonds pull the atoms back, so the wire returns to its original length and the energy stored while stretching it is given back.\n\nIn **plastic deformation** layers of atoms slide past one another into new positions and do not slide back. When the force is removed the wire stays longer than it began: there is a **permanent extension**. On a force–extension graph, unload a wire that has been stretched beyond its elastic limit. The unloading line does not retrace the loading line. It runs back roughly parallel to the original straight section and meets the extension axis at a positive value, and that value is the permanent extension.\n\nPlastic deformation is not always a failure. A car's crumple zone is designed to deform plastically in a crash: the metal does not spring back, and the work done in bending it ends up mostly as thermal energy instead of throwing the occupants forward again. A bent paper clip that has been flexed back and forth many times feels warm for the same reason."
+    },
+    {
+      "heading": "The stress–strain curve of a ductile metal",
+      "body": "Dividing the force by the original cross-sectional area gives the stress, and dividing the extension by the original length gives the strain. For a ductile metal such as copper or mild steel the stress–strain graph has features that you need to name:\n\n- A straight section from the origin up to the limit of proportionality. Its gradient is the Young modulus.\n- The elastic limit, at or just beyond the limit of proportionality.\n- The **yield point**, where the material suddenly starts to stretch plastically: the strain increases a lot with little or no increase in stress.\n- The **ultimate tensile stress** (UTS), the maximum stress the material can withstand, found from the greatest force divided by the original cross-sectional area.\n- After the UTS the wire thins at one place (it necks), a smaller force is enough to keep it stretching and the curve falls until the wire **fractures**. The curve falls because the stress is still worked out with the original area, although the stress at the narrow neck is actually rising.\n\nA **ductile** material has a long plastic region and can be drawn into wires. A **brittle** material, such as glass, ceramic or cast iron, fractures soon after the elastic region with almost no plastic deformation, so it gives little warning. Keep \"strong\" (large UTS) and \"stiff\" (large Young modulus) apart: steel is both, but spider silk has a breaking stress comparable with that of steel but a Young modulus roughly twenty times smaller, so it is strong without being stiff."
+    },
+    {
+      "heading": "Rubber and hysteresis",
+      "body": "Rubber behaves very differently from a metal. Its force–extension graph is a curve, not a straight line, it can stretch to several times its original length, and it returns to that length when the force is removed. It is elastic but it does not obey Hooke's law.\n\nLoad a rubber band and then unload it, measuring the force at each extension. The two curves do not coincide. At any given extension the force is smaller on unloading than on loading, so the unloading curve lies below the loading curve. This behaviour is called **hysteresis**.\n\nThe area under the loading curve is the work done on the rubber. The area under the unloading curve is the work the rubber does as it contracts. The difference, the area enclosed between the two curves, is the energy dissipated as thermal energy in the rubber in each cycle. That is why a rubber band stretched and released many times warms up (you can notice this by holding it against your lip), and why rubber is used in engine mountings and shock absorbers, where soaking up vibration energy is exactly what is wanted. A metal wire kept within its elastic limit has loading and unloading lines that practically coincide, so almost no energy is lost."
+    },
+    {
+      "heading": "Strain energy: the area under the graph",
+      "body": "Stretching a spring or wire needs work. The force grows as the extension grows, so the work done is not simply force × extension. It is the **area under the force–extension graph**.\n\nFor a material that obeys Hooke's law the graph is a straight line through the origin, so the area is a triangle:\n\n**E = ½ F x** and, using F = k x, **E = ½ k x²**\n\nA third form, E = F² ÷ (2k), is useful when the force rather than the extension is known. Because E depends on x², doubling the extension multiplies the stored energy by four. Using ½ F x for a rubber band or for a metal beyond its limit of proportionality is wrong, because the graph is no longer a straight line. For those, find the area by counting squares or by splitting it into trapeziums.\n\nTo compare materials of different sizes, divide by the volume V = A × L. Since F = σ A and x = ε L (σ is stress and ε is strain),\n\nE = ½ (σ A)(ε L) = ½ σ ε × (A L), so **energy per unit volume = ½ σ ε**\n\nThis is the area under the stress–strain graph, measured in J m⁻³. The energy is recoverable as elastic strain energy only while the deformation is elastic. Beyond the elastic limit some of the work goes into moving atoms past each other and becomes thermal energy."
+    },
+    {
+      "heading": "Getting the numbers right",
+      "body": "Most lost marks in this topic come from units. Convert extensions in mm to m (3.0 mm = 3.0 × 10⁻³ m) and cross-sectional areas from mm² to m² (1 mm² = 10⁻⁶ m²). Use the extension, which is the change in length, never the new total length.\n\nCheck the shape of the graph before choosing a formula. A straight line through the origin allows ½ F x and ½ k x². Any curve means an area. Keep the energy ideas apart too: work done in stretching is the area under the loading graph, elastic strain energy is what is released again on unloading, and any difference is thermal energy produced by hysteresis or plastic flow."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy stored in a spring",
+      "problem": "A spring obeys Hooke's law. A force of 6.0 N extends it by 48 mm. Calculate the spring constant and the energy stored at this extension.",
+      "steps": [
+        "x = 48 mm = 0.048 m",
+        "k = F ÷ x = 6.0 ÷ 0.048 = 125 N m⁻¹",
+        "E = ½ F x = ½ × 6.0 × 0.048",
+        "E = 0.144 J (check: ½ k x² = ½ × 125 × 0.048² = 0.144 J)"
+      ],
+      "answer": "k = 125 N m⁻¹ and E = 0.14 J"
+    },
+    {
+      "title": "Energy per unit volume in a steel wire",
+      "problem": "A steel wire of length 2.0 m and cross-sectional area 0.50 mm² is stretched elastically by a force of 100 N and extends by 2.0 mm. Calculate the strain energy stored per unit volume, and show that it agrees with the total energy stored.",
+      "steps": [
+        "A = 0.50 mm² = 0.50 × 10⁻⁶ m² and x = 2.0 × 10⁻³ m",
+        "σ = F ÷ A = 100 ÷ (0.50 × 10⁻⁶) = 2.0 × 10⁸ N m⁻²",
+        "ε = x ÷ L = 2.0 × 10⁻³ ÷ 2.0 = 1.0 × 10⁻³",
+        "Energy per unit volume = ½ σ ε = ½ × 2.0 × 10⁸ × 1.0 × 10⁻³ = 1.0 × 10⁵ J m⁻³",
+        "Volume = A L = 0.50 × 10⁻⁶ × 2.0 = 1.0 × 10⁻⁶ m³, so E = 1.0 × 10⁵ × 1.0 × 10⁻⁶ = 0.10 J",
+        "Check: ½ F x = ½ × 100 × 2.0 × 10⁻³ = 0.10 J"
+      ],
+      "answer": "1.0 × 10⁵ J m⁻³ (total energy 0.10 J)"
+    }
+  ],
+  "mistakes": [
+    "The elastic limit and the limit of proportionality are the same thing. → They are different ideas. The limit of proportionality is where the loading graph stops being straight. The elastic limit is the point beyond which the material does not return to its original length when unloaded. Rubber is elastic with no proportional region at all.",
+    "Work done in stretching is force × extension. → The force rises from zero as the wire stretches, so the work is the area under the force–extension graph: ½ F x for a straight line through the origin. Using F x gives twice the correct energy.",
+    "Using ½ F x or ½ k x² for rubber, or for a metal beyond its limit of proportionality. → Those formulae need a straight line through the origin. For any other graph, find the area by counting squares or using trapeziums.",
+    "The area between the loading and unloading curves of rubber is the energy stored. → It is the energy dissipated as thermal energy in each cycle. The energy that comes back is the area under the unloading curve.",
+    "Leaving areas in mm² and extensions in mm when working in newtons and joules. → Convert to m² and m first: 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m."
+  ],
+  "glossary": [
+    {
+      "term": "limit of proportionality",
+      "definition": "The point on a force–extension (or stress–strain) graph beyond which the extension is no longer directly proportional to the force.",
+      "markScheme": "Say that extension stops being proportional to force (the graph stops being a straight line through the origin). \"The point where the wire breaks\" or \"where it stops returning to its length\" loses the mark."
+    },
+    {
+      "term": "elastic limit",
+      "definition": "The largest force or stress that can be applied to a material so that it returns to its original length when the force is removed.",
+      "markScheme": "Credit \"returns to its original length when the force is removed\". Saying only \"the point where the graph curves\" describes the limit of proportionality instead."
+    },
+    {
+      "term": "plastic deformation",
+      "definition": "A change of shape that remains after the force has been removed, because layers of atoms have slid to new positions.",
+      "markScheme": "State that there is a permanent extension or the material does not return to its original size. Do not describe it as \"stretching a lot\"."
+    },
+    {
+      "term": "yield point",
+      "definition": "The point at which a ductile material begins to stretch plastically, so that the strain increases a lot with little or no increase in stress.",
+      "markScheme": "Credit a large increase in strain for little or no increase in stress. \"The point where it breaks\" is the fracture point, not the yield point."
+    },
+    {
+      "term": "ultimate tensile stress",
+      "definition": "The maximum stress that a material can withstand, equal to the greatest force applied divided by the original cross-sectional area.",
+      "markScheme": "Say maximum stress (or greatest force ÷ original area). \"The stress at which it breaks\" is not quite right, because a ductile metal fractures at a lower stress than its maximum on the curve."
+    },
+    {
+      "term": "hysteresis",
+      "definition": "The effect that the force–extension curve on unloading lies below the curve on loading, so that the material gives back less energy than was done on it.",
+      "markScheme": "Mention that the loading and unloading curves differ and that the area between them is energy dissipated (as thermal energy). Mentioning only that the material is elastic loses the mark."
+    },
+    {
+      "term": "strain energy",
+      "definition": "The energy stored in a deformed material, equal to the work done in deforming it, found as the area under the force–extension graph.",
+      "markScheme": "Credit \"area under the force–extension graph\" or the work done in stretching. For a Hookean material write ½ F x or ½ k x²."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-01",
+      "type": "mcq",
+      "q": "Which statement defines the elastic limit of a wire?",
+      "options": [
+        "The force at which the wire breaks",
+        "The point beyond which the extension is no longer proportional to the force",
+        "The largest force that can be applied so that the wire still returns to its original length when the force is removed",
+        "The greatest stress that the wire can withstand"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The elastic limit is about what happens when the force is removed: the wire must go back to its original length. The statement about proportionality describes the limit of proportionality, which is the most tempting wrong choice. The breaking and maximum-stress statements describe fracture and the ultimate tensile stress."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-02",
+      "type": "mcq",
+      "q": "A metal wire is stretched beyond its elastic limit and then the force is slowly reduced to zero. Which description of its behaviour is correct?",
+      "options": [
+        "It returns to its original length because the atoms spring back to their old positions",
+        "It keeps a permanent extension, and the unloading line is roughly parallel to the original straight part of the loading line",
+        "It keeps a permanent extension, and the unloading line retraces the loading line exactly",
+        "It returns to its original length, and the unloading line lies below the loading line"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Beyond the elastic limit layers of atoms have slid to new positions, so some extension remains when the force is zero. The unloading line then runs back roughly parallel to the initial straight section, so it cannot retrace the loading line. Returning to the original length would mean the limit had not been passed."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-03",
+      "type": "mcq",
+      "q": "A rubber band is loaded and then unloaded. On a force–extension graph the unloading curve lies below the loading curve. What does the area enclosed between the two curves represent?",
+      "options": [
+        "The elastic strain energy returned by the rubber",
+        "The total work done in stretching the rubber",
+        "The energy needed to break the rubber",
+        "The energy dissipated as thermal energy in the rubber during the cycle"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The area under the loading curve is the work done on the rubber and the area under the unloading curve is the energy it returns. The difference, the enclosed area, is the energy that has been dissipated as thermal energy. The returned energy is the area under the unloading curve only, which is the most tempting wrong option."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-04",
+      "type": "mcq",
+      "q": "A spring obeys Hooke's law. The force applied to it is doubled, still within the limit of proportionality. What happens to the elastic energy stored in it?",
+      "options": [
+        "It doubles",
+        "It increases by a factor of four",
+        "It increases by a factor of eight",
+        "It stays the same because the spring constant does not change"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Doubling the force doubles the extension, and E = ½ k x² depends on the square of the extension, so the energy is four times larger. Choosing \"it doubles\" treats the energy as proportional to the force, which forgets that the work is the area of a triangle whose base and height both double."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-05",
+      "type": "numeric",
+      "q": "A spring has a spring constant of 40 N m⁻¹ and obeys Hooke's law. Calculate the elastic energy stored when it is extended by 0.15 m.",
+      "answer": 0.44999999999999996,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = ½ k x²",
+        "E = ½ × 40 × 0.15²",
+        "E = 0.45 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which formula for strain energy uses the spring constant and the extension?",
+        "Square the extension first: 0.15² = 0.0225 m²."
+      ],
+      "why": "Use E = ½ k x² with the extension in metres. The extension is squared before it is multiplied by ½ k."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-06",
+      "type": "numeric",
+      "q": "A force of 2.4 N extends a spring by 30 mm. The spring obeys Hooke's law over this range. Calculate the elastic energy stored in the spring.",
+      "answer": 0.036,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "x = 30 mm = 0.030 m",
+        "E = ½ F x = ½ × 2.4 × 0.030",
+        "E = 0.036 J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the extension from mm to m.",
+        "The graph is a straight line through the origin, so the area is a triangle: ½ × force × extension."
+      ],
+      "why": "The extension must be converted to metres before multiplying. Using 30 instead of 0.030 would give an answer 1000 times too large."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-07",
+      "type": "numeric",
+      "q": "A spring obeys Hooke's law. When it is extended by 0.10 m it stores 0.80 J of elastic energy. Calculate the force needed to hold it at this extension.",
+      "answer": 16.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = ½ F x, so F = 2E ÷ x",
+        "F = 2 × 0.80 ÷ 0.10",
+        "F = 16 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write down the equation linking energy, force and extension, then make F the subject.",
+        "E = ½ F x, so F = 2E ÷ x."
+      ],
+      "why": "Rearranging E = ½ F x gives F = 2E ÷ x. Using E = F x would give 8.0 N, which forgets the ½ that comes from the area of the triangle."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-08",
+      "type": "numeric",
+      "q": "A wire of length 1.2 m and cross-sectional area 0.20 mm² is stretched by a force of 36 N within its elastic limit. It extends by 0.60 mm. Calculate the elastic energy stored per unit volume of the wire.",
+      "answer": 45000.0,
+      "unit": "J m⁻³",
+      "units": [
+        "J/m³",
+        "J m-3",
+        "N m⁻²",
+        "Pa"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "σ = F ÷ A = 36 ÷ (0.20 × 10⁻⁶) = 1.8 × 10⁸ N m⁻²",
+        "ε = x ÷ L = 0.60 × 10⁻³ ÷ 1.2 = 5.0 × 10⁻⁴",
+        "energy per unit volume = ½ σ ε = ½ × 1.8 × 10⁸ × 5.0 × 10⁻⁴ = 4.5 × 10⁴ J m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Energy per unit volume is ½ σ ε. Find σ and ε first.",
+        "Convert 0.20 mm² to m² (× 10⁻⁶) and 0.60 mm to m."
+      ],
+      "why": "Stress and strain are found first, then half their product. Check by working out E = ½ F x = 0.0108 J and dividing by the volume 2.4 × 10⁻⁷ m³, which gives the same 4.5 × 10⁴ J m⁻³."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-09",
+      "type": "short",
+      "q": "State what is meant by (i) the yield point and (ii) the ultimate tensile stress of a ductile metal.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Yield point: the point at which the metal begins to stretch plastically, with a large increase in strain for little or no increase in stress.",
+          "any": [
+            "suddenly",
+            "sudden",
+            "little or no increase",
+            "no increase in stress",
+            "without an increase",
+            "without any increase",
+            "constant stress",
+            "large increase in strain",
+            "little increase"
+          ]
+        },
+        {
+          "text": "Ultimate tensile stress: the maximum stress the material can withstand (greatest force divided by original cross-sectional area).",
+          "any": [
+            "maximum stress",
+            "greatest stress",
+            "largest stress",
+            "highest stress",
+            "maximum force",
+            "greatest force",
+            "maximum load"
+          ]
+        }
+      ],
+      "model": "(i) The yield point is where a ductile metal suddenly starts to stretch plastically, so the strain increases a lot with little or no increase in stress. (ii) The ultimate tensile stress is the maximum stress the material can withstand, the greatest force divided by the original cross-sectional area.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Each definition earns one mark. Common slips are to call the breaking point the yield point, and to say that the ultimate tensile stress is the stress when the wire snaps, which is lower on the usual curve."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-10",
+      "type": "short",
+      "q": "A rubber band is stretched and then released. Describe how the force–extension curve on unloading compares with the curve on loading, and explain what the area between the two curves represents.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "For any given extension the force on unloading is smaller than on loading (the unloading curve lies below the loading curve).",
+          "any": [
+            "below",
+            "smaller",
+            "less force",
+            "lower",
+            "does not retrace",
+            "different curve",
+            "do not coincide",
+            "not the same"
+          ]
+        },
+        {
+          "text": "This is hysteresis: the rubber returns less energy than was done on it.",
+          "any": [
+            "hysteresis",
+            "less energy",
+            "returns less",
+            "gives back less",
+            "not all the energy"
+          ]
+        },
+        {
+          "text": "The area between the curves is the energy dissipated as thermal energy (heat) in the rubber.",
+          "any": [
+            "thermal",
+            "heat",
+            "internal energy",
+            "dissipated",
+            "warms",
+            "heating"
+          ]
+        }
+      ],
+      "model": "On unloading the rubber exerts a smaller force at each extension than was needed on loading, so the unloading curve lies below the loading curve. This is hysteresis. The rubber gives back less energy than was done on it, and the area between the curves is the energy dissipated as thermal energy in the rubber.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas earn the marks: the unloading curve is lower, the effect is hysteresis, and the enclosed area is energy dissipated as thermal energy. Saying it is the energy \"stored\" loses the last mark."
+    },
+    {
+      "id": "phy-as-elastic-plastic-strain-energy-11",
+      "type": "short",
+      "q": "A student says: \"The area under a force–extension graph for a wire is always the energy that can be recovered when the wire is unloaded.\" Evaluate this statement.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The area under the graph is the work done in stretching the wire, so the statement is true of the energy supplied.",
+          "any": [
+            "work done",
+            "energy supplied",
+            "energy transferred"
+          ]
+        },
+        {
+          "text": "The energy is recoverable only while the deformation is elastic, below the elastic limit.",
+          "any": [
+            "elastic limit",
+            "elastic",
+            "within",
+            "below the",
+            "only if",
+            "only when"
+          ]
+        },
+        {
+          "text": "Beyond the elastic limit (plastic deformation) or for rubber with hysteresis, some of the energy is dissipated as thermal energy, so not all of it can be recovered.",
+          "any": [
+            "plastic",
+            "permanent",
+            "thermal",
+            "heat",
+            "hysteresis",
+            "not all",
+            "dissipated"
+          ]
+        }
+      ],
+      "model": "The area under the graph is the work done in stretching the wire, but that energy can be recovered only if the wire stays within its elastic limit. Beyond the elastic limit the atoms slide into new positions and part of the work becomes thermal energy, and rubber loses energy through hysteresis, so the statement is not always true.",
+      "command": "evaluate",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A full answer says the area is the work done, that recovery needs elastic behaviour, and that plastic flow or hysteresis turns some of the energy into thermal energy. \"The statement is wrong\" with no reason earns nothing."
+    }
+  ]
+}

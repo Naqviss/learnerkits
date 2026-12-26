@@ -1,0 +1,416 @@
+{
+  "id": "phy-motor-effect",
+  "title": "The motor effect and force on a current-carrying conductor",
+  "level": "igcse",
+  "summary": "Explain the force on a current-carrying wire in a magnetic field, find its direction with Fleming's left-hand rule, calculate it using F = B × I × L and describe how a loudspeaker works.",
+  "sections": [
+    {
+      "heading": "A current in a magnetic field feels a force",
+      "body": "A wire carrying a current has its own magnetic field. If the wire is placed in the magnetic field of a magnet, the two fields interact and the wire experiences a **force**. This is the **motor effect**, and it is the basis of electric motors and loudspeakers.\n\nA simple demonstration uses a light metal rod resting across two horizontal rails between the poles of a strong magnet. When a current is switched on through the rails and rod, the rod rolls along the rails. A flexible wire hung between the poles swings out sideways. The wire moves neither towards nor away from a pole. The force is at right angles to the field **and** at right angles to the wire.\n\nOne way to picture the cause is to draw the two fields together. On one side of the wire the field of the current points the same way as the field of the magnet, so the field is stronger there. On the other side the two fields point in opposite directions, so the field is weaker. The wire is pushed from the strong-field side towards the weak-field side.\n\nThe force depends on the angle between the wire and the field. It is largest when the wire is at right angles to the field lines, and it falls to zero when the wire is parallel to them. If there is no current there is no force. Newton's third law applies too: the wire pushes back on the magnet with an equal and opposite force."
+    },
+    {
+      "heading": "Finding the direction: Fleming's left-hand rule",
+      "body": "The direction of the force is found with **Fleming's left-hand rule**. Hold the thumb, first finger and second finger of your left hand at right angles to each other.\n\n- The **first finger** points in the direction of the magnetic **F**ield (north pole to south pole).\n- The **second finger** points in the direction of the conventional **C**urrent (positive to negative).\n- The **thumb** then points in the direction of the force, the **M**otion.\n\nThe rule shows that **reversing either the current or the field reverses the force**. Reversing both leaves the force the same way. If the wire is parallel to the field, there is no force to find. Always use conventional current, not the movement of electrons, and use your left hand: the right hand is for a different rule.\n\nThe same rule gives the force on a beam of charged particles moving through a magnetic field, because a beam of moving charges is a current. Point the first finger along the field and the second finger along the conventional current: for positive particles that is the direction in which they move, and for electrons it is the opposite direction. The thumb gives the direction of the force, which is always at right angles to the motion of the particles. The force therefore changes the direction of the beam, not its speed, and a beam moving at right angles to a uniform field follows a circular arc.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "What changes the size of the force",
+      "body": "The force on a current-carrying wire in a magnetic field is larger when:\n\n- the **current** is larger, because more moving charge is in the field\n- the **magnetic field is stronger**, for example with stronger magnets or magnets that are closer together\n- more **length of wire** is in the field, for example if the wire is looped back and forth through the field\n\nThe field strength is measured by the **magnetic flux density**, B, with the unit the **tesla** (T). A strong laboratory magnet gives a field of the order of 0.1 T, while the Earth's field is about 5 × 10⁻⁵ T. For a straight wire the force is proportional to each of these quantities, so doubling the current doubles the force."
+    },
+    {
+      "heading": "The equation F = B × I × L",
+      "body": "When the wire is at right angles to the field, the size of the force is\n\n**F = B × I × L**\n\nwhere F is the force in newtons (N), B is the magnetic flux density in tesla (T), I is the current in amperes (A) and L is the length of wire in the field, in metres (m). Only the part of the wire that is inside the field counts. If the wire is not at right angles, only the part of the field at right angles to the wire matters, and the force is smaller.\n\nThe tesla is defined by this equation: a 1 m length of wire carrying a current of 1 A at right angles to a field of 1 T experiences a force of 1 N. Take care with units. Lengths given in centimetres must be changed to metres by dividing by 100, and currents in milliamperes to amperes by dividing by 1000. To find an unknown quantity, rearrange the equation: I = F ÷ (B × L), B = F ÷ (I × L) and L = F ÷ (B × I). If a coil of many turns is used, the length in the field is the length of one turn multiplied by the number of turns.\n\nWhere this fits: the equation F = B × I × L and the unit tesla are not listed in the Cambridge IGCSE Core or Supplement content. They appear in other courses, for example the Higher tier of Edexcel GCSE Physics, so check your own specification to see whether you need them.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "The loudspeaker",
+      "body": "A loudspeaker uses the motor effect to turn an electrical signal into sound. A coil of wire is attached to a paper or plastic cone and placed in the field of a permanent magnet. The coil is free to move backwards and forwards.\n\nThe amplifier sends an alternating current, which carries the sound signal, through the coil. The current in the coil is in a magnetic field, so there is a force on the coil. Because the current alternates, the force alternates in direction, and the coil and cone move backwards and forwards, vibrating at the same frequency as the signal. The cone pushes on the air and makes sound waves with that frequency. A larger current gives a larger force and a bigger movement, which makes a louder sound. A higher-frequency signal makes the cone vibrate faster, which gives a higher pitch.\n\nThe same idea is used in moving-coil meters, where the force on a coil carrying the current to be measured turns a pointer, and in electric motors, which you study next."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Force on a wire from F = B × I × L",
+      "problem": "A straight wire of length 0.15 m is at right angles to a magnetic field of flux density 0.20 T. The current in the wire is 5.0 A. Calculate the force on the wire.",
+      "steps": [
+        "F = B × I × L",
+        "F = 0.20 × 5.0 × 0.15",
+        "F = 0.15 N"
+      ],
+      "answer": "0.15 N"
+    },
+    {
+      "title": "Rearranging for the flux density",
+      "problem": "A force of 0.045 N acts on a 30 cm length of wire carrying a current of 1.5 A at right angles to a magnetic field. Calculate the flux density of the field.",
+      "steps": [
+        "Change the length to metres: L = 30 ÷ 100 = 0.30 m",
+        "B = F ÷ (I × L)",
+        "B = 0.045 ÷ (1.5 × 0.30) = 0.045 ÷ 0.45",
+        "B = 0.10 T"
+      ],
+      "answer": "0.10 T"
+    },
+    {
+      "title": "Direction of the force",
+      "problem": "A horizontal wire carries a current from west to east. A magnetic field acts vertically downwards through the wire. Find the direction of the force.",
+      "steps": [
+        "Left hand: first finger points down (the field).",
+        "Second finger points east (the conventional current).",
+        "The thumb is at right angles to both and points horizontally, to the north.",
+        "Check: reversing the current would make the force point south, and reversing the field would also make it point south."
+      ],
+      "answer": "Horizontally towards the north"
+    }
+  ],
+  "mistakes": [
+    "The wire is pushed towards one pole of the magnet. → The force is at right angles to both the field and the wire, so the wire moves sideways, between the poles and not towards either one.",
+    "A wire parallel to the field has the biggest force. → The force is zero when the wire is parallel to the field. It is largest when the wire is at right angles to the field.",
+    "Using the right hand for the motor effect. → The motor effect uses Fleming's left-hand rule. The right hand is used for finding the direction of an induced current, a different rule.",
+    "Using the movement of electrons as the current in Fleming's rule. → The rule is written for conventional current, from positive to negative. Electrons drift the other way, so using them reverses the answer.",
+    "Leaving the length in centimetres in F = B × I × L. → The length must be in metres. 6.0 cm is 0.060 m. Currents given in mA must be changed to A too.",
+    "The force doubles only if both the current and the field are doubled. → The force is proportional to each quantity separately. Doubling the current alone doubles the force, and doubling both quadruples it."
+  ],
+  "glossary": [
+    {
+      "term": "motor effect",
+      "definition": "The force on a current-carrying conductor placed in a magnetic field, caused by the interaction of the two magnetic fields.",
+      "markScheme": "Say that a current-carrying wire in a magnetic field experiences a force. Mention that the force is at right angles to the field and to the wire."
+    },
+    {
+      "term": "Fleming's left-hand rule",
+      "definition": "A rule for finding the direction of the force on a current-carrying conductor: first finger for the field, second finger for the current and thumb for the force, all at right angles.",
+      "markScheme": "Name all three: field, current, force (motion). Use the left hand and conventional current."
+    },
+    {
+      "term": "magnetic flux density (B)",
+      "definition": "A measure of the strength of a magnetic field, in tesla (T). One tesla gives a force of 1 N on 1 m of wire carrying 1 A at right angles.",
+      "markScheme": "Give the unit tesla. Writing the equation B = F ÷ (I × L) with the conditions is a good extra."
+    },
+    {
+      "term": "tesla (T)",
+      "definition": "The unit of magnetic flux density: the field that exerts a force of 1 N on a 1 m wire carrying 1 A at right angles to the field.",
+      "markScheme": "Give the force on 1 m of wire carrying 1 A. Do not confuse it with the unit of energy or of charge."
+    },
+    {
+      "term": "loudspeaker",
+      "definition": "A device in which an alternating current in a coil, placed in a magnetic field, makes a cone vibrate and produce sound.",
+      "markScheme": "Mention the alternating current, the coil in a magnetic field, and the force that makes the cone vibrate."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-motor-effect-01",
+      "type": "mcq",
+      "q": "A straight wire carrying a current is placed in a magnetic field. In which case is the force on the wire zero?",
+      "options": [
+        "The wire is parallel to the field lines",
+        "The wire is at right angles to the field lines",
+        "The wire is at right angles to the field lines and the current is reversed",
+        "The current in the wire is very small but not zero"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The force is zero when the wire lies along the field lines, because the current does not cross the field. Reversing the current reverses the direction of the force but does not remove it, and a very small current gives a very small force, not none."
+    },
+    {
+      "id": "phy-motor-effect-02",
+      "type": "mcq",
+      "q": "A horizontal wire carries a conventional current from west to east. A magnetic field acts vertically downwards through the wire. In which direction is the force on the wire?",
+      "options": [
+        "Horizontally towards the south",
+        "Horizontally towards the north",
+        "Vertically upwards",
+        "Vertically downwards"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "With the first finger pointing down for the field and the second finger pointing east for the current, the thumb of the left hand points north. South is the answer you get by reversing the current, for example by using the electron flow.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-motor-effect-03",
+      "type": "mcq",
+      "q": "Why does the cone of a loudspeaker vibrate when an alternating current flows in its coil?",
+      "options": [
+        "The sound waves in the air induce an e.m.f. in the coil",
+        "The coil is attracted to the cone, which is made of iron",
+        "The coil is in a magnetic field, so the force on it changes direction as the current alternates",
+        "The alternating current heats the coil, which expands and contracts"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The coil carries a current in a magnetic field, so a force acts on it, and as the current reverses the force reverses and the coil moves to and fro. The idea of an induced e.m.f. from sound describes a microphone, where the process runs the other way."
+    },
+    {
+      "id": "phy-motor-effect-04",
+      "type": "numeric",
+      "q": "A current of 2.0 A in a wire in a magnetic field gives a force of 0.10 N on the wire. The force is proportional to the current. Calculate the force on the same wire in the same field when the current is 5.0 A.",
+      "answer": 0.25,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The current is multiplied by 5.0 ÷ 2.0 = 2.5",
+        "The force is proportional to the current, so it is multiplied by 2.5",
+        "F = 0.10 × 2.5 = 0.25 N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "By what factor does the current increase?",
+        "The force increases by the same factor."
+      ],
+      "why": "Force is proportional to current, so the force increases in the same proportion as the current: a factor of 2.5 gives 0.25 N."
+    },
+    {
+      "id": "phy-motor-effect-05",
+      "type": "numeric",
+      "q": "A wire of length 0.25 m is at right angles to a magnetic field of flux density 0.40 T and carries a current of 3.0 A. Calculate the force on the wire.",
+      "answer": 0.3,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "F = B × I × L",
+        "F = 0.40 × 3.0 × 0.25",
+        "F = 0.30 N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write down the equation for the force on a wire at right angles to a field.",
+        "Check that the length is in metres."
+      ],
+      "tier": "supplement",
+      "why": "Multiply the three quantities together: 0.40 T × 3.0 A × 0.25 m = 0.30 N. All of the quantities are already in the correct units."
+    },
+    {
+      "id": "phy-motor-effect-06",
+      "type": "numeric",
+      "q": "A force of 0.12 N acts on a 0.080 m length of wire at right angles to a field of flux density 0.50 T. Calculate the current in the wire.",
+      "answer": 3.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "F = B × I × L, so I = F ÷ (B × L)",
+        "I = 0.12 ÷ (0.50 × 0.080) = 0.12 ÷ 0.040",
+        "I = 3.0 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange the equation to make the current the subject.",
+        "Divide the force by the product B × L."
+      ],
+      "tier": "supplement",
+      "why": "Rearrange F = B × I × L to make I the subject and divide the force by the product of B and L. The current is 3.0 A."
+    },
+    {
+      "id": "phy-motor-effect-07",
+      "type": "numeric",
+      "q": "A force of 0.036 N acts on a 6.0 cm length of wire carrying a current of 2.0 A at right angles to a magnetic field. Calculate the flux density of the field.",
+      "answer": 0.3,
+      "unit": "T",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "L = 6.0 cm = 0.060 m",
+        "B = F ÷ (I × L) = 0.036 ÷ (2.0 × 0.060)",
+        "B = 0.30 T"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the length to metres first.",
+        "Rearrange to make B the subject."
+      ],
+      "tier": "supplement",
+      "why": "The length must be in metres, 0.060 m. Using 6.0 for the length would give a flux density 100 times too small, 0.0030 T."
+    },
+    {
+      "id": "phy-motor-effect-08",
+      "type": "numeric",
+      "q": "A horizontal wire of length 0.20 m and mass 4.0 g lies at right angles to a horizontal magnetic field of flux density 0.050 T. The current in the wire is adjusted until the magnetic force upwards on the wire exactly balances its weight. Calculate the current needed. (g = 10 N kg⁻¹)",
+      "answer": 4.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "m = 4.0 g = 0.0040 kg, so weight = m × g = 0.0040 × 10 = 0.040 N",
+        "The magnetic force equals the weight: B × I × L = 0.040 N",
+        "I = 0.040 ÷ (0.050 × 0.20) = 4.0 A"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the weight of the wire, with the mass in kilograms.",
+        "At balance, the magnetic force is equal to the weight."
+      ],
+      "tier": "supplement",
+      "why": "First change grams to kilograms to find the weight, 0.040 N. For balance the magnetic force equals this, so I = F ÷ (B × L) = 4.0 A. Using the mass in grams would give a current 1000 times too large."
+    },
+    {
+      "id": "phy-motor-effect-09",
+      "type": "short",
+      "q": "State two ways of increasing the force on a current-carrying wire in a magnetic field.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Increase the current in the wire.",
+          "any": [
+            "increasing the current",
+            "increase the current",
+            "larger current",
+            "bigger current",
+            "more current",
+            "greater current",
+            "higher current"
+          ]
+        },
+        {
+          "text": "Use a stronger magnetic field.",
+          "any": [
+            "stronger magnet",
+            "stronger field",
+            "stronger magnets",
+            "more powerful",
+            "greater field",
+            "bigger field",
+            "increase the field"
+          ]
+        }
+      ],
+      "model": "The force can be increased by increasing the current in the wire and by using stronger magnets. A longer length of wire in the field would also increase it.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Any two of the three factors score: current, field strength and length of wire in the field. If you gave the length of wire in the field instead of one of the factors listed, tick the point it takes the place of. Increasing the voltage is acceptable only if it is linked to a bigger current.",
+      "hints": [
+        "Think about the wire, the current and the magnet."
+      ]
+    },
+    {
+      "id": "phy-motor-effect-10",
+      "type": "short",
+      "q": "Describe an experiment to show that a force acts on a current-carrying wire in a magnetic field, and how the direction of the force can be reversed.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Place a wire or rod between the poles of a magnet and connect it to a d.c. supply with a switch.",
+          "any": [
+            "between the poles",
+            "horseshoe",
+            "d.c. supply",
+            "battery",
+            "power supply"
+          ]
+        },
+        {
+          "text": "When the current is switched on, the wire moves (sideways, at right angles to the field and the wire).",
+          "any": [
+            "moves",
+            "swings",
+            "jumps",
+            "rolls",
+            "deflect"
+          ]
+        },
+        {
+          "text": "The direction of the movement is reversed by reversing the current or by reversing the magnet (but not both).",
+          "any": [
+            "reverse the current",
+            "reversing the current",
+            "swap the poles",
+            "reverse the magnet",
+            "turn the magnet",
+            "reverse the field",
+            "reversing the field",
+            "swap the battery"
+          ]
+        }
+      ],
+      "model": "Place a flexible wire (or a rod on rails) between the poles of a horseshoe magnet and connect it through a switch to a d.c. supply. When the current is switched on, the wire moves sideways at right angles to the field. Reversing the current, or turning the magnet round, makes the wire move the opposite way.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The set-up, the observation and the reversal each earn a mark. Reversing both the current and the field leaves the force unchanged, so only one of them should be reversed.",
+      "hints": [
+        "What must be placed between the poles?",
+        "What two things could you reverse?"
+      ]
+    },
+    {
+      "id": "phy-motor-effect-11",
+      "type": "short",
+      "q": "Explain how a loudspeaker makes sound from an alternating electrical signal.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "The alternating current flows in a coil that is in the magnetic field of a permanent magnet.",
+          "any": [
+            "coil",
+            "magnetic field",
+            "permanent magnet",
+            "magnet"
+          ]
+        },
+        {
+          "text": "There is a force on the coil (the motor effect), and it changes direction as the current alternates.",
+          "any": [
+            "force",
+            "motor effect",
+            "changes direction",
+            "reverses",
+            "alternates"
+          ]
+        },
+        {
+          "text": "The coil and the attached cone vibrate backwards and forwards, at the frequency of the current.",
+          "any": [
+            "vibrate",
+            "cone moves",
+            "moves backwards",
+            "back and forth",
+            "to and fro",
+            "same frequency",
+            "oscillate"
+          ]
+        },
+        {
+          "text": "The cone makes the air vibrate and produces sound waves.",
+          "any": [
+            "air",
+            "sound waves",
+            "compressions",
+            "pressure waves"
+          ]
+        }
+      ],
+      "model": "The alternating signal current flows in a coil that is in the field of a permanent magnet, so a force acts on the coil. As the current alternates, the force changes direction, so the coil and the cone vibrate backwards and forwards at the frequency of the signal. The cone makes the air vibrate and produces sound waves.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Four marks follow the chain: current in a field, alternating force, vibration at the signal frequency, sound waves in air. A larger current gives a louder sound, a higher frequency a higher pitch.",
+      "hints": [
+        "Why does the force on the coil keep changing direction?",
+        "What does the vibrating cone do to the air?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "id": "phy-a2-damping-resonance",
+  "title": "Damping, forced oscillations and resonance",
+  "level": "a2",
+  "summary": "Distinguish free, damped and forced oscillations, describe light, critical and heavy damping, and explain resonance and how damping changes it.",
+  "sections": [
+    {
+      "heading": "Free oscillations",
+      "body": "A **free oscillation** happens when an oscillator is displaced and then left alone. A mass on a spring that has been pulled down and released, or a pendulum pulled aside and let go, oscillates at its **natural frequency** f₀, which is set by the system itself (for a mass on a spring, f₀ = (1 ÷ 2π) √(k ÷ m)). If no energy leaves the system, the amplitude stays constant for ever.\n\nNo real oscillator behaves like this. A swinging pendulum slowly comes to rest, and a plucked guitar string fades away. Something is taking energy out of the oscillation, and understanding what that is, and what happens when energy is put in, makes up this topic."
+    },
+    {
+      "heading": "Damping and the three degrees of damping",
+      "body": "**Damping** is the loss of energy from an oscillation caused by a resistive force such as friction, air resistance or the drag of a liquid. The damping force always opposes the motion, so it does negative work on the oscillator and the energy of the oscillation falls. Because the energy of an oscillator is proportional to the square of its amplitude, the amplitude falls too.\n\nThere are three degrees of damping, each with a characteristic displacement–time graph.\n\n- **Light damping:** the oscillator keeps oscillating about the equilibrium position, but the amplitude decreases with each cycle. The peaks lie on a decaying curve (the envelope). The period is almost the same as for free oscillations. The amplitude falls by the same fraction in each cycle, which is an exponential decay.\n- **Critical damping:** the oscillator returns to the equilibrium position in the shortest possible time without oscillating. The graph falls smoothly to zero displacement without crossing the axis (or at most once).\n- **Heavy damping** (over-damping): the system returns to equilibrium without oscillating, but much more slowly than with critical damping, like a hand moving through thick treacle.\n\nIn practice, the amount of damping is chosen for the job. Car suspensions are close to critically damped so that the car does not keep bouncing after a bump, while a musical instrument needs light damping so that notes last."
+    },
+    {
+      "heading": "Forced oscillations and the driving frequency",
+      "body": "A **forced oscillation** happens when an external periodic force, called the driver, acts on an oscillator. The frequency of the driving force is the **driving frequency** f. Pushing a child on a swing, or a motor with an unbalanced wheel shaking a washing machine, are examples.\n\nAfter a short time (the transient) the oscillator settles into a steady state and has two defining features:\n\n- It oscillates at the **driving frequency**, not at its own natural frequency.\n- Its amplitude is constant, because the energy the driver supplies in each cycle equals the energy that damping removes in that cycle.\n\nThe size of this steady amplitude depends on how close the driving frequency is to the natural frequency. A driver at a very low frequency makes the oscillator follow it slowly and in step, with an amplitude equal to the displacement that the force would produce if it were applied steadily. A driver at a very high frequency changes direction too quickly for the oscillator to respond, so the amplitude is small again. The largest response is when the two frequencies are close together."
+    },
+    {
+      "heading": "Resonance",
+      "body": "**Resonance** is the large increase in amplitude of a forced oscillation that happens when the driving frequency is equal (or very close) to the natural frequency of the oscillator. At resonance the displacement lags the driving force by a quarter of a cycle, so the driving force is in phase with the velocity. The driver therefore pushes in the direction of motion all the time and transfers energy to the oscillator at the greatest possible rate.\n\nThe amplitude does not grow for ever. It rises until the energy lost to damping in each cycle equals the energy supplied by the driver in each cycle. With light damping the amplitude at resonance can be very large; with heavy damping the response stays small.\n\nOn a graph of amplitude against driving frequency, the curve has a peak at about the natural frequency. More damping has these effects:\n\n- The peak becomes **lower**.\n- The peak becomes **broader** (less sharp).\n- The peak shifts slightly to a **lower** frequency than f₀.\n\nVery light damping gives a tall, narrow peak, so the oscillator responds strongly to a narrow band of frequencies. This is exactly what is wanted in a tuning circuit, and exactly what is not wanted in a bridge."
+    },
+    {
+      "heading": "Where resonance and driven oscillations are useful",
+      "body": "Engineers use resonance whenever they want to pick out or amplify one frequency.\n\n- **Radio tuning:** a tuned circuit made of an inductor and a capacitor has a natural frequency. Adjusting the capacitor moves it to the frequency of the wanted station, so the circuit responds strongly to that station and very weakly to others.\n- **MRI scanners:** hydrogen nuclei in a strong magnetic field absorb radio waves strongly only at one frequency, which depends on the field. Pulses at that frequency make the nuclei resonate, and the signals they give out build up an image of the body.\n- **Musical instruments:** the body of a guitar or violin and the air column in a flute resonate with the vibrating string or lips and make the sound louder.\n- **Microwave ovens:** the rapidly alternating electric field of the microwaves forces polar water molecules in food to rotate back and forth. The molecules absorb energy from the waves, and it becomes thermal energy as they collide with their neighbours. The effect is the forced oscillation of the molecules by the field, and the oven frequency of 2.45 GHz is chosen so that the waves penetrate some distance into the food."
+    },
+    {
+      "heading": "Where resonance is a problem",
+      "body": "A structure that is driven near one of its natural frequencies can shake dangerously. When the Millennium Bridge in London opened in 2000, crowds walking across it made it sway sideways. The sideways forces from the walkers were close to one of the natural frequencies of the bridge, and people tended to walk in step with the motion, so the swaying grew. The bridge was closed and fitted with dampers, which are devices that absorb the energy of the vibrations. Soldiers are told to break step when crossing a bridge for the same reason.\n\nTall buildings can contain a heavy mass on springs and dampers near the top, tuned to the building's natural frequency, which takes energy out of swaying. A car body panel may buzz at one particular engine speed, and a washing machine shakes violently when the drum speed passes its natural frequency.\n\nThe usual remedies are to increase the damping, so that the peak is lower and broader; to change the natural frequency, by changing the mass or stiffness, so that it is not near the driving frequency; or to remove the source of driving. When answering exam questions, link the situation to the two key ideas: the driving frequency matches the natural frequency, and energy is transferred to the oscillator at the maximum rate."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the resonant frequency",
+      "problem": "A trolley of mass 0.50 kg is attached to a spring with spring constant 18 N m⁻¹. A vibrator drives it at 0.60 Hz, 0.95 Hz or 1.5 Hz. Calculate the natural frequency and state which driving frequency gives the largest steady amplitude.",
+      "steps": [
+        "ω₀ = √(k ÷ m) = √(18 ÷ 0.50) = √36 = 6.0 rad s⁻¹",
+        "f₀ = ω₀ ÷ 2π = 6.0 ÷ 2π = 0.955 Hz",
+        "The largest amplitude is produced when the driving frequency is closest to the natural frequency"
+      ],
+      "answer": "f₀ = 0.955 Hz; the largest amplitude is at 0.95 Hz"
+    },
+    {
+      "title": "Decay of a lightly damped oscillation",
+      "problem": "A lightly damped oscillator starts with an amplitude of 10.0 cm. In every complete oscillation the amplitude becomes 80% of its value at the start of that oscillation. Find the amplitude after 4 oscillations and the fraction of the original energy that remains.",
+      "steps": [
+        "Amplitude after n oscillations = 10.0 × 0.80ⁿ",
+        "After 4 oscillations: 10.0 × 0.80⁴ = 4.10 cm",
+        "The energy is proportional to (amplitude)², so the energy fraction is (0.80⁴)² = 0.80⁸",
+        "Energy remaining = 0.168 of the original, about 17%"
+      ],
+      "answer": "Amplitude 4.10 cm; energy remaining 17%"
+    }
+  ],
+  "mistakes": [
+    "Saying that a forced oscillator vibrates at its natural frequency. → In the steady state it vibrates at the driving frequency. Only at resonance are the two frequencies the same.",
+    "Saying that the amplitude at resonance becomes infinite. → Damping always removes energy, so the amplitude levels off at the value where the energy supplied per cycle equals the energy lost per cycle.",
+    "Describing critical damping as the damping that stops the oscillator quickest, with no mention of oscillating. → Critical damping gives the fastest return to equilibrium without oscillating. A heavily damped system also does not oscillate, but it takes longer to return.",
+    "Saying more damping makes the resonance peak taller. → More damping removes more energy per cycle, so the peak is lower and broader, and shifts slightly to a lower frequency.",
+    "Writing that light damping makes the amplitude fall by the same amount in each cycle. → The amplitude falls by the same fraction (exponentially) in each cycle, so the drops get smaller as the amplitude gets smaller.",
+    "Explaining resonance as \"the oscillator and the driver have the same frequency\" and stopping there. → Say that the driving frequency equals the natural frequency and that the energy transfer from the driver to the oscillator is at its maximum rate, giving the maximum amplitude."
+  ],
+  "glossary": [
+    {
+      "term": "natural frequency",
+      "definition": "The frequency at which a system oscillates when it is displaced and left to oscillate freely, without damping or a driver.",
+      "markScheme": "Say that it is the frequency of free oscillations. Do not describe it as \"the frequency at which it oscillates\" with no reference to being undisturbed."
+    },
+    {
+      "term": "damping",
+      "definition": "The loss of energy from an oscillation, usually by a resistive force, which causes the amplitude to decrease.",
+      "markScheme": "State that the damping force opposes the motion and removes energy from the oscillator, so the amplitude decreases."
+    },
+    {
+      "term": "critical damping",
+      "definition": "The degree of damping at which a displaced system returns to its equilibrium position in the shortest possible time without oscillating.",
+      "markScheme": "Both \"shortest time\" and \"without oscillating\" are needed."
+    },
+    {
+      "term": "forced oscillation",
+      "definition": "An oscillation produced by an external periodic force acting on the oscillator, which oscillates at the frequency of the driver.",
+      "markScheme": "Mention the external periodic driving force and that the system oscillates at the driving frequency."
+    },
+    {
+      "term": "resonance",
+      "definition": "The large increase in amplitude that occurs when the driving frequency is equal to the natural frequency of the oscillator, because energy is transferred at the greatest rate.",
+      "markScheme": "Say that the driving frequency equals (or is close to) the natural frequency and that the amplitude is a maximum. A maximum amplitude alone is not a definition."
+    },
+    {
+      "term": "driving frequency",
+      "definition": "The frequency of the external periodic force applied to an oscillator.",
+      "markScheme": "Specify that it is the frequency of the applied (external) force, not the oscillator's own natural frequency."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-damping-resonance-01",
+      "type": "mcq",
+      "q": "Which statement describes a lightly damped oscillation?",
+      "options": [
+        "The oscillator keeps oscillating about the equilibrium position and the amplitude decreases gradually",
+        "The oscillator returns to the equilibrium position in the shortest possible time without oscillating",
+        "The oscillator returns slowly to the equilibrium position without oscillating",
+        "The oscillator keeps a constant amplitude because a driver supplies energy to it"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Light damping removes a little energy each cycle, so the oscillation continues with a falling amplitude. The second option describes critical damping, the third describes heavy damping and the fourth is a forced oscillation in the steady state."
+    },
+    {
+      "id": "phy-a2-damping-resonance-02",
+      "type": "mcq",
+      "q": "A mass on a spring with a natural frequency of 4.0 Hz is driven by a vibrator at 2.5 Hz and has reached a steady state. At what frequency does the mass oscillate?",
+      "options": [
+        "4.0 Hz",
+        "6.5 Hz",
+        "2.5 Hz",
+        "1.5 Hz"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In the steady state a forced oscillator moves at the frequency of the driver, 2.5 Hz, whatever its natural frequency. The natural frequency only affects how large the amplitude is. The values 6.5 Hz and 1.5 Hz come from adding and subtracting the two frequencies, which has no physical meaning here."
+    },
+    {
+      "id": "phy-a2-damping-resonance-03",
+      "type": "mcq",
+      "q": "The damping of a forced oscillator is increased while the natural frequency and the driving force stay the same. How does the amplitude–frequency curve change?",
+      "options": [
+        "The peak becomes taller and narrower",
+        "The peak becomes lower and broader",
+        "The peak stays the same height and moves to a higher frequency",
+        "The peak becomes lower but is just as narrow"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "More damping removes more energy per cycle, so the amplitude at resonance is smaller. The response also becomes less sharply tuned, so the peak is broader. It moves slightly to a lower frequency, not a higher one."
+    },
+    {
+      "id": "phy-a2-damping-resonance-04",
+      "type": "mcq",
+      "q": "An oscillator of natural frequency 5.0 Hz is driven at exactly 5.0 Hz. A student says that the amplitude will grow without limit. Which response is correct?",
+      "options": [
+        "The amplitude does grow without limit, because the driver always supplies energy faster than it is lost",
+        "The amplitude is limited because the natural frequency of the oscillator falls as the amplitude grows",
+        "The amplitude levels off at the value where the energy supplied in each cycle equals the energy dissipated by damping in each cycle",
+        "The amplitude stays small because the driving force and the velocity are in antiphase at resonance"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Think about where the energy goes as the oscillation gets larger.",
+        "What condition makes the amplitude steady?"
+      ],
+      "why": "Every real oscillator has some damping, and the energy it dissipates rises with amplitude. The amplitude stops growing when the energy lost per cycle equals the energy supplied per cycle. At resonance the force and velocity are in phase, which is why the energy transfer is at its maximum, not in antiphase."
+    },
+    {
+      "id": "phy-a2-damping-resonance-05",
+      "type": "numeric",
+      "q": "A mass of 0.20 kg hangs from a spring of spring constant 50 N m⁻¹. Calculate the frequency at which a driver should make the mass oscillate to produce resonance.",
+      "answer": 2.516460605224352,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Resonance occurs at the natural frequency",
+        "ω₀ = √(k ÷ m) = √(50 ÷ 0.20) = √250 = 15.8 rad s⁻¹",
+        "f₀ = ω₀ ÷ 2π = 15.8 ÷ 2π = 2.52 Hz"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At resonance the driving frequency equals the natural frequency.",
+        "Find ω₀ first and convert it to a frequency."
+      ],
+      "why": "Resonance happens when the driving frequency equals the natural frequency, f₀ = (1 ÷ 2π) √(k ÷ m). Stopping at ω₀ gives a value in rad s⁻¹, which is 2π times too large to be a frequency in hertz."
+    },
+    {
+      "id": "phy-a2-damping-resonance-06",
+      "type": "numeric",
+      "q": "A lightly damped oscillator has an amplitude of 10.0 cm. After one complete oscillation, its amplitude is 9.0 cm. Calculate the percentage of the oscillator's energy that was lost during that oscillation.",
+      "answer": 18.999999999999993,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The energy is proportional to (amplitude)²",
+        "Energy ratio = (9.0 ÷ 10.0)² = 0.81",
+        "Fraction lost = 1 − 0.81 = 0.19, which is 19%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How does the energy of an oscillator depend on its amplitude?",
+        "Find the fraction that remains, then the fraction that is lost."
+      ],
+      "why": "Energy depends on the square of the amplitude, so a 10% fall in amplitude is a 19% fall in energy. Giving 10% is the common slip."
+    },
+    {
+      "id": "phy-a2-damping-resonance-07",
+      "type": "short",
+      "q": "Sketch in words the displacement–time graphs for an oscillator with light damping, critical damping and heavy damping.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Light damping: the displacement oscillates about zero with an amplitude that decreases (exponentially) with time.",
+          "any": [
+            "oscillates about",
+            "oscillates around",
+            "oscillation about",
+            "oscillating about",
+            "decreasing amplitude",
+            "amplitude decreases",
+            "amplitude falls",
+            "decays",
+            "envelope"
+          ]
+        },
+        {
+          "text": "Critical damping: the displacement falls to zero in the shortest possible time, without oscillating (no overshoot).",
+          "any": [
+            "shortest",
+            "quickest",
+            "fastest",
+            "without oscillating",
+            "no oscillation",
+            "does not oscillate",
+            "no overshoot"
+          ]
+        },
+        {
+          "text": "Heavy damping: the displacement falls to zero slowly, without oscillating, taking longer than for critical damping.",
+          "any": [
+            "slowly",
+            "longer",
+            "takes a long time",
+            "more slowly",
+            "slower",
+            "gradually"
+          ]
+        }
+      ],
+      "model": "With light damping the displacement oscillates about zero and the amplitude falls steadily, giving a decaying wave. With critical damping the displacement falls smoothly to zero in the shortest possible time and does not oscillate. With heavy damping the displacement also falls without oscillating, but it takes much longer to reach zero than with critical damping.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Each type needs its own feature: a decaying oscillation, the fastest return without oscillation, and a slow return without oscillation."
+    },
+    {
+      "id": "phy-a2-damping-resonance-08",
+      "type": "short",
+      "q": "The suspension of a car uses springs with dampers (shock absorbers). Explain why the dampers are designed to give approximately critical damping.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The dampers provide a resistive force that removes energy from the oscillations of the car body after it hits a bump.",
+          "any": [
+            "remove energy",
+            "removes energy",
+            "absorb energy",
+            "absorbs energy",
+            "resistive",
+            "dissipate",
+            "damping force",
+            "oppose"
+          ]
+        },
+        {
+          "text": "With critical damping the body returns to its equilibrium position in the shortest time without oscillating (it does not keep bouncing).",
+          "any": [
+            "shortest",
+            "quickest",
+            "fastest",
+            "without oscillating",
+            "no oscillation",
+            "does not bounce",
+            "stop bouncing",
+            "not bounce",
+            "doesn't bounce"
+          ]
+        },
+        {
+          "text": "Lighter damping would let the car bounce repeatedly; heavier damping would make it return slowly or give a harsh ride.",
+          "any": [
+            "lighter",
+            "light damping",
+            "heavier",
+            "heavy damping",
+            "too much damping",
+            "too little damping",
+            "bounce",
+            "harsh",
+            "slowly"
+          ]
+        }
+      ],
+      "model": "The dampers exert a resistive force that removes the energy of the oscillations after a bump. At critical damping the car body returns to its equilibrium position in the shortest possible time without oscillating. With lighter damping the car would keep bouncing, and with heavier damping it would return slowly and give a harsh ride.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A complete answer gives the role of the damper, the benefit of critical damping, and what would go wrong with less or more damping."
+    },
+    {
+      "id": "phy-a2-damping-resonance-09",
+      "type": "short",
+      "q": "A wine glass can be shattered by a loud note played near it. Use the idea of resonance to explain this.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The sound wave exerts a periodic driving force on the glass at the frequency of the note.",
+          "any": [
+            "periodic",
+            "driving force",
+            "driver",
+            "forced",
+            "forcing",
+            "driving frequency"
+          ]
+        },
+        {
+          "text": "When the frequency of the note equals the natural frequency of the glass, resonance occurs and energy is transferred to the glass at the greatest rate.",
+          "any": [
+            "natural frequency",
+            "same frequency",
+            "equal to the natural",
+            "matches",
+            "resonance",
+            "resonates"
+          ]
+        },
+        {
+          "text": "The amplitude of the vibrations increases until the glass breaks, because the damping is light so little energy is lost.",
+          "any": [
+            "amplitude",
+            "large vibrations",
+            "increase",
+            "breaks",
+            "shatters",
+            "light damping",
+            "little damping"
+          ]
+        }
+      ],
+      "model": "The sound wave is a periodic driving force on the glass. If the note has the same frequency as the natural frequency of the glass, resonance occurs and the sound transfers energy to the glass at the maximum rate. Because the glass is lightly damped, the amplitude of its vibration grows large enough for the glass to break.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for the periodic driving force, the match of driving frequency to natural frequency, and the large amplitude resulting from light damping."
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "id": "phy-forces-newtons-laws",
+  "title": "Forces, resultant force and Newton's laws",
+  "level": "igcse",
+  "summary": "Draw free-body diagrams, find the resultant force, and use Newton's three laws, including F = m × a, to explain and calculate how objects move.",
+  "sections": [
+    {
+      "heading": "Forces: pushes and pulls",
+      "body": "A **force** is a push or a pull acting on an object. It is a vector, so it has a size and a direction, and it is measured in **newtons (N)** with a newton meter (a spring balance). A force can change the speed of an object, change its direction of motion, or change its shape.\n\nForces fall into two groups.\n\n- **Contact forces** act where two objects touch: friction, tension in a rope or a spring, the normal (contact) force from a surface that pushes at right angles to it, drag or air resistance, upthrust from a liquid, and the push or pull of your hand.\n- **Non-contact forces** act across a gap with nothing between: the force of gravity (the weight of an object), magnetic forces and electrostatic forces.\n\nWhen you analyse a situation, always ask what each force is, which object it acts on, and which object exerts it. Naming forces precisely, such as \"tension in the rope\" and not just \"the force\", helps avoid confusion."
+    },
+    {
+      "heading": "Free-body diagrams and the resultant force",
+      "body": "A **free-body diagram** shows one object, drawn as a simple box or dot, with an arrow for every force that acts on it. Each arrow starts on the object, points in the direction of the force, is labelled, and has a length in proportion to the size of the force. Forces the object exerts on other things are not drawn, because they do not affect this object.\n\nFor a book at rest on a table, the diagram has just two arrows: the weight pointing down and the normal contact force of the table pointing up. For a car on a straight road, there is the driving force forward, the resistive forces (drag and friction) backwards, the weight downwards and the contact force upwards.\n\nThe **resultant force** is the single force that has the same effect as all of the forces together. For forces along one line, add those in one direction and subtract those in the opposite direction. If the car's driving force is 2000 N and the resistive forces total 1200 N, the resultant is 2000 − 1200 = 800 N forwards. The vertical forces, the weight and the contact force, are equal and opposite and cancel."
+    },
+    {
+      "heading": "Balanced forces and Newton's first law",
+      "body": "When the forces on an object are **balanced**, the resultant force is zero. **Newton's first law** states that an object stays at rest, or keeps moving at a constant velocity (same speed in the same direction), unless a resultant force acts on it. When the forces are **unbalanced**, there is a resultant force and the velocity changes: the object speeds up, slows down or changes direction.\n\nThe law contradicts everyday experience, where things seem to stop unless you keep pushing. The reason is that on Earth friction and drag are almost always present. A car moving at constant speed on a motorway needs a driving force from the engine, but that force is exactly equal to the resistive forces. The resultant is zero. If the resistive forces were removed, the car would not need any force at all to keep moving.\n\nThe tendency of an object to stay as it is, resisting changes to its motion, is called **inertia**. The greater the mass, the greater the inertia. Inertia is not a force. It explains why passengers lurch forward when a bus brakes, why you need seat belts, and why it is far easier to stop a football than a lorry moving at the same speed."
+    },
+    {
+      "heading": "Newton's second law: F = m × a",
+      "tier": "supplement",
+      "body": "When there is a resultant force, the object accelerates. **Newton's second law** says that the acceleration is **proportional to the resultant force** and **inversely proportional to the mass**, and is in the direction of the resultant force. In an equation,\n\n**resultant force = mass × acceleration**, or F = m × a\n\nwith F in newtons, m in kilograms and a in m s⁻². The newton is defined by this equation: 1 N is the resultant force that gives a mass of 1 kg an acceleration of 1 m s⁻². Rearranged, a = F ÷ m and m = F ÷ a.\n\nTwo patterns follow. For the same mass, doubling the resultant force doubles the acceleration. For the same force, doubling the mass halves the acceleration. This is why a loaded lorry accelerates more slowly than an empty one with the same engine force.\n\nF in this equation always means the **resultant** force, not just one of the forces. A weight W = m × g is the special case where the acceleration is the acceleration of free fall. The equation also applies in reverse. If you know how quickly the velocity changes (a = change in velocity ÷ time), you can work out the resultant force needed.\n\nIn the laboratory, the equation is tested by pulling a trolley with a falling weight and using light gates to find the acceleration. The results show that a plot of acceleration against resultant force, with the mass kept constant, is a straight line through the origin."
+    },
+    {
+      "heading": "Newton's third law: forces come in pairs",
+      "body": "**Newton's third law**: when object A exerts a force on object B, object B exerts a force on object A that is **equal in size, opposite in direction and of the same type**. These two forces are called an **action–reaction pair** (or a force pair).\n\nWhen you push on a wall, the wall pushes back on you with an equal force. A rocket pushes exhaust gas backwards, and the gas pushes the rocket forwards. A swimmer pushes the water backwards and the water pushes the swimmer forwards. When you stand on the ground, the Earth pulls you down with the force of gravity, and you pull the Earth up with an equal force.\n\nThe crucial point is that the two forces of a pair act on **different objects**. They are never drawn on the same free-body diagram, so they can never cancel each other out. A pair is also always the same kind of force: two gravitational forces, two contact forces, and so on.\n\nThere is a common trap with a book on a table. The book's weight (the pull of the Earth on the book) and the upward contact force of the table on the book are equal and opposite, but they are **not** a third-law pair, because they act on the same object and they are different types of force. They are equal because the book is in equilibrium. The partner of the book's weight is the book's pull on the Earth, and the partner of the table's push on the book is the book's push on the table."
+    },
+    {
+      "heading": "A routine for force problems",
+      "body": "A reliable routine makes calculations quicker and avoids slips.\n\n- Sketch the object and draw every force acting on it, with arrows labelled.\n- Choose a positive direction, usually the direction of motion or of the expected acceleration.\n- Add up the forces to find the resultant, using minus signs for forces in the other direction. Do not forget the weight (W = m × g) if there are vertical forces.\n- Apply F = m × a to find the unknown, keeping all quantities in SI units (kg, N, m s⁻²).\n- Check that the answer is sensible: the acceleration should point in the direction of the resultant force, and a heavy object should accelerate less than a light one for the same force."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Acceleration from the resultant force",
+      "problem": "A car of mass 1200 kg has a driving force of 2900 N. The resistive forces on it total 900 N. Calculate the acceleration of the car.",
+      "steps": [
+        "Resultant force = driving force − resistive forces = 2900 N − 900 N = 2000 N",
+        "a = F ÷ m = 2000 N ÷ 1200 kg",
+        "a = 1.67 m s⁻² forwards"
+      ],
+      "answer": "1.7 m s⁻² forwards"
+    },
+    {
+      "title": "Finding the mass",
+      "problem": "A resultant force of 24 N gives a trolley an acceleration of 3.0 m s⁻². Calculate the mass of the trolley.",
+      "steps": [
+        "F = m × a, so m = F ÷ a",
+        "m = 24 N ÷ 3.0 m s⁻²",
+        "m = 8.0 kg"
+      ],
+      "answer": "8.0 kg"
+    },
+    {
+      "title": "The braking force on a car",
+      "problem": "A car of mass 900 kg is travelling at 20 m s⁻¹ and is brought to rest uniformly in 8.0 s. Calculate the braking force.",
+      "steps": [
+        "Acceleration = change in velocity ÷ time = (0 − 20) ÷ 8.0 = −2.5 m s⁻²",
+        "The size of the deceleration is 2.5 m s⁻²",
+        "Force = m × a = 900 kg × 2.5 m s⁻² = 2250 N",
+        "The braking force of 2250 N acts in the direction opposite to the motion"
+      ],
+      "answer": "2250 N (opposite to the motion)"
+    }
+  ],
+  "mistakes": [
+    "A force is needed to keep an object moving. → A force is needed to change the velocity. At a constant velocity the resultant force is zero. A car moving at a steady speed has a driving force equal to the resistive forces.",
+    "In F = m × a, F is the engine force (or any single force). → F is the resultant force. Subtract the opposing forces, such as drag and friction, before dividing by the mass.",
+    "The weight of a book on a table and the table's upward force on it are a Newton's third-law pair, because they are equal and opposite. → They act on the same object and are different types of force. A third-law pair acts on two different objects and is the same type of force.",
+    "A horse pulls a cart with a force that equals the force the cart pulls the horse, so nothing can ever move. → The two forces act on different objects, so they cannot cancel. The cart accelerates if the forward pull on it is greater than the resistive forces on it.",
+    "Inertia is a force that keeps things moving. → Inertia is the tendency of an object to resist changes in its motion, and it is measured by the mass. It is not a force and it has no unit in newtons."
+  ],
+  "glossary": [
+    {
+      "term": "force",
+      "definition": "A push or a pull on an object, measured in newtons. It can change the speed, direction or shape of the object.",
+      "markScheme": "\"A push or a pull\" with the unit N. Say that it is a vector if asked for direction."
+    },
+    {
+      "term": "resultant force",
+      "definition": "The single force that has the same effect as all the forces acting on an object together.",
+      "markScheme": "\"Single force\" with the same effect as all the forces. Answers that just say \"the total force\" should mention direction."
+    },
+    {
+      "term": "newton",
+      "definition": "The unit of force: the resultant force that gives a mass of 1 kg an acceleration of 1 m s⁻².",
+      "markScheme": "Link 1 N to 1 kg and 1 m s⁻². \"The unit of weight\" is not enough."
+    },
+    {
+      "term": "inertia",
+      "definition": "The tendency of an object to stay at rest or keep moving at constant velocity, resisting changes to its motion. A greater mass means a greater inertia.",
+      "markScheme": "Say \"resists a change in motion\" (or velocity). Do not describe inertia as a force."
+    },
+    {
+      "term": "balanced forces",
+      "definition": "Forces whose resultant is zero, so the object stays at rest or moves with constant velocity.",
+      "markScheme": "Resultant force is zero (so no acceleration). \"The forces are the same\" without direction loses the mark."
+    },
+    {
+      "term": "Newton's third law",
+      "definition": "If object A exerts a force on object B, then B exerts a force on A that is equal in size, opposite in direction and of the same type.",
+      "markScheme": "Equal and opposite forces acting on two different objects. Leaving out \"on different objects\" is a common reason for losing the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-forces-newtons-laws-01",
+      "type": "mcq",
+      "q": "A car is moving at a constant velocity of 20 m s⁻¹ along a straight, level road. Which statement about the horizontal forces on the car is correct?",
+      "options": [
+        "The driving force is greater than the resistive forces",
+        "The driving force is equal to the resistive forces",
+        "There are no horizontal forces acting on the car",
+        "The resistive forces are zero"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A constant velocity means zero acceleration, so the resultant force is zero. The driving force is balanced by the drag and friction. The third option wrongly assumes that no forces are needed to move at a constant speed."
+    },
+    {
+      "id": "phy-forces-newtons-laws-02",
+      "type": "mcq",
+      "q": "Which of these is a non-contact force?",
+      "options": [
+        "Friction",
+        "Tension in a rope",
+        "Air resistance",
+        "The weight of an object"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Weight is the force of gravity, which acts across a gap between the Earth and the object. Friction, tension and air resistance all need the objects to be in contact."
+    },
+    {
+      "id": "phy-forces-newtons-laws-03",
+      "type": "mcq",
+      "q": "A book is at rest on a table. The weight of the book is the pull of the Earth on the book. Which force forms a Newton's third-law pair with this weight?",
+      "options": [
+        "The upward push of the table on the book",
+        "The downward push of the book on the table",
+        "The pull of the book on the Earth",
+        "The friction between the book and the table"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A third-law pair acts on two different objects and is the same kind of force. The Earth pulls on the book, so the pair is the book's gravitational pull on the Earth. The upward push of the table is equal and opposite to the weight, but it acts on the same object, so it is the tempting wrong answer."
+    },
+    {
+      "id": "phy-forces-newtons-laws-04",
+      "type": "mcq",
+      "q": "A resultant force of 6.0 N gives a trolley an acceleration of 2.0 m s⁻². The mass of the trolley is doubled and the resultant force is increased to 12 N. What is the new acceleration?",
+      "options": [
+        "1.0 m s⁻²",
+        "4.0 m s⁻²",
+        "2.0 m s⁻²",
+        "8.0 m s⁻²"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Acceleration = F ÷ m. The mass is 3.0 kg at first (6.0 ÷ 2.0), and 6.0 kg after doubling, so a = 12 ÷ 6.0 = 2.0 m s⁻². The force and the mass both doubled, so the acceleration is unchanged. Thinking only of the larger force gives 4.0 m s⁻²."
+    },
+    {
+      "id": "phy-forces-newtons-laws-05",
+      "type": "numeric",
+      "q": "A trolley of mass 2.0 kg is acted on by a resultant force of 5.0 N. Calculate the acceleration of the trolley.",
+      "answer": 2.5,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "F = m × a, so a = F ÷ m",
+        "a = 5.0 N ÷ 2.0 kg",
+        "a = 2.5 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, mass and acceleration?",
+        "Rearrange it to make acceleration the subject."
+      ],
+      "why": "Divide the resultant force by the mass. The acceleration is 2.5 m s⁻² in the direction of the resultant force."
+    },
+    {
+      "id": "phy-forces-newtons-laws-06",
+      "type": "numeric",
+      "q": "A cyclist and her bicycle have a total mass of 85 kg. She pedals with a driving force of 120 N, and the resistive forces on her total 70 N. Calculate her acceleration.",
+      "answer": 0.588235294118,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Resultant force = 120 N − 70 N = 50 N",
+        "a = F ÷ m = 50 N ÷ 85 kg",
+        "a = 0.59 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "F in F = m × a is the resultant force, not the driving force alone.",
+        "Subtract the resistive forces first."
+      ],
+      "why": "The resultant force is 50 N, not 120 N. Using the driving force alone gives 1.4 m s⁻², which ignores the drag and friction."
+    },
+    {
+      "id": "phy-forces-newtons-laws-07",
+      "type": "numeric",
+      "q": "A toy ball has a mass of 250 g. A child kicks it and it accelerates at 60 m s⁻² while she is in contact with it. Calculate the resultant force on the ball.",
+      "answer": 15,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Mass = 250 g = 0.250 kg",
+        "F = m × a = 0.250 kg × 60 m s⁻²",
+        "F = 15 N"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The equation needs the mass in kilograms.",
+        "250 g is 0.25 kg."
+      ],
+      "why": "The mass must be in kg, so 250 g becomes 0.250 kg. Using 250 directly gives a force a thousand times too big, 15 000 N."
+    },
+    {
+      "id": "phy-forces-newtons-laws-08",
+      "type": "numeric",
+      "q": "A rocket has a mass of 2000 kg. Its engines produce an upward thrust of 30 000 N. Calculate the acceleration of the rocket just after launch. (g = 10 N kg⁻¹)",
+      "answer": 5,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Weight = m × g = 2000 kg × 10 N kg⁻¹ = 20 000 N downwards",
+        "Resultant force = 30 000 N − 20 000 N = 10 000 N upwards",
+        "a = F ÷ m = 10 000 N ÷ 2000 kg = 5.0 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Two forces act on the rocket, the thrust and its weight, in opposite directions.",
+        "Find the weight first, then the resultant, then use a = F ÷ m."
+      ],
+      "why": "The weight takes 20 000 N from the thrust, leaving a resultant of 10 000 N. Dividing the thrust alone by the mass gives 15 m s⁻², which ignores gravity."
+    },
+    {
+      "id": "phy-forces-newtons-laws-09",
+      "type": "numeric",
+      "q": "A 6.0 kg box is at rest on a rough floor. A horizontal force of 30 N pushes the box, and a constant frictional force of 12 N acts against the motion. Calculate the speed of the box after 4.0 s.",
+      "answer": 12,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Resultant force = 30 N − 12 N = 18 N",
+        "a = F ÷ m = 18 N ÷ 6.0 kg = 3.0 m s⁻²",
+        "speed = acceleration × time (it starts from rest) = 3.0 m s⁻² × 4.0 s = 12 m s⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the resultant force, then the acceleration.",
+        "The box starts from rest, so after time t the speed is a × t."
+      ],
+      "why": "Three steps: resultant force 18 N, acceleration 3.0 m s⁻², then speed 12 m s⁻¹. Using the 30 N as the resultant would give 20 m s⁻¹ and ignores friction."
+    },
+    {
+      "id": "phy-forces-newtons-laws-10",
+      "type": "short",
+      "q": "A passenger standing on a bus is thrown forwards when the bus brakes suddenly. Use Newton's first law to explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Before braking, the passenger is moving at the same velocity as the bus.",
+          "any": [
+            "same speed as the bus",
+            "same velocity",
+            "moving with the bus",
+            "moving at the same",
+            "travelling with the bus",
+            "moving forward with the bus",
+            "moving at the speed of the bus"
+          ]
+        },
+        {
+          "text": "Nothing acts to slow the passenger's upper body (the braking force acts on the bus, and the floor's force acts only on the feet), so the body tends to keep moving at the same velocity because of its inertia.",
+          "any": [
+            "no resultant force",
+            "no force",
+            "no unbalanced force",
+            "inertia",
+            "keeps moving",
+            "continues to move",
+            "carries on moving",
+            "remains moving",
+            "continues at",
+            "carry on"
+          ]
+        },
+        {
+          "text": "The bus slows down but the passenger does not, so the passenger moves forwards relative to the bus.",
+          "any": [
+            "bus slows",
+            "bus decelerates",
+            "bus stops",
+            "relative to the bus",
+            "moves forward",
+            "lurches forward",
+            "continues forward",
+            "falls forward"
+          ]
+        }
+      ],
+      "model": "Before braking, the passenger moves forward at the same velocity as the bus. When the bus brakes, nothing acts to slow the passenger's upper body (the force from the floor acts only on the feet), so by the first law the body tends to carry on moving at the same velocity because of its inertia. The bus slows down but the passenger does not, so the passenger moves forward relative to the bus.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Mention the initial motion, the absence of any force slowing the passenger's body (inertia) and the relative motion. A weak answer says only that \"a force throws the passenger forward\"."
+    },
+    {
+      "id": "phy-forces-newtons-laws-11",
+      "type": "short",
+      "q": "A horse pulls a cart along a road. By Newton's third law, the cart pulls back on the horse with an equal and opposite force. Explain why the cart can still accelerate forwards.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The two forces of the third-law pair act on different objects (one on the cart, one on the horse), so they do not cancel.",
+          "any": [
+            "different objects",
+            "different bodies",
+            "two different",
+            "not the same object",
+            "act on the cart",
+            "one on the cart",
+            "do not cancel",
+            "don't cancel",
+            "cannot cancel"
+          ]
+        },
+        {
+          "text": "For the cart alone, the forward pull of the horse is greater than the backward resistive forces (friction and drag) on the cart.",
+          "any": [
+            "resistive",
+            "friction",
+            "drag",
+            "air resistance",
+            "greater than",
+            "bigger than",
+            "larger than",
+            "more than",
+            "unbalanced"
+          ]
+        },
+        {
+          "text": "So the resultant force on the cart is forwards and non-zero, so it accelerates (F = m × a).",
+          "any": [
+            "resultant force",
+            "non-zero",
+            "not zero",
+            "unbalanced",
+            "f = ma",
+            "f = m × a",
+            "accelerate"
+          ]
+        }
+      ],
+      "model": "The two forces in the third-law pair act on different objects: one acts on the horse and the other acts on the cart. They cannot cancel each other. Looking at the cart alone, the horse's forward pull is greater than the friction and drag on the cart, so there is a forward resultant force on the cart, and it accelerates.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A strong answer separates the pair (different objects) from the forces on the cart alone (pull minus resistance). The common slip is to add the pair together and say that the resultant is zero."
+    }
+  ]
+}

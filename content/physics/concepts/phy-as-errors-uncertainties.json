@@ -1,0 +1,399 @@
+{
+  "id": "phy-as-errors-uncertainties",
+  "title": "Errors and uncertainties",
+  "level": "as",
+  "summary": "Distinguish random and systematic errors, precision and accuracy; calculate absolute, fractional and percentage uncertainties; combine uncertainties; and find gradient uncertainties from error bars and worst-fit lines.",
+  "sections": [
+    {
+      "heading": "Random errors, systematic errors, precision and accuracy",
+      "body": "No measurement gives the true value exactly. The difference between a measurement and the true value is an **error**, and errors come in two types.\n\nA **random error** makes repeated readings scatter, sometimes above the true value and sometimes below, in an unpredictable way. Causes include reaction time when starting a stopwatch, reading a scale between marks, and small changes in the conditions. Random errors can be reduced by taking many readings and calculating the mean, because the positive and negative errors tend to cancel.\n\nA **systematic error** shifts all the readings by the same amount in the same direction. A **zero error** (a balance reading 0.3 g with nothing on it), a wrongly calibrated meter, and always reading a scale from one side (parallax) are systematic. Repeating and averaging does not reduce a systematic error. You find it by checking against a standard or by checking the zero, and you remove it by correcting each reading or by recalibrating.\n\nTwo words are used for the quality of a measurement. **Accuracy** is how close a measurement is to the true value; a systematic error makes a measurement inaccurate. **Precision** is how close repeated measurements are to each other; random errors make a measurement less precise. A set of readings can be precise but inaccurate, if the scatter is small but there is a zero error. **Repeatability** describes whether the same person, with the same apparatus and method, gets nearly the same result each time. The **resolution** of an instrument is the smallest change in the quantity that it can detect."
+    },
+    {
+      "heading": "Uncertainty: absolute, fractional and percentage",
+      "body": "An **uncertainty** gives the range within which the true value is expected to lie. A result is written as X ± ΔX, where ΔX is the **absolute uncertainty** and has the same unit as X. Two other forms are used:\n\n- **fractional uncertainty** = ΔX ÷ X\n- **percentage uncertainty** = (ΔX ÷ X) × 100 %\n\nFor example, a length of 25.0 ± 0.5 cm has a fractional uncertainty of 0.02 and a percentage uncertainty of 2.0 %.\n\nHow do you decide ΔX? Conventions vary, so state the one you use. A common choice for a single reading on an analogue scale is ± half the smallest division, and for a digital display it is ± one unit in the last digit. If a measurement needs two readings, such as the length of an object between two marks on a rule, the uncertainties add, so the total could be ± 1 mm even when each reading is ± 0.5 mm. For **repeated readings**, find the mean and take the uncertainty as half the range:\n\n**ΔX = (largest reading − smallest reading) ÷ 2**\n\nFor timing, measure the total time for n oscillations and divide: the uncertainty in the total time is divided by n as well, so the percentage uncertainty of the period is the percentage uncertainty of the total time. Timing 20 oscillations rather than one makes the percentage uncertainty 20 times smaller for the same reaction-time uncertainty."
+    },
+    {
+      "heading": "Combining uncertainties",
+      "body": "When you calculate a result from several measured quantities, each carries its uncertainty into the answer. The rules are:\n\n- **Sums and differences:** add the **absolute** uncertainties. If Z = X + Y or Z = X − Y, then ΔZ = ΔX + ΔY. Subtracting two nearly equal numbers gives a large percentage uncertainty.\n- **Products and quotients:** add the **percentage** (or fractional) uncertainties. If Z = X × Y or Z = X ÷ Y, then ΔZ ÷ Z = ΔX ÷ X + ΔY ÷ Y.\n- **Powers:** multiply the percentage uncertainty by the power. If Z = Xⁿ, then the percentage uncertainty in Z is n times that in X. This covers squares (n = 2), cubes (n = 3) and square roots (n = ½). A constant factor, such as 4π², does not add to the percentage uncertainty.\n\nIn a formula with several terms, such as Z = A² B ÷ C, the percentage uncertainty is 2 × (% in A) + (% in B) + (% in C). All the contributions add, whether quantities are multiplied or divided. The largest percentage uncertainty is usually the one that matters most, so an improvement to the experiment should target it.\n\nFor example, in g = 4π² l ÷ T² with l = 0.800 ± 0.002 m and T = 1.80 ± 0.02 s, the percentage uncertainties are 0.25 % for l and 1.1 % for T. The total is 0.25 + 2 × 1.1 = 2.5 %, so g = 9.7 ± 0.2 m s⁻². The uncertainty in T, which is squared, dominates, so timing more oscillations would be the best improvement."
+    },
+    {
+      "heading": "Error bars and the gradient uncertainty",
+      "body": "On a graph, the uncertainty in each plotted point is drawn as an **error bar**, a vertical or horizontal line of the length of the absolute uncertainty on either side of the point. Draw bars only on the quantity with the larger uncertainty if the other is too small to see.\n\nThe **line of best fit** goes through or close to all the error bars with points scattered evenly on each side. To find the uncertainty in the gradient, draw a **worst acceptable line**, the steepest and the shallowest line that still passes through all the error bars (or nearly all). Measure the gradients of the two lines, and use\n\n**uncertainty in gradient = (steepest gradient − shallowest gradient) ÷ 2**\n\nor the difference between the best-fit gradient and the worst-fit gradient. The percentage uncertainty in the gradient is this value divided by the best-fit gradient, multiplied by 100 %. The same method gives the uncertainty in the y-intercept, using the intercepts of the worst lines. If the quantity you want is calculated from the gradient (for example, g from the gradient of a graph of T² against l), the percentage uncertainty in the gradient carries through to it."
+    },
+    {
+      "heading": "Stating and judging a result",
+      "body": "Give an uncertainty to **one significant figure** (two at most), and give the value to the same number of decimal places as the uncertainty: 9.7 ± 0.2 m s⁻² and not 9.748 ± 0.2. Quoting more figures in the value than the uncertainty supports is meaningless.\n\nTo compare with an accepted value, see whether it lies within the range of your result. If g = 9.7 ± 0.2 m s⁻² and the accepted value is 9.81 m s⁻², the range 9.5 to 9.9 includes it, so the result agrees within the experimental uncertainty. Compare the percentage difference with the percentage uncertainty: if the difference is bigger than the uncertainty, there may be an unaccounted systematic error. When you evaluate an experiment, say which measurement has the largest percentage uncertainty and suggest a specific change, such as a larger sample, a longer time or an instrument with finer resolution, that would reduce it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Combining uncertainties in a calculated result",
+      "problem": "A simple pendulum has length l = 0.800 ± 0.002 m and period T = 1.80 ± 0.02 s. Use g = 4π² l ÷ T² to calculate g, with its uncertainty.",
+      "steps": [
+        "g = 4π² × 0.800 ÷ 1.80² = 9.748 m s⁻²",
+        "% uncertainty in l = 0.002 ÷ 0.800 × 100 = 0.25 %; % uncertainty in T = 0.02 ÷ 1.80 × 100 = 1.1 %",
+        "% uncertainty in g = 0.25 + 2 × 1.1 = 2.5 % (T is squared, so its percentage is doubled)",
+        "Δg = 2.5 % of 9.748 = 0.24 m s⁻², so g = 9.7 ± 0.2 m s⁻²"
+      ],
+      "answer": "g = 9.7 ± 0.2 m s⁻² (2.5 % uncertainty)"
+    },
+    {
+      "title": "Uncertainty in a temperature difference",
+      "problem": "A thermometer reading is 21.0 ± 0.5 °C at the start and 45.5 ± 0.5 °C at the end. Find the temperature rise and its absolute and percentage uncertainties.",
+      "steps": [
+        "Temperature rise = 45.5 − 21.0 = 24.5 °C",
+        "For a difference, add the absolute uncertainties: 0.5 + 0.5 = 1.0 °C",
+        "Percentage uncertainty = (1.0 ÷ 24.5) × 100 = 4.1 %",
+        "Temperature rise = 24.5 ± 1.0 °C"
+      ],
+      "answer": "24.5 ± 1.0 °C, a percentage uncertainty of 4.1 %"
+    }
+  ],
+  "mistakes": [
+    "Repeating readings and averaging removes systematic errors. → Averaging reduces random scatter only. A systematic error has to be found by checking the zero or calibrating, and then corrected.",
+    "Precise means the same as accurate. → Precise means that repeated readings agree with each other. Accurate means close to the true value. Readings can be precise but inaccurate.",
+    "For a difference, subtract the uncertainties. → Absolute uncertainties are always added, for both sums and differences. An uncertainty never decreases when quantities are combined.",
+    "For Z = X × Y, add the absolute uncertainties. → Add the percentage (or fractional) uncertainties for products and quotients, then convert back to an absolute value.",
+    "For Z = X², the percentage uncertainty is the same as for X. → It is doubled. For a power n the percentage uncertainty is multiplied by n, so a square root halves it.",
+    "Quote g = 9.748 ± 0.241 m s⁻². → Give the uncertainty to one significant figure, 0.2, and the value to the same decimal place: 9.7 ± 0.2 m s⁻²."
+  ],
+  "glossary": [
+    {
+      "term": "systematic error",
+      "definition": "An error that shifts all readings in the same direction by the same amount, such as a zero error.",
+      "markScheme": "Say \"consistently too high or too low\" and say that it cannot be reduced by averaging. Giving an example such as a zero error helps."
+    },
+    {
+      "term": "random error",
+      "definition": "An unpredictable error that makes repeated readings scatter either side of the true value; it is reduced by repeating and averaging.",
+      "markScheme": "Mention the scatter above and below the true value and the reduction by averaging."
+    },
+    {
+      "term": "accuracy",
+      "definition": "How close a measurement is to the true value.",
+      "markScheme": "Compare with the true value. Closeness of the readings to each other is precision."
+    },
+    {
+      "term": "precision",
+      "definition": "How close repeated measurements are to each other.",
+      "markScheme": "Compare readings with each other, not with the true value."
+    },
+    {
+      "term": "absolute uncertainty",
+      "definition": "The range ΔX, in the same unit as the quantity X, within which the true value is expected to lie, written X ± ΔX.",
+      "markScheme": "It has the unit of the quantity. A percentage is not an absolute uncertainty."
+    },
+    {
+      "term": "percentage uncertainty",
+      "definition": "The absolute uncertainty divided by the measured value, multiplied by 100 %.",
+      "markScheme": "Write (ΔX ÷ X) × 100 %. Dividing by the uncertainty instead is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-errors-uncertainties-01",
+      "type": "mcq",
+      "q": "A micrometer reads +0.02 mm when its jaws are closed. A student subtracts 0.02 mm from every reading. What type of error is the +0.02 mm?",
+      "options": [
+        "A random error",
+        "A systematic error",
+        "An anomalous result",
+        "A reaction-time error"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The same offset affects every reading in the same direction, so it is a systematic (zero) error. Averaging would not remove it, which is why it must be subtracted."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-02",
+      "type": "mcq",
+      "q": "Four readings of the mass of an object are 48.2 g, 48.3 g, 48.2 g and 48.3 g. The true mass is 50.0 g. Which description is correct?",
+      "options": [
+        "The readings are accurate but not precise",
+        "The readings are precise but not accurate",
+        "The readings are both accurate and precise",
+        "The readings are neither accurate nor precise"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The readings agree closely with each other, so they are precise, but their mean of about 48.25 g is 1.75 g from the true mass, so they are not accurate. This pattern suggests a systematic error such as a zero error."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-03",
+      "type": "mcq",
+      "q": "A student finds the thickness of one sheet of paper by measuring a stack of 100 sheets with a rule, with the same absolute uncertainty as for measuring one sheet, and then dividing by 100. How does the percentage uncertainty in the thickness of one sheet compare with that from measuring a single sheet directly?",
+      "options": [
+        "It is 100 times larger",
+        "It is the same",
+        "It is 100 times smaller",
+        "It is 10 times smaller"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The same absolute uncertainty applies to a measured length that is 100 times greater, so the percentage uncertainty is 100 times smaller, and dividing by 100 does not change that percentage. The percentage cannot stay the same, which is the slip in the second option."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-04",
+      "type": "mcq",
+      "q": "A quantity is calculated from Z = A² B ÷ C. The percentage uncertainties are 1 % in A, 3 % in B and 2 % in C. What is the percentage uncertainty in Z?",
+      "options": [
+        "3 %",
+        "6 %",
+        "7 %",
+        "12 %"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Squares double the percentage, and percentages add for products and quotients: 2 × 1 + 3 + 2 = 7 %. The answer 6 % forgets the square; 3 % subtracts the uncertainty in C, which is a mistake because uncertainties never cancel; 12 % doubles everything."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-05",
+      "type": "numeric",
+      "q": "A length is measured as 25.0 ± 0.5 cm. Calculate the percentage uncertainty in the length.",
+      "answer": 2.0,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "percentage uncertainty = (absolute uncertainty ÷ value) × 100 %",
+        "percentage uncertainty = (0.5 ÷ 25.0) × 100",
+        "percentage uncertainty = 2.0 %"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the absolute uncertainty by the value.",
+        "Multiply by 100 to give a percentage."
+      ],
+      "why": "Divide the absolute uncertainty by the measured value and multiply by 100. 0.5 ÷ 25.0 = 0.020, which is 2.0 %."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-06",
+      "type": "numeric",
+      "q": "The initial temperature of some water is 21.0 ± 0.5 °C and the final temperature is 45.5 ± 0.5 °C. Calculate the percentage uncertainty in the temperature rise.",
+      "answer": 4.08163265306,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "temperature rise = 45.5 − 21.0 = 24.5 °C",
+        "absolute uncertainty = 0.5 + 0.5 = 1.0 °C (uncertainties are added for a difference)",
+        "percentage uncertainty = (1.0 ÷ 24.5) × 100 = 4.1 %"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the temperature rise first.",
+        "Add the absolute uncertainties of the two readings."
+      ],
+      "why": "For a difference, add the absolute uncertainties, then divide by the difference of the readings (not by one of the readings). The answer is 4.1 %."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-07",
+      "type": "numeric",
+      "q": "A resistor has a p.d. of 6.0 ± 0.1 V across it and a current of 0.25 ± 0.01 A through it. Calculate the absolute uncertainty in the resistance R = V ÷ I, in ohms.",
+      "answer": 1.36,
+      "unit": "Ω",
+      "units": [
+        "ohm",
+        "ohms"
+      ],
+      "tolerance": 0.05,
+      "sf": 2,
+      "working": [
+        "R = V ÷ I = 6.0 ÷ 0.25 = 24 Ω",
+        "% uncertainty in V = 0.1 ÷ 6.0 × 100 = 1.67 %; % uncertainty in I = 0.01 ÷ 0.25 × 100 = 4.0 %",
+        "% uncertainty in R = 5.67 %, so ΔR = 5.67 % of 24 = 1.4 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the percentage uncertainty in each reading.",
+        "Add the percentages for a quotient.",
+        "Multiply the total percentage by R to find the absolute uncertainty."
+      ],
+      "why": "For a quotient, add the percentage uncertainties of V and I, then convert back to an absolute value by multiplying by R. The current has the larger percentage uncertainty (4 %), so it is the measurement to improve."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-08",
+      "type": "numeric",
+      "q": "A graph of force against extension for a spring has a best-fit gradient of 4.90 N m⁻¹. The steepest acceptable line has a gradient of 5.20 N m⁻¹ and the shallowest acceptable line has a gradient of 4.60 N m⁻¹. Calculate the percentage uncertainty in the gradient.",
+      "answer": 6.12244897959,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "uncertainty in gradient = (5.20 − 4.60) ÷ 2 = 0.30 N m⁻¹",
+        "percentage uncertainty = (0.30 ÷ 4.90) × 100",
+        "percentage uncertainty = 6.1 %"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the absolute uncertainty as half the difference between the extreme gradients.",
+        "Divide by the best-fit gradient."
+      ],
+      "why": "Half the difference between the steepest and shallowest gradients is the absolute uncertainty. Dividing by the best-fit gradient and multiplying by 100 gives 6.1 %. Using the whole difference, 0.60, would double the answer."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-09",
+      "type": "short",
+      "q": "Distinguish between a random error and a systematic error, and state one way of reducing each.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "A random error makes repeated readings scatter in an unpredictable way, above and below the true value.",
+          "any": [
+            "scatter",
+            "above and below",
+            "unpredictable",
+            "vary",
+            "either side",
+            "random"
+          ]
+        },
+        {
+          "text": "Random errors are reduced by repeating the measurement and taking the mean (or by using a more precise instrument).",
+          "any": [
+            "repeat",
+            "mean",
+            "average",
+            "more readings",
+            "many readings"
+          ]
+        },
+        {
+          "text": "A systematic error shifts all the readings in the same direction by the same amount (for example a zero error).",
+          "any": [
+            "same direction",
+            "same amount",
+            "constant",
+            "zero error",
+            "all readings",
+            "consistent",
+            "offset",
+            "always too"
+          ]
+        },
+        {
+          "text": "Systematic errors are reduced by checking and correcting the zero, calibrating the instrument or using a different method; averaging does not remove them.",
+          "any": [
+            "calibrat",
+            "zero",
+            "correct",
+            "check",
+            "different method",
+            "different instrument",
+            "standard",
+            "subtract"
+          ]
+        }
+      ],
+      "model": "A random error makes readings scatter unpredictably above and below the true value, and it is reduced by repeating the readings and taking the mean. A systematic error shifts all readings the same way, for example a zero error, and it is reduced by checking the zero or calibrating the instrument and correcting the readings.",
+      "command": "distinguish",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Define each error by its effect on the readings, and match the remedy to the type: averaging for random errors, calibration or correction for systematic errors."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-10",
+      "type": "short",
+      "q": "A student times 20 oscillations of a pendulum with a stopwatch, with an uncertainty of ±0.2 s in the total time of about 32 s. Explain why this gives a smaller percentage uncertainty in the period than timing one oscillation.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The uncertainty from reaction time (±0.2 s) is about the same size whether one or twenty oscillations are timed, so it is a much smaller percentage of the longer time (0.63 % compared with 12.5 %).",
+          "any": [
+            "same uncertainty",
+            "same absolute",
+            "smaller fraction",
+            "smaller proportion",
+            "reaction time",
+            "reaction-time",
+            "longer time",
+            "0.63",
+            "12.5"
+          ]
+        },
+        {
+          "text": "The period is found by dividing the total time by 20, so the absolute uncertainty in the period is also divided by 20.",
+          "any": [
+            "divided by 20",
+            "÷ 20",
+            "divide",
+            "20 times smaller",
+            "shared",
+            "per oscillation"
+          ]
+        }
+      ],
+      "model": "The reaction-time uncertainty of ±0.2 s is the same whether one or twenty oscillations are timed, so it is a much smaller percentage of the total time of 32 s (0.63 %) than of the time of a single oscillation, 1.6 s (12.5 %). The period is the total time divided by 20, and the absolute uncertainty in it is divided by 20 as well.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give the numbers: 0.2 ÷ 32 is 0.63 % but 0.2 ÷ 1.6 is 12.5 %. Saying only that \"it is more accurate\" does not explain the reason."
+    },
+    {
+      "id": "phy-as-errors-uncertainties-11",
+      "type": "short",
+      "q": "Describe how error bars and a worst-fit line can be used to find the uncertainty in the gradient of a graph.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Plot error bars on the points to show the absolute uncertainty in each.",
+          "any": [
+            "error bar",
+            "bars",
+            "uncertainty in each",
+            "plot the uncertaint"
+          ]
+        },
+        {
+          "text": "Draw the best-fit line, and then the steepest and the shallowest lines that still pass through all (or most) of the error bars.",
+          "any": [
+            "steepest",
+            "shallowest",
+            "worst",
+            "maximum gradient",
+            "minimum gradient",
+            "max and min",
+            "greatest and least",
+            "extreme"
+          ]
+        },
+        {
+          "text": "Calculate the gradient of each line; the uncertainty is half the difference between the largest and smallest gradients (or the difference between the best and worst gradients).",
+          "any": [
+            "half the difference",
+            "÷ 2",
+            "divided by 2",
+            "difference between",
+            "best and worst",
+            "range"
+          ]
+        }
+      ],
+      "model": "Plot error bars on each point. Draw the line of best fit and then the steepest and shallowest straight lines that still pass through all of the error bars. Find the gradient of each line. The uncertainty in the gradient is half of the difference between the steepest and shallowest gradients, or the difference between the best-fit gradient and the worst-fit gradient.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Look for the error bars, the two extreme lines that still fit the data, and the calculation of the uncertainty from the gradients."
+    }
+  ]
+}

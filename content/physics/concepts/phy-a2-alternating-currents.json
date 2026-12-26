@@ -1,0 +1,368 @@
+{
+  "id": "phy-a2-alternating-currents",
+  "title": "Alternating currents",
+  "level": "a2",
+  "summary": "Describe a sinusoidal alternating current with peak, rms, period and frequency, calculate mean power in a resistor, read an oscilloscope trace, and compare the heating effect of a.c. and d.c.",
+  "sections": [
+    {
+      "heading": "Describing an alternating current",
+      "body": "In a direct current the charge carriers drift one way round the circuit. In an **alternating current** (a.c.) the current repeatedly reverses, so the charge carriers oscillate to and fro. The a.c. from a generator or from the mains has a sinusoidal shape. In a resistor the current and the potential difference rise and fall together, so\n\n**I = I₀ sin ω t** and **V = V₀ sin ω t**\n\nwhere I₀ and V₀ are the **peak** values (the maximum, also called the amplitude), and ω is the angular frequency. The **period** T is the time for one complete cycle, the **frequency** f = 1 ÷ T is the number of cycles per second, and ω = 2π f. The **peak-to-peak** value is the distance from the most positive to the most negative point of the wave, 2 V₀. The instantaneous values change all the time, so a single number such as 'the voltage' needs a careful definition. When you use V = V₀ sin ω t on a calculator, put it in radian mode, because ω t is in radians."
+    },
+    {
+      "heading": "Power in a resistor",
+      "body": "The heating effect of a current does not depend on its direction. The power in a resistor R is P = I² R, so with I = I₀ sin ω t,\n\nP = I₀² R sin² ω t\n\nThis is never negative. It varies between zero and a maximum of I₀² R, and it reaches the maximum twice in every cycle, once for each half-cycle of current, so the power fluctuates at 2f. A 50 Hz mains lamp therefore brightens and dims 100 times a second, too fast to notice.\n\nOver a whole cycle the average value of sin² ω t is ½. The **mean power** is therefore half the peak power:\n\n**mean power = ½ I₀² R = ½ I₀ V₀**\n\nThe mean of the current itself over a cycle is zero, because the positive and negative halves cancel, so that cannot be used to describe how much heating the current provides. The mean power can, and this leads to the root-mean-square value."
+    },
+    {
+      "heading": "Root-mean-square values",
+      "body": "The **root-mean-square (rms) value** of an alternating current is the value of the steady direct current that would dissipate energy at the same rate in the same resistor. Compare the mean power of the a.c. with the power of a steady direct current I in the same resistor:\n\n½ I₀² R = I² R, so I = I₀ ÷ √2\n\nThis steady value is the rms current:\n\n**Irms = I₀ ÷ √2** and **Vrms = V₀ ÷ √2**\n\nThe name describes the calculation: square the current, take the mean, then take the square root. These relationships are only true for a sinusoidal wave. For a square or triangular wave, the rms value is a different fraction of the peak.\n\nThe power formulae work with rms values exactly as with d.c.: **mean power = Irms Vrms = Irms² R = Vrms² ÷ R**. Meters that read a.c. current and voltage are normally calibrated in rms. A 12 V d.c. supply and a 12 V rms a.c. supply heat a resistor equally, whereas an a.c. supply with a peak value of 12 V has an rms value of only 8.5 V and gives half the power of the 12 V d.c. supply."
+    },
+    {
+      "heading": "Reading oscilloscope traces",
+      "body": "An oscilloscope draws the potential difference against time. Two controls turn the screen into a graph with scales. The **time-base** sets how much time each horizontal division represents (for example 5 ms per division), and the **Y-gain** sets how many volts each vertical division represents (for example 2 V per division).\n\nTo analyse a trace:\n\n- Measure the horizontal distance for one complete cycle in divisions and multiply by the time-base to get the period T. Then f = 1 ÷ T. Measuring several cycles and dividing reduces the reading error.\n- Measure the vertical distance in divisions from the centre line to a peak, or from trough to peak for the peak-to-peak value, and multiply by the Y-gain. Peak-to-peak readings are easier, because they do not rely on the trace being exactly centred.\n- Divide the peak value by √2 to find the rms voltage.\n\nIf the time-base is made slower (more ms per division), each cycle takes up less of the screen, so the wave looks squashed horizontally. Changing the Y-gain changes only the height of the trace. A d.c. supply appears as a horizontal line displaced from the centre line, and its displacement gives the voltage."
+    },
+    {
+      "heading": "Mains electricity and a.c. versus d.c.",
+      "body": "Mains electricity in the UK is quoted as 230 V at 50 Hz. The 230 V is an rms value, so the peak voltage is 230 × √2 ≈ 325 V and the peak-to-peak is about 650 V. Insulation and capacitors have to withstand the peak value, not the rms value. In some countries the mains is 120 V at 60 Hz. The frequency is set by the speed of rotation of the generators.\n\nThere are good reasons for the a.c. supply of the grid. An alternating voltage can be stepped up for transmission and stepped down for use by a transformer, which is very efficient and only works with a changing current. Many devices, however, need a d.c. supply, such as phone chargers and computers. They use a rectifier and a smoothing circuit to convert the mains, as you will see in the next lesson.\n\nWhen you compare a.c. and d.c. heating, always compare like with like. An a.c. supply with an rms value equal to the d.c. voltage gives the same mean heating. Quoting the peak value against the d.c. value is the most common way to lose marks."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Rms and peak values for a kettle element",
+      "problem": "A heating element has a resistance of 40 Ω and is connected to the 230 V rms mains. Calculate the rms current, the mean power, and the peak current.",
+      "steps": [
+        "Irms = Vrms ÷ R = 230 ÷ 40 = 5.75 A",
+        "Mean power = Vrms × Irms = 230 × 5.75 = 1320 W (1.3 kW)",
+        "Peak current I₀ = √2 × Irms = 1.414 × 5.75",
+        "I₀ = 8.13 A"
+      ],
+      "answer": "Irms = 5.75 A, mean power = 1.3 kW, I₀ = 8.13 A"
+    },
+    {
+      "title": "Reading an oscilloscope",
+      "problem": "An oscilloscope has a time-base of 5.0 ms per division and a Y-gain of 2.0 V per division. One complete cycle of the trace is 4.0 divisions wide and the trace is 6.0 divisions high from trough to peak. Calculate the frequency, the peak voltage and the rms voltage.",
+      "steps": [
+        "Period T = 4.0 × 5.0 ms = 20 ms = 0.020 s",
+        "Frequency f = 1 ÷ T = 1 ÷ 0.020 = 50 Hz",
+        "Peak-to-peak voltage = 6.0 × 2.0 = 12 V, so V₀ = 12 ÷ 2 = 6.0 V",
+        "Vrms = V₀ ÷ √2 = 6.0 ÷ 1.414 = 4.24 V"
+      ],
+      "answer": "f = 50 Hz, V₀ = 6.0 V, Vrms = 4.2 V"
+    }
+  ],
+  "mistakes": [
+    "The mean current in an a.c. circuit is I₀ ÷ 2, or the mean power is zero because the mean current is zero. → The mean current over a full cycle is zero, but the power depends on I², which is never negative. The mean power is ½ I₀² R and is not zero. The rms value is defined from the heating effect.",
+    "A 230 V mains supply has a peak voltage of 230 V. → The quoted value is the rms value. The peak voltage is 230 × √2 ≈ 325 V.",
+    "Vrms = V₀ ÷ 2 (halving the peak). → The factor is 1 ÷ √2 = 0.707, not 0.5. It is the power, not the voltage, that is halved: mean power is half of the peak power.",
+    "The rms value is the average of the voltage. → It is the square root of the mean of the squares. The simple average of a sine wave over a cycle is zero.",
+    "Reading the peak-to-peak height as the peak voltage on an oscilloscope. → The peak is half of the peak-to-peak value. Convert before using V₀ ÷ √2 for the rms.",
+    "A calculator gives a wrong answer for V = V₀ sin ω t. → ω t is in radians. Check that the calculator is in radian mode (or convert ω t to degrees), or the sine will be for the wrong angle."
+  ],
+  "glossary": [
+    {
+      "term": "peak value",
+      "definition": "The maximum magnitude of the current or voltage, measured from zero; I₀ or V₀.",
+      "markScheme": "Say \"maximum value measured from zero (the zero line)\". The peak-to-peak value is twice the peak, and mixing them up loses the mark."
+    },
+    {
+      "term": "root-mean-square (rms) value",
+      "definition": "The value of the steady direct current (or voltage) that would dissipate energy at the same rate in the same resistor as the alternating current (or voltage).",
+      "markScheme": "Link it to the same power or heating effect in the same resistor. \"The average value\" is wrong because the average is zero."
+    },
+    {
+      "term": "period",
+      "definition": "The time taken for one complete cycle of the alternating current or voltage.",
+      "markScheme": "Say \"one complete cycle\". T = 1 ÷ f, and the unit is the second."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of complete cycles per second; f = 1 ÷ T. Unit: hertz (Hz).",
+      "markScheme": "Give cycles per unit time. A statement such as \"how fast it goes\" does not earn the mark."
+    },
+    {
+      "term": "mean power",
+      "definition": "The average power dissipated over one complete cycle; for a resistor it is ½ I₀ V₀ = Irms Vrms.",
+      "markScheme": "State the average over a whole cycle, and quote ½ I₀ V₀ or Irms Vrms. The power is never zero on average even though the mean current is."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-alternating-currents-01",
+      "type": "mcq",
+      "q": "In the UK the mains voltage is quoted as 230 V. Which quantity does this value describe?",
+      "options": [
+        "The peak voltage",
+        "The root-mean-square voltage",
+        "The peak-to-peak voltage",
+        "The mean voltage over one cycle"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Quoted a.c. voltages are rms values: 230 V rms gives the same mean heating as a 230 V d.c. supply. The peak is about 325 V. The mean voltage over a cycle is zero, so it cannot describe the supply."
+    },
+    {
+      "id": "phy-a2-alternating-currents-02",
+      "type": "mcq",
+      "q": "A 12 V battery is connected across a resistor and then replaced by an a.c. supply with a peak voltage of 12 V. How does the mean power in the resistor with the a.c. supply compare with that from the battery?",
+      "options": [
+        "It is the same",
+        "About 0.71 times as large",
+        "Half as large",
+        "Twice as large"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Vrms = 12 ÷ √2 = 8.5 V, and mean power is Vrms² ÷ R, which is (8.5 ÷ 12)² = ½ of the d.c. power. The 0.71 figure is the ratio of the voltages, not the ratio of the powers: the power depends on the square.",
+      "hints": [
+        "Work out the rms voltage first, then compare the squares."
+      ]
+    },
+    {
+      "id": "phy-a2-alternating-currents-03",
+      "type": "mcq",
+      "q": "A sinusoidal current of frequency 50 Hz passes through a resistor. How many times each second does the power dissipated reach its maximum value?",
+      "options": [
+        "25",
+        "50",
+        "200",
+        "100"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "P = I² R is largest at both the positive and the negative peaks of the current, so it reaches its maximum twice per cycle: 2 × 50 = 100 times per second. The answer of 50 counts only the positive peaks.",
+      "hints": [
+        "Does the power depend on the direction of the current?"
+      ]
+    },
+    {
+      "id": "phy-a2-alternating-currents-04",
+      "type": "mcq",
+      "q": "An oscilloscope shows a steady sinusoidal signal. The time-base control is changed from 2.0 ms per division to 4.0 ms per division and nothing else is altered. Which describes the new trace?",
+      "options": [
+        "Each cycle is twice as wide and the height is unchanged",
+        "Each cycle is half as wide and the height is unchanged",
+        "Each cycle is half as wide and the height is halved",
+        "Each cycle is the same width and the height is doubled"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A larger time per division means that a given time takes up fewer divisions, so each cycle becomes narrower, by a factor of 2. The time-base controls only the horizontal scale; the Y-gain controls the height. Choosing the first option reverses the effect of the time-base setting."
+    },
+    {
+      "id": "phy-a2-alternating-currents-05",
+      "type": "numeric",
+      "q": "A sinusoidal alternating voltage has a peak value of 18 V. Calculate its root-mean-square value in volts.",
+      "answer": 12.727922061357855,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Vrms = V₀ ÷ √2",
+        "Vrms = 18 ÷ 1.414",
+        "Vrms = 12.7 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the peak and rms voltages?"
+      ],
+      "why": "For a sinusoidal wave the rms value is the peak divided by √2, about 0.707 of the peak. Dividing by 2 gives 9.0 V, which is a common slip."
+    },
+    {
+      "id": "phy-a2-alternating-currents-06",
+      "type": "numeric",
+      "q": "A heater of resistance 60 Ω is connected to an alternating supply with a peak voltage of 340 V. Calculate the mean power dissipated in the heater in watts.",
+      "answer": 963.3333333333333,
+      "unit": "W",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Vrms = V₀ ÷ √2 = 340 ÷ √2 = 240.4 V",
+        "Mean power = Vrms² ÷ R = 240.4² ÷ 60",
+        "Mean power = 963 W"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the rms voltage.",
+        "Use mean power = Vrms² ÷ R, not the peak voltage."
+      ],
+      "why": "Convert the peak voltage to rms first. Using the peak voltage directly in V² ÷ R gives the peak power, which is twice the mean power (1930 W)."
+    },
+    {
+      "id": "phy-a2-alternating-currents-07",
+      "type": "numeric",
+      "q": "The trace of an alternating signal on an oscilloscope has a time-base setting of 4.0 ms per division. Exactly 2.5 complete cycles fit across 10 divisions of the screen. Calculate the frequency of the signal in hertz.",
+      "answer": 62.5,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Divisions per cycle = 10 ÷ 2.5 = 4.0",
+        "Period T = 4.0 × 4.0 ms = 16 ms = 0.016 s",
+        "f = 1 ÷ T = 1 ÷ 0.016 = 62.5 Hz"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many divisions does one cycle occupy?",
+        "Use f = 1 ÷ T with T in seconds."
+      ],
+      "why": "Find the period from the width of one cycle, convert milliseconds to seconds, and take the reciprocal. Using 4.0 ms as the period (250 Hz) forgets that one cycle occupies 4 divisions."
+    },
+    {
+      "id": "phy-a2-alternating-currents-08",
+      "type": "numeric",
+      "q": "An alternating voltage is V = V₀ sin ω t with V₀ = 12 V and frequency 50 Hz. Calculate the instantaneous voltage 3.0 ms after the voltage was last zero and increasing. Give your answer in volts.",
+      "answer": 9.70820393249937,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π f = 2π × 50 = 314.2 rad s⁻¹",
+        "ω t = 314.2 × 3.0 × 10⁻³ = 0.9425 rad (54°)",
+        "V = 12 × sin(0.9425) = 9.71 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find ω from the frequency.",
+        "The calculator must be in radian mode for ω t."
+      ],
+      "why": "Work out ω t in radians and make sure the calculator is in radian mode. In degree mode, sin(0.9425°) gives only 0.20 V. The 3.0 ms is 3/20 of the 20 ms period, which is 54° of the cycle."
+    },
+    {
+      "id": "phy-a2-alternating-currents-09",
+      "type": "numeric",
+      "q": "A heater is rated at 2.0 kW when it is used on a 230 V rms mains supply. Calculate the peak current in the heater in amperes.",
+      "answer": 12.297509238026914,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Irms = P ÷ Vrms = 2000 ÷ 230 = 8.70 A",
+        "I₀ = √2 × Irms = 1.414 × 8.70",
+        "I₀ = 12.3 A"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use mean power = Irms Vrms.",
+        "Multiply by √2 for the peak."
+      ],
+      "why": "The rated power is a mean power, so it relates to the rms current. Convert from rms to peak by multiplying by √2."
+    },
+    {
+      "id": "phy-a2-alternating-currents-10",
+      "type": "short",
+      "q": "Explain why the mean current in a resistor carrying a sinusoidal alternating current is zero, but the mean power dissipated in the resistor is not zero.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The current is positive for half of the cycle and negative for the other half, so the mean current over a complete cycle is zero.",
+          "any": [
+            "half",
+            "positive",
+            "negative",
+            "cancel",
+            "equal",
+            "direction"
+          ]
+        },
+        {
+          "text": "The power is I² R (or the heating effect does not depend on the direction of the current), so it is always positive.",
+          "any": [
+            "i²",
+            "square",
+            "squared",
+            "always positive",
+            "never negative",
+            "not depend on direction",
+            "independent of direction"
+          ]
+        },
+        {
+          "text": "The mean of a quantity that is always positive cannot be zero: the mean power is ½ I₀² R.",
+          "any": [
+            "½",
+            "half",
+            "mean power",
+            "average power",
+            "greater than zero",
+            "not zero"
+          ]
+        }
+      ],
+      "model": "In one half of the cycle the current is positive and in the other it is negative by the same amount, so the mean current is zero. The power is I² R, and because I² is never negative the heating effect is the same for either direction. The power is therefore always zero or positive and its mean is not zero; for a sine wave it is ½ I₀² R.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the cancelling of the current, the squared (always positive) power, and the conclusion that the mean power is positive. Saying only that 'a.c. has no overall direction' is not enough."
+    },
+    {
+      "id": "phy-a2-alternating-currents-11",
+      "type": "short",
+      "q": "Explain what is meant by the root-mean-square value of an alternating current, and explain why, for a sinusoidal current, it is smaller than the peak value.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The rms current is the value of steady d.c. that would dissipate energy at the same rate (mean power) in the same resistor.",
+          "any": [
+            "steady",
+            "direct",
+            "d.c.",
+            "dc",
+            "same power",
+            "same rate",
+            "same heating",
+            "heating effect"
+          ]
+        },
+        {
+          "text": "The alternating current is at its peak value only momentarily, so the mean power is less than the peak power I₀² R.",
+          "any": [
+            "momentarily",
+            "instant",
+            "half",
+            "less than",
+            "varies",
+            "mean power"
+          ]
+        },
+        {
+          "text": "The mean power is ½ I₀² R = Irms² R, so Irms = I₀ ÷ √2 (about 0.71 I₀).",
+          "any": [
+            "√2",
+            "root 2",
+            "sqrt",
+            "0.71",
+            "0.707",
+            "½ i₀²"
+          ]
+        }
+      ],
+      "model": "The rms current is the steady direct current that would dissipate energy at the same rate as the alternating current in the same resistor. The a.c. is at its peak only for an instant, so the mean power is only half of the peak power I₀² R. Setting Irms² R = ½ I₀² R gives Irms = I₀ ÷ √2, about 0.71 of the peak.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas: definition through the same heating effect, the power is less than its peak value for most of the cycle, and the result I₀ ÷ √2. Many answers define rms as 'the average' and lose the first mark."
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "phy-friction",
+  "title": "Friction",
+  "level": "igcse",
+  "summary": "Explain what causes friction and what affects its size, describe useful and unwanted friction, relate friction to heating and drag, and reason about objects on slopes.",
+  "sections": [
+    {
+      "heading": "What friction is",
+      "body": "**Friction** is a contact force that opposes the relative motion, or the attempted motion, of two surfaces in contact. It acts along the surfaces, in the direction that would stop the sliding.\n\nIt happens because no surface is perfectly smooth. On a microscopic scale even polished metal is covered in tiny bumps and hollows. When two surfaces are pressed together, these irregularities catch on each other and the particles of the surfaces attract each other where they touch. To slide the surfaces past each other, the bumps must be pushed over or sheared off, which takes a force.\n\nThere are different kinds of friction.\n\n- **Static friction** acts when there is no movement. If you push gently on a heavy box and it does not move, static friction is pushing back with a force exactly equal to yours, so the forces are balanced. As you push harder, static friction increases to match, up to a limit. Once your push exceeds that limit, the box slides.\n- **Sliding friction** acts while the surfaces slide over each other. It is usually a little smaller than the limit of static friction, which is why it is slightly easier to keep a heavy object moving than to start it moving.\n- **Rolling friction** acts on a wheel or ball that rolls. It is much smaller than sliding friction, which is why wheels are so useful.\n\nFriction is a force, measured in newtons, so it can be shown on a free-body diagram as an arrow that points opposite to the direction of the motion, or opposite to the way the object would move if there were no friction."
+    },
+    {
+      "heading": "What affects the size of friction",
+      "body": "Two things matter most.\n\n- **The nature of the surfaces.** Rough surfaces (rubber on concrete) produce more friction than smooth ones (ice on steel). A lubricant between surfaces reduces friction greatly.\n- **The force pressing the surfaces together.** The harder the surfaces are pushed together, the greater the friction. For a block on a table, this force is the normal contact force, which is equal to the weight of the block when the table is horizontal and nothing else presses on it. If you place a second identical block on the first, the force between the surfaces doubles and, to a good approximation, so does the friction.\n\nFor solid blocks sliding on a hard surface, the friction hardly changes with the area in contact or with the speed (unlike drag). A block lying on its large face and the same block on its narrow face have about the same friction, because a larger area has the same total weight spread more thinly.\n\nYou can measure friction in the laboratory. Pull a block along a horizontal table using a newton meter, at a steady speed. Because the speed is constant, the forces are balanced, so the reading on the newton meter is equal to the friction. Adding masses to the block and repeating shows how the friction changes with the force pressing the surfaces together. Changing the surface (sandpaper, cloth, plastic) shows the effect of the nature of the surface."
+    },
+    {
+      "heading": "Useful and unwanted friction",
+      "body": "Friction can be a help or a nuisance, depending on the situation.\n\n**Useful friction.** Without friction we could not walk, because our shoes would slip backwards. Car tyres grip the road using friction, to start, to turn and to stop. Brakes work by pressing pads against a wheel or disc. Friction lets screws and nails hold, knots stay tied and matches light.\n\n**Unwanted friction.** In engines and other machines, moving parts rub together, wearing away and wasting energy as heat. Friction slows moving objects, so more energy is needed from fuel to keep a vehicle moving.\n\n**Increasing friction** where it is wanted: put a **tread** on tyres and on shoe soles to grip, use rough rubber on handles and bicycle pedals, spread grit on icy roads, and use brake pads made of a high-friction material.\n\n**Reducing friction** where it is a problem: use a **lubricant** (oil, grease or graphite powder) to separate the surfaces, use wheels, rollers or ball bearings so that sliding is replaced by rolling, polish the surfaces to make them smoother, or use a cushion of air as in a hovercraft. Streamlining a vehicle reduces the drag due to air, which is a similar kind of resistance."
+    },
+    {
+      "heading": "Friction and heating",
+      "body": "When surfaces rub together and friction acts, work is done against the friction force. Energy is transferred from the kinetic energy of the moving object to the internal (thermal) energy of the surfaces, which makes the particles in the surfaces vibrate more and the temperature rise. You use this when you rub your hands together on a cold day, and a match head ignites because friction heats it.\n\nThe brakes of a car work in this way: the kinetic energy of the car is transferred to heat in the brake pads and discs. After a long downhill drive, they can be very hot. A meteor glows when it enters the atmosphere because the air resistance, a form of friction with the air, transfers kinetic energy to thermal energy. Rubbing in machines also heats and wears out the parts, which is why engines are lubricated and cooled."
+    },
+    {
+      "heading": "Friction compared with drag, and friction on a slope",
+      "body": "**Drag** (air or water resistance) is the resistive force on an object moving through a fluid. Like friction, it opposes motion, and both are called resistive forces. But they behave differently. Friction between solid surfaces is roughly the same whatever the speed. Drag increases with speed, and depends on the shape and size of the object. A stationary object in a fluid has no drag, although static friction can still hold an object at rest.\n\n**Friction on a slope.** Imagine a block on a ramp. The Earth pulls it straight down with its weight. This pull can be thought of as having two effects: a part that pulls the block **down the slope**, and a part that **presses the block onto the slope**. Friction acts **up the slope**, opposing the sliding. When the slope is gentle, the part of the weight pulling the block down the slope is small and friction can balance it, so the block stays still.\n\nAs the slope is made steeper, the part that pulls the block down the slope gets bigger, while the part that presses it onto the surface gets smaller, so the maximum friction decreases. At a particular angle, friction can no longer balance the pull down the slope and the block starts to slide. Once it moves, the resultant force down the slope is the pull down the slope minus the friction, and the block accelerates. On a very smooth, well-lubricated slope, friction is small and the block accelerates much faster."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Friction and acceleration of a box",
+      "problem": "A 5.0 kg box is pulled along a table at a constant speed by a horizontal force of 12 N. The force is then increased to 20 N. Assuming that the friction force stays the same, calculate the acceleration of the box.",
+      "steps": [
+        "At constant speed the forces are balanced, so friction = pulling force = 12 N",
+        "With a pull of 20 N, resultant force = 20 N − 12 N = 8.0 N",
+        "a = F ÷ m = 8.0 N ÷ 5.0 kg",
+        "a = 1.6 m s⁻²"
+      ],
+      "answer": "friction 12 N, acceleration 1.6 m s⁻²"
+    }
+  ],
+  "mistakes": [
+    "Friction only acts when something is moving. → Static friction acts on objects that are not moving, and it increases to match the applied force up to a maximum. A parked car on a hill is held by static friction (and the brakes).",
+    "Friction is always a nuisance. → Without friction we could not walk, grip, drive or stop a car. Friction is useful where grip is needed, and unwanted where parts wear or energy is wasted.",
+    "A larger contact area always means more friction. → For solid surfaces the friction depends mainly on the nature of the surfaces and on the force pressing them together. The same block has about the same friction on its large face or on its narrow face.",
+    "Friction increases with speed in the same way as drag. → Sliding friction between solid surfaces is roughly independent of speed. It is drag, in a fluid, that increases with speed.",
+    "A block on a slope slides down because friction pushes it down the slope. → Friction acts up the slope, against the sliding. The block slides because the part of its weight along the slope is greater than the friction."
+  ],
+  "glossary": [
+    {
+      "term": "friction",
+      "definition": "A force between two surfaces in contact that opposes their relative motion, or their tendency to move.",
+      "markScheme": "Say that it is a force that opposes (the sliding) motion between surfaces in contact. \"It stops things moving\" is too vague."
+    },
+    {
+      "term": "static friction",
+      "definition": "The frictional force that acts between surfaces that are not moving. It matches the applied force until a maximum value is reached.",
+      "markScheme": "It acts when there is no sliding. A good answer adds that it increases up to a limit."
+    },
+    {
+      "term": "lubricant",
+      "definition": "A substance, such as oil, grease or graphite, placed between surfaces to reduce friction.",
+      "markScheme": "Say that it separates the surfaces (or lets them slide more easily) and so reduces friction and wear."
+    },
+    {
+      "term": "normal contact force",
+      "definition": "The force exerted by a surface on an object that rests on it, acting at right angles to the surface.",
+      "markScheme": "Say \"at right angles to the surface\". For a horizontal table it equals the weight of an object resting on it."
+    },
+    {
+      "term": "drag",
+      "definition": "The resistive force on an object moving through a fluid (a liquid or a gas), which increases with speed.",
+      "markScheme": "A force opposing motion through a fluid. Friction between two solids is not drag."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the friction force on a sliding block",
+    "steps": [
+      {
+        "do": "Place a wooden block on a flat, horizontal table. Attach a newton meter to it with a short piece of string or a hook, and zero the newton meter while it is held horizontally.",
+        "why": "A newton meter that is not zeroed gives readings with a constant error. It must be horizontal so that it measures only the horizontal pull."
+      },
+      {
+        "do": "Pull the newton meter horizontally so that the block moves along at a slow, steady speed. Read the force while the block is moving at a constant speed.",
+        "why": "At a constant speed the forces on the block are balanced, so the pull equals the sliding friction. A reading taken while the block accelerates would be too large."
+      },
+      {
+        "do": "Repeat the measurement three times, and calculate the mean reading.",
+        "why": "It is difficult to pull at a perfectly steady speed, so the readings vary. A mean reduces the effect of the random variation."
+      },
+      {
+        "do": "Weigh the block with the newton meter. Then add masses (for example 100 g masses) to the block one at a time, noting the total weight, and repeat the pulling measurement each time.",
+        "why": "This changes the force pressing the surfaces together, which is the independent variable. The weight of the block and load is measured in newtons."
+      },
+      {
+        "do": "Plot a graph of friction (vertical axis) against total weight (horizontal axis), and draw a line of best fit.",
+        "why": "A straight line through the origin shows that the friction is proportional to the force pressing the surfaces together. The gradient is a measure of how rough the surfaces are."
+      },
+      {
+        "do": "Keep the same table surface and block face for the whole experiment. To compare surfaces, repeat with a different covering (sandpaper or cloth) using the same load.",
+        "why": "Only one variable must change at a time. Changing the surface or the contact face would also change the friction."
+      },
+      {
+        "do": "Keep feet clear of the table, and stop the block and masses from falling off the end of the table.",
+        "why": "Masses that fall off the table can injure feet, and the block may be pulled off if the newton meter is jerked."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-friction-01",
+      "type": "mcq",
+      "q": "Which of these is an example of useful friction?",
+      "options": [
+        "The air resistance on a cyclist",
+        "The grip between a car's tyres and the road when it brakes",
+        "The rubbing of the moving parts inside an engine",
+        "The wearing of a bicycle chain"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Grip between the tyres and the road lets a car stop and turn, so it is useful. Drag, engine rubbing and chain wear all waste energy or damage parts."
+    },
+    {
+      "id": "phy-friction-02",
+      "type": "mcq",
+      "q": "Which action would reduce the friction between two metal surfaces that slide over each other?",
+      "options": [
+        "Pressing the surfaces together harder",
+        "Roughening the surfaces with sandpaper",
+        "Putting a thin layer of oil between them",
+        "Making the surfaces drier"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Oil separates the surfaces, so their bumps do not catch on each other. Pressing harder, roughening the surfaces and drying them each increase the friction."
+    },
+    {
+      "id": "phy-friction-03",
+      "type": "mcq",
+      "q": "A box is pulled across the floor at a constant speed by a horizontal force of 40 N. What is the frictional force on the box?",
+      "options": [
+        "0 N",
+        "More than 40 N",
+        "Less than 40 N",
+        "40 N"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A constant speed means zero acceleration, so the forces are balanced and the friction equals the pull, 40 N, in the opposite direction. If the friction were less than 40 N, the box would speed up."
+    },
+    {
+      "id": "phy-friction-04",
+      "type": "mcq",
+      "q": "A block rests on a ramp. The ramp is slowly tilted until the block starts to slide. Which statement correctly explains why the block slides?",
+      "options": [
+        "The weight of the block increases as the ramp gets steeper, so it overcomes the friction",
+        "The friction increases as the ramp gets steeper, and the extra friction pushes the block down the slope",
+        "The part of the weight along the slope grows and the force pressing the block onto the slope shrinks, so friction can no longer balance the pull",
+        "The ramp becomes smoother as it is tilted, so there is less friction"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The weight does not change. As the angle grows, more of the weight acts along the slope and less presses the block onto it, which reduces the maximum friction. Friction always acts up the slope against the sliding, never down it."
+    },
+    {
+      "id": "phy-friction-05",
+      "type": "numeric",
+      "q": "A wooden block of weight 10 N needs a steady horizontal pull of 4.0 N to slide at a constant speed along a table. An identical block is then placed on top, so that the total weight is 20 N. Assuming that the friction is directly proportional to the total weight pressing the surfaces together, calculate the steady pull needed now.",
+      "answer": 8,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The friction is proportional to the force pressing the surfaces together",
+        "The weight (and so the force pressing the surfaces together) doubles, so the friction doubles",
+        "Pull = 2 × 4.0 N = 8.0 N"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How does the force pressing the surfaces together change when a second block is added?",
+        "At constant speed, the pull is equal to the friction."
+      ],
+      "why": "Doubling the force that presses the surfaces together doubles the friction, from 4.0 N to 8.0 N. The pull equals the friction at a constant speed, so it must also double."
+    },
+    {
+      "id": "phy-friction-06",
+      "type": "numeric",
+      "q": "A car of mass 1000 kg slides to a stop with all four wheels locked. The sliding friction force between the tyres and the road is a constant 6000 N. The car's initial speed is 18 m s⁻¹. Calculate the time taken for the car to stop.",
+      "answer": 3,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The friction force is the resultant force on the car: a = F ÷ m = 6000 N ÷ 1000 kg = 6.0 m s⁻²",
+        "The car decelerates at 6.0 m s⁻²",
+        "time = change in speed ÷ deceleration = 18 m s⁻¹ ÷ 6.0 m s⁻² = 3.0 s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Friction is the only horizontal force, so it is the resultant force. Find the deceleration first.",
+        "Then use the time = change in speed ÷ acceleration."
+      ],
+      "why": "Use F = m × a to get the deceleration (6.0 m s⁻²) and then the definition of acceleration to find the time. Using the force as the acceleration, or forgetting the mass, gives an unreasonable answer."
+    },
+    {
+      "id": "phy-friction-07",
+      "type": "short",
+      "q": "Describe two ways of reducing the friction between two surfaces that slide over each other.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One valid method: a lubricant such as oil, grease, graphite or wax between the surfaces.",
+          "any": [
+            "lubricant",
+            "lubricat",
+            "oil",
+            "grease",
+            "graphite",
+            "wax"
+          ]
+        },
+        {
+          "text": "A second, different valid method (for example ball bearings or wheels, polishing the surfaces, a cushion of air, or reducing the force pressing them together).",
+          "any": [
+            "ball bearing",
+            "roller",
+            "wheel",
+            "polish",
+            "smoother",
+            "smooth the",
+            "air cushion",
+            "less force",
+            "reduce the weight",
+            "reduce the force"
+          ]
+        }
+      ],
+      "model": "Put a lubricant such as oil or grease between the surfaces so they are kept apart. Use ball bearings or wheels, so that rolling replaces sliding. (Polishing the surfaces, or using a cushion of air, would also work.)",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Give two separate methods. Using \"oil\" and \"grease\" counts as only one method, as both are lubricants."
+    },
+    {
+      "id": "phy-friction-08",
+      "type": "short",
+      "q": "Describe how you would use a newton meter and a wooden block to investigate how the friction between the block and a table depends on the weight of the block.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Pull the block horizontally with the newton meter at a constant speed along the table.",
+          "any": [
+            "newton meter",
+            "newtonmeter",
+            "force meter",
+            "spring balance",
+            "constant speed",
+            "steady speed",
+            "pull"
+          ]
+        },
+        {
+          "text": "At constant speed the forces are balanced, so the newton-meter reading equals the friction.",
+          "any": [
+            "balanced",
+            "equal to the friction",
+            "equals the friction",
+            "reading is the friction",
+            "reading equals",
+            "friction is equal"
+          ]
+        },
+        {
+          "text": "Add masses to the block to change its weight, and repeat the measurement for several different loads (on the same surface).",
+          "any": [
+            "add masses",
+            "add mass",
+            "add weights",
+            "add more",
+            "different weights",
+            "different loads",
+            "more masses",
+            "extra masses",
+            "increase the weight",
+            "increase the mass"
+          ]
+        },
+        {
+          "text": "Plot a graph of friction against weight (or compare the results) to find the relationship.",
+          "any": [
+            "graph",
+            "plot",
+            "compare the",
+            "table of results",
+            "straight line",
+            "proportional"
+          ]
+        }
+      ],
+      "model": "Pull the block along the table with the newton meter, keeping it moving at a steady speed. When the speed is constant the forces are balanced, so the reading is equal to the friction. Add masses to the block to change the weight and repeat, using the same surface each time. Plot a graph of friction against weight to see the relationship.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The points are the pulling method, the reason the reading equals the friction (steady speed), changing the weight, and processing the data. A strong answer also keeps the surface the same and repeats each reading."
+    },
+    {
+      "id": "phy-friction-09",
+      "type": "short",
+      "q": "Explain why the brake discs of a car become hot when the car brakes.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Friction acts between the brake pads and the discs, and work is done against it.",
+          "any": [
+            "friction",
+            "rub",
+            "work is done",
+            "work done"
+          ]
+        },
+        {
+          "text": "The kinetic energy of the car is transferred (as the car slows down).",
+          "any": [
+            "kinetic energy",
+            "energy is transferred",
+            "energy transfer",
+            "energy is converted",
+            "energy changes"
+          ]
+        },
+        {
+          "text": "The energy goes to the thermal (internal) energy of the pads and discs, so the particles vibrate more and the temperature rises.",
+          "any": [
+            "thermal",
+            "internal energy",
+            "heat",
+            "vibrate",
+            "temperature rises",
+            "temperature increases",
+            "heat energy"
+          ]
+        }
+      ],
+      "model": "The pads rub against the discs, so friction acts between them. As the car slows down, work is done against friction and kinetic energy of the car is transferred. This energy becomes thermal energy in the discs and pads, because their particles vibrate more, so their temperature rises.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A full answer names the friction, the energy that is transferred (the car's kinetic energy), and where it ends up (thermal energy in the discs). Saying only that \"friction creates heat\" earns at most one mark."
+    }
+  ]
+}

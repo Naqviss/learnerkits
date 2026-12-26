@@ -1,0 +1,387 @@
+{
+  "id": "phy-as-kirchhoff-resistor-networks",
+  "title": "Kirchhoff's laws and resistor networks",
+  "level": "as",
+  "summary": "State and apply Kirchhoff's two laws, find the effective resistance of series and parallel networks, and solve circuits with several branches and sources.",
+  "sections": [
+    {
+      "heading": "Kirchhoff's first law: charge is conserved",
+      "body": "At IGCSE you saw that the current is the same everywhere in a series circuit and that the currents in parallel branches add up. **Kirchhoff's first law** is the general statement:\n\n**The sum of the currents entering a junction is equal to the sum of the currents leaving it.**\n\nIt is a consequence of the conservation of charge. In a steady current, charge cannot pile up at a junction or disappear there, so the charge arriving each second must equal the charge leaving each second. If 5.0 A enters a junction and 2.0 A leaves along one wire, then 3.0 A must leave along the others.\n\nIn practice you pick a direction for each current on your diagram and write the law as an equation, for example I₁ = I₂ + I₃. You do not need to know the true directions in advance. If a current turns out negative after solving, it simply flows the opposite way from the direction you chose."
+    },
+    {
+      "heading": "Kirchhoff's second law: energy is conserved",
+      "body": "**Kirchhoff's second law** says: **around any closed loop in a circuit, the sum of the e.m.f.s equals the sum of the potential differences** (the products I R) in that loop:\n\n**ΣE = Σ I R**\n\nA unit of charge that goes once round a loop and returns to its starting point has the same electrical energy as at the start. The energy that sources give it must equal the energy that the components take from it. The law is conservation of energy, written per coulomb. For a single cell with an internal resistance r and an external resistor R it gives E = I R + I r, which you used for e.m.f. and internal resistance.\n\nThe signs need care. Choose a direction to travel round the loop and keep to it.\n\n- An e.m.f. counts as positive if your path goes through the cell in the direction in which the cell would drive current (from its negative to its positive terminal). It counts as negative if you go against it.\n- An I R term counts as positive if your path goes through the resistor in the same direction as the current you have marked in it, and negative if you travel against that current.\n\nThen write ΣE = Σ I R using these signs. If every sign is correct, the same equation results whichever way you go round."
+    },
+    {
+      "heading": "Resistors in series and in parallel",
+      "body": "Both combination rules follow from Kirchhoff's laws.\n\n**In series**, the same current I passes through each resistor. By the second law the p.d.s add up to the e.m.f.: V = I R₁ + I R₂ + I R₃, so the effective resistance is\n\n**R = R₁ + R₂ + R₃ + …**\n\n**In parallel**, each resistor has the same p.d. V across it, and by the first law the currents add: I = I₁ + I₂ + I₃, so V ÷ R = V ÷ R₁ + V ÷ R₂ + V ÷ R₃. Cancelling V gives\n\n**1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂ + 1 ÷ R₃ + …**\n\nUseful special cases: two resistors in parallel have R = R₁ R₂ ÷ (R₁ + R₂) (product over sum), and n identical resistors, each of resistance r, have r ÷ n. The combination in parallel always has a smaller resistance than the smallest single resistor, since each new branch is another path for the charge. An easy check is that 2.0 Ω in parallel with 3.0 Ω gives 6.0 ÷ 5.0 = 1.2 Ω, which is less than 2.0 Ω.\n\nFor a mixed network, work from the far end towards the source: replace each parallel group by its effective resistance, add the series parts, and find the total current from the source. Then work back to find the p.d. and current for each component."
+    },
+    {
+      "heading": "Real and ideal meters",
+      "body": "An **ammeter** is connected in series so that the current to be measured passes through it. An **ideal ammeter** has zero resistance, so that it does not change the circuit. A real ammeter has a small resistance, and its presence slightly reduces the current.\n\nA **voltmeter** is connected in parallel with the component. An **ideal voltmeter** has infinite resistance, so that it draws no current. A real voltmeter has a large but finite resistance, and a little current passes through it. This is usually negligible, but it matters if the component's resistance is comparable.\n\nFor example, two 10 kΩ resistors in series with a 12 V supply share the p.d. equally, 6.0 V each. A voltmeter of resistance 10 kΩ across one of them forms a parallel pair of 5.0 kΩ, so the total resistance is 15 kΩ, the current is 0.80 mA and the p.d. across the parallel pair is 0.80 mA × 5.0 kΩ = 4.0 V. The meter reads 4.0 V instead of the true 6.0 V, because it has changed the circuit it is measuring. With a 10 MΩ voltmeter the error would be well under 0.1 %.\n\nUnless a question says otherwise, treat meters as ideal and the cells as having no internal resistance."
+    },
+    {
+      "heading": "Solving circuits with several branches",
+      "body": "When a circuit has more than one source, or branches that cannot be combined by the series and parallel rules, use both laws together.\n\n- Label a current in each branch and mark an assumed direction with an arrow.\n- Write the first law for the junctions. This reduces the number of unknowns.\n- Write the second law for as many loops as you have unknowns left. Choose loops that pass through each branch at least once.\n- Solve the simultaneous equations. A negative answer means the current is opposite to the arrow.\n- Check with the loop you did not use, or by comparing the total power from the sources with the total power in the resistors.\n\nA cell can have a current pushed backwards through it by a stronger source in another branch. It then charges instead of discharging, which is how a car battery is recharged by an alternator, and it is why the sign of a current matters."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A series-parallel network",
+      "problem": "A 12 V cell of negligible internal resistance is connected to a 4.0 Ω resistor in series with two resistors, of 6.0 Ω and 3.0 Ω, in parallel. Calculate the current from the cell, the p.d. across the parallel pair, and the current in the 6.0 Ω resistor.",
+      "steps": [
+        "Parallel pair: R = (6.0 × 3.0) ÷ (6.0 + 3.0) = 18 ÷ 9.0 = 2.0 Ω",
+        "Total resistance = 4.0 + 2.0 = 6.0 Ω",
+        "Current from the cell I = V ÷ R = 12 ÷ 6.0 = 2.0 A",
+        "P.d. across the parallel pair = 2.0 × 2.0 = 4.0 V",
+        "Current in the 6.0 Ω resistor = 4.0 ÷ 6.0 = 0.67 A (the other branch has 4.0 ÷ 3.0 = 1.33 A, and the two add to 2.0 A)"
+      ],
+      "answer": "2.0 A, 4.0 V and 0.67 A"
+    },
+    {
+      "title": "Two sources and three branches",
+      "problem": "Branch 1 has a cell of e.m.f. 18 V in series with a 3.0 Ω resistor. Branch 2 has a cell of e.m.f. 14 V in series with a 2.0 Ω resistor. Both branches are connected across a 4.0 Ω resistor and both cells drive current through the 4.0 Ω resistor in the same direction. The cells have negligible internal resistance. Calculate the current in each branch.",
+      "steps": [
+        "Let I₁ and I₂ be the currents from the cells. First law: the current in the 4.0 Ω resistor is I₁ + I₂",
+        "Loop through branch 1 and the 4.0 Ω resistor: 18 = 3.0 I₁ + 4.0 (I₁ + I₂), which is 18 = 7.0 I₁ + 4.0 I₂",
+        "Loop through branch 2 and the 4.0 Ω resistor: 14 = 2.0 I₂ + 4.0 (I₁ + I₂), which is 14 = 4.0 I₁ + 6.0 I₂",
+        "Multiply the first by 3 and the second by 2: 54 = 21 I₁ + 12 I₂ and 28 = 8.0 I₁ + 12 I₂. Subtract: 26 = 13 I₁, so I₁ = 2.0 A",
+        "Substitute into the first equation: I₂ = (18 − 7.0 × 2.0) ÷ 4.0 = 1.0 A, so the current in the 4.0 Ω resistor is 3.0 A",
+        "Check with the loop round the two cells: 18 − 14 = 4.0 V and 3.0 × 2.0 − 2.0 × 1.0 = 4.0 V"
+      ],
+      "answer": "I₁ = 2.0 A, I₂ = 1.0 A and 3.0 A in the 4.0 Ω resistor"
+    }
+  ],
+  "mistakes": [
+    "Adding the resistances of resistors in parallel. → Resistors in series add. For parallel, add the reciprocals: 1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂. The result is smaller than the smallest resistor.",
+    "Forgetting to invert at the end when using 1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂, so that 2.0 Ω and 3.0 Ω in parallel become 0.83 Ω. → 0.83 is 1 ÷ R. Invert it to get R = 1.2 Ω. Check the answer is less than 2.0 Ω.",
+    "Taking the current in each parallel branch to be the same as the total current, or to be equal because there are two branches. → The p.d. is the same across each branch, so the larger resistance has the smaller current. The branch currents add up to the total current.",
+    "Getting the signs wrong in a loop equation, for example counting both cells as positive when one opposes the other. → Choose a direction round the loop. An e.m.f. is positive if you go through the cell in the direction it would push current, negative if you go against it. Do the same for I R using the marked current.",
+    "A voltmeter never changes a circuit. → A real voltmeter has a finite resistance. If it is connected across a large resistor, it carries current and lowers the effective resistance, so the reading is below the true p.d."
+  ],
+  "glossary": [
+    {
+      "term": "Kirchhoff's first law",
+      "definition": "The sum of the currents entering a junction equals the sum of the currents leaving it (conservation of charge).",
+      "markScheme": "Say \"sum of currents into a junction = sum of currents out\" and link to conservation of charge. \"Current is the same everywhere\" is not the law and loses the mark."
+    },
+    {
+      "term": "Kirchhoff's second law",
+      "definition": "Around any closed loop, the sum of the e.m.f.s is equal to the sum of the potential differences (conservation of energy).",
+      "markScheme": "Say \"in a closed loop\" and \"sum of e.m.f.s = sum of p.d.s\". Leaving out \"closed loop\" or writing \"the voltage is the same\" loses the mark."
+    },
+    {
+      "term": "effective (combined) resistance",
+      "definition": "The resistance of the single resistor that would have the same current in it as the network for the same p.d.",
+      "markScheme": "Give the idea of a single equivalent resistor that draws the same current for the same p.d. Quoting the formulae alone is not a definition."
+    },
+    {
+      "term": "ideal ammeter",
+      "definition": "An ammeter with zero resistance, so that it does not alter the current it measures.",
+      "markScheme": "Say \"zero resistance\", connected in series. Describing it as \"very small resistance\" is fine for a real ammeter but not for an ideal one."
+    },
+    {
+      "term": "ideal voltmeter",
+      "definition": "A voltmeter with infinite resistance, so that it takes no current from the circuit it is connected across.",
+      "markScheme": "Say \"infinite resistance\" or \"takes no current\", connected in parallel. \"High resistance\" is correct for a real voltmeter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-01",
+      "type": "mcq",
+      "q": "Kirchhoff's first law, that the currents entering a junction equal the currents leaving it, is a consequence of the conservation of which quantity?",
+      "options": [
+        "Charge",
+        "Energy",
+        "Momentum",
+        "Mass"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Current is the rate of flow of charge, and charge cannot build up at a junction in a steady current. Conservation of energy is the basis of the second law."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-02",
+      "type": "mcq",
+      "q": "A 2.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. What is the effective resistance of the combination?",
+      "options": [
+        "5.0 Ω",
+        "1.2 Ω",
+        "2.5 Ω",
+        "0.83 Ω"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The product over sum is (2.0 × 3.0) ÷ (2.0 + 3.0) = 1.2 Ω. The answer 5.0 Ω is the series value, 2.5 Ω is the mean of the two and 0.83 Ω is 1 ÷ R, which is what you get by forgetting to invert at the end."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-03",
+      "type": "mcq",
+      "q": "Three identical resistors, each of resistance R, are connected so that two are in parallel with each other and this pair is in series with the third. What is the effective resistance?",
+      "options": [
+        "3 R",
+        "R ÷ 3",
+        "1.5 R",
+        "(2 ÷ 3) R"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The parallel pair gives R ÷ 2, and adding the third in series gives 1.5 R. The value 3R would arise if all three were in series and R ÷ 3 if all three were in parallel."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-04",
+      "type": "mcq",
+      "q": "Two identical resistors of 10 kΩ are connected in series across a 12 V cell of negligible internal resistance. A voltmeter of resistance 10 kΩ is connected across one of the resistors. What does it read?",
+      "options": [
+        "6.0 V",
+        "8.0 V",
+        "3.0 V",
+        "4.0 V"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The voltmeter in parallel with a 10 kΩ resistor makes a 5.0 kΩ pair. That is in series with the other 10 kΩ, so the pair gets one third of the 12 V, which is 4.0 V. The reading of 6.0 V is what an ideal voltmeter would give."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-05",
+      "type": "numeric",
+      "q": "A current of 3.5 A reaches a junction where the wire divides into three wires. The current in one wire is 1.2 A and the current in a second wire is 0.9 A. Calculate the current in the third wire.",
+      "answer": 1.4,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Kirchhoff's first law: current in = current out",
+        "3.5 = 1.2 + 0.9 + I",
+        "I = 3.5 − 2.1 = 1.4 A"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What must the three currents leaving the junction add up to?"
+      ],
+      "why": "The currents leaving the junction must add up to the current entering, so the third wire carries 3.5 − 1.2 − 0.9 = 1.4 A."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-06",
+      "type": "numeric",
+      "q": "A 12 V cell of negligible internal resistance is connected in series with a 5.0 Ω resistor and a parallel pair made of a 12 Ω resistor and a 4.0 Ω resistor. Calculate the p.d. across the 12 Ω resistor.",
+      "answer": 4.5,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Parallel pair: R = (12 × 4.0) ÷ (12 + 4.0) = 3.0 Ω",
+        "Total resistance = 5.0 + 3.0 = 8.0 Ω, so I = 12 ÷ 8.0 = 1.5 A",
+        "P.d. across the pair = I R = 1.5 × 3.0 = 4.5 V, which is also the p.d. across the 12 Ω resistor"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the effective resistance of the parallel pair first.",
+        "The p.d. is the same across each resistor in a parallel pair."
+      ],
+      "why": "Both resistors in the pair have the same p.d. across them, 4.5 V, so the 12 Ω resistor takes 0.375 A. The 5.0 Ω resistor has the other 7.5 V of the supply."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-07",
+      "type": "numeric",
+      "q": "A cell of e.m.f. 9.0 V and a cell of e.m.f. 4.5 V are connected in series with each other, but with their polarities opposed, and with a 3.0 Ω resistor and a 6.0 Ω resistor. The cells have negligible internal resistance. Calculate the current in the circuit.",
+      "answer": 0.5,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Net e.m.f. = 9.0 − 4.5 = 4.5 V (the cells oppose)",
+        "Total resistance = 3.0 + 6.0 = 9.0 Ω",
+        "I = 4.5 ÷ 9.0 = 0.50 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Cells connected in opposition subtract.",
+        "Use ΣE = ΣIR round the loop."
+      ],
+      "why": "Kirchhoff's second law gives 9.0 − 4.5 = I (3.0 + 6.0). Adding the e.m.f.s to 13.5 V would give 1.5 A, which is the answer for aiding cells."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-08",
+      "type": "numeric",
+      "q": "Three branches are joined between the same two junctions. Branch 1 contains a cell of e.m.f. 14 V in series with a 2.0 Ω resistor. Branch 2 contains a cell of e.m.f. 12 V in series with a 4.0 Ω resistor. Branch 3 contains only a 2.0 Ω resistor. Both cells drive current through branch 3 in the same direction and have negligible internal resistance. Calculate the current in the 2.0 Ω resistor of branch 3.",
+      "answer": 4.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Let I₁ and I₂ be the currents from the cells. First law: the current in branch 3 is I₁ + I₂",
+        "Loop 1: 14 = 2.0 I₁ + 2.0 (I₁ + I₂), so 14 = 4.0 I₁ + 2.0 I₂",
+        "Loop 2: 12 = 4.0 I₂ + 2.0 (I₁ + I₂), so 12 = 2.0 I₁ + 6.0 I₂",
+        "Solving gives I₁ = 3.0 A and I₂ = 1.0 A",
+        "Current in branch 3 = 3.0 + 1.0 = 4.0 A"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use Kirchhoff's first law to write the current in branch 3 in terms of the two cell currents.",
+        "Write the second law for two loops, each containing a cell and the 2.0 Ω resistor of branch 3.",
+        "Solve the pair of simultaneous equations."
+      ],
+      "why": "Both cells push current through the shared resistor, so it carries I₁ + I₂ = 3.0 + 1.0 = 4.0 A. Treating the shared resistor as carrying only one of the currents is the most common slip."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-09",
+      "type": "short",
+      "q": "State Kirchhoff's second law and explain how it follows from the conservation of energy.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Around any closed loop, the sum of the e.m.f.s equals the sum of the p.d.s (ΣE = ΣIR).",
+          "any": [
+            "sum of the e.m.f",
+            "sum of e.m.f",
+            "sum of emf",
+            "sum of the emf",
+            "σe",
+            "closed loop",
+            "any loop",
+            "round a loop",
+            "around a loop"
+          ]
+        },
+        {
+          "text": "The energy supplied per coulomb by the sources equals the energy transferred per coulomb in the components, so no net energy is gained or lost by a charge that returns to its start.",
+          "any": [
+            "per coulomb",
+            "each coulomb",
+            "per unit charge",
+            "conserved",
+            "energy gained",
+            "energy lost",
+            "energy given",
+            "energy taken",
+            "no net",
+            "no change in"
+          ]
+        }
+      ],
+      "model": "Around any closed loop the sum of the e.m.f.s equals the sum of the p.d.s. The energy given to each coulomb by the sources equals the energy taken from it by the components, so a charge that goes round the loop returns with no change in its energy.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Include \"closed loop\" in the statement, and say that the energy gained per coulomb equals the energy lost per coulomb for the energy mark."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-10",
+      "type": "short",
+      "q": "Explain why the effective resistance of two resistors in parallel is less than the resistance of either resistor on its own.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The two resistors give the charge two paths, so charge can flow through both at the same time.",
+          "any": [
+            "two paths",
+            "more paths",
+            "extra path",
+            "another path",
+            "additional path",
+            "second path",
+            "branches",
+            "both at the same time"
+          ]
+        },
+        {
+          "text": "For the same p.d. across the combination, the total current is larger than the current through either resistor alone, so R = V ÷ I is smaller.",
+          "any": [
+            "same p.d",
+            "same voltage",
+            "r = v",
+            "v ÷ i",
+            "v/i",
+            "more current",
+            "larger current",
+            "greater current",
+            "bigger current",
+            "current is larger",
+            "current is greater",
+            "current is bigger"
+          ]
+        }
+      ],
+      "model": "Two parallel resistors provide two paths for charge. The p.d. across each is the same as it would be across one, so the total current is greater than through either one alone, and R = V ÷ I is smaller.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The idea of an extra path, linked to a larger current for the same p.d., earns both marks. Saying \"the resistance gets shared\" earns neither."
+    },
+    {
+      "id": "phy-as-kirchhoff-resistor-networks-11",
+      "type": "short",
+      "q": "A student measures the p.d. across a resistor with a voltmeter and the current in it with an ammeter. Explain why the voltmeter should have a very high resistance and the ammeter a very low resistance.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The voltmeter is connected in parallel with the resistor, so if its resistance is very high it takes almost no current from the circuit.",
+          "any": [
+            "parallel",
+            "takes almost no current",
+            "negligible current",
+            "draws little current",
+            "very little current",
+            "no current",
+            "small current"
+          ]
+        },
+        {
+          "text": "So the voltmeter does not change the p.d. it is measuring (the resistance of the parallel combination is almost unchanged).",
+          "any": [
+            "not change",
+            "does not alter",
+            "doesn't change",
+            "does not affect",
+            "no effect",
+            "not affect",
+            "same p.d",
+            "accurate",
+            "unchanged"
+          ]
+        },
+        {
+          "text": "The ammeter is in series, so its low resistance adds almost nothing to the total resistance and the current is not reduced.",
+          "any": [
+            "series",
+            "adds little",
+            "negligible resistance",
+            "not reduce",
+            "does not reduce",
+            "does not change the current",
+            "current is not",
+            "current unchanged",
+            "does not alter the current"
+          ]
+        }
+      ],
+      "model": "The voltmeter is in parallel with the resistor. A very high resistance means it takes almost no current, so the p.d. across the resistor is not altered. The ammeter is in series, so a very low resistance means it adds almost nothing to the circuit resistance, and the current is not changed.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each meter needs its connection (parallel or series) tied to the reason for the resistance, and the effect on what is being measured."
+    }
+  ]
+}

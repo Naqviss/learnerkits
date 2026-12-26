@@ -1,0 +1,415 @@
+{
+  "id": "phy-as-projectile-motion",
+  "title": "Projectile motion",
+  "level": "as",
+  "summary": "Treat horizontal and vertical motion separately to work out the time of flight, greatest height, range and landing velocity of a projectile, and describe how air resistance changes the ideal path.",
+  "sections": [
+    {
+      "heading": "Two independent motions",
+      "body": "A projectile is any object that moves through the air under gravity alone after it has been launched: a thrown ball, a kicked football, a stone skimming off a cliff. Once it has left the hand or boot, the only force on it, if air resistance is ignored, is its weight, which acts vertically. That one fact gives the key idea of the whole topic. The weight has no horizontal part, so there is no horizontal acceleration and the horizontal component of the velocity stays constant. The weight is constant and vertical, so the vertical acceleration is a constant g downwards and the vertical component of the velocity changes by 9.81 m s⁻¹ every second.\n\nThe two components are **independent**: what happens horizontally has no effect on what happens vertically. The only link between them is time, since both motions last as long as the projectile is in the air. In a classic demonstration two coins are released together, one simply dropped and the other flicked sideways off the edge of a table. They hit the floor at the same moment, because the sideways motion does nothing to the fall. So the method is always the same: treat horizontal and vertical motion separately with the constant-acceleration equations, and use the time as the shared quantity."
+    },
+    {
+      "heading": "Launching horizontally",
+      "body": "A projectile launched horizontally with speed u from a height h begins with a horizontal velocity u and zero vertical velocity. At a time t after launch:\n\n- horizontally, x = ut and the velocity stays at u\n- vertically, the drop below the launch point is y = ½gt² and the downward velocity is gt\n\nThe time to fall through a height h comes from the vertical motion alone: h = ½gt², so t = √(2h ÷ g). It does not depend on the horizontal speed, which is why the dropped coin and the flicked coin land together. The horizontal range is then u × t.\n\nEliminating t between the two equations gives y = gx² ÷ 2u², so the path is a **parabola**. At any moment the speed is found by combining the two components with Pythagoras, √(u² + (gt)²), and the angle below the horizontal comes from tan θ = gt ÷ u. The speed on landing is always more than u, because the vertical component has grown while the horizontal one has stayed the same."
+    },
+    {
+      "heading": "Launching at an angle",
+      "body": "When the launch speed is u at an angle θ above the horizontal, first resolve the velocity: the horizontal component is u cos θ and the upward vertical component is u sin θ. The horizontal component never changes. Taking upwards as positive, the vertical motion has acceleration −g, so at time t the vertical velocity is u sin θ − gt and the height above the launch point is y = (u sin θ)t − ½gt².\n\nIf the projectile lands at the same level as it was launched from, three results follow from the vertical motion:\n\n- the vertical velocity is zero at the top, which is reached at t = u sin θ ÷ g, so the time of flight is T = 2u sin θ ÷ g\n- the greatest height is H = u² sin²θ ÷ 2g\n- the range is R = (u cos θ) × T = u² sin 2θ ÷ g, using 2 sin θ cos θ = sin 2θ\n\nThese formulae work only for landing at the launch height. If the ground is higher or lower, return to y = (u sin θ)t − ½gt² and solve for the time. For a given speed the range on level ground is greatest at 45°, and two angles that add up to 90°, such as 30° and 60°, give the same range, although the steeper launch rises higher and stays in the air longer. At the top of the path the velocity is horizontal and equal to u cos θ, so the speed there is not zero."
+    },
+    {
+      "heading": "Velocity, speed and sketch graphs",
+      "body": "At any instant, combine the components to get the speed, and use tan φ = (vertical component) ÷ (horizontal component) for the direction. With no air resistance, a projectile landing at its launch height arrives with the same speed it was launched with, because mechanical energy is conserved and the potential energy is the same at launch and at landing, so the kinetic energy, and therefore the speed, is the same too.\n\nSketch graphs for a launch at an angle follow from the two independent motions:\n\n- the horizontal displacement–time graph is a straight line and the horizontal velocity–time graph is a horizontal line at u cos θ\n- the vertical velocity–time graph is a straight line with gradient −g, starting at u sin θ, crossing zero at the top (half way through the flight) and ending at −u sin θ on landing\n- the vertical displacement–time graph is an upside-down parabola that is symmetrical about the time of the top\n- the path, with height against horizontal distance, is a parabola\n\nThe exam favourite is the vertical velocity–time graph: a single straight line with a negative gradient, not a V shape, because the velocity passes through zero smoothly while the acceleration stays constant."
+    },
+    {
+      "heading": "The effect of air resistance",
+      "body": "In real flight, air resistance acts opposite to the velocity. Its horizontal part slows the horizontal motion, so the horizontal velocity decreases throughout the flight. Its vertical part adds to the weight on the way up and opposes the weight on the way down. The qualitative effects are:\n\n- the greatest height and the range are smaller than the ideal values\n- the path is no longer a parabola: it is asymmetrical, with a steeper fall than rise\n- the landing speed is less than the launch speed, because work has been done against the drag\n- the angle for greatest range on level ground is a little less than 45°\n\nThe effect is small for a dense, compact object such as a shot put and large for a light, fast or spread-out object such as a shuttlecock. In an exam, say that air resistance is ignored when you use the ideal equations, and describe the direction of the changes if the question asks for its effect."
+    },
+    {
+      "heading": "Testing the model and solving problems",
+      "body": "To test the ideas, roll a steel ball off the end of a bench of height h and mark where it lands on paper beneath carbon paper. Since the fall time is √(2h ÷ g), the range is x = u√(2h ÷ g), so a graph of x² against h is a straight line through the origin with gradient 2u² ÷ g. The gradient gives the launch speed u, and this can be checked with a light gate. Video analysis software that tracks a thrown ball frame by frame shows a constant horizontal step and a vertical step that grows steadily.\n\nFor calculations, follow the same routine each time. Choose positive directions. Resolve the initial velocity. List the horizontal and vertical data in two columns. Find the time from the vertical motion, using the horizontal motion only if the range is given and the time is unknown. Then use the time in the other direction. Combine components only when asked for a speed or an angle. A useful check is that g never appears in the horizontal equations and that the horizontal velocity never changes."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A stone thrown horizontally from a cliff",
+      "problem": "A stone is thrown horizontally at 15 m s⁻¹ from the top of a cliff 45 m above the sea. Ignore air resistance (g = 9.81 m s⁻²). Calculate the time of flight, the horizontal distance from the foot of the cliff at which it lands, and its speed on landing.",
+      "steps": [
+        "Vertical motion: u = 0, s = 45 m, a = 9.81 m s⁻² downwards. From s = ½gt², t = √(2 × 45 ÷ 9.81) = √9.174 = 3.03 s",
+        "Horizontal motion: constant velocity, so x = ut = 15 × 3.029 = 45.4 m",
+        "Vertical velocity on landing: v = gt = 9.81 × 3.029 = 29.7 m s⁻¹ downwards",
+        "Speed on landing = √(15² + 29.7²) = √(225 + 883) = 33.3 m s⁻¹",
+        "Direction: tan θ = 29.7 ÷ 15 = 1.98, so θ = 63.2° below the horizontal"
+      ],
+      "answer": "t = 3.03 s, x = 45.4 m, speed 33.3 m s⁻¹ at 63.2° below the horizontal"
+    },
+    {
+      "title": "A football kicked at an angle on level ground",
+      "problem": "A football is kicked from level ground at 22 m s⁻¹ at 35° above the horizontal. Ignore air resistance (g = 9.81 m s⁻²). Calculate the time of flight, the greatest height and the range.",
+      "steps": [
+        "Resolve: horizontal component = 22 cos 35° = 18.0 m s⁻¹; vertical component = 22 sin 35° = 12.6 m s⁻¹",
+        "Time of flight: the ball returns to the launch height, so T = 2 × 12.62 ÷ 9.81 = 2.57 s",
+        "Greatest height: vertical velocity is zero at the top, so H = 12.62² ÷ (2 × 9.81) = 8.12 m",
+        "Range = horizontal component × time = 18.02 × 2.573 = 46.4 m",
+        "Check: R = u² sin 70° ÷ g = 484 × 0.9397 ÷ 9.81 = 46.4 m"
+      ],
+      "answer": "T = 2.57 s, H = 8.12 m, R = 46.4 m"
+    }
+  ],
+  "mistakes": [
+    "Letting the horizontal velocity change, or putting g into a horizontal equation. → With no air resistance there is no horizontal force, so the horizontal velocity is constant and the horizontal distance is simply velocity × time.",
+    "Using R = u² sin 2θ ÷ g for a ball thrown from the top of a cliff. → That formula needs the ball to land at the launch height. For any other case find the time from the vertical motion, then multiply by the horizontal velocity.",
+    "Using the whole launch speed u in the vertical equations. → Only the component u sin θ is vertical. Resolve first, then use u sin θ for the vertical motion and u cos θ for the horizontal motion.",
+    "Saying that a projectile stops moving at the top of its path. → Only the vertical component is zero there. The horizontal component u cos θ is unchanged, so the speed at the top is u cos θ.",
+    "Believing that a heavier ball, released from the same height at the same moment, lands sooner. → Mass does not matter without air resistance, because the acceleration is g for every mass. Two balls released from the same height with the same vertical velocity land together."
+  ],
+  "glossary": [
+    {
+      "term": "projectile",
+      "definition": "An object moving through the air under the force of gravity alone after it has been launched.",
+      "markScheme": "Say that after launch the only force is its weight (air resistance negligible). 'A thrown object' is not a definition."
+    },
+    {
+      "term": "range",
+      "definition": "The horizontal distance travelled by a projectile from its launch point to where it lands.",
+      "markScheme": "Say 'horizontal distance'. 'Distance travelled along the path' is wrong because the path is curved."
+    },
+    {
+      "term": "time of flight",
+      "definition": "The total time a projectile spends in the air, found from its vertical motion.",
+      "markScheme": "State that it comes from the vertical motion. Giving T = 2u sin θ ÷ g without saying it applies only to launch and landing at the same height loses a mark if the question asks about conditions."
+    },
+    {
+      "term": "resolving a vector",
+      "definition": "Splitting a vector into two perpendicular components, so that each has the same combined effect as the original.",
+      "markScheme": "Mention two perpendicular components and that together they are equivalent to the original vector, e.g. u cos θ and u sin θ."
+    },
+    {
+      "term": "trajectory",
+      "definition": "The path followed by a projectile; without air resistance it is a parabola.",
+      "markScheme": "Say 'parabola' for the ideal case. A real trajectory with air resistance is not a parabola; it is steeper on the way down."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-projectile-motion-01",
+      "type": "mcq",
+      "q": "One ball is dropped from rest at the same moment as an identical ball is thrown horizontally from the same height above level ground. Ignoring air resistance, which statement is correct?",
+      "options": [
+        "The two balls hit the ground at the same time.",
+        "The ball thrown horizontally hits the ground first, because it has more energy.",
+        "The ball that is dropped hits the ground first, because the other has to travel further.",
+        "The ball thrown horizontally hits the ground later, because it has a horizontal velocity as well."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The vertical motion is the same for both balls: they start with zero vertical velocity and accelerate downwards at g, so they fall the same height in the same time. The horizontal velocity does not influence the fall. The slip behind the tempting wrong answers is to think that the horizontal motion affects the vertical motion."
+    },
+    {
+      "id": "phy-as-projectile-motion-02",
+      "type": "mcq",
+      "q": "Two identical projectiles are launched from level ground with the same speed, one at 30° and the other at 60° above the horizontal. Ignoring air resistance, which statement is correct?",
+      "options": [
+        "The 60° projectile has the greater range, because it goes higher.",
+        "They have the same range and the same time of flight.",
+        "They have the same range, and the 60° projectile has the longer time of flight.",
+        "The 30° projectile has the greater range, because it has the larger horizontal component."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Write the range formula using sin 2θ.",
+        "What is sin 60° compared with sin 120°?"
+      ],
+      "why": "The range is u² sin 2θ ÷ g, and sin 60° equals sin 120°, so complementary angles give the same range. The time of flight is 2u sin θ ÷ g, which is larger for 60° because the vertical component is larger. Choosing the 30° projectile as having the greater range looks only at the horizontal component, forgetting that the 60° projectile stays in the air longer."
+    },
+    {
+      "id": "phy-as-projectile-motion-03",
+      "type": "mcq",
+      "q": "A ball is kicked at an angle from level ground. Compared with the same kick in a vacuum, which statement is correct for the real flight through air?",
+      "options": [
+        "The ball lands nearer, but the path is still perfectly symmetrical.",
+        "The ball lands nearer, and its path is steeper on the way down than on the way up.",
+        "The ball lands at the same place, but its speed on landing is less.",
+        "The ball goes to the same height, but its horizontal velocity is smaller."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Which component of the velocity does drag reduce?",
+        "Is a path with air resistance still a parabola?"
+      ],
+      "why": "Drag acts against the velocity, so the horizontal velocity falls throughout the flight, the range is reduced and the second half of the path is steeper than the first. The path stays symmetrical only in the ideal case with no air resistance. The other options change one quantity only, but drag reduces both the height and the range and lowers the landing speed."
+    },
+    {
+      "id": "phy-as-projectile-motion-04",
+      "type": "numeric",
+      "q": "A steel ball rolls off the edge of a bench that is 0.80 m above the floor, leaving it horizontally at 2.5 m s⁻¹. Calculate the time it takes to reach the floor. Take g = 9.81 m s⁻².",
+      "answer": 0.4038550219,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Vertical motion: u = 0, s = 0.80 m, a = 9.81 m s⁻²",
+        "s = ½gt², so t = √(2s ÷ g) = √(2 × 0.80 ÷ 9.81)",
+        "t = 0.404 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which direction controls the time of fall?",
+        "The ball starts with zero vertical velocity."
+      ],
+      "why": "The time depends only on the vertical motion. The horizontal speed of 2.5 m s⁻¹ is not needed, and using it is a distraction. Forgetting the 2 under the square root gives 0.286 s."
+    },
+    {
+      "id": "phy-as-projectile-motion-05",
+      "type": "numeric",
+      "q": "A dart is thrown horizontally at 12 m s⁻¹ and hits a dartboard 3.0 m away. Calculate how far the dart has dropped below the height it was thrown from. Take g = 9.81 m s⁻² and ignore air resistance.",
+      "answer": 0.3065625,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Horizontal: t = x ÷ u = 3.0 ÷ 12 = 0.25 s",
+        "Vertical: y = ½gt² = ½ × 9.81 × 0.25²",
+        "y = 0.307 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the time of flight from the horizontal motion.",
+        "Use that time in s = ½gt² for the vertical drop."
+      ],
+      "why": "The time comes from the horizontal motion this time, because the range is known. Then the drop is found from the vertical motion with zero initial vertical velocity. A drop of about 31 cm is why darts players aim above the target."
+    },
+    {
+      "id": "phy-as-projectile-motion-06",
+      "type": "numeric",
+      "q": "A golf ball is hit from level ground at 35 m s⁻¹ at an angle of 25° above the horizontal. Calculate its range. Take g = 9.81 m s⁻² and ignore air resistance.",
+      "answer": 95.65794524,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Horizontal component = 35 cos 25° = 31.7 m s⁻¹; vertical component = 35 sin 25° = 14.8 m s⁻¹",
+        "Time of flight T = 2 × 14.79 ÷ 9.81 = 3.016 s",
+        "Range = 31.72 × 3.016 = 95.7 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Resolve the velocity into horizontal and vertical components.",
+        "The time of flight is twice the time to reach the top."
+      ],
+      "why": "Resolve the launch velocity, find the time of flight from the vertical component and multiply by the horizontal component. The result matches R = u² sin 2θ ÷ g = 1225 × sin 50° ÷ 9.81. Using u cos θ for both components, or forgetting to double the time to the top, gives wrong values."
+    },
+    {
+      "id": "phy-as-projectile-motion-07",
+      "type": "numeric",
+      "q": "A stone is thrown horizontally at 8.0 m s⁻¹ from the top of a tower and hits the ground at a speed of 17 m s⁻¹. Calculate the height of the tower. Take g = 9.81 m s⁻² and ignore air resistance.",
+      "answer": 11.46788991,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Horizontal velocity stays at 8.0 m s⁻¹, so v² = 8.0² + (vertical velocity)²",
+        "Vertical velocity on landing = √(17² − 8.0²) = √225 = 15 m s⁻¹",
+        "v² = u² + 2as vertically: 15² = 0 + 2 × 9.81 × h",
+        "h = 225 ÷ 19.62 = 11.5 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which component of the velocity is still 8.0 m s⁻¹ when the stone lands?",
+        "Use Pythagoras to find the vertical component of the final velocity.",
+        "Then apply v² = u² + 2as to the vertical motion."
+      ],
+      "why": "The landing speed is the combination of a constant horizontal component and a vertical component that has been built up by the fall. Separate them with Pythagoras, then use the vertical component with v² = u² + 2as. Using 17 m s⁻¹ as the vertical velocity gives a tower of 14.7 m, which is too tall."
+    },
+    {
+      "id": "phy-as-projectile-motion-08",
+      "type": "numeric",
+      "q": "A ball is thrown at 18 m s⁻¹ at 30° above the horizontal from the edge of a cliff 12 m above level ground below. Calculate the horizontal distance from the foot of the cliff to where the ball lands. Take g = 9.81 m s⁻² and ignore air resistance.",
+      "answer": 42.56834335,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Vertical component = 18 sin 30° = 9.0 m s⁻¹ (upwards); horizontal component = 18 cos 30° = 15.6 m s⁻¹",
+        "Upwards positive: −12 = 9.0t − 4.905t², so 4.905t² − 9.0t − 12 = 0",
+        "t = [9.0 + √(81 + 235.4)] ÷ 9.81 = 2.73 s",
+        "x = 15.59 × 2.731 = 42.6 m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Resolve the velocity first.",
+        "The final vertical position is 12 m below the start; write this as s = −12 m.",
+        "Solve the quadratic for t, then use the horizontal motion."
+      ],
+      "why": "The ball lands below its launch height, so the standard range formula does not apply. Solve the vertical motion as a quadratic for the time, keep the positive root, and then multiply by the constant horizontal velocity. Using the level-ground time of flight would give 28.6 m instead."
+    },
+    {
+      "id": "phy-as-projectile-motion-09",
+      "type": "short",
+      "q": "A ball is thrown horizontally from a window. Explain why, ignoring air resistance, the horizontal component of its velocity stays constant while the vertical component increases.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The only force on the ball is its weight, which acts vertically, so there is no horizontal force and no horizontal acceleration.",
+          "any": [
+            "no horizontal force",
+            "no force horizontally",
+            "weight acts vertically",
+            "only force",
+            "no horizontal acceleration",
+            "vertical force only"
+          ]
+        },
+        {
+          "text": "The weight gives a constant downward acceleration g, so the vertical velocity increases by about 9.81 m s⁻¹ every second.",
+          "any": [
+            "constant acceleration",
+            "accelerates downward",
+            "accelerates downwards",
+            "9.81",
+            "9.8",
+            "gravity",
+            "increases by"
+          ]
+        }
+      ],
+      "model": "After release the only force on the ball is its weight, which is vertical. With no horizontal force there is no horizontal acceleration, so the horizontal velocity stays constant. The weight gives a constant downward acceleration of 9.81 m s⁻², so the vertical velocity increases steadily.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "hints": [
+        "Which forces act on the ball once it has left the hand?"
+      ],
+      "why": "Link each component to the force direction: no horizontal force means constant horizontal velocity, and the vertical force (weight) means a constant vertical acceleration. Saying 'gravity only acts downwards' without drawing the conclusion about acceleration gains only half the marks."
+    },
+    {
+      "id": "phy-as-projectile-motion-10",
+      "type": "short",
+      "q": "A ball is kicked from level ground at an angle above the horizontal. Ignoring air resistance, describe the shape of the horizontal and the vertical velocity–time graphs for the whole flight.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Horizontal: a horizontal straight line, because the horizontal velocity is constant (u cos θ).",
+          "any": [
+            "horizontal line",
+            "horizontal straight line",
+            "straight horizontal",
+            "flat line",
+            "constant horizontal velocity",
+            "horizontal velocity is constant",
+            "horizontal velocity does not change",
+            "constant velocity"
+          ]
+        },
+        {
+          "text": "Vertical: a straight line with a constant negative gradient of −g (9.81 m s⁻²).",
+          "any": [
+            "negative gradient",
+            "gradient of −g",
+            "gradient −g",
+            "−g",
+            "-g",
+            "9.81",
+            "slopes down",
+            "decreases uniformly",
+            "decreasing uniformly"
+          ]
+        },
+        {
+          "text": "The vertical line starts at +u sin θ, crosses zero at the top (half way) and ends at −u sin θ on landing.",
+          "any": [
+            "starts at",
+            "crosses zero",
+            "crosses the axis",
+            "half way",
+            "midway",
+            "ends at",
+            "−u sin",
+            "-u sin"
+          ]
+        }
+      ],
+      "model": "The horizontal velocity–time graph is a horizontal straight line at u cos θ. The vertical velocity–time graph is a single straight line with gradient −9.81 m s⁻², starting at u sin θ, crossing the time axis half way through the flight at the highest point, and reaching −u sin θ when the ball lands at the same height.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The common errors are a curved vertical graph and a V shape. The vertical velocity changes uniformly because the acceleration is constant, so the graph is one straight line through the time axis."
+    },
+    {
+      "id": "phy-as-projectile-motion-11",
+      "type": "short",
+      "q": "Explain three ways in which the motion of a cricket ball hit at an angle through the air differs from the ideal path for a projectile with no air resistance.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The drag force opposes the motion, so the horizontal velocity decreases during the flight (it is not constant).",
+          "any": [
+            "horizontal velocity decreases",
+            "slows down",
+            "horizontal velocity is not constant",
+            "decelerat",
+            "slows",
+            "drag opposes",
+            "opposes the motion",
+            "horizontal component of velocity decreases",
+            "horizontal component decreases",
+            "opposes the velocity"
+          ]
+        },
+        {
+          "text": "The greatest height and the range are smaller than the ideal values, and the landing speed is less than the launch speed.",
+          "any": [
+            "range is smaller",
+            "range is less",
+            "range are smaller",
+            "shorter range",
+            "smaller range",
+            "lower height",
+            "less height",
+            "smaller height",
+            "lands more slowly",
+            "landing speed",
+            "smaller than in the ideal"
+          ]
+        },
+        {
+          "text": "The path is not symmetrical: it is steeper on the way down than on the way up, and is no longer a parabola.",
+          "any": [
+            "steeper",
+            "not symmetrical",
+            "asymmetric",
+            "not a parabola",
+            "not symmetric"
+          ]
+        }
+      ],
+      "model": "Air resistance opposes the velocity, so the horizontal component of velocity decreases throughout the flight. Both the greatest height and the range are smaller than in the ideal case, and the ball lands more slowly. The path is steeper on the way down than on the way up, so it is not a parabola.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three effects of drag earn the marks: the horizontal velocity is reduced, the height and range decrease (with a lower landing speed), and the path becomes asymmetrical. Saying only 'it goes slower' is too vague to earn a mark."
+    }
+  ]
+}

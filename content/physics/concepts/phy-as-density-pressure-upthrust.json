@@ -1,0 +1,416 @@
+{
+  "id": "phy-as-density-pressure-upthrust",
+  "title": "Density, pressure and upthrust",
+  "level": "as",
+  "summary": "Calculate density and pressure, derive and use p = ρgh, and explain upthrust through the pressure difference on an object and Archimedes' principle, including floating and apparent weight.",
+  "sections": [
+    {
+      "heading": "Density",
+      "body": "The **density** of a substance is its mass per unit volume:\n\n**ρ = m ÷ V**\n\nThe SI unit is kg m⁻³. Some typical values to hold on to: air about 1.2 kg m⁻³ at room temperature, ice 920 kg m⁻³, water 1000 kg m⁻³, sea water about 1030 kg m⁻³ and steel about 7800 kg m⁻³. Many tables give g cm⁻³, and 1 g cm⁻³ is 1000 kg m⁻³, because 1 g is 10⁻³ kg and 1 cm³ is 10⁻⁶ m³. Convert volumes before you calculate: 1 cm³ = 1 × 10⁻⁶ m³ and 1 litre = 1 × 10⁻³ m³.\n\nTo measure the density of a regular solid, find its mass with a balance and its volume from measured lengths (a micrometer for a small wire, a ruler for a block). For an irregular solid, measure the volume by displacement: the volume of water pushed out of a full eureka can, or the rise in a measuring cylinder. For a liquid, weigh a measuring cylinder empty and again with a known volume of liquid, and divide the difference in mass by the volume."
+    },
+    {
+      "heading": "Pressure",
+      "body": "**Pressure** is the normal force per unit area, the force acting at right angles to a surface divided by the area of the surface:\n\n**p = F ÷ A**\n\nThe unit is the pascal (Pa), which is 1 N m⁻². The force has to be at right angles to the surface for this equation to apply. A given force produces a larger pressure on a smaller area, which is why a knife is sharp, a stiletto heel marks a floor and a snowshoe, which spreads the weight, stops you sinking in. Convert areas to square metres before you start: 1 cm² = 1 × 10⁻⁴ m² and 1 mm² = 1 × 10⁻⁶ m². Atmospheric pressure at sea level is about 1.0 × 10⁵ Pa (101 kPa), the weight of the column of air above each square metre."
+    },
+    {
+      "heading": "Pressure in a fluid: p = ρgh",
+      "body": "A fluid at rest exerts a pressure on every surface in contact with it, at right angles to the surface, and at any point in the fluid the pressure acts equally in all directions. To find how the pressure varies with depth, consider a vertical column of fluid of cross-sectional area A and height h above a point. Its volume is Ah, so its mass is ρAh and its weight is ρAhg. This weight is supported by the force on the base of the column, so:\n\n**p = F ÷ A = ρAhg ÷ A = ρgh**\n\nThis is the pressure due to the fluid. If the surface is open to the air, the total pressure at depth h is the atmospheric pressure plus ρgh. The equation shows that the pressure depends only on the depth, the density of the fluid and g. It does not depend on the shape of the container or the amount of liquid: a narrow tube and a wide lake have the same pressure at the same depth. In a connected fluid at rest the pressure is the same at all points at the same level.\n\nThe difference in pressure between two depths is Δp = ρgΔh. In water, ρg = 9810 N m⁻³, so each 10 m of depth adds about 98 kPa, roughly one extra atmosphere. This is why dams are thicker at the bottom."
+    },
+    {
+      "heading": "Upthrust and Archimedes' principle",
+      "body": "A fluid pushes up on an object that is immersed in it. To see why, take a cuboid of height h and cross-sectional area A that is wholly under the surface, with its top face at depth d. The pressure on the top face is p₀ + ρgd and on the bottom face is p₀ + ρg(d + h), where p₀ is the pressure at the surface. The forces on the sides cancel. The force on the bottom face is greater than the force on the top face, so the net force upwards is:\n\n(p bottom − p top) × A = ρgh × A = ρgV\n\nwhere V = hA is the volume of the object, which equals the volume of fluid that it displaces. This net upward force is the **upthrust**: U = ρgV, where ρ is the density of the fluid. Since ρV is the mass of the fluid displaced, the upthrust equals the weight of fluid displaced. This is **Archimedes' principle**: the upthrust on an object wholly or partly immersed in a fluid is equal to the weight of the fluid that it displaces.\n\nNotice what the formula contains. It uses the density of the fluid and the volume of the object that is below the surface. It does not use the density of the object. An object lifted by a newton meter and lowered into water has an apparent weight of W − U, so the meter reading falls by the upthrust. Once an object is fully under the surface, its upthrust stays the same however deeply it goes, because the displaced volume does not change. Gases are fluids too, so air exerts an upthrust on a balloon."
+    },
+    {
+      "heading": "Floating and sinking",
+      "body": "An object floats in equilibrium when the upthrust on it equals its weight. A floating object is only partly submerged, and it displaces a weight of fluid equal to its own weight. For a uniform object of density ρ and total volume V floating in a fluid of density ρ′ with a volume V′ below the surface, the weight is ρVg and the upthrust is ρ′V′g. Equating them, V′ ÷ V = ρ ÷ ρ′: the fraction submerged is the ratio of the densities. Ice of density 920 kg m⁻³ floats in water with 92 % of its volume submerged, so only about a tenth of an iceberg is visible, and a block of wood of density 600 kg m⁻³ floats with 60 % below the surface.\n\nIf the density of the object is greater than that of the fluid, the upthrust even when fully submerged is less than the weight, and the object sinks. A steel ship floats, although a steel block does not, because the hull encloses a large volume of air. The average density of the ship as a whole is less than the density of water, and the ship sinks only until the weight of water displaced equals its own weight. When it moves from a river into denser sea water, its weight and upthrust do not change, so it displaces a smaller volume and rides a little higher. A submarine controls its depth by pumping water in and out of its ballast tanks to change its average density, and a hot-air balloon rises because the hot air inside is less dense than the surrounding air."
+    },
+    {
+      "heading": "Solving problems and checking the units",
+      "body": "In every problem with fluids, list the forces first: the weight, the upthrust and any tension or contact force. For a fully submerged object, the volume of fluid displaced is the volume of the object. If the object is in equilibrium, the forces balance: for an object hanging from a newton meter, tension = W − U, and for a floating object, U = W.\n\nCheck the units. Densities must be in kg m⁻³, volumes in m³, areas in m² and g in N kg⁻¹ (or m s⁻²). A litre is 10⁻³ m³ and a cm³ is 10⁻⁶ m³, and mistakes with these factors are the commonest reason for answers that are wrong by powers of ten. When the question asks for the pressure at a depth, check whether it wants the pressure due to the liquid alone, ρgh, or the total pressure including the atmosphere."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Pressure on a diver",
+      "problem": "A diver is 25 m below the surface of the sea. The density of sea water is 1030 kg m⁻³ and the atmospheric pressure is 1.01 × 10⁵ Pa. Calculate the pressure due to the water and the total pressure on the diver (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Pressure due to the water: p = ρgh = 1030 × 9.81 × 25",
+        "p = 2.53 × 10⁵ Pa (252 607 Pa)",
+        "Total pressure = atmospheric pressure + pressure due to the water",
+        "Total = 1.01 × 10⁵ + 2.53 × 10⁵ = 3.54 × 10⁵ Pa",
+        "This is about 3.5 times atmospheric pressure."
+      ],
+      "answer": "2.53 × 10⁵ Pa due to the water; 3.54 × 10⁵ Pa in total"
+    },
+    {
+      "title": "Upthrust, apparent weight and floating",
+      "problem": "(a) A metal block of mass 0.50 kg and volume 6.0 × 10⁻⁵ m³ hangs from a newton meter and is fully immersed in water of density 1000 kg m⁻³. Calculate the newton meter reading. (b) A wooden block of density 600 kg m⁻³ floats in the same water. What fraction of its volume is below the surface? (g = 9.81 N kg⁻¹)",
+      "steps": [
+        "(a) Weight = 0.50 × 9.81 = 4.905 N",
+        "Upthrust = ρgV = 1000 × 9.81 × 6.0 × 10⁻⁵ = 0.589 N",
+        "Meter reading = weight − upthrust = 4.905 − 0.589 = 4.32 N",
+        "(b) Floating: upthrust = weight, so ρ(water) × V(submerged) × g = ρ(wood) × V × g",
+        "V(submerged) ÷ V = 600 ÷ 1000 = 0.60"
+      ],
+      "answer": "(a) 4.32 N; (b) 0.60 of its volume is below the surface"
+    }
+  ],
+  "mistakes": [
+    "Saying the pressure in a liquid depends on the shape of the container or on the amount of liquid. → The pressure depends only on the depth, the density and g. A thin tube and a wide lake have the same pressure at the same depth.",
+    "Using the density of the object in the upthrust formula. → The upthrust is ρ(fluid) × V × g: it uses the density of the fluid and the volume of fluid displaced, which is the submerged volume of the object.",
+    "Saying that the upthrust equals the weight of the object. → This is true only when the object is floating or otherwise in equilibrium with no other force. A sinking object has an upthrust smaller than its weight.",
+    "Forgetting to convert cm², cm³ or litres to m² and m³. → 1 cm² = 10⁻⁴ m² and 1 cm³ = 10⁻⁶ m³. Answers that are wrong by a factor of 10⁴ or 10⁶ usually come from this.",
+    "Believing that the upthrust on a submerged object increases as it goes deeper. → Upthrust depends on the volume of fluid displaced, and this does not change once the object is fully submerged. The pressure increases with depth, but the difference between the top and bottom pressures stays the same.",
+    "Explaining floating by saying that light objects float. → What matters is average density. A heavy steel ship floats because the average density of the ship, including the air in the hull, is less than that of water."
+  ],
+  "glossary": [
+    {
+      "term": "density",
+      "definition": "The mass per unit volume of a substance, ρ = m ÷ V, with unit kg m⁻³.",
+      "markScheme": "Say 'mass per unit volume' or 'mass ÷ volume'. 'How heavy something is' loses the mark."
+    },
+    {
+      "term": "pressure",
+      "definition": "The normal force acting per unit area of a surface, p = F ÷ A, measured in pascals (N m⁻²).",
+      "markScheme": "Say 'force per unit area' and that the force is normal (perpendicular) to the surface. 'Force on an area' is too vague."
+    },
+    {
+      "term": "pascal",
+      "definition": "The SI unit of pressure: a pressure of one newton per square metre.",
+      "markScheme": "Give 1 Pa = 1 N m⁻². Writing 'N/m' is wrong because it is missing the square."
+    },
+    {
+      "term": "upthrust",
+      "definition": "The upward force on an object immersed in a fluid, caused by the greater pressure at the bottom of the object than at the top.",
+      "markScheme": "Say 'upward force from the fluid' and, for a full answer, give the cause: the pressure difference between the lower and upper surfaces."
+    },
+    {
+      "term": "Archimedes' principle",
+      "definition": "The upthrust on an object wholly or partly immersed in a fluid is equal to the weight of fluid displaced by the object.",
+      "markScheme": "Say 'upthrust equals weight of fluid displaced'. 'Weight of the object' is wrong, except where the object floats."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-density-pressure-upthrust-01",
+      "type": "mcq",
+      "q": "Which statement about the pressure at a point inside a liquid at rest is correct?",
+      "options": [
+        "It acts only downwards, because of the weight of the liquid above.",
+        "It depends on the shape of the container holding the liquid.",
+        "It acts equally in all directions at that point.",
+        "It does not change with depth."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A fluid at rest exerts pressure that is the same in every direction at a point, perpendicular to any surface. The pressure increases with depth (p = ρgh) and does not depend on the shape of the container. The idea that the pressure acts only downwards is a common slip, forgetting that a liquid pushes sideways on the walls and upwards on the bottom of a submerged object."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-02",
+      "type": "mcq",
+      "q": "A solid object has a mass of 0.20 kg and a volume of 4.0 × 10⁻⁴ m³. It is placed in water of density 1000 kg m⁻³. What happens to it?",
+      "options": [
+        "It floats with half of its volume below the surface.",
+        "It floats with all of its volume below the surface.",
+        "It sinks to the bottom.",
+        "It floats with a fifth of its volume below the surface."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Calculate the density of the object first.",
+        "A floating object has a submerged fraction equal to the ratio of the densities."
+      ],
+      "why": "The density of the object is 0.20 ÷ 4.0 × 10⁻⁴ = 500 kg m⁻³, which is half the density of water, so it floats with half of its volume submerged (the fraction is 500 ÷ 1000). Saying that it sinks mistakes a mass of 0.20 kg for being heavy, and a fifth takes the 0.20 as the fraction."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-03",
+      "type": "mcq",
+      "q": "A ship floats in a river, then sails out into the sea, where the water has a greater density. What happens to the upthrust on the ship and to the volume of water that it displaces?",
+      "options": [
+        "The upthrust is greater and the volume displaced is unchanged.",
+        "The upthrust is unchanged and the volume displaced is smaller.",
+        "The upthrust is greater and the volume displaced is smaller.",
+        "The upthrust is unchanged and the volume displaced is greater."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "What is the upthrust on any floating object equal to?",
+        "Then use U = ρVg to see what happens to V."
+      ],
+      "why": "A floating ship has an upthrust equal to its weight, and the weight does not change, so the upthrust is the same. The upthrust is ρVg, so with a larger ρ the volume V displaced must be smaller, and the ship floats higher. The tempting error is to think that denser water always gives a bigger upthrust, but the upthrust is fixed by the equilibrium with the weight."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-04",
+      "type": "numeric",
+      "q": "A metal block measures 0.15 m by 0.10 m by 0.050 m and has a mass of 5.85 kg. Calculate the density of the metal.",
+      "answer": 7800.0,
+      "unit": "kg m⁻³",
+      "units": [
+        "kg/m³",
+        "kg m-3"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Volume = 0.15 × 0.10 × 0.050 = 7.5 × 10⁻⁴ m³",
+        "ρ = m ÷ V = 5.85 ÷ (7.5 × 10⁻⁴)",
+        "ρ = 7800 kg m⁻³"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the volume of the block.",
+        "Which equation links density, mass and volume?"
+      ],
+      "why": "Calculate the volume from the three lengths in metres, then divide the mass by the volume. The value of 7800 kg m⁻³ is typical of steel. Inverting the equation (V ÷ m) would give a number far smaller than any real density."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-05",
+      "type": "numeric",
+      "q": "A person of mass 65 kg stands on one foot. The area of the sole of the foot in contact with the floor is 170 cm². Calculate the pressure on the floor. Take g = 9.81 N kg⁻¹.",
+      "answer": 37508.82353,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²",
+        "N/m²",
+        "N m-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Force = weight = 65 × 9.81 = 637.65 N",
+        "Area = 170 cm² = 170 × 10⁻⁴ = 0.0170 m²",
+        "p = F ÷ A = 637.65 ÷ 0.0170",
+        "p = 3.75 × 10⁴ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which force presses on the floor?",
+        "Convert the area to m²."
+      ],
+      "why": "The force is the weight of the person, and the area must be converted from cm² to m² using 1 cm² = 10⁻⁴ m². Using 170 directly as the area gives a pressure of only 3.75 Pa, which is 10⁴ times too small."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-06",
+      "type": "numeric",
+      "q": "The hatch of a submarine has an area of 0.45 m² and is 150 m below the surface of sea water of density 1030 kg m⁻³. Calculate the force on the hatch due to the water alone (ignore atmospheric pressure). Take g = 9.81 N kg⁻¹.",
+      "answer": 682040.25,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Pressure due to the water: p = ρgh = 1030 × 9.81 × 150 = 1.516 × 10⁶ Pa",
+        "Force = pressure × area = 1.516 × 10⁶ × 0.45",
+        "F = 6.82 × 10⁵ N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the pressure at this depth first.",
+        "Rearrange p = F ÷ A to make F the subject."
+      ],
+      "why": "There are two steps: the pressure at the depth, then the force from p = F ÷ A. About 680 kN is the weight of roughly 70 tonnes, which is why submarine hatches are so strong. Forgetting to multiply by the area leaves the answer as a pressure."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-07",
+      "type": "numeric",
+      "q": "A solid cylinder of mass 2.0 kg and volume 1.1 × 10⁻³ m³ is hung from a newton meter and fully immersed in water of density 1000 kg m⁻³. Calculate the reading on the newton meter. Take g = 9.81 N kg⁻¹.",
+      "answer": 8.829,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Weight = 2.0 × 9.81 = 19.62 N",
+        "Upthrust = ρgV = 1000 × 9.81 × 1.1 × 10⁻³ = 10.79 N",
+        "Reading = weight − upthrust = 19.62 − 10.79",
+        "Reading = 8.83 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Calculate the weight and the upthrust separately.",
+        "The newton meter measures the force in the string."
+      ],
+      "why": "The meter measures the tension, which is the weight less the upthrust. Using the mass of the cylinder in the upthrust formula, in place of the density of water and the volume, is the common slip. Giving 10.79 N is the upthrust, not the reading."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-08",
+      "type": "numeric",
+      "q": "A raft is a rectangular block of wood 2.0 m long, 1.5 m wide and 0.30 m deep, with a mass of 180 kg. It floats in fresh water of density 1000 kg m⁻³. Calculate the greatest mass of load that can be put on the raft before it is just fully submerged. Take g = 9.81 N kg⁻¹.",
+      "answer": 720.0,
+      "unit": "kg",
+      "units": [
+        "kg"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Volume of raft = 2.0 × 1.5 × 0.30 = 0.90 m³",
+        "Greatest upthrust (fully submerged) = 1000 × 0.90 × 9.81 = 8829 N",
+        "This must equal the weight of the raft plus the load: 8829 = 180 × 9.81 + M × 9.81",
+        "M = 900 − 180 = 720 kg"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the greatest volume of water the raft can displace?",
+        "Equate the greatest upthrust to the total weight."
+      ],
+      "why": "At the limit, the raft is fully submerged and the upthrust balances the combined weight. The upthrust equals the weight of 900 kg of water, so the raft plus the load can have a total mass of 900 kg. Forgetting the mass of the raft gives 900 kg for the load, which is too large."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-09",
+      "type": "short",
+      "q": "Describe how you would find the density of a small irregular stone using a balance and a measuring cylinder containing water.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the mass of the stone using a balance.",
+          "any": [
+            "mass of the stone",
+            "weigh",
+            "scales",
+            "measure the mass",
+            "find the mass"
+          ]
+        },
+        {
+          "text": "Measure the volume by displacement: the rise in the water level in the measuring cylinder when the stone is fully submerged (read before and after).",
+          "any": [
+            "displace",
+            "displacement",
+            "rise in",
+            "level of the water",
+            "water level",
+            "volume of water",
+            "eureka",
+            "before and after"
+          ]
+        },
+        {
+          "text": "Calculate the density using ρ = mass ÷ volume (and repeat to find a mean).",
+          "any": [
+            "mass ÷ volume",
+            "mass divided by volume",
+            "m ÷ v",
+            "m/v",
+            "density = mass",
+            "repeat",
+            "mean"
+          ]
+        }
+      ],
+      "model": "Measure the mass of the stone with a balance. Put a known volume of water in the measuring cylinder, lower the stone in until it is fully covered and read the new level. The rise in the level is the volume of the stone. Calculate the density as mass ÷ volume, and repeat to find a mean.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "Each mark is for a measurement or step: mass, volume by displacement (before and after readings), and the calculation. A frequent slip is to measure the final water level only, and not the rise."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-10",
+      "type": "short",
+      "q": "Explain how the upthrust on a submerged cube arises from the pressure of the water around it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The pressure in a liquid increases with depth (p = ρgh), so the pressure on the bottom face is greater than on the top face.",
+          "any": [
+            "increases with depth",
+            "greater at the bottom",
+            "greater pressure at the bottom",
+            "higher pressure at the bottom",
+            "pressure difference",
+            "p = ρgh",
+            "rgh",
+            "deeper"
+          ]
+        },
+        {
+          "text": "The force on the bottom face (pressure × area) is therefore greater than the force on the top face; the forces on the vertical faces cancel.",
+          "any": [
+            "force on the bottom",
+            "force on the bottom face",
+            "greater force",
+            "larger force",
+            "sides cancel",
+            "side forces cancel",
+            "pressure × area",
+            "p × a"
+          ]
+        },
+        {
+          "text": "The resultant of these forces is a net upward force: the upthrust.",
+          "any": [
+            "net upward",
+            "net force upwards",
+            "resultant",
+            "upward force",
+            "difference between the forces",
+            "difference in the forces"
+          ]
+        }
+      ],
+      "model": "The pressure in the water increases with depth, so the pressure on the bottom of the cube is larger than on the top. The force on the bottom face is therefore larger than the downward force on the top face, while the forces on the sides cancel. The difference is a net upward force, the upthrust.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the depth to the pressure, the pressure to the forces on the top and bottom faces, and the difference to the upthrust. Saying only 'water pushes up' earns nothing."
+    },
+    {
+      "id": "phy-as-density-pressure-upthrust-11",
+      "type": "short",
+      "q": "A steel block sinks in water but a steel ship floats. Explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The hull of the ship encloses a large volume of air, so the average density of the ship (steel plus air) is less than the density of water.",
+          "any": [
+            "average density",
+            "air",
+            "hollow",
+            "enclose",
+            "less dense",
+            "lower density",
+            "volume of the ship"
+          ]
+        },
+        {
+          "text": "The ship displaces a volume of water whose weight equals the weight of the ship, so the upthrust equals the weight and it floats.",
+          "any": [
+            "upthrust equals",
+            "upthrust is equal",
+            "weight of water displaced",
+            "displaces",
+            "displaced",
+            "equal to its weight",
+            "balanced"
+          ]
+        }
+      ],
+      "model": "The ship's hull is hollow and encloses a large volume of air, so its average density is less than the density of water. It sinks until the weight of water it displaces equals its own weight, and then the upthrust equals the weight so it floats. A solid steel block is denser than water, so even fully submerged the upthrust is less than the weight.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "State both the average density idea and the balance of weight with upthrust. 'Steel ships are lighter' misses the point: weight is not what decides floating."
+    }
+  ]
+}

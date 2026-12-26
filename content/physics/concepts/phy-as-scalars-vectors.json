@@ -1,0 +1,455 @@
+{
+  "id": "phy-as-scalars-vectors",
+  "title": "Scalars and vectors",
+  "level": "as",
+  "summary": "Distinguish scalars from vectors, add and subtract vectors by triangle and by components, resolve vectors, and solve relative-velocity and resultant-force problems with trigonometry.",
+  "sections": [
+    {
+      "heading": "Scalars and vectors",
+      "body": "A **scalar** quantity has magnitude (size) only. A **vector** quantity has both magnitude and direction. You met the difference at IGCSE; at AS level you use it to add forces and velocities in two dimensions.\n\n- Scalars: distance, speed, mass, time, energy, power, temperature, density, charge.\n- Vectors: displacement, velocity, acceleration, force, weight, momentum, electric and gravitational field strength.\n\nDistance is the total length of the path travelled and is a scalar. **Displacement** is the straight-line distance from the start to the finish in a stated direction. A runner who completes one lap of a 400 m track has travelled a distance of 400 m but has zero displacement. Likewise, speed is a scalar, while **velocity** is the rate of change of displacement and has a direction.\n\nA vector is drawn as an arrow whose length is proportional to its magnitude and whose direction shows the direction of the vector. In one dimension you can show direction by a sign: choose one direction as positive and give vectors in the opposite direction a negative sign. Make the choice at the start and keep to it. In a calculation, always say which direction is positive."
+    },
+    {
+      "heading": "Adding vectors",
+      "body": "The sum of two or more vectors is called the **resultant**. It is the single vector that has the same effect as the others together. To add vectors graphically, use the **triangle rule**: draw the first vector, then draw the second starting from the tip of the first (tip to tail). The resultant goes from the tail of the first to the tip of the last. The order does not matter. The **parallelogram rule** is the same idea for two vectors drawn from the same point: the resultant is the diagonal.\n\nFor two vectors at right angles, with magnitudes A and B, Pythagoras' theorem and trigonometry give the resultant:\n\n**R = √(A² + B²)** and **tan θ = B ÷ A**\n\nwhere θ is the angle between R and A. For two vectors that are not at right angles, use the triangle and the **cosine rule**. If A and B are drawn from the same point with an angle θ between their directions, the resultant is\n\n**R² = A² + B² + 2AB cos θ**\n\nThis gives (A + B)² for θ = 0° (same direction), A² + B² for θ = 90° and (A − B)² for θ = 180° (opposite directions), which is a good check. The direction of the resultant comes from the **sine rule**: the angle α between R and A satisfies sin α ÷ B = sin θ ÷ R. A scale drawing also works if you choose a sensible scale, but the calculations are quicker and more accurate.\n\nA useful check: the magnitude of the resultant of two vectors lies between |A − B|, the difference of their magnitudes, and A + B, their sum."
+    },
+    {
+      "heading": "Subtracting vectors and the change in velocity",
+      "body": "To subtract vectors, add the opposite vector: A − B = A + (−B). The vector −B has the same magnitude as B and points in the opposite direction. The most common application is the **change in velocity**, Δv = v − u, where u is the initial velocity and v the final velocity.\n\nIn one dimension, signs take care of this. A ball hits a wall at 10 m s⁻¹ and bounces back at 6 m s⁻¹. Taking the initial direction as positive, u = +10 m s⁻¹ and v = −6 m s⁻¹, so Δv = −6 − (+10) = −16 m s⁻¹. The magnitude of the change is 16 m s⁻¹, not 4 m s⁻¹.\n\nIn two dimensions, draw u and v from the same point and draw Δv from the tip of u to the tip of v. A car that turns a corner from 15 m s⁻¹ due east to 15 m s⁻¹ due north has not changed its speed, but its velocity has changed, because the direction is different. The change Δv has magnitude √(15² + 15²) = 21 m s⁻¹ and points towards the north-west. This is why a body moving in a circle at constant speed is accelerating: its velocity changes direction all the time."
+    },
+    {
+      "heading": "Resolving a vector into components",
+      "body": "A vector can be replaced by two perpendicular **components**, which together have the same effect as the original. Choose two perpendicular axes, usually horizontal and vertical, or along and perpendicular to a slope. For a vector F at an angle θ to the x-axis:\n\n**Fx = F cos θ** and **Fy = F sin θ**\n\nThe angle must be the one between the vector and the axis for which you use cosine. A force of 80 N at 30° above the horizontal has a horizontal component of 80 cos 30° = 69 N and a vertical component of 80 sin 30° = 40 N. Components along perpendicular axes are independent: the vertical component does not affect the horizontal motion, which is why you can treat horizontal and vertical motion separately.\n\nA very common case is a slope at angle θ to the horizontal. The weight mg of an object on it has a component **mg sin θ** down the slope and a component **mg cos θ** perpendicular to the slope. To add several vectors, resolve each into x and y components, add the components to give Rx and Ry, then find R = √(Rx² + Ry²) and the angle from tan θ = Ry ÷ Rx. For an object in equilibrium, the components of all the forces in each direction add up to zero."
+    },
+    {
+      "heading": "Relative velocity",
+      "body": "The velocity of A relative to B is the velocity A appears to have to an observer on B. It is found by vector subtraction:\n\n**v(A relative to B) = v(A) − v(B)**\n\nwhere both velocities are measured relative to the same frame, usually the ground. In one dimension, two cars travel east at 25 m s⁻¹ and 18 m s⁻¹. The faster car moves relative to the slower one at 25 − 18 = 7 m s⁻¹ east. If they travel towards each other, one at +25 m s⁻¹ and the other at −18 m s⁻¹, the relative velocity is 25 − (−18) = 43 m s⁻¹.\n\nIn two dimensions, the same idea gives the ground velocity of a boat or an aircraft as a vector sum: velocity relative to the ground = velocity relative to the medium (water or air) + velocity of the medium (current or wind). An aircraft flying north at 200 m s⁻¹ relative to the air, in a wind that blows towards the east at 30 m s⁻¹, has a ground velocity of √(200² + 30²) = 202 m s⁻¹ in a direction tan⁻¹(30 ÷ 200) = 8.5° east of north. A swimmer who wants to cross a river straight to the opposite bank has to aim upstream, at an angle α to the line straight across the river, where sin α = (river speed) ÷ (swimmer's speed relative to the water)."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resolving a force into components",
+      "problem": "A force of 80 N acts at 30° above the horizontal. Calculate its horizontal and vertical components.",
+      "steps": [
+        "Horizontal component = F cos θ = 80 × cos 30°",
+        "Horizontal component = 80 × 0.8660 = 69.3 N",
+        "Vertical component = F sin θ = 80 × sin 30° = 80 × 0.500 = 40.0 N"
+      ],
+      "answer": "horizontal 69.3 N; vertical 40.0 N"
+    },
+    {
+      "title": "Resultant velocity of an aircraft",
+      "problem": "An aircraft heads due north with a speed of 200 m s⁻¹ relative to the air. The wind blows towards the east at 30 m s⁻¹. Find the speed and direction of the aircraft relative to the ground.",
+      "steps": [
+        "The two velocities are at right angles, so draw them tip to tail: 200 m s⁻¹ north, then 30 m s⁻¹ east",
+        "Speed = √(200² + 30²) = √(40900) = 202 m s⁻¹",
+        "Angle east of north: tan θ = 30 ÷ 200 = 0.150, so θ = 8.5°"
+      ],
+      "answer": "202 m s⁻¹ at 8.5° east of north"
+    },
+    {
+      "title": "Direction of a resultant by the cosine and sine rules",
+      "problem": "Two forces of 30 N and 40 N act on a point. The angle between their directions, when both are drawn from the point, is 50°. Calculate the magnitude of the resultant and the angle between the resultant and the 30 N force.",
+      "steps": [
+        "R² = A² + B² + 2AB cos θ = 30² + 40² + 2 × 30 × 40 × cos 50° = 900 + 1600 + 1542.7 = 4042.7",
+        "R = 63.6 N",
+        "Sine rule: sin α ÷ B = sin θ ÷ R, because the angle opposite R in the tip-to-tail triangle is 180° − 50° and sin (180° − 50°) = sin 50°",
+        "sin α = 40 × sin 50° ÷ 63.6 = 40 × 0.7660 ÷ 63.6 = 0.482, so α = 28.8°",
+        "Check with components: x = 30 + 40 cos 50° = 55.7 N and y = 40 sin 50° = 30.6 N, so tan α = 30.6 ÷ 55.7 and α = 28.8°"
+      ],
+      "answer": "R = 63.6 N at 28.8° to the 30 N force"
+    }
+  ],
+  "mistakes": [
+    "Speed and velocity are the same thing. → Velocity is a vector with direction. A car that goes round a circuit at constant speed has changing velocity.",
+    "Add vector magnitudes directly, 3 N + 4 N = 7 N. → That works only if the vectors point in the same direction. At right angles the resultant is 5 N, and it lies between 1 N and 7 N for any angle.",
+    "The horizontal component is always F sin θ. → The component uses cosine for the side adjacent to the angle and sine for the side opposite it. Check which angle you have, and sketch the triangle.",
+    "The change in velocity from +10 m s⁻¹ to −6 m s⁻¹ is 4 m s⁻¹. → Δv = v − u = −6 − 10 = −16 m s⁻¹. The sign matters, because the direction reversed.",
+    "A body moving at constant speed on a circle has zero acceleration. → Its velocity changes direction, so it is accelerating, even though its speed is constant.",
+    "The cosine rule for a resultant always has a minus sign. → The sign depends on the angle used. For vectors drawn from the same point with angle θ between them, R² = A² + B² + 2AB cos θ. With the interior angle of the tip-to-tail triangle (180° − θ), the sign becomes minus."
+  ],
+  "glossary": [
+    {
+      "term": "scalar",
+      "definition": "A physical quantity that has magnitude only, such as mass, energy or speed.",
+      "markScheme": "Say \"magnitude only\" (no direction). A scalar can still be negative, as with temperature in °C."
+    },
+    {
+      "term": "vector",
+      "definition": "A physical quantity that has both magnitude and direction, such as force or velocity.",
+      "markScheme": "Both magnitude and direction must be mentioned."
+    },
+    {
+      "term": "resultant",
+      "definition": "The single vector that has the same effect as a set of vectors acting together, found by vector addition.",
+      "markScheme": "Say it is the vector sum. Adding magnitudes directly is correct only if the vectors are in the same direction."
+    },
+    {
+      "term": "component",
+      "definition": "One of two perpendicular vectors that together have the same effect as the original vector.",
+      "markScheme": "Mention \"perpendicular\" and that it is the effect in a particular direction, such as F cos θ."
+    },
+    {
+      "term": "displacement",
+      "definition": "The straight-line distance from the starting point to the finishing point, in a stated direction.",
+      "markScheme": "Say \"in a given direction\" and straight-line. Total path length is distance."
+    },
+    {
+      "term": "relative velocity",
+      "definition": "The velocity of one object as seen by an observer on another, found by v(A) − v(B).",
+      "markScheme": "State that it is the vector difference of the two velocities, in the same frame."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-scalars-vectors-01",
+      "type": "mcq",
+      "q": "Which of the following is a vector quantity?",
+      "options": [
+        "Speed",
+        "Mass",
+        "Displacement",
+        "Energy"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Displacement has a direction as well as a magnitude. Speed, mass and energy are scalars. Students often choose speed because it is close in meaning to velocity."
+    },
+    {
+      "id": "phy-as-scalars-vectors-02",
+      "type": "mcq",
+      "q": "Two forces of 3.0 N and 4.0 N act at a point at right angles to each other. What is the magnitude of their resultant?",
+      "options": [
+        "7.0 N",
+        "5.0 N",
+        "1.0 N",
+        "3.5 N"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "For perpendicular vectors, R = √(3.0² + 4.0²) = √25 = 5.0 N. Adding the magnitudes, giving 7.0 N, is correct only when the forces point the same way, and 1.0 N applies when they are opposite."
+    },
+    {
+      "id": "phy-as-scalars-vectors-03",
+      "type": "mcq",
+      "q": "A car moves round a roundabout at a constant speed of 12 m s⁻¹. Which statement is correct?",
+      "options": [
+        "Its velocity is constant because its speed is constant",
+        "Its acceleration is zero because its speed is constant",
+        "Its velocity is changing because its direction is changing",
+        "Its displacement from the start is always increasing"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Velocity is a vector, so a change of direction is a change of velocity, which means the car is accelerating, even with constant speed. The displacement from the start returns to zero after one full lap, so the last option is not correct either."
+    },
+    {
+      "id": "phy-as-scalars-vectors-04",
+      "type": "mcq",
+      "q": "A ball strikes a wall at 10 m s⁻¹ and rebounds along the same line at 6 m s⁻¹. Taking the initial direction as positive, what is the change in velocity of the ball?",
+      "options": [
+        "−4 m s⁻¹",
+        "+4 m s⁻¹",
+        "+16 m s⁻¹",
+        "−16 m s⁻¹"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Δv = v − u = (−6) − (+10) = −16 m s⁻¹. The answer of −4 m s⁻¹ subtracts the speeds and ignores the reversal in direction. The sign is negative because the change is in the direction opposite to the initial motion."
+    },
+    {
+      "id": "phy-as-scalars-vectors-05",
+      "type": "numeric",
+      "q": "An object of mass 5.0 kg rests on a smooth slope that is inclined at 25° to the horizontal. Calculate the component of its weight acting down the slope. (g = 9.81 m s⁻².)",
+      "answer": 20.7294257384,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "weight W = m g = 5.0 × 9.81 = 49.05 N",
+        "component down the slope = W sin θ = 49.05 × sin 25°",
+        "component = 49.05 × 0.4226 = 20.7 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the weight first.",
+        "The component down the slope uses sin θ, where θ is the angle of the slope."
+      ],
+      "why": "On a slope at angle θ, the component of the weight down the slope is mg sin θ. Using cos would give the component perpendicular to the slope, 44.5 N, which is the common slip."
+    },
+    {
+      "id": "phy-as-scalars-vectors-06",
+      "type": "numeric",
+      "q": "A boat is steered at right angles to the bank of a river. In still water it would move at 3.0 m s⁻¹. The river flows at 1.5 m s⁻¹ parallel to the bank. Calculate the speed of the boat relative to the bank.",
+      "answer": 3.35410196625,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "The velocity relative to the bank is the vector sum of the two perpendicular velocities",
+        "v = √(3.0² + 1.5²) = √(9.0 + 2.25)",
+        "v = √11.25 = 3.35 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Are the two velocities at right angles?",
+        "Use Pythagoras' theorem for the resultant."
+      ],
+      "why": "The boat's velocity relative to the water and the river's velocity are at right angles, so use Pythagoras. The speed is greater than 3.0 m s⁻¹ but less than 3.0 + 1.5 = 4.5 m s⁻¹, as it should be."
+    },
+    {
+      "id": "phy-as-scalars-vectors-07",
+      "type": "numeric",
+      "q": "Two forces of 50 N and 70 N act on a point. The angle between their directions, when both are drawn from the point, is 60°. Calculate the magnitude of the resultant force.",
+      "answer": 104.403065089,
+      "unit": "N",
+      "tolerance": 0.05,
+      "sf": 3,
+      "working": [
+        "R² = A² + B² + 2AB cos θ (angle between the vectors drawn from the same point)",
+        "R² = 50² + 70² + 2 × 50 × 70 × cos 60° = 2500 + 4900 + 3500 = 10900",
+        "R = 104 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Sketch the two vectors from the same point and the parallelogram.",
+        "R² = A² + B² + 2AB cos θ, with θ the angle between the forces."
+      ],
+      "why": "With both forces drawn from the same point, the cosine rule has a plus sign: R² = A² + B² + 2AB cos θ. Using a minus sign would give 62.4 N, which is smaller than the larger force and so cannot be right for an angle of 60° between them."
+    },
+    {
+      "id": "phy-as-scalars-vectors-08",
+      "type": "numeric",
+      "q": "A car travelling at 15 m s⁻¹ due east turns a corner and then travels at 15 m s⁻¹ due north. Calculate the magnitude of the change in velocity of the car.",
+      "answer": 21.2132034356,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Δv = v − u, where u is 15 m s⁻¹ east and v is 15 m s⁻¹ north",
+        "Δv is the hypotenuse of a right-angled triangle with two sides of 15 m s⁻¹",
+        "|Δv| = √(15² + 15²) = 21.2 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Draw u and v from the same point and join the tips.",
+        "The change in velocity is the vector v − u."
+      ],
+      "why": "The speed is the same before and after, but the velocity has changed because the direction has. The change is the vector difference, √(15² + 15²) = 21.2 m s⁻¹, directed towards the north-west. Answering 0 uses the speeds, and 30 adds the magnitudes."
+    },
+    {
+      "id": "phy-as-scalars-vectors-09",
+      "type": "short",
+      "q": "Explain the difference between distance and displacement, and give an example in which the two have different magnitudes.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Distance is the total length of the path travelled (a scalar); displacement is the straight-line distance from the start to the finish in a stated direction (a vector).",
+          "any": [
+            "total length",
+            "path",
+            "scalar",
+            "vector",
+            "straight-line",
+            "straight line",
+            "direction",
+            "start to finish",
+            "start and finish"
+          ]
+        },
+        {
+          "text": "Example: a runner completes one lap of a 400 m track, so the distance is 400 m but the displacement is zero.",
+          "any": [
+            "lap",
+            "returns to",
+            "back to the start",
+            "round trip",
+            "zero displacement",
+            "0 m",
+            "there and back",
+            "circle"
+          ]
+        }
+      ],
+      "model": "Distance is the total length of the path followed and has no direction, while displacement is the straight-line distance from the starting point to the end point in a stated direction. A runner who completes one lap of a 400 m track has travelled a distance of 400 m but has a displacement of zero.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Mark schemes expect \"direction\" for displacement and \"path\" or \"total\" for distance, along with an example where they differ."
+    },
+    {
+      "id": "phy-as-scalars-vectors-10",
+      "type": "short",
+      "q": "Three forces act on a point object and keep it in equilibrium. Describe how a scale vector diagram can be used to show that the forces are in equilibrium.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The resultant of the forces is zero.",
+          "any": [
+            "resultant is zero",
+            "resultant force is zero",
+            "no resultant",
+            "zero resultant",
+            "balanced",
+            "sum is zero",
+            "add up to zero",
+            "cancel"
+          ]
+        },
+        {
+          "text": "Draw the three forces to scale as vectors, each starting at the tip of the previous one (tip to tail), with their directions correct.",
+          "any": [
+            "tip to tail",
+            "head to tail",
+            "end to end",
+            "scale",
+            "to scale",
+            "starting at the end",
+            "one after another"
+          ]
+        },
+        {
+          "text": "The three vectors form a closed triangle, so the tip of the last force returns to the tail of the first.",
+          "any": [
+            "closed",
+            "triangle",
+            "return to the start",
+            "back to the start",
+            "ends where it started",
+            "closes"
+          ]
+        }
+      ],
+      "model": "For equilibrium the resultant force is zero. Draw the three forces to scale with the correct directions, tip to tail. If the forces are in equilibrium, the vectors form a closed triangle, with the tip of the last force meeting the tail of the first.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas: zero resultant, a scale drawing tip to tail, and a closed triangle. A diagram that does not close shows a resultant."
+    },
+    {
+      "id": "phy-as-scalars-vectors-11",
+      "type": "short",
+      "q": "An aircraft has a velocity relative to the air that is different from the wind velocity. Explain how the velocity of the aircraft relative to the ground is found, and how its magnitude and direction are calculated for a wind at right angles to the aircraft's heading.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The velocity relative to the ground is the vector sum of the velocity of the aircraft relative to the air and the velocity of the air (the wind) relative to the ground.",
+          "any": [
+            "vector sum",
+            "vector addition",
+            "add the velocities",
+            "resultant",
+            "added as vectors",
+            "relative to the air"
+          ]
+        },
+        {
+          "text": "The two velocities are added tip to tail (or by components) to form a triangle, with the resultant joining the start to the end.",
+          "any": [
+            "tip to tail",
+            "head to tail",
+            "triangle",
+            "components",
+            "parallelogram",
+            "scale drawing",
+            "diagram"
+          ]
+        },
+        {
+          "text": "The magnitude is found with Pythagoras, √(v₁² + v₂²), and the direction with tan θ = v₂ ÷ v₁.",
+          "any": [
+            "pythagoras",
+            "√",
+            "tan",
+            "trigonometry",
+            "tangent",
+            "tan⁻¹",
+            "tan-1",
+            "inverse tan"
+          ]
+        }
+      ],
+      "model": "The ground velocity is the vector sum of the aircraft's velocity relative to the air and the wind velocity. The two vectors are drawn tip to tail (or added by components) to form a right-angled triangle, and the resultant joins the start of the first to the end of the second. For a wind at right angles to the heading, the speed is √(v₁² + v₂²) and the angle to the heading is given by tan θ = v₂ ÷ v₁.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Say that velocities are added as vectors, show how (tip to tail), and name the calculation. Adding the speeds directly is the usual slip."
+    },
+    {
+      "id": "phy-as-scalars-vectors-12",
+      "type": "numeric",
+      "q": "Two forces of 50 N and 70 N act on a point. The angle between their directions, when both are drawn from the point, is 60°. Calculate the angle between the resultant force and the 50 N force.",
+      "answer": 35.496366544654606,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "R² = 50² + 70² + 2 × 50 × 70 × cos 60° = 10900, so R = 104.4 N",
+        "Sine rule: sin α ÷ 70 = sin 60° ÷ 104.4, where α is the angle between R and the 50 N force",
+        "sin α = 70 × 0.8660 ÷ 104.4 = 0.5807",
+        "α = sin⁻¹(0.5807) = 35.5°"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Find R from the cosine rule, then use the sine rule to find the angle opposite the 70 N force. The resultant must lie between the two forces and nearer to the larger one, so the angle to the 50 N force must be less than 60°; the other solution of the sine rule, 144.5°, is impossible. Components give the same answer: tan α = (70 sin 60°) ÷ (50 + 70 cos 60°) = 60.6 ÷ 85.",
+      "hints": [
+        "Use the resultant of 104.4 N from the cosine rule, then the sine rule.",
+        "The angle opposite R in the tip-to-tail triangle is 180° − 60°, and its sine is the same as sin 60°."
+      ]
+    },
+    {
+      "id": "phy-as-scalars-vectors-13",
+      "type": "numeric",
+      "q": "Three horizontal forces act on a point object: 20 N due east, 15 N due north and 12 N directed 30° south of west. Calculate the magnitude of the resultant force.",
+      "answer": 13.164642273281467,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Take east as +x and north as +y. The 12 N force has components −12 cos 30° = −10.39 N in x and −12 sin 30° = −6.00 N in y",
+        "Rx = 20 − 10.39 = 9.61 N",
+        "Ry = 15 − 6.00 = 9.00 N",
+        "R = √(9.61² + 9.00²) = 13.2 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "With three forces, resolve each into east and north components, add the components with their signs, then combine the two totals with Pythagoras. Swapping sin and cos for the 12 N force gives 14.7 N, and treating its southward component as northward gives 23.1 N. Adding the magnitudes, 47 N, ignores direction altogether.",
+      "hints": [
+        "Resolve the 12 N force into a westward and a southward component.",
+        "West and south are negative if east and north are positive."
+      ]
+    }
+  ]
+}

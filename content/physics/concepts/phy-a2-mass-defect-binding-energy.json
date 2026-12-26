@@ -1,0 +1,386 @@
+{
+  "id": "phy-a2-mass-defect-binding-energy",
+  "title": "Mass–energy equivalence, binding energy, fission and fusion",
+  "level": "a2",
+  "summary": "Use E = mc² to calculate mass defect and binding energy, interpret the binding energy per nucleon curve to explain fission and fusion, and describe how a thermal nuclear reactor works.",
+  "sections": [
+    {
+      "heading": "Mass and energy are equivalent",
+      "body": "Einstein's relation **E = m c²** says that mass is a form of energy. If the mass of a system changes by Δm, the energy of the system changes by\n\n**ΔE = Δm c²**\n\nBecause c² = 9.00 × 10¹⁶ m² s⁻², a very small change in mass is equivalent to a large amount of energy. Converting 1 g of mass entirely to energy would release 9 × 10¹³ J. The mass changes in chemical reactions are too small to measure, but in nuclear reactions the energy released per nucleus is millions of times larger and the mass change is measurable.\n\nNuclear masses are given in **unified atomic mass units**. One u is one twelfth of the mass of a carbon-12 atom, 1.66 × 10⁻²⁷ kg. Using E = m c² and the conversion 1 MeV = 1.60 × 10⁻¹³ J, a mass of 1 u is equivalent to about 930 MeV. The Sun loses about 4 × 10⁹ kg of mass every second because it radiates 3.8 × 10²⁶ W. The total energy in a closed system is conserved, and mass-energy is what is conserved in nuclear reactions, not mass on its own."
+    },
+    {
+      "heading": "Mass defect and binding energy",
+      "body": "The mass of a stable nucleus is always less than the sum of the masses of its separate protons and neutrons. The difference is the **mass defect**:\n\n**Δm = Z m(proton) + (A − Z) m(neutron) − m(nucleus)**\n\nwhere Z is the proton number and A the nucleon number. When nucleons come together to form a nucleus, they attract each other through the strong nuclear force, and the system gives out energy. That energy leaves, so the mass of the nucleus is less. The **binding energy** is the energy that would have to be supplied to separate the nucleus completely into its individual nucleons, and it is equal to the mass defect converted to energy:\n\n**binding energy = Δm c²**\n\nSo a larger mass defect means a more tightly bound nucleus. Use nuclear masses (the mass of the bare nucleus) in these calculations. If you are given atomic masses, the masses of the electrons have to be accounted for. To compare nuclei of different sizes, use the **binding energy per nucleon**, the binding energy divided by the nucleon number A."
+    },
+    {
+      "heading": "The binding energy per nucleon curve",
+      "body": "A graph of binding energy per nucleon against nucleon number has a characteristic shape. It rises steeply for the lightest nuclei, from about 1 MeV for hydrogen-2 to a peak of about 7 MeV at helium-4. It then rises slowly to a broad maximum of about 8.8 MeV near iron-56 and nickel-62, and falls gently to about 7.6 MeV for uranium-238.\n\nThe nuclei near the peak are the most stable, because each nucleon is bound the most tightly. Any reaction that turns nuclei into nuclei with a higher binding energy per nucleon releases energy, because the products have a lower mass than the reactants:\n\n- **Fusion**: two light nuclei join to make a heavier one. Because the curve rises steeply for light nuclei, a lot of energy is released per nucleon.\n- **Fission**: a heavy nucleus splits into two medium-sized nuclei, which lie nearer the peak. The curve is flatter, so less energy is released per nucleon, but there are many nucleons in the heavy nucleus.\n\nThe energy released is the total binding energy of the products minus the total binding energy of the reactants. It is also (mass of reactants − mass of products) × c². A common mistake is to subtract binding energies per nucleon directly; multiply each by its nucleon number first to get the total."
+    },
+    {
+      "heading": "Nuclear fission and the chain reaction",
+      "body": "In a typical fission, a slow neutron is absorbed by a uranium-235 nucleus, which becomes unstable and splits into two fragments of medium mass, with two or three free neutrons. About 200 MeV is released per fission. Most of this energy is the kinetic energy of the fission fragments, which they transfer to the surroundings as thermal energy. For example, uranium-235 has a binding energy of about 7.6 MeV per nucleon and the fragments have about 8.5 MeV per nucleon. The gain is about 0.9 MeV per nucleon over 235 nucleons, or about 210 MeV.\n\nThe free neutrons can be absorbed by other uranium-235 nuclei and cause more fissions. This is a **chain reaction**. If, on average, more than one neutron from each fission causes another fission, the reaction grows exponentially, as in a bomb. In a reactor the design keeps the average at exactly one, so that the reaction rate is steady."
+    },
+    {
+      "heading": "How a nuclear reactor works",
+      "body": "A thermal reactor has a few key parts:\n\n- **Fuel rods** contain uranium enriched in uranium-235.\n- A **moderator**, such as water or graphite, slows the fast neutrons from fission by elastic collisions with its light nuclei. Slow (thermal) neutrons are much more likely to be absorbed by uranium-235 and cause another fission.\n- **Control rods**, made of a strong neutron absorber such as boron or cadmium, can be lowered into or raised out of the core to absorb more or fewer neutrons and so control the rate of fission.\n- A **coolant** circulates through the core and carries the thermal energy to a heat exchanger, where steam is made to drive a turbine and a generator.\n- Thick concrete and steel **shielding** absorbs neutrons and gamma radiation.\n\nThe waste is hazardous. The fission products are radioactive, some with half-lives of thousands of years, and must be stored securely. In return, no carbon dioxide is released while the reactor is running, and the energy per kilogram of fuel is millions of times that of fossil fuel."
+    },
+    {
+      "heading": "Nuclear fusion",
+      "body": "In fusion, light nuclei combine. The reaction most studied for power is deuterium plus tritium: hydrogen-2 + hydrogen-3 → helium-4 + a neutron, releasing 17.6 MeV. That is about 3.5 MeV per nucleon of fuel, around four times more per kilogram than fission. Stars shine on fusion.\n\nNuclei are positively charged, so they repel each other. To fuse, they must approach close enough for the short-range strong force to take over, which needs a very large kinetic energy. This is why fusion needs temperatures of about 10⁸ K, at which the fuel is a plasma, and the plasma also has to be dense and held together long enough for enough reactions to occur. On Earth the plasma is confined by magnetic fields in a doughnut-shaped tokamak, since no material container could withstand the temperature. Fusion fuel is plentiful and the products are not long-lived radioactive waste, but sustained net energy output remains a major engineering challenge."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Binding energy of helium-4",
+      "problem": "Calculate the binding energy and the binding energy per nucleon of the helium-4 nucleus. (Mass of proton 1.00728 u, mass of neutron 1.00867 u, mass of helium-4 nucleus 4.00151 u; 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J)",
+      "steps": [
+        "Helium-4 has 2 protons and 2 neutrons",
+        "Mass of separate nucleons = 2 × 1.00728 + 2 × 1.00867 = 4.03190 u",
+        "Mass defect Δm = 4.03190 − 4.00151 = 0.03039 u",
+        "In kg: 0.03039 × 1.66 × 10⁻²⁷ = 5.04 × 10⁻²⁹ kg",
+        "Binding energy = Δm c² = 5.04 × 10⁻²⁹ × (3.00 × 10⁸)² = 4.54 × 10⁻¹² J = 28.4 MeV",
+        "Per nucleon = 28.4 ÷ 4 = 7.09 MeV"
+      ],
+      "answer": "Binding energy = 28.4 MeV; 7.09 MeV per nucleon"
+    },
+    {
+      "title": "Energy released in a fusion reaction",
+      "problem": "Calculate the energy released when a nucleus of hydrogen-2 fuses with a nucleus of hydrogen-3 to give helium-4 and a neutron. (Masses: hydrogen-2 nucleus 2.01355 u, hydrogen-3 nucleus 3.01550 u, helium-4 nucleus 4.00151 u, neutron 1.00867 u; 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J)",
+      "steps": [
+        "Mass before = 2.01355 + 3.01550 = 5.02905 u",
+        "Mass after = 4.00151 + 1.00867 = 5.01018 u",
+        "Mass lost Δm = 0.01887 u = 3.13 × 10⁻²⁹ kg",
+        "E = Δm c² = 3.13 × 10⁻²⁹ × (3.00 × 10⁸)² = 2.82 × 10⁻¹² J",
+        "E = 2.82 × 10⁻¹² ÷ 1.60 × 10⁻¹³ = 17.6 MeV"
+      ],
+      "answer": "17.6 MeV (17.6 MeV)"
+    }
+  ],
+  "mistakes": [
+    "Mass is destroyed in a nuclear reaction. → Mass and energy are equivalent, and the total mass-energy is conserved. The mass of the products is less than the reactants because energy has left the system as kinetic energy and radiation. That energy, E = Δm c², is the energy released.",
+    "The mass defect is the mass of the nucleus. → It is the difference between the total mass of the separate nucleons and the mass of the nucleus. A nucleus with a mass defect of 0 would not be bound.",
+    "The binding energy is the energy stored inside the nucleus ready to be released. → It is the energy that must be supplied to separate all the nucleons. It is released when the nucleus forms, and the energy released in fission or fusion is the difference between the binding energies after and before.",
+    "Iron has the highest binding energy, so it is the best nuclear fuel. → Iron-56 and nickel-62 sit at the top of the binding energy per nucleon curve, which makes them the most stable. Energy is released by moving towards it: fusing nuclei lighter than iron, or fissioning nuclei heavier than iron. Nothing is gained from iron itself.",
+    "Control rods slow down the neutrons. → The moderator slows the neutrons. Control rods absorb them. The two components do different jobs and examiners expect them to be kept apart.",
+    "Fusion needs high temperatures to give the nuclei enough energy to break up. → The nuclei must overcome the electrostatic repulsion between their positive charges to get close enough for the strong force to bind them. That needs a large kinetic energy, so a high temperature."
+  ],
+  "glossary": [
+    {
+      "term": "mass defect",
+      "definition": "The difference between the total mass of the separated nucleons and the mass of the nucleus formed from them.",
+      "markScheme": "Say \"total mass of the individual nucleons minus the mass of the nucleus\". Writing \"mass lost in the reaction\" is a different quantity."
+    },
+    {
+      "term": "binding energy",
+      "definition": "The energy needed to separate a nucleus completely into its individual nucleons; it equals Δm c².",
+      "markScheme": "Mention the energy required to separate all the nucleons and the Δm c² link. \"Energy that holds the nucleus together\" alone is too vague."
+    },
+    {
+      "term": "binding energy per nucleon",
+      "definition": "The binding energy of a nucleus divided by its number of nucleons; a measure of how stable the nucleus is.",
+      "markScheme": "Divide by the nucleon number A (not the proton number). A higher value means a more stable nucleus."
+    },
+    {
+      "term": "nuclear fission",
+      "definition": "The splitting of a heavy nucleus into two nuclei of medium mass, with the release of neutrons and energy, usually after the nucleus has absorbed a neutron.",
+      "markScheme": "Say a heavy nucleus splits into two smaller nuclei and that energy is released because the products have higher binding energy per nucleon."
+    },
+    {
+      "term": "nuclear fusion",
+      "definition": "The joining of two light nuclei to form a heavier nucleus, with the release of energy.",
+      "markScheme": "Say light nuclei combine and energy is released because the product has a higher binding energy per nucleon. Mention the high temperature needed."
+    },
+    {
+      "term": "moderator",
+      "definition": "A material in a reactor core that slows fast neutrons by collisions so that they are more likely to cause fission of uranium-235.",
+      "markScheme": "Say it slows down neutrons (not absorbs them), and that slow neutrons are more likely to cause fission."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-mass-defect-binding-energy-01",
+      "type": "mcq",
+      "q": "What is meant by the mass defect of a nucleus?",
+      "options": [
+        "The difference between the total mass of its separate nucleons and the mass of the nucleus",
+        "The mass lost by the nucleus when it decays by emitting radiation",
+        "The difference between the mass of an atom and the mass of its nucleus",
+        "The mass that is converted into energy when the nucleus undergoes fission"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Separate protons and neutrons have more mass in total than the nucleus they form, and the difference is the mass defect. It is equivalent to the binding energy through Δm c². The mass lost in a decay or in fission is a different quantity."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-02",
+      "type": "mcq",
+      "q": "Energy is released both when light nuclei fuse and when a heavy nucleus such as uranium-235 undergoes fission. What do the two processes have in common?",
+      "options": [
+        "The products of each have a smaller nucleon number than the reactants",
+        "The products of each have a higher binding energy per nucleon than the reactants",
+        "The products of each are lighter than iron",
+        "The products of each have a larger mass than the reactants"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Energy is released when the products lie higher on the binding energy per nucleon curve, nearer the peak at iron. That is true for fusing light nuclei and for splitting heavy ones. The products have a smaller total mass, not a larger one, because energy has left the system."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-03",
+      "type": "mcq",
+      "q": "Why must the nuclei in a fusion reactor be heated to a temperature of about 10⁸ K?",
+      "options": [
+        "To break the nuclei into protons and neutrons so that they can recombine",
+        "To overcome the electrostatic repulsion between the positively charged nuclei so that they come close enough for the strong force to act",
+        "To make the nuclei move more slowly so that they are captured by one another",
+        "To give the nuclei enough mass for the reaction to happen"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Nuclei are positively charged and repel one another. They need a large kinetic energy to get within the range of the strong force, which is only about 10⁻¹⁵ m. Slowing the nuclei would make fusion less likely, not more."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-04",
+      "type": "mcq",
+      "q": "In a nuclear reaction the products have a total binding energy that is 200 MeV greater than that of the reactants. Which statement is correct?",
+      "options": [
+        "The total mass of the products is greater than the total mass of the reactants by an amount equivalent to 200 MeV",
+        "The total mass of the products is less than the total mass of the reactants by an amount equivalent to 200 MeV",
+        "The total number of nucleons in the products is less than in the reactants",
+        "The total number of nucleons in the products is greater than in the reactants"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "More binding energy means that more energy has been given out when the nucleons were bound, so the mass of the products is lower, by 200 MeV ÷ c². The nucleon number is conserved in any nuclear reaction. A common wrong idea is that more tightly bound means heavier."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-05",
+      "type": "numeric",
+      "q": "In a nuclear reaction a mass of 3.0 × 10⁻²⁹ kg is converted into energy. Calculate the energy released in joules. (c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form.",
+      "answer": 2.7000000000000002e-12,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = Δm c²",
+        "E = 3.0 × 10⁻²⁹ × (3.00 × 10⁸)²",
+        "E = 2.7 × 10⁻¹² J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy and mass?",
+        "Remember to square c."
+      ],
+      "why": "The speed of light is squared. Forgetting to square it is the common slip."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-06",
+      "type": "numeric",
+      "q": "Calculate the binding energy of the helium-4 nucleus in MeV. (Mass of proton 1.00728 u, mass of neutron 1.00867 u, mass of helium-4 nucleus 4.00151 u; 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J.)",
+      "answer": 28.376662500000542,
+      "unit": "MeV",
+      "units": [
+        "MeV"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mass of separate nucleons = 2 × 1.00728 + 2 × 1.00867 = 4.03190 u",
+        "Mass defect = 4.03190 − 4.00151 = 0.03039 u = 5.04 × 10⁻²⁹ kg",
+        "E = Δm c² = 4.54 × 10⁻¹² J = 28.4 MeV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Start with the mass of the separate nucleons.",
+        "Convert u to kg, then use E = Δm c² and convert to MeV."
+      ],
+      "why": "Find the mass defect in u first, convert it to kg, multiply by c² and then convert joules to MeV. Using the mass of an atom instead of the mass of the nucleus would include electron masses and give the wrong answer."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-07",
+      "type": "numeric",
+      "q": "A carbon-12 nucleus has 6 protons and 6 neutrons and a mass of 11.99671 u. Calculate its binding energy per nucleon in MeV. (Mass of proton 1.00728 u, mass of neutron 1.00867 u; 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J.)",
+      "answer": 7.702659375000045,
+      "unit": "MeV",
+      "units": [
+        "MeV per nucleon"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mass of separate nucleons = 6 × 1.00728 + 6 × 1.00867 = 12.09570 u",
+        "Mass defect = 12.09570 − 11.99671 = 0.09899 u",
+        "Binding energy = 0.09899 × 1.66 × 10⁻²⁷ × (3.00 × 10⁸)² = 1.48 × 10⁻¹¹ J = 92.4 MeV",
+        "Per nucleon = 92.4 ÷ 12 = 7.70 MeV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the mass defect first.",
+        "Divide the total binding energy by the nucleon number."
+      ],
+      "why": "The final step is to divide by the nucleon number, 12, not by the proton number. The result is close to the 7.7 MeV per nucleon that is read from the binding energy curve for carbon-12."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-08",
+      "type": "numeric",
+      "q": "Calculate the energy released, in MeV, when a hydrogen-2 nucleus fuses with a hydrogen-3 nucleus to form a helium-4 nucleus and a neutron. (Masses: hydrogen-2 nucleus 2.01355 u, hydrogen-3 nucleus 3.01550 u, helium-4 nucleus 4.00151 u, neutron 1.00867 u; 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, 1 MeV = 1.60 × 10⁻¹³ J.)",
+      "answer": 17.619862499999737,
+      "unit": "MeV",
+      "units": [
+        "MeV"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Total mass before = 2.01355 + 3.01550 = 5.02905 u",
+        "Total mass after = 4.00151 + 1.00867 = 5.01018 u",
+        "Mass lost = 0.01887 u = 3.13 × 10⁻²⁹ kg",
+        "E = Δm c² = 2.82 × 10⁻¹² J = 17.6 MeV"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Add the masses on each side of the equation, including the neutron.",
+        "Convert the mass lost to energy with E = Δm c²."
+      ],
+      "why": "Subtract the total mass after from the total mass before, including the neutron on the right-hand side. Because the mass difference is small, keep all the figures in the masses."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-09",
+      "type": "numeric",
+      "q": "A nuclear power station produces thermal power of 3.0 GW from fission. Each fission of a uranium-235 nucleus releases 200 MeV. Estimate the mass of uranium-235 that undergoes fission in one day. Take the mass of a uranium-235 nucleus to be 235 u. (1 MeV = 1.60 × 10⁻¹³ J, 1 u = 1.66 × 10⁻²⁷ kg.) Give your answer in kilograms.",
+      "answer": 3.15981,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Energy per fission = 200 × 1.60 × 10⁻¹³ = 3.20 × 10⁻¹¹ J",
+        "Fissions per second = 3.0 × 10⁹ ÷ 3.20 × 10⁻¹¹ = 9.38 × 10¹⁹",
+        "Fissions per day = 9.38 × 10¹⁹ × 86 400 = 8.10 × 10²⁴",
+        "Mass of one nucleus = 235 × 1.66 × 10⁻²⁷ = 3.90 × 10⁻²⁵ kg",
+        "Mass per day = 8.10 × 10²⁴ × 3.90 × 10⁻²⁵ = 3.16 kg"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many fissions are needed each second to give 3.0 GW?",
+        "There are 86 400 s in a day."
+      ],
+      "why": "Work from power to energy per second, then to the number of fissions, then to the mass. About 3 kg of uranium-235 each day compares with thousands of tonnes of coal for the same energy."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-10",
+      "type": "short",
+      "q": "Explain why the mass of a helium-4 nucleus is less than the combined mass of two separate protons and two separate neutrons.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The nucleons attract each other through the strong force, so energy (the binding energy) must be supplied to separate them completely.",
+          "any": [
+            "energy must be",
+            "energy is needed",
+            "energy has to",
+            "supplied",
+            "work must be done",
+            "binding energy",
+            "strong"
+          ]
+        },
+        {
+          "text": "By E = m c², energy supplied to the nucleons increases their mass (the separated nucleons have more energy and so more mass).",
+          "any": [
+            "e = mc",
+            "mc²",
+            "m c²",
+            "mass-energy",
+            "equivalence",
+            "mass and energy",
+            "equivalent"
+          ]
+        },
+        {
+          "text": "The difference in mass is the mass defect Δm, which corresponds to the binding energy Δm c².",
+          "any": [
+            "mass defect",
+            "δm",
+            "difference in mass",
+            "binding energy",
+            "c²"
+          ]
+        }
+      ],
+      "model": "The nucleons in a nucleus are bound by the strong force, so energy equal to the binding energy has to be supplied to pull them apart. Because mass and energy are equivalent, E = m c², the separated nucleons have a larger total mass than the nucleus. This difference is the mass defect, and Δm c² is the binding energy.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the energy needed to separate the nucleons, the link between energy and mass, and the mass defect. Answers that say the missing mass has 'disappeared' or 'been used up' lose the second mark."
+    },
+    {
+      "id": "phy-a2-mass-defect-binding-energy-11",
+      "type": "short",
+      "q": "Describe the roles of the moderator and the control rods in a thermal nuclear reactor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The moderator slows down the fast neutrons produced by fission, by collisions with its nuclei.",
+          "any": [
+            "slows",
+            "slow down",
+            "slows down",
+            "collisions",
+            "reduces the speed"
+          ]
+        },
+        {
+          "text": "Slow neutrons are more likely to be absorbed by uranium-235 nuclei and cause further fission, so the chain reaction is sustained.",
+          "any": [
+            "more likely",
+            "fission",
+            "chain reaction",
+            "sustain",
+            "absorbed by uranium",
+            "captured"
+          ]
+        },
+        {
+          "text": "The control rods absorb neutrons; lowering them further reduces the rate of fission and raising them increases it, which keeps the reaction steady (one neutron per fission causes another fission).",
+          "any": [
+            "absorb",
+            "control rods",
+            "rate",
+            "steady",
+            "one neutron",
+            "raise",
+            "lower"
+          ]
+        }
+      ],
+      "model": "The moderator, such as graphite or water, slows down the fast neutrons from fission by collisions. Slow neutrons are more likely to be absorbed by uranium-235 nuclei and cause fission, which sustains the chain reaction. The control rods, made of boron or cadmium, absorb neutrons. Lowering them reduces the rate of fission and raising them increases it, which keeps the chain reaction at a steady level.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Keep the two components apart: the moderator slows neutrons, the control rods absorb them. A common slip is to say that the control rods slow the neutrons down."
+    }
+  ]
+}

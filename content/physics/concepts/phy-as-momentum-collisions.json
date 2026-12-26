@@ -1,0 +1,454 @@
+{
+  "id": "phy-as-momentum-collisions",
+  "title": "Conservation of momentum and collisions",
+  "level": "as",
+  "summary": "Use conservation of momentum and the idea of impulse to analyse collisions and explosions in one and two dimensions, and tell elastic, inelastic and perfectly inelastic collisions apart by what happens to kinetic energy.",
+  "sections": [
+    {
+      "heading": "Conservation of linear momentum",
+      "body": "The **principle of conservation of linear momentum** states that the total momentum of a system of interacting objects stays constant, provided no resultant external force acts on the system. Such a system is called isolated or closed. The principle follows from Newton's laws. When two objects collide, the force of A on B and the force of B on A are equal and opposite (third law) and act for the same time, so the changes of momentum, FΔt, are equal and opposite and cancel in the total.\n\nMomentum is a vector, so the total is a vector sum. In one dimension, choose a positive direction, give every velocity a sign and write:\n\n**m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**\n\nwhere u is a velocity before the interaction and v a velocity after it. An object at rest contributes zero. The principle holds for every collision in an isolated system, however violent, and also for explosions. Real collisions are never perfectly isolated, because friction and air resistance act on the objects. But these forces are tiny compared with the very large forces during the short time of impact, so momentum is conserved to a good approximation between just before and just after the collision."
+    },
+    {
+      "heading": "Impulse and force–time graphs",
+      "body": "The **impulse** of a force is the product of the force and the time for which it acts, FΔt. Since F = Δp ÷ Δt, the impulse is equal to the change in momentum:\n\n**FΔt = Δp**\n\nImpulse is measured in N s, which is the same as kg m s⁻¹. When the force changes during the contact, as it does in almost every real collision, the impulse is the area under the force–time graph, and the average force is the impulse divided by the contact time.\n\nThis equation explains safety features. A car of mass 1500 kg travelling at 14 m s⁻¹ has momentum 21 000 kg m s⁻¹. If a rigid wall stops it in 0.10 s, the average force is 210 000 N. If a crumple zone extends the stopping time to 0.50 s, the same change of momentum needs an average force of only 42 000 N. Air bags, cycle helmets, bending the knees on landing and a cricketer drawing the hands back when catching all lengthen the time of the impact and reduce the force. The reverse also applies: a golfer or tennis player who follows through keeps the club or racket in contact with the ball for longer, giving a bigger impulse and so a faster ball for the same force."
+    },
+    {
+      "heading": "Elastic, inelastic and perfectly inelastic collisions",
+      "body": "In any collision in an isolated system the total momentum is conserved. Kinetic energy is a different matter, and the type of collision depends on what happens to it.\n\n- In an **elastic collision** the total kinetic energy is the same before and after. The objects bounce apart. Colliding air-track gliders with spring buffers, and collisions between gas molecules, are good approximations. In a one-dimensional elastic collision the relative speed of approach equals the relative speed of separation: u₁ − u₂ = v₂ − v₁.\n- In an **inelastic collision** some of the kinetic energy is transferred to thermal energy, sound and deformation of the objects, so the total kinetic energy after is less than before. The relative speed of separation is less than the relative speed of approach.\n- In a **perfectly inelastic collision** the objects stick together and move off with a common velocity. The loss of kinetic energy is the greatest possible for the momentum involved. It is not necessarily all of it: only if the total momentum is zero does everything stop.\n\nTotal energy is always conserved, but it does not have to remain as kinetic energy. To decide whether a collision is elastic, calculate the total kinetic energy before and after, or compare the relative speeds of approach and separation."
+    },
+    {
+      "heading": "Explosions and recoil",
+      "body": "In an explosion or a recoil, objects start together, often at rest, and fly apart. If the total momentum is zero before, it is zero after, so the momenta of the pieces add up to zero: the pieces move in opposite directions with momenta of equal size. For a gun of mass M and a bullet of mass m, the bullet is given momentum mv forwards and the gun an equal momentum backwards, so the recoil speed of the gun is mv ÷ M. A rifle of mass 4.0 kg firing a 15 g bullet at 600 m s⁻¹ recoils at 2.25 m s⁻¹, much slower than the bullet because of its larger mass.\n\nThe kinetic energy after an explosion is greater than before, because energy stored as chemical or elastic potential energy is transferred. Since kinetic energy is E = p² ÷ 2m, for two pieces with the same size of momentum the lighter piece gets the larger share of the energy. A rocket is a continuous version: it ejects exhaust gas backwards at high speed, the gas gains momentum backwards and the rocket gains equal momentum forwards, so the thrust is the rate at which the exhaust gains momentum."
+    },
+    {
+      "heading": "Collisions in two dimensions",
+      "body": "Momentum is a vector, so it is conserved in every direction separately. For a collision in a plane, choose two perpendicular axes, usually with the x-axis along the initial motion. Resolve every velocity into components and write one conservation equation for each axis. If a moving object of mass m₁ hits a stationary object of mass m₂, and the first leaves at an angle θ₁ and the second at θ₂ on the other side of the original line:\n\n- along the original direction: m₁u₁ = m₁v₁ cos θ₁ + m₂v₂ cos θ₂\n- perpendicular to it: 0 = m₁v₁ sin θ₁ − m₂v₂ sin θ₂\n\nAnother way is a vector triangle: the momenta after the collision, drawn head to tail, add up to the initial momentum. Do not mix speeds and velocities: use the components, not the magnitudes, when you add momenta in different directions.\n\nA useful result: when an object collides elastically, but not head-on, with an identical stationary object, they move apart at 90° to each other. Momentum gives the vector triangle for the velocities, and energy conservation gives u² = v₁² + v₂². This is Pythagoras' theorem, which is true only for a right angle between v₁ and v₂. You can see this in the way billiard balls scatter."
+    },
+    {
+      "heading": "Solving problems and testing the principle",
+      "body": "A good routine for collision problems is to sketch the situation before and after, choose a positive direction, list each mass with its velocity (including sign), write the momentum equation and solve it. Only after that, if the question asks whether the collision is elastic, calculate the kinetic energy before and after. Where you are given the relative speeds, use the relationship between approach and separation as a second equation.\n\nIn the laboratory, momentum conservation is tested with trolleys on a runway that has been tilted slightly so that friction is balanced. A card of known length on each trolley breaks a light beam, and a data logger gives the time, so the speed is length ÷ time. With a Velcro pad or a pin and wax the trolleys stick together, which gives a perfectly inelastic collision, and with repelling magnets or a spring plunger they bounce apart almost elastically. The momenta, with signs, are added before and after and compared; the kinetic energies are compared as well."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A perfectly inelastic collision and the energy lost",
+      "problem": "A trolley of mass 0.50 kg moving at 1.2 m s⁻¹ collides with a stationary trolley of mass 0.30 kg. They stick together. Calculate their common velocity and the kinetic energy transferred to other forms.",
+      "steps": [
+        "Take the initial direction as positive. Momentum before = 0.50 × 1.2 + 0.30 × 0 = 0.60 kg m s⁻¹",
+        "Momentum after = (0.50 + 0.30) × v = 0.80v",
+        "Conservation of momentum: 0.80v = 0.60, so v = 0.75 m s⁻¹",
+        "Kinetic energy before = ½ × 0.50 × 1.2² = 0.360 J",
+        "Kinetic energy after = ½ × 0.80 × 0.75² = 0.225 J",
+        "Energy transferred = 0.360 − 0.225 = 0.135 J, which is 37.5 % of the initial kinetic energy"
+      ],
+      "answer": "v = 0.75 m s⁻¹; 0.135 J transferred to thermal energy, sound and deformation"
+    },
+    {
+      "title": "A two-dimensional collision",
+      "problem": "A ball of mass 2.0 kg moving at 3.0 m s⁻¹ along the x-axis hits a stationary ball of mass 1.0 kg. After the collision the 2.0 kg ball moves at 2.0 m s⁻¹ at 20° above the x-axis. Find the velocity of the 1.0 kg ball and decide whether the collision is elastic.",
+      "steps": [
+        "x-direction: 2.0 × 3.0 = 2.0 × 2.0 cos 20° + 1.0 × vx, so 6.0 = 3.759 + vx and vx = 2.24 m s⁻¹",
+        "y-direction: 0 = 2.0 × 2.0 sin 20° + 1.0 × vy, so vy = −1.37 m s⁻¹ (below the x-axis)",
+        "Speed = √(2.24² + 1.37²) = 2.63 m s⁻¹",
+        "Angle below the x-axis = tan⁻¹(1.37 ÷ 2.24) = 31.4°",
+        "Kinetic energy before = ½ × 2.0 × 3.0² = 9.0 J",
+        "Kinetic energy after = ½ × 2.0 × 2.0² + ½ × 1.0 × 2.63² = 4.0 + 3.45 = 7.45 J, which is less than before"
+      ],
+      "answer": "2.63 m s⁻¹ at 31.4° below the x-axis; the collision is inelastic (about 1.55 J of kinetic energy lost)"
+    }
+  ],
+  "mistakes": [
+    "Adding the momenta of objects moving in opposite directions as if they were all positive. → Momentum is a vector. Choose a positive direction, and give a negative sign to anything moving the other way.",
+    "Saying momentum is lost in an inelastic collision. → Momentum is conserved in every collision in an isolated system. Only kinetic energy can be transferred to other forms, such as thermal energy and sound.",
+    "Thinking that objects which stick together have lost all their kinetic energy. → They move off together with a common velocity and keep some kinetic energy. Only a collision with zero total momentum leaves everything at rest.",
+    "Using the speed of a recoiling gun as equal to the speed of the bullet. → The momenta are equal in size, not the speeds. A heavier gun has a smaller recoil speed: V = mv ÷ M.",
+    "Adding speeds instead of components in a two-dimensional collision. → Momentum is conserved along each axis separately. Resolve each velocity into components, and write one equation for each direction.",
+    "Calling a collision elastic because the objects bounce apart. → Bouncing is not enough. A collision is elastic only if the total kinetic energy is unchanged, which you must check with numbers."
+  ],
+  "glossary": [
+    {
+      "term": "principle of conservation of linear momentum",
+      "definition": "The total momentum of a system of interacting objects remains constant, provided no resultant external force acts on the system.",
+      "markScheme": "Say 'total momentum' and 'constant' (or 'before = after'), and add the condition 'no external resultant force' (isolated system). Omitting the condition loses a mark."
+    },
+    {
+      "term": "impulse",
+      "definition": "The product of the force and the time for which it acts, FΔt, equal to the change in momentum of the object; the area under a force–time graph.",
+      "markScheme": "Say 'force × time' and link to the change in momentum. The unit is N s (or kg m s⁻¹)."
+    },
+    {
+      "term": "elastic collision",
+      "definition": "A collision in which the total kinetic energy of the colliding objects is the same before and after.",
+      "markScheme": "Say 'kinetic energy is conserved'. 'The objects bounce off each other' does not earn the mark."
+    },
+    {
+      "term": "inelastic collision",
+      "definition": "A collision in which some of the kinetic energy is transferred to other forms, so total kinetic energy decreases, although momentum is still conserved.",
+      "markScheme": "Say that kinetic energy is not conserved (transferred to thermal energy or sound) and that momentum is conserved. 'Momentum is lost' is wrong."
+    },
+    {
+      "term": "perfectly inelastic collision",
+      "definition": "A collision in which the objects stick together and move with the same velocity afterwards, so the loss of kinetic energy is as large as momentum conservation allows.",
+      "markScheme": "Say that the objects join (stick together) and move with a common velocity. It does not necessarily mean that all kinetic energy is lost."
+    }
+  ],
+  "practical": {
+    "title": "Testing conservation of momentum with trolleys and light gates",
+    "steps": [
+      {
+        "do": "Set up a smooth runway and raise one end very slightly. Give a trolley a gentle push and adjust the slope until it moves at a constant speed once released. Keep the runway at this setting for all the runs.",
+        "why": "A tilt that balances friction removes the resultant external force on the trolleys, so the total momentum should be conserved. If the trolley accelerates or slows after a push, friction is not balanced."
+      },
+      {
+        "do": "Fix a card of known length to each trolley, so that it passes through a light gate, and measure the length of each card with a ruler (resolution 1 mm). Connect the gates to a data logger that records the time for which the beam is blocked.",
+        "why": "The speed is the card length divided by the time blocked, and the logger removes the reaction-time error that a stopwatch would add. The card length is needed to a small percentage uncertainty."
+      },
+      {
+        "do": "Measure the mass of each trolley with its card on a balance, and record the masses to the resolution of the balance.",
+        "why": "The masses are needed to calculate momentum, and the card must be included because it moves with the trolley."
+      },
+      {
+        "do": "Place the second trolley at rest on the track between the gates. Push the first trolley so that it passes through the first light gate and collides with the second. For a perfectly inelastic collision, use a Velcro pad or a pin and wax on the trolleys so they stick together.",
+        "why": "A trolley at rest has zero momentum, which keeps the sums simple. Sticking the trolleys together means that there is one common velocity after the collision, which can be recorded by a single gate."
+      },
+      {
+        "do": "Record the time at each gate. Calculate the velocity of each trolley before and after, using signs for direction, and then the total momentum before and after. Repeat each collision at least three times and take means.",
+        "why": "Repeats show the scatter, and the mean reduces random error. Signs matter, because momentum is a vector."
+      },
+      {
+        "do": "Compare the total momentum before and after as a percentage difference. Also calculate the total kinetic energy before and after. Repeat the experiment with repelling magnets or a spring plunger on the trolleys.",
+        "why": "If the percentage difference is within the uncertainty, momentum is conserved. The kinetic energy comparison shows whether the collision was elastic or inelastic; the magnets give a collision close to elastic."
+      },
+      {
+        "do": "Evaluate the results. Identify possible sources of error, such as friction that is not fully balanced, a card that is not straight through the gate, the trolleys not meeting head-on, and the uncertainty in each card length and time. Suggest how each could be reduced.",
+        "why": "Evaluating a method is a skill in itself: naming a cause and linking it to the direction of the error, then suggesting a specific improvement, is more useful than just saying 'human error'."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-momentum-collisions-01",
+      "type": "mcq",
+      "q": "Two objects collide in an isolated system. Which quantity is always the same for the system before and after the collision?",
+      "options": [
+        "The total kinetic energy",
+        "The total momentum",
+        "The momentum of each object",
+        "The speed of each object"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The total momentum is conserved in every collision in an isolated system. Kinetic energy is conserved only in an elastic collision, and the individual objects exchange momentum, so the momentum of each one changes. The slip is to assume that kinetic energy is always conserved."
+    },
+    {
+      "id": "phy-as-momentum-collisions-02",
+      "type": "mcq",
+      "q": "A trolley A of mass 1.0 kg moves at 4.0 m s⁻¹ and collides head-on with a stationary trolley B of the same mass. Which pair of final velocities, both in the original direction of A, is possible for an elastic collision?",
+      "options": [
+        "A at 0 and B at 4.0 m s⁻¹",
+        "A at 2.0 m s⁻¹ and B at 2.0 m s⁻¹",
+        "A at 1.0 m s⁻¹ and B at 3.0 m s⁻¹",
+        "A at 4.0 m s⁻¹ and B at 4.0 m s⁻¹"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Check momentum first, then the total kinetic energy.",
+        "In an elastic collision of equal masses with one at rest, the moving trolley stops."
+      ],
+      "why": "Momentum is 4.0 kg m s⁻¹ and the kinetic energy is 8.0 J at the start. A at 0 and B at 4.0 m s⁻¹ conserves both. The pair 2.0 and 2.0 conserves momentum but leaves only 4.0 J, so this is perfectly inelastic. The pair 1.0 and 3.0 also conserves momentum, with 5.0 J, so it is inelastic. The pair 4.0 and 4.0 breaks conservation of momentum."
+    },
+    {
+      "id": "phy-as-momentum-collisions-03",
+      "type": "mcq",
+      "q": "A stationary shell explodes into two fragments of mass m and 3m, which move off in opposite directions. What is the ratio of the kinetic energy of the lighter fragment to that of the heavier fragment?",
+      "options": [
+        "1 : 3",
+        "1 : 1",
+        "3 : 1",
+        "9 : 1"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Equal and opposite momenta follow from the fact that the shell started at rest.",
+        "Write the kinetic energy in terms of momentum and mass."
+      ],
+      "why": "The two fragments have momenta of equal size p and opposite direction. Since E = p² ÷ 2m, the energy is inversely proportional to the mass, so the lighter fragment has three times as much energy. Saying 1 : 1 assumes that equal momenta mean equal energies, and 9 : 1 uses the ratio of speeds squared without accounting for the masses."
+    },
+    {
+      "id": "phy-as-momentum-collisions-04",
+      "type": "numeric",
+      "q": "A trolley of mass 0.40 kg moving at 0.90 m s⁻¹ collides with a stationary trolley of mass 0.20 kg. The trolleys stick together. Calculate their velocity immediately after the collision.",
+      "answer": 0.6,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Momentum before = 0.40 × 0.90 = 0.36 kg m s⁻¹",
+        "Momentum after = (0.40 + 0.20) × v",
+        "v = 0.36 ÷ 0.60 = 0.60 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the total momentum before the collision.",
+        "After the collision, both trolleys have the same velocity."
+      ],
+      "why": "The total momentum is conserved, and the mass that moves afterwards is the sum of both masses. Dividing by only 0.40 kg gives 0.90 m s⁻¹, which would mean the second trolley had not changed anything."
+    },
+    {
+      "id": "phy-as-momentum-collisions-05",
+      "type": "numeric",
+      "q": "A ball of mass 0.057 kg hits a wall at 18 m s⁻¹ and rebounds along the same line at 12 m s⁻¹. The ball is in contact with the wall for 8.0 ms. Calculate the average force that the wall exerts on the ball.",
+      "answer": 213.75,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Take the arrival direction as positive: Δp = 0.057 × (−12) − 0.057 × 18 = −1.71 kg m s⁻¹",
+        "Time = 8.0 ms = 8.0 × 10⁻³ s",
+        "F = Δp ÷ Δt = 1.71 ÷ 8.0 × 10⁻³ = 214 N (directed away from the wall)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Give the rebound velocity the opposite sign to the arrival velocity.",
+        "Convert the contact time into seconds.",
+        "Use F = Δp ÷ Δt."
+      ],
+      "why": "The velocity reverses, so the change of velocity is 18 + 12 = 30 m s⁻¹, not 6 m s⁻¹. Convert the time from milliseconds to seconds before dividing. Taking the speed difference of 6 m s⁻¹ gives 43 N, which is the common slip."
+    },
+    {
+      "id": "phy-as-momentum-collisions-06",
+      "type": "numeric",
+      "q": "A rifle of mass 3.2 kg fires a bullet of mass 12 g at 750 m s⁻¹. The rifle is free to recoil. Calculate the speed at which the rifle recoils.",
+      "answer": 2.8125,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mass of bullet = 12 g = 0.012 kg",
+        "Total momentum before = 0, so momentum of rifle = momentum of bullet in size: 3.2 × V = 0.012 × 750",
+        "V = 9.0 ÷ 3.2 = 2.81 m s⁻¹ (in the opposite direction to the bullet)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the total momentum before the shot?",
+        "Convert the mass of the bullet to kilograms."
+      ],
+      "why": "The initial momentum is zero, so the two momenta are equal and opposite. Convert grams to kilograms; leaving the mass as 12 gives an answer 1000 times too large. The heavy rifle moves slowly because it has a large mass."
+    },
+    {
+      "id": "phy-as-momentum-collisions-07",
+      "type": "numeric",
+      "q": "A truck of mass 1500 kg moving at 8.0 m s⁻¹ collides with a stationary car of mass 1000 kg. The two vehicles lock together. Calculate the kinetic energy transferred to other forms in the collision.",
+      "answer": 19200.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Momentum: 1500 × 8.0 = (1500 + 1000) × v, so v = 12 000 ÷ 2500 = 4.8 m s⁻¹",
+        "Kinetic energy before = ½ × 1500 × 8.0² = 48 000 J",
+        "Kinetic energy after = ½ × 2500 × 4.8² = 28 800 J",
+        "Energy transferred = 48 000 − 28 800 = 19 200 J"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use conservation of momentum to find the common velocity.",
+        "Calculate the kinetic energy before and after the collision.",
+        "The energy transferred is the difference."
+      ],
+      "why": "Find the velocity after the collision from conservation of momentum, then compare the kinetic energies. Using the truck's velocity of 8.0 m s⁻¹ for the combined mass would make the kinetic energy increase, which is impossible in a collision."
+    },
+    {
+      "id": "phy-as-momentum-collisions-08",
+      "type": "numeric",
+      "q": "A ball of mass 0.20 kg moving at 5.0 m s⁻¹ collides elastically, but not head-on, with an identical stationary ball. After the collision the first ball moves at 4.0 m s⁻¹ at an angle of 36.9° to its original direction. Calculate the speed of the second ball.",
+      "answer": 3.002101541,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Parallel to the original direction: 5.0 = 4.0 cos 36.9° + v cos φ, so v cos φ = 5.0 − 3.20 = 1.80 m s⁻¹",
+        "Perpendicular: 0 = 4.0 sin 36.9° − v sin φ, so v sin φ = 2.40 m s⁻¹",
+        "v = √(1.80² + 2.40²) = 3.0 m s⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the momentum equation for the direction of the original motion.",
+        "Write another equation for the perpendicular direction.",
+        "Combine the two components of the second ball with Pythagoras."
+      ],
+      "why": "Momentum is conserved along each axis, and the masses are equal so they cancel. The components of the second ball's velocity are 1.80 and 2.40 m s⁻¹, so its speed is 3.0 m s⁻¹. This also matches energy conservation: 5.0² = 4.0² + 3.0². Subtracting the speeds, 5.0 − 4.0, ignores the direction."
+    },
+    {
+      "id": "phy-as-momentum-collisions-09",
+      "type": "short",
+      "q": "State the principle of conservation of linear momentum.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The total momentum of a system of interacting objects remains constant (is the same before and after).",
+          "any": [
+            "total momentum",
+            "constant",
+            "same before and after",
+            "remains the same",
+            "before and after",
+            "is conserved"
+          ]
+        },
+        {
+          "text": "This applies provided no resultant external force acts on the system (a closed or isolated system).",
+          "any": [
+            "external",
+            "isolated",
+            "closed",
+            "no resultant force",
+            "no net force",
+            "no outside"
+          ]
+        }
+      ],
+      "model": "The total linear momentum of a system of interacting objects stays constant provided that no resultant external force acts on the system.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Both parts of the statement carry a mark: the total momentum is constant, and the condition of no external resultant force. Answers that say only 'momentum is conserved' repeat the question."
+    },
+    {
+      "id": "phy-as-momentum-collisions-10",
+      "type": "short",
+      "q": "Use the idea of impulse to explain why the crumple zone at the front of a car reduces the risk of injury to the people inside in a crash.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The change in momentum of the car (and passengers) is fixed by the speed before the crash and the fact that the car stops.",
+          "any": [
+            "same change in momentum",
+            "change in momentum is the same",
+            "momentum change is the same",
+            "same momentum",
+            "same impulse",
+            "is fixed"
+          ]
+        },
+        {
+          "text": "The crumple zone makes the stopping take longer (increases the time of the collision).",
+          "any": [
+            "longer time",
+            "increases the time",
+            "increase the time",
+            "more time",
+            "extends the time",
+            "time of the collision",
+            "takes longer",
+            "time taken to stop is longer",
+            "stopping takes longer",
+            "take longer",
+            "takes longer"
+          ]
+        },
+        {
+          "text": "Since F = Δp ÷ Δt, a longer time means a smaller average force on the occupants.",
+          "any": [
+            "smaller force",
+            "less force",
+            "reduces the force",
+            "lower force",
+            "force is reduced",
+            "force decreases",
+            "reduced force",
+            "force on the occupants is smaller",
+            "average force is smaller",
+            "force is smaller"
+          ]
+        }
+      ],
+      "model": "In a crash the change of momentum of the occupants is fixed. A crumple zone collapses gradually, so the time taken to stop is longer. Since force = change of momentum ÷ time, the average force on the occupants is smaller, so they are less likely to be injured.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three links earn the marks: the momentum change is the same, the time is increased, and the force is reduced. Saying only that the crumple zone 'absorbs the energy' does not use impulse."
+    },
+    {
+      "id": "phy-as-momentum-collisions-11",
+      "type": "short",
+      "q": "Two trolleys, one of mass 0.50 kg and one of mass 1.5 kg, are at rest, touching each other, with a compressed spring between them. When the spring is released the trolleys move apart. Explain why they move in opposite directions, why the lighter one moves faster, and why the total kinetic energy increases.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The total momentum is zero at the start, so it must be zero afterwards: the two momenta are equal in size and opposite in direction.",
+          "any": [
+            "total momentum is zero",
+            "momentum is zero",
+            "zero momentum",
+            "equal and opposite",
+            "momenta add up to zero",
+            "conservation of momentum",
+            "conserved"
+          ]
+        },
+        {
+          "text": "The momenta are equal in size, so the trolley with the smaller mass has the larger speed (p = mv).",
+          "any": [
+            "smaller mass",
+            "less mass",
+            "lower mass",
+            "larger speed",
+            "greater speed",
+            "higher speed",
+            "p = mv"
+          ]
+        },
+        {
+          "text": "Energy stored in the compressed spring (elastic potential energy) is transferred to kinetic energy, which was zero at the start.",
+          "any": [
+            "elastic",
+            "stored",
+            "potential energy",
+            "energy from the spring",
+            "energy in the spring"
+          ]
+        }
+      ],
+      "model": "The system starts with zero momentum, so after release the momenta of the two trolleys must add up to zero: they are equal in size and in opposite directions. Because p = mv, the lighter trolley must have the greater speed. The kinetic energy was zero at the start, and the energy stored in the compressed spring is transferred to kinetic energy, so the total kinetic energy increases.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link each observation to a principle: conservation of momentum for the directions and speeds, and the energy store of the spring for the extra kinetic energy."
+    }
+  ]
+}

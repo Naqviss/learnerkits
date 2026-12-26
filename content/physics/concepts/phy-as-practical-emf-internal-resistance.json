@@ -1,0 +1,417 @@
+{
+  "id": "phy-as-practical-emf-internal-resistance",
+  "title": "Core practical: e.m.f. and internal resistance of a cell",
+  "level": "as",
+  "summary": "Collect V and I readings for a cell with a variable resistor, plot V against I, and use the intercept and gradient to find the e.m.f. and internal resistance, keeping the current small to protect the cell.",
+  "sections": [
+    {
+      "heading": "E.m.f., terminal p.d. and internal resistance",
+      "body": "The **e.m.f.** E of a source is the energy transferred to each coulomb of charge that passes through it, converting chemical (or other) energy into electrical energy. It is measured in volts. The **potential difference** (p.d.) across a component is the energy transferred from electrical energy to other forms for each coulomb that passes through it.\n\nA real cell is not a perfect source. The materials inside it resist the current, so the cell has an **internal resistance** r. When a current I flows, energy is dissipated inside the cell and the p.d. across its terminals is less than the e.m.f. by the lost volts, I r:\n\n**V = E − I r**\n\nwhere V is the terminal p.d. If the cell drives a current through an external resistor R, then V = I R and E = I (R + r). When no current flows (open circuit), there are no lost volts, so a high-resistance voltmeter across the cell reads very nearly E. If the terminals were joined by a wire of negligible resistance, the current would be E ÷ r, which can be large and heat the cell dangerously."
+    },
+    {
+      "heading": "The circuit and the method",
+      "body": "A cell is connected in series with a switch, a variable resistor (rheostat), a fixed protective resistor of a few ohms and an ammeter. A voltmeter is connected directly across the terminals of the cell, so that it reads the terminal p.d. V. The ammeter must be in series, never across the cell.\n\nThe variable resistor changes the external resistance and so the current. Start with the largest resistance (smallest current). For each setting close the switch only long enough to read both meters, then open it. Take at least eight pairs of readings of V and I over as wide a range of current as is safe, such as 0.05 A to 0.5 A for a small cell.\n\nThe independent variable is the current I, set by the variable resistor, and the dependent variable is V. The controls are the cell, its temperature and the length of time it is connected. Check the meters for zero errors first. An optional first reading with the switch open gives a value of V that is almost exactly E and can be compared with the intercept later."
+    },
+    {
+      "heading": "The graph: intercept and gradient",
+      "body": "Rearrange V = E − I r into the form y = m x + c: V = (−r) I + E. A graph of V on the vertical axis against I on the horizontal axis is a straight line sloping downward. Its **intercept on the V axis is E** and its **gradient is −r**, so r = −gradient. Extend the line back to I = 0 to read the intercept, or calculate it from c = y − m x with a point on the line. Use a large triangle for the gradient, and give r as a positive number with units of ohms (V A⁻¹).\n\nAn alternative is E = I (R + r), where R is the external resistance found from V ÷ I. Rearranged, R = E ÷ I − r. A graph of R against 1 ÷ I is then a straight line with gradient E and intercept −r. This method needs R to be known, but both forms use the same readings and should give the same E and r.\n\nWorst-fit lines give the uncertainties in the gradient and the intercept. Comparing E with the open-circuit voltmeter reading, and r with a typical value for the cell, tests the experiment. A used cell may have a larger r than a fresh one."
+    },
+    {
+      "heading": "Why the current must stay small",
+      "body": "A cell's e.m.f. and internal resistance are not perfect constants. A large current, or a current left flowing for a long time, warms the cell and the wires, uses up the chemicals and makes the internal resistance rise and the e.m.f. fall. The readings would then no longer lie on one straight line, because the cell would be changing while it is measured. Short, widely spaced readings from a fresh cell avoid this.\n\nThe protective resistor limits the largest current. For a cell with E = 1.50 V and r = 0.60 Ω the short-circuit current would be 2.5 A, enough to overheat a small cell, so the circuit must never be completed with only wire. Choose the voltmeter and ammeter ranges so that the readings have as many significant figures as possible: a current of 0.10 A on a meter reading to 0.01 A has a percentage uncertainty of 10 %.\n\nThe voltmeter must have a high resistance so that it draws negligible current from the cell. If the voltmeter does draw some current, the lost volts are slightly larger and the reading is slightly less than the true terminal p.d."
+    },
+    {
+      "heading": "Errors, evaluation and safety",
+      "body": "Zero errors affect the graph in different ways. A voltmeter that reads 0.05 V too high adds 0.05 V to every V, shifting the whole line up. The intercept E is then too large by 0.05 V, but the gradient, and so r, is unchanged. An ammeter zero error shifts the line sideways, which alters the intercept by a small amount (the error in I times r) and leaves the gradient unchanged.\n\nA short range of currents makes the extrapolation to I = 0 long and the intercept uncertain. A wider range reduces the uncertainty. If the points curve, the cell is changing during the experiment, and a fresh cell or smaller currents should be used. Repeat the readings, increasing and then decreasing the current, to check that they agree.\n\nSafety: never connect the terminals of a cell directly with a wire or with an ammeter alone. The cell, the rheostat and the protective resistor can all become warm, so do not touch them, and switch off between readings. Do not use damaged or leaking cells."
+    }
+  ],
+  "worked": [
+    {
+      "title": "E and r from a graph",
+      "problem": "A graph of V against I for a cell is a straight line through the points (0.10 A, 1.44 V) and (0.50 A, 1.20 V). Find the e.m.f. and the internal resistance of the cell.",
+      "steps": [
+        "Gradient = (1.20 − 1.44) V ÷ (0.50 − 0.10) A = −0.600 V A⁻¹",
+        "V = E − I r, so the gradient is −r and r = 0.60 Ω",
+        "Intercept: E = V − gradient × I = 1.44 V − (−0.600 V A⁻¹ × 0.10 A) = 1.50 V"
+      ],
+      "answer": "E = 1.50 V, r = 0.60 Ω"
+    },
+    {
+      "title": "E and r from two sets of readings",
+      "problem": "A cell drives a current of 0.30 A when the terminal p.d. is 1.35 V, and a current of 0.75 A when the terminal p.d. is 1.125 V. Find E and r.",
+      "steps": [
+        "Write V = E − I r for each reading: 1.35 = E − 0.30 r and 1.125 = E − 0.75 r",
+        "Subtract: 1.35 − 1.125 = 0.225 V = (0.75 − 0.30) A × r, so r = 0.225 ÷ 0.45 = 0.50 Ω",
+        "Substitute back: E = 1.35 V + 0.30 A × 0.50 Ω = 1.50 V"
+      ],
+      "answer": "E = 1.50 V, r = 0.50 Ω"
+    }
+  ],
+  "mistakes": [
+    "Giving the gradient of the V against I graph as the internal resistance. → The graph slopes downward, so its gradient is −r. The internal resistance is the size of the gradient, in ohms.",
+    "Reading E from the voltmeter while a current flows. → That reading is the terminal p.d., which is less than E by the lost volts I r. E is the intercept at I = 0, or the reading with the switch open.",
+    "Connecting the ammeter across the cell. → An ammeter has almost no resistance, so it would short-circuit the cell and may damage it. The ammeter is always in series.",
+    "Leaving the switch closed between readings. → The cell discharges and warms, so E falls and r rises during the experiment. Close the switch only to read the meters.",
+    "Mixing up e.m.f. and potential difference. → E.m.f. is the energy supplied per coulomb by the source; p.d. is the energy transferred per coulomb to other forms in a component or inside the cell itself.",
+    "Using the lost volts as the internal resistance. → The lost volts I r are in volts. The internal resistance is r = lost volts ÷ I, in ohms."
+  ],
+  "glossary": [
+    {
+      "term": "e.m.f.",
+      "definition": "The energy transferred to each coulomb of charge by a source in converting other forms of energy to electrical energy; its unit is the volt.",
+      "markScheme": "Say energy (or work) per unit charge transferred by the source to the charge. \"The voltage of the cell\" or \"the p.d. across the cell\" loses the mark."
+    },
+    {
+      "term": "terminal potential difference",
+      "definition": "The p.d. across the terminals of a cell when it delivers a current; it equals the e.m.f. minus the lost volts, V = E − I r.",
+      "markScheme": "Credit V = E − I r with symbols named. It equals E only when no current is flowing."
+    },
+    {
+      "term": "internal resistance",
+      "definition": "The resistance of the materials inside a source, which causes energy to be dissipated in the source when a current flows.",
+      "markScheme": "Say resistance inside the cell or source. Mention that energy is dissipated inside it, giving lost volts."
+    },
+    {
+      "term": "lost volts",
+      "definition": "The p.d. across the internal resistance of a cell, equal to I r, that is the difference between the e.m.f. and the terminal p.d.",
+      "markScheme": "Say E − V = I r. Giving it as a resistance rather than a p.d. loses the mark."
+    },
+    {
+      "term": "protective resistor",
+      "definition": "A fixed resistor placed in series in a circuit to limit the largest current that can flow.",
+      "markScheme": "Credit \"limits the current\" and add that it protects the cell and the meters. It is not there to change the e.m.f."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the e.m.f. and internal resistance of a cell",
+    "steps": [
+      {
+        "do": "Connect the cell in series with a switch, a variable resistor, a fixed protective resistor of a few ohms and an ammeter. Connect a voltmeter directly across the terminals of the cell.",
+        "why": "The voltmeter across the terminals reads the terminal p.d. The protective resistor limits the current if the variable resistor is set to a very small value."
+      },
+      {
+        "do": "Check the zero readings of the ammeter and voltmeter and choose the ranges that give the most significant figures for the expected readings.",
+        "why": "A zero error shifts every reading, and a meter reading only a few divisions has a large percentage uncertainty."
+      },
+      {
+        "do": "With the switch open, read the voltmeter. Record this as the open-circuit value of V.",
+        "why": "With no current there are no lost volts, so this is very nearly the e.m.f. and can be compared with the graph intercept."
+      },
+      {
+        "do": "Set the variable resistor to its largest value, close the switch, read V and I at once, and open the switch.",
+        "why": "The smallest current is used first, and opening the switch straight away stops the cell from heating and discharging."
+      },
+      {
+        "do": "Reduce the resistance in steps to get at least eight pairs of V and I, with currents from about 0.05 A to 0.50 A. Open the switch after every reading.",
+        "why": "A wide range of current makes the extrapolation to I = 0 short and the gradient reliable. Switching off keeps the cell's e.m.f. and r constant."
+      },
+      {
+        "do": "Repeat a few readings with the current reducing, to check that they agree with the first set.",
+        "why": "Disagreement would show that the cell is changing during the experiment, so a fresh cell or smaller currents are needed."
+      },
+      {
+        "do": "Plot V on the vertical axis against I on the horizontal axis. Draw a best-fit straight line and extend it back to I = 0.",
+        "why": "V = E − I r. The intercept on the V axis is E and the gradient is −r."
+      },
+      {
+        "do": "Find the gradient with a large triangle. State r = −gradient and E from the intercept. Draw worst-fit lines to find the uncertainty in each.",
+        "why": "A result needs an uncertainty so that it can be compared with the open-circuit value of E or with a data-book value of r."
+      },
+      {
+        "do": "Never connect the cell terminals by a wire or by the ammeter alone, and do not touch the resistors, which may become warm.",
+        "why": "A short circuit gives a large current of E ÷ r, which can overheat the cell and the wires."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-emf-internal-resistance-01",
+      "type": "mcq",
+      "q": "A high-resistance voltmeter is connected across the terminals of a cell that is not connected to any other component. What does it read?",
+      "options": [
+        "Zero, because no current flows through the voltmeter",
+        "Noticeably less than the e.m.f., because some of the p.d. is lost across the internal resistance",
+        "The e.m.f. of the cell, because no current flows so there are no lost volts",
+        "The p.d. across the internal resistance of the cell"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "With no current drawn, no energy is dissipated in the internal resistance, so there are no lost volts and V = E (the tiny current in a high-resistance voltmeter changes the reading negligibly). Reading zero confuses the voltmeter with an ammeter. A voltmeter reads the p.d. between its terminals, which here is the full e.m.f."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-02",
+      "type": "mcq",
+      "q": "A student plots terminal p.d. V against current I for a cell. The graph is a straight line. Which statement about its gradient and intercept is correct?",
+      "options": [
+        "The gradient is −r and the intercept on the V axis is E",
+        "The gradient is r and the intercept on the V axis is E",
+        "The gradient is E and the intercept on the V axis is r",
+        "The gradient is −E and the intercept on the V axis is −r"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "V = E − I r matches y = c + m x with c = E and m = −r. The graph slopes downward. Quoting the gradient as +r forgets the minus sign, which is the commonest slip."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-03",
+      "type": "mcq",
+      "q": "A fixed resistor of a few ohms is put in series with the variable resistor when measuring the internal resistance of a cell. What is its main purpose?",
+      "options": [
+        "To increase the e.m.f. of the cell",
+        "To cancel the internal resistance of the cell",
+        "To make the voltmeter read the e.m.f. rather than the terminal p.d.",
+        "To limit the largest current, so that the cell cannot be overheated if the variable resistor is set to zero"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "If the variable resistor is turned to zero, the current is limited only by the cell's internal resistance, which could be a few amperes. The protective resistor sets an upper limit. It does not change the e.m.f. or the internal resistance of the cell."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-04",
+      "type": "mcq",
+      "q": "In another method the external resistance R is varied and the current I is measured, using E = I (R + r). A graph of R on the vertical axis against 1 ÷ I on the horizontal axis is plotted. What do the gradient and the intercept on the vertical axis give?",
+      "options": [
+        "The gradient gives r and the intercept gives E",
+        "The gradient gives E and the intercept gives −r",
+        "The gradient gives −r and the intercept gives E",
+        "The gradient gives 1 ÷ E and the intercept gives r"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Dividing E = I (R + r) by I gives E ÷ I = R + r, so R = E × (1 ÷ I) − r. This is a straight line with gradient E and intercept −r. The line crosses the R axis below zero."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-05",
+      "type": "numeric",
+      "q": "A cell has an e.m.f. of 1.50 V and an internal resistance of 0.60 Ω. Calculate the terminal p.d. when it delivers a current of 0.40 A.",
+      "answer": 1.26,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Lost volts = I r = 0.40 A × 0.60 Ω = 0.24 V",
+        "V = E − I r = 1.50 V − 0.24 V = 1.26 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the lost volts I r first.",
+        "Terminal p.d. = e.m.f. − lost volts."
+      ],
+      "why": "The terminal p.d. is the e.m.f. minus the lost volts. The lost volts are I r = 0.24 V, so the terminal p.d. is 1.26 V."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-06",
+      "type": "numeric",
+      "q": "A student's best-fit line of V against I for a cell passes through the points (0.15 A, 1.41 V) and (0.65 A, 1.095 V). Calculate the internal resistance of the cell.",
+      "answer": 0.6299999999999999,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Gradient = (1.095 − 1.41) V ÷ (0.65 − 0.15) A = −0.315 V ÷ 0.50 A",
+        "Gradient = −0.630 V A⁻¹",
+        "r = −gradient = 0.630 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of V against I equal?",
+        "Use change in V ÷ change in I between the two points."
+      ],
+      "why": "The gradient of V against I is −r, so the internal resistance is the size of the gradient. The line slopes down, so the gradient is negative and r is positive."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-07",
+      "type": "numeric",
+      "q": "A cell has an e.m.f. of 1.50 V and an internal resistance of 0.60 Ω. Calculate the current that would flow if its terminals were joined by a wire of negligible resistance.",
+      "answer": 2.5,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "External resistance R ≈ 0, so E = I r",
+        "I = E ÷ r = 1.50 V ÷ 0.60 Ω",
+        "I = 2.50 A"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What is the total resistance in the circuit when R is zero?"
+      ],
+      "why": "With no external resistance, the whole e.m.f. drives the current through the internal resistance alone, so I = E ÷ r. A current this large would overheat a small cell, which is why a protective resistor is used."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-08",
+      "type": "numeric",
+      "q": "A battery of constant e.m.f. and internal resistance is connected in turn to a 2.0 Ω resistor and a 5.0 Ω resistor. The current is 1.20 A with the first resistor and 0.60 A with the second. Calculate the e.m.f. of the battery.",
+      "answer": 3.5999999999999996,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = I (R + r) for each case: E = 1.20 (2.0 + r) and E = 0.60 (5.0 + r)",
+        "Equate: 2.40 + 1.20 r = 3.00 + 0.60 r, so 0.60 r = 0.60 and r = 1.0 Ω",
+        "E = 1.20 × (2.0 + 1.0) = 3.60 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Write E = I (R + r) twice.",
+        "Both equal E, so set them equal and solve for r."
+      ],
+      "why": "Two readings give two equations in the two unknowns E and r. Equating the two expressions for E gives r = 1.0 Ω, and then E = 3.6 V. Checking with the second resistor: 0.60 × 6.0 = 3.6 V."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-09",
+      "type": "numeric",
+      "q": "A student measures the e.m.f. of a cell with a high-resistance voltmeter as 1.52 V. When the cell is connected to a 4.7 Ω resistor, the voltmeter across the cell reads 1.38 V. Calculate the internal resistance of the cell.",
+      "answer": 0.476811594202899,
+      "unit": "Ω",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Current I = V ÷ R = 1.38 V ÷ 4.7 Ω = 0.2936 A",
+        "Lost volts = E − V = 1.52 − 1.38 = 0.14 V",
+        "r = lost volts ÷ I = 0.14 ÷ 0.2936 = 0.477 Ω"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the current through the 4.7 Ω resistor.",
+        "What are the lost volts?",
+        "r = lost volts ÷ current."
+      ],
+      "why": "The current comes from the p.d. across the external resistor. The lost volts are E − V, and dividing by the current gives r. A common slip is to divide the lost volts by the resistance R."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-10",
+      "type": "short",
+      "q": "In an experiment to measure the internal resistance of a cell, the switch is opened between readings and the current is kept small. Explain why.",
+      "points": [
+        {
+          "text": "A large current, or one that flows for a long time, heats the cell and the wires.",
+          "any": [
+            "heat",
+            "warm",
+            "hot",
+            "temperature"
+          ]
+        },
+        {
+          "text": "It also discharges the cell, so its e.m.f. falls and its internal resistance rises while the experiment is being done.",
+          "any": [
+            "discharge",
+            "runs down",
+            "run down",
+            "e.m.f. falls",
+            "emf falls",
+            "e.m.f. decreases",
+            "internal resistance rises",
+            "internal resistance increases",
+            "r changes",
+            "changes"
+          ]
+        },
+        {
+          "text": "The readings would then not lie on a single straight line, because E and r are no longer constant.",
+          "any": [
+            "straight line",
+            "constant",
+            "not constant",
+            "change",
+            "curve",
+            "single line",
+            "inaccurate"
+          ]
+        }
+      ],
+      "model": "A large current, or one flowing for a long time, heats the cell and discharges it, so its e.m.f. falls and its internal resistance rises during the experiment. The readings would not then lie on one straight line, since E and r would not be constant.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "explain",
+      "why": "Three ideas: heating, discharging (so E and r change), and the consequence for the graph. A statement such as \"to save the cell\" is too vague."
+    },
+    {
+      "id": "phy-as-practical-emf-internal-resistance-11",
+      "type": "short",
+      "q": "A voltmeter has a zero error of +0.05 V: it reads 0.05 V when it is not connected to anything. A student does not notice this when plotting V against I for a cell. Deduce the effect on the values of E and r found from the graph.",
+      "points": [
+        {
+          "text": "Every V reading is 0.05 V too large, so the whole line is shifted up by 0.05 V, parallel to the true line.",
+          "any": [
+            "too large",
+            "too big",
+            "too high",
+            "0.05 v more",
+            "0.05 v higher",
+            "added to every",
+            "adds 0.05",
+            "every reading",
+            "shifted up",
+            "moved up",
+            "parallel",
+            "up by 0.05",
+            "shifted upward",
+            "moves up",
+            "line is higher",
+            "vertically"
+          ]
+        },
+        {
+          "text": "The intercept, so the e.m.f., is 0.05 V too large.",
+          "any": [
+            "e.m.f. is too large",
+            "emf is too large",
+            "e too large",
+            "e.m.f. is 0.05",
+            "e.m.f. too large",
+            "intercept is 0.05",
+            "intercept is too large",
+            "e is 0.05"
+          ]
+        },
+        {
+          "text": "The gradient is unchanged, so the internal resistance is not affected.",
+          "any": [
+            "gradient is unchanged",
+            "gradient unchanged",
+            "same gradient",
+            "r is not affected",
+            "r is unaffected",
+            "internal resistance is not",
+            "internal resistance is unaffected",
+            "r unchanged",
+            "no effect on r",
+            "r is the same"
+          ]
+        }
+      ],
+      "model": "Every V reading is 0.05 V too large, so the whole graph is shifted up by 0.05 V without changing its slope. The intercept is raised by 0.05 V, so the e.m.f. is too large by 0.05 V. The gradient is unchanged, so r is not affected.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "deduce",
+      "why": "A constant shift in V moves the line without tilting it. The intercept is changed, and the gradient is not. Students often say that both E and r are wrong."
+    }
+  ]
+}

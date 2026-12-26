@@ -1,0 +1,412 @@
+{
+  "id": "phy-as-drag-terminal-velocity",
+  "title": "Non-uniform motion, drag and terminal velocity",
+  "level": "as",
+  "summary": "Explain how resistive forces change with speed, describe the acceleration and velocity–time graph of a falling object, and calculate terminal velocity using drag laws and Stokes' law.",
+  "sections": [
+    {
+      "heading": "Resistive forces: friction and drag",
+      "body": "A resistive force opposes the relative motion between an object and whatever it moves across or through. **Friction** acts between solid surfaces in contact. It acts parallel to the surfaces and opposes sliding, or the tendency to slide. For dry surfaces it is roughly proportional to the normal contact force and almost independent of the area of contact. When nothing is sliding, static friction can take any value up to a maximum. Once sliding has started, the friction is roughly constant and a little smaller than that maximum.\n\n**Drag** is the resistive force from a fluid, a liquid or a gas, on an object moving through it. Unlike friction, drag is zero when the object is at rest relative to the fluid, and it grows as the speed increases. It also depends on the shape and the cross-sectional area of the object and on the density and viscosity of the fluid. This is why a cyclist crouches, a car is streamlined and a parachute has a very large area. In any answer, give the direction: resistive forces act opposite to the direction of the motion."
+    },
+    {
+      "heading": "How drag depends on speed",
+      "body": "At low speeds in a viscous fluid, the fluid flows smoothly round the object in layers, which is called laminar flow, and the drag is directly proportional to the speed: doubling the speed doubles the drag. For a small sphere of radius r moving at speed v through a fluid of viscosity η, **Stokes' law** gives the viscous drag:\n\n**F = 6πηrv**\n\nThe viscosity η is measured in pascal seconds (Pa s). Treacle has a high viscosity and water a low one, and the viscosity of a liquid falls quickly as it is warmed. Stokes' law is reliable only for small spheres moving slowly enough that the flow stays smooth.\n\nAt higher speeds the flow becomes turbulent, with eddies behind the object, and the drag rises more steeply, roughly as the square of the speed. For an object in air, a useful model is F = kv², where k depends on the shape, the area and the density of the air. Doubling the speed then quadruples the drag. Cyclists, cars at motorway speeds and skydivers are all in this region. Since power at constant speed is P = Fv, the power needed to overcome this drag rises as v³: doubling the speed needs eight times the power, which is why fuel consumption climbs steeply at high speed."
+    },
+    {
+      "heading": "Falling with drag and reaching terminal velocity",
+      "body": "Release an object from rest in a fluid. At first its speed is zero, so there is no drag and the only force is the weight, ignoring upthrust: the initial acceleration is g. As the object speeds up, the drag grows. The resultant force downwards, mg − D, gets smaller, so the acceleration a = (mg − D) ÷ m decreases. The speed keeps rising, but more and more slowly. Eventually the drag equals the weight. The resultant force is then zero, the acceleration is zero and the object falls at a constant velocity called the **terminal velocity**. In a liquid the upthrust also acts upwards, so the condition becomes weight = drag + upthrust.\n\nThe velocity–time graph starts as a straight line with gradient g, because the initial acceleration is g. It then curves, with a gradient that decreases steadily, and finally levels off to a horizontal line at the terminal velocity. The graph approaches the terminal velocity and, strictly, never reaches it in a finite time. Take care with the wording: at terminal velocity the forces are not absent, they are balanced, and Newton's first law says that a body with no resultant force keeps moving at constant velocity."
+    },
+    {
+      "heading": "Terminal velocity from Stokes' law",
+      "body": "For a small sphere falling at terminal velocity through a viscous liquid, the weight is balanced by the drag and the upthrust. Let r be the radius, ρ the density of the sphere and ρ′ the density of the liquid. The volume is (4/3)πr³, so the weight is (4/3)πr³ρg and the upthrust, which is the weight of liquid displaced, is (4/3)πr³ρ′g. Then:\n\nweight = drag + upthrust\n\n(4/3)πr³ρg = 6πηrv + (4/3)πr³ρ′g\n\nwhich rearranges to\n\n**v = 2r²(ρ − ρ′)g ÷ 9η**\n\nThis shows that the terminal velocity is proportional to r², so doubling the radius of a steel ball in oil quadruples its terminal speed. It is greater for a denser sphere and smaller for a more viscous liquid. If ρ is less than ρ′ the result is negative, which means the sphere rises, as a bubble does. Rearranged, the equation gives a way to measure the viscosity of a liquid from the terminal speed of a sphere of known radius and density."
+    },
+    {
+      "heading": "Parachutists, vehicles and raindrops",
+      "body": "A skydiver in a spread-out position reaches a terminal velocity of about 55 m s⁻¹. When the parachute opens, the area is suddenly much larger, so at that speed the drag is many times her weight. The resultant force is now upwards, so she decelerates, although she is still moving downwards. As she slows, the drag falls until it again equals the weight, and she settles at a much smaller terminal velocity of a few metres per second. The velocity–time graph has a first plateau, a steep fall and a second, lower plateau.\n\nA car reaches its top speed when the driving force, limited by the engine power, has become equal to the total resistive force from air drag and the tyres. Raindrops show how large the effect can be: a drop falling freely from a cloud 1 km up would reach about 140 m s⁻¹, but drag limits real drops to between a few metres per second and about 9 m s⁻¹. A projectile in air has drag acting against its velocity, so its horizontal velocity falls and its path is steeper on the way down than on the way up, which is why a shuttlecock or a table-tennis ball does not move like an ideal projectile. Drag also helps to slow a vehicle at high speed: a car coasting at 30 m s⁻¹ with the engine off loses speed noticeably, while at low speed the brakes and rolling resistance do most of the stopping.\n\nTo measure a terminal velocity, drop a ball bearing into a tall cylinder of a viscous liquid such as glycerine, with rubber bands marking equal distances well below the surface. If the times between successive bands are equal, the ball is moving at constant velocity, and v = distance ÷ time. Repeat for balls of different radius and plot v against r²: Stokes' law predicts a straight line through the origin."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Acceleration and terminal velocity of a skydiver",
+      "problem": "A skydiver of mass 80 kg falls in air. When her speed is 20 m s⁻¹ the drag on her is 160 N. Assume that the drag is proportional to v². Calculate (a) her acceleration at that moment and (b) her terminal velocity (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Weight = mg = 80 × 9.81 = 784.8 N",
+        "(a) Resultant force = 784.8 − 160 = 624.8 N downwards",
+        "a = F ÷ m = 624.8 ÷ 80 = 7.81 m s⁻²",
+        "(b) The drag is F = kv², so k = 160 ÷ 20² = 0.40 N s² m⁻²",
+        "At terminal velocity the drag equals the weight: 0.40 × v² = 784.8",
+        "v² = 1962, so v = 44.3 m s⁻¹"
+      ],
+      "answer": "(a) 7.81 m s⁻², (b) 44.3 m s⁻¹"
+    },
+    {
+      "title": "Viscosity of oil from a falling ball bearing",
+      "problem": "A steel ball bearing of radius 1.5 mm falls at a steady speed of 0.12 m s⁻¹ in oil. The density of steel is 7800 kg m⁻³ and the density of the oil is 900 kg m⁻³. Use v = 2r²(ρ − ρ′)g ÷ 9η to calculate the viscosity of the oil (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Rearrange to make η the subject: η = 2r²(ρ − ρ′)g ÷ 9v",
+        "r = 1.5 mm = 1.5 × 10⁻³ m, so r² = 2.25 × 10⁻⁶ m²",
+        "ρ − ρ′ = 7800 − 900 = 6900 kg m⁻³",
+        "η = 2 × 2.25 × 10⁻⁶ × 6900 × 9.81 ÷ (9 × 0.12)",
+        "η = 0.3046 ÷ 1.08 = 0.28 Pa s"
+      ],
+      "answer": "0.28 Pa s"
+    }
+  ],
+  "mistakes": [
+    "Saying that no forces act on a skydiver who falls at terminal velocity. → The weight and the drag are both acting. They are equal and opposite, so the resultant force is zero and the velocity is constant.",
+    "Saying the drag is proportional to v² whenever an object moves through a fluid. → For small spheres moving slowly in a viscous liquid the drag is proportional to v (Stokes' law). The v² law applies when the flow is turbulent, such as for cars and skydivers in air.",
+    "Thinking that an object whose drag exceeds its weight must be moving upwards. → The resultant force sets the acceleration, not the direction of motion. A skydiver whose parachute has just opened is still moving downwards but is decelerating.",
+    "Leaving out the upthrust for a sphere falling in a liquid. → The weight must balance the drag and the upthrust. Without upthrust the terminal speed, and the viscosity you calculate from it, are wrong.",
+    "Expecting a falling object to reach its terminal velocity immediately. → The speed approaches the terminal velocity gradually while the acceleration shrinks to zero. Measure the speed only after equal distances take equal times."
+  ],
+  "glossary": [
+    {
+      "term": "drag",
+      "definition": "The resistive force that a fluid exerts on an object moving through it, acting opposite to the motion.",
+      "markScheme": "Say 'force' from a fluid, and that it acts against the motion. 'Air resistance' is accepted for air but the answer should mention the direction."
+    },
+    {
+      "term": "terminal velocity",
+      "definition": "The constant velocity reached by an object falling through a fluid when the resultant force on it is zero, because the drag (plus any upthrust) equals the weight.",
+      "markScheme": "Say 'resultant force is zero' and that the drag (and upthrust) balances the weight. 'The maximum speed' alone is not enough and 'gravity stops acting' is wrong."
+    },
+    {
+      "term": "viscosity",
+      "definition": "A property of a fluid that measures how strongly it resists flow and the motion of objects through it; its symbol is η and its unit is the pascal second.",
+      "markScheme": "Refer to resistance to flow or to the internal friction of a fluid. 'How thick it is' is acceptable only if linked to the resistance to flow."
+    },
+    {
+      "term": "Stokes' law",
+      "definition": "The viscous drag on a small sphere moving slowly through a fluid is F = 6πηrv, where r is the radius, v the speed and η the viscosity.",
+      "markScheme": "Give the equation with each symbol defined, and state that it applies to small spheres at low speeds (laminar flow)."
+    },
+    {
+      "term": "laminar flow",
+      "definition": "Smooth flow in which layers of fluid slide past each other without mixing or forming eddies.",
+      "markScheme": "Mention smooth flow in layers and no eddies. 'Slow flow' is not a definition."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-drag-terminal-velocity-01",
+      "type": "mcq",
+      "q": "A skydiver is falling at a constant terminal velocity. Which statement is correct?",
+      "options": [
+        "The drag on her is greater than her weight.",
+        "Her weight has decreased until it equals the drag.",
+        "No forces act on her, so she moves at a constant speed.",
+        "The drag on her is equal in size to her weight."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "At terminal velocity the resultant force is zero, so the upward drag equals the downward weight. The forces still act; they are balanced. 'No forces act' is the tempting wrong answer, and it confuses a zero resultant with the absence of forces. Her weight does not change as she speeds up."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-02",
+      "type": "mcq",
+      "q": "A skydiver falling at her terminal velocity opens her parachute. Immediately afterwards, which statement is correct?",
+      "options": [
+        "The drag is greater than her weight, so she decelerates while still moving downwards.",
+        "The drag is greater than her weight, so she starts to move upwards.",
+        "The drag still equals her weight, so she continues at the same speed.",
+        "The drag is less than her weight, so she carries on accelerating downwards."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The open parachute raises the drag at that speed far above the weight, so the resultant force is upwards and the acceleration is upwards. A resultant force upwards makes the velocity less downward; it does not reverse the motion at once. Saying she moves upwards confuses the direction of the resultant force with the direction of motion."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-03",
+      "type": "mcq",
+      "q": "Two small steel spheres, one of radius r and one of radius 2r, fall at their terminal velocities through the same viscous oil, and Stokes' law applies. What is the ratio of the terminal velocity of the larger sphere to that of the smaller sphere?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "16"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Write the terminal velocity formula and see which power of r it contains.",
+        "Everything else in the formula is the same for the two spheres."
+      ],
+      "why": "From v = 2r²(ρ − ρ′)g ÷ 9η, the terminal velocity is proportional to r², so doubling the radius gives four times the speed. The answer 2 assumes that v is proportional to r, and 8 assumes that it follows the mass, which is proportional to r³."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-04",
+      "type": "numeric",
+      "q": "A raindrop of mass 4.0 × 10⁻⁶ kg falls at its terminal velocity. Calculate the drag force on the raindrop. Give your answer in standard form. Take g = 9.81 N kg⁻¹.",
+      "answer": 3.924e-05,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "At terminal velocity the resultant force is zero, so drag = weight",
+        "Drag = mg = 4.0 × 10⁻⁶ × 9.81",
+        "Drag = 3.92 × 10⁻⁵ N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the resultant force on a body moving at constant velocity?",
+        "Which force balances the drag?"
+      ],
+      "why": "A constant velocity means the forces are balanced, so the drag is equal to the weight, mg. There is no need to know the speed of the drop. Treating the force as zero is the tempting error."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-05",
+      "type": "numeric",
+      "q": "A skydiver of mass 70 kg is falling and, at one moment, the drag on her is 400 N. Calculate her acceleration at that moment. Take g = 9.81 N kg⁻¹.",
+      "answer": 4.095714286,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²",
+        "m s-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Weight = 70 × 9.81 = 686.7 N",
+        "Resultant force = 686.7 − 400 = 286.7 N downwards",
+        "a = F ÷ m = 286.7 ÷ 70",
+        "a = 4.10 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the weight first.",
+        "The resultant force is the difference between the weight and the drag."
+      ],
+      "why": "Subtract the drag from the weight to find the resultant force, then use F = ma. Using the weight alone gives g, which is correct only at the start of the fall. The acceleration is smaller than g because the drag opposes the weight."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-06",
+      "type": "numeric",
+      "q": "Calculate the viscous drag on a small sphere of radius 2.0 mm moving at a steady 0.15 m s⁻¹ through oil of viscosity 0.80 Pa s. Use Stokes' law, F = 6πηrv.",
+      "answer": 0.004523893421,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "r = 2.0 mm = 2.0 × 10⁻³ m",
+        "F = 6πηrv = 6 × π × 0.80 × 2.0 × 10⁻³ × 0.15",
+        "F = 4.52 × 10⁻³ N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the radius into metres.",
+        "Substitute the values into 6πηrv."
+      ],
+      "why": "Convert the radius to metres before substituting. Using 2.0 for the radius in mm gives a force 1000 times too large. The result of about 4.5 mN is small, which is reasonable for a tiny sphere in oil."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-07",
+      "type": "numeric",
+      "q": "The air resistance on a cyclist is 18 N at a speed of 6.0 m s⁻¹, and the air resistance is proportional to the square of the speed. The cyclist pedals on a level road with a constant driving force of 128 N, and other resistive forces can be ignored. Calculate the greatest speed the cyclist can reach.",
+      "answer": 16.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = kv², so k = 18 ÷ 6.0² = 0.50 N s² m⁻²",
+        "At the greatest speed, driving force = air resistance: 128 = 0.50 × v²",
+        "v² = 256",
+        "v = 16 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the first set of data to find the constant k in F = kv².",
+        "What is the resultant force at the greatest speed?"
+      ],
+      "why": "The top speed is reached when the resultant force is zero, so the drag equals the driving force. The drag law fixes the constant k from the first data point. Assuming that the drag is proportional to v would give 43 m s⁻¹, which is far too fast."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-08",
+      "type": "numeric",
+      "q": "A glass sphere of radius 1.0 mm and density 2500 kg m⁻³ falls at its terminal velocity through a liquid of density 1200 kg m⁻³ and viscosity 0.50 Pa s. Use v = 2r²(ρ − ρ′)g ÷ 9η to calculate the terminal velocity. Take g = 9.81 N kg⁻¹ and give your answer in standard form.",
+      "answer": 0.005668,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "r = 1.0 mm = 1.0 × 10⁻³ m, so r² = 1.0 × 10⁻⁶ m²",
+        "ρ − ρ′ = 2500 − 1200 = 1300 kg m⁻³",
+        "v = 2 × 1.0 × 10⁻⁶ × 1300 × 9.81 ÷ (9 × 0.50)",
+        "v = 2.55 × 10⁻² ÷ 4.5 = 5.67 × 10⁻³ m s⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the radius to metres first.",
+        "Use the difference between the two densities.",
+        "Divide by 9η at the end."
+      ],
+      "why": "The density difference matters because the upthrust reduces the net downward force. Using the density of the glass alone, 2500, would give 1.09 × 10⁻² m s⁻¹, about twice the true speed. The radius must be in metres and squared."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-09",
+      "type": "short",
+      "q": "A small steel ball is released at the surface of a tall column of glycerine. Describe and explain how its velocity changes until it reaches a constant value.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Initially the speed is zero so there is no drag; the ball accelerates at about g (the only force is its weight, apart from a small upthrust).",
+          "any": [
+            "initially",
+            "at first",
+            "at the start",
+            "no drag",
+            "weight only",
+            "accelerates at g",
+            "acceleration is g"
+          ]
+        },
+        {
+          "text": "As the speed increases the drag increases, so the resultant force and the acceleration decrease.",
+          "any": [
+            "drag increases",
+            "drag increase",
+            "greater drag",
+            "resultant force decreases",
+            "acceleration decreases",
+            "acceleration reduces",
+            "less acceleration",
+            "acceleration gets smaller"
+          ]
+        },
+        {
+          "text": "When the drag plus the upthrust equals the weight, the resultant force is zero, so the ball moves at constant (terminal) velocity.",
+          "any": [
+            "resultant force is zero",
+            "no resultant",
+            "balanced",
+            "equal to the weight",
+            "terminal velocity",
+            "constant velocity",
+            "constant speed"
+          ]
+        }
+      ],
+      "model": "At the start the ball has no speed, so there is no drag and it accelerates at about g. As its speed rises the drag increases, so the resultant force and the acceleration become smaller. When the drag plus the upthrust equals the weight the resultant force is zero, the acceleration is zero and the ball falls at a constant terminal velocity.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The answer needs a sequence: large initial acceleration, a decreasing acceleration as the drag grows, and zero resultant force at terminal velocity. Saying simply 'it reaches terminal velocity' is a description, not an explanation."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-10",
+      "type": "short",
+      "q": "A skydiver falls at a terminal velocity of 55 m s⁻¹. After she opens her parachute, she reaches a new, much smaller terminal velocity. Explain why the terminal velocity is smaller with the parachute open.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The open parachute has a much larger area, so at any given speed the drag is much greater, and it exceeds the weight so she decelerates.",
+          "any": [
+            "larger area",
+            "greater area",
+            "bigger area",
+            "more area",
+            "greater drag",
+            "larger drag",
+            "decelerat",
+            "slows down"
+          ]
+        },
+        {
+          "text": "The drag falls as she slows, and it equals the weight again at a lower speed, where the resultant force is zero.",
+          "any": [
+            "equals the weight",
+            "equal to the weight",
+            "balances the weight",
+            "resultant force is zero",
+            "balanced",
+            "lower speed",
+            "smaller speed",
+            "lower velocity"
+          ]
+        }
+      ],
+      "model": "The open parachute greatly increases the area, so the drag at 55 m s⁻¹ is much more than her weight and she decelerates. As her speed falls the drag decreases, until it again equals her weight at a much lower speed. That is the new terminal velocity.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "State that the larger area increases the drag for the same speed and that equilibrium (drag = weight) is only restored at a lower speed. The weight does not change."
+    },
+    {
+      "id": "phy-as-drag-terminal-velocity-11",
+      "type": "short",
+      "q": "Describe how you would measure the terminal velocity of a ball bearing falling through a tall transparent cylinder of oil.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Mark two or more positions on the cylinder at known, equal separations, with the first well below the oil surface so that the ball has reached its terminal velocity.",
+          "any": [
+            "mark",
+            "rubber band",
+            "bands",
+            "equal distances",
+            "equal spacing",
+            "below the surface",
+            "well below",
+            "marker"
+          ]
+        },
+        {
+          "text": "Time the ball between the marks (using a stopwatch or video); equal times for equal distances show that the velocity is constant.",
+          "any": [
+            "stopwatch",
+            "timer",
+            "time the",
+            "video",
+            "light gate",
+            "equal times",
+            "same time"
+          ]
+        },
+        {
+          "text": "Calculate v = distance ÷ time, repeat several times and take a mean.",
+          "any": [
+            "distance ÷ time",
+            "distance divided by time",
+            "repeat",
+            "mean",
+            "average",
+            "speed = distance"
+          ]
+        }
+      ],
+      "model": "Mark equal intervals on the outside of the cylinder, starting well below the surface so that the ball has reached terminal velocity. Drop the ball down the middle of the cylinder and time it between successive marks. If equal distances take equal times the velocity is constant. Calculate v = distance ÷ time, repeat the drop and take the mean.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "A full answer gives the positions of the marks (not at the top), the timing and the check of constant speed, and the calculation with repeats. Many answers forget that the ball must reach terminal speed before timing starts."
+    }
+  ]
+}

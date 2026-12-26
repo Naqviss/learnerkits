@@ -1,0 +1,380 @@
+{
+  "id": "phy-as-em-spectrum",
+  "title": "The electromagnetic spectrum",
+  "level": "as",
+  "summary": "Describe electromagnetic waves, order the regions of the spectrum by wavelength and frequency, link photon energy E = h f to uses and hazards, and calculate wavelengths, frequencies and photon energies.",
+  "sections": [
+    {
+      "heading": "What an electromagnetic wave is",
+      "body": "An electromagnetic wave is a self-sustaining pattern of oscillating electric and magnetic fields. The two fields oscillate in phase, at right angles to each other and to the direction in which the wave travels, so the wave is transverse. A changing electric field produces a changing magnetic field and the other way round, which is how the wave keeps going with no medium. That is why light crosses the vacuum between the Sun and the Earth.\n\nEvery electromagnetic wave travels in a vacuum at the same speed, **c = 3.00 × 10⁸ m s⁻¹**, whatever its frequency. The speed in air is only very slightly smaller. In glass, water or any other material the speed is lower. As for any wave, c = f λ, so frequency and wavelength are inversely proportional: the higher the frequency, the shorter the wavelength. The waves are produced when charges accelerate. An alternating current in an aerial makes radio waves, and the electrons in a hot filament make light and infrared. All of them can be reflected, refracted, diffracted, made to interfere and (being transverse) polarised."
+    },
+    {
+      "heading": "The spectrum in order",
+      "body": "The electromagnetic spectrum is one continuous range, divided into regions by how the waves are produced and detected. The boundaries are conventional and the ranges overlap, so the figures below are approximate. From the longest wavelength (lowest frequency) to the shortest:\n\n- **Radio waves**: wavelengths longer than about 0.1 m, up to many kilometres.\n- **Microwaves**: about 1 mm to 0.1 m.\n- **Infrared**: about 700 nm to 1 mm.\n- **Visible light**: about 400 nm (violet) to 700 nm (red).\n- **Ultraviolet**: about 10 nm to 400 nm.\n- **X-rays**: about 10⁻¹¹ m to 10⁻⁸ m.\n- **Gamma rays**: shorter than about 10⁻¹¹ m.\n\nX-rays and gamma rays overlap in wavelength. They are told apart by their origin: X-rays come from electrons (decelerating at a metal target or dropping to a lower energy level in an atom) and gamma rays come from changes inside an atomic nucleus. As a check on scale, an FM radio station at 100 MHz has λ = 3.00 × 10⁸ ÷ 1.00 × 10⁸ = 3 m, and a microwave oven at 2.45 GHz has λ of about 0.12 m."
+    },
+    {
+      "heading": "Photon energy",
+      "body": "Electromagnetic radiation is emitted and absorbed in packets of energy called **photons**. The energy of one photon is proportional to the frequency of the radiation:\n\n**E = h f = h c ÷ λ**\n\nwhere h = 6.63 × 10⁻³⁴ J s is the Planck constant. The shorter the wavelength, the more energy each photon carries. A photon of green light (500 nm) has E = 3.98 × 10⁻¹⁹ J, which is 2.49 eV (using 1 eV = 1.60 × 10⁻¹⁹ J). A photon of 100 MHz radio waves has about 6.6 × 10⁻²⁶ J, millions of times smaller. An X-ray photon of 30 keV has about 10 000 times the energy of a visible photon.\n\nThis single idea explains the pattern of hazards. Radio waves, microwaves and infrared have photons too weak to remove electrons from atoms, but they can heat tissue if the power is high enough. Photons from the high-frequency end of the ultraviolet upwards carry enough energy to **ionise** atoms and molecules, which is why ultraviolet, X-rays and gamma rays can damage the DNA in living cells."
+    },
+    {
+      "heading": "Sources and detectors",
+      "body": "- **Radio**: an alternating current in an aerial. Detected by an aerial connected to a tuned circuit.\n- **Microwaves**: a magnetron (as in a microwave oven) or a Gunn diode or klystron in a transmitter. Detected by a receiving aerial or a diode probe.\n- **Infrared**: any warm object. Detected by a thermistor, a thermopile, a photodiode or an infrared camera.\n- **Visible light**: hot filaments, LEDs and the Sun. Detected by the eye, photographic film, light-dependent resistors, photodiodes and CCDs.\n- **Ultraviolet**: the Sun, mercury-vapour lamps and arcs. Detected by fluorescent materials, UV-sensitive photodiodes and photographic film.\n- **X-rays**: an X-ray tube, in which fast electrons strike a metal target. Detected by photographic film, digital flat-panel detectors and Geiger–Müller tubes.\n- **Gamma rays**: radioactive nuclei. Detected by Geiger–Müller tubes and scintillation counters."
+    },
+    {
+      "heading": "Uses and hazards",
+      "body": "Each region has uses matched to how its waves interact with matter, and hazards that follow from the photon energy and the intensity.\n\n- **Radio**: broadcasting and communications. Low hazard.\n- **Microwaves**: satellite links, mobile phones and cooking. The water in food absorbs the energy, which also means that intense microwaves can heat body tissue internally.\n- **Infrared**: remote controls, thermal imaging, heaters. Absorbed by skin, so it can cause burns.\n- **Visible light**: vision, photography, lighting and optical-fibre links. Very intense light, such as from a laser, can damage the retina.\n- **Ultraviolet**: sterilising water, security marking, fluorescent lamps. Causes sunburn, eye damage and increases the risk of skin cancer.\n- **X-rays**: medical imaging, airport security, studying crystal structure. Ionising, so damage to cells and a risk of cancer; exposure is minimised with lead shielding and short exposures.\n- **Gamma rays**: sterilising medical equipment, treating cancer, tracers in medicine. Highly ionising and the most penetrating.\n\nThe hazard of any radiation depends on both photon energy and the number of photons per second (the intensity). A very intense beam of a low-energy radiation can still be harmful."
+    },
+    {
+      "heading": "Calculating with c = f λ and E = h f",
+      "body": "Convert everything to base units before you substitute: 1 nm = 10⁻⁹ m, 1 MHz = 10⁶ Hz and 1 GHz = 10⁹ Hz. Use c = f λ to link frequency and wavelength in a vacuum or in air, and E = h f or E = h c ÷ λ for photon energy. When the energy is given in eV or keV, convert it to joules by multiplying by 1.60 × 10⁻¹⁹ J before using h.\n\nLook at the answer. Visible wavelengths should be in the 10⁻⁷ m range and visible frequencies near 10¹⁴ Hz. If you find a wavelength of 10⁻¹⁵ m for light, a unit conversion has gone wrong."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Wavelength of a radio wave",
+      "problem": "A radio station transmits at a frequency of 98.0 MHz. Calculate the wavelength of the waves in air. (c = 3.00 × 10⁸ m s⁻¹.)",
+      "steps": [
+        "f = 98.0 MHz = 98.0 × 10⁶ Hz",
+        "λ = c ÷ f = 3.00 × 10⁸ ÷ (98.0 × 10⁶)",
+        "λ = 3.06 m"
+      ],
+      "answer": "3.06 m"
+    },
+    {
+      "title": "Energy of an ultraviolet photon",
+      "problem": "Ultraviolet radiation has a wavelength of 300 nm. Calculate the energy of one photon in joules and in electronvolts. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J.)",
+      "steps": [
+        "λ = 300 nm = 3.00 × 10⁻⁷ m",
+        "E = h c ÷ λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ (3.00 × 10⁻⁷)",
+        "E = 6.63 × 10⁻¹⁹ J",
+        "E in eV = 6.63 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 4.14 eV"
+      ],
+      "answer": "6.63 × 10⁻¹⁹ J (4.14 eV)"
+    }
+  ],
+  "mistakes": [
+    "Different electromagnetic waves travel at different speeds, so X-rays are faster than radio waves. → In a vacuum all electromagnetic waves travel at c = 3.00 × 10⁸ m s⁻¹. They differ in frequency, wavelength and photon energy, not in speed.",
+    "A higher frequency means a longer wavelength. → c = f λ with c constant, so the wavelength is shorter when the frequency is higher. Radio waves have long wavelengths and low frequencies, gamma rays the opposite.",
+    "X-rays and gamma rays are different because gamma rays are shorter. → Their wavelength ranges overlap. The difference is the origin: X-rays come from electrons, and gamma rays from the nucleus.",
+    "Only X-rays and gamma rays are hazardous. → All radiation can be harmful if intense enough. Microwaves and infrared heat tissue, intense light damages the retina, and ultraviolet, X-rays and gamma rays also ionise.",
+    "Using wavelengths in nm directly in c = f λ. → Convert to metres first: 600 nm = 6.00 × 10⁻⁷ m. A result that is 10⁹ times too big or too small signals that the conversion was missed."
+  ],
+  "glossary": [
+    {
+      "term": "electromagnetic wave",
+      "definition": "A transverse wave consisting of oscillating electric and magnetic fields at right angles to each other and to the direction of travel, which can travel through a vacuum.",
+      "markScheme": "Credit oscillating electric and magnetic fields at right angles to each other and to the direction of travel. \"Light waves\" is not a definition."
+    },
+    {
+      "term": "photon",
+      "definition": "A packet of electromagnetic energy, with energy E = h f.",
+      "markScheme": "Say \"a quantum or packet of electromagnetic radiation\" and give E = h f. Do not describe it as a tiny particle with mass."
+    },
+    {
+      "term": "ionising radiation",
+      "definition": "Radiation whose photons carry enough energy to remove electrons from atoms or molecules, forming ions.",
+      "markScheme": "Say that it removes electrons from atoms (producing ions). Ultraviolet at the high-frequency end, X-rays and gamma rays are examples."
+    },
+    {
+      "term": "electromagnetic spectrum",
+      "definition": "The continuous range of electromagnetic waves, from radio waves through microwaves, infrared, visible light, ultraviolet and X-rays to gamma rays.",
+      "markScheme": "List the regions in order of frequency or wavelength and say they all travel at c in a vacuum."
+    },
+    {
+      "term": "gamma ray",
+      "definition": "Electromagnetic radiation of very short wavelength emitted by an atomic nucleus.",
+      "markScheme": "State that gamma rays come from the nucleus (a change in a nucleus). \"The shortest wavelength\" does not separate them from X-rays."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-em-spectrum-01",
+      "type": "mcq",
+      "q": "Which list shows electromagnetic radiations in order of increasing frequency?",
+      "options": [
+        "X-rays, ultraviolet, visible light, infrared",
+        "Visible light, infrared, ultraviolet, X-rays",
+        "Infrared, visible light, ultraviolet, X-rays",
+        "Microwaves, infrared, X-rays, ultraviolet"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Frequency rises as wavelength shortens: infrared, then visible light, then ultraviolet, then X-rays. The list that begins with X-rays is the order of increasing wavelength, which is a frequent reversal."
+    },
+    {
+      "id": "phy-as-em-spectrum-02",
+      "type": "mcq",
+      "q": "A beam of electromagnetic radiation in a vacuum has its frequency doubled. What happens to the wavelength and to the energy of each photon?",
+      "options": [
+        "The wavelength doubles and the photon energy doubles",
+        "The wavelength halves and the photon energy halves",
+        "The wavelength is unchanged and the photon energy doubles",
+        "The wavelength halves and the photon energy doubles"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a vacuum c is constant, so λ = c ÷ f halves when f doubles. The photon energy E = h f doubles. Choosing a doubled wavelength inverts the relationship, and a halved energy forgets that E is proportional to f."
+    },
+    {
+      "id": "phy-as-em-spectrum-03",
+      "type": "mcq",
+      "q": "Ultraviolet radiation can damage skin cells, but visible light of the same intensity usually cannot. What is the main reason?",
+      "options": [
+        "Ultraviolet radiation travels faster than visible light",
+        "Each ultraviolet photon carries enough energy to ionise or break up molecules in the cells",
+        "Ultraviolet radiation has a longer wavelength, so it penetrates deeper",
+        "Ultraviolet radiation is a longitudinal wave"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Ultraviolet has a higher frequency, so each photon has more energy, enough to ionise atoms and damage DNA. All electromagnetic waves travel at c in a vacuum and are transverse, and ultraviolet has a shorter, not longer, wavelength than visible light."
+    },
+    {
+      "id": "phy-as-em-spectrum-04",
+      "type": "mcq",
+      "q": "X-rays and gamma rays can have the same wavelength. What distinguishes them?",
+      "options": [
+        "X-rays are produced by electrons, whereas gamma rays are produced by changes in an atomic nucleus",
+        "X-rays are non-ionising, whereas gamma rays are ionising",
+        "Gamma rays are longitudinal waves, whereas X-rays are transverse",
+        "X-rays travel more slowly than gamma rays in a vacuum"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The two overlap in wavelength, so only their origin separates them: electron processes for X-rays and nuclear processes for gamma rays. Both are transverse, both travel at c in a vacuum and both ionise."
+    },
+    {
+      "id": "phy-as-em-spectrum-05",
+      "type": "numeric",
+      "q": "Light has a frequency of 5.0 × 10¹⁴ Hz in a vacuum. Calculate its wavelength in nanometres (nm). (c = 3.00 × 10⁸ m s⁻¹.)",
+      "answer": 600.0,
+      "unit": "nm",
+      "units": [
+        "nanometres",
+        "nm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = c ÷ f = 3.00 × 10⁸ ÷ 5.0 × 10¹⁴",
+        "λ = 6.0 × 10⁻⁷ m",
+        "λ = 600 nm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange c = f λ to make the wavelength the subject.",
+        "1 m = 10⁹ nm."
+      ],
+      "why": "Use c = f λ and convert the answer from metres to nanometres by multiplying by 10⁹. The result is orange light."
+    },
+    {
+      "id": "phy-as-em-spectrum-06",
+      "type": "numeric",
+      "q": "A wireless router sends data using microwaves of frequency 5.80 GHz. Calculate the wavelength of these microwaves in air. (c = 3.00 × 10⁸ m s⁻¹.)",
+      "answer": 0.05172413793103448,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "f = 5.80 GHz = 5.80 × 10⁹ Hz",
+        "λ = c ÷ f = 3.00 × 10⁸ ÷ 5.80 × 10⁹",
+        "λ = 0.0517 m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "1 GHz = 10⁹ Hz.",
+        "Use λ = c ÷ f."
+      ],
+      "why": "Convert gigahertz to hertz (× 10⁹) before dividing. The answer of about 5 cm fits the order of magnitude expected for microwaves."
+    },
+    {
+      "id": "phy-as-em-spectrum-07",
+      "type": "numeric",
+      "q": "Calculate the energy of one photon of blue light of wavelength 450 nm. Give your answer in joules, in standard form. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹.)",
+      "answer": 4.42e-19,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = 450 nm = 4.50 × 10⁻⁷ m",
+        "E = h c ÷ λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 4.50 × 10⁻⁷",
+        "E = 4.42 × 10⁻¹⁹ J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use E = h c ÷ λ.",
+        "Convert 450 nm to metres first."
+      ],
+      "why": "Combine E = h f with c = f λ to get E = h c ÷ λ, and use the wavelength in metres. The answer is about 2.8 eV, a typical energy for a visible photon."
+    },
+    {
+      "id": "phy-as-em-spectrum-08",
+      "type": "numeric",
+      "q": "An X-ray photon has an energy of 30 keV. Calculate its wavelength. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J.) Give your answer in metres, in standard form.",
+      "answer": 4.14375e-11,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "E = 30 × 10³ × 1.60 × 10⁻¹⁹ = 4.80 × 10⁻¹⁵ J",
+        "λ = h c ÷ E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 4.80 × 10⁻¹⁵",
+        "λ = 4.14 × 10⁻¹¹ m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 30 keV to joules before using h.",
+        "Rearrange E = h c ÷ λ to make λ the subject."
+      ],
+      "why": "The energy must be converted from keV to joules first (× 10³ × 1.60 × 10⁻¹⁹), and then λ = h c ÷ E. The wavelength is of the order of 10⁻¹¹ m, as expected for X-rays."
+    },
+    {
+      "id": "phy-as-em-spectrum-09",
+      "type": "short",
+      "q": "Describe the nature of an electromagnetic wave.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "It consists of oscillating electric and magnetic fields.",
+          "any": [
+            "electric",
+            "electric and magnetic",
+            "magnetic field",
+            "electric field",
+            "oscillating fields",
+            "fields"
+          ]
+        },
+        {
+          "text": "The two fields are at right angles to each other and to the direction of travel (it is a transverse wave).",
+          "any": [
+            "right angles",
+            "perpendicular",
+            "transverse",
+            "90"
+          ]
+        },
+        {
+          "text": "It can travel through a vacuum, at speed c (3.00 × 10⁸ m s⁻¹).",
+          "any": [
+            "vacuum",
+            "no medium",
+            "3.00",
+            "3 × 10",
+            "3.0 × 10",
+            "speed of light",
+            "does not need a medium"
+          ]
+        }
+      ],
+      "model": "An electromagnetic wave is made of oscillating electric and magnetic fields which are at right angles to each other and to the direction in which the wave travels, so it is transverse. It needs no medium and travels through a vacuum at 3.00 × 10⁸ m s⁻¹.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Marks are for the two fields, the right-angle (transverse) arrangement and the ability to travel through a vacuum at c. \"A wave of light\" earns nothing."
+    },
+    {
+      "id": "phy-as-em-spectrum-10",
+      "type": "short",
+      "q": "Explain why X-rays are more hazardous to living cells than radio waves of the same intensity.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The energy of a photon is proportional to the frequency (E = h f).",
+          "any": [
+            "e = hf",
+            "e = h f",
+            "photon energy",
+            "energy of a photon",
+            "proportional to frequency",
+            "higher frequency",
+            "more energy"
+          ]
+        },
+        {
+          "text": "X-ray photons have a much higher frequency and so much more energy than radio photons.",
+          "any": [
+            "much more energy",
+            "higher energy",
+            "higher frequency",
+            "greater energy",
+            "more energy",
+            "larger energy"
+          ]
+        },
+        {
+          "text": "X-ray photons have enough energy to ionise atoms and molecules (damaging DNA); radio photons do not.",
+          "any": [
+            "ionis",
+            "ionize",
+            "dna",
+            "remove electrons",
+            "damage cells",
+            "mutation",
+            "cancer"
+          ]
+        }
+      ],
+      "model": "The energy of a photon is E = h f, so the much higher frequency of X-rays means each photon carries far more energy than a radio photon. X-ray photons have enough energy to ionise atoms and molecules in cells, for example damaging DNA and risking cancer, whereas radio photons do not have enough energy to do this.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A complete answer links hazard to photon energy, compares the two frequencies and states that only the X-ray photons can ionise. Saying simply that X-rays are \"stronger\" is too vague."
+    },
+    {
+      "id": "phy-as-em-spectrum-11",
+      "type": "short",
+      "q": "A student states: \"Visible light always travels at 3.00 × 10⁸ m s⁻¹.\" Comment on whether this statement is correct.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The speed is 3.00 × 10⁸ m s⁻¹ in a vacuum (and almost exactly that in air).",
+          "any": [
+            "vacuum",
+            "in air",
+            "only in a vacuum",
+            "free space"
+          ]
+        },
+        {
+          "text": "In a material such as glass or water the speed of light is lower, so the statement is not always correct.",
+          "any": [
+            "lower",
+            "slower",
+            "glass",
+            "water",
+            "material",
+            "medium",
+            "decreases",
+            "reduces",
+            "refractive index"
+          ]
+        }
+      ],
+      "model": "The statement is true only in a vacuum, and almost exactly in air. In a transparent material such as glass or water light travels more slowly, by a factor equal to the refractive index, so it is not true that light always travels at 3.00 × 10⁸ m s⁻¹.",
+      "command": "comment",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two points earn the marks: the value applies to a vacuum, and light is slower in a material. Saying that the statement is wrong without giving a reason loses both marks."
+    }
+  ]
+}

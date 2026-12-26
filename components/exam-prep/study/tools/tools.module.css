@@ -1,0 +1,139 @@
+/* Study tools: highlights, notes, glossary popovers, the Notes screen and the dock. Shares the page's CSS variables, so light and dark both work. */
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.linkButton{padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:.82rem;font-weight:740;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.linkButton:focus-visible,.term:focus-visible,.dockToggle:focus-visible,.filters button:focus-visible,.colourButton:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.row :global(.button){min-height:40px;padding:0 14px;font-size:.82rem}
+.hint{margin:6px 0;color:var(--muted);font-size:.8rem;line-height:1.6}
+.confirm{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:.82rem;font-weight:700}
+
+/* The four highlight colours. Each is also a word and a line style, so colour is never the only signal. */
+.tag[data-colour="yellow"],.colourButton[data-colour="yellow"],.hl[data-colour="yellow"],.quote[data-colour="yellow"],.filters button[data-colour="yellow"]{--hl:#e0a800}
+.tag[data-colour="green"],.colourButton[data-colour="green"],.hl[data-colour="green"],.quote[data-colour="green"],.filters button[data-colour="green"]{--hl:#2f9e6b}
+.tag[data-colour="blue"],.colourButton[data-colour="blue"],.hl[data-colour="blue"],.quote[data-colour="blue"],.filters button[data-colour="blue"]{--hl:#4a7de0}
+.tag[data-colour="pink"],.colourButton[data-colour="pink"],.hl[data-colour="pink"],.quote[data-colour="pink"],.filters button[data-colour="pink"]{--hl:#d6568a}
+.tag[data-colour="none"],.colourButton[data-colour="none"],.quote[data-colour="none"]{--hl:var(--muted)}
+.tag,.colourButton{--hl:var(--muted)}
+.swatch{display:inline-block;flex:none;width:18px;height:12px;border-radius:3px;background:color-mix(in srgb,var(--hl) 38%,transparent);border-bottom:3px solid var(--hl)}
+.tag[data-colour="green"] .swatch,.colourButton[data-colour="green"] .swatch{border-bottom-style:double;border-bottom-width:4px}
+.tag[data-colour="blue"] .swatch,.colourButton[data-colour="blue"] .swatch{border-bottom-style:dotted}
+.tag[data-colour="pink"] .swatch,.colourButton[data-colour="pink"] .swatch{border-bottom-style:dashed}
+.tag[data-colour="none"] .swatch,.colourButton[data-colour="none"] .swatch{background:none;border:1px solid var(--line);height:12px}
+.tag{display:inline-flex;align-items:center;gap:7px;padding:3px 10px 3px 7px;border:1px solid color-mix(in srgb,var(--hl) 40%,var(--line));border-radius:999px;background:var(--surface);font-size:.74rem;font-weight:780;color:var(--text)}
+
+/* Highlights drawn in a lesson */
+.root{position:relative}
+.hl{color:inherit;background:color-mix(in srgb,var(--hl) 34%,transparent);border-radius:3px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-decoration:underline solid var(--hl) 2px;text-underline-offset:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hl[data-colour="green"]{text-decoration-style:double}
+.hl[data-colour="blue"]{text-decoration-style:wavy}
+.hl[data-colour="pink"]{text-decoration-style:dashed}
+.hl[data-flash="on"],.entry[data-flash="on"]{animation:flash 1.8s ease-out}
+@keyframes flash{0%,40%{outline:3px solid var(--accent);outline-offset:3px}100%{outline:3px solid transparent;outline-offset:3px}}
+.labLine{margin:14px 0 0;font-size:.88rem;font-weight:700}
+
+/* Glossary words and their popover */
+.term{display:inline;padding:0;margin:0;border:0;border-bottom:1.5px dotted currentColor;border-radius:2px;background:none;color:inherit;font:inherit;line-height:inherit;text-align:inherit;cursor:help;-webkit-user-select:text;user-select:text}
+.term:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.term[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 16%,transparent)}
+.popover{position:absolute;z-index:90;width:min(340px,calc(100vw - 16px));padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:.86rem;line-height:1.6}
+.popover h5{margin:0 0 6px;font-size:.92rem;letter-spacing:-.01em}
+.popover p{margin:6px 0;color:var(--text);font-size:.86rem}
+.scheme{padding:8px 10px;border-left:3px solid var(--accent);border-radius:0 9px 9px 0;background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+.popover .linkButton{margin-top:4px}
+
+/* The bar that appears over selected text */
+.bar{position:absolute;z-index:70;width:min(370px,100%);padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
+.barQuote{margin:0 0 8px;color:var(--muted);font-size:.78rem;line-height:1.45;overflow-wrap:anywhere}
+.barWarn{margin:0;font-size:.82rem;font-weight:700;color:var(--danger,#ba3e48)}
+.colours{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.colourButton{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 11px 4px 8px;border:1px solid color-mix(in srgb,var(--hl) 40%,var(--line));border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:.78rem;font-weight:740;cursor:pointer}
+.colourButton:hover{background:color-mix(in srgb,var(--hl) 14%,var(--surface))}
+.colourButton[aria-pressed="true"]{background:color-mix(in srgb,var(--hl) 22%,var(--surface));border-color:var(--hl);box-shadow:inset 0 0 0 1px var(--hl)}
+.editor{display:grid;gap:6px}
+.editor label{font-size:.8rem;font-weight:760}
+.editor textarea{width:100%;resize:vertical;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--input,var(--surface));color:var(--text);font:inherit;font-size:.88rem;line-height:1.55}
+.editor textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.editor small{color:var(--muted);font-size:.72rem}
+
+/* Your notes, at the end of a lesson */
+.panel{margin-top:16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}
+.panelHead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.panelHead h4{display:flex;align-items:center;gap:8px;margin:0;font-size:1rem;letter-spacing:-.02em}
+.count{padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,var(--surface));color:var(--accent);font-size:.7rem;font-weight:800}
+.entries{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.entry{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.entryTop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:6px}
+.when{color:var(--muted);font-size:.72rem;font-weight:700}
+.moved{padding:2px 9px;border:1px solid color-mix(in srgb,#c98a12 45%,var(--line));border-radius:999px;background:color-mix(in srgb,#c98a12 12%,var(--surface));font-size:.7rem;font-weight:800}
+.quote{margin:6px 0;padding:6px 12px;border-left:4px solid var(--hl,var(--line));border-radius:0 8px 8px 0;background:color-mix(in srgb,var(--hl,var(--muted)) 12%,transparent);font-size:.86rem;line-height:1.6;white-space:pre-line}
+.noteText{margin:6px 0;font-size:.88rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* The Notes screen */
+.notesView{display:block}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:6px 0 12px}
+.search{flex:1;min-width:230px}
+.search input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--input,var(--surface));color:var(--text);font:inherit;font-size:.9rem}
+.search input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.filters{display:inline-flex;flex-wrap:wrap;gap:6px}
+.filters button{padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:.78rem;font-weight:720;cursor:pointer}
+.filters button[data-colour="yellow"],.filters button[data-colour="green"],.filters button[data-colour="blue"],.filters button[data-colour="pink"]{border-color:color-mix(in srgb,var(--hl) 45%,var(--line))}
+.filters button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.exportBar{display:grid;gap:8px;margin:0 0 16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.exportBar p{margin:0;font-size:.86rem;font-weight:700}
+.exportBar small{color:var(--muted);font-size:.76rem;line-height:1.5}
+.empty{display:grid;gap:8px;justify-items:start;padding:22px;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
+.empty strong{color:var(--text)}
+.empty p{margin:0;font-size:.9rem;line-height:1.6}
+.group{margin:0 0 22px}
+.group h3{margin:0 0 8px;font-size:1.05rem;letter-spacing:-.02em}
+.leaf{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface-2)}
+.leafHead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.leafHead h4{margin:0;font-size:.96rem}
+
+/* The dock */
+.dock{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:10px;max-width:calc(100vw - 28px)}
+.dockToggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);font:inherit;font-size:.82rem;font-weight:780;cursor:pointer;font-variant-numeric:tabular-nums}
+.dockToggle[aria-expanded="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.lowTag{padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);font-size:.68rem;font-weight:800}
+.dockPanel{width:min(350px,calc(100vw - 28px));max-height:calc(100vh - 100px);overflow:auto;display:grid;gap:14px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:.84rem;line-height:1.55}
+.dockPanel h2{margin:0 0 8px;font-size:.95rem;letter-spacing:-.02em}
+.dockPanel section+section{padding-top:14px;border-top:1px solid var(--line)}
+.clock{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.phase{font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.time{font-size:2.3rem;font-weight:850;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bar2{height:8px;margin:4px 0 12px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.bar2 span{display:block;height:100%;background:var(--accent)}
+.totals{margin:12px 0 0;color:var(--muted);font-size:.8rem}
+.settings{margin-top:10px}
+.settings summary,.lowData summary{cursor:pointer;font-weight:760}
+.settings label{display:grid;gap:4px;margin-top:10px;font-weight:700}
+.settings output{font-weight:800;color:var(--accent)}
+.settings input[type="range"]{width:100%;accent-color:var(--accent)}
+.settings small{display:block;margin-top:8px;color:var(--muted)}
+.check{display:flex!important;align-items:center;gap:9px;font-weight:700}
+.check input{width:18px;height:18px;accent-color:var(--accent)}
+.lowData ul{margin:8px 0 6px;padding-left:20px;display:grid;gap:5px}
+.lowData small{display:block;color:var(--muted)}
+.privacy{margin:0;color:var(--muted);font-size:.74rem}
+
+/* Phones: the selection bar sits at the bottom of the screen, above the dock. */
+@media(max-width:600px){
+  .bar{position:fixed!important;left:8px!important;right:8px!important;top:auto!important;bottom:70px!important;width:auto}
+  .dock{right:8px;bottom:8px}
+  .dockPanel{max-height:calc(100vh - 80px)}
+}
+
+/* Printing: the Notes screen prints as a plain page. The dock, bar and popover never print. */
+.printSheet{display:none}
+@media print{
+  .dock,.bar,.popover,.screenOnly{display:none!important}
+  .printSheet{display:block;color:#000;background:#fff;font:12pt/1.45 Georgia,"Times New Roman",serif}
+  .printSheet h1{font-size:20pt;margin:0 0 4pt}
+  .printSheet h2{font-size:15pt;margin:16pt 0 4pt;border-bottom:1px solid #000}
+  .printSheet h3{font-size:12.5pt;margin:10pt 0 4pt}
+  .printSheet ul{margin:0;padding-left:16pt}
+  .printSheet li{margin:0 0 8pt;break-inside:avoid}
+  .printSheet blockquote{margin:3pt 0 3pt 6pt;padding-left:8pt;border-left:2pt solid #000;white-space:pre-line}
+  .printSheet p{margin:3pt 0}
+}
+@media(prefers-reduced-motion:reduce){.hl[data-flash="on"],.entry[data-flash="on"]{animation:none}}

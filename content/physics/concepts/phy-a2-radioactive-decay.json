@@ -1,0 +1,391 @@
+{
+  "id": "phy-a2-radioactive-decay",
+  "title": "Radioactive decay and the decay constant",
+  "level": "a2",
+  "summary": "Use the decay law N = N₀ exp(−λ t) with activity A = λ N and half-life t½ = ln 2 ÷ λ, analyse decay graphs and corrected count rates, and apply the ideas to carbon dating and radiation safety.",
+  "sections": [
+    {
+      "heading": "Spontaneous and random decay",
+      "body": "The decay of an unstable nucleus is **spontaneous**: it is not triggered by anything and is not affected by temperature, pressure, or chemical bonding. It is also **random**: you cannot predict when a particular nucleus will decay, or which one in a sample will go next. What can be predicted is the behaviour of a large number of nuclei. Every nucleus of a given isotope has the same constant probability of decaying per unit time. This probability per unit time is the **decay constant** λ, measured in s⁻¹.\n\nIf N nuclei are present, the number that decay in a short time Δt is λ N Δt, so the rate of change of N is\n\n**dN/dt = −λ N**\n\nThe minus sign shows that N decreases. The rate at which nuclei decay is the **activity** A, measured in becquerel (Bq), where 1 Bq is one decay per second:\n\n**A = λ N**\n\nThe activity is proportional to the number of undecayed nuclei. As the sample decays there is less of it, so the activity decreases as well. A 1 MBq sample has 10⁶ decays per second."
+    },
+    {
+      "heading": "The exponential decay law",
+      "body": "Because the rate of decay is proportional to the amount present, the solution of dN/dt = −λ N is an exponential:\n\n**N = N₀ exp(−λ t)**\n\nwhere N₀ is the number of undecayed nuclei at t = 0 and exp(−λ t) means e raised to the power −λ t. Activity is proportional to N, and so is the count rate measured by a detector that sees a fixed fraction of the decays, so they all follow the same law:\n\n**A = A₀ exp(−λ t)** and **C = C₀ exp(−λ t)**\n\nThe graph of N, A or C against time falls steeply at first, then more and more slowly, and it never reaches zero. In equal time intervals the number falls by the same fraction. This is the signature of exponential decay: it is the reason a half-life exists. A larger λ means a faster decay, a steeper curve and a shorter half-life."
+    },
+    {
+      "heading": "Half-life",
+      "body": "The **half-life** t½ is the time taken for the number of undecayed nuclei of an isotope (or its activity) to fall to half of its initial value. Setting N = N₀ ÷ 2 in the decay law:\n\n½ = exp(−λ t½), so ln 2 = λ t½ and\n\n**t½ = ln 2 ÷ λ = 0.693 ÷ λ**\n\nAfter n half-lives the number remaining is N₀ × (½)ⁿ. The number n need not be a whole number: for any time t, n = t ÷ t½. After 3 half-lives 1/8 is left, after 10 about one thousandth. Half-lives range from fractions of a second to billions of years: radon-220 has 56 s, technetium-99m 6.0 hours, carbon-14 5730 years and uranium-238 4.5 × 10⁹ years.\n\nThe half-life and the activity are linked, but are not the same. For the same number of nuclei, a short half-life means a large λ and so a high activity. A short-lived source is intensely active but soon decays away, while a long-lived source has a low activity that lasts."
+    },
+    {
+      "heading": "The straight-line graph: ln A against t",
+      "body": "The exponential is hard to test by eye. Taking natural logarithms of the decay law turns it into a straight line:\n\n**ln A = ln A₀ − λ t**\n\nSo a graph of ln A (or ln N, or ln of the corrected count rate) against t is a straight line with gradient −λ and intercept ln A₀ on the vertical axis. The straight line confirms that the decay is exponential. From the gradient you find λ, and from λ the half-life using t½ = ln 2 ÷ λ. The graph of the actual data against time can also be used: read the time for the activity to halve, and check that this is the same wherever it is measured on the curve.\n\nThere is no unit for the logarithm of a quantity that has units, so say what was used: for example ln(C ÷ s⁻¹), or state that the gradient has the unit s⁻¹. To find the gradient, take two points far apart on the line, not data points, and use a large triangle."
+    },
+    {
+      "heading": "Measuring half-life and corrected count rates",
+      "body": "A Geiger–Müller (GM) tube and a counter detect the radiation. Some counts arise from **background radiation**: radon gas, rocks, cosmic rays and so on. Before the source is brought near, record the background over a long time, for example 5 minutes, to get a reliable average. Then, for each reading of the source, subtract the background count rate. The result is the **corrected count rate**, which is proportional to the activity of the source. Take the logarithm only after correcting; otherwise the line bends at low count rates.\n\nRadioactive decay is random, so any count has an uncertainty of about √N when N counts are recorded. Counting for longer, or placing the tube nearer, increases N and so reduces the fractional uncertainty. For a short half-life, such as the 70 s of protactinium-234m from a generator or 56 s for radon-220, record the counts for 10 s intervals as the activity falls and then plot the graph. For a long half-life, such as that of uranium-238, you cannot see the activity fall. Instead, count the number of nuclei N from the mass of the sample, measure the activity A, and use λ = A ÷ N followed by t½ = ln 2 ÷ λ."
+    },
+    {
+      "heading": "Carbon dating, uses and safety",
+      "body": "Carbon-14 is made continuously in the upper atmosphere when neutrons from cosmic rays strike nitrogen-14. Living plants and the animals that eat them take in carbon, so the ratio of carbon-14 to carbon-12 in a living organism matches that of the atmosphere, which is an activity of about 0.23 Bq per gram of carbon. When the organism dies it takes in no more carbon-14, and the activity falls with a half-life of 5730 years. The age of the sample comes from the activity A now and the activity A₀ in living material:\n\n**t = (1 ÷ λ) ln(A₀ ÷ A)**\n\nThe method works for objects up to about 50 000 years old; after that the activity is too small to measure reliably. It assumes that the atmospheric ratio has been constant and the sample is not contaminated. Other isotopes date older materials: uranium-238, with its 4.5 × 10⁹ year half-life, is used for rocks.\n\nOther uses depend on the half-life. Technetium-99m (6.0 hours, gamma emitter) is used as a medical tracer, since its half-life is long enough to make a scan but short enough to leave the body soon. Americium-241 in a smoke detector is an alpha emitter of long half-life, so it keeps a steady activity for years. Safety measures aim to reduce the dose: shorten the time near a source, increase the distance, use shielding, and handle sources with tongs. Alpha sources are mostly dangerous when swallowed or inhaled, because alpha radiation ionises strongly, while gamma sources are dangerous from outside the body because they are penetrating."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Decay constant, activity and decay over time",
+      "problem": "A sample contains 5.0 × 10¹² nuclei of technetium-99m, which has a half-life of 6.0 hours. Calculate (a) the decay constant in s⁻¹, (b) the initial activity, and (c) the activity 15 hours later.",
+      "steps": [
+        "Half-life t½ = 6.0 × 3600 = 21 600 s",
+        "λ = ln 2 ÷ t½ = 0.6931 ÷ 21 600 = 3.21 × 10⁻⁵ s⁻¹",
+        "A₀ = λ N = 3.21 × 10⁻⁵ × 5.0 × 10¹² = 1.60 × 10⁸ Bq",
+        "After 15 h: t = 54 000 s, λ t = 1.733",
+        "A = A₀ exp(−λ t) = 1.60 × 10⁸ × exp(−1.733) = 2.84 × 10⁷ Bq",
+        "Check: 15 h is 2.5 half-lives, so A = A₀ × (½) to the power 2.5 = 0.177 A₀"
+      ],
+      "answer": "λ = 3.21 × 10⁻⁵ s⁻¹; A₀ = 1.6 × 10⁸ Bq; A = 2.8 × 10⁷ Bq after 15 h"
+    },
+    {
+      "title": "Carbon dating",
+      "problem": "A piece of wood from an archaeological site has a carbon-14 activity of 0.160 Bq per gram of carbon. Living wood has 0.230 Bq per gram. The half-life of carbon-14 is 5730 years. Calculate the age of the wood.",
+      "steps": [
+        "λ = ln 2 ÷ 5730 = 1.21 × 10⁻⁴ y⁻¹",
+        "A = A₀ exp(−λ t), so t = (1 ÷ λ) ln(A₀ ÷ A)",
+        "ln(0.230 ÷ 0.160) = ln(1.4375) = 0.3629",
+        "t = 0.3629 ÷ 1.21 × 10⁻⁴ = 3000 years"
+      ],
+      "answer": "About 3000 years"
+    }
+  ],
+  "mistakes": [
+    "Decay is regular: the first nucleus decays after one half-life and the rest follow. → Decay is random. Half of the nuclei are left after one half-life, but which nuclei decay and when cannot be predicted. The half-life is a statistical property of a large sample.",
+    "After two half-lives all of the sample has decayed. → After one half-life half is left, after two half-lives a quarter. The curve never reaches zero, and the fraction left is (½)ⁿ.",
+    "A sample with a longer half-life is more active. → For the same number of nuclei, a long half-life means a small λ and a low activity: A = λ N. The short-lived source decays faster and is more active at the start.",
+    "Using the count rate straight from the counter to plot the decay graph. → The background count rate must be subtracted first. If it is not, the graph flattens at low count rates and the ln graph is not a straight line.",
+    "Taking λ as the gradient of the ln A against t graph. → The line slopes downwards, so the gradient is −λ. The decay constant is the positive magnitude of the gradient, and the half-life is ln 2 divided by it.",
+    "Using half-life in hours with λ in s⁻¹ (or years with s) without converting. → The units of λ and t must agree. Convert the half-life to seconds before calculating a decay constant in s⁻¹ or an activity in Bq."
+  ],
+  "glossary": [
+    {
+      "term": "decay constant (λ)",
+      "definition": "The probability per unit time that a given nucleus will decay; the activity of a sample is A = λ N.",
+      "markScheme": "Say 'probability of decay per unit time'. 'The rate of decay' is the activity and loses the mark."
+    },
+    {
+      "term": "activity",
+      "definition": "The number of nuclei that decay per second in a sample: A = λ N = −dN/dt. Unit: becquerel (Bq).",
+      "markScheme": "Say 'number of decays per second' or 'rate of decay'. Quoting 'the radiation emitted' is not enough."
+    },
+    {
+      "term": "becquerel (Bq)",
+      "definition": "The unit of activity: one decay (disintegration) per second.",
+      "markScheme": "Give 'one decay per second'. 1 Bq = 1 s⁻¹."
+    },
+    {
+      "term": "half-life",
+      "definition": "The time taken for the number of undecayed nuclei of an isotope in a sample to fall to half of its initial value; t½ = ln 2 ÷ λ.",
+      "markScheme": "Say 'time for the number of undecayed nuclei (or the activity) to halve'. 'Time for the sample to decay by half' is accepted only if it is clear that the nuclei are meant."
+    },
+    {
+      "term": "background radiation",
+      "definition": "Ionising radiation present in the environment that is not from the source being studied, such as radon gas, rocks and cosmic rays.",
+      "markScheme": "Name a source (radon, rocks, cosmic rays). Subtract it from every reading to get a corrected count rate."
+    },
+    {
+      "term": "corrected count rate",
+      "definition": "The count rate recorded with the source present minus the background count rate; proportional to the source's activity.",
+      "markScheme": "Say 'subtract the background count rate'. Reading it before taking logarithms is part of good practice."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-radioactive-decay-01",
+      "type": "mcq",
+      "q": "Which statement about the radioactive decay of the nuclei in a sample is correct?",
+      "options": [
+        "Decay is random, and every nucleus of an isotope has the same constant probability of decay per unit time",
+        "Heating the sample increases the probability of decay of each nucleus, which shortens the half-life",
+        "Each nucleus decays at a fixed time that depends on its position in the sample, so the order of decay can be predicted",
+        "The probability of decay of a nucleus increases as the sample gets older, because older nuclei are less stable"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Decay is spontaneous and random: every nucleus of the isotope has the same constant probability per unit time, the decay constant, and it is not affected by temperature or by the age of the sample. It is only the activity of the sample as a whole that falls with time."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-02",
+      "type": "mcq",
+      "q": "The activity of a radioactive source falls from 800 Bq to 100 Bq in 36 hours. Background radiation is negligible. What is the half-life of the source?",
+      "options": [
+        "4.5 hours",
+        "18 hours",
+        "12 hours",
+        "24 hours"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "800 → 400 → 200 → 100 is three halvings, so 36 hours is three half-lives and the half-life is 12 hours. The 4.5 hour answer divides by 8, the ratio of the activities, instead of the number of halvings.",
+      "hints": [
+        "How many times does the activity have to be halved to go from 800 Bq to 100 Bq?"
+      ]
+    },
+    {
+      "id": "phy-a2-radioactive-decay-03",
+      "type": "mcq",
+      "q": "A graph of ln A against t for a radioactive source, where A is the activity, is a straight line. What does the gradient of the line represent?",
+      "options": [
+        "The decay constant λ",
+        "The negative of the decay constant, −λ",
+        "The half-life t½",
+        "The initial activity A₀"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "ln A = ln A₀ − λ t is of the form y = c + m x with m = −λ, so the gradient is the negative of the decay constant. The first option misses the minus sign, as the line slopes down.",
+      "hints": [
+        "Take logarithms of A = A₀ exp(−λ t)."
+      ]
+    },
+    {
+      "id": "phy-a2-radioactive-decay-04",
+      "type": "mcq",
+      "q": "Two samples each contain the same number of undecayed radioactive nuclei. Sample X has a half-life of 10 minutes and sample Y has a half-life of 40 minutes. What is the ratio of the initial activity of X to the initial activity of Y?",
+      "options": [
+        "1 : 1",
+        "1 : 4",
+        "4 : 1",
+        "2 : 1"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A = λ N, with equal N, so the activity is proportional to λ. Since λ = ln 2 ÷ t½, λ for X is 4 times λ for Y, so the ratio is 4 : 1. The 1 : 4 option has the ratio of the half-lives instead of the ratio of the decay constants."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-05",
+      "type": "numeric",
+      "q": "Radon-220 has a half-life of 56 s. Calculate its decay constant in s⁻¹.",
+      "answer": 0.012377628224284737,
+      "unit": "s⁻¹",
+      "units": [
+        "per second",
+        "/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "t½ = ln 2 ÷ λ, so λ = ln 2 ÷ t½",
+        "λ = 0.6931 ÷ 56",
+        "λ = 0.0124 s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the half-life and the decay constant?"
+      ],
+      "why": "Rearrange the half-life equation for λ. The half-life is already in seconds, so the answer is in s⁻¹ with no conversion."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-06",
+      "type": "numeric",
+      "q": "A sample contains 2.0 × 10¹⁵ nuclei of an isotope of half-life 8.0 days. Calculate the activity of the sample in becquerel. Give your answer in standard form.",
+      "answer": 2005634203.009101,
+      "unit": "Bq",
+      "units": [
+        "s⁻¹",
+        "decays per second"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Half-life = 8.0 × 24 × 3600 = 6.912 × 10⁵ s",
+        "λ = ln 2 ÷ t½ = 0.6931 ÷ 6.912 × 10⁵ = 1.00 × 10⁻⁶ s⁻¹",
+        "A = λ N = 1.00 × 10⁻⁶ × 2.0 × 10¹⁵ = 2.01 × 10⁹ Bq"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 8.0 days to seconds.",
+        "Find λ, then use A = λ N."
+      ],
+      "why": "Convert the half-life to seconds so that λ is in s⁻¹ and the activity in Bq (decays per second)."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-07",
+      "type": "numeric",
+      "q": "A radioactive source has an initial activity of 1.2 × 10⁶ Bq and a half-life of 6.0 hours. Calculate its activity 21 hours later. Give your answer in becquerel in standard form.",
+      "answer": 106066.01717798214,
+      "unit": "Bq",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Number of half-lives = 21 ÷ 6.0 = 3.5",
+        "A = A₀ × (½) to the power 3.5 = 1.2 × 10⁶ × 0.0884",
+        "A = 1.06 × 10⁵ Bq"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many half-lives is 21 hours?",
+        "Multiply the initial activity by (½) raised to the power of that number."
+      ],
+      "why": "The time and the half-life may be left in hours when they are used as a ratio: the number of half-lives is 3.5. You can also use A = A₀ exp(−λ t) with λ = ln 2 ÷ t½, which gives the same result. A calculator needs the power 3.5 as a decimal."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-08",
+      "type": "numeric",
+      "q": "A student measures the activity of a short-lived source, subtracts the background, and plots the natural logarithm of the corrected count rate (in counts per second) against time. The straight line passes through ln C = 6.80 at t = 0 and ln C = 4.40 at t = 40 s. Calculate the half-life of the source in seconds.",
+      "answer": 11.552453009332423,
+      "unit": "s",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (4.40 − 6.80) ÷ 40 = −0.060 s⁻¹",
+        "Gradient = −λ, so λ = 0.060 s⁻¹",
+        "t½ = ln 2 ÷ λ = 0.6931 ÷ 0.060 = 11.6 s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of a ln C against t graph equal?",
+        "Use t½ = ln 2 ÷ λ."
+      ],
+      "why": "The gradient of the ln C graph is −λ. Drop the minus sign to get λ, then use t½ = ln 2 ÷ λ. Using the gradient itself as the half-life, or ln 2 times it, are common slips."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-09",
+      "type": "numeric",
+      "q": "A sample of ancient charcoal has a carbon-14 activity of 0.160 Bq per gram of carbon. Carbon from living wood has an activity of 0.230 Bq per gram. The half-life of carbon-14 is 5730 years. Calculate the age of the charcoal in years.",
+      "answer": 3000.0100082066842,
+      "unit": "years",
+      "units": [
+        "y",
+        "yr",
+        "a"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "λ = ln 2 ÷ 5730 = 1.21 × 10⁻⁴ y⁻¹",
+        "A = A₀ exp(−λ t), so t = (1 ÷ λ) ln(A₀ ÷ A)",
+        "A₀ ÷ A = 0.230 ÷ 0.160 = 1.4375",
+        "t = ln(1.4375) ÷ 1.21 × 10⁻⁴ = 3000 years"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange A = A₀ exp(−λ t) for t.",
+        "Find λ from the half-life, in y⁻¹."
+      ],
+      "why": "Take the natural logarithm of the ratio of the initial to the present activity and divide by λ. The age is less than one half-life, which is sensible as the activity has fallen to only 70 % of the living value."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-10",
+      "type": "short",
+      "q": "Radioactive decay is random, yet the activity of a large sample falls exponentially. Explain how both statements can be true.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Decay is random: it is not possible to predict which nucleus decays or when; each nucleus has the same constant probability of decay per unit time (the decay constant).",
+          "any": [
+            "unpredictable",
+            "cannot predict",
+            "constant probability",
+            "probability",
+            "constant chance"
+          ]
+        },
+        {
+          "text": "So the number of decays per second is proportional to the number of undecayed nuclei, A = λ N.",
+          "any": [
+            "proportional to the number",
+            "a = λn",
+            "a = λ n",
+            "λn",
+            "λ n",
+            "number of nuclei",
+            "number of undecayed"
+          ]
+        },
+        {
+          "text": "As nuclei decay, N falls, so the activity falls by the same fraction in equal time intervals (a constant half-life), which is an exponential decrease.",
+          "any": [
+            "same fraction",
+            "equal time",
+            "constant half-life",
+            "constant ratio",
+            "halves"
+          ]
+        }
+      ],
+      "model": "Each nucleus has the same constant probability of decaying per unit time, but which nucleus decays and when is entirely random. For a large number of nuclei, the number decaying per second is therefore proportional to the number still undecayed, A = λ N. As N decreases, the activity falls by the same fraction in each equal time interval, which is an exponential decay with a constant half-life.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks for the constant probability, the proportionality of the activity to the number of undecayed nuclei, and the resulting exponential fall. Answers that say 'the nuclei decay one after the other' do not show randomness."
+    },
+    {
+      "id": "phy-a2-radioactive-decay-11",
+      "type": "short",
+      "q": "Describe how a student could use a Geiger–Müller tube and counter to determine the half-life of a short-lived radioactive source, including how background radiation is dealt with.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the background count rate with the source absent (over a long time and averaged), and subtract it from every reading to give the corrected count rate.",
+          "any": [
+            "subtract",
+            "corrected",
+            "source absent",
+            "source removed",
+            "source far away",
+            "without the source",
+            "minus the background"
+          ]
+        },
+        {
+          "text": "Record the count in the same fixed time interval at regular times as the source decays, keeping the tube and source distances constant.",
+          "any": [
+            "equal time intervals",
+            "regular intervals",
+            "regular times",
+            "equal intervals",
+            "fixed distance",
+            "same distance"
+          ]
+        },
+        {
+          "text": "Plot the corrected count rate (or its natural log) against time: find the time for the rate to halve (several times), or find the gradient of the ln graph = −λ, and calculate t½ = ln 2 ÷ λ.",
+          "any": [
+            "halve",
+            "half the count",
+            "gradient",
+            "ln",
+            "t½",
+            "ln 2",
+            "0.693"
+          ]
+        }
+      ],
+      "model": "With the source far away, measure the background count rate over several minutes and average it. Place the source at a fixed distance from the GM tube and record the number of counts in equal time intervals at regular times as the activity falls. Subtract the background count rate from each to get the corrected count rate. Plot the corrected count rate against time and measure the time for it to halve, or plot ln of the corrected count rate against time, find the gradient (−λ) and calculate t½ = ln 2 ÷ λ.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Marks for the background correction, regular readings with fixed geometry, and the data analysis. Not mentioning the background is the most common way to lose a mark."
+    }
+  ]
+}

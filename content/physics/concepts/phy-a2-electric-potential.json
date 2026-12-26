@@ -1,0 +1,352 @@
+{
+  "id": "phy-a2-electric-potential",
+  "title": "Electric potential",
+  "level": "a2",
+  "summary": "Use electric potential V = Q ÷ 4πε₀r, relate field strength to potential gradient, and calculate work and energy for charges moving between points at different potentials.",
+  "sections": [
+    {
+      "heading": "Electric potential at a point",
+      "body": "The electric field strength tells you the force on a charge. **Electric potential** describes the energy side of the same field. The electric potential V at a point is the work done per unit positive charge in bringing a small positive test charge from infinity to that point. The potential at infinity is taken to be zero. The unit is the volt, V = J C⁻¹.\n\nPotential is a **scalar**: it has a size and a sign but no direction. This makes it much easier to add up than the field.\n\nFor a point charge Q, the potential at distance r is\n\n**V = Q ÷ (4πε₀r)**\n\nThe potential of a positive charge is positive, because you must do work against the repulsion to bring a positive test charge in from infinity. The potential of a negative charge is negative, because the test charge is attracted and the field does the work. The potential falls as 1 ÷ r, not 1 ÷ r², so it changes more slowly with distance than the field does. The potential difference between two points is the difference of their potentials, and it is the quantity that matters for energy transfer."
+    },
+    {
+      "heading": "Potential energy and work done",
+      "body": "If a charge q is placed at a point where the potential is V, its electric potential energy is **qV**. The energy transferred when a charge moves between two points depends only on the potential difference ΔV between them:\n\n**W = qΔV**\n\nThis is the work that must be done by an external force to move the charge slowly (without changing its kinetic energy). If a charge is free to move, the field does the work and the charge gains kinetic energy: a positive charge speeds up as it moves to a lower potential, and a negative charge speeds up as it moves to a higher potential.\n\nFor two point charges Q₁ and Q₂ a distance r apart, the electric potential energy of the pair is Q₁Q₂ ÷ (4πε₀r), with the signs of the charges included. It is positive for like charges, because work has to be done to push them together, and negative for unlike charges, because they are held together by attraction.\n\nEnergy conservation then gives the speed: for a particle that starts from rest and moves through a potential difference ΔV, the gain in kinetic energy is qΔV, so ½mv² = qΔV in size."
+    },
+    {
+      "heading": "Potential gradient and field strength",
+      "body": "The field strength and the potential are linked. The field strength at a point is the negative of the **potential gradient** there:\n\n**E = −dV ÷ dr**\n\nThe minus sign means that the field points in the direction in which the potential decreases, from high potential towards low. In a uniform field the gradient is constant and the magnitude is E = ΔV ÷ d, which you have already used for parallel plates.\n\nOn a graph of V against distance, the gradient at a point is −E. For a point charge, V = Q ÷ (4πε₀r) falls steeply near the charge, where the gradient is large and the field is strong, and more gently further away. Differentiating gives −dV ÷ dr = Q ÷ (4πε₀r²), which is the field of a point charge, so the two results agree. In the other direction, the area under a graph of E against r between two points is the potential difference between them.\n\nThe direction matters. The field of a positive point charge points away from the charge, in the direction in which V falls. For the potential of a negative charge, which rises towards zero as you move away, the field points inwards, again towards lower (more negative) potential."
+    },
+    {
+      "heading": "Equipotentials",
+      "body": "An **equipotential** is a line or surface on which the potential has the same value everywhere. Three properties are important:\n\n- No work is done in moving a charge along an equipotential, because the potential difference is zero, and so W = qΔV = 0.\n- Field lines cross equipotentials at right angles. If the field had a component along the surface, the field would do work on a charge moving along it, and the potential would not be constant.\n- Where equipotentials (drawn for equal steps of potential) are closer together, the potential changes faster and the field is stronger.\n\nFor a point charge the equipotentials are concentric spheres, and equal steps in potential get further apart as you move out. In a uniform field between two plates they are flat planes parallel to the plates, equally spaced. The surface of a conductor in electrostatic equilibrium is an equipotential, and this is why field lines meet it at right angles. The Earth's surface is also used as the zero of potential in practical circuits."
+    },
+    {
+      "heading": "The electronvolt",
+      "body": "The joule is far too large a unit for the energy of a single particle. The **electronvolt** (eV) is the energy gained by an electron moving through a potential difference of 1 V:\n\n1 eV = 1.60 × 10⁻¹⁹ J\n\nSince W = qΔV with q = e, an electron accelerated through 2000 V gains 2000 eV = 2.0 keV, or 3.2 × 10⁻¹⁶ J. A particle with charge 2e, such as an alpha particle, gains 2 eV for each volt, so 3000 V gives it 6000 eV (6.0 keV). The size of a particle's energy in electronvolts equals the potential difference in volts multiplied by its charge in units of e.\n\nTo use an energy in an equation such as ½mv² or Ep = Q₁Q₂ ÷ (4πε₀r), convert it to joules by multiplying by 1.60 × 10⁻¹⁹. Particles in atomic physics have energies in eV (valence electrons about 1 to 10 eV), keV (X-ray photons) and MeV (nuclear decay products)."
+    },
+    {
+      "heading": "Comparison with gravitational potential",
+      "body": "The electric and gravitational ideas run closely in parallel. In each, the potential is the work done per unit property (charge or mass) in bringing a small body from infinity, and the field is the negative gradient of the potential.\n\n- Gravitational potential of a point mass: φ = −GM ÷ r. It is **always negative**, because gravity is always attractive and work is released as a mass comes in from infinity.\n- Electric potential of a point charge: V = Q ÷ (4πε₀r). It can be **positive or negative**, because the electric force can repel or attract.\n- Both vary as 1 ÷ r, so both are zero at infinity and both graphs are hyperbola-shaped.\n- Both fields are given by g = −dφ ÷ dr and E = −dV ÷ dr.\n\nWhen a question asks you to compare them, mention the definitions, the 1 ÷ r variation, the zero at infinity, and the single difference that gravity only attracts. Electric potential is also a scalar, so the potential from several charges is found by adding the individual potentials with their signs, without worrying about directions."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Potential and the work to bring a charge in",
+      "problem": "Calculate the potential at a distance of 0.20 m from a point charge of +8.0 nC. Then calculate the work that must be done to bring a charge of +2.0 nC from infinity to this point. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "steps": [
+        "V = Q ÷ (4πε₀r) = 8.99 × 10⁹ × 8.0 × 10⁻⁹ ÷ 0.20 = 360 V",
+        "Potential at infinity is zero, so ΔV = 360 V",
+        "W = qΔV = 2.0 × 10⁻⁹ × 360 = 7.2 × 10⁻⁷ J"
+      ],
+      "answer": "V = 360 V; W = 7.2 × 10⁻⁷ J"
+    },
+    {
+      "title": "Speed gained moving between two potentials",
+      "problem": "A proton is released from rest at a point where the potential is 500 V and moves to a point where the potential is 100 V. Calculate its kinetic energy and its speed at the second point. (e = 1.60 × 10⁻¹⁹ C; mass of proton = 1.67 × 10⁻²⁷ kg)",
+      "steps": [
+        "ΔV = 500 − 100 = 400 V (the proton moves to a lower potential, as a positive charge does)",
+        "Gain in kinetic energy = eΔV = 1.60 × 10⁻¹⁹ × 400 = 6.40 × 10⁻¹⁷ J (400 eV)",
+        "½mv² = 6.40 × 10⁻¹⁷, so v = √(2 × 6.40 × 10⁻¹⁷ ÷ 1.67 × 10⁻²⁷)",
+        "v = 2.77 × 10⁵ m s⁻¹"
+      ],
+      "answer": "KE = 6.4 × 10⁻¹⁷ J; v = 2.8 × 10⁵ m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Saying that electric potential is the force per unit charge. → That is the field strength. Potential is the work done per unit positive charge in bringing a test charge from infinity to the point.",
+    "Using r² in V = Q ÷ (4πε₀r). → The potential varies as 1 ÷ r. The field varies as 1 ÷ r². Check which one you are calculating.",
+    "Adding potentials as vectors, or ignoring the sign of the charge. → Potential is a scalar. Add the individual potentials as numbers, with a negative value for each negative charge.",
+    "Leaving out the minus sign in E = −dV ÷ dr, or getting the direction of the field wrong. → The field points in the direction in which the potential falls. Always state the direction as well as the size.",
+    "Saying that the field is zero where the potential is zero. → Field and potential are different quantities. At the midpoint of equal and opposite charges the potential is zero but the field is not.",
+    "Using the electronvolt in an equation without converting. → 1 eV = 1.60 × 10⁻¹⁹ J. Multiply by this before using ½mv² or other equations in joules, and do not multiply the charge e in again."
+  ],
+  "glossary": [
+    {
+      "term": "electric potential",
+      "definition": "The work done per unit positive charge in bringing a small test charge from infinity to the point.",
+      "markScheme": "Include \"per unit positive charge\" and \"from infinity\". Leaving out either loses the mark."
+    },
+    {
+      "term": "potential difference",
+      "definition": "The difference in electric potential between two points; it equals the work done per unit charge in moving a charge between them.",
+      "markScheme": "State work (or energy transferred) per unit charge between two points."
+    },
+    {
+      "term": "equipotential",
+      "definition": "A line or surface on which the electric potential has the same value at every point.",
+      "markScheme": "Say that the potential is constant. Add that no work is done moving a charge along it."
+    },
+    {
+      "term": "potential gradient",
+      "definition": "The rate of change of electric potential with distance, dV ÷ dr. The field strength is E = −dV ÷ dr.",
+      "markScheme": "Give the rate of change of potential with distance and relate it to the field strength with the minus sign."
+    },
+    {
+      "term": "electronvolt",
+      "definition": "The energy gained by an electron when it moves through a potential difference of one volt, 1.60 × 10⁻¹⁹ J.",
+      "markScheme": "Give it as the energy transferred for an electron moving through 1 V, with the conversion to joules."
+    },
+    {
+      "term": "electric potential energy",
+      "definition": "The energy a charge has because of its position in an electric field, equal to qV for a charge q at a point of potential V.",
+      "markScheme": "Say qV, or say that it is the work done in bringing the charge from infinity to that point."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-electric-potential-01",
+      "type": "mcq",
+      "q": "How is the electric potential at a point in an electric field defined?",
+      "options": [
+        "The force on a unit positive charge placed at that point",
+        "The work done per unit positive charge in bringing a small test charge from infinity to that point",
+        "The work done per unit mass in bringing a small test mass from infinity to that point",
+        "The charge per unit volume at that point"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Electric potential is the work done per unit positive charge in bringing a test charge from infinity to the point. The first option is the electric field strength and the third is gravitational potential (with mass in place of charge)."
+    },
+    {
+      "id": "phy-a2-electric-potential-02",
+      "type": "mcq",
+      "q": "A small positive charge is moved at a constant speed along an equipotential surface in an electric field. Which statement is correct?",
+      "options": [
+        "The work done by the field is zero because the force is perpendicular to the displacement",
+        "The work done by the field is zero because the field strength is zero on an equipotential",
+        "The work done by the field is qV, where V is the potential of the surface",
+        "The work done by the field is positive because the field exerts a force on the charge"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Along an equipotential ΔV = 0, so W = qΔV = 0. This is because the field is at right angles to the surface, so the force has no component along the displacement. The field is not zero on an equipotential, so the second option has the wrong reason."
+    },
+    {
+      "id": "phy-a2-electric-potential-03",
+      "type": "mcq",
+      "q": "In a region of space the electric potential falls uniformly from 800 V at x = 0 to 200 V at x = 0.30 m. What is the electric field strength in this region?",
+      "options": [
+        "2.0 kV m⁻¹ in the −x direction",
+        "3.3 kV m⁻¹ in the +x direction",
+        "0.67 kV m⁻¹ in the +x direction",
+        "2.0 kV m⁻¹ in the +x direction"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Work out the change in potential and divide by the distance.",
+        "Does the field point towards higher or lower potential?"
+      ],
+      "why": "The magnitude is the potential gradient, (800 − 200) ÷ 0.30 = 2.0 × 10³ V m⁻¹. The field points in the direction in which the potential falls, which is the +x direction. The −x option has the sign wrong, and 3.3 kV m⁻¹ comes from adding the two potentials instead of subtracting them."
+    },
+    {
+      "id": "phy-a2-electric-potential-04",
+      "type": "numeric",
+      "q": "Calculate the electric potential at a distance of 0.15 m from a point charge of +6.0 nC. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 359.67218777829453,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = Q ÷ (4πε₀r)",
+        "V = (6.0 × 10⁻⁹) ÷ (4π × 8.85 × 10⁻¹² × 0.15)",
+        "V = 360 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the charge to coulombs.",
+        "The potential uses r, not r²."
+      ],
+      "why": "The potential of a point charge is Q ÷ (4πε₀r); the distance is not squared. The charge must be converted from nC to C."
+    },
+    {
+      "id": "phy-a2-electric-potential-05",
+      "type": "numeric",
+      "q": "Calculate the work that must be done to move a charge of +2.5 µC slowly from a point at a potential of 120 V to a point at a potential of 450 V.",
+      "answer": 0.0008250000000000001,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔV = 450 − 120 = 330 V",
+        "W = qΔV = 2.5 × 10⁻⁶ × 330",
+        "W = 8.25 × 10⁻⁴ J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the potential difference between the two points.",
+        "Use W = qΔV."
+      ],
+      "why": "The work depends only on the potential difference between the two points and the size of the charge. The charge is converted from µC to C."
+    },
+    {
+      "id": "phy-a2-electric-potential-06",
+      "type": "numeric",
+      "q": "An alpha particle, which has a charge of +2e, is accelerated from rest through a potential difference of 3.0 kV in a vacuum. Calculate the kinetic energy that it gains, in joules. (e = 1.60 × 10⁻¹⁹ C)",
+      "answer": 9.6e-16,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Charge q = 2e = 3.20 × 10⁻¹⁹ C",
+        "Kinetic energy gained = qΔV = 3.20 × 10⁻¹⁹ × 3000",
+        "Kinetic energy = 9.60 × 10⁻¹⁶ J (which is 6.0 keV)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much charge does the alpha particle carry?",
+        "Use W = qΔV."
+      ],
+      "why": "The energy gained is the charge times the potential difference. The alpha particle has twice the charge of a proton, so it gains twice as much energy, 6.0 keV, as an electron would gain."
+    },
+    {
+      "id": "phy-a2-electric-potential-07",
+      "type": "numeric",
+      "q": "A proton with a kinetic energy of 1.0 MeV is fired directly towards a second proton that is held fixed. Treating both as point charges, calculate the distance of closest approach, at which all of the kinetic energy has become electric potential energy. Give your answer in metres. (e = 1.60 × 10⁻¹⁹ C; 1 eV = 1.60 × 10⁻¹⁹ J; ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 1.4386887511131781e-15,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Kinetic energy = 1.0 MeV = 1.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 1.60 × 10⁻¹³ J",
+        "At closest approach, KE = potential energy: e² ÷ (4πε₀r) = 1.60 × 10⁻¹³",
+        "r = e² ÷ (4πε₀ × 1.60 × 10⁻¹³) = (1.60 × 10⁻¹⁹)² ÷ (4π × 8.85 × 10⁻¹² × 1.60 × 10⁻¹³)",
+        "r = 1.44 × 10⁻¹⁵ m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the energy to joules.",
+        "What is the potential energy of two protons a distance r apart?",
+        "Set this equal to the initial kinetic energy and solve for r."
+      ],
+      "why": "Convert MeV to joules first, then equate the kinetic energy to the potential energy of the pair, Q₁Q₂ ÷ (4πε₀r). The distance of about 1.4 × 10⁻¹⁵ m is of the order of the size of a nucleus."
+    },
+    {
+      "id": "phy-a2-electric-potential-08",
+      "type": "numeric",
+      "q": "Point P is 0.10 m from a point charge of +4.0 nC and 0.20 m from a second point charge of −2.0 nC. Calculate the electric potential at P, including its sign. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 269.75414083372095,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V₁ = Q₁ ÷ (4πε₀r₁) = 8.99 × 10⁹ × 4.0 × 10⁻⁹ ÷ 0.10 = +360 V",
+        "V₂ = Q₂ ÷ (4πε₀r₂) = 8.99 × 10⁹ × (−2.0 × 10⁻⁹) ÷ 0.20 = -89.9 V",
+        "V = V₁ + V₂ = 270 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the potential due to each charge separately.",
+        "Add the two values, taking account of the sign of each charge."
+      ],
+      "why": "Potential is a scalar, so the two potentials are added as numbers with their signs. The negative charge makes a negative contribution. No directions or components are needed."
+    },
+    {
+      "id": "phy-a2-electric-potential-09",
+      "type": "short",
+      "q": "Compare the electric potential of a point charge with the gravitational potential of a point mass. Give two similarities and one difference.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Similarity: each is defined as the work done per unit charge (or per unit mass) in bringing a small test body from infinity to the point.",
+          "any": [
+            "from infinity",
+            "per unit",
+            "work done"
+          ]
+        },
+        {
+          "text": "Similarity: both vary as 1 ÷ r (inversely with distance) and are zero at infinity.",
+          "any": [
+            "1/r",
+            "1 ÷ r",
+            "inversely",
+            "inverse",
+            "zero at infinity",
+            "tends to zero"
+          ]
+        },
+        {
+          "text": "Difference: gravitational potential is always negative (gravity is only attractive), but electric potential can be positive or negative depending on the sign of the charge.",
+          "any": [
+            "always negative",
+            "negative",
+            "positive or negative",
+            "only attractive",
+            "attract",
+            "repel"
+          ]
+        }
+      ],
+      "model": "Both potentials are defined as the work done per unit charge or per unit mass in bringing a small test body from infinity, and both are inversely proportional to the distance from the source and zero at infinity. The difference is that gravitational potential is always negative because gravity only attracts, while electric potential can be positive or negative because the electric force can repel or attract.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each mark needs a clear statement, such as \"defined as work per unit mass from infinity\", and not just that they are \"similar\"."
+    },
+    {
+      "id": "phy-a2-electric-potential-10",
+      "type": "short",
+      "q": "Explain why no work is done when a charge is moved along an equipotential, and why this means that electric field lines cross equipotentials at right angles.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "On an equipotential the potential difference between any two points is zero, so the work done W = qΔV is zero.",
+          "any": [
+            "no potential difference",
+            "same potential",
+            "w = qδv",
+            "qδv",
+            "qδ",
+            "constant potential",
+            "δv = 0"
+          ]
+        },
+        {
+          "text": "A charge can be moved along the surface with no work done, so the force on it has no component along the surface (the force is perpendicular to the displacement).",
+          "any": [
+            "component",
+            "perpendicular",
+            "no force along",
+            "force along"
+          ]
+        },
+        {
+          "text": "The force on a charge is along the field line, so the field lines must be at right angles to the equipotential surface.",
+          "any": [
+            "force is along the field",
+            "field lines are at right angles",
+            "perpendicular",
+            "normal"
+          ]
+        }
+      ],
+      "model": "On an equipotential every point is at the same potential, so ΔV = 0 and W = qΔV = 0. If the field had a component along the surface, the force would do work on a charge moving along it, so the field has no component along the surface. The force on a charge is along the field line, so the field lines meet the equipotential at right angles.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Marks are for the zero potential difference, the reasoning that there is no force component along the surface, and the conclusion about right angles."
+    }
+  ]
+}

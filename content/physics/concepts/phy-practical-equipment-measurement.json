@@ -1,0 +1,398 @@
+{
+  "id": "phy-practical-equipment-measurement",
+  "title": "Practical skills: equipment, measurement and safety",
+  "level": "igcse",
+  "summary": "Choose and read measuring instruments, correct zero errors, repeat readings, record results in tables with units and plan a safe, fair test.",
+  "sections": [
+    {
+      "heading": "Choosing the right instrument",
+      "body": "Every measuring instrument has a **resolution**: the smallest change in the quantity that it can show. A ruler marked in millimetres has a resolution of 1 mm; a stopwatch that displays hundredths of a second has a resolution of 0.01 s. A good choice of instrument is one whose resolution is small compared with the thing you are measuring. A ruler is fine for the length of a desk, but it is hopeless for the diameter of a wire that is only about 0.5 mm across.\n\nTypical choices at this level are:\n\n- **Metre rule or 30 cm ruler**: lengths from a few centimetres to a metre, resolution 1 mm.\n- **Vernier calliper**: small objects and internal or external diameters, resolution about 0.1 mm or better. Digital callipers read to 0.01 mm.\n- **Micrometer screw gauge**: the diameter of wires and thin sheets, resolution 0.01 mm.\n- **Measuring cylinder**: the volume of a liquid, or of a solid by displacement. Use the smallest cylinder that will hold the volume, because its scale is finer.\n- **Top-pan balance**: mass, resolution 0.1 g or 0.01 g.\n- **Thermometer**: temperature, resolution 1 °C or 0.5 °C (0.1 °C for digital).\n- **Stopwatch**: time intervals, but see the note on reaction time below.\n- **Ammeter and voltmeter**: current and potential difference, always connected the right way round and in the right place in the circuit. The ammeter goes in series, the voltmeter in parallel across the component.\n- **Protractor**: angles, resolution 1° (sometimes 0.5°)."
+    },
+    {
+      "heading": "Reading scales and correcting zero errors",
+      "body": "Read an analogue scale with your eye directly in line with the mark. Looking from the side shifts the apparent position of the pointer against the scale, an error called **parallax**. For liquids in a measuring cylinder, read the bottom of the curved surface (the meniscus) with your eye level with it. When the pointer is between two marks, estimate to about half a division. For a digital instrument, write down every digit that is displayed, including any zero at the end.\n\nBefore using an instrument, check its zero. A **zero error** is a reading when the true value is zero: a balance showing 0.3 g with nothing on it, a micrometer that reads +0.02 mm with the jaws closed, an ammeter needle resting slightly off zero. It is a **systematic error**, because it shifts every reading by the same amount in the same direction. Correct for it by subtracting the zero error from every reading. If the zero reading is negative, the subtraction becomes an addition: a closed micrometer reading −0.03 mm means 0.03 mm must be added to each result. Where you can, reset the instrument to zero first.\n\nHuman reaction time is a limit on timing. Starting and stopping a stopwatch by hand introduces an error of roughly 0.2 s, however many decimal places the display shows. That is a large fraction of a time of 1.5 s but only a small fraction of 30 s. To get a more reliable result, time a longer interval, such as 20 oscillations, and divide. Likewise, to measure something very small, measure many of them together: the thickness of 100 sheets of paper divided by 100 is much more precise than a single sheet measured directly."
+    },
+    {
+      "heading": "Repeating readings and dealing with anomalies",
+      "body": "A **random error** is an unpredictable scatter in readings: sometimes a little too big and sometimes a little too small. Repeating the measurement and taking the **mean** reduces its effect, because the high and low errors tend to cancel. Repeat each reading at least three times where this is practical, and for a graph take at least five different values of the independent variable, spread across a sensible range.\n\nA systematic error, such as a zero error, shifts every result the same way, so repeating and averaging does not remove it. You have to find it (check the zero, compare with another instrument) and correct for it.\n\nAn **anomalous result** is one that does not fit the pattern: a repeat that is far from the others, or a point well away from the trend on a graph. Look for the cause, such as a misread scale, a slow stopwatch press or a draught. Do not hide it. Circle it in the table, repeat the measurement if you can, and leave it out of the mean, saying that you have done so. Never quietly delete a result because you do not like it.\n\nThe spread of repeats also tells you how reliable the mean is. Readings of 2.31 s, 2.33 s and 2.32 s suggest a precise mean; readings of 2.1 s, 2.6 s and 2.3 s do not."
+    },
+    {
+      "heading": "Recording data in tables",
+      "body": "A results table is set out before the experiment starts, so that every reading has its place as it is taken. Good practice is:\n\n- Put the quantity and its unit in the column heading, separated by a solidus, for example **length / cm** or **time / s**. Do not repeat the unit in every entry.\n- Put the independent variable (the quantity you change) in the first column, with values in order, and the dependent variable (the quantity you measure) in the next columns, followed by repeats, the mean and any calculated quantity.\n- Record every reading to the resolution of the instrument and with the same number of decimal places. A ruler marked in millimetres gives 12.0 cm, not 12 cm and not 12.00 cm. Writing 12.00 cm claims a precision the ruler does not have.\n- Give calculated values to the same number of significant figures as the least precise reading used, or one more.\n- Show the zero correction or the unit conversion in a column of its own so that a reader can follow it.\n\nTables, like graphs, are marked on layout as much as on the numbers, so these habits earn marks that are easy to collect."
+    },
+    {
+      "heading": "Variables, fair tests and safe working",
+      "body": "In an investigation you change one quantity, the **independent variable**, and measure how another, the **dependent variable**, responds. Everything else that could affect the result is a **control variable** and must be kept the same, otherwise you cannot tell which change caused the effect. If you investigate how the length of a pendulum affects its period, the control variables include the mass of the bob, the size of the swing and the place where the timing starts and stops. To state a control variable precisely, say what is kept constant and how.\n\nSafe working begins with a **risk assessment**. A **hazard** is something that could cause harm; the **risk** is the harm that might actually happen and how likely it is; the **precaution** is what you do to reduce it. For example: hot water is a hazard, the risk is a scald if it is spilled, and the precautions are to use a stable stand or heat-proof mat, to keep the beaker no more than half full, and to keep bags and leads away from the bench edge. Other common hazards are mains electricity (use low-voltage supplies and dry hands), masses that may fall on feet (use a sand tray, and wear eye protection when a spring or string might snap), and sharp or hot equipment. Name the hazard, the harm and the precaution, not just \"be careful\"."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Zero error, an anomaly and the mean",
+      "problem": "A micrometer shows +0.02 mm when its jaws are closed. Five readings of the diameter of a wire are 0.54 mm, 0.56 mm, 0.55 mm, 0.62 mm and 0.55 mm. The reading of 0.62 mm is anomalous. Find the diameter of the wire.",
+      "steps": [
+        "Leave out the anomalous result 0.62 mm, and say that this has been done.",
+        "Mean of the other four readings = (0.54 + 0.56 + 0.55 + 0.55) ÷ 4 = 2.20 ÷ 4 = 0.55 mm",
+        "The zero error is +0.02 mm, so subtract it: 0.55 − 0.02 = 0.53 mm",
+        "Give the diameter to the resolution of the micrometer: 0.53 mm"
+      ],
+      "answer": "diameter = 0.53 mm"
+    }
+  ],
+  "mistakes": [
+    "Repeating a reading and averaging removes every kind of error. → Averaging reduces random scatter only. A zero error or a habit of reading from the wrong angle shifts all results the same way, so you must find it and correct it.",
+    "A zero error of +0.02 mm should be added to every reading. → If the instrument reads too high when the true value is zero, every reading is too high, so subtract the zero error. A negative zero error is added.",
+    "A digital stopwatch that shows hundredths of a second can time a short event to 0.01 s. → The limit is reaction time, about 0.2 s, not the display. Time many oscillations and divide to reduce its effect.",
+    "An anomalous result should be rubbed out so the table looks tidy. → Circle it, say it is anomalous, repeat the measurement if possible, and leave it out of the mean with a note.",
+    "\"Be careful\" is a safety precaution. → A precaution names the hazard, the harm and the specific action: for example, use a heat-proof mat to prevent a hot beaker burning the bench or the student."
+  ],
+  "glossary": [
+    {
+      "term": "resolution",
+      "definition": "The smallest change in a quantity that an instrument can show, such as 1 mm for a ruler marked in millimetres.",
+      "markScheme": "Say \"smallest change (or division) the instrument can measure\". Do not describe it as the instrument's accuracy."
+    },
+    {
+      "term": "zero error",
+      "definition": "A non-zero reading on an instrument when the true value is zero; it shifts all readings by the same amount.",
+      "markScheme": "Say that the reading is not zero when it should be and that every reading is affected equally. To correct it, subtract the zero error from each reading."
+    },
+    {
+      "term": "random error",
+      "definition": "Unpredictable variation in repeated readings, sometimes too high and sometimes too low, which can be reduced by repeating and averaging.",
+      "markScheme": "Mention that readings scatter either side of the true value and that repeating and taking the mean reduces the effect."
+    },
+    {
+      "term": "anomalous result",
+      "definition": "A reading that does not fit the pattern of the other results and is much further from the mean than the usual scatter.",
+      "markScheme": "Say that it is outside the pattern or spread of the other results. \"A wrong result\" without a comparison is too vague."
+    },
+    {
+      "term": "control variable",
+      "definition": "A quantity that is kept the same during an investigation so that only the independent variable can affect the dependent variable.",
+      "markScheme": "Say that it is kept constant so the test is fair. Naming it without saying it is kept the same loses the mark."
+    },
+    {
+      "term": "risk assessment",
+      "definition": "A plan that identifies the hazards in an experiment, the harm they could cause, and the precautions that reduce the risk.",
+      "markScheme": "Link a named hazard to the harm it could cause and a specific precaution."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the diameter of a wire with a micrometer",
+    "steps": [
+      {
+        "do": "Close the jaws of the micrometer using the ratchet and read the scale. Record this as the zero error, with its sign.",
+        "why": "A zero error shifts every reading by the same amount, and it cannot be removed by repeating; it must be subtracted."
+      },
+      {
+        "do": "Place the wire between the jaws and turn the ratchet until it clicks. Do not turn the thimble directly.",
+        "why": "The ratchet slips at a fixed force, so the wire is not squashed and every reading is taken with the same pressure."
+      },
+      {
+        "do": "Read the main scale on the sleeve and add the thimble reading to 0.01 mm. Write the number to two decimal places.",
+        "why": "The micrometer's resolution is 0.01 mm, so every digit that can be read should be recorded, and no more."
+      },
+      {
+        "do": "Take readings at three or more places along the wire and, at each place, rotate the wire through 90° and measure again.",
+        "why": "A real wire may not be uniform or perfectly round, so several positions and two perpendicular directions show the spread and give a better mean."
+      },
+      {
+        "do": "Record the readings in a table with the heading diameter / mm. Circle any reading that is well away from the others.",
+        "why": "An anomalous result may be a misread scale or a kinked section of wire, and it should be flagged, not hidden."
+      },
+      {
+        "do": "Subtract the zero error from each valid reading, then find the mean of the valid readings.",
+        "why": "Averaging reduces random scatter, and the zero correction removes the systematic error, so both are needed."
+      },
+      {
+        "do": "Use the mean diameter d to find the cross-sectional area from A = π d² ÷ 4, keeping the same number of significant figures as the data.",
+        "why": "The area is needed in later work, such as finding resistivity or the density of the wire, and it depends on the square of d, so errors in d matter."
+      },
+      {
+        "do": "Keep the cut ends of the wire short, handle them carefully and do not point them at anyone.",
+        "why": "Sharp wire ends can scratch skin or injure an eye."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-equipment-measurement-01",
+      "type": "mcq",
+      "q": "Which instrument should be used to measure the diameter of a copper wire that is about 0.8 mm across?",
+      "options": [
+        "A 30 cm ruler marked in millimetres",
+        "A micrometer screw gauge",
+        "A protractor",
+        "A measuring tape marked in centimetres"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A micrometer has a resolution of 0.01 mm, so it can show the diameter to about 1 %. A ruler marked in millimetres has a resolution of 1 mm, which is larger than the 0.8 mm being measured, so it cannot give a useful value."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-02",
+      "type": "mcq",
+      "q": "A student reads the scale of an analogue ammeter. How can parallax error be avoided?",
+      "options": [
+        "Read the pointer from the side so that the scale and the pointer can both be seen",
+        "Take three readings and calculate the mean",
+        "Place the eye directly in front of the pointer and look straight at the scale",
+        "Subtract the zero error from the reading"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Parallax depends on the position of the eye, so the cure is to look straight at the scale, level with the pointer. Averaging does not remove an error that depends on viewing angle, and the zero error is a separate problem."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-03",
+      "type": "mcq",
+      "q": "A top-pan balance reads 0.3 g with nothing on the pan. A student places a metal block on the balance and reads 48.7 g. What is the best way to deal with the 0.3 g?",
+      "options": [
+        "Subtract 0.3 g to give a mass of 48.4 g",
+        "Add 0.3 g to give a mass of 49.0 g",
+        "Ignore it because it is a random error",
+        "Repeat the reading and take the mean, which removes the 0.3 g"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A reading of 0.3 g with nothing on the pan means every reading is 0.3 g too high, so 0.3 g is subtracted. Adding it (the second option) uses the wrong sign. Averaging repeats cannot remove a systematic error, so the last option is wrong."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-04",
+      "type": "mcq",
+      "q": "A student measures lengths with a ruler marked in millimetres. Which way of recording the results is best?",
+      "options": [
+        "Column heading length / cm with entries 12.0, 14.5 and 17.0",
+        "Column heading length with entries 12 cm, 14.5 cm and 17 cm",
+        "Column heading length / cm with entries 12.00, 14.50 and 17.00",
+        "Column heading length / cm with entries 12, 14.5 and 17"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The unit belongs in the heading and every entry is written to the resolution of the ruler, 0.1 cm. Entries to 0.01 cm claim more precision than the instrument has, and mixed numbers of decimal places or units in every entry are untidy and lose marks."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-05",
+      "type": "numeric",
+      "q": "A micrometer reads +0.03 mm when its jaws are closed. A wire is measured and the reading is 0.84 mm. Calculate the true diameter of the wire.",
+      "answer": 0.81,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The reading is too high by the zero error, so subtract it",
+        "true diameter = 0.84 − 0.03",
+        "true diameter = 0.81 mm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Is every reading too big or too small when the jaws read +0.03 mm with nothing between them?",
+        "Subtract the zero error from the reading."
+      ],
+      "why": "A positive zero error means all readings are too large, so the error is subtracted: 0.84 − 0.03 = 0.81 mm."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-06",
+      "type": "numeric",
+      "q": "A student times a trolley running down a slope five times and records 2.34 s, 2.30 s, 2.36 s, 3.02 s and 2.32 s. The result of 3.02 s is anomalous. Calculate the mean time using only the valid readings.",
+      "answer": 2.33,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Leave out the anomalous reading 3.02 s",
+        "sum of the valid readings = 2.34 + 2.30 + 2.36 + 2.32 = 9.32 s",
+        "mean = 9.32 ÷ 4 = 2.33 s"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which reading is far from the others?",
+        "Add the four valid readings, then divide by four, not five."
+      ],
+      "why": "The anomalous 3.02 s is far from the other four, which lie within 0.06 s of each other. Including it would give 2.47 s and distort the result. The mean of the four valid readings is 2.33 s."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-07",
+      "type": "numeric",
+      "q": "A stack of 250 sheets of paper is 2.6 cm thick when measured with a ruler. Calculate the thickness of one sheet in millimetres.",
+      "answer": 0.104,
+      "unit": "mm",
+      "tolerance": 0.05,
+      "sf": 2,
+      "working": [
+        "thickness of the stack = 2.6 cm = 26 mm",
+        "thickness of one sheet = 26 ÷ 250",
+        "thickness of one sheet = 0.104 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the stack thickness from centimetres to millimetres first.",
+        "Divide the thickness of the stack by the number of sheets."
+      ],
+      "why": "Divide the thickness of the stack by the number of sheets, after converting 2.6 cm to 26 mm. One sheet is about 0.10 mm, far too thin to measure directly with a ruler, which is why a stack is measured."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-08",
+      "type": "short",
+      "q": "A student times a single swing of a pendulum with a hand-held stopwatch and finds 1.6 s. A second student times 20 swings and divides the total time by 20. Explain why the second method gives a more reliable value for the time of one swing.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The error from reaction time (about 0.2 s) in starting and stopping the stopwatch is roughly the same for either method, so it is a much smaller fraction of the longer time.",
+          "any": [
+            "reaction time",
+            "same error",
+            "smaller fraction",
+            "smaller percentage",
+            "percentage error",
+            "small compared",
+            "relative error"
+          ]
+        },
+        {
+          "text": "Dividing the total by 20 divides the timing error by 20 as well, so the error in the time for one swing is much smaller.",
+          "any": [
+            "divid",
+            "÷ 20",
+            "spread over",
+            "shared",
+            "per swing",
+            "each swing"
+          ]
+        }
+      ],
+      "model": "Reaction time introduces an error of about 0.2 s whenever the stopwatch is started and stopped. For 20 swings, that error is a small fraction of the total time (about 32 s), whereas it is a large fraction of 1.6 s. Dividing by 20 then shares the error between the swings, so the time for one swing is far more reliable.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas score: the timing error is the same size whatever the interval, and a longer interval makes it a smaller fraction. Saying \"it is more accurate because it is an average\" is too vague."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-09",
+      "type": "short",
+      "q": "A student heats water in a beaker on a tripod and gauze with a Bunsen burner. State one hazard, the harm it could cause (the risk), and one precaution that would reduce that risk.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A hazard: hot water, a flame or hot apparatus.",
+          "any": [
+            "hot water",
+            "boiling water",
+            "hot beaker",
+            "hot liquid",
+            "hot apparatus",
+            "hot tripod",
+            "hot gauze",
+            "flame",
+            "steam"
+          ]
+        },
+        {
+          "text": "The risk: a burn or scald (or a fire) if it is touched or spilled.",
+          "any": [
+            "burn",
+            "scald",
+            "injur",
+            "fire"
+          ]
+        },
+        {
+          "text": "A precaution that fits the hazard, such as wearing eye protection, using a heat-proof mat, tying back hair, keeping the beaker no more than half full, or letting the apparatus cool.",
+          "any": [
+            "goggles",
+            "eye protection",
+            "safety glasses",
+            "heat-proof",
+            "heatproof",
+            "mat",
+            "tie",
+            "half full",
+            "allow to cool",
+            "tongs",
+            "let it cool",
+            "left to cool",
+            "cool down",
+            "stand the tripod"
+          ]
+        }
+      ],
+      "model": "Hazard: the hot water (or the flame). Risk: a student could be scalded or burned if the beaker is knocked over. Precaution: stand the tripod on a heat-proof mat, keep the beaker no more than half full, tie back long hair and wear eye protection.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "A complete answer links all three: what could cause harm, what the harm is and what is done about it. \"Be careful with the hot water\" names the hazard only."
+    },
+    {
+      "id": "phy-practical-equipment-measurement-10",
+      "type": "short",
+      "q": "A student plans to find out how the length of a pendulum affects the time taken for it to swing. Identify the independent variable and the dependent variable, give two control variables, and state how the results should be made reliable.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Independent variable: the length of the pendulum.",
+          "any": [
+            "length of the pendulum",
+            "length of the string",
+            "length of pendulum",
+            "string length",
+            "pendulum length"
+          ]
+        },
+        {
+          "text": "Dependent variable: the time for one swing (the period), or the time for a number of swings.",
+          "any": [
+            "period",
+            "time for",
+            "time taken",
+            "time of",
+            "swing"
+          ]
+        },
+        {
+          "text": "Two control variables, for example the mass of the bob and the size (angle) of the swing.",
+          "any": [
+            "mass",
+            "amplitude",
+            "angle",
+            "size of the swing",
+            "same bob",
+            "release"
+          ]
+        },
+        {
+          "text": "Repeat the timings and take the mean, and use at least five different lengths.",
+          "any": [
+            "repeat",
+            "mean",
+            "average",
+            "at least five",
+            "five lengths",
+            "several lengths"
+          ]
+        }
+      ],
+      "model": "The independent variable is the length of the pendulum and the dependent variable is the period (time for one swing, found by timing many swings). Keep the mass of the bob and the angle of release the same. Use at least five different lengths, time 20 swings for each, repeat and take the mean.",
+      "command": "plan",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Mark schemes expect the variable named as a quantity and, for controls, a statement that it is kept constant. Reliability comes from repeats and means; a wide range of lengths gives a trend you can see."
+    }
+  ]
+}

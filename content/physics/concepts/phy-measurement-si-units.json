@@ -1,0 +1,386 @@
+{
+  "id": "phy-measurement-si-units",
+  "title": "Measurement, SI units and standard form",
+  "level": "igcse",
+  "summary": "Use SI units and prefixes correctly, convert between units and standard form, and choose and read the right instrument for length, volume and time.",
+  "sections": [
+    {
+      "heading": "SI units: one agreed set",
+      "body": "Every measurement is a number and a unit. Without the unit the number means nothing: \"5\" could be 5 seconds, 5 metres or 5 newtons. Scientists everywhere use the **SI** system (Système International) so that a result measured in one laboratory means the same in another.\n\nThe base units you need are the **metre (m)** for length, the **kilogram (kg)** for mass, the **second (s)** for time, the **ampere (A)** for electric current and the **kelvin (K)** for temperature. Notice that the kilogram, not the gram, is the base unit of mass. That is why F = m × a only works when the mass is in kg.\n\nEvery other unit is a **derived unit**, made by combining base units. Speed is distance ÷ time, so its unit is m s⁻¹. Area is in m², volume in m³ and density in kg m⁻³. Some derived units have their own names: the newton (N) is the force that gives a 1 kg mass an acceleration of 1 m s⁻², so 1 N = 1 kg m s⁻². The joule (J), watt (W), pascal (Pa), hertz (Hz) and volt (V) are others you will meet. When a unit is named after a person, the symbol has a capital letter (N, J, W) but the name written in full does not (newton, joule, watt).\n\nOn this site units are written with a space between them and a negative power, such as m s⁻¹, instead of m/s. They mean the same thing. The negative-power form is worth getting used to because it stays clear when units get longer, as in J kg⁻¹ K⁻¹."
+    },
+    {
+      "heading": "Prefixes and converting units",
+      "body": "A prefix multiplies a unit by a power of ten so that numbers stay a convenient size. The ones you need are:\n\n- giga (G) = 10⁹\n- mega (M) = 10⁶\n- kilo (k) = 10³\n- centi (c) = 10⁻²\n- milli (m) = 10⁻³\n- micro (µ) = 10⁻⁶\n- nano (n) = 10⁻⁹\n\nTo convert a prefixed unit to the base unit, replace the prefix with its power of ten. So 2.5 km = 2.5 × 10³ m = 2500 m, 45 mm = 45 × 10⁻³ m = 0.045 m and 120 µs = 120 × 10⁻⁶ s = 1.2 × 10⁻⁴ s. A gram is 10⁻³ kg, so 350 g = 0.350 kg.\n\nThe trap is areas and volumes. The prefix is squared or cubed along with the unit. Because 1 cm = 10⁻² m, 1 cm² = (10⁻²)² m² = 10⁻⁴ m² and 1 cm³ = (10⁻²)³ m³ = 10⁻⁶ m³. This is why 1 m² is 10 000 cm², not 100 cm². The safest habit is to convert every length to metres first and only then multiply.\n\nTime and speed need care too. There are 3600 seconds in an hour, so to change km h⁻¹ into m s⁻¹ you multiply by 1000 and divide by 3600, which is the same as dividing by 3.6. For example, 72 km h⁻¹ is 20 m s⁻¹. Going the other way, you multiply by 3.6."
+    },
+    {
+      "heading": "Standard form",
+      "body": "Standard form is a way of writing very large and very small numbers as A × 10ⁿ, where A is at least 1 but less than 10 and n is a whole number. The Earth is about 150 000 000 000 m from the Sun, which is 1.5 × 10¹¹ m. A typical bacterium is about 0.000 002 m long, which is 2 × 10⁻⁶ m.\n\nTo write a number in standard form, count how far the decimal point moves to get a number between 1 and 10. Moving it to the left gives a positive power and moving it to the right gives a negative power. For 0.00046 the point moves four places to the right, so the number is 4.6 × 10⁻⁴.\n\nA number such as 46 × 10⁻⁵ is not in standard form, because 46 is bigger than 10. It needs to be written as 4.6 × 10⁻⁴. On a calculator, use the EXP key (sometimes marked ×10ˣ) to enter the power of ten. To enter 3.0 × 10⁸, press 3.0, then EXP, then 8. Typing × 10 and then a power separately can give a wrong answer if the calculator applies the operations in the wrong order.\n\nStandard form also helps you compare sizes. Numbers with a power of ten that is three larger are a thousand times bigger, so 10⁻³ m is a thousand times longer than 10⁻⁶ m."
+    },
+    {
+      "heading": "Measuring length, volume and time",
+      "body": "**Length.** A ruler reads to the nearest millimetre, which is its **resolution**. Look straight down at the mark, and line the object up with a clear scale mark rather than the worn end of the ruler. For smaller lengths use vernier callipers, which read to 0.1 mm or 0.05 mm, or a micrometer screw gauge, which reads to 0.01 mm and is the right tool for the diameter of a wire. Turn a micrometer by its ratchet, so that the same gentle force is used every time and the wire is not squashed. Before you start, close the jaws and read the scale. If it does not read zero, this is a **zero error**, and it must be subtracted from every reading.\n\nVery thin things are better measured in a stack. One sheet of paper is too thin for a ruler, but 200 sheets pressed together might be 19 mm thick, and dividing by 200 gives the thickness of one sheet.\n\n**Volume.** For a regular solid, measure its dimensions and calculate: volume of a cuboid = length × width × height. For a liquid, pour it into a measuring cylinder, put your eye level with the surface and read the bottom of the curved surface (the meniscus). For an irregular solid such as a stone, lower it into water in a measuring cylinder. The solid pushes aside its own volume of water, so volume of the stone = final reading − initial reading. This is called the displacement method.\n\n**Time.** A stopwatch may show hundredths of a second, but the person using it takes about 0.2 s to react at the start and again at the end. That delay is much bigger than the resolution of the display. To reduce its effect, time a large number of oscillations and divide: the **period** T is the time for one complete oscillation, so T = total time ÷ number of oscillations. Start and stop as the pendulum passes through the middle of its swing, where it moves quickly and its position is easiest to judge. Light gates and data loggers remove reaction time altogether."
+    },
+    {
+      "heading": "Reading scales, repeating readings and rounding",
+      "body": "**Parallax error** happens when your eye is not directly in line with the mark you are reading, so the object seems to line up with a different mark. Avoid it by looking at right angles to the scale. Some analogue meters have a strip of mirror behind the pointer for this reason: you move your eye until the pointer hides its own reflection.\n\nOne reading can be wrong without you noticing. Repeat each measurement at least three times and take the **mean**. A result that is far away from the others is an **anomalous result**. Check whether something went wrong, repeat it, and leave it out of the mean if you can justify doing so. Do not simply throw away a value because it is inconvenient.\n\nThe answer to a calculation should not look more precise than the data you started with. Give the answer to the same number of **significant figures** as the least precise value in the question, usually 2 or 3. If a car travels 8.4 m in 3.0 s, the speed is 2.8 m s⁻¹, not 2.800000 m s⁻¹. Keep the full calculator value while you are working and round only at the end, otherwise rounding errors build up.\n\nFinally, always ask whether the answer is sensible. A pencil that is 0.15 km long or a person with a mass of 700 kg would suggest that a prefix or unit conversion has gone wrong."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding a period from timed oscillations",
+      "problem": "A student times 20 complete oscillations of a pendulum and records 28.6 s. Calculate the period of the pendulum.",
+      "steps": [
+        "Period = total time ÷ number of oscillations",
+        "T = 28.6 s ÷ 20",
+        "T = 1.43 s"
+      ],
+      "answer": "1.43 s"
+    },
+    {
+      "title": "Converting an area to square metres",
+      "problem": "A rectangular sheet of card measures 21 cm by 30 cm. Calculate its area in m² and give the answer in standard form.",
+      "steps": [
+        "Convert each length to metres first: 21 cm = 0.21 m and 30 cm = 0.30 m",
+        "Area = length × width = 0.21 m × 0.30 m = 0.063 m²",
+        "In standard form, 0.063 m² = 6.3 × 10⁻² m²",
+        "Check: the area is 630 cm², and 1 cm² = 10⁻⁴ m², so 630 × 10⁻⁴ = 0.063 m²"
+      ],
+      "answer": "6.3 × 10⁻² m²"
+    },
+    {
+      "title": "The thickness of one sheet of paper",
+      "problem": "A stack of 150 sheets of paper is 12.0 mm thick. Calculate the thickness of one sheet in micrometres.",
+      "steps": [
+        "Thickness of one sheet = 12.0 mm ÷ 150 = 0.080 mm",
+        "1 mm = 1000 µm, so 0.080 mm = 0.080 × 1000 µm",
+        "Thickness = 80 µm"
+      ],
+      "answer": "80 µm"
+    }
+  ],
+  "mistakes": [
+    "1 m² = 100 cm² because 1 m = 100 cm. → The conversion factor is squared for areas: 1 m² = 100 × 100 = 10 000 cm². For volumes it is cubed: 1 m³ = 10⁶ cm³. Convert each length to metres before you multiply.",
+    "25 × 10⁻⁵ is in standard form. → The number in front must be at least 1 and less than 10. Write it as 2.5 × 10⁻⁴.",
+    "Timing a single swing is fine because the stopwatch reads to 0.01 s. → The display resolution is not the problem. Your reaction time of about 0.2 s is. Time 20 oscillations and divide by 20 so that the same delay is shared out over a much longer time.",
+    "Reading a measuring cylinder from above, or at the top of the liquid. → Put your eye level with the surface and read the bottom of the meniscus. Otherwise you add a parallax error.",
+    "Writing a calculator answer to every digit it shows. → The answer should have the same number of significant figures as the least precise data, usually 2 or 3. Round only at the very end."
+  ],
+  "glossary": [
+    {
+      "term": "SI unit",
+      "definition": "A unit from the International System of Units, built from the base units metre, kilogram, second, ampere and kelvin (and others), used so that measurements are the same everywhere.",
+      "markScheme": "Name the base unit for the quantity (kg for mass, not g)."
+    },
+    {
+      "term": "prefix",
+      "definition": "A letter placed before a unit that multiplies it by a power of ten, such as k for 10³ and µ for 10⁻⁶.",
+      "markScheme": "Give the correct power of ten. \"Milli means a thousand\" loses the mark because milli means one thousandth (10⁻³)."
+    },
+    {
+      "term": "standard form",
+      "definition": "A number written as A × 10ⁿ, where A is at least 1 and less than 10 and n is a whole number.",
+      "markScheme": "The multiplier A must be between 1 and 10. 46 × 10⁻⁵ is not standard form."
+    },
+    {
+      "term": "resolution",
+      "definition": "The smallest change in a quantity that an instrument can show, such as 1 mm for a ruler or 0.01 mm for a micrometer.",
+      "markScheme": "Say \"smallest change (or division) the instrument can show\". Do not confuse it with accuracy, which is how close a reading is to the true value."
+    },
+    {
+      "term": "parallax error",
+      "definition": "An error caused by reading a scale from the wrong angle, so that the pointer or object seems to line up with the wrong mark.",
+      "markScheme": "Say that the eye is not at right angles (in line) with the scale. \"Reading it wrongly\" is too vague to score."
+    },
+    {
+      "term": "zero error",
+      "definition": "A fault in an instrument that makes it read a value other than zero when the true value is zero.",
+      "markScheme": "Say that the instrument gives a reading when it should read zero, and that the reading must be subtracted (or added if the reading is negative) from every measurement."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-measurement-si-units-01",
+      "type": "mcq",
+      "q": "Which of these is an SI base unit?",
+      "options": [
+        "gram",
+        "newton",
+        "kilogram",
+        "litre"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The kilogram is the SI base unit of mass. The newton is a derived unit (kg m s⁻²) and the litre is not an SI unit. The gram is tempting, but it is one thousandth of the base unit."
+    },
+    {
+      "id": "phy-measurement-si-units-02",
+      "type": "mcq",
+      "q": "A length is 0.00046 m. Which of these writes it correctly in standard form?",
+      "options": [
+        "4.6 × 10⁻³ m",
+        "46 × 10⁻⁵ m",
+        "4.6 × 10⁻⁴ m",
+        "4.6 × 10⁴ m"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The decimal point moves four places to the right to give 4.6, so the power is −4. The option with 46 as the multiplier has the right value but is not standard form, because 46 is not between 1 and 10."
+    },
+    {
+      "id": "phy-measurement-si-units-03",
+      "type": "mcq",
+      "q": "A pendulum has a period of about 1 s. A student has a stopwatch whose reaction-time error is about 0.2 s. Which method gives the most reliable value for the period?",
+      "options": [
+        "Time one oscillation three times and take the mean",
+        "Time half an oscillation and multiply by two",
+        "Time 20 oscillations and multiply the time by 20",
+        "Time 20 oscillations and divide the time by 20"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The reaction-time error is about the same whatever the length of the timing, so it is a much smaller fraction of 20 s than of 1 s. Dividing the total time by the number of oscillations then gives the period. Multiplying by 20, which is a tempting slip, would give 400 times the period."
+    },
+    {
+      "id": "phy-measurement-si-units-04",
+      "type": "mcq",
+      "q": "A rectangle measures 2.0 cm by 3.0 cm. What is its area in m²?",
+      "options": [
+        "6.0 × 10⁻² m²",
+        "6.0 × 10⁻³ m²",
+        "6.0 × 10⁴ m²",
+        "6.0 × 10⁻⁴ m²"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "2.0 cm = 0.020 m and 3.0 cm = 0.030 m, so the area is 6.0 × 10⁻⁴ m². The first option divides the area in cm² by 100 only, forgetting that the conversion factor for an area is squared."
+    },
+    {
+      "id": "phy-measurement-si-units-05",
+      "type": "numeric",
+      "q": "A student times 25 complete oscillations of a pendulum and finds that they take 40.5 s. Calculate the period of the pendulum.",
+      "answer": 1.62,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Period = total time ÷ number of oscillations",
+        "T = 40.5 s ÷ 25",
+        "T = 1.62 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The period is the time for one complete oscillation, not the time for all of them.",
+        "Divide the total time by the number of oscillations."
+      ],
+      "why": "The period is the time for one oscillation, so divide the total time by the 25 oscillations counted. Timing many oscillations keeps the reaction-time error small."
+    },
+    {
+      "id": "phy-measurement-si-units-06",
+      "type": "numeric",
+      "q": "A copper wire has a cross-sectional area of 2.5 mm². Calculate this area in m². Give your answer in standard form, for example 7.2 × 10⁻³ or 7.2e-3.",
+      "answer": 0.0000025,
+      "unit": "m²",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "1 mm = 10⁻³ m, so 1 mm² = (10⁻³)² m² = 10⁻⁶ m²",
+        "Area = 2.5 × 10⁻⁶ m²"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "convert",
+      "hints": [
+        "The prefix is squared when the unit is squared.",
+        "1 mm² is 10⁻⁶ m², not 10⁻³ m²."
+      ],
+      "why": "Because 1 mm = 10⁻³ m, an area in mm² must be multiplied by (10⁻³)² = 10⁻⁶. Using 10⁻³ would give an area a thousand times too big."
+    },
+    {
+      "id": "phy-measurement-si-units-07",
+      "type": "numeric",
+      "q": "A stack of 200 identical sheets of paper is pressed together and measured with a ruler. The stack is 19 mm thick. Calculate the thickness of one sheet in micrometres (µm).",
+      "answer": 95,
+      "unit": "µm",
+      "units": [
+        "um",
+        "micrometres"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Thickness of one sheet = 19.0 mm ÷ 200 = 0.095 mm",
+        "1 mm = 1000 µm",
+        "Thickness = 0.095 × 1000 = 95 µm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Measuring many sheets together reduces the percentage error. Divide to get one sheet.",
+        "There are 1000 micrometres in 1 millimetre."
+      ],
+      "why": "Dividing by the number of sheets gives 0.095 mm. Converting to micrometres multiplies by 1000, giving 95 µm. A ruler could never read a single sheet this thin, which is why the stack is measured."
+    },
+    {
+      "id": "phy-measurement-si-units-08",
+      "type": "numeric",
+      "q": "A measuring cylinder contains 80 cm³ of water. An irregular stone is lowered into it and the water level rises to 97 cm³. Calculate the volume of the stone in m³. Give your answer in standard form, for example 4.8 × 10⁻³ or 4.8e-3.",
+      "answer": 0.000017,
+      "unit": "m³",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Volume of the stone = final reading − initial reading = 97 − 80 = 17 cm³",
+        "1 cm³ = 10⁻⁶ m³",
+        "Volume = 17 × 10⁻⁶ m³ = 1.7 × 10⁻⁵ m³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The stone pushes aside its own volume of water.",
+        "Subtract the readings, then convert from cm³ to m³ using 1 cm³ = 10⁻⁶ m³."
+      ],
+      "why": "The rise in the water level is the volume of the stone (17 cm³). Converting needs the cube of 10⁻², which is 10⁻⁶. Using 10⁻² or 10⁻³ is the usual slip."
+    },
+    {
+      "id": "phy-measurement-si-units-09",
+      "type": "short",
+      "q": "Explain why timing 20 oscillations of a pendulum and dividing by 20 gives a more reliable value for the period than timing one oscillation.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The reaction-time error (the delay in starting and stopping the stopwatch) is about the same size however long the timing lasts.",
+          "any": [
+            "reaction time",
+            "delay",
+            "human error",
+            "reaction",
+            "start and stop",
+            "starting and stopping"
+          ]
+        },
+        {
+          "text": "A longer total time makes this error a much smaller fraction (percentage) of the measurement, so the period has a smaller percentage error.",
+          "any": [
+            "percentage",
+            "smaller fraction",
+            "smaller proportion",
+            "less significant",
+            "smaller error",
+            "relatively small",
+            "smaller effect",
+            "spread"
+          ]
+        }
+      ],
+      "model": "The reaction-time delay in starting and stopping the stopwatch is roughly the same, about 0.2 s, whether one oscillation or twenty are timed. Over 20 oscillations the total time is much longer, so this error is a much smaller percentage of it. The period found by dividing by 20 is therefore more reliable.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: the source of the error (reaction time) and why a long timing makes it matter less (a smaller percentage). Saying only \"it is more accurate\" is not enough."
+    },
+    {
+      "id": "phy-measurement-si-units-10",
+      "type": "short",
+      "q": "A student measures the diameter of a wire using a micrometer screw gauge. Describe three things the student should do to make the result reliable.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Close the jaws before starting and record any zero error, then correct every reading for it.",
+          "any": [
+            "zero error",
+            "zero reading",
+            "reads zero",
+            "closed",
+            "close the jaws",
+            "jaws together",
+            "zero"
+          ]
+        },
+        {
+          "text": "Tighten using the ratchet so the same gentle force is used and the wire is not squashed.",
+          "any": [
+            "ratchet",
+            "same force",
+            "not squash",
+            "not crush",
+            "gentle",
+            "too tight",
+            "overtighten",
+            "not tighten"
+          ]
+        },
+        {
+          "text": "Measure at several places along the wire (and in different directions) and calculate the mean.",
+          "any": [
+            "several",
+            "different places",
+            "repeat",
+            "mean",
+            "average",
+            "different positions",
+            "along the wire",
+            "different directions"
+          ]
+        }
+      ],
+      "model": "Close the jaws first and note the zero error, then subtract it from each reading. Close the jaws on the wire using the ratchet so that the force is always the same and the wire is not squashed. Take readings at several places along the wire and in different directions, and calculate the mean diameter.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Each mark is a different habit: dealing with zero error, using the ratchet, and repeating at different places to average out variation in the wire. Saying \"be careful\" earns nothing."
+    },
+    {
+      "id": "phy-measurement-si-units-11",
+      "type": "short",
+      "q": "Describe how to read the volume of water in a measuring cylinder as accurately as possible.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Place the cylinder on a level surface and put the eye at the same level as the water surface (to avoid parallax error).",
+          "any": [
+            "eye level",
+            "level with",
+            "same level",
+            "parallax",
+            "eye",
+            "horizontal",
+            "straight on",
+            "at right angles"
+          ]
+        },
+        {
+          "text": "Read the bottom of the meniscus (the curved surface of the water).",
+          "any": [
+            "bottom of the meniscus",
+            "bottom of the curve",
+            "bottom of the curved",
+            "lowest point",
+            "meniscus",
+            "bottom of the water"
+          ]
+        }
+      ],
+      "model": "Stand the cylinder on a flat surface, bring the eye level with the surface of the water so that there is no parallax error, and read the scale at the bottom of the curved surface (the meniscus).",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "The eye position avoids parallax and the bottom of the meniscus is the agreed place to read for water. Reading the top of the curve would give a value that is too high."
+    }
+  ]
+}

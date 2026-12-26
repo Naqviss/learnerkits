@@ -1,0 +1,371 @@
+{
+  "id": "phy-dc-motor",
+  "title": "The d.c. motor",
+  "level": "igcse",
+  "summary": "Explain how a coil carrying a current in a magnetic field turns, how a split-ring commutator keeps it turning, what affects its speed, and how a motor compares with a generator.",
+  "sections": [
+    {
+      "heading": "The turning effect on a coil",
+      "body": "A d.c. motor uses the motor effect on a **coil**. A rectangular coil of wire is mounted on an axle between the opposite poles of a magnet, so that it can rotate. When a current flows round the coil, the current goes one way along one long side and the opposite way along the other long side. Fleming's left-hand rule then shows that the two forces point in opposite directions: one side is pushed up and the other is pushed down. Two equal and opposite forces that act on different sides of an axle give a **turning effect** on the coil, so it rotates. The short ends of the coil do not help to turn it.\n\nThe turning effect is largest when the plane of the coil is parallel to the magnetic field, because the forces on the sides then act at right angles to the coil and are as far from the axle as they can be. When the coil has turned to be at right angles to the field, the forces on the sides act along the line through the axle, so they have no turning effect at all."
+    },
+    {
+      "heading": "The split-ring commutator and the brushes",
+      "body": "If the coil were joined to the supply by fixed wires, it would turn through a quarter of a turn to the position at right angles to the field. Its inertia would carry it a little further, but then the forces would pull it back, and it would swing to and fro and come to rest. A motor needs a way of keeping the coil turning in the same direction.\n\nThe **split-ring commutator** does this. It is a metal ring cut into two halves, fixed to the axle and turning with the coil. Each half is joined to one end of the coil. Two fixed carbon **brushes** press against the commutator and connect it to the d.c. supply, making a sliding contact. As the coil reaches the position at right angles to the field, the gap in the ring passes the brushes, and each half of the ring swaps from one brush to the other. This reverses the current in the coil, just as the coil goes past the vertical position. The force on each side is now reversed too, so the side that was being pushed up is now pushed down, and the coil keeps turning in the same direction. The reversal happens twice in each revolution.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "What affects the turning force and the speed",
+      "body": "The turning effect (torque) is greater, and the coil speeds up faster from rest, if:\n\n- the **current** in the coil is larger, for example by raising the supply p.d. or by reducing the resistance in the circuit\n- the **magnetic field** is stronger, using stronger magnets or an electromagnet\n- the coil has more **turns**, because each turn carries the current through the field\n- the coil has a larger **area**, so the sides are longer and are further from the axle\n\nA **variable resistor** in series with a motor controls its speed by changing the current. Reversing the current, or turning the magnet round, reverses the direction of rotation; reversing both leaves it unchanged. Practical motors use many turns wound on a **soft iron core**, which strengthens the field, and several coils at different angles, with a commutator of several sections, so that the turning force stays steady and the motor starts smoothly from any position."
+    },
+    {
+      "heading": "Motors and generators compared",
+      "body": "A motor and a generator are built almost the same way, with a coil and a magnetic field, yet they work in opposite directions.\n\n- A **motor** transfers electrical energy to kinetic energy. A current in the coil in a magnetic field produces a force and the coil turns (the motor effect). A split-ring commutator keeps it turning one way.\n- A **generator** transfers kinetic energy to electrical energy. Turning the coil in the field cuts field lines and induces an e.m.f. (electromagnetic induction). Slip rings give a.c.; a split-ring commutator gives d.c.\n\nSome energy is always transferred as thermal energy, by the resistance of the coil and by friction at the brushes and bearings, so the kinetic energy output is less than the electrical energy input."
+    },
+    {
+      "heading": "A motor is also a generator: the back e.m.f.",
+      "body": "A motor is also a generator. As the coil of a spinning motor cuts the field lines, an e.m.f. is induced in it that opposes the supply p.d. This e.m.f. reduces the current once the motor is up to speed. A motor that is jammed cannot turn, so there is no opposing e.m.f. and the current is much larger, which can overheat the coil. This is why a stalled motor can burn out. In regenerative braking, an electric train or car uses its motors as generators to slow down and returns some of its kinetic energy to the supply.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Predicting the direction of rotation",
+      "problem": "A simple d.c. motor turns clockwise. A student (a) reverses the connections to the battery, and then (b) puts the connections back and turns the magnet round so that the poles are swapped. Then (c) the student reverses both the battery and the magnet. State the direction of rotation each time.",
+      "steps": [
+        "(a) Reversing the current reverses the force on each side of the coil, so the coil turns anticlockwise.",
+        "(b) Swapping the poles reverses the field, so the force on each side is again reversed: the coil turns anticlockwise.",
+        "(c) Reversing both the current and the field reverses the force twice, so it is back to the original direction: the coil turns clockwise."
+      ],
+      "answer": "(a) anticlockwise; (b) anticlockwise; (c) clockwise"
+    },
+    {
+      "title": "One revolution of a motor, step by step",
+      "problem": "Describe what happens to the current and the forces during one complete revolution of a simple d.c. motor with a split-ring commutator, starting with the coil parallel to the magnetic field.",
+      "steps": [
+        "With the coil parallel to the field, the forces on the long sides are at right angles to the coil and the turning effect is at its largest. One side is pushed up and the other down.",
+        "As the coil turns, the turning effect gets smaller, and when the coil reaches the position at right angles to the field the forces act along the line through the axle and the turning effect is zero.",
+        "The coil's inertia carries it past this position. As it does so, the commutator halves swap brushes and the current in the coil reverses.",
+        "The reversed current reverses the forces, so the side that was being pushed up is now pushed down, and the coil continues to turn in the same direction.",
+        "The same happens half a turn later, so the current in the coil reverses twice in each revolution."
+      ],
+      "answer": "The commutator reverses the coil current every half turn, so the turning effect keeps the same sense"
+    }
+  ],
+  "mistakes": [
+    "The coil turns because the magnet attracts and repels the coil like another magnet. → The turning effect comes from the force on a current in a magnetic field, the motor effect. The force on each long side is at right angles to the field and to the wire.",
+    "The commutator makes the supply alternating. → The supply stays d.c. The commutator reverses the connections to the coil every half turn so that the forces keep turning the coil the same way.",
+    "Without a commutator the coil would not move at all. → It would start to turn, but only through a quarter turn to the position at right angles to the field. It would then swing to and fro and come to rest.",
+    "Reversing the battery and swapping the magnet poles reverses the motor. → Each reversal reverses the force, so doing both gives the original direction. Reverse only one of them.",
+    "A motor that is jammed draws less current because it is not moving. → It draws much more current. A turning motor generates an e.m.f. that opposes the supply and reduces the current, and a jammed one has none.",
+    "A motor and a generator are completely different devices. → They have the same parts, a coil and a magnetic field. A motor turns electrical energy into kinetic energy, and a generator does the reverse."
+  ],
+  "glossary": [
+    {
+      "term": "d.c. motor",
+      "definition": "A device in which a current in a coil in a magnetic field produces a turning effect, so that electrical energy is transferred to kinetic energy.",
+      "markScheme": "Say a coil carrying a current in a magnetic field experiences forces that turn it. Mention the transfer from electrical to kinetic energy."
+    },
+    {
+      "term": "split-ring commutator",
+      "definition": "A ring cut into two halves, joined to the ends of the coil, that reverses the current in the coil every half turn so that the coil keeps turning the same way.",
+      "markScheme": "Say it reverses the current every half turn so the turning effect stays in the same direction. Do not say it makes the current alternate."
+    },
+    {
+      "term": "brush",
+      "definition": "A fixed carbon contact that presses on the commutator and carries current to the rotating coil through a sliding contact.",
+      "markScheme": "Say it is a fixed contact pressed on the rotating commutator. Carbon is used because it conducts and is smooth."
+    },
+    {
+      "term": "turning effect",
+      "definition": "The tendency of a force, or a pair of forces, to make an object rotate about an axis.",
+      "markScheme": "Say a force (or forces) that makes the coil rotate about the axle. The turning effect is zero when the forces act through the axle."
+    },
+    {
+      "term": "armature",
+      "definition": "The rotating coil (usually wound on a soft iron core) in a motor or a generator.",
+      "markScheme": "Say the rotating coil with its core. Do not confuse it with the fixed magnets."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-dc-motor-01",
+      "type": "mcq",
+      "q": "Which change would increase the turning force on the coil of a simple d.c. motor?",
+      "options": [
+        "Using weaker magnets",
+        "Using a coil with fewer turns",
+        "Increasing the current in the coil",
+        "Using a coil with a smaller area"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A bigger current, stronger magnets, more turns and a larger coil area all increase the force on the sides of the coil, and so the turning effect. Each of the other options would reduce it."
+    },
+    {
+      "id": "phy-dc-motor-02",
+      "type": "mcq",
+      "q": "A simple d.c. motor turns clockwise. Which single change makes it turn anticlockwise?",
+      "options": [
+        "Reversing the connections to the battery and leaving the magnet as it is",
+        "Reversing the connections to the battery and also turning the magnet round",
+        "Using a stronger magnet",
+        "Increasing the number of turns on the coil"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Reversing the current reverses the force on each side of the coil. Reversing both the current and the field reverses the force twice, which brings back the original direction. A stronger magnet or more turns changes only the size of the force."
+    },
+    {
+      "id": "phy-dc-motor-03",
+      "type": "mcq",
+      "q": "A student replaces the split-ring commutator of a simple d.c. motor with two complete slip rings. What happens to the coil?",
+      "options": [
+        "It turns to the position at right angles to the field, then swings to and fro and comes to rest",
+        "It turns faster in the same direction",
+        "It turns continuously in the same direction, because slip rings also reverse the current",
+        "It does not move at all, because no force acts on the coil"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "With slip rings the current in the coil is never reversed. The forces turn the coil until it is at right angles to the field, and then they pull it back, so it oscillates and stops. Slip rings keep the same connection throughout the turn, unlike a commutator.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-dc-motor-04",
+      "type": "mcq",
+      "q": "Which energy transfer takes place in an electric motor?",
+      "options": [
+        "Kinetic energy to electrical energy, with some thermal energy wasted",
+        "Electrical energy to kinetic energy, with some thermal energy wasted",
+        "Chemical energy to electrical energy only",
+        "Electrical energy to thermal energy only"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A motor uses the electrical energy supplied to give kinetic energy to the coil and its load, and some energy is wasted as heat. Changing kinetic energy into electrical energy describes a generator, which is the transfer in the other direction."
+    },
+    {
+      "id": "phy-dc-motor-05",
+      "type": "mcq",
+      "q": "A motor draws a smaller current when it is spinning freely than when its coil is jammed and cannot turn. Why?",
+      "options": [
+        "A spinning coil induces an e.m.f. that opposes the supply, but a jammed coil does not",
+        "A spinning coil has a higher resistance than a jammed coil",
+        "A jammed coil has a stronger magnetic field",
+        "The brushes lose contact with the commutator when the coil is spinning"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A coil that cuts field lines acts as a generator, and the e.m.f. it induces opposes the supply p.d., which reduces the current. If the coil is jammed nothing is cut, so no opposing e.m.f. is induced and the current is larger.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-dc-motor-06",
+      "type": "numeric",
+      "q": "A motor coil turns at 3000 revolutions per minute and a split-ring commutator reverses the current in the coil twice in each revolution. How many times each second does the current in the coil reverse?",
+      "answer": 100.0,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "3000 revolutions per minute = 3000 ÷ 60 = 50 revolutions per second",
+        "The current reverses twice in each revolution",
+        "Reversals per second = 50 × 2 = 100"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change revolutions per minute to revolutions per second.",
+        "How many reversals are there in each revolution?"
+      ],
+      "why": "The motor turns 50 times each second, and the commutator reverses the current twice in each turn, which is 100 reversals per second. Forgetting the factor of two gives 50, which is the number of revolutions."
+    },
+    {
+      "id": "phy-dc-motor-07",
+      "type": "numeric",
+      "q": "A motor connected to a 6.0 V supply draws a current of 1.5 A while it lifts a 0.50 kg load through 2.0 m in 4.0 s. Calculate the efficiency of the motor as a percentage. (g = 10 N kg⁻¹)",
+      "answer": 27.77777778,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Useful power out = m × g × h ÷ t = 0.50 × 10 × 2.0 ÷ 4.0 = 2.5 W",
+        "Power in = I × V = 1.5 × 6.0 = 9.0 W",
+        "Efficiency = 2.5 ÷ 9.0 × 100 = 28 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the useful power from the energy gained by the load divided by the time.",
+        "Find the electrical power from I × V, then divide output by input."
+      ],
+      "why": "The useful output is the rate at which the load gains gravitational energy, 2.5 W. The input is 9.0 W, so the efficiency is 28 %. The rest of the energy is wasted as heat and sound in the coil, the brushes and the bearings."
+    },
+    {
+      "id": "phy-dc-motor-08",
+      "type": "short",
+      "q": "Explain why a coil carrying a current in a magnetic field has a turning effect.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The current is in opposite directions in the two long sides of the coil.",
+          "any": [
+            "opposite directions",
+            "opposite way",
+            "one way and the other",
+            "opposite sides",
+            "up one side and down"
+          ]
+        },
+        {
+          "text": "So the forces on the two sides are in opposite directions (one side is pushed up and the other down).",
+          "any": [
+            "opposite directions",
+            "up and the other down",
+            "one up",
+            "one down",
+            "opposite force",
+            "opposite forces"
+          ]
+        },
+        {
+          "text": "These two forces, acting on opposite sides of the axle, make the coil turn.",
+          "any": [
+            "rotate",
+            "turns the coil",
+            "turn the coil",
+            "coil turns",
+            "coil to turn",
+            "moment",
+            "couple"
+          ]
+        }
+      ],
+      "model": "The current flows in opposite directions along the two long sides of the coil. By Fleming's left-hand rule the forces on the two sides are therefore in opposite directions, one pushing up and the other pushing down. These two forces on opposite sides of the axle produce a turning effect, so the coil turns.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The answer must link opposite currents to opposite forces and then to the turning effect. Saying 'the magnet attracts the coil' is a common wrong idea.",
+      "hints": [
+        "In which direction does the current go along each long side of the coil?"
+      ]
+    },
+    {
+      "id": "phy-dc-motor-09",
+      "type": "short",
+      "q": "Describe the function of the split-ring commutator in a d.c. motor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "It reverses the current in the coil.",
+          "any": [
+            "reverses the current",
+            "reverse the current",
+            "reversing the current",
+            "reverses the connections",
+            "swaps the connections",
+            "changes the direction of the current",
+            "reverses the direction"
+          ]
+        },
+        {
+          "text": "It does this every half turn, as the coil passes the position at right angles to the field.",
+          "any": [
+            "half turn",
+            "every half",
+            "twice",
+            "vertical",
+            "right angles to the field",
+            "perpendicular"
+          ]
+        },
+        {
+          "text": "So the forces on the sides keep turning the coil in the same direction.",
+          "any": [
+            "same direction",
+            "keeps turning",
+            "keep turning",
+            "continue to turn",
+            "continues to turn",
+            "keeps rotating",
+            "same way"
+          ]
+        }
+      ],
+      "model": "The commutator reverses the current in the coil every half turn, just as the coil passes the position at right angles to the field. This reverses the forces on the sides so that the coil continues to turn in the same direction.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas: it reverses the current, at the right moment (every half turn), and the result is continuous rotation in one direction.",
+      "hints": [
+        "What would happen to the coil without it?",
+        "When does the reversal take place?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-dc-motor-10",
+      "type": "short",
+      "q": "Compare a d.c. motor with a generator. Give one similarity and two differences.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Similarity: both contain a coil in a magnetic field (and may use a commutator and brushes).",
+          "any": [
+            "coil",
+            "magnetic field",
+            "magnet",
+            "brushes",
+            "commutator"
+          ]
+        },
+        {
+          "text": "Difference: a motor transfers electrical energy to kinetic energy, but a generator transfers kinetic energy to electrical energy.",
+          "any": [
+            "electrical to kinetic",
+            "kinetic to electrical",
+            "electrical energy to kinetic",
+            "kinetic energy to electrical",
+            "electrical into kinetic",
+            "kinetic into electrical"
+          ]
+        },
+        {
+          "text": "Difference: in a motor a current causes motion (the motor effect), but in a generator motion causes an e.m.f. (induction).",
+          "any": [
+            "current causes",
+            "motion causes",
+            "induces",
+            "induced",
+            "motor effect",
+            "force on",
+            "e.m.f. is induced",
+            "electromagnetic induction"
+          ]
+        }
+      ],
+      "model": "Both have a coil in a magnetic field. A motor changes electrical energy to kinetic energy, but a generator changes kinetic energy to electrical energy. In a motor a current in the field produces a force and movement, but in a generator movement in the field induces an e.m.f.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A comparison needs the similarity and both differences stated clearly. Saying 'a motor makes electricity' is a wrong idea: that is a generator.",
+      "hints": [
+        "What goes in and what comes out of each device?",
+        "In which device does the movement come first, and in which does the current?"
+      ]
+    }
+  ]
+}

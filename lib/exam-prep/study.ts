@@ -2,9 +2,13 @@
 // They have no public page each: the signed-in view of /en/exam-prep shows them, chosen with these
 // query parameters, and their content is loaded only after sign-in (components/exam-prep/ExamStudy).
 
-export type StudyTarget = { board?: string; level?: string; subject?: string; topic?: string; view?: "papers"; practical?: string };
+/** The whole-course screens inside a Chemistry course: paper practice and exam dates, skills, notes, the plan, and the buying page. */
+export const studyViews = ["papers", "skills", "notes", "plan", "buy"] as const;
+export type StudyView = (typeof studyViews)[number];
 
-const keys = ["board", "level", "subject", "topic", "view", "practical"] as const;
+export type StudyTarget = { board?: string; level?: string; subject?: string; topic?: string; view?: StudyView; practical?: string; /** A no-board package the student owns. */ package?: string; /** Which tool inside a view is open, e.g. command-words or graphs inside skills. */ tab?: string };
+
+const keys = ["board", "level", "subject", "topic", "view", "practical", "package", "tab"] as const;
 const safe = /^[a-z0-9-]{1,120}$/;
 
 /** The address of one part of Exam Prep inside the signed-in study view. */
@@ -25,7 +29,7 @@ export function readStudyTarget(params: { get(name: string): string | null }): S
     const value = params.get(key);
     if (value && safe.test(value)) (target as Record<string, string>)[key] = value;
   }
-  if (target.view !== "papers") delete target.view;
+  if (target.view && !(studyViews as readonly string[]).includes(target.view)) delete target.view;
   return target;
 }
 

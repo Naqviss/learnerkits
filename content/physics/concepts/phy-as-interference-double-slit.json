@@ -1,0 +1,433 @@
+{
+  "id": "phy-as-interference-double-slit",
+  "title": "Superposition, interference and Young's double-slit experiment",
+  "level": "as",
+  "summary": "Apply the principle of superposition, explain coherence, path and phase difference, and use λ = a x ÷ D for Young's double-slit experiment with laser and white light, including practical details.",
+  "sections": [
+    {
+      "heading": "Superposition and interference",
+      "body": "When two or more waves meet at a point, the resultant displacement is the sum of the individual displacements, taking direction into account. This is the **principle of superposition**. The waves pass through each other and carry on unchanged afterwards.\n\n**Interference** is the effect of superposition when waves from two (or more) sources overlap. If two waves arrive with their crests together, the displacements add to give a larger one: **constructive interference**. If a crest of one arrives with a trough of the other, the displacements cancel, and for equal amplitudes the resultant is zero: **destructive interference**. For two equal waves of amplitude A, constructive interference gives amplitude 2A, which is four times the intensity of one wave, and destructive interference gives zero. Energy is not lost where waves cancel. It is redistributed to the places where they reinforce, so the average intensity over the whole pattern is unchanged."
+    },
+    {
+      "heading": "Path difference and phase difference",
+      "body": "Whether two waves from two sources reinforce or cancel at a point depends on the **path difference**, the difference between the distances from the two sources to that point. If the sources emit in phase, then:\n\n- **Constructive interference** when the path difference is a whole number of wavelengths: 0, λ, 2λ, 3λ ... = n λ, which is a phase difference of 0, 2π, 4π ... rad.\n- **Destructive interference** when the path difference is an odd number of half-wavelengths: λ ÷ 2, 3λ ÷ 2, 5λ ÷ 2 ... = (n + ½) λ, which is a phase difference of π, 3π, 5π ... rad (antiphase).\n\nThe phase difference at a point is 2π × (path difference) ÷ λ. A point where the path difference is 1.5 λ therefore has a phase difference of 3π rad, equivalent to π, and is a minimum. At points in between, the interference is partial."
+    },
+    {
+      "heading": "Coherence and two-source interference",
+      "body": "To see a steady pattern of maxima and minima, the two sources must be **coherent**: they must have a constant phase difference. This requires the same frequency. Two separate filament lamps are not coherent. Each atom emits light in short bursts, about 10⁻⁸ s long, with random phases, so the phase difference between the two lamps at any point changes irregularly and far too quickly to see. The maxima and minima move about and the eye sees only an even average brightness.\n\nCoherent sources are made by dividing one wave into two. Light is passed through two narrow slits, or two loudspeakers are fed from the same signal generator, or a single microwave transmitter is aimed at a plate with two slits.\n\nThe same ideas appear for several kinds of wave. With two dippers on one vibrator in a ripple tank, there are lines of calm water (destructive) radiating between lines of large ripples (constructive). With two loudspeakers a metre or two apart emitting one note, a listener walking along a parallel line hears loud and quiet positions alternately. With two slits in front of a microwave transmitter, a small receiver finds maxima and minima as it moves along a line. And with light, the result is **Young's double-slit experiment**."
+    },
+    {
+      "heading": "Young's double-slit experiment",
+      "body": "Light of a single wavelength (monochromatic) from a laser is shone onto two narrow parallel slits a distance a apart (measured from the centre of one slit to the centre of the other). Each slit diffracts the light, spreading it widely, so the beams from the two slits overlap on a screen a distance D beyond the slits. Alternating bright and dark **fringes** appear on the screen.\n\nThe slits act as two coherent sources, because they receive the same wavefront. At a point P at a distance y from the centre line, the two paths differ by about a y ÷ D when the angles are small (D much greater than a). A bright fringe forms where this path difference is nλ, so y = n λ D ÷ a. Neighbouring bright fringes are therefore a constant distance apart, the fringe spacing x:\n\n**x = λ D ÷ a**, which gives **λ = a x ÷ D**\n\nAs an example, light of 600 nm through slits 0.50 mm apart, with a screen 2.0 m away, gives fringes 2.4 mm apart, close enough together to need measuring with care. The formula is valid when a and x are much smaller than D. The fringe spacing is the distance between the centres of adjacent bright fringes (or adjacent dark fringes), so the distance across N consecutive bright fringes covers N − 1 spacings."
+    },
+    {
+      "heading": "Changing the set-up, and white light",
+      "body": "From x = λ D ÷ a:\n\n- Increasing the **wavelength** spreads the fringes: red fringes are wider apart than blue.\n- Increasing the **slit separation** a brings the fringes closer together.\n- Increasing the **distance** D to the screen spreads the fringes further apart.\n\nThe central fringe is at the point equally far from both slits, where the path difference is zero for every wavelength. If **white light** is used, every colour has its maximum at the centre, so the central fringe is white. On either side the maxima for different colours fall at different places, because x is proportional to λ. Each side shows coloured fringes with violet (shortest wavelength) nearest the centre and red furthest from it. After a few orders the colours overlap and wash out into a pale background, so only a few coloured fringes are visible.\n\nIn practice, slit separations are a fraction of a millimetre and the fringe spacing is only a few millimetres. Measure across many fringes and divide, to reduce the percentage uncertainty. The separation a is usually the quantity with the largest percentage uncertainty. Laser light is bright, coherent and monochromatic, but it must never be looked into directly, as it can damage the retina permanently."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Fringe spacing from a laser",
+      "problem": "Laser light of wavelength 633 nm passes through two slits 0.50 mm apart. The screen is 2.4 m from the slits. Calculate the fringe spacing.",
+      "steps": [
+        "λ = 633 × 10⁻⁹ m, a = 0.50 × 10⁻³ m and D = 2.4 m",
+        "x = λ D ÷ a = 633 × 10⁻⁹ × 2.4 ÷ (0.50 × 10⁻³)",
+        "x = 3.04 × 10⁻³ m = 3.0 mm"
+      ],
+      "answer": "3.0 mm"
+    },
+    {
+      "title": "Wavelength from measured fringes",
+      "problem": "In a double-slit experiment the slits are 0.40 mm apart and the screen is 1.50 m away. The distance across 10 fringe spacings is measured as 18.0 mm. Calculate the wavelength of the light.",
+      "steps": [
+        "x = 18.0 ÷ 10 = 1.80 mm = 1.80 × 10⁻³ m",
+        "λ = a x ÷ D = 0.40 × 10⁻³ × 1.80 × 10⁻³ ÷ 1.50",
+        "λ = 4.8 × 10⁻⁷ m = 480 nm (blue light)"
+      ],
+      "answer": "480 nm"
+    }
+  ],
+  "mistakes": [
+    "Counting fringes instead of spacings: six bright fringes are 6 × x wide. → Six bright fringes in a row span only 5 spacings. Divide the distance across them by 5.",
+    "Using the slit width as a in x = λ D ÷ a. → a is the separation of the slits, measured between their centres. The width of each slit affects only how much each one diffracts.",
+    "Forgetting to convert mm and nm to m. → Convert every length to metres first: 0.50 mm = 5.0 × 10⁻⁴ m and 600 nm = 6.0 × 10⁻⁷ m.",
+    "Destructive interference destroys energy. → Energy is not lost. It is redistributed, and the energy missing from the dark fringes appears in the bright ones.",
+    "Two ordinary lamps can give interference fringes. → The lamps are not coherent. Their phase difference changes randomly, so no steady pattern forms. Light from one source must be split in two.",
+    "In white light the red fringe is nearest the centre. → The central fringe is white. Violet fringes are nearest the centre and red is furthest, because the fringe spacing is proportional to the wavelength."
+  ],
+  "glossary": [
+    {
+      "term": "principle of superposition",
+      "definition": "When two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point.",
+      "markScheme": "Say that the resultant displacement is the sum of the individual displacements (vector sum, taking direction into account)."
+    },
+    {
+      "term": "coherent sources",
+      "definition": "Sources that emit waves with a constant phase difference between them, and therefore with the same frequency.",
+      "markScheme": "Say \"constant phase difference\". \"Same frequency\" alone is not enough, and \"in phase\" is not required."
+    },
+    {
+      "term": "path difference",
+      "definition": "The difference in the distances travelled by two waves from their sources to the point where they meet.",
+      "markScheme": "Give it as a difference in distance and relate it to the wavelength, for example nλ for constructive interference."
+    },
+    {
+      "term": "constructive interference",
+      "definition": "Interference in which two waves arrive in phase, so that their displacements add to give a larger amplitude.",
+      "markScheme": "Say the waves arrive in phase (path difference of a whole number of wavelengths for sources in phase)."
+    },
+    {
+      "term": "destructive interference",
+      "definition": "Interference in which two waves arrive in antiphase, so that their displacements cancel and the resultant amplitude is reduced, to zero if the amplitudes are equal.",
+      "markScheme": "Say the waves arrive in antiphase (path difference of an odd number of half-wavelengths for sources in phase)."
+    },
+    {
+      "term": "fringe spacing",
+      "definition": "The distance between the centres of adjacent bright fringes (or adjacent dark fringes) in an interference pattern, x = λ D ÷ a.",
+      "markScheme": "Say adjacent bright (or dark) fringe centres, and give x = λ D ÷ a with a as the slit separation."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the wavelength of laser light with a double slit",
+    "steps": [
+      {
+        "do": "Mount a laser, a double slit of known separation a and a white screen in line on an optical bench, with the screen 2 to 3 m from the slits. Darken the room.",
+        "why": "A large distance D makes the fringes wide enough to measure accurately, and a darkened room makes the fringes easy to see."
+      },
+      {
+        "do": "Measure the distance D from the slits to the screen with a metre rule or tape, and record it with its uncertainty.",
+        "why": "D appears directly in x = λ D ÷ a, so any error in it is transferred to λ. A millimetre error on 2 m is a small percentage."
+      },
+      {
+        "do": "Record the slit separation a from the slide, or measure it with a travelling microscope.",
+        "why": "a is usually a fraction of a millimetre, so it has the largest percentage uncertainty, and a labelled value should be checked if possible."
+      },
+      {
+        "do": "Mark the centres of a row of bright fringes on the screen and measure the distance across, for example, 10 fringe spacings with a ruler. Divide by the number of spacings (not fringes) to find x.",
+        "why": "Measuring over many fringes reduces the percentage uncertainty in x, because the reading error is shared among all of them."
+      },
+      {
+        "do": "Repeat for four or five different distances D, and plot x against D. Draw the line of best fit through the origin.",
+        "why": "x is proportional to D, so the graph should be a straight line through the origin. This shows up any anomalous reading and averages the random errors."
+      },
+      {
+        "do": "Find the gradient of the line, which equals λ ÷ a, and calculate λ = a × gradient. Compare with the value on the laser.",
+        "why": "Using a gradient uses all the readings rather than a single one. Agreement within the uncertainty supports the wave model of light."
+      },
+      {
+        "do": "Never look directly into the laser beam, and stop stray reflections from shiny surfaces. Use a laser of class 2 (below 1 mW) or lower.",
+        "why": "A direct beam or a reflection can permanently damage the retina."
+      },
+      {
+        "do": "Evaluate the method: the fringe edges are fuzzy, so locating the centres is uncertain. Use a photograph with a scale or a travelling microscope for better precision.",
+        "why": "Locating the centre of each fringe by eye is the main source of random error, and the improvements reduce this uncertainty."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-interference-double-slit-01",
+      "type": "mcq",
+      "q": "Two coherent sources emit waves of wavelength λ that are in phase at the sources. At which path difference is there constructive interference?",
+      "options": [
+        "λ ÷ 2",
+        "λ",
+        "3λ ÷ 2",
+        "5λ ÷ 2"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Constructive interference needs the waves to arrive in phase, so the path difference must be a whole number of wavelengths. Path differences that are odd multiples of λ ÷ 2, such as λ ÷ 2, 3λ ÷ 2 and 5λ ÷ 2, give antiphase and destructive interference."
+    },
+    {
+      "id": "phy-as-interference-double-slit-02",
+      "type": "mcq",
+      "q": "Two coherent sources emit waves of wavelength 0.20 m in phase. A point P is 1.5 m from one source and 1.8 m from the other. What is observed at P?",
+      "options": [
+        "Constructive interference, because the path difference is a whole number of wavelengths",
+        "Destructive interference, because the path difference is a whole number of wavelengths",
+        "Constructive interference, because the path difference is greater than one wavelength",
+        "Destructive interference, because the path difference is an odd number of half-wavelengths"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The path difference is 0.30 m, which is 1.5 wavelengths, an odd number of half-wavelengths, so the waves arrive in antiphase. A whole number of wavelengths gives constructive interference, not destructive, and being larger than one wavelength has no significance by itself."
+    },
+    {
+      "id": "phy-as-interference-double-slit-03",
+      "type": "mcq",
+      "q": "In a double-slit experiment with a laser, which change increases the fringe spacing?",
+      "options": [
+        "Using light of a shorter wavelength",
+        "Increasing the separation of the slits",
+        "Moving the screen further from the slits",
+        "Using a brighter laser"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The fringe spacing is x = λ D ÷ a, so it increases with a longer wavelength, a larger screen distance D or a smaller slit separation a. A brighter laser changes the brightness only, and the other two changes reduce the spacing."
+    },
+    {
+      "id": "phy-as-interference-double-slit-04",
+      "type": "mcq",
+      "q": "In a double-slit experiment the slit separation is halved, the distance to the screen is doubled and the wavelength is changed from 400 nm to 800 nm. By what factor does the fringe spacing change?",
+      "options": [
+        "It becomes 8 times larger",
+        "It becomes 4 times larger",
+        "It becomes 2 times larger",
+        "It is unchanged"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Since x = λ D ÷ a, each change multiplies x by 2: halving a (×2), doubling D (×2) and doubling λ (×2), so the overall factor is 2 × 2 × 2 = 8. A factor of 2 or 4 counts only some of the changes."
+    },
+    {
+      "id": "phy-as-interference-double-slit-05",
+      "type": "numeric",
+      "q": "Light of wavelength 590 nm passes through two slits 0.30 mm apart. The screen is 1.8 m from the slits. Calculate the fringe spacing, in millimetres (mm).",
+      "answer": 3.54,
+      "unit": "mm",
+      "units": [
+        "millimetres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "x = λ D ÷ a = 590 × 10⁻⁹ × 1.8 ÷ (0.30 × 10⁻³)",
+        "x = 3.54 × 10⁻³ m",
+        "x = 3.5 mm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the fringe spacing with the wavelength, the slit separation and the distance to the screen?",
+        "Convert nm and mm to metres."
+      ],
+      "why": "Convert every length to metres, apply x = λ D ÷ a and then convert the answer to millimetres. Forgetting to convert the lengths to metres would make the answer wrong by a factor of 1000 or more."
+    },
+    {
+      "id": "phy-as-interference-double-slit-06",
+      "type": "numeric",
+      "q": "In a double-slit experiment six bright fringes in a row are observed on a screen 1.5 m from the slits, and the distance from the centre of the first to the centre of the sixth is 9.0 mm. The slits are 0.50 mm apart. Calculate the wavelength of the light, in nanometres (nm).",
+      "answer": 600.0,
+      "unit": "nm",
+      "units": [
+        "nanometres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Six fringes in a row span 5 spacings, so x = 9.0 ÷ 5 = 1.8 mm",
+        "λ = a x ÷ D = 0.50 × 10⁻³ × 1.8 × 10⁻³ ÷ 1.5",
+        "λ = 6.0 × 10⁻⁷ m = 600 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many fringe spacings lie between the first and the sixth bright fringe?",
+        "Rearrange x = λ D ÷ a to find λ."
+      ],
+      "why": "The trap is the number of spacings: six fringes make five spacings, not six. Then λ = a x ÷ D with all lengths in metres. Using six spacings would give 500 nm."
+    },
+    {
+      "id": "phy-as-interference-double-slit-07",
+      "type": "numeric",
+      "q": "Red light of wavelength 650 nm passes through a double slit and forms fringes 4.0 mm apart on a screen 3.0 m away. Calculate the separation of the slits, in millimetres (mm).",
+      "answer": 0.4875,
+      "unit": "mm",
+      "units": [
+        "millimetres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "a = λ D ÷ x = 650 × 10⁻⁹ × 3.0 ÷ (4.0 × 10⁻³)",
+        "a = 4.875 × 10⁻⁴ m",
+        "a = 0.488 mm"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make a the subject of x = λ D ÷ a."
+      ],
+      "why": "Rearrange x = λ D ÷ a for a. The slit separation is about half a millimetre, which is typical for a school double slit."
+    },
+    {
+      "id": "phy-as-interference-double-slit-08",
+      "type": "numeric",
+      "q": "Two loudspeakers 1.0 m apart emit sound of frequency 1700 Hz in phase. The speed of sound is 340 m s⁻¹. A listener walks along a straight line parallel to the line joining the loudspeakers, 10 m away from it, and hears loud and quiet positions alternately. Calculate the distance between successive loud positions. Assume small angles.",
+      "answer": 2.0,
+      "unit": "m",
+      "units": [
+        "metres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "λ = v ÷ f = 340 ÷ 1700 = 0.20 m",
+        "Fringe spacing x = λ D ÷ a = 0.20 × 10 ÷ 1.0",
+        "x = 2.0 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the wavelength of the sound first.",
+        "Treat the loudspeakers as the two slits: x = λ D ÷ a."
+      ],
+      "why": "The loudspeakers act as two coherent sources, so the double-slit formula applies. First find the wavelength from the speed and frequency, then the spacing x = λ D ÷ a, which comes to 2.0 m."
+    },
+    {
+      "id": "phy-as-interference-double-slit-09",
+      "type": "numeric",
+      "q": "Two coherent sources emit sound waves in phase, each of frequency 850 Hz. The speed of sound is 340 m s⁻¹. A point P is 2.35 m from one source and 2.60 m from the other. Calculate the phase difference, in radians, between the two waves at P.",
+      "answer": 3.9269908169872414,
+      "unit": "rad",
+      "units": [
+        "radians"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = v ÷ f = 340 ÷ 850 = 0.40 m",
+        "Path difference = 2.60 − 2.35 = 0.25 m",
+        "Phase difference = 2π × 0.25 ÷ 0.40 = 3.93 rad (5π ÷ 4)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the wavelength first.",
+        "Phase difference = 2π × path difference ÷ λ."
+      ],
+      "why": "Convert the path difference into a fraction of a wavelength (0.25 ÷ 0.40 = 0.625) and multiply by 2π. P is neither a maximum nor a minimum, as 0.625 cycles is not a whole or a half number."
+    },
+    {
+      "id": "phy-as-interference-double-slit-10",
+      "type": "short",
+      "q": "Explain what is meant by coherent sources, and explain why two filament lamps cannot be used as the sources in a demonstration of interference of light.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Coherent sources have a constant phase difference (and so the same frequency).",
+          "any": [
+            "constant phase",
+            "fixed phase",
+            "same frequency",
+            "steady phase",
+            "constant phase difference"
+          ]
+        },
+        {
+          "text": "The atoms in a filament lamp emit light in short bursts with random phase, so the phase difference between two lamps changes randomly and rapidly.",
+          "any": [
+            "random",
+            "irregular",
+            "changes",
+            "bursts",
+            "independent",
+            "not constant",
+            "varies",
+            "different phase"
+          ]
+        },
+        {
+          "text": "So the positions of the maxima and minima keep changing, and no steady interference pattern can be seen (the eye sees uniform brightness).",
+          "any": [
+            "no steady",
+            "no stable",
+            "no pattern",
+            "no fringes",
+            "uniform",
+            "average",
+            "move",
+            "cannot see",
+            "not observed",
+            "not visible"
+          ]
+        }
+      ],
+      "model": "Coherent sources emit waves with a constant phase difference, which means the same frequency. In a filament lamp the atoms emit light in short bursts of random phase, so the phase difference between two lamps changes irregularly and very rapidly. The places where the light adds and cancels keep moving, so no steady pattern of fringes can be seen.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas are needed: the definition, the random changing phase of lamp light, and the consequence of no steady pattern. Saying only that the lamps are \"not in phase\" misses the point, because coherent sources need not be in phase."
+    },
+    {
+      "id": "phy-as-interference-double-slit-11",
+      "type": "short",
+      "q": "White light is used instead of monochromatic light in a double-slit experiment. Describe and explain what is seen on the screen.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "The central fringe is white because all wavelengths have zero path difference there and so all have a maximum at the centre.",
+          "any": [
+            "white",
+            "central",
+            "all colours",
+            "all wavelengths",
+            "zero path difference",
+            "centre"
+          ]
+        },
+        {
+          "text": "On each side there are coloured fringes, because the fringe spacing is proportional to the wavelength (x = λ D ÷ a), so each colour has its maxima in a different place.",
+          "any": [
+            "coloured",
+            "colours",
+            "spectra",
+            "spectrum",
+            "different positions",
+            "different places",
+            "proportional to the wavelength",
+            "x = λ",
+            "λ d"
+          ]
+        },
+        {
+          "text": "Violet (the shortest wavelength) is nearest the centre of each coloured fringe and red (the longest) is furthest from it.",
+          "any": [
+            "violet",
+            "blue",
+            "red",
+            "shortest wavelength",
+            "longest wavelength"
+          ]
+        },
+        {
+          "text": "Only a few coloured fringes are visible, as further out the colours overlap and wash out.",
+          "any": [
+            "overlap",
+            "wash",
+            "few",
+            "merge",
+            "blur",
+            "pale",
+            "fade"
+          ]
+        }
+      ],
+      "model": "The central fringe is white, because at the centre the path difference is zero for every wavelength, so all the colours have a maximum there. On each side are a few coloured fringes, because the fringe spacing depends on the wavelength: violet, with the shortest wavelength, lies nearest the centre of each fringe and red furthest from it. Further from the centre the colours overlap and blur into a pale background.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "One mark each: white centre with the reason, coloured fringes because x is proportional to λ, the order of the colours, and the overlap further out. Many students put red closest to the centre."
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "phy-a2-blackbody-stellar-radii",
+  "title": "Black-body radiation and stellar radii",
+  "level": "a2",
+  "summary": "Use Wien's displacement law and the Stefan–Boltzmann law to find the temperatures, luminosities and radii of stars, and judge how well a star behaves like a black body.",
+  "sections": [
+    {
+      "heading": "Black bodies and their spectra",
+      "body": "A **black body** is an idealised object that absorbs all the electromagnetic radiation that falls on it, at every wavelength, and that emits radiation at every wavelength according to its temperature alone. Its radiation is a smooth, continuous spectrum, and the shape of that spectrum depends only on the temperature, not on the material, the size or the colour.\n\nTwo features of the spectrum matter. First, it has a peak at a wavelength that gets shorter as the temperature rises: a warm human body (about 310 K) peaks in the infrared at roughly 9 µm, a filament lamp peaks in the near infrared, and the Sun, at about 5800 K, peaks near 500 nm in the visible. Second, at every wavelength a hotter body emits more, and the total power emitted per square metre of surface rises very steeply with temperature. The area under the spectrum curve is that total.\n\nReal stars are not perfect black bodies, but they are close enough for the rough work in this concept. A star's light comes from a dense, hot layer called the photosphere, which radiates a spectrum very like a black body's."
+    },
+    {
+      "heading": "Wien's displacement law",
+      "body": "The wavelength at which the spectrum peaks, λmax, is inversely proportional to the absolute temperature T:\n\n**λmax × T = 2.90 × 10⁻³ m K**\n\nThe constant is often quoted as 2.898 × 10⁻³ m K; this concept uses 2.90 × 10⁻³ in calculations. T must be in kelvin, and λmax in metres, so a wavelength in nanometres is multiplied by 10⁻⁹ first.\n\nThis gives astronomers a thermometer that works at any distance. Measure a star's spectrum, find the wavelength where it peaks, and divide: a star peaking at 290 nm has T = 2.90 × 10⁻³ ÷ 290 × 10⁻⁹ = 10 000 K, and appears blue-white, because most of its visible light is at the blue end. A cool red giant that peaks at 830 nm, just beyond the red end of the visible spectrum, has T of about 3500 K and appears red because the red end of the visible range holds more of its light than the blue end.\n\nA warning: the law gives the temperature from where the peak lies, not from how bright the star is. A faint star and a brilliant star with the same peak wavelength have the same surface temperature."
+    },
+    {
+      "heading": "The Stefan–Boltzmann law",
+      "body": "The power radiated per unit surface area of a black body is proportional to the fourth power of its thermodynamic temperature. For a whole sphere of radius r and surface area 4π r², the total power is the luminosity:\n\n**L = 4π r² σ T⁴**\n\nwhere σ is the Stefan–Boltzmann constant, 5.67 × 10⁻⁸ W m⁻² K⁻⁴. The equation has two scaling rules worth remembering. Luminosity is proportional to r², so doubling the radius at a fixed temperature gives four times the luminosity. It is proportional to T⁴, so doubling the temperature at a fixed radius gives 2⁴ = 16 times the luminosity. A change in temperature has a much bigger effect than a change in size.\n\nThis explains why stars of the same temperature can have wildly different luminosities. A red giant and a red dwarf may have the same surface temperature, but the giant can have a surface area up to a million times larger, so its luminosity can be that much larger too. In the same way a white dwarf is hot but faint because its radius is only about that of the Earth."
+    },
+    {
+      "heading": "Finding the radius of a star",
+      "body": "A star is too far away for its size to be measured directly, but its radius can be worked out from two quantities that can be measured.\n\n- The luminosity L comes from the radiant flux F and the distance d, using L = 4π d² F (the rearranged inverse-square law).\n- The surface temperature T comes from the peak wavelength using Wien's law.\n\nRearranging the Stefan–Boltzmann law gives\n\n**r = √(L ÷ (4π σ T⁴))**\n\nIt is often easier to compare a star with the Sun. Dividing the star's L = 4π r² σ T⁴ by the Sun's gives\n\n**L ÷ L☉ = (r ÷ r☉)² × (T ÷ T☉)⁴**\n\nso that σ and the 4π cancel. With the Sun's radius 6.96 × 10⁸ m and temperature about 5800 K, a star twice as hot and three times the radius has a luminosity of 9 × 16 = 144 times the Sun's. This route needs no constants, and it works for any ratio of luminosity, radius or temperature. In every case check the answer is sensible: a main-sequence star has a radius of order 10⁸ to 10¹⁰ m, a red giant 10¹⁰ to 10¹² m and a white dwarf of order 10⁶ m."
+    },
+    {
+      "heading": "How good is the black-body model?",
+      "body": "A star's spectrum is not exactly a black-body curve. The outer layers of the star are cooler than the photosphere and absorb light at certain wavelengths, so dark absorption lines are cut into the curve. The star has no sharp surface, so its \"radius\" and \"temperature\" are the values for the photosphere. The temperature from Wien's law is therefore an estimate, and it is usually described as an effective surface temperature: the temperature of the black body that would radiate the same total power per unit area.\n\nOther effects add to the uncertainty. Dust between the star and the Earth scatters blue light more than red, which moves the apparent peak to a longer wavelength and makes the star look cooler than it is. A hot star radiates much of its light in the ultraviolet, which the atmosphere blocks, so its peak is hard to locate from the ground and is measured from space. Any error in the distance carries into L and then into the radius. Since r depends on √L and 1 ÷ T², an error in T is doubled in the radius, and the temperature is the quantity to measure most carefully."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Temperature and radius from a spectrum and a luminosity",
+      "problem": "The spectrum of a star peaks at a wavelength of 580 nm and its luminosity is 2.3 × 10²⁷ W. Calculate the surface temperature and the radius. (Wien constant 2.90 × 10⁻³ m K; σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+      "steps": [
+        "T = 2.90 × 10⁻³ ÷ λmax = 2.90 × 10⁻³ ÷ (580 × 10⁻⁹) = 5000 K",
+        "r² = L ÷ (4π σ T⁴)",
+        "4π σ T⁴ = 4π × 5.67 × 10⁻⁸ × (5000)⁴ = 4.45 × 10⁸ W m⁻²",
+        "r² = 2.3 × 10²⁷ ÷ 4.45 × 10⁸ = 5.16 × 10¹⁸ m²",
+        "r = 2.27 × 10⁹ m, about 3.3 times the radius of the Sun"
+      ],
+      "answer": "T = 5000 K; r = 2.27 × 10⁹ m"
+    },
+    {
+      "title": "Comparing two stars",
+      "problem": "Star P has twice the radius of star Q and half its surface temperature. Calculate the ratio of the luminosity of P to the luminosity of Q.",
+      "steps": [
+        "L ∝ r² T⁴",
+        "L(P) ÷ L(Q) = (r(P) ÷ r(Q))² × (T(P) ÷ T(Q))⁴",
+        "L(P) ÷ L(Q) = 2² × (½)⁴ = 4 × 1/16",
+        "L(P) ÷ L(Q) = 1/4"
+      ],
+      "answer": "P is one quarter as luminous as Q"
+    }
+  ],
+  "mistakes": [
+    "Using the temperature in °C in Wien's law or the Stefan–Boltzmann law. → Both laws need the absolute (kelvin) temperature. A surface at 27 °C is 300 K, not 27 K.",
+    "Doubling the temperature doubles the luminosity. → L ∝ T⁴, so doubling T gives 16 times the luminosity. If the radius also changes, multiply by the r² factor as well.",
+    "Forgetting the square root when finding the radius, or taking T⁴ out as T. → r = √(L ÷ (4π σ T⁴)). A radius far larger than 10¹² m means the square root was missed.",
+    "A hotter star always has a greater luminosity. → Luminosity depends on both T⁴ and r². A hot white dwarf is much fainter than a cool red giant because its surface area is vastly smaller.",
+    "A star whose spectrum peaks at 830 nm, beyond the red end of the visible range, gives out no visible light. → The peak is only where the curve is highest, and the curve is broad. Such a star still emits plenty of visible light, with more red than blue, so it looks red."
+  ],
+  "glossary": [
+    {
+      "term": "black body",
+      "definition": "An idealised object that absorbs all radiation falling on it and emits a continuous spectrum whose shape depends only on its temperature.",
+      "markScheme": "Include \"absorbs all wavelengths\" (a perfect absorber) and \"emission depends only on temperature\". \"An object that looks black\" is not enough."
+    },
+    {
+      "term": "Wien's displacement law",
+      "definition": "The wavelength at which a black body's spectrum peaks is inversely proportional to its absolute temperature: λmax T = 2.90 × 10⁻³ m K.",
+      "markScheme": "State the inverse proportionality for λmax and T in kelvin, and give the constant with the unit m K if a value is asked for."
+    },
+    {
+      "term": "Stefan–Boltzmann law",
+      "definition": "The total power radiated by a black body is proportional to its surface area and to the fourth power of its absolute temperature: L = 4π r² σ T⁴ for a sphere.",
+      "markScheme": "Say \"fourth power of the (absolute) temperature\" and \"surface area\". Saying only that power increases with temperature does not earn the mark."
+    },
+    {
+      "term": "effective temperature",
+      "definition": "The temperature of the black body that would emit the same power per unit area as the star's surface.",
+      "markScheme": "Compare with an equivalent black body that radiates the same total power per unit area. \"The temperature in the middle\" is wrong."
+    },
+    {
+      "term": "photosphere",
+      "definition": "The visible surface layer of a star from which most of the light we receive is emitted.",
+      "markScheme": "It is the layer from which light escapes into space; it is not a solid surface."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-blackbody-stellar-radii-01",
+      "type": "mcq",
+      "q": "Which statement describes an ideal black body?",
+      "options": [
+        "It appears black at every temperature because it emits no visible light",
+        "It reflects all radiation, so its spectrum depends on the colour of its surface",
+        "It absorbs all the radiation that falls on it, and the spectrum it emits depends only on its temperature",
+        "It emits only infrared radiation, whatever its temperature"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A black body is a perfect absorber, and for that reason also an ideal emitter whose spectrum is fixed by its temperature. A glowing hot black body emits visible light, so it does not look black."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-02",
+      "type": "mcq",
+      "q": "The surface temperature of a star is doubled while its radius stays the same. By what factor does its luminosity increase?",
+      "options": [
+        "2",
+        "16",
+        "4",
+        "8"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "L is proportional to T⁴ and 2⁴ = 16. A factor of 4 comes from using T² instead of T⁴, and 2 from assuming a direct proportion."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-03",
+      "type": "mcq",
+      "q": "Star A and star B have the same luminosity. The spectrum of A peaks at half the wavelength of the spectrum of B. How does the radius of A compare with the radius of B?",
+      "options": [
+        "The radius of A is half that of B",
+        "The radius of A is twice that of B",
+        "The radius of A is four times that of B",
+        "The radius of A is one quarter of that of B"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Half the peak wavelength means twice the temperature, which makes T⁴ sixteen times bigger. For the same luminosity r² must be sixteen times smaller, so r is four times smaller. Choosing a half comes from forgetting the fourth power and the square root."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-04",
+      "type": "numeric",
+      "q": "The spectrum of a hot star peaks at a wavelength of 290 nm. Calculate the surface temperature of the star in kelvin. (Wien constant = 2.90 × 10⁻³ m K)",
+      "answer": 10000.0,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "λmax T = 2.90 × 10⁻³ m K",
+        "T = 2.90 × 10⁻³ ÷ (290 × 10⁻⁹)",
+        "T = 1.0 × 10⁴ K"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use λmax × T = constant.",
+        "Change nanometres into metres."
+      ],
+      "why": "Convert 290 nm to 2.90 × 10⁻⁷ m, then divide the Wien constant by it. Leaving the wavelength in nanometres gives an answer 10⁹ times too small."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-05",
+      "type": "numeric",
+      "q": "A white dwarf has a radius of 5.8 × 10⁶ m and a surface temperature of 25 000 K. Calculate its luminosity. (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) Give your answer in standard form.",
+      "answer": 9.362868950539576e+24,
+      "unit": "W",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "L = 4π r² σ T⁴",
+        "4π r² = 4π × (5.8 × 10⁶)² = 4.23 × 10¹⁴ m²",
+        "σ T⁴ = 5.67 × 10⁻⁸ × (2.5 × 10⁴)⁴ = 2.21 × 10¹⁰ W m⁻²",
+        "L = 4.23 × 10¹⁴ × 2.21 × 10¹⁰ = 9.36 × 10²⁴ W"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The surface area of a sphere is 4π r².",
+        "Take care to raise the whole temperature to the fourth power."
+      ],
+      "why": "Find the surface area, then multiply by the power per unit area σ T⁴. The result is only about 2 % of the Sun's luminosity even though the star is hotter than the Sun, because its surface area is tiny."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-06",
+      "type": "numeric",
+      "q": "A red giant has a luminosity of 1.7 × 10²⁹ W and a surface temperature of 3900 K. Calculate its radius. (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+      "answer": 32114324040.150524,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "r² = L ÷ (4π σ T⁴)",
+        "4π σ T⁴ = 4π × 5.67 × 10⁻⁸ × (3900)⁴ = 1.65 × 10⁸ W m⁻²",
+        "r² = 1.7 × 10²⁹ ÷ 1.65 × 10⁸ = 1.03 × 10²¹ m²",
+        "r = 3.21 × 10¹⁰ m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make r the subject of L = 4π r² σ T⁴.",
+        "Calculate 4π σ T⁴ first, then divide L by it.",
+        "Take the square root at the end."
+      ],
+      "why": "Rearrange the Stefan–Boltzmann law for r², then take the square root. The result, about 3 × 10¹⁰ m, is about 46 times the radius of the Sun, which is sensible for a red giant."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-07",
+      "type": "numeric",
+      "q": "The spectrum of a red supergiant peaks at 830 nm and its luminosity is 7.7 × 10²⁹ W. Calculate the radius of the star. (Wien constant = 2.90 × 10⁻³ m K; σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+      "answer": 85154791531.94716,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T = 2.90 × 10⁻³ ÷ (830 × 10⁻⁹) = 3494 K",
+        "4π σ T⁴ = 4π × 5.67 × 10⁻⁸ × (3494)⁴ = 1.06 × 10⁸ W m⁻²",
+        "r² = L ÷ (4π σ T⁴) = 7.25 × 10²¹ m²",
+        "r = 8.52 × 10¹⁰ m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First use Wien's law to find T.",
+        "Then rearrange L = 4π r² σ T⁴ for r.",
+        "Do not round T until the end."
+      ],
+      "why": "Two laws are needed in sequence: Wien's law for the temperature, then the Stefan–Boltzmann law for the radius. Keeping the unrounded temperature in the calculator matters because T is raised to the fourth power."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-08",
+      "type": "numeric",
+      "q": "A star has a radius three times that of the Sun and a surface temperature of 12 000 K. The Sun's surface temperature is 5800 K. How many times greater than the Sun's is the luminosity of the star?",
+      "answer": 164.91323816135318,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "L ÷ L☉ = (r ÷ r☉)² × (T ÷ T☉)⁴",
+        "L ÷ L☉ = 3² × (12 000 ÷ 5800)⁴",
+        "L ÷ L☉ = 9 × 18.32 = 165"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the star's L = 4π r² σ T⁴ by the Sun's.",
+        "The constants cancel."
+      ],
+      "why": "Both ratios are needed, with the radius squared and the temperature to the fourth power. Cubing the radius, or using only the temperature ratio, are the usual slips."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-09",
+      "type": "short",
+      "q": "Describe how the radius of a distant star can be determined from observations of the star.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Find the wavelength at which the spectrum peaks and use Wien's law to find the surface temperature.",
+          "any": [
+            "wien",
+            "peak wavelength",
+            "λmax",
+            "wavelength at which"
+          ]
+        },
+        {
+          "text": "Measure the flux received and the distance, and use L = 4π d² F to find the luminosity.",
+          "any": [
+            "measure the flux",
+            "radiant flux",
+            "measure the intensity",
+            "apparent brightness",
+            "4π d²",
+            "4πd²",
+            "l = 4π d²"
+          ]
+        },
+        {
+          "text": "Use L = 4π r² σ T⁴ rearranged for r to find the radius.",
+          "any": [
+            "stefan",
+            "4π r²",
+            "4πr²",
+            "σ t⁴",
+            "σt⁴"
+          ]
+        }
+      ],
+      "model": "Measure the spectrum and find the peak wavelength, then use Wien's law to obtain the surface temperature. Measure the radiant flux and the distance and use L = 4π d² F to find the luminosity. Then rearrange the Stefan–Boltzmann law, L = 4π r² σ T⁴, to give r = √(L ÷ (4π σ T⁴)).",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three marks are temperature from the spectrum, luminosity from flux and distance, and the radius from the Stefan–Boltzmann law. Candidates often leave out how the luminosity is found."
+    },
+    {
+      "id": "phy-a2-blackbody-stellar-radii-10",
+      "type": "short",
+      "q": "Suggest three reasons why the surface temperature found by applying Wien's law to a star's spectrum is only approximate.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A star is not a perfect black body: its spectrum has absorption lines (from cooler outer layers) and does not follow the ideal curve exactly.",
+          "any": [
+            "not a perfect black body",
+            "absorption line",
+            "not an ideal",
+            "cooler outer",
+            "outer layer"
+          ]
+        },
+        {
+          "text": "Interstellar dust scatters blue light more than red (or absorbs some wavelengths), shifting the apparent peak to a longer wavelength so T seems too low.",
+          "any": [
+            "dust",
+            "scatter",
+            "reddening",
+            "interstellar"
+          ]
+        },
+        {
+          "text": "The peak is broad and hard to locate precisely (or lies in the ultraviolet where the Earth's atmosphere blocks it).",
+          "any": [
+            "broad",
+            "locate",
+            "ultraviolet",
+            "atmosphere blocks",
+            "difficult to find"
+          ]
+        }
+      ],
+      "model": "A star is not a perfect black body, because its cooler outer atmosphere absorbs at particular wavelengths and distorts the curve. Dust between the star and the observer scatters blue light more than red, which moves the apparent peak to a longer wavelength and makes the star seem cooler. The peak itself is broad and, for hot stars, lies in the ultraviolet where the atmosphere blocks the radiation, so it is difficult to locate precisely.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each reason earns one mark. Answers that say only that the measurement is \"not accurate\" give no physics."
+    }
+  ]
+}

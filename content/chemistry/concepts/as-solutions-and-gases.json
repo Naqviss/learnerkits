@@ -1,0 +1,365 @@
+{
+  "id": "as-solutions-and-gases",
+  "title": "Concentration, titration and gas calculations",
+  "level": "as",
+  "summary": "Calculate concentrations in mol dm⁻³ and g dm⁻³, work through titrations and back titrations (including 1 : 2 ratios), use Avogadro's law and 24 dm³ mol⁻¹ for gas volumes, and carry out dilutions and serial dilutions.",
+  "sections": [
+    {
+      "heading": "Concentration and its units",
+      "body": "The **concentration** of a solution tells you how much solute is dissolved in a given volume. At AS level it is measured in mol dm⁻³ (amount of solute per cubic decimetre of solution) or g dm⁻³ (mass of solute per cubic decimetre).\n\n- amount n = c × V, with c in mol dm⁻³ and V in dm³\n- c = n ÷ V\n- concentration in g dm⁻³ = concentration in mol dm⁻³ × molar mass\n- V in dm³ = V in cm³ ÷ 1000\n\nThe conversion from cm³ to dm³ is the commonest source of arithmetic slips. 25.0 cm³ is 0.0250 dm³, so 25.0 cm³ of a 0.100 mol dm⁻³ solution holds 0.0250 × 0.100 = 2.50 × 10⁻³ mol. A shortcut is to multiply the concentration by the volume in cm³ and divide by 1000, which gives the same answer.\n\nThe volume in the equation is the volume of the **solution**, not the volume of the water added. That is why a standard solution is made up to the mark in a volumetric flask rather than by adding a fixed volume of water."
+    },
+    {
+      "heading": "Titration: method and calculation",
+      "body": "In a **titration** a solution of known concentration (the standard) is added from a burette to a measured volume of another solution, usually 25.0 cm³ delivered by a pipette, until the indicator shows the **end-point**. The volume added is the titre. The first run is a rough titration, to find the approximate end-point; accurate runs follow, adding drop by drop near the end, until two or more titres agree within 0.10 cm³ (concordant). The mean of the concordant titres is used. Methyl orange suits strong acid with strong or weak base, and phenolphthalein suits strong base with strong or weak acid; both give a sharp colour change at the right pH.\n\nThe calculation has the same five steps every time:\n\n- write the balanced equation\n- calculate the amount, in mol, of the solution whose volume and concentration are both known (n = cV)\n- use the equation ratio to find the amount of the other reactant\n- calculate the unknown concentration (c = n ÷ V), or the mass if that is asked\n- give the answer with its unit and the correct number of significant figures\n\nWatch for ratios other than 1 : 1. In H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, the acid reacts with twice as many moles of alkali: n(H₂SO₄) = n(NaOH) ÷ 2. In Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ it is n(Na₂CO₃) = n(HCl) ÷ 2."
+    },
+    {
+      "heading": "Back titration",
+      "body": "Some substances cannot be titrated directly: calcium carbonate is an insoluble solid that reacts slowly with acid, so you cannot add a solution until it just reacts and see a sharp end-point. A **back titration** gets round this in two stages:\n\n- add a known amount of acid, in excess, to the sample and allow the reaction to finish\n- titrate the **unreacted** acid with standard alkali\n\nThe amount of acid that reacted with the sample is the total acid added minus the amount found in the titration. Use that, with the ratio from the equation, to find the amount and then the mass of the sample. For an impure sample, the percentage purity is the calculated mass of the pure substance divided by the mass of the sample, times 100.\n\nThe common error is to calculate the acid in the titration and then treat it as if it were the acid that reacted with the sample. Draw a small flow chart: total acid in, minus acid left over, equals acid used up."
+    },
+    {
+      "heading": "Gas volumes and Avogadro's law",
+      "body": "**Avogadro's law** states that equal volumes of different gases, measured at the same temperature and pressure, contain the same number of molecules. It means that one mole of any gas occupies the same volume under the same conditions. At room temperature and pressure (rtp, 20 °C and 1 atm) the molar volume is 24 dm³ mol⁻¹, so:\n\n- amount of gas (mol) = volume in dm³ ÷ 24, or volume in cm³ ÷ 24 000\n- volume of gas (dm³) = amount × 24\n\nBecause volumes are proportional to moles for gases at the same temperature and pressure, the volumes in a gas equation are in the same ratio as the coefficients. In CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), 30 cm³ of methane needs 60 cm³ of oxygen and gives 30 cm³ of carbon dioxide, with no need to calculate moles.\n\nIn combustion volume problems, remember that water is a liquid after the gases are cooled to room temperature, so it does not contribute to the final gas volume. Any excess oxygen is still there. Carbon dioxide can be removed by shaking with sodium hydroxide solution, and the decrease in volume then equals the volume of CO₂ formed."
+    },
+    {
+      "heading": "Dilution and serial dilution",
+      "body": "Adding water to a solution does not change the amount of solute, so n = cV stays the same: c₁V₁ = c₂V₂, as long as both volumes use the same unit. If 25.0 cm³ of 2.00 mol dm⁻³ solution is made up to 500 cm³, the new concentration is 2.00 × 25.0 ÷ 500 = 0.100 mol dm⁻³. The ratio of final to initial volume is the **dilution factor**.\n\nIn a **serial dilution** each solution is made from the previous one by the same dilution, and the overall dilution factor is the product of all the steps. Taking 10.0 cm³ of a solution and making it up to 100.0 cm³ is a dilution factor of 10; repeating the process three times gives a factor of 10 × 10 × 10 = 1000. Serial dilution is used to make a range of low concentrations for a calibration graph, because weighing out a few milligrams of solid for each standard would be impractical and inaccurate.\n\nEach step adds a small error, because the pipette and flask have a tolerance, so the later solutions are less reliable than the early ones."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Concentration from a mass",
+      "problem": "5.30 g of anhydrous sodium carbonate, Na₂CO₃, is dissolved and made up to 250.0 cm³ of solution. Calculate the concentration in mol dm⁻³ and in g dm⁻³. (Ar: Na = 23.0, C = 12.0, O = 16.0)",
+      "steps": [
+        "Mr of Na₂CO₃ = 2 × 23.0 + 12.0 + 3 × 16.0 = 106.0",
+        "n = 5.30 ÷ 106.0 = 0.0500 mol",
+        "c = n ÷ V = 0.0500 ÷ 0.2500 = 0.200 mol dm⁻³",
+        "In g dm⁻³: 0.200 × 106.0 = 21.2 g dm⁻³"
+      ],
+      "answer": "0.200 mol dm⁻³ (21.2 g dm⁻³)"
+    },
+    {
+      "title": "A titration with a 1 : 2 ratio",
+      "problem": "25.0 cm³ of sulfuric acid is neutralised by 20.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide. Calculate the concentration of the acid. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+      "steps": [
+        "n(NaOH) = 0.0200 × 0.100 = 2.00 × 10⁻³ mol",
+        "From the equation, n(H₂SO₄) = 2.00 × 10⁻³ ÷ 2 = 1.00 × 10⁻³ mol",
+        "c(H₂SO₄) = 1.00 × 10⁻³ ÷ 0.0250 = 0.0400 mol dm⁻³"
+      ],
+      "answer": "0.0400 mol dm⁻³"
+    },
+    {
+      "title": "A back titration",
+      "problem": "2.00 g of impure calcium carbonate is added to 50.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid, which is in excess. The unreacted acid needs 28.0 cm³ of 0.500 mol dm⁻³ sodium hydroxide to neutralise it. Calculate the percentage purity of the calcium carbonate. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (Ar: Ca = 40.1, C = 12.0, O = 16.0)",
+      "steps": [
+        "Total HCl added = 0.0500 × 1.00 = 0.0500 mol",
+        "Unreacted HCl = n(NaOH) = 0.0280 × 0.500 = 0.0140 mol (the ratio is 1 : 1)",
+        "HCl that reacted with CaCO₃ = 0.0500 − 0.0140 = 0.0360 mol",
+        "n(CaCO₃) = 0.0360 ÷ 2 = 0.0180 mol; Mr = 100.1; mass = 0.0180 × 100.1 = 1.80 g",
+        "Purity = 1.80 ÷ 2.00 × 100 = 90.1%"
+      ],
+      "answer": "90.1% pure"
+    },
+    {
+      "title": "Serial dilution",
+      "problem": "A stock solution has a concentration of 0.500 mol dm⁻³. 10.0 cm³ of it is made up to 100.0 cm³ with water to make solution A. 10.0 cm³ of A is made up to 100.0 cm³ to make B, and 10.0 cm³ of B is made up to 100.0 cm³ to make C. Calculate the concentration of C.",
+      "steps": [
+        "Each step has a dilution factor of 100.0 ÷ 10.0 = 10.",
+        "A = 0.500 ÷ 10 = 0.0500 mol dm⁻³; B = 5.00 × 10⁻³ mol dm⁻³.",
+        "C = 5.00 × 10⁻³ ÷ 10 = 5.00 × 10⁻⁴ mol dm⁻³ (overall factor 1000)."
+      ],
+      "answer": "5.00 × 10⁻⁴ mol dm⁻³"
+    }
+  ],
+  "mistakes": [
+    "Using volumes in cm³ in c = n ÷ V without converting. → Convert to dm³ first (divide by 1000). 25.0 cm³ is 0.0250 dm³.",
+    "Ignoring the mole ratio in a titration. → Write the balanced equation first. In H₂SO₄ + 2NaOH the alkali moles are twice the acid moles, so divide by 2 to find n(H₂SO₄).",
+    "In a back titration, treating the titration result as the acid that reacted with the sample. → The titration measures the acid left over. Moles that reacted = moles added − moles left over.",
+    "Using the rough titre, or averaging titres that are not within 0.10 cm³. → The rough titre is discarded and only concordant results go into the mean.",
+    "Using 24 dm³ mol⁻¹ at a different temperature, or for a liquid or solid. → The 24 dm³ figure applies to gases at about 20 °C and 1 atm only.",
+    "Including liquid water in the volume of gas after a combustion. → At room temperature the water has condensed and takes up negligible volume, so count only the remaining gases."
+  ],
+  "glossary": [
+    {
+      "term": "concentration",
+      "definition": "The amount of solute dissolved in 1 dm³ of solution, measured in mol dm⁻³ (or the mass of solute per dm³, g dm⁻³).",
+      "markScheme": "State the units. Concentration is per volume of solution, not per volume of solvent."
+    },
+    {
+      "term": "standard solution",
+      "definition": "A solution of accurately known concentration.",
+      "markScheme": "Say \"known concentration\" and describe how it is made: weighing accurately, dissolving, transferring all the solution and making up to the mark in a volumetric flask."
+    },
+    {
+      "term": "end-point",
+      "definition": "The point in a titration at which the indicator changes colour, showing that the reactants have been mixed in the exact ratio of the equation.",
+      "markScheme": "Say that the indicator changes colour. \"Equivalence point\" is the exact stoichiometric point; in a good titration the two are very close."
+    },
+    {
+      "term": "concordant results",
+      "definition": "Titres that agree with each other within 0.10 cm³.",
+      "markScheme": "The standard figure is 0.10 cm³. Only concordant titres are averaged."
+    },
+    {
+      "term": "back titration",
+      "definition": "A titration in which a known excess of one reagent is added to the sample and the unreacted excess is then titrated.",
+      "markScheme": "Mention \"known excess\" and \"titrate the unreacted reagent\". Use for insoluble solids or slow reactions."
+    },
+    {
+      "term": "Avogadro's law",
+      "definition": "Equal volumes of all gases, at the same temperature and pressure, contain the same number of molecules.",
+      "markScheme": "Both conditions must be stated: the same temperature and the same pressure."
+    },
+    {
+      "term": "molar volume of a gas",
+      "definition": "The volume occupied by one mole of gas: 24 dm³ at room temperature and pressure.",
+      "markScheme": "Give the unit, dm³ mol⁻¹, and the conditions (about 20 °C and 1 atm)."
+    }
+  ],
+  "practical": {
+    "title": "Preparing a standard solution of sodium carbonate",
+    "steps": [
+      {
+        "do": "Weigh a clean, dry weighing bottle containing the solid, tip the solid into a beaker, and reweigh the bottle. The difference is the mass transferred (weighing by difference).",
+        "why": "No solid is lost on the weighing paper, and the mass of solid that actually went into the beaker is known exactly."
+      },
+      {
+        "do": "Add about 100 cm³ of distilled water to the beaker and stir with a glass rod until all the solid has dissolved.",
+        "why": "The solid must dissolve completely before the solution is made up, and using less than the final volume leaves room to rinse."
+      },
+      {
+        "do": "Pour the solution through a funnel into a 250.0 cm³ volumetric flask. Rinse the beaker, rod and funnel with distilled water and add every rinsing to the flask.",
+        "why": "Every trace of solute must reach the flask, otherwise the concentration is lower than calculated."
+      },
+      {
+        "do": "Add distilled water until the bottom of the meniscus rests on the graduation mark, adding the last few cm³ drop by drop with a dropping pipette at eye level.",
+        "why": "The volume must be exactly 250.0 cm³ for the concentration to be known, and reading at eye level avoids parallax error."
+      },
+      {
+        "do": "Stopper the flask and invert it several times.",
+        "why": "Mixing makes the concentration the same throughout the solution."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "as-solutions-and-gases-01",
+      "type": "mcq",
+      "q": "What volume of 0.200 mol dm⁻³ hydrochloric acid is needed to neutralise 20.0 cm³ of 0.100 mol dm⁻³ barium hydroxide, Ba(OH)₂? Ba(OH)₂ + 2HCl → BaCl₂ + 2H₂O",
+      "options": [
+        "20.0 cm³",
+        "10.0 cm³",
+        "40.0 cm³",
+        "5.0 cm³"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "n(Ba(OH)₂) = 0.0200 × 0.100 = 2.00 × 10⁻³ mol, so n(HCl) = 2 × 2.00 × 10⁻³ = 4.00 × 10⁻³ mol, and V = 4.00 × 10⁻³ ÷ 0.200 = 0.0200 dm³ = 20.0 cm³. Choosing 10.0 cm³ ignores the factor of two in the equation."
+    },
+    {
+      "id": "as-solutions-and-gases-02",
+      "type": "mcq",
+      "q": "10 cm³ of methane, CH₄, and 10 cm³ of ethane, C₂H₆, are each measured at the same temperature and pressure. Which statement is correct?",
+      "options": [
+        "They contain the same number of atoms",
+        "They have the same mass",
+        "They contain the same number of carbon atoms",
+        "They contain the same number of molecules"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Avogadro's law: equal volumes of gases at the same temperature and pressure contain the same number of molecules. Because ethane has more atoms in each molecule and a larger molar mass, the numbers of atoms, carbon atoms and the masses all differ."
+    },
+    {
+      "id": "as-solutions-and-gases-03",
+      "type": "mcq",
+      "q": "10.0 cm³ of ethane, C₂H₆, is burned in 100 cm³ of oxygen (an excess) and the mixture is cooled to room temperature, when water is a liquid. 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. What is the total volume of gas present after cooling?",
+      "options": [
+        "65 cm³",
+        "85 cm³",
+        "100 cm³",
+        "115 cm³"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "10.0 cm³ of ethane uses 35.0 cm³ of oxygen and makes 20.0 cm³ of carbon dioxide, so the gas left is 100 − 35 + 20 = 85 cm³ (65 cm³ O₂ and 20 cm³ CO₂). Choosing 115 cm³ counts the water as a gas, and 65 cm³ forgets the CO₂."
+    },
+    {
+      "id": "as-solutions-and-gases-04",
+      "type": "mcq",
+      "q": "Why is a back titration used to find the percentage of calcium carbonate in an impure sample of limestone?",
+      "options": [
+        "Back titrations do not need an indicator",
+        "Calcium carbonate is too soluble in water to weigh accurately",
+        "The solid is insoluble and reacts slowly with acid, so a known excess of acid is added and the unreacted acid is titrated",
+        "Calcium carbonate and acid react in a 1 : 1 ratio, which cannot be titrated directly"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Limestone does not dissolve and reacts too slowly for a clear end-point, so the carbonate is first reacted with a known excess of acid and the leftover acid is titrated. A back titration still needs an indicator, and CaCO₃ reacts 1 : 2 with HCl, not 1 : 1."
+    },
+    {
+      "id": "as-solutions-and-gases-05",
+      "type": "numeric",
+      "q": "Calculate the mass of anhydrous sodium carbonate, Na₂CO₃, needed to make 250.0 cm³ of a 0.100 mol dm⁻³ solution. (Ar: Na = 23.0, C = 12.0, O = 16.0)",
+      "answer": 2.65,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = c × V = 0.100 × 0.2500 = 0.0250 mol",
+        "Mr of Na₂CO₃ = 2 × 23.0 + 12.0 + 3 × 16.0 = 106.0",
+        "m = n × Mr = 0.0250 × 106.0 = 2.65 g"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "250.0 cm³ = 0.2500 dm³.",
+        "n = cV, then m = n × Mr."
+      ],
+      "why": "Convert the volume to dm³ before multiplying by the concentration. The mass is the amount of solute times its molar mass."
+    },
+    {
+      "id": "as-solutions-and-gases-06",
+      "type": "numeric",
+      "q": "25.0 cm³ of sulfuric acid is neutralised by 31.2 cm³ of 0.150 mol dm⁻³ sodium hydroxide. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the sulfuric acid in mol dm⁻³ to 3 significant figures.",
+      "answer": 0.0936,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(NaOH) = 0.0312 × 0.150 = 4.68 × 10⁻³ mol",
+        "n(H₂SO₄) = 4.68 × 10⁻³ ÷ 2 = 2.34 × 10⁻³ mol",
+        "c(H₂SO₄) = 2.34 × 10⁻³ ÷ 0.0250 = 0.0936 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find n(NaOH) first.",
+        "Divide by 2 for the acid."
+      ],
+      "why": "Use the NaOH to find the acid via the 2 : 1 ratio. Forgetting the division by 2 gives 0.187 mol dm⁻³, which is double the right answer."
+    },
+    {
+      "id": "as-solutions-and-gases-07",
+      "type": "numeric",
+      "q": "Calcium carbonate reacts with excess hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the volume of carbon dioxide, in cm³, produced at room temperature and pressure from 2.50 g of calcium carbonate. (Ar: Ca = 40.1, C = 12.0, O = 16.0. One mole of gas occupies 24 dm³ at rtp.)",
+      "answer": 599.4,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of CaCO₃ = 40.1 + 12.0 + 48.0 = 100.1",
+        "n(CaCO₃) = 2.50 ÷ 100.1 = 0.02498 mol",
+        "n(CO₂) = 0.02498 mol (1 : 1)",
+        "V = 0.02498 × 24 = 0.5994 dm³ = 599 cm³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the mole ratio of CaCO₃ to CO₂?",
+        "Multiply by 24 for dm³ and by 1000 for cm³."
+      ],
+      "why": "The ratio of CaCO₃ to CO₂ is 1 : 1, so the moles of gas equal the moles of carbonate. The factor of 1000 turns dm³ into cm³."
+    },
+    {
+      "id": "as-solutions-and-gases-08",
+      "type": "numeric",
+      "q": "1.20 g of impure calcium carbonate is added to 50.0 cm³ of 0.500 mol dm⁻³ hydrochloric acid (an excess). The unreacted acid needs 29.1 cm³ of 0.200 mol dm⁻³ sodium hydroxide for neutralisation. Calculate the percentage by mass of calcium carbonate in the sample, assuming the impurities do not react. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (Ar: Ca = 40.1, C = 12.0, O = 16.0)",
+      "answer": 79.9966,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Total HCl = 0.0500 × 0.500 = 0.0250 mol",
+        "Unreacted HCl = n(NaOH) = 0.0291 × 0.200 = 5.82 × 10⁻³ mol",
+        "HCl reacted with CaCO₃ = 0.0250 − 0.00582 = 0.01918 mol",
+        "n(CaCO₃) = 0.01918 ÷ 2 = 9.59 × 10⁻³ mol; mass = 9.59 × 10⁻³ × 100.1 = 0.960 g",
+        "Purity = 0.960 ÷ 1.20 × 100 = 80.0%"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many moles of HCl were added in total?",
+        "The NaOH measures the HCl that was left over.",
+        "CaCO₃ reacts with HCl in a 1 : 2 ratio."
+      ],
+      "why": "A back titration needs three amounts: acid added, acid left over (from the NaOH), and acid used up by subtraction. The 1 : 2 ratio then turns the acid used into moles of carbonate. Using the 5.82 × 10⁻³ mol of leftover acid as if it were the acid that reacted would give a purity of only about 24%, which is the kind of slip a back titration invites."
+    },
+    {
+      "id": "as-solutions-and-gases-09",
+      "type": "numeric",
+      "q": "A stock solution has a concentration of 0.800 mol dm⁻³. In a serial dilution, 10.0 cm³ of each solution is transferred to a 250.0 cm³ volumetric flask and made up to the mark with water. This is done three times in succession, starting with the stock solution. Calculate the concentration of the final solution. Give your answer in standard form, for example 1.23 × 10⁻³ or 1.23e-3, in mol dm⁻³.",
+      "answer": 5.12e-05,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Each dilution factor = 250.0 ÷ 10.0 = 25.0",
+        "Three dilutions: factor = 25.0³ = 15 625",
+        "Final concentration = 0.800 ÷ 15 625 = 5.12 × 10⁻⁵ mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the dilution factor for one step?",
+        "The overall factor is the product of the three steps."
+      ],
+      "why": "The dilution factors multiply: 25 × 25 × 25 = 15 625. Treating the three steps as a factor of 75 (adding instead of multiplying) gives a result about 200 times too large."
+    },
+    {
+      "id": "as-solutions-and-gases-10",
+      "type": "short",
+      "q": "State Avogadro's law. Use it to calculate the volume of oxygen needed to burn 30 cm³ of methane completely, and the volume of carbon dioxide formed, with all volumes measured at the same temperature and pressure. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Equal volumes of gases at the same temperature and pressure contain the same number of molecules (so volume ratio = mole ratio).",
+          "any": [
+            "same number of molecules",
+            "equal number of molecules",
+            "same temperature and pressure",
+            "equal volumes",
+            "same number of particles"
+          ]
+        },
+        {
+          "text": "Oxygen needed = 2 × 30 = 60 cm³.",
+          "any": [
+            "60"
+          ]
+        },
+        {
+          "text": "Carbon dioxide formed = 30 cm³ (1 : 1 with methane).",
+          "any": [
+            "30 cm",
+            "30cm",
+            "same volume"
+          ]
+        }
+      ],
+      "model": "Avogadro's law says that equal volumes of gases at the same temperature and pressure contain the same number of molecules. The equation shows 1 volume of CH₄ reacts with 2 volumes of O₂, so 30 cm³ of methane needs 60 cm³ of oxygen and forms 30 cm³ of carbon dioxide.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "State the law fully, with both conditions, then apply the equation ratio directly to the volumes. There is no need to convert to moles."
+    }
+  ]
+}

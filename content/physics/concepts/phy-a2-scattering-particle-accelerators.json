@@ -1,0 +1,388 @@
+{
+  "id": "phy-a2-scattering-particle-accelerators",
+  "title": "Scattering experiments and particle accelerators",
+  "level": "a2",
+  "summary": "Use Rutherford scattering and the distance of closest approach to explain the nuclear atom, use electron diffraction and deep inelastic scattering to probe nuclei and nucleons, and explain linacs, cyclotrons, synchrotrons, colliders and detectors.",
+  "sections": [
+    {
+      "heading": "Rutherford scattering and the nuclear atom",
+      "body": "In the Geiger–Marsden experiment, directed by Rutherford, a narrow beam of alpha particles from a radioactive source was fired at a very thin gold foil, and the numbers scattered at different angles were counted with a movable detector. The whole apparatus is in a **vacuum**, because air would absorb or scatter the alpha particles, and the foil is thin so that each particle scatters at most once.\n\nThe observations and what each shows:\n\n- Most alpha particles pass through undeflected, so most of the atom is empty space.\n- A small fraction are deflected through large angles, so there is a strong repulsive force on the alpha particle from something small and positive: the nucleus.\n- Of the order of 1 in 10 000 (Geiger and Marsden's first count was about 1 in 8000) is scattered back through more than 90°. Only a very concentrated charge and mass could do this, so the nucleus must be both massive and very small. Electrons, with a mass about 1/7300 of an alpha particle, cannot deflect it noticeably.\n\nThe earlier plum-pudding model, a diffuse positive charge with electrons embedded in it, would have produced only small deflections. Rutherford's model puts all the positive charge and nearly all the mass in a nucleus of radius about 10⁻¹⁵ to 10⁻¹⁴ m, in an atom about 10⁻¹⁰ m across."
+    },
+    {
+      "heading": "Distance of closest approach",
+      "body": "For an alpha particle fired head-on at a nucleus, the repulsion slows it down until it stops momentarily at the **distance of closest approach** r, then it retraces its path. At that instant all of its initial kinetic energy has been converted into electric potential energy. The alpha particle has charge 2e and the nucleus has charge Ze, so\n\n**E = (2e)(Ze) ÷ (4π ε₀ r)**, giving **r = 2Z e² ÷ (4π ε₀ E)**\n\nwhere E is the initial kinetic energy. The distance depends inversely on the energy: doubling E halves r. For 5.0 MeV alpha particles on gold (Z = 79) the result is about 4.5 × 10⁻¹⁴ m, which is the upper limit to the radius of the nucleus. The real radius of the gold nucleus, about 7 × 10⁻¹⁵ m, is smaller, because the alpha particle did not reach it. When faster alpha particles get close enough to feel the strong nuclear force, the scattering departs from the electrostatic prediction, which indicates the edge of the nucleus.\n\nNuclear radii follow R = r₀ × (cube root of A), with r₀ about 1.2 × 10⁻¹⁵ m (1.2 fm) and A the nucleon number. The radius grows as the cube root of A, so the volume is proportional to A and all nuclei have the same density, about 2 × 10¹⁷ kg m⁻³."
+    },
+    {
+      "heading": "Electron diffraction and the size of the nucleus",
+      "body": "Alpha particles feel the strong force, which complicates the interpretation at close range. Electrons do not, so electron scattering gives a cleaner measure of the size and charge distribution of a nucleus. To resolve a nucleus the wavelength must be comparable to its size, about 10⁻¹⁵ m. By the de Broglie relation this needs very high energy: for an electron of energy E much greater than its rest energy, p = E ÷ c, so λ = h c ÷ E. An electron of 420 MeV has λ = 3.0 × 10⁻¹⁵ m.\n\nWhen a beam of such electrons passes a nucleus the diffraction pattern is like that of light passing a small circular object. The intensity falls to a first minimum at an angle θ, where\n\n**sin θ ≈ 1.22 λ ÷ D**\n\nwith D the diameter of the nucleus, and the radius is D ÷ 2. Measuring the angle of the first minimum and knowing λ from the electron energy gives the radius. A real nucleus has no sharp edge, so this model gives only an approximate radius. The measured radii match R = r₀ × (cube root of A)."
+    },
+    {
+      "heading": "Particle accelerators",
+      "body": "Accelerators raise charged particles to high kinetic energy so that they can probe small structures or create new particles. All use electric fields to accelerate and, in some, magnetic fields to steer.\n\nA **linear accelerator** (linac) is a straight line of hollow metal drift tubes, joined alternately to the two terminals of a high-frequency alternating supply. The particle is accelerated across each gap between tubes. Inside a tube there is no field, so the particle drifts at constant speed, and the polarity reverses while it is inside, ready to accelerate it again. As the particle speeds up it covers more distance in each half-period, so the tubes get longer. Each tube length is L = v ÷ (2f), where f is the frequency of the supply.\n\nA **cyclotron** uses a uniform magnetic field to bend the particles into semicircles inside two dees, with a fixed-frequency alternating p.d. f = B q ÷ (2π m) across the gap. Its limit is relativistic: as the speed gets close to c, the particle gets out of step with the supply.\n\nA **synchrotron** keeps the particles in a ring of fixed radius. They are accelerated each time they pass through cavities with a radio-frequency field. As their momentum grows the magnetic field in the ring is increased in proportion, so that the radius r = p ÷ (B q) stays constant, and the frequency of the supply is adjusted to match. For particles with energy much greater than rest energy, p = E ÷ c, so r = E ÷ (B q c). A circulating charge radiates energy, which matters most for light particles such as electrons."
+    },
+    {
+      "heading": "Collisions, new particles and detectors",
+      "body": "Einstein's E = m c² means that kinetic energy in a collision can be converted into the mass of new particles, subject to the conservation of charge, baryon number, lepton number, energy and momentum. A photon of enough energy can produce an electron and a positron, a particle–antiparticle pair, which needs at least 2 m c² = 1.02 MeV. Producing a proton and an antiproton needs at least 2 × 938 MeV.\n\nIn a **fixed-target** experiment a beam hits a stationary target. By conservation of momentum the products must move on afterwards, and much of the beam energy remains as their kinetic energy. In a **collider** two beams travel in opposite directions with equal momentum, so the total momentum is zero and all of the energy is available to make new particles. That is why the highest-energy experiments use colliders.\n\nDetectors surround the collision point in layers. A **tracker** in a magnetic field shows the curved paths of charged particles, whose radius gives the momentum (p = B q r) and whose direction of curvature gives the sign of the charge. **Calorimeters** absorb the particles and measure their energy. Muons are not stopped by the calorimeters and are recorded in the outer chambers, and neutrinos pass through unseen and are inferred from missing momentum."
+    },
+    {
+      "heading": "Deep inelastic scattering and quarks",
+      "body": "In the late 1960s, electrons of several GeV were fired at protons and neutrons. At this energy the de Broglie wavelength is far smaller than the size of a proton (about 10⁻¹⁵ m), so the electrons can probe its interior. If the charge of a proton were spread smoothly over its volume, the electrons would be deflected only through small angles. In fact, a surprising number were scattered through large angles, and the scattering was **inelastic**: the electrons lost energy, and the proton broke up.\n\nThis is a Rutherford-like result. It shows that the proton contains small, hard, **point-like** charged constituents, which are the **quarks**. The scattering is explained by the electrons colliding with these and being scattered through large angles. The results were also consistent with the fractional charges, +⅔ e and −⅓ e, that the quark model predicts. Isolated quarks have never been observed. When the energy is high enough to pull them apart, the energy is used to create new quark–antiquark pairs, so only quark combinations are seen as hadrons."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Closest approach of an alpha particle to a gold nucleus",
+      "problem": "An alpha particle of kinetic energy 5.0 MeV is fired directly at a gold nucleus (proton number 79). Calculate the distance of closest approach. (e = 1.60 × 10⁻¹⁹ C, ε₀ = 8.85 × 10⁻¹² F m⁻¹, 1 MeV = 1.60 × 10⁻¹³ J)",
+      "steps": [
+        "Initial kinetic energy E = 5.0 × 1.60 × 10⁻¹³ = 8.0 × 10⁻¹³ J",
+        "At closest approach all this is electric potential energy: E = (2e)(79e) ÷ (4π ε₀ r)",
+        "r = (2 × 79 × (1.60 × 10⁻¹⁹)²) ÷ (4π × 8.85 × 10⁻¹² × 8.0 × 10⁻¹³)",
+        "r = 4.04 × 10⁻³⁶ ÷ 8.90 × 10⁻²³ = 4.55 × 10⁻¹⁴ m"
+      ],
+      "answer": "r = 4.5 × 10⁻¹⁴ m (about 45 fm)"
+    },
+    {
+      "title": "Radius of a synchrotron orbit",
+      "problem": "Protons of energy 7.0 TeV travel round a synchrotron in a magnetic field of 8.3 T. The energy is much greater than the rest energy, so use p = E ÷ c. Calculate the radius of the orbit. (1 TeV = 1.60 × 10⁻⁷ J, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "E = 7.0 × 1.60 × 10⁻⁷ = 1.12 × 10⁻⁶ J",
+        "p = E ÷ c = 1.12 × 10⁻⁶ ÷ (3.00 × 10⁸) = 3.73 × 10⁻¹⁵ kg m s⁻¹",
+        "r = p ÷ (B q)",
+        "r = 3.73 × 10⁻¹⁵ ÷ (8.3 × 1.60 × 10⁻¹⁹) = 2810 m"
+      ],
+      "answer": "r = 2800 m (about 2.8 km)"
+    }
+  ],
+  "mistakes": [
+    "The α particles were deflected by the electrons in the gold atoms. → An electron is about 7300 times lighter than an alpha particle and would hardly deflect it. The large deflections come from the electrostatic repulsion of the small, massive, positive nucleus.",
+    "The distance of closest approach is the radius of the nucleus. → It is an upper limit on the nuclear radius: the alpha particle stops while still outside the nucleus. The estimate is better when the particle is faster or the target is lighter.",
+    "Doubling the energy of the alpha particle doubles the distance of closest approach. → r is proportional to 1 ÷ E, so doubling the kinetic energy halves the distance of closest approach.",
+    "In a synchrotron the magnetic field stays constant as particles speed up. → The radius r = p ÷ (B q) must stay constant, so B is raised in step with the momentum, while the frequency of the accelerating p.d. is adjusted to match.",
+    "All the kinetic energy of a particle fired at a stationary target is available to create new particles. → Momentum is conserved, so the products must keep moving and much of the energy stays as kinetic energy. In a head-on collision of equal beams the total momentum is zero and all of the energy is available.",
+    "Deep inelastic scattering shows that quarks can be seen on their own. → It shows that the proton has point-like charged constituents. A free quark has never been detected, and the energy used to separate quarks creates new pairs instead."
+  ],
+  "glossary": [
+    {
+      "term": "distance of closest approach",
+      "definition": "The least distance between a charged particle fired directly at a nucleus and the centre of the nucleus, where all the initial kinetic energy has become electric potential energy.",
+      "markScheme": "Say all the kinetic energy is converted to electric potential energy, with E = (charge × charge) ÷ (4π ε₀ r). It gives an upper limit for the radius of the nucleus."
+    },
+    {
+      "term": "nucleus",
+      "definition": "The very small, dense, positively charged core of an atom, containing nearly all its mass.",
+      "markScheme": "Mention small size (about 10⁻¹⁵ m), positive charge and nearly all of the mass. A statement such as 'the middle of the atom' is not a definition."
+    },
+    {
+      "term": "synchrotron",
+      "definition": "A circular particle accelerator in which particles move on a path of fixed radius, being accelerated by radio-frequency fields while the magnetic field is increased as their momentum increases.",
+      "markScheme": "Say the radius is constant because B increases with momentum. A cyclotron has a fixed field and a growing radius."
+    },
+    {
+      "term": "collider",
+      "definition": "An accelerator in which two beams of particles travel in opposite directions and collide head-on, so the total momentum is zero and all the energy is available for new particles.",
+      "markScheme": "Mention opposite beams and zero total momentum. The advantage over a fixed target is that no energy is wasted as kinetic energy of the products."
+    },
+    {
+      "term": "deep inelastic scattering",
+      "definition": "The scattering of very high-energy electrons by protons or neutrons, in which the electrons lose energy and are deflected through large angles by point-like constituents inside the nucleon.",
+      "markScheme": "Say that electrons are scattered at large angles by point-like charges inside the nucleon, which gives evidence for quarks. 'Elastic' scattering would not break up the proton."
+    },
+    {
+      "term": "quark",
+      "definition": "A fundamental particle that makes up protons, neutrons and other hadrons. It has a fractional charge (+⅔ e or −⅓ e) and has never been seen in isolation.",
+      "markScheme": "State the fractional charge and that quarks combine to make hadrons. The proton consists of two up quarks and one down quark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-scattering-particle-accelerators-01",
+      "type": "mcq",
+      "q": "In the alpha-particle scattering experiment, a very small fraction of the alpha particles are deflected through angles greater than 90° by a thin gold foil. What does this show?",
+      "options": [
+        "The positive charge and most of the mass of an atom are concentrated in a very small nucleus",
+        "Gold atoms contain electrons that are heavier than alpha particles",
+        "The alpha particles are absorbed by the electrons in the gold atoms",
+        "The positive charge of an atom is spread evenly through its volume"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A large deflection needs a strong repulsion from a small, massive, positive object, the nucleus. A uniformly spread positive charge, as in the plum-pudding model, would give only small deflections, and the electrons are far too light to deflect an alpha particle."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-02",
+      "type": "mcq",
+      "q": "An alpha particle is fired head-on at a gold nucleus and reaches a distance of closest approach r. A second alpha particle is fired head-on at the same nucleus with twice the kinetic energy. What is its distance of closest approach?",
+      "options": [
+        "2r",
+        "r ÷ 4",
+        "r",
+        "r ÷ 2"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At closest approach, E = (2e)(79e) ÷ (4π ε₀ r), so r is proportional to 1 ÷ E. Twice the energy gives half the distance. The option of 2r has the wrong dependence, as if r were proportional to E.",
+      "hints": [
+        "Is r proportional to E or to 1 ÷ E?"
+      ]
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-03",
+      "type": "mcq",
+      "q": "Why do high-energy particle physicists usually collide two beams head-on instead of firing one beam at a stationary target?",
+      "options": [
+        "The particles in the two beams exert stronger forces on each other because both of them are moving",
+        "A stationary target particle cannot be accelerated, so it has no kinetic energy and cannot take part in the collision",
+        "With equal and opposite momenta the total momentum is zero, so all the energy can go into creating particles",
+        "Colliding beams are easier to detect because all the particles in them are charged and can be tracked"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a fixed-target collision the products must carry away the beam's momentum, so a large part of the energy remains as kinetic energy. When two beams of equal and opposite momentum collide, the total momentum is zero and all of the energy is available to make new particles."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-04",
+      "type": "mcq",
+      "q": "In a proton synchrotron the protons stay on a circular path of fixed radius while their momentum increases. How is this achieved?",
+      "options": [
+        "The magnetic field is kept constant and the frequency of the accelerating p.d. is decreased",
+        "The magnetic field is increased in proportion to the momentum of the protons",
+        "The magnetic field is decreased as the momentum increases",
+        "The magnetic field is increased in proportion to the square of the momentum"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The magnetic force provides the centripetal force, so r = p ÷ (B q). For a fixed r, B must be proportional to p. A constant field would make the radius grow in proportion to p, which is what happens in a cyclotron."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-05",
+      "type": "numeric",
+      "q": "The radius of a nucleus is given by R = r₀ × (cube root of A), where r₀ = 1.2 × 10⁻¹⁵ m and A is the nucleon number. Calculate the radius of a gold nucleus, A = 197, in femtometres (1 fm = 10⁻¹⁵ m).",
+      "answer": 6.982377440996353,
+      "unit": "fm",
+      "units": [
+        "femtometres",
+        "femtometers"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Cube root of 197 = 5.82",
+        "R = 1.2 × 5.82",
+        "R = 6.98 fm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How does the nuclear radius depend on A?",
+        "Use the cube root key or raise 197 to the power 1/3."
+      ],
+      "why": "The cube root of the nucleon number is about 5.8. Do not divide by 3 or take the square root. The answer is about 7 fm, which matches the nuclear radius of gold."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-06",
+      "type": "numeric",
+      "q": "An alpha particle of kinetic energy 6.0 MeV is fired head-on at a gold nucleus (Z = 79). Calculate its distance of closest approach in metres. (e = 1.60 × 10⁻¹⁹ C, ε₀ = 8.85 × 10⁻¹² F m⁻¹, 1 MeV = 1.60 × 10⁻¹³ J.) Give your answer in standard form.",
+      "answer": 3.788547044598035e-14,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = 6.0 × 1.60 × 10⁻¹³ = 9.6 × 10⁻¹³ J",
+        "E = (2e)(79e) ÷ (4π ε₀ r), so r = 2 × 79 × e² ÷ (4π ε₀ E)",
+        "r = 4.04 × 10⁻³⁶ ÷ (1.07 × 10⁻²²) = 3.79 × 10⁻¹⁴ m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At closest approach all the kinetic energy has become electric potential energy.",
+        "Charges: 2e and 79e."
+      ],
+      "why": "Convert the energy from MeV to joules, and remember that the alpha particle has charge 2e as well as the nucleus having 79e. Forgetting the factor of 2 gives half the correct distance."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-07",
+      "type": "numeric",
+      "q": "The drift tubes of a linear accelerator are connected to an alternating supply of frequency 25 MHz. The particle spends exactly half a period inside each tube. A proton enters one tube with a speed of 2.0 × 10⁷ m s⁻¹. Calculate the length of this tube in metres. (Ignore the small change in speed inside the tube.)",
+      "answer": 0.4,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Period T = 1 ÷ f = 1 ÷ (25 × 10⁶) = 4.0 × 10⁻⁸ s",
+        "Time in the tube = T ÷ 2 = 2.0 × 10⁻⁸ s",
+        "Length = v × t = 2.0 × 10⁷ × 2.0 × 10⁻⁸ = 0.40 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How long is half a period at 25 MHz?",
+        "Distance = speed × time."
+      ],
+      "why": "The particle must stay inside for half a cycle so that the polarity has reversed by the time it reaches the gap. The tubes lengthen as the speed increases, since L = v ÷ (2f)."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-08",
+      "type": "numeric",
+      "q": "Electrons of energy 420 MeV, a value far above their rest energy, are directed at a thin target of carbon-12. The first diffraction minimum is observed at an angle of 41° to the original direction. Treat the nucleus as a circular object of diameter D with sin θ = 1.22 λ ÷ D. Calculate the radius of the nucleus in femtometres (1 fm = 10⁻¹⁵ m). (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.)",
+      "answer": 2.752025338644788,
+      "unit": "fm",
+      "units": [
+        "femtometres",
+        "femtometers"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Because E ≫ rest energy, p = E ÷ c, so λ = h c ÷ E",
+        "E = 420 × 10⁶ × 1.60 × 10⁻¹⁹ = 6.72 × 10⁻¹¹ J",
+        "λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (6.72 × 10⁻¹¹) = 2.96 × 10⁻¹⁵ m",
+        "D = 1.22 λ ÷ sin 41° = 5.50 × 10⁻¹⁵ m",
+        "Radius = D ÷ 2 = 2.75 fm"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use λ = h c ÷ E for a very high-energy electron.",
+        "Rearrange sin θ = 1.22 λ ÷ D for D, and halve it for the radius."
+      ],
+      "why": "Find λ first from the energy, then use the diffraction equation to find the diameter, and halve it to get the radius. Forgetting to halve gives the diameter, 5.5 fm."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-09",
+      "type": "numeric",
+      "q": "Protons of energy 450 GeV move in a circular synchrotron of radius 1100 m. The energy is much greater than the rest energy, so use p = E ÷ c. Calculate the magnetic flux density needed to keep the protons on this path, in tesla. (1 GeV = 1.60 × 10⁻¹⁰ J, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.)",
+      "answer": 1.3636363636363638,
+      "unit": "T",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = 450 × 1.60 × 10⁻¹⁰ = 7.2 × 10⁻⁸ J",
+        "p = E ÷ c = 7.2 × 10⁻⁸ ÷ (3.00 × 10⁸) = 2.40 × 10⁻¹⁶ kg m s⁻¹",
+        "r = p ÷ (B q), so B = p ÷ (q r)",
+        "B = 2.40 × 10⁻¹⁶ ÷ (1.60 × 10⁻¹⁹ × 1100) = 1.36 T"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the momentum of the protons from E ÷ c.",
+        "Rearrange r = p ÷ (B q) to make B the subject."
+      ],
+      "why": "Rearrange r = p ÷ (B q) for B. The momentum comes from E ÷ c, so the proton's speed is not needed."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-10",
+      "type": "short",
+      "q": "Explain how the results of the alpha-particle scattering experiment led to the nuclear model of the atom.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Most alpha particles passed through undeflected, so most of the atom is empty space.",
+          "any": [
+            "empty space",
+            "mostly empty",
+            "passed straight",
+            "undeflected",
+            "most of the atom"
+          ]
+        },
+        {
+          "text": "A few were deflected through large angles, so there is a small, positively charged centre which repels the alpha particles.",
+          "any": [
+            "large angle",
+            "positively charged",
+            "positive nucleus",
+            "positive centre",
+            "positive charge",
+            "repel",
+            "repulsion"
+          ]
+        },
+        {
+          "text": "Very few were scattered back by more than 90°, so the nucleus contains nearly all of the mass of the atom (it is massive and very small).",
+          "any": [
+            "turned back",
+            "scattered back",
+            "bounced back",
+            "reflected back",
+            "more than 90",
+            "90°",
+            "90 degrees",
+            "massive",
+            "most of the mass",
+            "concentrated",
+            "nearly all the mass",
+            "dense"
+          ]
+        }
+      ],
+      "model": "Most alpha particles passed straight through the foil, so most of the atom is empty space. A few were deflected through large angles, which shows that there is a small positively charged centre that repels them. A very few were turned back through more than 90°, which shows that this nucleus is massive and concentrated, holding nearly all of the mass of the atom.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each observation needs its own conclusion. Saying only that the alpha particles 'bounced off' the nucleus without the charge repelling them is a common loss of marks."
+    },
+    {
+      "id": "phy-a2-scattering-particle-accelerators-11",
+      "type": "short",
+      "q": "Describe how the results of deep inelastic scattering of high-energy electrons by protons provide evidence for quarks.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The electrons have a very short wavelength (high energy), much smaller than the proton, so they can probe the inside of the proton.",
+          "any": [
+            "short wavelength",
+            "de broglie",
+            "resolve",
+            "probe",
+            "smaller than the proton",
+            "smaller than a proton"
+          ]
+        },
+        {
+          "text": "Many electrons were scattered through large angles (more than expected if the charge were spread evenly through the proton), and lost energy.",
+          "any": [
+            "large angle",
+            "more than expected",
+            "lost energy",
+            "loss of energy"
+          ]
+        },
+        {
+          "text": "This shows that the proton contains small, point-like, charged centres (quarks), as in the Rutherford experiment with the nucleus.",
+          "any": [
+            "point-like",
+            "point like",
+            "small centres",
+            "constituents",
+            "charged centres",
+            "charged particles",
+            "small charged"
+          ]
+        }
+      ],
+      "model": "The electrons have a very high energy, so their de Broglie wavelength is much smaller than a proton and they can probe its interior. A significant number are scattered through large angles, with a loss of energy, which would not happen if the proton's charge were spread uniformly. This shows that the proton contains small, point-like, charged particles, the quarks.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: the short wavelength to probe inside the proton, large-angle scattering more than expected, and the point-like charged constituents. Do not say the electrons 'see' a quark directly or that quarks were released as free particles."
+    }
+  ]
+}

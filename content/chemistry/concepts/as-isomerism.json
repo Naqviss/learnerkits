@@ -1,0 +1,253 @@
+{
+  "id": "as-isomerism",
+  "title": "Structural isomerism and cis-trans isomerism",
+  "level": "as",
+  "summary": "Classify isomers as chain, positional, functional group or E/Z, draw every isomer of a given formula without repeats, assign E and Z using the priority rules, and link isomer structure to physical properties.",
+  "sections": [
+    {
+      "heading": "Isomers share a molecular formula but not a structure",
+      "body": "**Isomers** are compounds with the same molecular formula but a different arrangement of atoms. Isomerism matters because the molecular formula alone cannot identify an organic compound: C₂H₆O is both ethanol, a liquid that dissolves in water and reacts with sodium, and methoxymethane (CH₃OCH₃), a gas that does neither.\n\nIsomers fall into two broad families.\n\n- **Structural isomers** have the atoms joined in a different order. The structural formulae are different.\n- **Stereoisomers** have the same structural formula, with the atoms bonded in the same order, but a different arrangement in space. At AS level the stereoisomers you meet are E/Z (cis-trans) isomers of alkenes.\n\nBecause the two kinds have different structures, they usually differ in physical properties, and structural isomers with different functional groups differ in chemical properties as well."
+    },
+    {
+      "heading": "Three kinds of structural isomerism",
+      "body": "**Chain isomers** have different carbon skeletons: a straight chain compared with a branched one. Butane, CH₃CH₂CH₂CH₃, and 2-methylpropane, (CH₃)₃CH, are both C₄H₁₀. Chain isomers have the same functional group, so their chemical properties are very similar, but branching lowers the boiling point.\n\n**Positional isomers** have the same carbon skeleton and the same functional group, but the group is attached at a different position. 1-Bromopropane, CH₃CH₂CH₂Br, and 2-bromopropane, CH₃CHBrCH₃, are positional isomers. So are butan-1-ol and butan-2-ol, and but-1-ene and but-2-ene. Their chemical properties can differ in degree: a primary alcohol oxidises to an aldehyde, while its secondary positional isomer gives a ketone.\n\n**Functional group isomers** have different functional groups, so their chemistry differs a great deal. Examples:\n\n- ethanol, CH₃CH₂OH (an alcohol), and methoxymethane, CH₃OCH₃ (an ether), both C₂H₆O\n- propanal, CH₃CH₂CHO (an aldehyde), and propanone, CH₃COCH₃ (a ketone), both C₃H₆O\n- propanoic acid, CH₃CH₂COOH (a carboxylic acid), and methyl ethanoate, CH₃COOCH₃ (an ester), both C₃H₆O₂. Ethyl methanoate, HCOOCH₂CH₃, is a third isomer with this formula.\n\nIt is common for exam questions to ask you to name the type of isomerism shown by a pair, so practise deciding whether the skeleton, the position or the functional group is the thing that differs."
+    },
+    {
+      "heading": "Drawing all the isomers of a formula",
+      "body": "A reliable method stops you missing isomers and stops you counting one isomer twice.\n\n- **Step 1.** Draw the carbon skeletons first. Start with the longest straight chain, then shorten the main chain by one carbon and move that carbon around as a methyl branch, then shorten again and so on. Branches cannot go on the end carbons, because that just makes the chain longer.\n- **Step 2.** For each distinct skeleton, put the functional group on every position that is genuinely different. A position and its mirror position along the chain count as the same position.\n- **Step 3.** Name each structure. Two drawings with the same name are the same compound, so this is the best check for duplicates.\n\nHere are the standard counts you should be able to produce.\n\n- C₅H₁₂ has 3 isomers: pentane, 2-methylbutane and 2,2-dimethylpropane.\n- C₆H₁₄ has 5 isomers: hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane and 2,3-dimethylbutane.\n- C₄H₉Br has 4 isomers: 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane and 2-bromo-2-methylpropane. Butane gives two (positions 1 and 2; 3 and 4 repeat them) and methylpropane gives two (the end carbon and the centre carbon).\n- C₄H₁₀O has 4 alcohols (butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol) plus 3 ether isomers (methoxypropane, 2-methoxypropane and ethoxyethane), 7 in all.\n- C₄H₈ has three alkene structural isomers: but-1-ene, but-2-ene and 2-methylpropene. But-2-ene exists as two stereoisomers, so there are four alkene isomers if E/Z is counted. Cyclobutane and methylcyclopropane are also C₄H₈ but are not alkenes."
+    },
+    {
+      "heading": "E/Z (cis-trans) isomerism",
+      "body": "In an alkene the C=C bond consists of a sigma bond and a pi bond. The pi bond forms by sideways overlap of p orbitals above and below the plane of the molecule. Twisting one end of the double bond would break that overlap, so there is **restricted rotation** about the C=C bond, and the groups attached are locked in position above or below the plane of the double bond. (In a C–C single bond the sigma overlap is unaffected by twisting, so there is free rotation.)\n\nTwo conditions must both be met for E/Z isomerism.\n\n- There must be a C=C double bond, which restricts rotation.\n- **Each** carbon of the double bond must carry two **different** groups.\n\nBut-2-ene, CH₃CH=CHCH₃, meets both: each carbon carries H and CH₃. But-1-ene, CH₂=CHCH₂CH₃, does not, because the CH₂ end carries two identical hydrogen atoms, so swapping them gives the same molecule. 2-Methylbut-2-ene, (CH₃)₂C=CHCH₃, does not either, because one carbon carries two identical methyl groups. Pent-2-ene and 1,2-dichloroethene do show E/Z isomerism, while propene and 1,1-dichloroethene do not.\n\nWhen each carbon carries one hydrogen and the same other group, the older labels apply: **cis** if the two like groups are on the same side of the double bond and **trans** if they are on opposite sides. The E/Z system is more general and is used whenever the groups differ."
+    },
+    {
+      "heading": "Assigning E and Z with the priority rules",
+      "body": "To label a stereoisomer, use the Cahn-Ingold-Prelog (CIP) priority rules on each carbon of the double bond separately.\n\n- **Rule 1.** Look at the two atoms attached directly to the carbon. The one with the higher atomic number has the higher priority. In order: I, Br, Cl, S, F, O, N, C, H.\n- **Rule 2.** If those atoms are the same, compare the atoms attached to them, working outwards. List the three substituent atoms on each in descending order and compare them in order, so –CH₂CH₃ (C, H, H) beats –CH₃ (H, H, H), and –CH₂OH (O, H, H) beats –CH₂CH₃ (C, H, H).\n- **Rule 3.** If the two higher-priority groups are on the **same** side of the double bond, the isomer is **Z** (from the German zusammen, together). If they are on **opposite** sides, it is **E** (entgegen, opposite).\n\nPriorities are decided on each carbon independently, and the higher-priority group is not always the bigger-looking group. For CH₃CH=C(CH₃)CH₂CH₃, carbon 2 has CH₃ above H, and carbon 3 has CH₂CH₃ above CH₃. The isomer with the two methyl groups on the same side is therefore **E**, not Z, because the ethyl group is the priority group on carbon 3 and it is on the opposite side to the carbon-2 methyl group. This is the key way in which cis-trans and E/Z can differ."
+    },
+    {
+      "heading": "How isomers differ in physical properties",
+      "body": "Isomers have the same relative molecular mass, so differences in boiling point come from the shape of the molecule and the kinds of intermolecular force.\n\n- **Chain isomers.** Branching reduces the boiling point. Pentane boils at 36 °C, 2-methylbutane at 28 °C and 2,2-dimethylpropane at about 10 °C. Branched molecules are more compact and have less surface area in contact with their neighbours, so the induced dipole-induced dipole (London) forces are weaker and less energy is needed to separate them.\n- **Positional isomers.** Butan-1-ol boils at about 117 °C while 2-methylpropan-2-ol boils at about 82 °C. All are hydrogen bonded, but the compact, branched molecule has less surface contact and its OH group is more shielded, so the attraction is weaker.\n- **Functional group isomers.** The differences are larger because different intermolecular forces operate. Ethanol (78 °C) has O–H bonds and forms hydrogen bonds, while methoxymethane (about −24 °C) has no hydrogen bonded to oxygen and has only weaker dipole-dipole and London forces. Propanoic acid (141 °C) is hydrogen bonded, while its isomer methyl ethanoate (57 °C) is not.\n- **E/Z isomers.** (Z)-1,2-dichloroethene boils at about 60 °C and the E isomer at about 48 °C. In the Z isomer the two C–Cl dipoles point to the same side and add up to a permanent molecular dipole, giving stronger dipole-dipole forces. In the E isomer the dipoles point in opposite directions and cancel."
+    }
+  ],
+  "worked": [
+    {
+      "title": "All the isomers of C₅H₁₂",
+      "problem": "Draw (describe) every structural isomer of C₅H₁₂ and name them.",
+      "steps": [
+        "Longest chain of five carbons: CH₃CH₂CH₂CH₂CH₃, pentane.",
+        "Longest chain of four carbons plus one methyl branch. The branch cannot go on an end carbon (that would make a five-carbon chain), so it goes on carbon 2 (carbon 3 is the same position counted from the other end): CH₃CH(CH₃)CH₂CH₃, 2-methylbutane.",
+        "Longest chain of three carbons plus two methyl branches. Both go on the middle carbon: (CH₃)₄C, 2,2-dimethylpropane.",
+        "Check there are no repeats: three different names, so three isomers."
+      ],
+      "answer": "Three isomers: pentane, 2-methylbutane, 2,2-dimethylpropane"
+    },
+    {
+      "title": "Which alkenes can show E/Z isomerism?",
+      "problem": "Decide which of CH₃CH=CHCH₂CH₃, (CH₃)₂C=CHCH₃ and CH₂=CHCH₂CH₃ show E/Z isomerism.",
+      "steps": [
+        "CH₃CH=CHCH₂CH₃ (pent-2-ene): one carbon carries H and CH₃, the other H and CH₂CH₃, so both carbons carry two different groups. It shows E/Z isomerism.",
+        "(CH₃)₂C=CHCH₃ (2-methylbut-2-ene): the left carbon carries two identical CH₃ groups. No E/Z isomerism.",
+        "CH₂=CHCH₂CH₃ (but-1-ene): the CH₂ carbon carries two identical H atoms. No E/Z isomerism."
+      ],
+      "answer": "Only pent-2-ene shows E/Z isomerism"
+    },
+    {
+      "title": "Assigning E or Z",
+      "problem": "BrCH=CHCl exists as two stereoisomers. In one of them the two hydrogen atoms are on the same side of the double bond. Is it E or Z?",
+      "steps": [
+        "On carbon 1 the groups are Br and H. Bromine has the higher atomic number, so Br has the higher priority.",
+        "On carbon 2 the groups are Cl and H. Chlorine is the higher priority.",
+        "If the two hydrogen atoms are on the same side, then Br and Cl must both be on the other side as well, so the two priority groups are on the same side.",
+        "Priority groups on the same side means Z."
+      ],
+      "answer": "(Z)-1-bromo-2-chloroethene"
+    }
+  ],
+  "mistakes": [
+    "Saying every alkene shows E/Z isomerism because it has a double bond. → A double bond is necessary but not enough. Each carbon of the C=C must carry two different groups, so but-1-ene and 2-methylbut-2-ene do not show E/Z isomerism.",
+    "Assuming cis always means Z and trans always means E. → cis and trans compare like groups, while E and Z use the priority rules, and they can disagree. In 3-methylpent-2-ene the isomer with the two methyl groups on the same side is the E isomer.",
+    "Counting one isomer twice because the chain was drawn in the opposite direction or bent differently. → Name every structure you draw. If two drawings have the same IUPAC name they are the same compound.",
+    "Thinking that more branching raises the boiling point. → Branching makes molecules more compact, reducing the area of contact and the London forces, so a branched isomer boils lower than its straight-chain isomer.",
+    "Describing the C=C bond as unable to rotate because it is 'stronger'. → Rotation is restricted because twisting would break the sideways overlap of the p orbitals that forms the pi bond. Strength alone is not the reason."
+  ],
+  "glossary": [
+    {
+      "term": "structural isomers",
+      "definition": "Compounds with the same molecular formula but different structural formulae, because the atoms are joined in a different order.",
+      "markScheme": "Say 'same molecular formula, different structural formula'. 'Same atoms in a different arrangement' is acceptable but 'same formula' alone is not enough."
+    },
+    {
+      "term": "stereoisomers",
+      "definition": "Compounds with the same structural formula but a different arrangement of their atoms in space.",
+      "markScheme": "Give the same structural formula (same order of bonding) and a different spatial arrangement. Do not describe stereoisomers as having a different order of atoms."
+    },
+    {
+      "term": "functional group isomers",
+      "definition": "Structural isomers that have different functional groups, such as an alcohol and an ether with the same molecular formula.",
+      "markScheme": "State that the isomers have the same molecular formula but different functional groups, and give a named pair such as propanal and propanone."
+    },
+    {
+      "term": "restricted rotation",
+      "definition": "The inability of the two ends of a C=C bond to twist relative to each other, because the pi bond would be broken.",
+      "markScheme": "Refer to the pi bond: rotation would break the sideways overlap of p orbitals. Saying 'the bond is rigid' without mentioning the pi bond may not earn the mark."
+    },
+    {
+      "term": "E/Z isomerism",
+      "definition": "Stereoisomerism in alkenes in which the groups of higher priority on each carbon of the double bond are on the same side (Z) or on opposite sides (E).",
+      "markScheme": "Mention restricted rotation about C=C and two different groups on each carbon of the double bond. Z means priority groups on the same side."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-isomerism-01",
+      "type": "mcq",
+      "q": "Which compound is an isomer of butan-1-ol, C₄H₉OH?",
+      "options": ["butanal", "butanoic acid", "2-methylpropan-2-ol", "butan-1-amine"],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Butan-1-ol is C₄H₁₀O, and so is 2-methylpropan-2-ol. Butanal is C₄H₈O and butanoic acid is C₄H₈O₂. Butanal is tempting because it has the same carbon skeleton, but it has two fewer hydrogen atoms, so it is not an isomer."
+    },
+    {
+      "id": "as-isomerism-02",
+      "type": "mcq",
+      "q": "How many structural isomers have the molecular formula C₅H₁₂?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "There are three: pentane, 2-methylbutane and 2,2-dimethylpropane. Choosing 4 comes from counting 3-methylbutane, which is simply 2-methylbutane numbered from the other end."
+    },
+    {
+      "id": "as-isomerism-03",
+      "type": "mcq",
+      "q": "Which compound shows E/Z (cis-trans) isomerism?",
+      "options": ["propene", "but-1-ene", "2-methylbut-2-ene", "pent-2-ene"],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Pent-2-ene, CH₃CH=CHCH₂CH₃, has two different groups on each carbon of the C=C. Propene and but-1-ene have a CH₂ end with two identical hydrogens. 2-Methylbut-2-ene has two identical CH₃ groups on one carbon, which is the easily missed case."
+    },
+    {
+      "id": "as-isomerism-04",
+      "type": "mcq",
+      "q": "Which pair of compounds are positional isomers of each other?",
+      "options": [
+        "1-bromopropane and 2-bromopropane",
+        "butane and 2-methylpropane",
+        "propanal and propanone",
+        "ethanol and methoxymethane"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Only 1-bromopropane and 2-bromopropane have the same skeleton and the same functional group in a different position. Butane and 2-methylpropane are chain isomers, propanal and propanone have different functional groups (aldehyde and ketone), and ethanol and methoxymethane are also functional group isomers."
+    },
+    {
+      "id": "as-isomerism-05",
+      "type": "mcq",
+      "q": "The compound CH₃CH=C(CH₃)CH₂CH₃ is 3-methylpent-2-ene. Which statement describes its Z isomer?",
+      "options": [
+        "The methyl group on carbon 2 and the ethyl group on carbon 3 are on the same side of the double bond",
+        "The two methyl groups are on the same side of the double bond",
+        "The methyl group on carbon 2 and the ethyl group on carbon 3 are on opposite sides of the double bond",
+        "A Z label cannot be given because the groups on carbon 3 are different from those on carbon 2"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "On carbon 2 the methyl group outranks hydrogen. On carbon 3 the ethyl group (C, H, H) outranks the methyl group (H, H, H). Z means those two priority groups are together. Choosing the two methyl groups on the same side applies a cis idea and ignores that ethyl is the priority group, which makes that isomer E."
+    },
+    {
+      "id": "as-isomerism-06",
+      "type": "mcq",
+      "q": "Which of these compounds has the lowest boiling point?",
+      "options": ["pentane", "hexane", "2-methylbutane", "2,2-dimethylpropane"],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "2,2-Dimethylpropane is the most compact and branched, so it has the least surface contact between molecules and the weakest London forces. Pentane and 2-methylbutane are isomers with higher boiling points, and hexane has a longer chain and so stronger London forces."
+    },
+    {
+      "id": "as-isomerism-07",
+      "type": "mcq",
+      "q": "How many structural isomers (not counting E/Z stereoisomers) of molecular formula C₄H₈ are alkenes?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "There are three: but-1-ene, but-2-ene and 2-methylpropene. Counting (E)- and (Z)-but-2-ene as separate gives four, but those are stereoisomers of one structure and the question asks for structural isomers only."
+    },
+    {
+      "id": "as-isomerism-08",
+      "type": "short",
+      "q": "But-2-ene shows E/Z isomerism but but-1-ene does not. Explain why.",
+      "marks": 3,
+      "points": [
+        { "text": "There is restricted rotation about the C=C bond because of the pi bond.", "any": ["restricted rotation", "cannot rotate", "pi bond", "π bond", "does not rotate"] },
+        { "text": "In but-2-ene each carbon of the C=C has two different groups (H and CH₃).", "any": ["two different", "h and ch₃", "different groups", "each carbon"] },
+        { "text": "In but-1-ene one carbon has two identical hydrogen atoms, so swapping them gives the same molecule.", "any": ["two hydrogen", "identical", "same group", "two h"] }
+      ],
+      "model": "Rotation about the C=C bond is restricted because of the pi bond, so groups are fixed on one side or the other. In but-2-ene each carbon of the double bond carries two different groups, H and CH₃, so two arrangements exist. In but-1-ene the CH₂ carbon carries two identical hydrogen atoms, so swapping them gives the same molecule.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both conditions are needed: restricted rotation and two different groups on each carbon. Saying only that 'but-2-ene has the double bond in the middle' does not earn a mark."
+    },
+    {
+      "id": "as-isomerism-09",
+      "type": "short",
+      "q": "There are four structural isomers of C₄H₉Br. Give the name and structural formula of each.",
+      "marks": 4,
+      "points": [
+        { "text": "1-bromobutane, CH₃CH₂CH₂CH₂Br", "any": ["1-bromobutane", "ch₃ch₂ch₂ch₂br"] },
+        { "text": "2-bromobutane, CH₃CHBrCH₂CH₃", "any": ["2-bromobutane", "ch₃chbrch₂ch₃"] },
+        { "text": "1-bromo-2-methylpropane, (CH₃)₂CHCH₂Br", "any": ["1-bromo-2-methylpropane", "(ch₃)₂chch₂br"] },
+        { "text": "2-bromo-2-methylpropane, (CH₃)₃CBr", "any": ["2-bromo-2-methylpropane", "(ch₃)₃cbr"] }
+      ],
+      "model": "The four isomers are 1-bromobutane, CH₃CH₂CH₂CH₂Br; 2-bromobutane, CH₃CHBrCH₂CH₃; 1-bromo-2-methylpropane, (CH₃)₂CHCH₂Br; and 2-bromo-2-methylpropane, (CH₃)₃CBr.",
+      "command": "give",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Start with the two skeletons, butane and methylpropane, and put the bromine on each different carbon. Butane has two distinct positions (end and middle) and methylpropane has two (a CH₃ end and the central CH). Writing 3-bromobutane or 4-bromobutane repeats isomers already counted."
+    },
+    {
+      "id": "as-isomerism-10",
+      "type": "short",
+      "q": "Ethanol boils at 78 °C but its isomer methoxymethane, CH₃OCH₃, boils at about −24 °C. Explain this difference.",
+      "marks": 2,
+      "points": [
+        { "text": "Ethanol molecules form hydrogen bonds with each other because they have an O–H group; methoxymethane has no hydrogen bonded to oxygen.", "any": ["hydrogen bond", "o–h", "oh group"] },
+        { "text": "More energy is needed to overcome the hydrogen bonds than the weaker dipole-dipole and London forces in methoxymethane.", "any": ["more energy", "stronger", "weaker"] }
+      ],
+      "model": "Ethanol has an O–H group, so its molecules are held together by hydrogen bonds. Methoxymethane has no hydrogen atom bonded to oxygen, so it has only weaker dipole-dipole and London forces. More energy is needed to overcome the hydrogen bonds in ethanol, so its boiling point is much higher.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Name the type of intermolecular force in each compound and compare their strengths. Saying that 'ethanol has stronger covalent bonds' is a common slip: boiling does not break covalent bonds."
+    },
+    {
+      "id": "as-isomerism-11",
+      "type": "short",
+      "q": "The compound HOCH₂CH=C(CH₃)CH₂CH₃ has an isomer in which the CH₂OH group and the ethyl group are on opposite sides of the double bond. Deduce whether this is the E or Z isomer, giving the priority on each carbon.",
+      "marks": 3,
+      "points": [
+        { "text": "On carbon 2 the CH₂OH group has a higher priority than H (carbon has a higher atomic number than hydrogen).", "any": ["ch₂oh", "higher atomic number", "higher priority"] },
+        { "text": "On carbon 3 the ethyl group (C, H, H) has a higher priority than the methyl group (H, H, H).", "any": ["ethyl", "ch₂ch₃", "c, h, h", "next atom"] },
+        { "text": "The two higher-priority groups are on opposite sides, so the isomer is E.", "any": ["opposite", "e isomer", "(e)", "entgegen"] }
+      ],
+      "model": "On carbon 2 the CH₂OH group outranks hydrogen. On carbon 3 the ethyl group, with substituents (C, H, H), outranks methyl, with (H, H, H). These two priority groups are on opposite sides of the double bond, so this is the E isomer.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Rank the groups on each carbon separately and then compare sides. The slip is to compare the two bulky-looking groups without applying atomic number on each carbon, or to rank CH₃ above CH₂CH₃."
+    }
+  ]
+}

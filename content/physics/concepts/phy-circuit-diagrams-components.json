@@ -1,0 +1,351 @@
+{
+  "id": "phy-circuit-diagrams-components",
+  "title": "Circuit diagrams and components",
+  "level": "igcse",
+  "summary": "Recognise and draw the standard circuit symbols, place ammeters and voltmeters correctly, and explain open circuits, closed circuits and short circuits.",
+  "sections": [
+    {
+      "heading": "A circuit diagram is a map of connections",
+      "body": "A real circuit is a tangle of wires, clips and components, and a photograph of it is hard to read. A circuit diagram solves this. It uses a standard symbol for each component and straight lines for the connecting wires, and it shows only how the parts are connected, not where they sit on the bench. Two students on opposite sides of the world can read the same diagram and build the same circuit.\n\nFor charge to flow there must be a complete loop from one terminal of the power supply, through the components, and back to the other terminal. Electric current is the rate of flow of charge, measured in amperes (A). By convention, current is drawn flowing from the positive terminal of the supply, round the loop, to the negative terminal. This is called **conventional current**. In a metal wire the charge carriers are really electrons, which drift the opposite way, but every circuit rule you will meet is written using conventional current, so draw your arrows that way."
+    },
+    {
+      "heading": "The standard symbols",
+      "body": "You need to recognise these symbols and draw them without looking. Here is each one in words, with its job.\n\n- **Cell**: a long thin line (the positive terminal) next to a short thick line (the negative terminal). A **battery** is two or more cells joined end to end, drawn as several of these pairs in a row.\n- **Switch**: a gap in the wire with a small lever. When the gap is bridged the switch is closed and current can flow.\n- **Lamp**: a circle with a cross inside it. It changes electrical energy into light and thermal energy.\n- **Fixed resistor**: a plain rectangle. It limits the current.\n- **Variable resistor**: a rectangle with an arrow through it. Its resistance can be changed by hand, for example to dim a lamp.\n- **Ammeter** and **voltmeter**: a circle containing the letter A or the letter V.\n- **Fuse**: a rectangle with a line running along it. The thin wire inside melts and breaks the circuit if the current is too large.\n- **Diode**: a triangle pointing at a bar. It lets current pass only in the direction the triangle points. An **LED** (light-emitting diode) is the diode symbol with two small arrows pointing away from it, because it gives out light.\n- **Thermistor**: a rectangle with a sloping line through it. Its resistance depends on temperature. An **LDR** (light-dependent resistor) is a rectangle with two arrows pointing at it, for the incoming light.\n- **Motor**: a circle containing the letter M.\n- **Relay**: a coil (an electromagnet) drawn next to a separate switch that the coil operates.\n- **Transformer**: two coils side by side with parallel lines between them, standing for the iron core.\n\nWatch for look-alikes. A lamp is a circle with a cross, but a motor, an ammeter and a voltmeter are circles with letters."
+    },
+    {
+      "heading": "Putting the meters in the right place",
+      "body": "An **ammeter** measures the current through a component, so the current must pass through the meter. It goes in **series**: you break the circuit at that point and put the ammeter into the gap. A good ammeter has a very low resistance, so that adding it hardly changes the current it is measuring.\n\nA **voltmeter** measures the potential difference (p.d.) between two points, so it is connected in **parallel**, with one lead on each side of the component you are interested in. A good voltmeter has a very high resistance, so that almost no current is diverted through it. The p.d. is the energy transferred per unit charge between the two points, in volts (V).\n\nBoth meters have a positive and a negative terminal. Connect the positive terminal towards the positive side of the supply so that the current enters the meter by its positive terminal; otherwise the needle tries to move backwards.\n\nA good drawing order is to draw the series loop first, with the ammeter in it, and add the voltmeter last, across only the component being measured. Never put a voltmeter into a gap in the circuit as if it were an ammeter: its resistance is so large that almost no current would flow and the lamp would stay dark. Never connect an ammeter across a component or across the supply: its tiny resistance would make a short circuit."
+    },
+    {
+      "heading": "Open, closed and short circuits",
+      "body": "A circuit is **closed** when there is a complete conducting loop, and current flows. It is **open** when there is a break anywhere in the loop: an open switch, a blown fuse, a loose wire, a broken lamp filament. In a simple series loop no current flows anywhere when the circuit is open, so every lamp is off.\n\nA **short circuit** is an accidental path of very low resistance across a component or across the supply. Current takes the easy route, so a large current flows through the short and almost none through the part it bypasses. If a wire is joined straight across a lamp, the lamp goes out because almost all of the current goes through the wire. The rest of the circuit now has less resistance, so the current from the supply rises.\n\nIf the wire is joined across the supply itself, the current can become so large that the wire and the cells overheat. This is a real fire hazard and is the reason mains circuits contain fuses. The fuse is placed in series with the supply so that it is the first thing to melt."
+    },
+    {
+      "heading": "Supplies: d.c. and a.c.",
+      "body": "Cells and batteries are **direct current** (d.c.) supplies: the current always flows the same way round the circuit. The mains, and many laboratory power packs, can supply **alternating current** (a.c.): the current reverses direction many times a second. UK mains alternates 50 times a second, a frequency of 50 Hz. An a.c. supply is often drawn as a circle with a wavy line inside it.\n\nSome components do not mind which type they get. A lamp or a heater works on either. A diode or an LED conducts only one way, so on a.c. it carries current for only half of each cycle, and many electronic circuits need d.c. A school power pack usually has separate sockets marked d.c. and a.c., so check which one you have connected before you switch on."
+    },
+    {
+      "heading": "Drawing a clear diagram",
+      "body": "Use a pencil and a ruler. Draw wires as straight lines with square corners, and leave no gaps. Draw each symbol the standard size, and never run a wire through a component symbol. Where wires join, put a solid dot on the junction; where wires cross without joining, no dot.\n\nBuild the diagram in a sensible order: the supply first, then the series path round the loop, then any parallel branches, and the voltmeters last. Finally check by tracing the current from the positive terminal with your finger: you should pass through every component you meant to and arrive back at the negative terminal without a gap."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Planning a circuit to measure a lamp",
+      "problem": "A student wants to measure the current in a lamp and the p.d. across it, using a battery, a switch, a lamp, an ammeter and a voltmeter. Describe how the circuit diagram should be drawn.",
+      "steps": [
+        "Draw one closed loop containing the battery, the switch, the ammeter and the lamp in series, with no branches in it.",
+        "The ammeter is in the loop, so all of the current through the lamp passes through the meter: it measures the lamp current.",
+        "Add the voltmeter last, in parallel with the lamp only: one wire from each side of the lamp to the meter, with a junction dot where each wire meets the loop.",
+        "Check: with the switch closed there is a complete loop for the current, and the voltmeter sits across the lamp and nothing else."
+      ],
+      "answer": "Battery, switch, ammeter and lamp in series; voltmeter in parallel across the lamp only."
+    }
+  ],
+  "mistakes": [
+    "A voltmeter goes in the gap in the circuit, like an ammeter. → A voltmeter goes in parallel, across the component. In series, its very high resistance would let almost no current flow.",
+    "An ammeter can be connected across a component to measure the p.d. → An ammeter has a very low resistance and must be in series. Across a component or a supply it forms a short circuit and may damage the meter.",
+    "A closed switch is one that stops the current. → Closed means the gap is bridged and the loop is complete, so current flows. An open switch has a gap, and no current flows.",
+    "Current flows from negative to positive because electrons do. → Circuit diagrams use conventional current, from the positive terminal round to the negative. Electrons drift the other way, but all the circuit rules use conventional current.",
+    "A battery is a single cell. → A battery is two or more cells joined together. One cell is drawn as a long line and a short line; a battery has several pairs.",
+    "A short circuit means no current flows. → A short circuit is a path of very low resistance, so a very large current flows through it. The lamp it bypasses goes out only because the current takes the easy route."
+  ],
+  "glossary": [
+    {
+      "term": "ammeter",
+      "definition": "A meter that measures current in amperes. It is connected in series and has a very low resistance.",
+      "markScheme": "Say it is connected in series and measures current. Saying it is connected in parallel loses the mark."
+    },
+    {
+      "term": "voltmeter",
+      "definition": "A meter that measures the potential difference between two points. It is connected in parallel and has a very high resistance.",
+      "markScheme": "Say it is connected in parallel (across the component). \"In series\" loses the mark."
+    },
+    {
+      "term": "short circuit",
+      "definition": "An unintended path of very low resistance across a component or a supply, which lets a very large current flow.",
+      "markScheme": "Mention low resistance and a large current. \"No current\" or \"a broken circuit\" is wrong."
+    },
+    {
+      "term": "conventional current",
+      "definition": "The direction of current drawn from the positive terminal of the supply round the circuit to the negative terminal.",
+      "markScheme": "Say from positive to negative. Do not describe it as the flow of electrons."
+    },
+    {
+      "term": "direct current (d.c.)",
+      "definition": "Current that always flows in the same direction round a circuit, as from a cell or battery.",
+      "markScheme": "Say one direction only. \"Constant current\" is not the same thing, because the size may vary."
+    },
+    {
+      "term": "alternating current (a.c.)",
+      "definition": "Current that repeatedly reverses its direction, such as the mains supply.",
+      "markScheme": "Say it changes direction regularly. Mentioning 50 Hz for UK mains is a good extra."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-circuit-diagrams-components-01",
+      "type": "mcq",
+      "q": "Which component is drawn in a circuit diagram as a rectangle with two arrows pointing towards it?",
+      "options": [
+        "A variable resistor",
+        "A thermistor",
+        "A light-dependent resistor (LDR)",
+        "A light-emitting diode (LED)"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The two arrows pointing in stand for light falling on the component, so the symbol is an LDR. A variable resistor has a single arrow through the rectangle, and an LED has its arrows pointing away because it gives out light."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-02",
+      "type": "mcq",
+      "q": "A student wants to measure the p.d. across a resistor. How should the voltmeter be connected?",
+      "options": [
+        "In parallel, with one lead on each side of the resistor",
+        "In series, in the gap before the resistor",
+        "In series with the cell",
+        "In parallel with the ammeter only"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A p.d. is measured between two points, so the voltmeter goes across the component. Putting it in series is the most tempting slip; its very high resistance would let almost no current flow."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-03",
+      "type": "mcq",
+      "q": "A cell is connected in series with two identical lamps. A thick copper wire is then connected directly across one of the lamps. What happens?",
+      "options": [
+        "Both lamps go out",
+        "Both lamps stay as bright as before",
+        "The lamp with the wire across it stays lit and the other lamp goes out",
+        "The lamp with the wire across it goes out and the other lamp gets brighter"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The wire is a short circuit around the first lamp, so almost no current goes through that lamp and it goes out. The total resistance falls, so more current flows through the second lamp, which gets the whole cell p.d. and becomes brighter."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-04",
+      "type": "mcq",
+      "q": "A diode is connected the wrong way round in series with a cell and a lamp. What is observed?",
+      "options": [
+        "The lamp is brighter than normal because the current is reversed",
+        "The lamp is dimmer because the diode halves the current",
+        "The lamp stays off because the diode has a very high resistance in this direction",
+        "The lamp lights normally because the direction does not matter for a lamp"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A diode conducts in one direction only. Connected the wrong way round it has a very high resistance, so almost no current flows. The direction of current does not matter to a lamp, but it matters to the diode in the same loop."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-05",
+      "type": "mcq",
+      "q": "A student wrongly connects a voltmeter in series with a lamp and a cell, in the same loop. What is observed?",
+      "options": [
+        "The lamp lights normally and the voltmeter reads the p.d. across the lamp",
+        "The lamp does not light and the voltmeter reads almost the full p.d. of the cell",
+        "The lamp is very bright because the voltmeter has such a high resistance",
+        "The lamp does not light and the voltmeter reads zero"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The voltmeter's resistance is huge compared with the lamp, so the current is tiny and the lamp stays dark. In a series loop the p.d. divides in proportion to resistance, so nearly all of the cell p.d. appears across the voltmeter."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-06",
+      "type": "numeric",
+      "q": "A voltmeter has a resistance of 100 000 Ω. It is connected across a p.d. of 6.0 V. Calculate the current that passes through the voltmeter. Give your answer in mA.",
+      "answer": 0.06,
+      "unit": "mA",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = V ÷ R = 6.0 ÷ 100 000",
+        "I = 6.0 × 10⁻⁵ A",
+        "I = 0.060 mA (multiply by 1000 to change A to mA)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use I = V ÷ R.",
+        "Change the resistance to the number 100 000 and divide, then convert amperes to milliamperes."
+      ],
+      "why": "The current is only 0.060 mA, which is why a voltmeter hardly disturbs the circuit it is measuring. The unit conversion is the usual slip: 6.0 × 10⁻⁵ A is 0.060 mA, not 60 mA."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-07",
+      "type": "numeric",
+      "q": "A thick copper wire of resistance 0.020 Ω is accidentally connected directly across the terminals of a 12 V supply. Ignore the resistance of the supply itself. Calculate the current in the wire.",
+      "answer": 600.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = V ÷ R",
+        "I = 12 ÷ 0.020",
+        "I = 600 A"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "A short circuit has a very low resistance. Use I = V ÷ R.",
+        "Divide 12 by 0.020, which is the same as multiplying by 50."
+      ],
+      "why": "With such a tiny resistance the current is 600 A. A real supply has some internal resistance that limits the current, but it is still far above normal, so the wire overheats unless a fuse breaks the circuit first."
+    },
+    {
+      "id": "phy-circuit-diagrams-components-08",
+      "type": "short",
+      "q": "Describe how an ammeter and a voltmeter should each be connected in a circuit to measure the current in a resistor and the p.d. across it.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The ammeter is connected in series with the resistor (in the same loop, so the current passes through it).",
+          "any": [
+            "series",
+            "in line",
+            "same loop"
+          ]
+        },
+        {
+          "text": "The voltmeter is connected in parallel with the resistor (across it, one lead at each end).",
+          "any": [
+            "parallel",
+            "across"
+          ]
+        }
+      ],
+      "model": "The ammeter goes in series with the resistor, in the loop, so the current to be measured passes through it. The voltmeter is connected in parallel, across the two ends of the resistor.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for each meter. The usual slip is to swap them. Remember that an ammeter is part of the loop and a voltmeter goes across a component.",
+      "hints": [
+        "Which meter must the current pass through?",
+        "Which meter measures the difference between two points?"
+      ]
+    },
+    {
+      "id": "phy-circuit-diagrams-components-09",
+      "type": "short",
+      "q": "A circuit contains a cell, a closed switch and a lamp in series, but the lamp does not light. Suggest two possible faults.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One valid fault, for example a break in the circuit (loose connection or broken wire), a faulty lamp (broken or blown filament) or a flat cell.",
+          "any": [
+            "loose",
+            "broken wire",
+            "break",
+            "gap",
+            "disconnected",
+            "not connected",
+            "poor connection",
+            "filament",
+            "blown",
+            "lamp is broken",
+            "faulty lamp",
+            "flat",
+            "dead",
+            "run down",
+            "no charge"
+          ]
+        },
+        {
+          "text": "A second, different valid fault from the same kinds of cause (not the same fault reworded).",
+          "any": [
+            "loose",
+            "broken wire",
+            "break",
+            "gap",
+            "disconnected",
+            "not connected",
+            "poor connection",
+            "filament",
+            "blown",
+            "lamp is broken",
+            "faulty lamp",
+            "flat",
+            "dead",
+            "run down",
+            "no charge"
+          ]
+        }
+      ],
+      "model": "There could be a break in the circuit, for example a loose connection or a broken wire. The lamp filament could have broken, or the cell could be flat.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each fault must stop a complete loop or remove the energy source, and the two faults must be different. Saying only 'it is broken' with no detail is too vague. A cell connected the wrong way does not count: a lamp lights with the current in either direction, so reversing the cell cannot be the fault.",
+      "hints": [
+        "For current to flow there must be a complete loop and a source of energy. What could break each of those?"
+      ]
+    },
+    {
+      "id": "phy-circuit-diagrams-components-10",
+      "type": "short",
+      "q": "Explain why a short circuit across a supply is dangerous, and how a fuse reduces the danger.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A short circuit has a very low resistance, so a very large current flows.",
+          "any": [
+            "low resistance",
+            "very large current",
+            "large current",
+            "huge current",
+            "big current",
+            "high current"
+          ]
+        },
+        {
+          "text": "The large current heats the wires or cells, which could cause a fire.",
+          "any": [
+            "heat",
+            "overheat",
+            "hot",
+            "fire",
+            "melt"
+          ]
+        },
+        {
+          "text": "The fuse melts (breaks the circuit) when the current gets too large, so the current stops.",
+          "any": [
+            "melts",
+            "melt",
+            "breaks the circuit",
+            "blows",
+            "cuts off",
+            "stops the current",
+            "disconnect"
+          ]
+        }
+      ],
+      "model": "A short circuit gives the current a path of very low resistance, so the current becomes very large. This heats the wires and could start a fire. A fuse in the circuit melts when the current is too large, breaking the circuit and stopping the current.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas: low resistance gives a large current, the large current causes heating, and the fuse breaks the circuit. Saying that a short circuit means 'no current' is a common wrong idea.",
+      "hints": [
+        "What happens to the current when the resistance of the path is tiny?",
+        "What does a large current do to a wire?"
+      ]
+    }
+  ]
+}

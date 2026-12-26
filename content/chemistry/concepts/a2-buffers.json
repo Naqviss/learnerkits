@@ -1,0 +1,368 @@
+{
+  "id": "a2-buffers",
+  "title": "Buffer solutions",
+  "level": "a2",
+  "summary": "Explain how acidic and basic buffers resist changes in pH, calculate buffer pH from Ka, and work out how to prepare a buffer of a given pH.",
+  "sections": [
+    {
+      "heading": "What a buffer solution is and what it contains",
+      "body": "A **buffer solution** is a solution whose pH changes very little when small amounts of acid or alkali are added, or when it is diluted. To do this it must contain two things at once: a species that can react with added H⁺, and a species that can react with added OH⁻. Both must be present in large amounts, so that neither is used up when small additions are made.\n\nAn **acidic buffer** is made from a weak acid and one of its salts, which supplies the conjugate base. A typical example is ethanoic acid, CH₃COOH, with sodium ethanoate, CH₃COONa. It can also be made by partly neutralising a weak acid with a strong alkali, so that part of the acid is converted to its salt and the rest is left. A **basic buffer** is made from a weak base and one of its salts, such as ammonia, NH₃, with ammonium chloride, NH₄Cl.\n\nA mixture of a strong acid and its salt (HCl with NaCl) is not a buffer. The strong acid is completely dissociated, so there is no reservoir of undissociated acid to restore the H⁺ when alkali is added. The essential feature of a buffer is the pair of a weak acid, HA, and its conjugate base, A⁻, in comparable amounts."
+    },
+    {
+      "heading": "How a buffer resists changes in pH",
+      "body": "In an ethanoic acid and sodium ethanoate buffer, the weak acid is only slightly dissociated and the salt is fully dissociated. So the solution contains a large amount of undissociated CH₃COOH and a large amount of CH₃COO⁻ (almost all of which came from the salt). These are linked by the equilibrium:\n\nCH₃COOH ⇌ H⁺ + CH₃COO⁻\n\n- **Adding a small amount of acid.** The extra H⁺ is removed by the ethanoate ions: H⁺ + CH₃COO⁻ → CH₃COOH. The equilibrium position moves to the left, and [H⁺] hardly rises.\n- **Adding a small amount of alkali.** The OH⁻ reacts with the H⁺ present, forming water, and more CH₃COOH dissociates to replace the H⁺ that was removed, so the equilibrium shifts to the right. Overall: OH⁻ + CH₃COOH → CH₃COO⁻ + H₂O.\n\nIn both cases the ratio [CH₃COOH] ÷ [CH₃COO⁻] changes only slightly, and since [H⁺] = Ka × [CH₃COOH] ÷ [CH₃COO⁻], the pH changes only slightly too.\n\nA buffer has a limited **buffer capacity**. If more acid is added than there is ethanoate to react with it, or more alkali than there is ethanoic acid, the buffer is exhausted and the pH changes quickly. A buffer with higher concentrations of the two components has a higher capacity. Diluting a buffer does not change the ratio of acid to salt, so the pH stays almost the same, but the amounts of acid and salt available to react are reduced, so the capacity falls."
+    },
+    {
+      "heading": "Calculating the pH of a buffer",
+      "body": "The pH of a buffer comes straight from the expression for Ka. For a weak acid HA and its conjugate base A⁻:\n\nKa = [H⁺][A⁻] ÷ [HA], so **[H⁺] = Ka × [HA] ÷ [A⁻]**\n\nTaking −log₁₀ of both sides gives the form often called the Henderson-Hasselbalch equation:\n\n**pH = pKa + log₁₀([A⁻] ÷ [HA])**\n\nTwo approximations are made. The weak acid is only slightly dissociated, so the equilibrium [HA] is taken as the amount of acid put in. The salt is fully dissociated and its anions swamp any A⁻ from the acid, so [A⁻] is taken as the amount of salt put in. Because both species are in the same total volume, the volume cancels, so you can use the ratio of the **moles** of A⁻ and HA directly.\n\nIf the amounts of acid and salt are equal, log(1) = 0 and pH = pKa. If there is more salt than acid, the pH is higher than pKa, and if there is more acid than salt, it is lower. For ethanoic acid (Ka = 1.74 × 10⁻⁵ mol dm⁻³, pKa = 4.76), a mixture with twice as many moles of ethanoate as of ethanoic acid has pH = 4.76 + log 2 = 5.06.\n\nAlways check that the answer makes sense. A buffer made from a weak acid should have a pH within about one unit of its pKa, so an answer far from the pKa suggests that the ratio has been inverted."
+    },
+    {
+      "heading": "Adding acid or alkali to a buffer: a mole calculation",
+      "body": "To find the pH after a strong acid or alkali is added, treat it in two stages. First, a stoichiometric reaction: the added H⁺ converts an equal amount of A⁻ into HA, or the added OH⁻ converts an equal amount of HA into A⁻. Second, apply pH = pKa + log([A⁻] ÷ [HA]) to the new amounts.\n\n- Added acid: moles of A⁻ fall by the moles of H⁺ added, and moles of HA rise by the same amount.\n- Added alkali: moles of HA fall by the moles of OH⁻ added, and moles of A⁻ rise by the same amount.\n\nSuppose 100 cm³ of an ethanoic acid buffer contains 0.0200 mol of CH₃COOH and 0.0200 mol of CH₃COO⁻, so its pH is 4.76. Adding 5.0 cm³ of 1.00 mol dm⁻³ HCl adds 0.00500 mol H⁺. This gives 0.0250 mol of CH₃COOH and 0.0150 mol of CH₃COO⁻, so pH = 4.76 + log(0.0150 ÷ 0.0250) = 4.54. The pH has fallen by only 0.22 units. The same acid added to 100 cm³ of pure water would give [H⁺] = 0.00500 ÷ 0.105 = 0.0476 mol dm⁻³ and pH 1.32, a fall of nearly six units.\n\nIf the amount of acid or alkali added is larger than the amount of A⁻ or HA present, the buffer has been used up, and the pH is then found from the excess strong acid or alkali, as in the pH lessons."
+    },
+    {
+      "heading": "Preparing a buffer of a chosen pH",
+      "body": "To make a buffer of a required pH, choose a weak acid whose pKa is within about one unit of the pH you need, because only then can both components be present in comparable amounts. Rearranging the equation gives the ratio that is required:\n\n**[A⁻] ÷ [HA] = 10(pH ⁻ pKa)**\n\nFor a pH of 4.50 using ethanoic acid, [A⁻] ÷ [HA] = 10(⁴.⁵⁰ ⁻ ⁴.⁷⁶) = 0.55, so 0.100 mol dm⁻³ ethanoic acid needs sodium ethanoate at 0.055 mol dm⁻³ (in the same solution). For a buffer at pH 9.0, a pair such as ammonia and ammonium chloride (pKa of NH₄⁺ = 9.25) is suitable.\n\nThere are two practical routes. In the first, dissolve a calculated mass of the salt in a solution of the acid. In the second, which is often more convenient, start with a known amount of the acid and add a calculated amount of sodium hydroxide to convert just part of it to salt. If x mol of NaOH is added to n mol of acid, then n(A⁻) = x and n(HA) = n − x, so x ÷ (n − x) = 10(pH ⁻ pKa). Whichever way the buffer is made, a pH meter should be used to check the final pH, and a drop of strong acid or alkali can be used to adjust it."
+    },
+    {
+      "heading": "Basic buffers and buffers in biology and industry",
+      "body": "A basic buffer such as ammonia and ammonium chloride works in the same way, with the roles of the two species reversed. Added acid reacts with the base: NH₃ + H⁺ → NH₄⁺. Added alkali reacts with the ammonium ions: NH₄⁺ + OH⁻ → NH₃ + H₂O. The pH can be found by treating NH₄⁺ as the weak acid, with Ka = 5.6 × 10⁻¹⁰ mol dm⁻³ (pKa = 9.25), so pH = 9.25 + log([NH₃] ÷ [NH₄⁺]).\n\n**Blood** must stay between pH 7.35 and 7.45, because proteins and enzymes only function properly in a narrow pH range. The main buffer is carbonic acid and hydrogencarbonate ions: CO₂(aq) + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Extra H⁺, for example from lactic acid after exercise, reacts with hydrogencarbonate to form carbonic acid, which breaks down to carbon dioxide that is breathed out: H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O. Breathing faster removes more CO₂, and the kidneys control the amount of hydrogencarbonate. Phosphate and protein buffers also contribute. At pH 7.40, with an effective pKa of about 6.1, the ratio [HCO₃⁻] ÷ [H₂CO₃] is about 20 to 1. The buffer is therefore much better at neutralising added acid than added alkali.\n\nIndustrial and everyday buffers include the following uses: keeping fermentation and enzyme-catalysed manufacturing at the correct pH, boric acid buffers in nickel electroplating baths, buffered eye drops and injections that must match the pH of body fluids, and citrate buffers that control acidity in foods and drinks."
+    }
+  ],
+  "worked": [
+    {
+      "title": "pH of a buffer from the amounts of acid and salt",
+      "problem": "Calculate the pH of the buffer formed by mixing 50.0 cm³ of 0.100 mol dm⁻³ ethanoic acid with 50.0 cm³ of 0.200 mol dm⁻³ sodium ethanoate. (Ka of ethanoic acid = 1.74 × 10⁻⁵ mol dm⁻³)",
+      "steps": [
+        "n(CH₃COOH) = 0.100 × 0.0500 = 5.00 × 10⁻³ mol and n(CH₃COO⁻) = 0.200 × 0.0500 = 1.00 × 10⁻² mol",
+        "Ratio [A⁻] ÷ [HA] = 1.00 × 10⁻² ÷ 5.00 × 10⁻³ = 2.00 (the volume cancels)",
+        "[H⁺] = Ka × [HA] ÷ [A⁻] = 1.74 × 10⁻⁵ × 0.500 = 8.70 × 10⁻⁶ mol dm⁻³",
+        "pH = −log(8.70 × 10⁻⁶) = 5.06"
+      ],
+      "answer": "pH = 5.06"
+    },
+    {
+      "title": "The effect of adding acid to a buffer",
+      "problem": "A 100 cm³ buffer contains 0.0200 mol of ethanoic acid and 0.0200 mol of sodium ethanoate (pKa = 4.76). Calculate the pH after 5.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid is added, and compare it with the pH change when the same acid is added to 100 cm³ of water.",
+      "steps": [
+        "n(H⁺) added = 1.00 × 0.0050 = 5.00 × 10⁻³ mol",
+        "H⁺ + CH₃COO⁻ → CH₃COOH, so n(CH₃COO⁻) = 0.0200 − 0.0050 = 0.0150 mol and n(CH₃COOH) = 0.0200 + 0.0050 = 0.0250 mol",
+        "pH = 4.76 + log(0.0150 ÷ 0.0250) = 4.76 − 0.22 = 4.54, a fall of 0.22",
+        "In water: [H⁺] = 5.00 × 10⁻³ ÷ 0.105 = 0.0476 mol dm⁻³, so pH = 1.32, a fall of nearly 6 units from pH 7"
+      ],
+      "answer": "pH = 4.54 (a fall of 0.22); in water the pH falls from 7 to 1.32"
+    },
+    {
+      "title": "Choosing the composition of a buffer",
+      "problem": "What concentration of sodium ethanoate is needed in a solution containing 0.100 mol dm⁻³ ethanoic acid to give a buffer of pH 4.50? (pKa of ethanoic acid = 4.76)",
+      "steps": [
+        "pH = pKa + log([A⁻] ÷ [HA]), so log([A⁻] ÷ [HA]) = 4.50 − 4.76 = −0.26",
+        "[A⁻] ÷ [HA] = 10⁻⁰.²⁶ = 0.55",
+        "[CH₃COO⁻] = 0.55 × 0.100 = 0.055 mol dm⁻³"
+      ],
+      "answer": "0.055 mol dm⁻³ sodium ethanoate"
+    }
+  ],
+  "mistakes": [
+    "Inverting the ratio: using pH = pKa + log([HA] ÷ [A⁻]). → The salt (base) is on top. More salt than acid gives a pH above pKa, and more acid than salt gives a pH below pKa.",
+    "Using the concentrations of the starting solutions in the ratio, instead of the moles after mixing. → Concentrations are only comparable after the solutions are mixed, so convert each to moles first. The final volume then cancels.",
+    "Saying that a buffer 'keeps the pH constant' or 'stops the pH changing'. → A buffer only resists changes in pH for small additions, and its capacity is limited. Say that the pH changes very little.",
+    "Describing a mixture of HCl and NaCl, or of a strong acid and its salt, as a buffer. → A buffer needs a weak acid and its conjugate base (or a weak base and its conjugate acid) in comparable amounts.",
+    "Forgetting to adjust both moles after adding strong acid or alkali. → The H⁺ converts A⁻ into HA, so one goes down and the other goes up by the same amount. Update both before applying the ratio.",
+    "Explaining how a buffer reacts with added alkali by writing that OH⁻ reacts with ethanoate ions. → OH⁻ reacts with the weak acid: OH⁻ + CH₃COOH → CH₃COO⁻ + H₂O. Ethanoate ions react with added acid."
+  ],
+  "glossary": [
+    {
+      "term": "buffer solution",
+      "definition": "A solution that resists changes in pH when small amounts of acid or alkali are added, or when it is diluted.",
+      "markScheme": "Say 'resists change in pH' on addition of small amounts of acid or alkali. Do not say that the pH stays constant or that nothing happens."
+    },
+    {
+      "term": "conjugate acid-base pair",
+      "definition": "Two species that differ by one proton, for example CH₃COOH and CH₃COO⁻, or NH₄⁺ and NH₃.",
+      "markScheme": "Identify the acid and the base in the pair, and show that they differ by H⁺."
+    },
+    {
+      "term": "buffer capacity",
+      "definition": "The amount of strong acid or alkali that a buffer can absorb before its pH changes significantly. It increases when the concentrations of the buffer components are larger.",
+      "markScheme": "Mention that it is limited by the amounts of the weak acid and the conjugate base present, and that it falls when the buffer is diluted."
+    },
+    {
+      "term": "Henderson-Hasselbalch equation",
+      "definition": "pH = pKa + log([A⁻] ÷ [HA]), which gives the pH of a buffer of a weak acid HA and its conjugate base A⁻.",
+      "markScheme": "Give the equation with the base on top, derived from the expression for Ka. State that it assumes [HA] and [A⁻] are the amounts of acid and salt added."
+    },
+    {
+      "term": "acidic buffer",
+      "definition": "A buffer solution made from a weak acid and one of its salts, which has a pH below 7. It can also be made by partly neutralising a weak acid with a strong alkali.",
+      "markScheme": "Name the weak acid and its salt, such as ethanoic acid with sodium ethanoate."
+    },
+    {
+      "term": "basic buffer",
+      "definition": "A buffer solution made from a weak base and one of its salts, which has a pH above 7, for example ammonia with ammonium chloride.",
+      "markScheme": "Name the weak base and the salt of its conjugate acid, and give the equations with added acid and added alkali."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-buffers-01",
+      "type": "mcq",
+      "q": "Which mixture, in aqueous solution, is an acidic buffer?",
+      "options": [
+        "Hydrochloric acid and sodium chloride",
+        "Ethanoic acid and sodium ethanoate",
+        "Ammonia and ammonium chloride",
+        "Sodium hydroxide and sodium ethanoate"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An acidic buffer needs a weak acid and a salt that supplies its conjugate base, which is ethanoic acid and sodium ethanoate. Hydrochloric acid is a strong acid, so there is no reservoir of undissociated acid. Ammonia and ammonium chloride is a buffer, but a basic one with a pH of about 9."
+    },
+    {
+      "id": "a2-buffers-02",
+      "type": "numeric",
+      "q": "A buffer contains 0.20 mol dm⁻³ benzoic acid and 0.050 mol dm⁻³ sodium benzoate. Ka for benzoic acid = 6.3 × 10⁻⁵ mol dm⁻³. Calculate the pH of the buffer, to two decimal places.",
+      "answer": 3.598599459,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Ka = [H⁺][A⁻] ÷ [HA], so [H⁺] = Ka × [HA] ÷ [A⁻]",
+        "[H⁺] = 6.3 × 10⁻⁵ × (0.20 ÷ 0.050) = 2.52 × 10⁻⁴ mol dm⁻³",
+        "pH = −log(2.52 × 10⁻⁴) = 3.60"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "There is more acid than salt, so the pH is below the pKa of 4.20, as it should be. Inverting the ratio would give [H⁺] = 1.6 × 10⁻⁵ and a pH of 4.80, which is above the pKa and so cannot be right for a mixture with excess acid.",
+      "hints": [
+        "Write [H⁺] in terms of Ka and the ratio of acid to salt.",
+        "Check that the pH is below the pKa when there is more acid than salt."
+      ]
+    },
+    {
+      "id": "a2-buffers-03",
+      "type": "numeric",
+      "q": "40.0 cm³ of 0.250 mol dm⁻³ ethanoic acid is mixed with 60.0 cm³ of 0.200 mol dm⁻³ sodium ethanoate solution. Calculate the pH of the buffer. (Ka of ethanoic acid = 1.74 × 10⁻⁵ mol dm⁻³) Give your answer to two decimal places.",
+      "answer": 4.838631998,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(CH₃COOH) = 0.250 × 0.0400 = 0.0100 mol and n(CH₃COO⁻) = 0.200 × 0.0600 = 0.0120 mol",
+        "pKa = −log(1.74 × 10⁻⁵) = 4.76",
+        "pH = pKa + log(0.0120 ÷ 0.0100) = 4.76 + 0.08 = 4.84"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert to moles first. The ratio of moles is 1.20, so the pH is a little above the pKa. Using the original concentrations (0.200 ÷ 0.250 = 0.80) would give a pH of 4.66, which is below the pKa and is wrong for a mixture with more salt than acid.",
+      "hints": [
+        "Find the moles of acid and salt separately.",
+        "Salt is on top in the ratio."
+      ]
+    },
+    {
+      "id": "a2-buffers-04",
+      "type": "mcq",
+      "q": "Which mixture forms a buffer solution?",
+      "options": [
+        "50 cm³ of 0.20 mol dm⁻³ ethanoic acid and 50 cm³ of 0.20 mol dm⁻³ sodium hydroxide",
+        "50 cm³ of 0.20 mol dm⁻³ hydrochloric acid and 25 cm³ of 0.20 mol dm⁻³ sodium hydroxide",
+        "25 cm³ of 0.20 mol dm⁻³ ethanoic acid and 50 cm³ of 0.20 mol dm⁻³ sodium hydroxide",
+        "50 cm³ of 0.20 mol dm⁻³ ethanoic acid and 25 cm³ of 0.20 mol dm⁻³ sodium hydroxide"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The mixture of 50 cm³ ethanoic acid with 25 cm³ sodium hydroxide has 0.0100 mol of acid and 0.0050 mol of alkali, leaving 0.0050 mol of ethanoic acid and forming 0.0050 mol of ethanoate: a buffer with pH = pKa. The mixture with equal amounts of ethanoic acid and sodium hydroxide leaves only sodium ethanoate and no acid. The hydrochloric acid with sodium hydroxide mixture is a strong acid with some strong alkali, and the 25 cm³ ethanoic acid with 50 cm³ sodium hydroxide mixture has an excess of alkali."
+    },
+    {
+      "id": "a2-buffers-05",
+      "type": "numeric",
+      "q": "A basic buffer contains 0.20 mol dm⁻³ ammonia and 0.30 mol dm⁻³ ammonium chloride. For the ammonium ion, NH₄⁺ ⇌ NH₃ + H⁺, Ka = 5.6 × 10⁻¹⁰ mol dm⁻³. Calculate the pH of the buffer, to two decimal places.",
+      "answer": 9.075720714,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Treat NH₄⁺ as the acid and NH₃ as its conjugate base: [H⁺] = Ka × [NH₄⁺] ÷ [NH₃]",
+        "[H⁺] = 5.6 × 10⁻¹⁰ × (0.30 ÷ 0.20) = 8.4 × 10⁻¹⁰ mol dm⁻³",
+        "pH = −log(8.4 × 10⁻¹⁰) = 9.08"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The acid in the pair is NH₄⁺, so it goes on the top of [H⁺] = Ka × [acid] ÷ [base]. There is more ammonium than ammonia, so the pH is a little below the pKa of 9.25. Putting NH₃ on top gives 5.6 × 10⁻¹⁰ × 0.67 and a pH of 9.43.",
+      "hints": [
+        "Which species is the acid in this pair?",
+        "Compare the pH you get with the pKa of 9.25."
+      ]
+    },
+    {
+      "id": "a2-buffers-06",
+      "type": "short",
+      "q": "A buffer solution contains ethanoic acid and sodium ethanoate. Explain how it resists a change in pH when a small amount of hydrochloric acid is added.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The buffer contains a large reservoir of ethanoate ions (from the fully dissociated sodium ethanoate) and undissociated ethanoic acid.",
+          "any": [
+            "reservoir",
+            "large amount",
+            "ethanoate ions",
+            "sodium ethanoate",
+            "salt"
+          ]
+        },
+        {
+          "text": "The added H⁺ reacts with ethanoate ions to form ethanoic acid: H⁺ + CH₃COO⁻ → CH₃COOH (the equilibrium moves to the left).",
+          "any": [
+            "reacts with ethanoate",
+            "combine",
+            "ch3coo",
+            "to the left",
+            "removes",
+            "ethanoic acid forms",
+            "forms ethanoic acid"
+          ]
+        },
+        {
+          "text": "The ratio [CH₃COOH] ÷ [CH₃COO⁻] changes only slightly, so [H⁺] and the pH hardly change.",
+          "any": [
+            "ratio",
+            "hardly",
+            "slightly",
+            "little change",
+            "almost constant"
+          ]
+        }
+      ],
+      "model": "The buffer contains a large amount of ethanoate ions, from the fully dissociated salt, and a large amount of undissociated ethanoic acid. When H⁺ is added it combines with ethanoate ions to form ethanoic acid, H⁺ + CH₃COO⁻ → CH₃COOH, so the equilibrium moves to the left. Only a small fraction of the ethanoate is used up, so the ratio of acid to ethanoate changes only slightly and the pH hardly changes.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners want the reservoir of both components, the reaction with an equation, and the link to the ratio [HA] ÷ [A⁻]. Writing that the acid 'is neutralised' without saying what reacts is not enough."
+    },
+    {
+      "id": "a2-buffers-07",
+      "type": "numeric",
+      "q": "A 500 cm³ buffer contains 0.0400 mol of ethanoic acid and 0.0400 mol of sodium ethanoate. 0.0100 mol of sodium hydroxide is dissolved in it. Assuming that the volume does not change, calculate the new pH of the buffer. (Ka of ethanoic acid = 1.74 × 10⁻⁵ mol dm⁻³) Give your answer to two decimal places.",
+      "answer": 4.981299501,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "OH⁻ + CH₃COOH → CH₃COO⁻ + H₂O, so n(CH₃COOH) falls to 0.0400 − 0.0100 = 0.0300 mol and n(CH₃COO⁻) rises to 0.0500 mol",
+        "pKa = 4.76",
+        "pH = 4.76 + log(0.0500 ÷ 0.0300) = 4.76 + 0.22 = 4.98"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The alkali reacts completely with the acid component first, and then the ratio is used. The pH rises from 4.76 to 4.98, which is small compared with the rise from 7 to 12.30 that would occur if the same amount of NaOH were dissolved in 500 cm³ of water. The usual slip is to add the 0.0100 mol to the salt but forget to remove it from the acid, which gives 4.86.",
+      "hints": [
+        "First do the neutralisation in moles.",
+        "Then apply pH = pKa + log(salt ÷ acid)."
+      ]
+    },
+    {
+      "id": "a2-buffers-08",
+      "type": "mcq",
+      "q": "Four buffer solutions are made from ethanoic acid and sodium ethanoate. Which one can neutralise the most added strong alkali before the ethanoic acid in it is used up?",
+      "options": [
+        "0.50 mol dm⁻³ ethanoic acid with 0.10 mol dm⁻³ sodium ethanoate",
+        "0.10 mol dm⁻³ ethanoic acid with 0.50 mol dm⁻³ sodium ethanoate",
+        "0.30 mol dm⁻³ ethanoic acid with 0.30 mol dm⁻³ sodium ethanoate",
+        "0.05 mol dm⁻³ ethanoic acid with 0.05 mol dm⁻³ sodium ethanoate"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Added alkali is neutralised by the weak acid component, so the buffer with the greatest amount of ethanoic acid (0.50 mol dm⁻³) can absorb the most. A 1 : 1 buffer has equal capacity against acid and alkali, but its capacity against alkali depends on the amount of acid present, which is only 0.30 mol dm⁻³ here. The buffer with more salt than acid, which is tempting because it is the more concentrated, has only 0.10 mol dm⁻³ of acid to react with alkali.",
+      "hints": [
+        "Which component reacts with added alkali?"
+      ]
+    },
+    {
+      "id": "a2-buffers-09",
+      "type": "numeric",
+      "q": "A student wants a buffer of pH 5.00. She starts with 50.0 cm³ of 0.400 mol dm⁻³ ethanoic acid and adds sodium hydroxide solution of concentration 0.250 mol dm⁻³. Calculate the volume of sodium hydroxide solution, in cm³, that must be added. (Ka of ethanoic acid = 1.74 × 10⁻⁵ mol dm⁻³)",
+      "answer": 50.80291971,
+      "unit": "cm³",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "pKa = 4.76, so [A⁻] ÷ [HA] = 10(⁵.⁰⁰ ⁻ ⁴.⁷⁶) = 1.74",
+        "n(acid) = 0.400 × 0.0500 = 0.0200 mol. If x mol of NaOH is added, n(A⁻) = x and n(HA) = 0.0200 − x, so x ÷ (0.0200 − x) = 1.74",
+        "x = 0.0200 × 1.74 ÷ 2.74 = 0.01270 mol",
+        "Volume = 0.01270 ÷ 0.250 = 0.0508 dm³ = 50.8 cm³"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The alkali converts only part of the acid to salt: for a pH above the pKa, more than half of it must be converted. Treating x as the moles of A⁻ and 0.0200 − x as the moles of HA gives the answer, 50.8 cm³. Adding 80 cm³ (the volume that would neutralise all the acid) would give no buffer at all.",
+      "hints": [
+        "How many moles of acid are there at the start?",
+        "Let x be the moles of NaOH added.",
+        "Solve x ÷ (n − x) = ratio."
+      ]
+    },
+    {
+      "id": "a2-buffers-10",
+      "type": "mcq",
+      "q": "The pH of blood is 7.40, and the effective pKa of the carbonic acid system is 6.1. What is the approximate ratio [HCO₃⁻] : [H₂CO₃] in blood?",
+      "options": [
+        "1 : 20",
+        "1 : 1",
+        "20 : 1",
+        "200 : 1"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "pH = pKa + log([HCO₃⁻] ÷ [H₂CO₃]), so log(ratio) = 7.40 − 6.1 = 1.30 and the ratio = 10¹.³⁰ = 20. A ratio of 1 : 20 would mean that the pH was below the pKa, and 1 : 1 would give a pH equal to the pKa."
+    },
+    {
+      "id": "a2-buffers-11",
+      "type": "short",
+      "q": "A buffer solution is diluted ten times with water. State and explain the effect on its pH and on its capacity to resist a change in pH.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The pH hardly changes because the ratio [A⁻] ÷ [HA] is unchanged by dilution.",
+          "any": [
+            "ratio",
+            "same",
+            "hardly",
+            "unchanged",
+            "no change",
+            "pka"
+          ]
+        },
+        {
+          "text": "The capacity falls because there are fewer moles of the acid and conjugate base in each portion, so less added acid or alkali can be absorbed before the buffer is used up.",
+          "any": [
+            "capacity",
+            "less",
+            "fewer",
+            "lower",
+            "used up",
+            "smaller amount"
+          ]
+        }
+      ],
+      "model": "The pH is almost unchanged, because dilution lowers the concentrations of the acid and its conjugate base by the same factor, so the ratio [A⁻] ÷ [HA] stays the same. The buffer capacity is lower, because there is less of each component available to react with added acid or alkali.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two separate points are needed: the pH depends on the ratio, which does not change, and the capacity depends on the amounts, which do. A common slip is to say that the pH rises because the solution is more dilute, which confuses a buffer with a solution of a weak acid."
+    }
+  ]
+}

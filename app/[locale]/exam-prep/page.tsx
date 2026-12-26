@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { boards, courses, getSyllabus, isVerified } from "@/lib/exam-prep/catalog";
-import { getPapers } from "@/lib/exam-prep/papers";
 import { examPrepSeo, readableCourseName, verifiedBoardCourses } from "@/lib/exam-prep/seo";
 import { mockExams } from "@/lib/mock-exams/catalog";
 import { premiumEnabled } from "@/lib/billing/flags";
@@ -35,7 +34,6 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
   const levels = boards.reduce((sum, board) => sum + board.levels.length, 0);
   const topics = courses.reduce((sum, course) => sum + getSyllabus(course).length, 0);
   const published = courses.filter(isVerified).length;
-  const paperCourses = courses.filter((course) => getPapers(course)).length;
   const freeMocks = mockExams.filter((exam) => !exam.premium).length, premiumMocks = mockExams.length - freeMocks;
 
   const collection = {
@@ -83,26 +81,26 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
     <dl className={sales.stats} aria-label="Exam Prep in numbers">
       <div><dt>exam boards</dt><dd>{boards.length}</dd></div>
       <div><dt>qualifications, IGCSE to A Level</dt><dd>{levels}</dd></div>
-      <div><dt>courses across Physics, Chemistry, Biology and Maths</dt><dd>{courses.length}</dd></div>
+      <div><dt>Chemistry and Physics courses, IGCSE to A Level</dt><dd>{courses.length}</dd></div>
       <div><dt>topic lessons</dt><dd>{topics}</dd></div>
       <div><dt>free timed mock exams</dt><dd>{freeMocks}</dd></div>
     </dl>
-    <p className={sales.statNote}>{published} courses follow a board’s published specification topic by topic; the others are labelled illustrative previews until their mapping has been checked.</p>
+    <p className={sales.statNote}>{published === courses.length ? `All ${published}` : published} courses follow a board’s published specification topic by topic{published === courses.length ? "." : "; the others are labelled illustrative previews until their mapping has been checked."}</p>
 
     <section className={sales.section} aria-labelledby="inside-heading">
       <div className={sales.head}><span className="eyebrow">Your revision plan</span><h2 id="inside-heading">Build up to exam day, one question at a time.</h2><p>Each topic lesson is built around one idea from your specification and moves you from reading about it to using it.</p></div>
       <ol className={sales.revisionPath}>
-        <li><h3>Learn the idea</h3><p>Start with a three-minute explanation and the mistake to watch for. Follow a worked example to see how the relationship and units fit together.</p>
+        <li><h3>Learn the idea</h3><p>Start with a clear explanation, the mistakes that cost marks and a worked example, then learn the key terms in the wording mark schemes use.</p>
           <details><summary>Get help with a topic</summary><p>The Premium AI tutor uses your course and topic to answer follow-up questions.</p></details></li>
-        <li><h3>Check your understanding</h3><p>Answer five questions from the topic bank. Each attempt changes the order, and your best score shows which topics to revisit.</p>
-          <details><summary>Practise your lab skills</summary><p>Two virtual practicals mark your measurements, graph and evaluation out of 12.</p></details></li>
+        <li><h3>Check your understanding</h3><p>Work through exam-style questions with hints and full explanations, then take a ten-question topic check. Your best score shows which topics to revisit.</p>
+          <details><summary>Which subjects are open?</summary><p>Chemistry and Physics are open for every level on this page. Biology and Mathematics are locked until their lessons and questions are ready.</p></details></li>
         <li><h3>Rehearse exam day</h3><p>Take a timed starter mock. Review your marks and choose what to practise before your next attempt.</p>
-          <details><summary>Explore paper guides</summary><p>Guides for {paperCourses} courses cover each paper’s format, length and marks.</p></details></li>
+          <details><summary>Practise the practical</summary><p>Chemistry and Physics lessons that match a LearnerKits simulation link straight to it, so you can see the idea before you answer questions on it.</p></details></li>
       </ol>
     </section>
 
     <section className={sales.section} id="exam-boards" aria-labelledby="boards-heading">
-      <div className={sales.head}><span className="eyebrow">Boards and courses</span><h2 id="boards-heading">Find your qualification</h2><p>Every board has Physics, Chemistry, Biology and Mathematics courses at each level. Courses marked as published follow the current specification; you can still open the others as previews.</p></div>
+      <div className={sales.head}><span className="eyebrow">Boards and courses</span><h2 id="boards-heading">Find your qualification</h2><p>Chemistry and Physics are open at every level of both boards. Biology and Mathematics are locked for now. Each course follows the board’s own published specification, topic by topic.</p></div>
       <div className={sales.boards}>{boards.map((board) => {
         const verified = verifiedBoardCourses(board.id);
         return <article key={board.id} className={sales.board} style={{ "--tint": board.color } as React.CSSProperties}>
@@ -123,7 +121,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
           <ul>
             <li>Two complete sample lessons in every course, worked example and topic test included</li>
             <li>The plain-language explanation for all {topics} topics, with its simulation where one exists</li>
-            <li>Two marked virtual practicals and every exam paper guide</li>
+            <li>Every question, hint and worked explanation inside the two free subtopics</li>
             <li>{freeMocks} timed starter mock exams with instant marking</li>
             <li>Every simulation in the LearnerKits lab library</li>
           </ul>
@@ -149,7 +147,7 @@ export default async function ExamPrepPage({ params }: { params: Promise<{ local
       <div className={sales.head}><span className="eyebrow">Getting started</span><h2 id="start-heading">Open your first lesson in three steps</h2></div>
       <ol className={sales.steps}>
         <li><h3>Sign in with Google</h3><p>One click with the Google account you already use. There is nothing to pay and no card to enter.</p></li>
-        <li><h3>Pick board, level and subject</h3><p>Use the qualification printed on your course or exam entry, such as Cambridge AS Level Physics 9702.</p></li>
+        <li><h3>Pick board, level and subject</h3><p>Use the qualification printed on your course or exam entry, such as Cambridge AS Level Chemistry 9701.</p></li>
         <li><h3>Start with a free lesson</h3><p>Two topics in every course are open in full. Or jump to the topic that worries you most and read its explanation.</p></li>
       </ol>
     </section>

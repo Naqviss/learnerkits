@@ -1,0 +1,339 @@
+{
+  "id": "phy-as-transverse-longitudinal-waves",
+  "title": "Transverse and longitudinal waves",
+  "level": "as",
+  "summary": "Distinguish transverse from longitudinal waves by the direction of oscillation, describe compressions and rarefactions, and link polarisation, reflection, refraction and energy transfer to each type.",
+  "sections": [
+    {
+      "heading": "Two ways of shaking a medium",
+      "body": "Every progressive wave is a pattern of oscillations passing from one place to the next. What separates the two main kinds of wave is the direction of those oscillations compared with the direction in which the energy travels.\n\nIn a **transverse wave** the oscillations are at right angles to the direction of energy transfer. Shake the end of a rope up and down and a hump runs along the rope, while each piece of rope moves only up and down. In a **longitudinal wave** the oscillations are parallel to the direction of energy transfer. Push and pull the end of a stretched slinky spring along its length and a pulse of closely packed coils runs down the spring, while each coil moves backwards and forwards along the spring.\n\nA slinky can be made to carry either kind of wave, which makes it the standard demonstration. Waves on a string and electromagnetic waves are transverse. Sound in air is longitudinal. Both kinds carry energy without carrying the medium along with them."
+    },
+    {
+      "heading": "Longitudinal waves in detail",
+      "body": "In a longitudinal wave the particles are squeezed together in some places and spread apart in others. A **compression** is a region where the particles are closer together than usual, so the pressure and density are higher than normal. A **rarefaction** is a region where they are further apart, with lower pressure and density. The distance between the centres of two successive compressions, or two successive rarefactions, is one wavelength.\n\nA longitudinal wave is usually drawn as a graph of the displacement of each particle from its equilibrium position against distance along the wave. The graph looks like a transverse wave, but it is not a picture of the wave's shape. Take displacements to the right as positive. At a point where the graph crosses zero while sloping downwards, the particles on its left are displaced to the right and those on its right are displaced to the left, so they are pushed towards that point: this is the centre of a compression. Where the graph crosses zero while sloping upwards, the particles move away from the point and the centre of a rarefaction is there. At the crests and troughs of the graph the pressure is normal, because the displacement is greatest there but neighbouring particles have moved by the same amount."
+    },
+    {
+      "heading": "Examples and their speeds",
+      "body": "- **Sound in air** is longitudinal, produced by a vibrating source such as a loudspeaker cone that alternately compresses and rarefies the air. It needs a medium and cannot travel through a vacuum.\n- **Seismic P waves** (primary waves) are longitudinal. They travel through solids and liquids, and they are the faster of the two main kinds, so they arrive first at a seismometer.\n- **Seismic S waves** (secondary waves) are transverse. They can travel only through solids, because a liquid cannot support a sideways (shear) force, and they travel more slowly than P waves.\n- **Light and all other electromagnetic waves** are transverse. The oscillating quantities are electric and magnetic fields, so they need no medium.\n- **Waves on a string** are transverse, as are the waves on a slinky shaken sideways.\n\nWater-surface ripples are usually treated as transverse in these courses, although the water at the surface actually moves in small circles, a mixture of the two motions.\n\nSeismic waves give a good worked picture. Because S waves cannot cross a liquid, they are not detected on the far side of the Earth from an earthquake. P waves are, though they arrive refracted. This is how geologists concluded that the Earth has a liquid outer core."
+    },
+    {
+      "heading": "Polarisation as evidence for transverse waves",
+      "body": "A transverse wave oscillates at right angles to its direction of travel, and in three dimensions there are many such directions. A wave can have its oscillations confined to a single direction, which is called **plane polarisation**. A longitudinal wave can never be polarised in this sense, because its oscillations lie along the line of travel and there is no sideways direction to select.\n\nLight can be polarised: a Polaroid filter passes light when its transmission axis is one way round and blocks it when two filters are crossed. Sound shows no such effect. That is the standard evidence that light is a transverse wave. A rope shaken through a slit in a fence shows the same idea: the slit lets through a pulse that is oscillating along the slit and blocks one at right angles to it. The details of polarisation, including how much light passes a second filter, are developed in the polarisation lesson."
+    },
+    {
+      "heading": "Reflection and refraction of wavefronts",
+      "body": "A **wavefront** is a line (or surface) joining points of a wave that are in phase, such as a line along the crest of a ripple. The direction of travel is at right angles to the wavefront.\n\nWhen waves reflect from a barrier the angle of incidence equals the angle of reflection, both measured from the normal, and the wavelength and frequency are unchanged. When waves cross a boundary into a medium where their speed is different, they refract. The frequency does not change, since it is set by the source, so v = f λ shows that the wavelength changes in proportion to the speed. If a wave arrives at an angle and slows down, the part of the wavefront that enters first slows first, so the wavefronts turn towards the normal. If it speeds up, they turn away from the normal.\n\nA ripple tank shows this clearly: where a glass plate makes the water shallower, the waves travel more slowly, their wavelength shortens and the wavefronts bend. Both transverse and longitudinal waves reflect and refract, so these properties do not tell you which kind of wave you have. Sound echoes in a canyon and sonar both depend on reflection."
+    },
+    {
+      "heading": "Energy transfer",
+      "body": "A progressive wave transfers energy in the direction of travel but there is no net movement of the medium. Inside the medium, each particle exchanges energy between kinetic energy (when it moves fastest, through its equilibrium position) and potential energy (when it is furthest from it), and it passes some of that energy on to its neighbour. For an electromagnetic wave the energy is shared between the electric and magnetic fields.\n\nThe amount of energy carried depends on the amplitude. A wave with twice the amplitude carries four times the energy per second, since intensity is proportional to amplitude². This holds for both transverse and longitudinal waves."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Locating an earthquake from P and S waves",
+      "problem": "P waves travel through the crust at 6.0 km s⁻¹ and S waves at 3.5 km s⁻¹. A seismometer detects the S waves 50 s after the P waves. Assuming straight paths and constant speeds, how far away was the earthquake?",
+      "steps": [
+        "Let the distance be d. Time for P waves = d ÷ 6.0 and time for S waves = d ÷ 3.5",
+        "Time difference: d ÷ 3.5 − d ÷ 6.0 = 50 s",
+        "d × (0.2857 − 0.1667) = 50, so d × 0.1190 = 50",
+        "d = 50 ÷ 0.1190 = 420 km"
+      ],
+      "answer": "420 km"
+    }
+  ],
+  "mistakes": [
+    "A longitudinal wave graph shows the wave's shape, so a crest of the graph is a compression. → The graph shows the displacement of the particles along the line of travel. A compression is at a zero crossing where the graph slopes downwards (with right taken as positive). At the crest of the graph the pressure is normal.",
+    "Sound waves can be polarised like light. → Only transverse waves can be polarised. Sound is longitudinal, so it cannot be.",
+    "The wavelength of a longitudinal wave is the distance from a compression to the next rarefaction. → That is half a wavelength. The wavelength is the distance between successive compressions (or successive rarefactions).",
+    "S waves travel through the whole Earth, including the liquid outer core. → S waves are transverse and cannot travel through a liquid, so they are not detected on the opposite side of the Earth from an earthquake.",
+    "The particles of the medium travel along with the wave. → Each particle oscillates about its equilibrium position. Energy travels along the wave, but the medium does not."
+  ],
+  "glossary": [
+    {
+      "term": "transverse wave",
+      "definition": "A wave in which the oscillations are at right angles to the direction of energy transfer.",
+      "markScheme": "Say \"perpendicular (at right angles) to the direction of energy transfer or wave travel\". \"Up and down\" alone does not define it."
+    },
+    {
+      "term": "longitudinal wave",
+      "definition": "A wave in which the oscillations are parallel to the direction of energy transfer.",
+      "markScheme": "Say \"parallel to the direction of energy transfer\" and give a correct example such as sound."
+    },
+    {
+      "term": "compression",
+      "definition": "A region of a longitudinal wave where the particles are closer together than normal, so the pressure and density are above their average values.",
+      "markScheme": "Credit \"particles closer together\" or \"region of high pressure\". A compression is not a crest."
+    },
+    {
+      "term": "rarefaction",
+      "definition": "A region of a longitudinal wave where the particles are further apart than normal, so the pressure and density are below their average values.",
+      "markScheme": "Credit \"particles further apart\" or \"region of low pressure\"."
+    },
+    {
+      "term": "plane polarised wave",
+      "definition": "A transverse wave in which the oscillations occur in one direction only (one plane), at right angles to the direction of travel.",
+      "markScheme": "Say that the oscillations are in one plane or direction only. State that only transverse waves can be polarised."
+    },
+    {
+      "term": "wavefront",
+      "definition": "A line or surface joining points on a wave that are in phase; the wave travels at right angles to it.",
+      "markScheme": "Credit \"points in phase\" and the idea that the direction of travel is perpendicular to the wavefront."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-transverse-longitudinal-waves-01",
+      "type": "mcq",
+      "q": "Which statement about a progressive wave is correct?",
+      "options": [
+        "Energy travels along the wave and the particles of the medium are carried along with it",
+        "The particles of the medium oscillate but the wave transfers no energy",
+        "Energy is transferred in a direction at right angles to the direction in which the wave travels",
+        "Energy travels along the wave while the particles of the medium oscillate about fixed positions"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A progressive wave transfers energy in its direction of travel, and each particle only oscillates about its own equilibrium position. The option that carries the particles along is the common misconception that a wave moves the medium."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-02",
+      "type": "mcq",
+      "q": "Which observation provides evidence that light is a transverse wave rather than a longitudinal wave?",
+      "options": [
+        "Light can be reflected",
+        "Light can be polarised",
+        "Light can be refracted",
+        "Light can show diffraction at a narrow slit"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Only transverse waves can be polarised, because only they have oscillations at right angles to the direction of travel that can be restricted to one plane. Reflection, refraction and diffraction happen to longitudinal waves such as sound as well, so they cannot tell the two types apart."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-03",
+      "type": "mcq",
+      "q": "The displacement of the particles in a longitudinal wave is plotted against distance along the wave at one instant, with displacement to the right taken as positive. At one point the graph crosses zero and slopes downwards. What is happening in the medium at that point?",
+      "options": [
+        "It is the centre of a rarefaction",
+        "The pressure is normal and the particles are at rest",
+        "It is the centre of a compression",
+        "The particles are at their greatest displacement"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Just to the left of the point the displacement is positive (to the right) and just to the right it is negative (to the left), so the neighbouring particles move towards the point and bunch up: a compression. At a zero crossing that slopes upwards the neighbours move apart, which is a rarefaction."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-04",
+      "type": "mcq",
+      "q": "A plane water wave travelling in deep water arrives at an angle at a boundary with shallow water, where its speed is lower. Which row describes what happens?",
+      "options": [
+        "The frequency is unchanged, the wavelength is longer and the wavefronts turn towards the normal",
+        "The frequency is unchanged, the wavelength is shorter and the wavefronts turn towards the normal",
+        "The frequency is unchanged, the wavelength is shorter and the wavefronts turn away from the normal",
+        "The frequency is smaller, the wavelength is unchanged and the wavefronts turn towards the normal"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The source fixes the frequency, so with a lower speed v = f λ gives a shorter wavelength. The part of the wavefront that enters the shallow water first slows down first, so the wavefronts turn towards the normal. Saying the frequency changes is the common error."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-05",
+      "type": "numeric",
+      "q": "A longitudinal wave is sent along a long spring by a vibrator working at 4.0 Hz. The distance between successive compressions is 0.35 m. Calculate the speed of the wave along the spring.",
+      "answer": 1.4,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The distance between successive compressions is one wavelength, λ = 0.35 m",
+        "v = f λ = 4.0 × 0.35",
+        "v = 1.4 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the distance between successive compressions called?",
+        "Use v = f λ."
+      ],
+      "why": "Successive compressions are one wavelength apart, so use v = f λ directly. If a compression and the next rarefaction had been given, the wavelength would be double that distance."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-06",
+      "type": "numeric",
+      "q": "An earthquake sends P waves at 8.0 km s⁻¹ and S waves at 4.5 km s⁻¹ through rock. A seismometer detects the S waves 70 s after the P waves. Assuming straight paths and constant speeds, calculate the distance from the earthquake to the seismometer.",
+      "answer": 720.0000000000001,
+      "unit": "km",
+      "units": [
+        "kilometres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Time for S waves − time for P waves = 70 s, so d ÷ 4.5 − d ÷ 8.0 = 70",
+        "d × (0.2222 − 0.1250) = 70, so d × 0.09722 = 70",
+        "d = 720 km"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the journey time of each wave in terms of the distance d.",
+        "Subtract the P-wave time from the S-wave time and set it equal to 70 s."
+      ],
+      "why": "The distance is the same for both waves, so the time difference comes from their different speeds. Subtracting the two journey times and solving for d gives 720 km. Using only one speed gives an answer that has no connection to the time gap."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-07",
+      "type": "short",
+      "q": "Explain how the detection of S waves and P waves on the far side of the Earth from an earthquake provides evidence that part of the Earth's interior is liquid.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "S waves are transverse and cannot travel through a liquid (a liquid cannot support a shear force).",
+          "any": [
+            "transverse",
+            "cannot travel through a liquid",
+            "cannot pass through a liquid",
+            "not through liquid",
+            "shear",
+            "can't travel through liquid",
+            "do not travel through liquid",
+            "only through solid"
+          ]
+        },
+        {
+          "text": "S waves are not detected on the opposite side of the Earth, while P waves (longitudinal) are detected, though they have been refracted.",
+          "any": [
+            "not detected",
+            "not received",
+            "not recorded",
+            "no s waves",
+            "shadow",
+            "do not arrive",
+            "not arrive",
+            "opposite side"
+          ]
+        },
+        {
+          "text": "So a region the S waves cannot cross, the outer core, must be liquid.",
+          "any": [
+            "outer core",
+            "molten",
+            "core",
+            "must be liquid",
+            "liquid core",
+            "liquid layer",
+            "liquid region",
+            "region of liquid"
+          ]
+        }
+      ],
+      "model": "S waves are transverse waves, and a liquid cannot support the sideways force they need, so they cannot travel through a liquid. They are not detected on the side of the Earth opposite an earthquake, although P waves, which are longitudinal, do arrive there. The region the S waves cannot cross must therefore be liquid: the outer core.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three links earn the marks: S waves are transverse and cannot pass through a liquid, they are missing on the far side, and so there is a liquid region. Saying only that \"S waves are slower\" does not answer the question."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-08",
+      "type": "short",
+      "q": "Describe the difference between a transverse wave and a longitudinal wave in terms of the direction of oscillation, and give one example of each.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A transverse wave oscillates at right angles (perpendicular) to the direction of energy transfer; example: light, waves on a string or S waves.",
+          "any": [
+            "right angles",
+            "perpendicular",
+            "at 90",
+            "light",
+            "string",
+            "s wave",
+            "electromagnetic",
+            "ripples"
+          ]
+        },
+        {
+          "text": "A longitudinal wave oscillates parallel to the direction of energy transfer; example: sound or P waves.",
+          "any": [
+            "parallel",
+            "along the direction",
+            "same direction",
+            "in line with",
+            "sound",
+            "p wave",
+            "slinky",
+            "compression"
+          ]
+        }
+      ],
+      "model": "In a transverse wave the particles or fields oscillate at right angles to the direction in which the energy travels, as in light or a wave on a string. In a longitudinal wave they oscillate parallel to the direction of energy travel, as in sound.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Each type needs both the direction of oscillation relative to the energy transfer and an example. \"Up and down\" and \"back and forth\" are not enough on their own, because the direction needs to be compared with the direction of travel."
+    },
+    {
+      "id": "phy-as-transverse-longitudinal-waves-09",
+      "type": "short",
+      "q": "A water wave passes from deep water into shallow water, where it travels more slowly. It arrives at an angle to the boundary. State what happens to (i) the frequency, (ii) the wavelength and (iii) the direction of the wavefronts.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The frequency does not change.",
+          "any": [
+            "unchanged",
+            "same",
+            "constant",
+            "does not change",
+            "stays"
+          ]
+        },
+        {
+          "text": "The wavelength decreases (since v = f λ with the same frequency and a lower speed).",
+          "any": [
+            "decrease",
+            "shorter",
+            "smaller",
+            "reduces",
+            "less",
+            "gets smaller"
+          ]
+        },
+        {
+          "text": "The wavefronts turn towards the normal (the direction of travel changes).",
+          "any": [
+            "towards the normal",
+            "toward the normal",
+            "bend towards",
+            "bends towards",
+            "refract",
+            "turn towards"
+          ]
+        }
+      ],
+      "model": "The frequency stays the same because it is set by the source. The wavelength becomes shorter because the speed is lower and v = f λ. The wavefronts turn towards the normal, because the part of each wavefront that enters the shallow water first is slowed first.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark each: frequency unchanged, wavelength shorter, wavefronts bent towards the normal. A common slip is to say the frequency decreases because the speed decreases."
+    }
+  ]
+}

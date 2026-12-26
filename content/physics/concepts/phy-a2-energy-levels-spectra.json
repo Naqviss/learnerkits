@@ -1,0 +1,382 @@
+{
+  "id": "phy-a2-energy-levels-spectra",
+  "title": "Atomic energy levels and line spectra",
+  "level": "a2",
+  "summary": "Use discrete atomic energy levels to explain emission and absorption line spectra, calculate photon energies and wavelengths for transitions with hf = E₂ − E₁, and link ionisation energy and Fraunhofer lines to the same model.",
+  "sections": [
+    {
+      "heading": "Discrete energy levels in atoms",
+      "body": "An electron bound in an atom cannot have just any energy. Its energy is restricted to certain values, the **energy levels** of the atom. The levels are drawn as horizontal lines on an energy-level diagram, with the lowest line (the **ground state**) at the bottom. By convention the energy is zero when the electron has been removed completely from the atom and is at rest, so every level of a bound electron has a negative energy. A more negative energy means the electron is more tightly bound.\n\nFor hydrogen the energies are given very well by\n\n**E = −13.6 eV ÷ n²** with n = 1, 2, 3, …\n\nThis gives −13.6 eV, −3.40 eV, −1.51 eV, −0.85 eV and −0.54 eV for n = 1 to 5. The levels get closer together as n increases and converge to zero. An atom whose electron is above the ground state is **excited**. The **ionisation energy** is the energy needed to remove an electron completely from an atom. For hydrogen in the ground state it is 13.6 eV. Other elements have different level patterns, which is why each element has its own spectrum."
+    },
+    {
+      "heading": "Emission line spectra",
+      "body": "An atom in an excited state is unstable. Its electron falls to a lower level and the atom emits a **photon**. The photon carries away the energy lost by the electron, so\n\n**h f = E₂ − E₁**, which is the same as **h c ÷ λ = E₂ − E₁**\n\nwhere E₂ is the higher level and E₁ the lower. Because the levels are fixed, the differences are fixed too, so only certain photon energies, frequencies and wavelengths can be emitted. The light from a hot, low-pressure gas, such as the gas in a discharge tube, therefore contains only a few wavelengths. If you pass this light through a prism or diffraction grating, each wavelength is a bright **line** on a dark background. This is an **emission line spectrum**.\n\nThe gas has to be excited first, for instance by collisions with electrons from the high voltage across the tube, or by heating. Each element has its own pattern of levels, so the spectrum is a fingerprint that can identify the element. Hydrogen's transitions down to n = 2 give four lines in the visible spectrum, at 656 nm (red), 486 nm, 434 nm and 410 nm. Transitions down to n = 1 give ultraviolet lines, and transitions down to n = 3 give infrared lines.\n\nThe spectral lines are the evidence that the energy levels exist. A continuum of electron energies would give a continuum of photon energies and a continuous spectrum."
+    },
+    {
+      "heading": "Absorption spectra and Fraunhofer lines",
+      "body": "If white light, which has a continuous range of wavelengths, passes through a cool gas, the atoms can absorb photons from the beam. An atom can absorb a photon only if its energy exactly matches the difference between two levels, hf = E₂ − E₁. Photons of other energies pass through. The atom then drops back and re-emits a photon, but in a random direction, so the intensity in the original direction falls at the absorbed wavelengths. The spectrum shows dark lines on a bright continuous background, an **absorption line spectrum**. The dark lines are at exactly the same wavelengths as the bright lines in the emission spectrum of the same element.\n\nThe Sun's spectrum is crossed by hundreds of dark **Fraunhofer lines**. The hot dense interior emits a continuous spectrum, and cooler gases in the outer layers absorb particular wavelengths. By matching the dark lines to the emission lines of elements measured in a laboratory, astronomers identify what the star is made of. Helium was first found this way, in the Sun, before it was discovered on Earth. The same method is used to study stars, interstellar gas and the atmospheres of other planets."
+    },
+    {
+      "heading": "Continuous spectra and the difference between sources",
+      "body": "A hot, dense solid such as a lamp filament emits a **continuous spectrum**: all wavelengths in a smooth band, whose shape depends on the temperature. The atoms are packed closely and strongly interact, so the energy levels are smeared into bands and photons of almost any energy can be emitted. In a low-pressure gas, the atoms are far apart and behave independently, so each has its own sharp levels, and only line spectra appear.\n\nThree different spectra can therefore be seen:\n\n- Continuous: hot solid, liquid or dense gas.\n- Emission line: hot low-pressure gas.\n- Absorption line: a continuous source seen through a cooler gas.\n\nTo measure the wavelength of a line, use a diffraction grating, d sin θ = n λ, where d is the spacing of the lines on the grating. A grating with 600 lines per mm has d = 1 ÷ (600 × 10³) = 1.67 × 10⁻⁶ m. Convert to metres before calculating."
+    },
+    {
+      "heading": "Excitation and ionisation: photons and electrons",
+      "body": "There are two ways to raise an atom to a higher level. Absorbing a photon needs an exact match: only a photon whose energy is exactly E₂ − E₁ can excite the atom, and a photon with slightly more or slightly less passes by. A colliding electron is different. A free electron of kinetic energy E can excite the atom if E is at least the energy gap, and it gives up that amount, keeping the rest as kinetic energy. A hydrogen atom in the ground state can be excited to n = 2 by a 10.2 eV photon, or by an electron with 11 eV (which leaves with 0.8 eV), but not by an 11 eV photon.\n\nFor **ionisation**, the exact-match rule does not apply, because the freed electron can take any kinetic energy. A photon of energy greater than the ionisation energy is absorbed, and the excess becomes the kinetic energy of the electron:\n\n**h f = ionisation energy + kinetic energy of the electron**\n\nThis is the same energy conservation as the photoelectric effect. The energy levels also tell you the range of photon energies emitted by a gas excited to level n: every possible downward transition, so more lines appear when more levels are populated."
+    },
+    {
+      "heading": "Calculating with energy levels",
+      "body": "Follow the same steps for every transition problem:\n\n- Read the two levels and subtract to find the energy difference in eV.\n- Convert to joules by multiplying by 1.60 × 10⁻¹⁹.\n- Use E = h c ÷ λ to find the wavelength, or E = h f for the frequency.\n- Compare with the visible range, about 400 nm to 700 nm, to say whether the photon is ultraviolet, visible or infrared.\n\nA larger energy gap gives a shorter wavelength, so n = 2 to n = 1 (10.2 eV, 122 nm) is ultraviolet but n = 4 to n = 3 (0.66 eV, 1880 nm) is infrared. Be sure to use the absolute difference: the photon energy is positive even though both level energies are negative."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Wavelength of a hydrogen transition",
+      "problem": "An electron in a hydrogen atom drops from the n = 3 level to the n = 2 level. The energy levels are E = −13.6 eV ÷ n². Calculate the wavelength of the photon emitted. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "steps": [
+        "E₃ = −13.6 ÷ 9 = −1.511 eV and E₂ = −13.6 ÷ 4 = −3.40 eV",
+        "Photon energy = E₃ − E₂ = −1.511 − (−3.40) = 1.889 eV",
+        "In joules: 1.889 × 1.60 × 10⁻¹⁹ = 3.022 × 10⁻¹⁹ J",
+        "λ = h c ÷ E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (3.022 × 10⁻¹⁹) = 6.58 × 10⁻⁷ m"
+      ],
+      "answer": "λ = 6.58 × 10⁻⁷ m (658 nm, visible red)"
+    },
+    {
+      "title": "Ionising a hydrogen atom with a photon",
+      "problem": "An ultraviolet photon of wavelength 80 nm is absorbed by a hydrogen atom in its ground state. Calculate the kinetic energy of the electron that is released, in eV. (Ionisation energy 13.6 eV; h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "steps": [
+        "Photon energy E = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (80 × 10⁻⁹) = 2.486 × 10⁻¹⁸ J",
+        "In eV: 2.486 × 10⁻¹⁸ ÷ 1.60 × 10⁻¹⁹ = 15.54 eV",
+        "Kinetic energy = photon energy − ionisation energy",
+        "KE = 15.54 − 13.6 = 1.94 eV"
+      ],
+      "answer": "KE = 1.94 eV"
+    }
+  ],
+  "mistakes": [
+    "Atomic energy levels have positive values, and the ground state is zero. → The zero of energy is the ionised electron at rest. All bound levels are negative, and the ground state is the most negative. The ionisation energy of hydrogen is +13.6 eV, the energy needed to go from −13.6 eV to 0.",
+    "The energy of the photon emitted is the energy of the level that the electron has ended up in. → It is the difference between the two levels: E₂ − E₁. Take the larger (less negative) level minus the smaller one.",
+    "A photon with more energy than the gap will excite an atom, like an electron does. → A photon is absorbed only if its energy exactly matches a gap (or exceeds the ionisation energy). An electron can excite the atom with any energy equal to or above the gap, and keep the surplus.",
+    "Absorption lines are at different wavelengths from emission lines of the same element. → They are at the same wavelengths, because both are due to the same energy differences. In absorption the photon is removed from the beam, and in emission it is added.",
+    "Dark lines in a spectrum mean that no light of that wavelength is made. → The light was emitted by the hot dense layers, but absorbed by the cooler gas in front. The re-emitted photons go in all directions, so the intensity in the original direction is reduced.",
+    "A longer wavelength corresponds to a bigger energy jump. → E = h c ÷ λ, so a bigger energy jump gives a shorter wavelength. The n = 2 to n = 1 jump (10.2 eV) is bigger than n = 3 to n = 2 (1.89 eV) and gives a shorter, ultraviolet wavelength."
+  ],
+  "glossary": [
+    {
+      "term": "energy level",
+      "definition": "One of the discrete energies that an electron in an atom is allowed to have, measured relative to a free electron at rest (zero), so bound levels are negative.",
+      "markScheme": "Say \"discrete (fixed) energies\" and \"in an atom\". Saying that electrons orbit at set distances without mentioning energy is not enough."
+    },
+    {
+      "term": "ground state",
+      "definition": "The lowest energy level of an atom, in which its electrons are as tightly bound as possible.",
+      "markScheme": "State \"lowest energy level\". It is the most negative level for a bound electron."
+    },
+    {
+      "term": "ionisation energy",
+      "definition": "The minimum energy needed to remove an electron from an atom (from the ground state) completely, to infinity.",
+      "markScheme": "Give the minimum energy, the removal of one electron and \"from the ground state\". For hydrogen it is 13.6 eV."
+    },
+    {
+      "term": "emission line spectrum",
+      "definition": "A spectrum of bright lines at specific wavelengths on a dark background, produced when excited atoms of a gas drop to lower levels and emit photons.",
+      "markScheme": "Link each line to a transition with hf = E₂ − E₁. A statement such as 'the gas gives out colours' earns nothing."
+    },
+    {
+      "term": "absorption line spectrum",
+      "definition": "A continuous spectrum crossed by dark lines at the wavelengths that atoms of a cooler gas have absorbed to move to higher levels.",
+      "markScheme": "Say that photons with energy equal to the gap between two levels are absorbed. The dark lines are at the same wavelengths as the emission lines."
+    },
+    {
+      "term": "Fraunhofer lines",
+      "definition": "The dark absorption lines in the spectrum of the Sun (or another star), formed when cooler gases in its outer layers absorb particular wavelengths.",
+      "markScheme": "Mention the cooler outer atmosphere absorbing from a continuous spectrum. They are used to identify elements in the star."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-energy-levels-spectra-01",
+      "type": "mcq",
+      "q": "Which statement gives the best explanation of why the light emitted by a hot gas of hydrogen at low pressure contains only certain wavelengths?",
+      "options": [
+        "The electrons in atoms can only have certain energies, so the photons emitted have only certain energies",
+        "The electrons in the atoms move at only certain speeds, so the photons have only certain wavelengths",
+        "The nuclei of hydrogen atoms emit radiation at certain wavelengths when the gas is heated",
+        "The photons lose different amounts of energy as they leave the gas, so only some wavelengths escape"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Photon energy equals the difference between two fixed energy levels, hf = E₂ − E₁, so only certain photon energies and wavelengths are produced. The line spectrum is the evidence for discrete energy levels."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-02",
+      "type": "mcq",
+      "q": "White light is passed through a cool gas of hydrogen and the transmitted light is viewed through a spectrometer. A series of dark lines is seen in the continuous spectrum. Why are the lines dark?",
+      "options": [
+        "Hydrogen atoms emit light only at these wavelengths, so the other wavelengths appear dark",
+        "The photons are absorbed by atoms that are excited, and re-emitted in random directions",
+        "The hydrogen gas absorbs all the photons whose energy is greater than 13.6 eV",
+        "The photons at these wavelengths are not produced by the white light source"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Atoms absorb photons whose energy matches the gap between two levels. The atoms later emit photons, but in random directions, so little of that light continues along the original beam. The first option has the effect reversed: that is how bright emission lines are produced."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-03",
+      "type": "mcq",
+      "q": "The energy levels of a hydrogen atom are −13.6 eV, −3.40 eV, −1.51 eV and −0.85 eV for n = 1, 2, 3 and 4. Which transition emits the photon of the longest wavelength?",
+      "options": [
+        "n = 2 to n = 1",
+        "n = 3 to n = 2",
+        "n = 4 to n = 2",
+        "n = 4 to n = 3"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The longest wavelength is the smallest photon energy because E = h c ÷ λ. The energy differences are 10.2 eV, 1.89 eV, 2.55 eV and 0.66 eV, so n = 4 to n = 3 is the smallest. The 'largest jump' option confuses the biggest energy gap with the longest wavelength."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-04",
+      "type": "mcq",
+      "q": "A hydrogen atom is in its ground state, −13.6 eV. The next levels are −3.40 eV, −1.51 eV and −0.85 eV. Which one of the following can excite the atom to a higher level?",
+      "options": [
+        "A photon of energy 11.0 eV",
+        "A photon of energy 11.5 eV",
+        "An electron of kinetic energy 5.0 eV",
+        "A photon of energy 10.2 eV"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A photon is absorbed only if its energy matches a gap exactly. The 10.2 eV photon takes the atom from n = 1 to n = 2. A photon of 11.0 eV or 11.5 eV matches no gap and is not absorbed (although an electron of 11.0 eV could excite the atom). An electron with only 5.0 eV has less than the smallest gap, 10.2 eV, so it cannot excite the atom."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-05",
+      "type": "numeric",
+      "q": "In a hydrogen atom, an electron falls from the n = 2 level (−3.40 eV) to the n = 1 level (−13.6 eV). Calculate the energy of the photon emitted, in electronvolts.",
+      "answer": 10.2,
+      "unit": "eV",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Photon energy = E₂ − E₁",
+        "= −3.40 − (−13.6)",
+        "= 10.2 eV"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which level is higher in energy?",
+        "Subtract the lower level from the higher level."
+      ],
+      "why": "The photon energy is the difference between the levels. Both energies are negative, so subtract the more negative from the less negative to get a positive result."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-06",
+      "type": "numeric",
+      "q": "Calculate the wavelength of the photon emitted when an electron in a hydrogen atom falls from the n = 4 level (−0.85 eV) to the n = 2 level (−3.40 eV). Give your answer in nanometres. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 487.5,
+      "unit": "nm",
+      "units": [
+        "nm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Energy of photon = −0.85 − (−3.40) = 2.55 eV",
+        "In joules: 2.55 × 1.60 × 10⁻¹⁹ = 4.08 × 10⁻¹⁹ J",
+        "λ = h c ÷ E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (4.08 × 10⁻¹⁹) = 4.88 × 10⁻⁷ m = 488 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy of the photon in eV and then in joules.",
+        "Use E = h c ÷ λ and convert metres to nanometres."
+      ],
+      "why": "Find the gap in eV, convert to joules, and then use λ = h c ÷ E. The result is 488 nm, a blue-green line in the visible spectrum."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-07",
+      "type": "numeric",
+      "q": "Ultraviolet radiation of frequency 4.0 × 10¹⁵ Hz is incident on hydrogen atoms in their ground state. The ionisation energy of hydrogen is 13.6 eV. Calculate the kinetic energy of an electron released by absorbing one photon, in electronvolts. (h = 6.63 × 10⁻³⁴ J s, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 2.9749999999999996,
+      "unit": "eV",
+      "tolerance": 0.03,
+      "sf": 3,
+      "working": [
+        "Photon energy = h f = 6.63 × 10⁻³⁴ × 4.0 × 10¹⁵ = 2.652 × 10⁻¹⁸ J",
+        "In eV: 2.652 × 10⁻¹⁸ ÷ 1.60 × 10⁻¹⁹ = 16.58 eV",
+        "Kinetic energy = 16.58 − 13.6",
+        "KE = 2.97 eV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Calculate the energy of the photon first.",
+        "Subtract the ionisation energy."
+      ],
+      "why": "The photon energy is shared between the ionisation energy and the kinetic energy of the electron. Make sure both are in the same unit before subtracting."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-08",
+      "type": "numeric",
+      "q": "A hydrogen atom emits a photon of wavelength 434 nm as its electron falls to the n = 2 level, which has an energy of −3.40 eV. Calculate the energy in electronvolts that would have to be supplied to remove the electron completely from the level it started in. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 0.5356566820276494,
+      "unit": "eV",
+      "tolerance": 0.03,
+      "sf": 3,
+      "working": [
+        "Photon energy = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (434 × 10⁻⁹) = 4.583 × 10⁻¹⁹ J",
+        "In eV: 4.583 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 2.864 eV",
+        "Initial level = −3.40 + 2.864 = −0.536 eV",
+        "Energy needed to remove the electron from this level = 0 − (initial level)",
+        "= 0.536 eV"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the wavelength to the photon's energy in eV.",
+        "The initial level is higher than −3.40 eV by the photon energy."
+      ],
+      "why": "The initial level lies above the final level by the photon energy. The energy to free the electron from that level is the size of its negative energy, 0.54 eV here. This level is the n = 5 level of hydrogen, which has an energy of −13.6 ÷ 25 = −0.544 eV."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-09",
+      "type": "numeric",
+      "q": "Light from the n = 3 to n = 2 transition in hydrogen has a photon energy of 1.89 eV. It is incident normally on a diffraction grating with 600 lines per millimetre. Calculate the angle between the central maximum and the first-order maximum, in degrees. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 23.243701840450026,
+      "unit": "°",
+      "units": [
+        "degrees",
+        "deg"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "λ = h c ÷ E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.89 × 1.60 × 10⁻¹⁹)",
+        "λ = 6.58 × 10⁻⁷ m",
+        "Grating spacing d = 1 ÷ (600 × 10³) = 1.667 × 10⁻⁶ m",
+        "For n = 1, sin θ = λ ÷ d = 0.3946, so θ = 23.2°"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the wavelength of the light from the photon energy.",
+        "What is d for 600 lines per millimetre, in metres?"
+      ],
+      "why": "Two steps: find the wavelength from the photon energy, then use d sin θ = n λ. Convert the lines per millimetre into a spacing in metres, 1.67 × 10⁻⁶ m, before using the grating equation."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-10",
+      "type": "short",
+      "q": "Explain how the dark Fraunhofer lines in the spectrum of the Sun can be used to identify the elements present in the Sun's atmosphere.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The Sun's hot interior emits a continuous spectrum, which passes through the cooler gases of its outer atmosphere.",
+          "any": [
+            "continuous",
+            "cooler",
+            "outer",
+            "atmosphere",
+            "chromosphere",
+            "hot"
+          ]
+        },
+        {
+          "text": "Atoms in these gases absorb photons whose energy is exactly equal to a difference between two energy levels, so dark lines appear at those wavelengths.",
+          "any": [
+            "absorb",
+            "energy level",
+            "exactly",
+            "hf",
+            "difference",
+            "dark lines"
+          ]
+        },
+        {
+          "text": "The wavelengths are unique to each element, so comparing the dark lines with the emission spectra of known elements in a laboratory identifies the elements.",
+          "any": [
+            "unique",
+            "fingerprint",
+            "compare",
+            "match",
+            "same wavelengths",
+            "laboratory",
+            "identif"
+          ]
+        }
+      ],
+      "model": "The hot interior of the Sun emits a continuous spectrum. Cooler gases in the outer layers absorb photons with energies that match differences between their energy levels, leaving dark lines at those wavelengths. Each element has its own pattern of wavelengths, so matching them with the emission spectra of known elements shows which elements are present.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: continuous spectrum through a cooler gas, absorption of photons matching the level differences, and the matching of wavelengths with known spectra. Saying 'the elements absorb light' without a link to energy levels loses the middle mark."
+    },
+    {
+      "id": "phy-a2-energy-levels-spectra-11",
+      "type": "short",
+      "q": "Explain why a low-pressure gas discharge lamp produces a line spectrum, whereas a hot filament lamp produces a continuous spectrum.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The electrons in the isolated atoms of a gas have discrete (fixed) energy levels.",
+          "any": [
+            "discrete",
+            "fixed",
+            "energy levels",
+            "quantised",
+            "certain energies"
+          ]
+        },
+        {
+          "text": "A photon is emitted when an electron moves down between two levels, with energy hf = E₂ − E₁, so only certain wavelengths are emitted.",
+          "any": [
+            "hf",
+            "e₂ − e₁",
+            "difference",
+            "transition",
+            "photon",
+            "only certain",
+            "specific wavelengths"
+          ]
+        },
+        {
+          "text": "In a hot solid the atoms are close together and interact strongly, so the levels spread into bands, and photons of almost every wavelength can be emitted.",
+          "any": [
+            "close together",
+            "interact",
+            "bands",
+            "solid",
+            "filament",
+            "all wavelengths",
+            "continuous"
+          ]
+        }
+      ],
+      "model": "The atoms of a low-pressure gas are far apart and each has discrete energy levels. A photon emitted when an electron drops from one level to another has energy hf equal to the difference between the levels, so only certain wavelengths appear as lines. In a hot filament the atoms are close together and interact strongly. The energy levels spread into bands, and photons of almost all energies can be emitted, which gives a continuous spectrum.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for discrete levels, the photon energy given by the difference between levels, and the contrast with a solid where the atoms interact. A typical weak answer says only that the gas is 'less hot'."
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "gas-behaviour",
+  "title": "Gases: temperature, pressure and volume",
+  "level": "igcse",
+  "summary": "Use the kinetic particle model to explain how the pressure and volume of a gas change with temperature and with the space it occupies.",
+  "sections": [
+    {
+      "heading": "How a gas exerts pressure",
+      "body": "In a gas the particles are very far apart compared with their own size and move quickly in random directions, in straight lines, until they collide with something. Each time a particle hits the wall of its container it gives the wall a tiny push. One collision is far too small to notice, but there are an enormous number of them every second, and together they produce a steady force on the wall.\n\n**Gas pressure** is the force these collisions exert on each unit of area of the wall. It acts equally in all directions, and it is not caused by the weight of the gas pressing downwards, nor by the particles colliding with each other.\n\nThere are two ways to raise the pressure of a gas: make the collisions with the walls **more frequent**, or make each collision **harder**. Every explanation in this topic comes down to one or both of these. Pressure is measured in pascals (Pa) or kilopascals (kPa); normal atmospheric pressure is about 100 kPa."
+    },
+    {
+      "heading": "Temperature and pressure at constant volume",
+      "body": "Suppose a fixed amount of gas is sealed in a rigid container, so its volume cannot change, and it is heated. Heating raises the average kinetic energy of the particles, which means they move faster. This has two effects on the walls:\n\n- the particles hit the walls more often, because they cover the distance across the container more quickly\n- each collision is harder, because a faster particle gives a larger push\n\nBoth effects raise the force on each unit of area, so the **pressure increases**. When the gas is cooled the particles slow down, collisions become less frequent and weaker, and the pressure falls.\n\nThe particles themselves do not get bigger or heavier, and no new particles appear. The only change is that they move faster. This is why a sealed can, or a car tyre after a long journey, has a higher pressure when it is hot than when it is cold."
+    },
+    {
+      "heading": "Volume and pressure at constant temperature",
+      "body": "Now keep the temperature constant and change the volume, for example by pushing in the plunger of a sealed syringe slowly. The same number of particles now moves around in a smaller space, so on average they are closer to the walls and reach them more often. The collisions are **more frequent**, so the pressure rises.\n\nThe temperature has not changed, so the average speed of the particles is the same, and each collision is no harder than before. Only the frequency changes. A good rule of thumb is that **halving the volume doubles the pressure**, and doubling the volume halves it, as long as the temperature and the amount of gas stay the same. Making the volume larger has the opposite effect: the particles have further to travel, collisions with the walls become less frequent, and the pressure falls.\n\nThis is also why gases are easy to compress. The particles are far apart, so there is plenty of room to push them closer together."
+    },
+    {
+      "heading": "Temperature and volume at constant pressure",
+      "body": "If a gas is in a container that can change size, such as a balloon or a syringe with a freely moving plunger, then the pressure inside stays equal to the pressure of the air outside. Now heat the gas.\n\nThe particles move faster and hit the walls harder and more often, so for a moment the pressure inside is higher than outside and the walls are pushed outwards. As the volume grows, the particles are spread over more space and reach the walls less often. The expansion stops when the collision rate has dropped far enough for the pressure inside to match the pressure outside again. The result is that the gas now occupies a **larger volume** at the same pressure.\n\nWhen the gas is cooled the process runs in reverse and the volume gets smaller: a balloon placed in a freezer shrinks, and recovers when it warms up. The particles do not expand or shrink in either case; the space between them changes."
+    },
+    {
+      "heading": "Simple proportional reasoning and the Kelvin scale",
+      "body": "For a fixed mass of gas, two relationships can be used for simple calculations.\n\n- At **constant temperature**, pressure and volume are inversely proportional, so pressure × volume stays the same: p₁V₁ = p₂V₂. If the volume is divided by three, the pressure is multiplied by three.\n- At **constant pressure**, volume is directly proportional to the temperature measured on the **Kelvin scale**: V₁ ÷ T₁ = V₂ ÷ T₂. In the same way, at constant volume the pressure is proportional to the Kelvin temperature.\n\nTo change from °C to kelvin (K), add 273. So 27 °C is 300 K, and 0 °C is 273 K. The Kelvin scale starts at **absolute zero**, −273 °C (0 K), the lowest temperature possible, where the particles have the least possible energy. Temperatures in a proportional calculation must always be in kelvin, because doubling a temperature in °C does not double the kinetic energy of the particles. Doubling the kelvin temperature does.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Everyday examples and safety",
+      "body": "The same ideas explain many everyday observations.\n\n- **Aerosol cans** carry a warning not to heat them. A hot can contains gas whose pressure has risen, and the can may burst.\n- **Tyre pressures** should be checked when the tyres are cold, because a long journey warms the air inside and raises the pressure.\n- A **bicycle pump** gets harder to push as the air is squashed into a smaller volume, because the pressure of the trapped air rises.\n- A **balloon left in a hot car** swells, and may burst if the gas pressure inside becomes too high for the rubber.\n\nWhen you answer a question on this topic, name the change (faster particles, or less space), say what happens to the collisions with the walls (more often, harder, or both), and finish by stating the effect on pressure or volume."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Explaining a pressure change",
+      "problem": "A sealed, rigid flask of air is heated. Explain, in terms of particles, why the pressure inside rises.",
+      "steps": [
+        "Heating gives the particles more kinetic energy, so they move faster.",
+        "Faster particles hit the walls of the flask more often.",
+        "Each collision is also harder, so the force on the walls is greater.",
+        "The volume of the flask does not change, so the same area is being hit with greater force: the pressure increases."
+      ],
+      "answer": "Faster particles collide with the walls more often and with more force, so the pressure increases."
+    },
+    {
+      "title": "Pressure and volume at constant temperature",
+      "problem": "A fixed mass of gas has a volume of 6.0 dm³ at a pressure of 100 kPa. It is compressed to 2.0 dm³ at constant temperature. Calculate the new pressure.",
+      "steps": [
+        "Pressure × volume stays constant: p₁V₁ = p₂V₂.",
+        "p₂ = p₁V₁ ÷ V₂ = (100 × 6.0) ÷ 2.0",
+        "p₂ = 300 kPa. The volume fell to one third, so the pressure rose three times, which is sensible."
+      ],
+      "answer": "300 kPa"
+    },
+    {
+      "title": "Temperature and volume at constant pressure",
+      "problem": "A gas occupies 2.0 dm³ at 27 °C. It is heated to 327 °C at constant pressure. Calculate its new volume.",
+      "steps": [
+        "Change to kelvin: T₁ = 27 + 273 = 300 K and T₂ = 327 + 273 = 600 K.",
+        "V₁ ÷ T₁ = V₂ ÷ T₂, so V₂ = V₁ × T₂ ÷ T₁ = 2.0 × 600 ÷ 300",
+        "V₂ = 4.0 dm³. The kelvin temperature doubled, so the volume doubled. Using °C directly would wrongly suggest a twelve-fold increase."
+      ],
+      "answer": "4.0 dm³"
+    }
+  ],
+  "mistakes": [
+    "Saying that gas particles expand, or get bigger, when they are heated. → The particles stay the same size. They move faster, so they hit the walls harder and more often.",
+    "Explaining gas pressure as the weight of the gas, or as particles colliding with each other. → Pressure comes from particles colliding with the walls of the container.",
+    "Explaining why pressure rises when a gas is squashed by saying that the particles move faster. → If the temperature is constant the average speed is unchanged. The particles are closer together, so collisions with the walls are more frequent.",
+    "Saying the pressure of a gas in a sealed rigid container cannot change because the volume is fixed. → Fixed volume is exactly the condition under which heating raises the pressure.",
+    "Using temperatures in °C in a volume or pressure proportion. → Convert to kelvin first by adding 273. Proportional reasoning only works on the Kelvin scale.",
+    "Writing 'more collisions' without saying where. → Say more frequent collisions with the walls of the container, or per unit area of the wall."
+  ],
+  "glossary": [
+    {
+      "term": "gas pressure",
+      "definition": "The force per unit area produced by gas particles colliding with the walls of their container.",
+      "markScheme": "Say that it is caused by collisions of particles with the walls. Credit 'frequency' or 'force' of collisions. 'The particles hit each other' or 'the gas weighs down' earns nothing."
+    },
+    {
+      "term": "kinetic particle theory",
+      "definition": "The model in which matter is made of particles in constant motion, with the arrangement and speed of the particles determining the state and temperature.",
+      "markScheme": "Mention particles in constant, random motion, and link a higher temperature to faster-moving particles."
+    },
+    {
+      "term": "compression",
+      "definition": "Reducing the volume of a gas by pushing its particles closer together.",
+      "markScheme": "Say that gases can be compressed because there is a lot of space between the particles. Liquids and solids cannot be compressed much because their particles already touch."
+    },
+    {
+      "term": "kelvin (K)",
+      "definition": "The unit of temperature on a scale that starts at absolute zero; temperature in K = temperature in °C + 273.",
+      "markScheme": "Give the conversion K = °C + 273 and use K, not °C, in gas proportions."
+    },
+    {
+      "term": "absolute zero",
+      "definition": "The lowest possible temperature, 0 K or −273 °C, at which particles have the least possible energy.",
+      "markScheme": "Give both values (0 K and −273 °C). Do not say that all particle motion 'stops' unless the answer also says it is the lowest possible energy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gas-behaviour-01",
+      "type": "mcq",
+      "q": "What causes the pressure that a gas exerts on the walls of its container?",
+      "options": [
+        "The weight of the gas particles pressing downwards",
+        "Gas particles colliding with the walls",
+        "Gas particles colliding with each other",
+        "Gas particles attracting the particles in the wall"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Pressure is the force of particles hitting the walls, spread over the area of the wall. Weight is a common wrong idea, but gas pressure acts equally in all directions, not just downwards. Collisions between particles do not touch the walls."
+    },
+    {
+      "id": "gas-behaviour-02",
+      "type": "mcq",
+      "q": "Which statement about the particles in a gas is correct?",
+      "options": [
+        "They are close together and vibrate about fixed positions",
+        "They are close together and are in random motion",
+        "They are far apart and move randomly, with very weak forces between them",
+        "They are far apart and stay still until the gas is heated"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Gas particles are far apart and move randomly all the time, with very weak forces between them. Close together and vibrating about fixed positions describes a solid, and close together in random motion describes a liquid. Gas particles are never still, even at room temperature."
+    },
+    {
+      "id": "gas-behaviour-03",
+      "type": "mcq",
+      "q": "A sealed, rigid container of gas is heated. The pressure of the gas rises. Which statement gives the reason?",
+      "options": [
+        "The particles move faster, so they hit the walls more often and with more force",
+        "The particles expand, so they take up more space and hit the walls",
+        "The heating produces extra gas particles",
+        "The particles repel one another more strongly"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Faster particles collide with the walls more frequently and harder. The particles do not expand, and the number of particles is fixed in a sealed container. Gas particles have almost no forces between them, so repulsion is not the cause."
+    },
+    {
+      "id": "gas-behaviour-04",
+      "type": "mcq",
+      "q": "A balloon is filled with air at room temperature and put in a freezer. Its volume decreases. Which statement explains this?",
+      "options": [
+        "The air particles shrink as they get colder",
+        "The air turns into a liquid",
+        "The air particles are used up by the cold",
+        "The particles move more slowly, so they hit the balloon less often and less hard until the pressure inside equals the pressure outside"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Slower particles give a lower pressure inside, so the outside air pushes the balloon in until the pressures match again. The particles do not shrink, and the air in a household freezer is nowhere near cold enough to liquefy."
+    },
+    {
+      "id": "gas-behaviour-05",
+      "type": "mcq",
+      "q": "The pressure of a gas rises in two situations. In situation 1, a gas in a sealed rigid can is heated. In situation 2, a gas in a sealed syringe is compressed slowly at constant temperature. Which row correctly explains the rise in pressure in each situation?",
+      "options": [
+        "Situation 1: particles move faster. Situation 2: particles move faster.",
+        "Situation 1: more particles are present. Situation 2: more particles are present.",
+        "Situation 1: particles hit the walls harder and more often. Situation 2: the particles have the same average speed but hit the walls more often because they have less space.",
+        "Situation 1: particles hit the walls only more often. Situation 2: particles hit the walls only harder."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Heating changes the speed of the particles, so both the frequency and the force of the collisions rise. Compression at constant temperature leaves the speed unchanged, so only the frequency rises. Saying that the particles speed up when compressed is the most tempting wrong idea."
+    },
+    {
+      "id": "gas-behaviour-06",
+      "type": "numeric",
+      "q": "A fixed mass of gas has a volume of 6.0 dm³ at a pressure of 100 kPa. It is compressed to a volume of 2.0 dm³ at constant temperature. Calculate the new pressure of the gas in kPa.",
+      "answer": 300.0,
+      "unit": "kPa",
+      "units": [
+        "kpa"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "At constant temperature, p₁V₁ = p₂V₂",
+        "p₂ = (100 × 6.0) ÷ 2.0",
+        "p₂ = 300 kPa"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Pressure × volume stays constant when the temperature is constant.",
+        "The volume has become one third of its original value."
+      ],
+      "why": "The volume is divided by three, so the pressure is multiplied by three. Dividing the pressure by three, giving 33 kPa, is the typical slip from turning the proportion upside down."
+    },
+    {
+      "id": "gas-behaviour-07",
+      "type": "numeric",
+      "q": "A gas has a volume of 2.0 dm³ at 27 °C. It is heated to 327 °C at constant pressure. Calculate the new volume of the gas in dm³.",
+      "answer": 4.0,
+      "unit": "dm³",
+      "units": [
+        "dm3",
+        "l",
+        "litres"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Convert to kelvin: T₁ = 27 + 273 = 300 K; T₂ = 327 + 273 = 600 K",
+        "V₂ = V₁ × T₂ ÷ T₁ = 2.0 × 600 ÷ 300",
+        "V₂ = 4.0 dm³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Temperatures in gas proportions must be in kelvin.",
+        "At constant pressure, volume is proportional to the kelvin temperature."
+      ],
+      "why": "In kelvin the temperature doubles from 300 K to 600 K, so the volume doubles. Using the °C values directly would give 2.0 × 327 ÷ 27 = about 24 dm³, which is the classic error."
+    },
+    {
+      "id": "gas-behaviour-08",
+      "type": "short",
+      "q": "The label on an aerosol can says: 'Do not heat above 50 °C.' Explain, in terms of particles, why heating the can is dangerous.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Heating makes the gas particles move faster (they gain kinetic energy).",
+          "any": [
+            "faster",
+            "kinetic energy",
+            "more energy",
+            "gain energy"
+          ]
+        },
+        {
+          "text": "The particles collide with the walls of the can more often and with more force, so the pressure rises.",
+          "any": [
+            "more often",
+            "more frequent",
+            "harder",
+            "more force",
+            "pressure increases",
+            "pressure rises",
+            "pressure goes up"
+          ]
+        },
+        {
+          "text": "If the pressure becomes too great the can may burst or explode.",
+          "any": [
+            "burst",
+            "explode",
+            "too high",
+            "too great",
+            "blow"
+          ]
+        }
+      ],
+      "model": "Heating makes the gas particles move faster. They hit the walls of the can more often and with more force, so the pressure inside rises. If the pressure becomes too high for the can to withstand, it can burst.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three steps earn the marks: faster particles, more frequent and harder collisions with the walls, and the consequence. Do not write that the particles 'expand' or that the gas 'gets bigger'."
+    },
+    {
+      "id": "gas-behaviour-09",
+      "type": "short",
+      "q": "A student pushes the plunger of a sealed syringe containing air slowly inwards, so that the temperature stays constant. Explain, in terms of particles, why the pressure of the air increases.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The same number of particles are in a smaller volume, so they are closer together.",
+          "any": [
+            "smaller volume",
+            "less space",
+            "closer together",
+            "smaller space",
+            "less room"
+          ]
+        },
+        {
+          "text": "The particles collide with the walls more frequently (more collisions per second).",
+          "any": [
+            "more often",
+            "more frequent",
+            "more collisions",
+            "frequently"
+          ]
+        },
+        {
+          "text": "Each collision is no harder than before, because the temperature is constant and the average speed (kinetic energy) of the particles does not change, so the greater collision frequency means a greater force per unit area on the walls.",
+          "any": [
+            "same speed",
+            "speed does not change",
+            "speed is the same",
+            "constant temperature",
+            "same energy",
+            "kinetic energy",
+            "force per unit area",
+            "no harder",
+            "each collision",
+            "same average"
+          ]
+        }
+      ],
+      "model": "The same number of particles is squeezed into a smaller volume, so they are closer to the walls and collide with them more frequently. The temperature is constant, so the particles have the same average speed and each collision is no harder than before. The greater frequency of collisions gives a higher pressure.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The contrast with heating is the point: when only the volume changes the collisions become more frequent, not harder. Candidates who say the particles 'move faster' lose the third mark."
+    },
+    {
+      "id": "gas-behaviour-10",
+      "type": "short",
+      "q": "A gas syringe is sealed at one end and has a plunger that moves freely, so the gas stays at the same pressure as the air outside. The syringe is warmed in a water bath. State what happens to the volume of the gas and explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The volume increases (the plunger moves out).",
+          "any": [
+            "increase",
+            "gets bigger",
+            "larger",
+            "expands",
+            "moves out",
+            "rises"
+          ]
+        },
+        {
+          "text": "The particles move faster and hit the walls and plunger harder and more often, pushing the plunger out until the pressure inside again equals the pressure outside.",
+          "any": [
+            "faster",
+            "harder",
+            "more often",
+            "more force",
+            "kinetic energy",
+            "pressure"
+          ]
+        }
+      ],
+      "model": "The volume increases. The warmed particles move faster and hit the walls and the plunger harder and more often, which pushes the plunger outwards until the pressure inside is again equal to the pressure of the air outside.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "State the effect first, then give the particle reason. Saying that the particles 'get bigger' or that the gas 'expands' without explaining why earns only the first mark."
+    }
+  ]
+}

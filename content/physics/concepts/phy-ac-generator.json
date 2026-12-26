@@ -1,0 +1,367 @@
+{
+  "id": "phy-ac-generator",
+  "title": "The a.c. generator",
+  "level": "igcse",
+  "summary": "Describe how a rotating coil in a magnetic field generates an alternating e.m.f., explain the roles of slip rings and a split-ring commutator, and predict how the output changes.",
+  "sections": [
+    {
+      "heading": "A coil turning in a magnetic field",
+      "body": "A generator is electromagnetic induction put to practical use. A rectangular coil of many turns is mounted on an axle and rotated between the opposite poles of a magnet. As the coil turns, its two long sides, which are parallel to the axle, sweep through the magnetic field and cut field lines. An e.m.f. is induced in each side. Because the two sides move in opposite directions through the field, the two e.m.f.s act the same way round the coil and add together. If the coil is joined to an external circuit, a current flows.\n\nThe energy for this comes from whatever turns the coil. A generator does not create energy: it transfers kinetic energy of rotation into electrical energy. The more current you draw, the harder the coil is to turn, because the induced current opposes the motion."
+    },
+    {
+      "heading": "Slip rings, brushes and the alternating output",
+      "body": "The coil spins, so its ends cannot simply be wired to the outside circuit or the wires would twist and snap. Instead, each end of the coil is joined to a **slip ring**, a complete metal ring fixed to the axle that turns with the coil. A **brush**, usually a block of carbon, is pressed against each ring by a spring and joined to the external circuit. The brush makes a sliding contact, so the coil can turn freely while the current still flows to the outside.\n\nThe output is **alternating current** (a.c.). During half a turn one side of the coil moves up through the field while the other side moves down. In the next half turn the sides have swapped places, so each side now moves through the field in the opposite direction. The direction of an induced e.m.f. depends on the direction of the movement, so the e.m.f. reverses every half turn. One complete revolution of the coil gives one complete cycle of the output, so the **frequency** of the output in hertz equals the number of revolutions each second."
+    },
+    {
+      "heading": "The shape of the output graph",
+      "body": "A graph of the induced e.m.f. against time is a smooth wave that rises from zero to a positive **peak value**, falls through zero to a negative peak of the same size, and returns to zero, once every revolution. The time for one cycle is the **period** T, and the frequency is f = 1 ÷ T. The peak value is written V₀ in many courses, and called the peak voltage, or the maximum e.m.f., in others.\n\nThe wave comes from the position of the coil:\n\n- When the plane of the coil is **at right angles to the field lines**, its sides are moving along the field lines for an instant and cutting none, so the e.m.f. is **zero**. The e.m.f. reverses direction as the coil passes through this position, twice in each revolution.\n- When the plane of the coil is **parallel to the field lines**, its sides cut across the field lines at right angles at the greatest possible rate, so the e.m.f. is at a **peak**.\n\nWhat changes the graph?\n\n- **Faster rotation** gives a bigger peak, because the sides cut the field lines faster, and a higher frequency, because each revolution takes less time. The graph is taller and each cycle is narrower. Doubling the speed doubles the peak and doubles the frequency, halving the period.\n- A **stronger magnet**, **more turns** or a **larger coil area** increase the peak only. The frequency depends on the speed of rotation alone, so it does not change.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Dynamos and power-station generators",
+      "body": "In a **bicycle dynamo** a small permanent magnet is spun by the wheel inside a fixed coil. The faster you cycle, the greater the peak e.m.f. and the higher the frequency, so the lamp is brighter. When you stop, no field lines are being cut and the lamp goes out.\n\nIn a **power-station generator** it is usually the magnet that turns. A powerful electromagnet is spun inside fixed coils by a turbine, which is driven by steam, water or wind. The very large currents are drawn directly from the stationary coils, which avoids passing them through sliding contacts, and only the small current for the electromagnet has to pass through slip rings. The frequency of the supply is set by the speed of the turbine: the UK grid runs at 50 Hz.\n\nThe energy transfers in a power station are: stored energy in fuel (or nuclear energy) → thermal energy in steam → kinetic energy of the turbine → electrical energy from the generator."
+    },
+    {
+      "heading": "The d.c. generator and the split-ring commutator",
+      "body": "If the two slip rings are replaced by a single ring split into two halves, a **split-ring commutator**, the output changes from a.c. to d.c. Each half of the commutator is joined to one end of the coil, and the two brushes press on opposite sides. Every half turn, just as the e.m.f. in the coil reverses, each half of the ring swaps from one brush to the other. The connections to the outside circuit are reversed at the same moment as the e.m.f., so the current in the external circuit always flows the same way.\n\nThe current is direct but not steady. It rises from zero to a peak and falls to zero twice in every revolution, as a series of pulses all in the same direction. A generator with several coils at different angles, or a smoothing component, makes it smoother. To compare the two types: slip rings give a.c., with the output reversing every half turn, while a split-ring commutator gives pulsing d.c.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Frequency and period from rotation speed",
+      "problem": "A generator coil rotates at 1500 revolutions per minute. Calculate the frequency of the output and the period of one cycle.",
+      "steps": [
+        "1500 revolutions per minute = 1500 ÷ 60 = 25 revolutions per second",
+        "One revolution is one cycle, so f = 25 Hz",
+        "T = 1 ÷ f = 1 ÷ 25 = 0.040 s"
+      ],
+      "answer": "f = 25 Hz; T = 0.040 s"
+    },
+    {
+      "title": "Effect of doubling the speed",
+      "problem": "A generator produces an output with a peak e.m.f. of 6.0 V and a frequency of 25 Hz. The speed of rotation is doubled and nothing else is changed. State the new peak e.m.f., frequency and period.",
+      "steps": [
+        "The peak e.m.f. is proportional to the speed of rotation, so it doubles: 2 × 6.0 = 12 V",
+        "The frequency equals the number of revolutions per second, so it doubles: 2 × 25 = 50 Hz",
+        "The period is 1 ÷ frequency, so it halves: 1 ÷ 50 = 0.020 s (it was 0.040 s)",
+        "The graph is twice as tall and each cycle is half as wide."
+      ],
+      "answer": "12 V; 50 Hz; 0.020 s"
+    }
+  ],
+  "mistakes": [
+    "The slip rings make the current alternate. → The e.m.f. alternates because each side of the coil moves up and then down through the field. The slip rings only provide a sliding contact so that the coil can turn without twisting the wires.",
+    "The e.m.f. is biggest when the coil is at right angles to the field, because the most field lines pass through it. → The e.m.f. depends on how fast field lines are cut, not on how many pass through the coil. It is zero at that position and biggest when the coil is parallel to the field.",
+    "Doubling the speed of rotation only doubles the voltage. → It doubles both the peak voltage and the frequency. The graph is taller and each cycle is narrower.",
+    "A stronger magnet or more turns increases the frequency. → The frequency depends only on the speed of rotation. A stronger magnet or more turns increases the peak e.m.f. but the cycles keep the same width.",
+    "The split-ring commutator makes the current alternate. → In a generator the commutator does the opposite: it reverses the connections every half turn so that the external current stays in one direction (d.c.).",
+    "A generator creates electrical energy. → A generator transfers kinetic energy to electrical energy. The energy comes from whatever turns the coil, such as a turbine or a cyclist."
+  ],
+  "glossary": [
+    {
+      "term": "a.c. generator",
+      "definition": "A device in which a coil rotates in a magnetic field, so that an alternating e.m.f. is induced, and kinetic energy is transferred to electrical energy.",
+      "markScheme": "Say a coil (or magnet) rotates so that field lines are cut and an alternating e.m.f. is induced. \"It makes electricity\" is not enough."
+    },
+    {
+      "term": "slip ring",
+      "definition": "A metal ring on the axle of a generator, joined to one end of the coil and turning with it, that carries current to a fixed brush.",
+      "markScheme": "Say it keeps the coil connected to the external circuit while it rotates. Do not say it changes the direction of the current."
+    },
+    {
+      "term": "brush",
+      "definition": "A fixed block, usually of carbon, that presses on a slip ring or commutator to make a sliding electrical contact.",
+      "markScheme": "Say it makes contact with the rotating ring (or commutator). Carbon is used because it conducts and is smooth."
+    },
+    {
+      "term": "split-ring commutator",
+      "definition": "A ring cut into two halves, joined to the ends of a coil, which reverses the connections to the circuit every half turn.",
+      "markScheme": "Say it reverses the connection every half turn. In a generator this gives d.c., and in a motor it keeps the turning force in the same direction."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of complete cycles of an alternating output in one second, in hertz (Hz).",
+      "markScheme": "Say number of cycles per second. For a simple generator, state that it equals the number of revolutions per second."
+    },
+    {
+      "term": "peak value",
+      "definition": "The maximum value of the e.m.f. or voltage in a cycle of an alternating supply, measured from zero.",
+      "markScheme": "Say the maximum value, measured from zero (not from the lowest point to the highest). Notation varies: V₀ or peak voltage."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-ac-generator-01",
+      "type": "mcq",
+      "q": "What is the job of the slip rings in an a.c. generator?",
+      "options": [
+        "To keep the rotating coil connected to the external circuit without twisting the wires",
+        "To make the current alternate by reversing the connections every half turn",
+        "To increase the e.m.f. induced in the coil",
+        "To change the output from a.c. to d.c."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Slip rings give a sliding contact between the spinning coil and the fixed brushes. The e.m.f. alternates because of the way the sides of the coil move through the field. Reversing the connection every half turn is the job of a split-ring commutator, which is the tempting mix-up."
+    },
+    {
+      "id": "phy-ac-generator-02",
+      "type": "mcq",
+      "q": "A cyclist's dynamo lamp goes out when the cyclist stops. What is the reason?",
+      "options": [
+        "The magnet loses its magnetism when the wheel stops",
+        "The coil becomes too hot when the wheel is not moving",
+        "When the magnet stops moving, no field lines are cut, so no e.m.f. is induced",
+        "The coil cannot produce direct current unless it is moving fast"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An e.m.f. is induced only while there is relative movement between the coil and the magnet. When the cyclist stops, nothing cuts the field lines and the e.m.f. falls to zero. The magnet stays magnetic."
+    },
+    {
+      "id": "phy-ac-generator-03",
+      "type": "mcq",
+      "q": "The speed of rotation of the coil in an a.c. generator is doubled. Nothing else changes. What happens to the peak e.m.f. and to the frequency?",
+      "options": [
+        "The peak e.m.f. doubles and the frequency stays the same",
+        "The peak e.m.f. stays the same and the frequency doubles",
+        "The peak e.m.f. is halved and the frequency doubles",
+        "The peak e.m.f. doubles and the frequency doubles"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Faster rotation cuts field lines at a greater rate, which doubles the peak e.m.f., and it gives twice as many revolutions each second, which doubles the frequency. Believing that only one of the two changes is the usual slip.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-ac-generator-04",
+      "type": "mcq",
+      "q": "What is the output of a simple generator that has a split-ring commutator in place of slip rings?",
+      "options": [
+        "Direct current that always flows the same way round the external circuit, in pulses",
+        "Alternating current whose frequency equals the speed of rotation",
+        "A perfectly steady direct current",
+        "No current, because the split in the ring breaks the circuit"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The commutator reverses the connections as the e.m.f. reverses, so the external current keeps one direction. It still rises and falls twice each revolution, so it is not perfectly steady.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-ac-generator-05",
+      "type": "mcq",
+      "q": "At the instant when the plane of the coil in an a.c. generator is parallel to the magnetic field lines, how does the induced e.m.f. compare with its other values?",
+      "options": [
+        "It is zero, because the sides of the coil are moving along the field lines",
+        "It is at a maximum, because the sides of the coil cut the field lines at right angles",
+        "It is zero, because no field lines pass through the face of the coil",
+        "It is half of the maximum, because the coil is half-way between its extreme positions"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The e.m.f. depends on the rate at which field lines are cut, and the sides cut them fastest when the coil is parallel to the field. The option about no field lines passing through the face is tempting, but it confuses the number of lines through the coil with the rate of cutting.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-ac-generator-06",
+      "type": "numeric",
+      "q": "A generator coil rotates at 1200 revolutions per minute. Calculate the frequency of the alternating e.m.f. it produces.",
+      "answer": 20.0,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "1200 revolutions per minute = 1200 ÷ 60 = 20 revolutions per second",
+        "One revolution gives one cycle",
+        "f = 20 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many revolutions are there each second?",
+        "One revolution is one cycle."
+      ],
+      "why": "Convert minutes to seconds by dividing by 60. Each revolution is one cycle, so 20 revolutions per second is a frequency of 20 Hz."
+    },
+    {
+      "id": "phy-ac-generator-07",
+      "type": "numeric",
+      "q": "An a.c. generator turning at a frequency of 25 Hz has a peak e.m.f. of 4.5 V. Nothing changes except that the frequency rises to 40 Hz because the coil turns faster. Assume the peak e.m.f. is proportional to the frequency. Calculate the new peak e.m.f.",
+      "answer": 7.2,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The frequency has increased by a factor of 40 ÷ 25 = 1.6",
+        "The peak e.m.f. is proportional to the frequency",
+        "New peak = 4.5 × 1.6 = 7.2 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the factor by which the frequency increases.",
+        "The peak is multiplied by the same factor."
+      ],
+      "tier": "supplement",
+      "why": "A faster rotation cuts field lines at a greater rate in the same proportion as the frequency rises, so the peak is multiplied by 1.6. The new peak is 7.2 V."
+    },
+    {
+      "id": "phy-ac-generator-08",
+      "type": "short",
+      "q": "Describe the difference between the current in the external circuit from a generator that has slip rings and from a generator that has a split-ring commutator.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "With slip rings the current is alternating: it reverses direction every half turn.",
+          "any": [
+            "alternating",
+            "a.c",
+            "reverses",
+            "changes direction",
+            "both directions"
+          ]
+        },
+        {
+          "text": "With a split-ring commutator the current is direct: it always flows in the same direction (although it pulses).",
+          "any": [
+            "d.c",
+            "direct current",
+            "same direction",
+            "one direction",
+            "does not reverse",
+            "pulsing"
+          ]
+        }
+      ],
+      "model": "With slip rings the current is alternating and reverses direction every half turn. With a split-ring commutator the current always flows in the same direction, although it pulses between zero and a peak.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for each type of output. The usual error is to say that the commutator 'makes the current alternate', which is the opposite of its effect.",
+      "hints": [
+        "What does the commutator do to the connections every half turn?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-ac-generator-09",
+      "type": "short",
+      "q": "Explain why the e.m.f. induced in a rotating coil changes direction every half turn.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "As the coil rotates, its sides cut the magnetic field lines, which induces an e.m.f.",
+          "any": [
+            "cut",
+            "cutting",
+            "field lines"
+          ]
+        },
+        {
+          "text": "In the second half of a turn each side moves through the field in the opposite direction to the one in the first half.",
+          "any": [
+            "opposite direction",
+            "other direction",
+            "swap",
+            "up and then down",
+            "moves down",
+            "reverse direction",
+            "different direction"
+          ]
+        },
+        {
+          "text": "The direction of the induced e.m.f. depends on the direction of the movement, so it reverses.",
+          "any": [
+            "depends on the direction",
+            "direction of the movement",
+            "direction of motion",
+            "direction of the motion",
+            "reverses",
+            "reversed"
+          ]
+        }
+      ],
+      "model": "The sides of the coil cut the field lines as it rotates and an e.m.f. is induced. After half a turn each side is moving through the field in the opposite direction. The direction of an induced e.m.f. depends on the direction of the movement, so the e.m.f. reverses every half turn.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The chain is: field lines are cut, the sides then move the opposite way through the field, and the direction of the e.m.f. follows the direction of the movement.",
+      "hints": [
+        "What is each side of the coil doing in the first half of a turn, and in the second half?"
+      ]
+    },
+    {
+      "id": "phy-ac-generator-10",
+      "type": "short",
+      "q": "A generator produces a smooth alternating e.m.f. of peak 6.0 V and frequency 25 Hz. The coil is then turned at twice the speed. Describe how the graph of e.m.f. against time changes, and explain why the e.m.f. changes in this way.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The peak value doubles, to 12 V (the graph is taller).",
+          "any": [
+            "12",
+            "doubles",
+            "taller",
+            "twice as high",
+            "double the height",
+            "greater peak",
+            "larger peak",
+            "higher peak"
+          ]
+        },
+        {
+          "text": "The frequency doubles, to 50 Hz, and the period halves (each cycle is narrower).",
+          "any": [
+            "50",
+            "frequency doubles",
+            "period halves",
+            "narrower",
+            "more cycles",
+            "twice as many",
+            "0.020",
+            "half the period"
+          ]
+        },
+        {
+          "text": "The coil cuts the magnetic field lines twice as fast, so the rate of change of flux doubles and a larger e.m.f. is induced.",
+          "any": [
+            "field lines faster",
+            "field lines more quickly",
+            "field lines twice as fast",
+            "flux faster",
+            "rate of change of flux",
+            "rate of cutting",
+            "cutting field lines faster",
+            "cuts more field lines"
+          ]
+        }
+      ],
+      "model": "The graph is twice as tall, with a peak of 12 V. The frequency is doubled to 50 Hz, so the period is halved and each cycle is narrower. The e.m.f. is larger because the coil cuts the field lines twice as fast.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A full answer deals with the peak, the frequency or period, and the reason: the field lines are cut twice as fast. A common slip is to change only the height of the graph.",
+      "hints": [
+        "What does doubling the speed do to the rate at which field lines are cut?",
+        "What does it do to the time for one revolution?"
+      ],
+      "tier": "supplement"
+    }
+  ]
+}

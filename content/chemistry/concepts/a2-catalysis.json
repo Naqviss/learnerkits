@@ -1,0 +1,353 @@
+{
+  "id": "a2-catalysis",
+  "title": "Catalysis",
+  "level": "a2",
+  "summary": "Explain how homogeneous, heterogeneous, auto- and enzyme catalysis work, link each to a lower activation energy and the Boltzmann distribution, and recognise the industrial and environmental uses of catalysts.",
+  "sections": [
+    {
+      "heading": "What a catalyst does and does not do",
+      "body": "A **catalyst** increases the rate of a reaction by providing an alternative reaction pathway with a **lower activation energy**. It takes part in the reaction, but it is regenerated at the end, so it is not used up in the overall equation. It may be changed physically, for example a solid catalyst can become rougher or powdery with use.\n\nOn the Boltzmann distribution of molecular energies, the curve does not change when a catalyst is added at the same temperature. What changes is the position of the activation energy, which moves to the left. The area to the right of Ea is larger, so a greater fraction of collisions have enough energy to react, and k increases. On a reaction profile the uncatalysed pathway has one high peak. The catalysed pathway usually has two lower peaks with a dip between them, where an intermediate forms.\n\nThere are several things that a catalyst does not do.\n\n- It does not change the enthalpy change of the reaction, because the reactants and the products are the same.\n- It does not change the **position of equilibrium** or the value of the equilibrium constant. The forward and reverse reactions are speeded up by the same factor, so equilibrium is simply reached sooner.\n- It does not make a thermodynamically impossible reaction happen.\n\nIn industry the benefit of a catalyst is usually that the reaction can be run at a lower temperature and pressure. That saves energy, lowers the cost of equipment and reduces the carbon dioxide produced by fuel burning. Some catalysts also give a more direct route with a better atom economy, or a more selective route with fewer by-products."
+    },
+    {
+      "heading": "Homogeneous catalysis",
+      "body": "In **homogeneous catalysis** the catalyst is in the same phase as the reactants, usually all in aqueous solution or all gases. The catalyst reacts with a reactant to form an intermediate, which then reacts to give the products and regenerate the catalyst. Transition metal ions are well suited to this because they can change oxidation state easily, so they can be oxidised in one step and reduced in the next.\n\n**Fe³⁺ with iodide and peroxydisulfate.** The reaction S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂ is slow because two negative ions must collide, and they repel each other, giving a high activation energy. Iron(III) ions open a path in which each step involves oppositely charged ions:\n\n- 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂\n- 2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻\n\nAdding the two equations and cancelling the iron ions gives the overall equation. The catalyst works equally well when Fe²⁺ is added at the start, since both forms are in the cycle.\n\n**Oxides of nitrogen with sulfur dioxide.** In the atmosphere, and in the old lead-chamber process for sulfuric acid, nitrogen dioxide carries oxygen to sulfur dioxide: SO₂ + NO₂ → SO₃ + NO, then 2NO + O₂ → 2NO₂. The overall change is 2SO₂ + O₂ → 2SO₃, after which SO₃ + H₂O → H₂SO₄. This is one reason that nitrogen oxides contribute to acid rain.\n\n**Acid catalysis.** H⁺ ions catalyse esterification and the iodination of propanone, for instance.\n\nThe advantages of homogeneous catalysts are good contact with the reactants and often high selectivity under mild conditions. The disadvantage is that the catalyst is mixed with the products and can be difficult and costly to separate and recycle."
+    },
+    {
+      "heading": "Autocatalysis",
+      "body": "In **autocatalysis** one of the products of the reaction acts as a catalyst for it. The reaction therefore starts slowly, speeds up as the catalyst accumulates, and then slows down again as the reactants are used up.\n\nThe standard example is the reaction of manganate(VII) ions with ethanedioate ions (or ethanedioic acid) in acidic solution:\n\n2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂\n\nThe Mn²⁺ ions formed are the catalyst. One accepted route is that Mn²⁺ reacts with MnO₄⁻ to form Mn³⁺ ions, and the Mn³⁺ then oxidises ethanedioate to carbon dioxide, which regenerates Mn²⁺. Each step has a lower activation energy than the direct reaction between two negative ions.\n\nWhat you see in the laboratory is that the first drops of purple manganate(VII) added from the burette decolourise slowly. Once a little Mn²⁺ has formed, each further drop decolourises almost instantly. For this reason the titration is normally carried out with the ethanedioic acid warmed, or a few drops of Mn²⁺ solution are added at the start.\n\nThe graphs are distinctive. A concentration-time graph for the reactant has a shallow gradient at the start, a steeper middle section and a flattening end, which makes a backwards S-shape. A graph of rate against time rises to a maximum and then falls. A normal reaction has a rate-time graph that is highest at time zero and only falls, so an increasing rate at the start is evidence for autocatalysis."
+    },
+    {
+      "heading": "Heterogeneous catalysis",
+      "body": "In **heterogeneous catalysis** the catalyst is in a different phase from the reactants, usually a solid catalyst with gaseous or liquid reactants. The reaction happens at the surface of the catalyst in three stages.\n\n- **Adsorption:** reactant molecules bond to **active sites** on the surface. This weakens the bonds within the reactant molecules and holds them close together in a suitable orientation.\n- **Reaction:** the adsorbed species react on the surface, with a lower activation energy than in the gas phase.\n- **Desorption:** the product molecules break away from the surface, freeing the active sites for more reactant.\n\nThe bonding to the surface has to be strong enough to hold and weaken the reactants, but not so strong that the products cannot leave. The partially filled d orbitals of transition metals give them this middle-strength bonding, which is why metals such as Fe, Ni, Pt, Pd and Rh and oxides such as V₂O₅ are so widely used.\n\nBecause only atoms at the surface can act, catalysts are used as powders, gauzes or thin coatings on a ceramic honeycomb support, to give a large surface area for a small mass of expensive metal.\n\n**Poisoning** happens when an impurity bonds so strongly to the active sites that it blocks them and the reactants cannot adsorb. Sulfur compounds poison the iron catalyst in the Haber process, so the feed gases are purified. Lead compounds poisoned the platinum and rhodium in catalytic converters, which is why unleaded petrol is required.\n\nImportant examples are listed below.\n\n- **Haber process:** N₂ + 3H₂ ⇌ 2NH₃ over iron at about 450 °C and 200 atm.\n- **Contact process:** 2SO₂ + O₂ ⇌ 2SO₃ over V₂O₅. Vanadium(V) is reduced to vanadium(IV) when it oxidises SO₂ to SO₃, and is then reoxidised by oxygen.\n- **Catalytic converters:** Pt, Pd and Rh convert CO, NO and unburnt hydrocarbons to CO₂, N₂ and H₂O, for example 2CO + 2NO → 2CO₂ + N₂.\n- **Hydrogenation of alkenes** over nickel, as in the manufacture of margarine."
+    },
+    {
+      "heading": "Enzymes as biological catalysts",
+      "body": "**Enzymes** are globular proteins that catalyse reactions in living things. Each enzyme has an **active site**, a region whose shape and charges are complementary to its substrate. The substrate binds, the enzyme adjusts its shape slightly (induced fit), bonds in the substrate are strained or held in the best orientation, and the product leaves. The result is a much lower activation energy, so reactions occur at body temperature and near neutral pH at rates that would otherwise need extreme conditions.\n\nEnzymes are extremely **specific**: usually one enzyme catalyses one reaction of one substrate or a small group of similar substrates. They are also sensitive to conditions. As temperature rises the rate increases, up to an optimum, and then falls quickly because the hydrogen bonds and ionic interactions that hold the folded shape are disrupted. The active site changes shape and the enzyme is **denatured**. A change of pH alters the charges on side chains in the active site and has a similar effect.\n\nThe effect of substrate concentration links this topic to rate equations. At low concentration the rate is proportional to [substrate], so the reaction is first order in substrate. At high concentration all the active sites are occupied, the rate reaches its maximum and additional substrate makes no difference, so the reaction is zero order in substrate and depends only on the concentration of enzyme.\n\n**Inhibitors** slow enzymes. A competitive inhibitor has a shape like the substrate and occupies the active site; its effect can be reduced by raising the substrate concentration. A non-competitive inhibitor binds elsewhere and changes the shape of the active site, and extra substrate does not overcome it. Industrial uses include immobilised enzymes in the production of lactose-free milk and proteases in biological washing powders."
+    },
+    {
+      "heading": "Choosing between homogeneous and heterogeneous catalysts",
+      "body": "The choice between catalyst types depends on what must be done with the product and the catalyst afterwards.\n\n- **Separation:** a heterogeneous catalyst is easy to separate because it stays in the reactor or can be filtered off. A homogeneous catalyst has to be removed from the product mixture, which can be expensive.\n- **Conditions:** solid catalysts withstand high temperature and suit continuous gas-phase processes. Homogeneous and enzyme catalysts often work well at low temperature.\n- **Activity and selectivity:** homogeneous catalysts and enzymes can be extremely selective, producing mostly the desired product. Only the surface of a solid catalyst is active, so large surface area is important and poisoning is a constant problem.\n- **Cost:** many catalysts contain expensive metals, so they are recovered and recycled, or spread thinly on a support.\n\nWhen you are asked to **explain** the effect of a catalyst, say the following three things in order: it provides an alternative route, the route has a lower activation energy, so a greater proportion of molecules have at least that energy and the rate increases. Do not say that the catalyst 'gives the particles more energy' or 'lowers the temperature needed' without that reasoning, and do not claim that it increases the yield at equilibrium."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Writing the catalytic cycle for Fe³⁺",
+      "problem": "Show that Fe³⁺ ions can act as a catalyst for the reaction between peroxydisulfate ions and iodide ions, S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂, and explain why the catalysed route is faster.",
+      "steps": [
+        "Step 1: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂. Iron(III) is reduced by iodide, which is oxidised to iodine.",
+        "Step 2: 2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻. Iron(II) is oxidised back to iron(III) by peroxydisulfate.",
+        "Add the equations: 2Fe³⁺ + 2Fe²⁺ + 2I⁻ + S₂O₈²⁻ → 2Fe²⁺ + 2Fe³⁺ + I₂ + 2SO₄²⁻. The iron ions appear on both sides and cancel, leaving S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂.",
+        "Fe³⁺ is regenerated, so it is a catalyst. Each step involves oppositely charged ions that attract, but the direct reaction needs two negative ions to collide against their repulsion. The lower activation energy makes the catalysed route faster."
+      ],
+      "answer": "Fe³⁺ is reduced to Fe²⁺ by I⁻ and regenerated by S₂O₈²⁻; the steps involve oppositely charged ions, so Ea is lower"
+    },
+    {
+      "title": "How big is the effect of lowering the activation energy?",
+      "problem": "A catalyst lowers the activation energy of a reaction from 60.0 kJ mol⁻¹ to 50.0 kJ mol⁻¹. By what factor does the rate constant increase at 300 K, assuming the pre-exponential factor A is unchanged? (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "k = A exp(−Ea ÷ RT), so k(catalysed) ÷ k(uncatalysed) = exp[(60 000 − 50 000) ÷ (8.31 × 300)].",
+        "The exponent is 10 000 ÷ 2493 = 4.011.",
+        "Factor = exp(4.011) = 55.",
+        "A change of only 10 kJ mol⁻¹ in the activation energy increases the rate constant about fifty-fold at room temperature."
+      ],
+      "answer": "The rate constant increases by a factor of about 55"
+    }
+  ],
+  "mistakes": [
+    "Saying that a catalyst increases the yield of an equilibrium reaction. → A catalyst speeds up the forward and reverse reactions equally, so the position of equilibrium and the equilibrium yield are unchanged. The equilibrium is reached sooner.",
+    "Saying that a catalyst 'gives molecules more energy' or 'increases collisions'. → The catalyst provides an alternative route with a lower activation energy, so more of the collisions have at least the energy needed.",
+    "Saying that a catalyst is not involved in the reaction. → It takes part (heterogeneous catalysts adsorb reactants; homogeneous catalysts form intermediates) but is regenerated, so it is absent from the overall equation.",
+    "Drawing a new Boltzmann curve for the catalysed reaction. → The distribution at a given temperature does not change. Move the activation energy marker to the left to show the effect of the catalyst.",
+    "Confusing an autocatalyst with an intermediate. → An autocatalyst is a product that catalyses the reaction and builds up. An intermediate is formed and used up within the mechanism.",
+    "Writing that poisoning 'uses up' the catalyst. → Poisons bond strongly to the active sites and block them, so less surface is available for the reactants. The result is a lower rate, not a change in the overall reaction."
+  ],
+  "glossary": [
+    {
+      "term": "catalyst",
+      "definition": "A substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is regenerated at the end of the reaction.",
+      "markScheme": "Say 'alternative route with lower activation energy' and 'not used up'. Do not say that it lowers the energy of the reactants, changes ΔH, or increases the equilibrium yield."
+    },
+    {
+      "term": "homogeneous catalyst",
+      "definition": "A catalyst that is in the same phase as the reactants.",
+      "markScheme": "State 'same phase as the reactants' and give a matching example, such as Fe³⁺ in aqueous solution or NO₂ with gaseous SO₂."
+    },
+    {
+      "term": "heterogeneous catalyst",
+      "definition": "A catalyst that is in a different phase from the reactants, usually a solid with gaseous or liquid reactants.",
+      "markScheme": "State 'different phase from the reactants' and describe adsorption on active sites, reaction and desorption."
+    },
+    {
+      "term": "autocatalysis",
+      "definition": "Catalysis in which a product of the reaction acts as the catalyst, so that the rate increases as the reaction proceeds.",
+      "markScheme": "Say that a product catalyses its own reaction and give the example of Mn²⁺ in the reaction between MnO₄⁻ and ethanedioate ions."
+    },
+    {
+      "term": "catalyst poison",
+      "definition": "A substance that bonds strongly to the active sites of a catalyst and stops reactant molecules from adsorbing, so that the catalyst becomes less effective.",
+      "markScheme": "Say that it blocks the active sites. Give a named example such as sulfur compounds on iron or lead compounds on a catalytic converter."
+    },
+    {
+      "term": "active site",
+      "definition": "The region of a catalyst surface, or of an enzyme, where the reactant (substrate) binds and the reaction takes place.",
+      "markScheme": "For an enzyme, mention that its shape is complementary to the substrate. For a solid catalyst, mention adsorption of the reactant at the surface."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-catalysis-01",
+      "type": "mcq",
+      "q": "A catalyst is added to a reaction mixture that is already at equilibrium. Which statement describes what happens?",
+      "options": [
+        "The equilibrium yield of the product increases",
+        "The forward and reverse reaction rates increase by the same factor and the equilibrium composition is unchanged",
+        "The enthalpy change of the reaction becomes less exothermic",
+        "The equilibrium constant increases because the activation energy is lower"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A catalyst lowers the activation energy of both the forward and reverse reactions by the same amount, so both speed up equally and the position of equilibrium does not move. Increasing the equilibrium yield is the most tempting wrong idea, because catalysts are used to improve production rates, not equilibrium yields."
+    },
+    {
+      "id": "a2-catalysis-02",
+      "type": "mcq",
+      "q": "Fe³⁺ ions catalyse the reaction between S₂O₈²⁻ ions and I⁻ ions. Which statement explains why the reaction is slow without a catalyst and fast with it?",
+      "options": [
+        "The two negative ions repel each other, giving a high activation energy; Fe³⁺ reacts with each in turn, so each step involves oppositely charged ions",
+        "Fe³⁺ ions are used up and so provide extra reactant particles",
+        "Fe³⁺ ions raise the temperature of the solution",
+        "Fe³⁺ ions increase the concentration of I⁻ in the solution"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The two ions that must react directly both carry negative charges and repel. Fe³⁺ takes electrons from I⁻ and then Fe²⁺ gives them to S₂O₈²⁻, so each step involves oppositely charged ions. Fe³⁺ is regenerated, so it is not used up, and a catalyst does not change the temperature or the concentrations."
+    },
+    {
+      "id": "a2-catalysis-03",
+      "type": "mcq",
+      "q": "A car with a catalytic converter containing platinum and rhodium is run on petrol contaminated with lead compounds, and the converter soon stops working effectively. What is the best explanation?",
+      "options": [
+        "Lead reacts with carbon monoxide and uses up the exhaust gases",
+        "Lead compounds raise the activation energy of the reactions on the surface",
+        "Lead makes the exhaust gas too hot so the catalyst melts",
+        "Lead compounds bond strongly to the active sites and block them, so reactants cannot be adsorbed"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Catalyst poisons occupy the active sites on the surface so the exhaust gases cannot adsorb. The surface area available for reaction falls and the rate drops. A poison does not change the activation energy of the reaction itself; it just reduces the number of sites where the lower-energy route can take place."
+    },
+    {
+      "id": "a2-catalysis-04",
+      "type": "mcq",
+      "q": "An enzyme catalyses the breakdown of a substrate. The substrate concentration is already very high, so that all of the active sites are occupied. The substrate concentration is then doubled at constant temperature and pH. What is the effect on the rate?",
+      "options": [
+        "The rate doubles because the reaction is first order in substrate",
+        "The rate falls because the extra substrate denatures the enzyme",
+        "The rate is unchanged because the reaction is zero order in substrate",
+        "The rate rises slightly because more collisions occur"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "When all the active sites are occupied the enzyme is working at its maximum rate, so extra substrate does not increase the rate: the reaction is zero order in substrate. At low concentrations the rate would be proportional to [substrate] (first order), which is the situation that a doubling of the rate wrongly assumes."
+    },
+    {
+      "id": "a2-catalysis-05",
+      "type": "mcq",
+      "q": "In the reaction between MnO₄⁻ and C₂O₄²⁻ in acid solution, Mn²⁺ ions act as a catalyst. Which description of the rate of this reaction over time is correct?",
+      "options": [
+        "The rate is highest at the start and falls steadily throughout",
+        "The rate stays constant until the reactants run out",
+        "The rate increases steadily until the reaction is complete",
+        "The rate starts low, rises to a maximum and then falls"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The rate starts low because no Mn²⁺ is present. As Mn²⁺ builds up it speeds up the reaction, and later the falling concentration of the reactants slows it again. A rate that is highest at the start describes an ordinary reaction without autocatalysis."
+    },
+    {
+      "id": "a2-catalysis-06",
+      "type": "mcq",
+      "q": "How is the effect of adding a catalyst shown on the Boltzmann distribution of molecular energies for a reaction at constant temperature?",
+      "options": [
+        "The curve shifts to higher energy",
+        "The curve is unchanged, but the activation energy is at a lower energy so a larger area lies to its right",
+        "The area under the curve increases",
+        "The curve becomes flatter and broader"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The temperature has not changed, so the distribution of energies is the same. The lower activation energy means that a greater fraction of molecules lies at or above it. Shifting or flattening the curve is what happens when the temperature is raised, not when a catalyst is added."
+    },
+    {
+      "id": "a2-catalysis-07",
+      "type": "numeric",
+      "q": "A catalyst lowers the activation energy of a reaction from 120 kJ mol⁻¹ to 85 kJ mol⁻¹. Calculate the factor by which the rate constant increases at 500 K, assuming the pre-exponential factor is unchanged. (R = 8.31 J K⁻¹ mol⁻¹) Give your answer in standard form to 3 significant figures, for example 2.34 × 10⁵ or 2.34e5, and keep the unrounded value of the exponent on your calculator.",
+      "answer": 4553.2,
+      "tolerance": 0.05,
+      "sf": 3,
+      "working": [
+        "k(catalysed) ÷ k(uncatalysed) = exp[(Ea uncat − Ea cat) ÷ RT]",
+        "Exponent = (120 000 − 85 000) ÷ (8.31 × 500) = 35 000 ÷ 4155 = 8.424",
+        "Factor = exp(8.424) = 4.55 × 10³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The ratio of the two rate constants is the exponential of the difference in activation energies divided by RT.",
+        "Convert kJ mol⁻¹ to J mol⁻¹ before dividing by R × T."
+      ],
+      "why": "The factor is exp(35 000 ÷ 4155) ≈ 4.55 × 10³. Because the number depends on an exponential, a small rounding error in the exponent changes the answer by several per cent, so keep the unrounded exponent until the final step."
+    },
+    {
+      "id": "a2-catalysis-08",
+      "type": "short",
+      "q": "Describe the three stages by which a solid heterogeneous catalyst speeds up a reaction between gases, and explain why a catalyst that is too strongly adsorbing would be ineffective.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Adsorption: the reactant molecules bond to active sites on the surface, which weakens the bonds in the reactants.",
+          "any": [
+            "adsorb",
+            "adsorption",
+            "active site",
+            "weaken"
+          ]
+        },
+        {
+          "text": "Reaction takes place between the adsorbed molecules on the surface.",
+          "any": [
+            "react on the surface",
+            "reaction on the surface",
+            "reaction takes place",
+            "adsorbed molecules react",
+            "react on the catalyst",
+            "bonds break and form"
+          ]
+        },
+        {
+          "text": "The products desorb (leave the surface), freeing the active sites for more reactant.",
+          "any": [
+            "desorb",
+            "desorption",
+            "leave the surface",
+            "leaves the surface",
+            "released from the surface"
+          ]
+        },
+        {
+          "text": "If adsorption is too strong the products cannot desorb, so the active sites stay blocked and the catalyst stops working.",
+          "any": [
+            "too strong",
+            "too strongly",
+            "cannot desorb",
+            "blocked",
+            "block",
+            "cannot leave"
+          ]
+        }
+      ],
+      "model": "First the reactant molecules are adsorbed onto active sites on the catalyst surface, which weakens bonds in the reactants and holds them close together. They then react on the surface and the products desorb, leaving the sites free for more reactant. If adsorption is too strong the products cannot desorb, so the active sites remain blocked and the catalyst is ineffective.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark each for adsorption, reaction on the surface and desorption. The fourth mark needs a clear statement of why too strong a bond is harmful, not just that 'it is bad'."
+    },
+    {
+      "id": "a2-catalysis-09",
+      "type": "short",
+      "q": "Write two equations to show how Fe³⁺ ions catalyse the reaction S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂, and explain why the catalysed reaction has a lower activation energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+          "any": [
+            "2fe³⁺",
+            "fe³⁺ + 2i⁻",
+            "fe³⁺ + i⁻",
+            "→ 2fe²⁺",
+            "fe²⁺ + i₂"
+          ]
+        },
+        {
+          "text": "2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻ (the catalyst is regenerated).",
+          "any": [
+            "2fe²⁺ + s₂o₈²⁻",
+            "fe²⁺ + s₂o₈²⁻",
+            "regenerated",
+            "→ 2fe³⁺"
+          ]
+        },
+        {
+          "text": "Each step involves oppositely charged ions, whereas the uncatalysed reaction needs two negative ions to collide and they repel each other.",
+          "any": [
+            "oppositely charged",
+            "opposite charge",
+            "repel",
+            "repulsion",
+            "both negative"
+          ]
+        }
+      ],
+      "model": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ and then 2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻, which regenerates the catalyst. In the uncatalysed reaction two negative ions have to collide and repel each other, giving a high activation energy. In each catalysed step the ions have opposite charges, so there is no repulsion to overcome and the activation energy is lower.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both equations must be balanced and show Fe³⁺ regenerated. The explanation mark is for the charge argument: opposite charges attract, like charges repel."
+    },
+    {
+      "id": "a2-catalysis-10",
+      "type": "short",
+      "q": "Solutions of manganate(VII) ions and ethanedioate ions are mixed in acid at 60 °C. The purple colour fades slowly at first and then fades very quickly. Name the type of catalysis involved, identify the catalyst and explain the observation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Autocatalysis (a product catalyses the reaction).",
+          "any": [
+            "autocatal",
+            "product acts as a catalyst",
+            "product catalyses"
+          ]
+        },
+        {
+          "text": "The catalyst is Mn²⁺ ions.",
+          "any": [
+            "mn²⁺",
+            "manganese(ii)",
+            "manganese(ii) ions",
+            "mn2+"
+          ]
+        },
+        {
+          "text": "At first there is no Mn²⁺, so the reaction is slow; as Mn²⁺ forms the rate increases (and later falls when reactants are used up).",
+          "any": [
+            "slow at first",
+            "no mn²⁺",
+            "builds up",
+            "forms",
+            "rate increases",
+            "speeds up"
+          ]
+        }
+      ],
+      "model": "This is autocatalysis, because a product of the reaction acts as the catalyst. The catalyst is Mn²⁺. At the start there is no Mn²⁺ present, so only the slow uncatalysed reaction occurs. As Mn²⁺ ions form the reaction speeds up, so the purple colour then disappears very quickly.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Name the process, name the catalyst, and link the delay to the absence of the catalyst at the start. Naming MnO₄⁻ or ethanedioate as the catalyst loses the second mark."
+    }
+  ]
+}

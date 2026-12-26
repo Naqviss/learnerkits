@@ -1,0 +1,356 @@
+{
+  "id": "phy-a2-centripetal-force",
+  "title": "Centripetal acceleration and force",
+  "level": "a2",
+  "summary": "Use a = v² ÷ r and F = m v² ÷ r to analyse horizontal and vertical circles, banked bends and the conical pendulum, identify the force that provides the centripetal force, and explain apparent weightlessness.",
+  "sections": [
+    {
+      "heading": "Centripetal acceleration and force",
+      "body": "An object moving in a circle at constant speed has a velocity that keeps changing direction, so it accelerates. To find this acceleration, consider a short time Δt in which the object turns through a small angle Δθ = ω Δt. The velocity keeps the same magnitude v but turns through Δθ, so its change has magnitude Δv ≈ v Δθ, and it points towards the centre of the circle. The acceleration is Δv ÷ Δt = v ω. Using v = r ω gives\n\n**a = v² ÷ r = ω² r**\n\ndirected towards the centre. This is the **centripetal acceleration**. By Newton's second law there must be a resultant force towards the centre, the **centripetal force**:\n\n**F = m v² ÷ r = m r ω²**\n\nThe centripetal force is not a new kind of force. It is the name for whatever resultant force acts towards the centre. When you draw the forces on a body, you draw only the real ones (tension, weight, friction, normal reaction, gravity) and then say that their resultant towards the centre equals m v² ÷ r. Because the force is always perpendicular to the velocity, it changes the direction of the motion but does no work and does not change the speed."
+    },
+    {
+      "heading": "What provides the force",
+      "body": "The first job in any circular-motion problem is to name the force that provides the centripetal force. In each of these examples, it is a real contact or field force:\n\n- A ball whirled on a string in a horizontal circle: the tension in the string.\n- A car turning on a flat road: the friction between the tyres and the road, directed towards the centre of the bend.\n- A satellite or planet in orbit: the gravitational attraction of the body it orbits.\n- A rider on the wall of a rotor ride: the normal reaction from the wall, with friction supporting the weight.\n- A charged particle in a magnetic field: the magnetic force.\n\nSomeone in a turning car feels thrown outwards. No outward force acts on them. Their body tends to keep going in a straight line, and the car door pushes them inwards to make them turn. The \"centrifugal force\" that people talk about is not a real force acting on the object in a stationary frame, and examiners expect you not to draw it."
+    },
+    {
+      "heading": "Horizontal circles",
+      "body": "**Flat bend.** Friction supplies the centripetal force, F = m v² ÷ r. Friction has a maximum value, F(max), so the largest speed at which the car can turn without skidding is v(max) = √(F(max) r ÷ m). A larger radius or a larger friction force allows a higher speed. A heavier car needs more friction, but for ordinary tyres the maximum friction is proportional to the weight, so the mass cancels and the limiting speed does not depend on it.\n\n**Banked track without friction.** The normal reaction N is perpendicular to the track, which is tilted at an angle θ to the horizontal. Its vertical component balances the weight, N cos θ = m g, and its horizontal component provides the centripetal force, N sin θ = m v² ÷ r. Dividing the two gives\n\n**tan θ = v² ÷ (r g)**\n\nso a track banked at the right angle for a given speed needs no friction.\n\n**Conical pendulum.** A bob of mass m on a string of length L moves in a horizontal circle, with the string at angle θ to the vertical. The tension has a vertical component T cos θ = m g and a horizontal component T sin θ = m v² ÷ r, where r = L sin θ. Again, tan θ = v² ÷ (r g). In each case: resolve vertically to get a balance, and equate the horizontal resultant to m v² ÷ r."
+    },
+    {
+      "heading": "Vertical circles",
+      "body": "When the circle is vertical, the weight is sometimes along the radius and sometimes not, and the speed changes as the object rises and falls. At the instant considered, the forces along the radius, towards the centre, sum to m v² ÷ r.\n\nFor a ball on a string, at the bottom the tension is up (towards the centre) and the weight is down (away from the centre): T − m g = m v² ÷ r, so T = m v² ÷ r + m g. At the top both are towards the centre: T + m g = m v² ÷ r, so T = m v² ÷ r − m g. The tension is greatest at the bottom. The string just stays taut at the top when T = 0, which gives the minimum speed at the top, v = √(g r).\n\nThe speeds at the top and the bottom are related by conservation of energy (the tension does no work): ½ m v(bottom)² = ½ m v(top)² + m g (2r). So the minimum speed at the bottom for the ball to complete the circle is √(5 g r).\n\nA car going over the top of a hump-backed bridge has the weight down and the normal reaction N up, so m g − N = m v² ÷ r and N = m g − m v² ÷ r. This is less than m g: the driver feels lighter. The car loses contact with the road when N = 0, at v = √(g r). At the bottom of a dip, N − m g = m v² ÷ r, so N is greater than m g and the driver feels heavier."
+    },
+    {
+      "heading": "Apparent weightlessness",
+      "body": "A person's sensation of weight is the contact force that supports them, such as the normal reaction from a floor or seat. Going over a hump the reaction is smaller than the weight, so you feel lighter. At the speed where N = 0 you would feel weightless for an instant.\n\nAstronauts in orbit feel weightless, but gravity has not gone away: at a height of 400 km it is still about 90 % of its value at the surface. The spacecraft and the astronaut are both in free fall, accelerating towards the Earth at the same rate with the same centripetal acceleration. The floor does not need to push on the astronaut, so the contact force is zero. Gravity supplies exactly the centripetal force for both. Weight, as the gravitational force, is not zero. What is missing is the force that gives the feeling of weight.\n\nThe same idea applies to a person in a lift that is falling freely, or on the downward part of a ride that accelerates downward at g."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Friction on a flat bend",
+      "problem": "A car of mass 1200 kg turns on a flat road in a circle of radius 45 m at 18 m s⁻¹. Calculate the friction force needed. The maximum friction the tyres can give is 7.5 kN; find the highest speed at which the car can take the same bend.",
+      "steps": [
+        "F = m v² ÷ r = 1200 kg × (18 m s⁻¹)² ÷ 45 m = 8640 N",
+        "At the limit F(max) = m v(max)² ÷ r, so v(max) = √(F(max) r ÷ m)",
+        "v(max) = √(7500 N × 45 m ÷ 1200 kg) = √281.2 = 16.8 m s⁻¹"
+      ],
+      "answer": "friction needed 8640 N; highest speed 16.8 m s⁻¹"
+    },
+    {
+      "title": "Tension in a vertical circle",
+      "problem": "A ball of mass 0.50 kg on a string of length 0.80 m moves in a vertical circle. At the bottom its speed is 7.0 m s⁻¹. Calculate the tension at the bottom, and the tension at the top. (g = 9.81 m s⁻²)",
+      "steps": [
+        "At the bottom: T − m g = m v² ÷ r, so T = 0.50 × 7.0² ÷ 0.80 + 0.50 × 9.81 = 30.62 + 4.91 = 35.5 N",
+        "Energy: v(top)² = v(bottom)² − 4 g r = 49 − 4 × 9.81 × 0.80 = 17.61 m² s⁻²",
+        "At the top: T + m g = m v² ÷ r, so T = 0.50 × 17.61 ÷ 0.80 − 0.50 × 9.81 = 11.00 − 4.91 = 6.10 N"
+      ],
+      "answer": "35.5 N at the bottom and 6.10 N at the top"
+    }
+  ],
+  "mistakes": [
+    "Drawing a \"centripetal force\" or \"centrifugal force\" on a free-body diagram as an extra force. → Draw only the real forces. Their resultant towards the centre is the centripetal force, equal to m v² ÷ r.",
+    "Saying an outward force pushes a car outwards on a bend. → No outward force acts on the car. The passengers' inertia makes them tend to travel in a straight line, and the car turns under them.",
+    "Using the diameter as r, or using ω in rpm. → r is the radius, and ω must be in rad s⁻¹ when F = m r ω² is used.",
+    "At the top of a vertical circle, putting the tension towards the centre and the weight away from it. → At the top both are towards the centre, so T + m g = m v² ÷ r.",
+    "Treating the normal reaction as the centripetal force on a car crossing a hump. → The centripetal force is the resultant, m g − N. N is less than m g at the top of a hump.",
+    "Thinking astronauts feel weightless because gravity is zero. → Gravity is still about 90 % of its surface value at 400 km. They feel weightless because they are in free fall with the spacecraft, so there is no contact force."
+  ],
+  "glossary": [
+    {
+      "term": "centripetal acceleration",
+      "definition": "The acceleration of a body moving in a circle, directed towards the centre, a = v² ÷ r = ω² r.",
+      "markScheme": "Say acceleration towards the centre of the circle. Give a = v² ÷ r or a = ω² r. It does not change the speed, only the direction."
+    },
+    {
+      "term": "centripetal force",
+      "definition": "The resultant force towards the centre that makes a body move in a circle, F = m v² ÷ r.",
+      "markScheme": "Say the resultant force acting towards the centre, and name the real force which provides it. Do not describe it as an additional force."
+    },
+    {
+      "term": "conical pendulum",
+      "definition": "A mass on a string moving in a horizontal circle, with the string tracing out a cone.",
+      "markScheme": "Credit horizontal circle with the string at an angle to the vertical. The vertical tension component balances the weight and the horizontal component provides the centripetal force."
+    },
+    {
+      "term": "normal reaction",
+      "definition": "The contact force exerted by a surface on an object, perpendicular to the surface.",
+      "markScheme": "Say force perpendicular to the surface. It is not always equal to the weight."
+    },
+    {
+      "term": "apparent weightlessness",
+      "definition": "The sensation of having no weight when the contact force on a body is zero, because the body and its surroundings are in free fall.",
+      "markScheme": "Say contact force is zero because the body and its surroundings accelerate at the same rate. \"There is no gravity in orbit\" loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-centripetal-force-01",
+      "type": "mcq",
+      "q": "A stone on a string moves in a horizontal circle at constant speed. In which direction does the resultant force on the stone act?",
+      "options": [
+        "Along the tangent, in the direction of motion",
+        "Towards the centre of the circle",
+        "Away from the centre of the circle",
+        "Along the tangent, opposite to the motion"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The velocity changes direction towards the centre of the circle, so the acceleration, and therefore the resultant force, is towards the centre. A force along the tangent would change the speed, and the speed is constant."
+    },
+    {
+      "id": "phy-a2-centripetal-force-02",
+      "type": "mcq",
+      "q": "A car turns on a flat, level road at constant speed. Which force provides the centripetal force?",
+      "options": [
+        "Friction between the tyres and the road",
+        "Centrifugal force",
+        "The weight of the car",
+        "The driving force from the engine"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The only horizontal force pointing towards the centre of the bend is the sideways friction of the road on the tyres. Centrifugal force is not a real force acting on the car, and the weight acts vertically."
+    },
+    {
+      "id": "phy-a2-centripetal-force-03",
+      "type": "mcq",
+      "q": "A car goes round a bend of fixed radius at a steady speed. The speed is then doubled, round the same bend. By what factor does the resultant force needed on the car change?",
+      "options": [
+        "It is doubled",
+        "It is multiplied by √2, about 1.4",
+        "It is unchanged, because the radius is the same",
+        "It is multiplied by four"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "F = m v² ÷ r, so the force is proportional to the square of the speed. Doubling v multiplies F by 4. Doubling is the usual slip, from forgetting the square, and √2 comes from applying the square root the wrong way round."
+    },
+    {
+      "id": "phy-a2-centripetal-force-04",
+      "type": "mcq",
+      "q": "A car drives at a steady speed over the top of a hump-backed bridge. How does the normal reaction N on the car compare with the weight m g?",
+      "options": [
+        "N is equal to m g",
+        "N is greater than m g",
+        "N is less than m g",
+        "N is equal to m v² ÷ r"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "At the top, the weight is down towards the centre and N is up, so m g − N = m v² ÷ r. N is therefore less than m g. The normal reaction is not itself the centripetal force; the resultant of the two is."
+    },
+    {
+      "id": "phy-a2-centripetal-force-05",
+      "type": "numeric",
+      "q": "A car moves at 12 m s⁻¹ round a circular bend of radius 36 m. Calculate its centripetal acceleration.",
+      "answer": 4.0,
+      "unit": "m s⁻²",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "a = v² ÷ r",
+        "a = (12 m s⁻¹)² ÷ 36 m",
+        "a = 4.0 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use a = v² ÷ r."
+      ],
+      "why": "Substitute into a = v² ÷ r. Remember to square the speed."
+    },
+    {
+      "id": "phy-a2-centripetal-force-06",
+      "type": "numeric",
+      "q": "A bung of mass 0.050 kg is whirled in a horizontal circle of radius 0.80 m at 2.5 revolutions per second. Calculate the tension in the string, ignoring the weight of the bung.",
+      "answer": 9.86960440108936,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π f = 2π × 2.5 = 15.71 rad s⁻¹",
+        "F = m r ω² = 0.050 × 0.80 × (15.71)²",
+        "F = 9.87 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 2.5 revolutions per second to rad s⁻¹.",
+        "F = m r ω²."
+      ],
+      "why": "Convert the frequency to an angular speed first, then use F = m r ω². Using ω = 2.5 rad s⁻¹ would give a force 40 times too small."
+    },
+    {
+      "id": "phy-a2-centripetal-force-07",
+      "type": "numeric",
+      "q": "A car of mass 900 kg turns on a flat road. The greatest sideways friction force that the tyres can provide is 6.0 kN. Calculate the greatest speed at which the car can take a bend of radius 50 m without skidding.",
+      "answer": 18.257418583505537,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "At the limit, F = m v² ÷ r",
+        "v² = F r ÷ m = 6000 × 50 ÷ 900 = 333.3",
+        "v = 18.26 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At the limit the friction force equals m v² ÷ r.",
+        "Rearrange to make v the subject."
+      ],
+      "why": "Rearrange F = m v² ÷ r for v. The speed is about 18 m s⁻¹, or 66 km h⁻¹."
+    },
+    {
+      "id": "phy-a2-centripetal-force-08",
+      "type": "numeric",
+      "q": "A track is banked so that cars can take a bend of radius 120 m at 25 m s⁻¹ without any sideways friction. Calculate the angle of banking to the horizontal. (g = 9.81 m s⁻²)",
+      "answer": 27.964763512281785,
+      "unit": "°",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "N cos θ = m g and N sin θ = m v² ÷ r",
+        "tan θ = v² ÷ (r g) = 25² ÷ (120 × 9.81) = 0.5309",
+        "θ = 28.0°"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which two components of the normal reaction balance the weight and provide the centripetal force?",
+        "Divide the horizontal equation by the vertical one."
+      ],
+      "why": "Resolve vertically and horizontally, then divide to eliminate N and m. The mass cancels, so the angle depends only on the speed and the radius."
+    },
+    {
+      "id": "phy-a2-centripetal-force-09",
+      "type": "numeric",
+      "q": "A bob of mass 0.20 kg on a string of length 0.50 m moves in a horizontal circle, with the string at 30° to the vertical. Calculate the speed of the bob. (g = 9.81 m s⁻²)",
+      "answer": 1.1899376181916246,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Radius of the circle r = L sin 30° = 0.50 × 0.50 = 0.25 m",
+        "T cos θ = m g and T sin θ = m v² ÷ r, so tan θ = v² ÷ (r g)",
+        "v² = r g tan 30° = 0.25 × 9.81 × 0.5774 = 1.416",
+        "v = 1.19 m s⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the radius of the horizontal circle?",
+        "Resolve the tension vertically and horizontally.",
+        "Divide the two equations to remove T and m."
+      ],
+      "why": "The radius of the circle is L sin θ, not L. The tension's vertical component balances the weight, and its horizontal component provides the centripetal force. The mass cancels."
+    },
+    {
+      "id": "phy-a2-centripetal-force-10",
+      "type": "short",
+      "q": "A student says that when a car turns a corner, a centrifugal force pushes the passengers outwards. Explain why this is not correct, and identify the force that makes the car turn.",
+      "points": [
+        {
+          "text": "The car needs a resultant force towards the centre of the bend to change its direction of motion.",
+          "any": [
+            "towards the centre",
+            "centripetal",
+            "inward",
+            "inwards",
+            "resultant force"
+          ]
+        },
+        {
+          "text": "This force is the friction between the tyres and the road, acting towards the centre.",
+          "any": [
+            "friction",
+            "tyres",
+            "road"
+          ]
+        },
+        {
+          "text": "No outward force acts on the passengers: they tend to continue in a straight line (inertia) while the car turns, so it feels as if they move outwards.",
+          "any": [
+            "inertia",
+            "straight line",
+            "newton's first",
+            "first law",
+            "no outward",
+            "continue",
+            "tend to keep"
+          ]
+        }
+      ],
+      "model": "To turn, the car needs a resultant force towards the centre of the bend, provided by the friction between the tyres and the road. No outward force acts on the passengers. Because of their inertia they tend to continue in a straight line while the car turns, so they seem to move outwards.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "Three ideas: the direction of the resultant force, the name of the real force, and the explanation of the outward feeling by inertia."
+    },
+    {
+      "id": "phy-a2-centripetal-force-11",
+      "type": "short",
+      "q": "Explain why astronauts inside a spacecraft in a circular orbit around the Earth feel weightless, although the gravitational force on them is not zero.",
+      "points": [
+        {
+          "text": "The gravitational force on the astronaut is not zero: it provides the centripetal force for the circular orbit.",
+          "any": [
+            "gravitational force",
+            "gravity",
+            "centripetal",
+            "not zero",
+            "weight"
+          ]
+        },
+        {
+          "text": "The astronaut and the spacecraft have the same acceleration (they are in free fall together).",
+          "any": [
+            "same acceleration",
+            "free fall",
+            "falling",
+            "accelerate at the same",
+            "both accelerate",
+            "same rate"
+          ]
+        },
+        {
+          "text": "So there is no contact force between the astronaut and the spacecraft, and it is this contact force which we feel as weight.",
+          "any": [
+            "contact force",
+            "normal reaction",
+            "no force",
+            "floor",
+            "reaction",
+            "no push",
+            "does not push"
+          ]
+        }
+      ],
+      "model": "Gravity is still acting on the astronaut and provides the centripetal force. The astronaut and the spacecraft are both in free fall, with the same acceleration, so the spacecraft floor does not need to push on the astronaut. The contact force is zero, and the sensation of weight is the contact force, so the astronaut feels weightless.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The key ideas are that gravity still acts, that both fall together, and that the contact force, which is what we sense as weight, is zero."
+    }
+  ]
+}

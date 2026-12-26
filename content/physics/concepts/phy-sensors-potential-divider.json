@@ -1,0 +1,427 @@
+{
+  "id": "phy-sensors-potential-divider",
+  "title": "Sensors, diodes and potential dividers",
+  "level": "igcse",
+  "summary": "Describe thermistors, LDRs, diodes and LEDs, calculate the output of a potential divider, and explain how sensing circuits such as a fire alarm work.",
+  "sections": [
+    {
+      "heading": "Components whose resistance can change",
+      "body": "Most of the resistors you meet in a circuit have a fixed resistance. Three useful components have a resistance that can be changed, either by hand or by the surroundings.\n\nA **variable resistor** has a sliding contact that changes how much resistance is in the circuit. Connected in series with a lamp it works as a **rheostat**: more resistance gives less current, so the lamp dims. It is used for volume dials, light dimmers and speed controls.\n\nA **thermistor** is a resistor made of a semiconductor whose resistance depends on temperature. In the type you meet at this level, the resistance **decreases as the temperature rises**: warming frees more charge carriers, so more charge can flow for the same p.d. It is used as the sensor in thermostats, fire alarms and engine temperature gauges.\n\nA **light-dependent resistor (LDR)** is a resistor whose resistance **decreases as the light intensity increases**. In the dark its resistance is very high, often thousands of ohms or more, while in bright light it may fall to a few hundred ohms; the exact values depend on the type. It is used in automatic street lights, camera light meters and burglar alarms.\n\nBoth sensors work because a change in the surroundings changes a resistance, and a change in resistance can be turned into a change in p.d. or current that a circuit can respond to."
+    },
+    {
+      "heading": "Diodes and LEDs",
+      "tier": "supplement",
+      "body": "A **diode** is a component that lets current pass in one direction only. In the forward direction (the way the triangle in its symbol points) its resistance is low once the p.d. across it is about 0.6 V to 0.7 V for a silicon diode, and the current rises steeply. In the reverse direction its resistance is very high and the current is almost zero. A diode connected the wrong way round blocks the current, and a lamp in the same loop stays off.\n\nA **light-emitting diode (LED)** is a diode that gives out light when current flows through it in the forward direction. LEDs are used for indicator lights, displays and room lighting, because they use little power and last a long time.\n\nAn LED must always have a **resistor in series** with it. Without one the current is limited only by the LED's own small resistance and it burns out. The resistor takes the part of the supply p.d. that the LED does not need. For example, an LED that works at 2.0 V and 20 mA, run from a 5.0 V supply, needs the resistor to take 5.0 − 2.0 = 3.0 V at 0.020 A, so R = 3.0 ÷ 0.020 = 150 Ω."
+    },
+    {
+      "heading": "Diodes on a.c.: rectification",
+      "body": "If a diode is connected in series with an alternating supply, current flows only during the half-cycles in which the supply pushes the current in the forward direction. During the other half-cycles the diode blocks it. The output is a current that flows in one direction only, in pulses with gaps between them. This is called **half-wave rectification**, because it turns a.c. into d.c. that is pulsing and wasteful. Four diodes arranged in a bridge use both half-cycles, and a capacitor can then smooth the pulses, as in the power supply for a phone charger.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "The potential divider",
+      "body": "Two resistors in series across a supply make a **potential divider**. The same current flows through both, so the supply p.d. is shared in proportion to the resistances. The current is I = V ÷ (R₁ + R₂), and the output p.d. across R₂ is Vout = I × R₂. Putting these together:\n\n**Vout = V × R₂ ÷ (R₁ + R₂)**\n\nThe resistor in the numerator is the one the output is measured across. If the two resistors are equal, Vout is half of V. If R₂ is much bigger than R₁, nearly all the supply p.d. appears across R₂. The other share, V − Vout, is across R₁. To find an unknown resistor, rearrange the shares: R₂ = R₁ × Vout ÷ (V − Vout).\n\nA variable resistor connected across the supply, with its sliding contact as the output, makes a **variable potential divider**. Sliding the contact changes Vout smoothly from 0 V up to the full supply p.d. This is how a volume control works, and how a student can vary the p.d. across a component from zero.\n\nThe formula assumes that whatever is connected to the output draws almost no current, as a high-resistance voltmeter does. A low-resistance load connected across R₂ reduces the resistance of that part of the divider, so Vout falls below the calculated value.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Sensing circuits: a fire alarm and a light switch",
+      "body": "A sensor in a potential divider turns a change in the surroundings into a change in p.d. that other parts of the circuit can respond to.\n\n**Temperature (fire) alarm.** Put a thermistor in series with a fixed resistor and take the output across the fixed resistor. When the temperature rises the thermistor's resistance falls, so the thermistor takes a smaller share of the supply p.d. and the p.d. across the fixed resistor rises. When this output reaches a set value, a switching circuit sounds the alarm.\n\n**Light-controlled switch.** Put an LDR in series with a fixed resistor and take the output across the LDR. In daylight its resistance is low, so it has a small share of the p.d. and the output is low. As it gets dark the resistance rises, so the LDR takes a bigger share and the output p.d. rises. At a set value the lamp is switched on.\n\nThe pattern is that the output rises across whichever component has the **larger** resistance. To make the circuit behave the other way round, you swap the component that the output is measured across. Always decide which resistance is rising and which is falling before predicting what the output does."
+    },
+    {
+      "heading": "Switching larger currents: transistors and relays",
+      "body": "The output of a sensing circuit can deliver only a tiny current, far too small to run a lamp, a bell or a heater. A **transistor** acts as an electronic switch: a small p.d. at its input switches on a much larger current through its output. That output can drive a **relay**, which is an electromagnetic switch. A small current in the relay coil magnetises an iron core, which pulls a lever and closes a separate pair of contacts in the second circuit. This circuit can carry a large current, even from the mains, and is electrically separate from the sensing circuit, which is the safe place for the delicate parts. You do not need circuit details for either component, only the idea that a small, safe signal can control a large current."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A potential divider",
+      "problem": "A 12 V supply is connected across a 2.0 kΩ resistor and a 4.0 kΩ resistor in series. Calculate the p.d. across the 4.0 kΩ resistor.",
+      "steps": [
+        "Total resistance = 2.0 + 4.0 = 6.0 kΩ",
+        "Vout = V × R₂ ÷ (R₁ + R₂) = 12 × 4.0 ÷ 6.0",
+        "Vout = 8.0 V",
+        "Check: the other resistor has 12 − 8.0 = 4.0 V, and 4.0 kΩ is twice 2.0 kΩ, so the shares 8.0 V and 4.0 V are in the ratio 2 : 1"
+      ],
+      "answer": "8.0 V"
+    },
+    {
+      "title": "A thermistor fire alarm",
+      "problem": "A 9.0 V supply is connected across a thermistor in series with a 1.0 kΩ fixed resistor. The output p.d. is measured across the fixed resistor. At 20 °C the thermistor has a resistance of 2.0 kΩ, and at 60 °C its resistance has fallen to 0.50 kΩ. The alarm sounds when the output reaches 5.0 V. Does the alarm sound at 60 °C?",
+      "steps": [
+        "At 20 °C: Vout = 9.0 × 1.0 ÷ (2.0 + 1.0) = 3.0 V, which is below 5.0 V",
+        "At 60 °C: Vout = 9.0 × 1.0 ÷ (0.50 + 1.0)",
+        "Vout = 9.0 × 1.0 ÷ 1.5 = 6.0 V",
+        "6.0 V is above 5.0 V, so the alarm sounds at 60 °C. The thermistor resistance fell, so the fixed resistor took a bigger share."
+      ],
+      "answer": "Yes: the output is 6.0 V at 60 °C, above the 5.0 V needed"
+    },
+    {
+      "title": "A resistor for an LED",
+      "problem": "An LED works normally with a p.d. of 2.0 V across it and a current of 20 mA. Calculate the resistance of the series resistor needed to run it from a 5.0 V supply.",
+      "steps": [
+        "p.d. across the resistor = 5.0 − 2.0 = 3.0 V",
+        "Current = 20 mA = 0.020 A, and it is the same in the LED and the resistor",
+        "R = V ÷ I = 3.0 ÷ 0.020",
+        "R = 150 Ω"
+      ],
+      "answer": "150 Ω"
+    }
+  ],
+  "mistakes": [
+    "The resistance of a thermistor goes up when it gets hotter. → For the thermistors used here the resistance falls as the temperature rises. An LDR is similar: its resistance falls as the light gets brighter.",
+    "A diode lets current through in both directions, but only half as well. → In the reverse direction a diode has a very high resistance and blocks almost all current. It conducts properly in one direction only.",
+    "An LED can be connected straight across a cell. → An LED needs a resistor in series to limit the current, or it will burn out. The resistor takes the p.d. that the LED does not need.",
+    "In Vout = V × R₂ ÷ (R₁ + R₂), R₂ is whichever resistor is on the right. → R₂ is the resistor that the output p.d. is measured across. Swap the output across to the other resistor and the numerator changes to that resistor.",
+    "Connecting a lamp across the output of a potential divider leaves the p.d. unchanged. → A load in parallel with R₂ lowers the resistance of that section, so its share of the supply p.d. falls. The formula holds only when the output draws almost no current.",
+    "A sensing circuit can run a mains heater directly. → The output of a sensing circuit gives a very small current. It needs a transistor, and often a relay, to switch the large current for the heater."
+  ],
+  "glossary": [
+    {
+      "term": "thermistor",
+      "definition": "A resistor whose resistance depends on temperature. For the type used here, its resistance decreases as its temperature increases.",
+      "markScheme": "Say resistance decreases as temperature increases. Saying only that it changes with temperature is too vague."
+    },
+    {
+      "term": "light-dependent resistor (LDR)",
+      "definition": "A resistor whose resistance decreases as the intensity of the light falling on it increases.",
+      "markScheme": "Say resistance falls when light intensity increases. Saying that it gives out light loses the mark."
+    },
+    {
+      "term": "diode",
+      "definition": "A component that conducts current in one direction only, and has a very high resistance in the opposite direction.",
+      "markScheme": "Say one direction only. \"It allows current to flow\" with no mention of direction is not enough."
+    },
+    {
+      "term": "light-emitting diode (LED)",
+      "definition": "A diode that gives out light when current flows through it in the forward direction.",
+      "markScheme": "Mention both the diode behaviour and the light. A series resistor is needed to limit the current."
+    },
+    {
+      "term": "potential divider",
+      "definition": "A circuit of two or more resistors in series across a supply that splits the supply p.d. into smaller shares, one for each resistor.",
+      "markScheme": "Say that the supply p.d. is shared between resistors in series. The larger resistance has the larger share."
+    },
+    {
+      "term": "relay",
+      "definition": "An electromagnetic switch in which a small current in a coil closes the contacts of a separate circuit that carries a larger current.",
+      "markScheme": "Say a small current switches a larger current in a separate circuit. Do not describe it as a fuse."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-sensors-potential-divider-01",
+      "type": "mcq",
+      "q": "Which statement correctly describes a light-dependent resistor (LDR)?",
+      "options": [
+        "Its resistance increases as the light intensity increases",
+        "Its resistance decreases as its temperature decreases",
+        "Its resistance decreases as the light intensity increases",
+        "It allows current in one direction only"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An LDR has a high resistance in the dark that falls as light gets brighter. The slip of reversing this is common. The last option describes a diode, and the temperature option mixes up the LDR with the thermistor."
+    },
+    {
+      "id": "phy-sensors-potential-divider-02",
+      "type": "mcq",
+      "q": "A thermistor is connected in series with a fixed resistor across a battery. A voltmeter measures the p.d. across the fixed resistor. The temperature of the thermistor rises. What happens to the reading on the voltmeter?",
+      "options": [
+        "It increases, because the thermistor's resistance falls and it takes a smaller share of the battery p.d.",
+        "It decreases, because the thermistor's resistance falls and it takes a larger share of the battery p.d.",
+        "It stays the same, because the battery p.d. does not change",
+        "It falls to zero, because the thermistor then conducts all of the current"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A falling thermistor resistance means the thermistor takes a smaller share of the supply p.d., so the fixed resistor must take a larger share. The most tempting wrong option has the right change in resistance but applies the share to the wrong component."
+    },
+    {
+      "id": "phy-sensors-potential-divider-03",
+      "type": "mcq",
+      "q": "A potential divider is made from two equal resistors in series across a 6.0 V supply, so the p.d. across the lower resistor is 3.0 V. A lamp of low resistance is then connected across the lower resistor only. What happens to the p.d. across the lower resistor?",
+      "options": [
+        "It rises above 3.0 V",
+        "It stays at 3.0 V",
+        "It rises to 6.0 V",
+        "It falls to below 3.0 V"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The lamp is in parallel with the lower resistor, so the resistance of that section falls below that of the upper resistor and it takes a smaller share of the 6.0 V. The idea that the p.d. stays at 3.0 V ignores the effect of the load.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-sensors-potential-divider-04",
+      "type": "numeric",
+      "q": "A potential divider is made from a 100 Ω resistor and a 300 Ω resistor in series across a 12 V supply. Calculate the p.d. across the 300 Ω resistor.",
+      "answer": 9.0,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Vout = V × R₂ ÷ (R₁ + R₂)",
+        "Vout = 12 × 300 ÷ (100 + 300)",
+        "Vout = 9.0 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The output is measured across the 300 Ω resistor.",
+        "Divide 300 by the total resistance and multiply by the supply p.d."
+      ],
+      "tier": "supplement",
+      "why": "The 300 Ω resistor is three quarters of the total of 400 Ω, so it takes three quarters of 12 V, which is 9.0 V. Using the 100 Ω resistor in the numerator would give the 3.0 V across the other one."
+    },
+    {
+      "id": "phy-sensors-potential-divider-05",
+      "type": "numeric",
+      "q": "An LED works normally with 2.0 V across it and a current of 20 mA. It is connected in series with a resistor to a 5.0 V supply. Calculate the resistance of the resistor.",
+      "answer": 150.0,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p.d. across the resistor = 5.0 − 2.0 = 3.0 V",
+        "I = 20 mA = 0.020 A",
+        "R = V ÷ I = 3.0 ÷ 0.020 = 150 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "In series, the p.d.s add up to the supply p.d. How much is across the resistor?",
+        "Change mA to A, then use R = V ÷ I."
+      ],
+      "tier": "supplement",
+      "why": "The resistor must take the 3.0 V that the LED does not use, and carry the same 0.020 A. Using the full 5.0 V would give 250 Ω, which would make the LED too dim."
+    },
+    {
+      "id": "phy-sensors-potential-divider-06",
+      "type": "numeric",
+      "q": "A 6.0 V supply is connected across a 10 kΩ resistor in series with a second resistor R. The p.d. across R is 2.0 V. Calculate the resistance of R. Give your answer in kΩ.",
+      "answer": 5.0,
+      "unit": "kΩ",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p.d. across the 10 kΩ resistor = 6.0 − 2.0 = 4.0 V",
+        "The p.d.s are in the same ratio as the resistances: 2.0 ÷ 4.0 = R ÷ 10",
+        "R = 10 × 2.0 ÷ 4.0 = 5.0 kΩ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the p.d. across the 10 kΩ resistor first.",
+        "The ratio of the p.d.s equals the ratio of the resistances."
+      ],
+      "tier": "supplement",
+      "why": "The p.d. is shared in proportion to resistance. R has 2.0 V and the 10 kΩ resistor has 4.0 V, so R is half of 10 kΩ. You can leave the resistances in kΩ because only a ratio is needed."
+    },
+    {
+      "id": "phy-sensors-potential-divider-07",
+      "type": "numeric",
+      "q": "A 12 V supply is connected across a thermistor in series with a 2.0 kΩ fixed resistor. The output p.d. is measured across the fixed resistor. At 20 °C the thermistor has a resistance of 6.0 kΩ. At 70 °C it has a resistance of 2.0 kΩ. Calculate the increase in the output p.d. when the temperature rises from 20 °C to 70 °C.",
+      "answer": 3.0,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "At 20 °C: Vout = 12 × 2.0 ÷ (6.0 + 2.0) = 3.0 V",
+        "At 70 °C: Vout = 12 × 2.0 ÷ (2.0 + 2.0) = 6.0 V",
+        "Increase = 6.0 − 3.0 = 3.0 V"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the divider equation twice, once for each temperature.",
+        "The fixed resistor is the one the output is measured across."
+      ],
+      "tier": "supplement",
+      "why": "Work out the output at each temperature, then subtract. The output doubles from 3.0 V to 6.0 V as the thermistor resistance falls, so the increase is 3.0 V."
+    },
+    {
+      "id": "phy-sensors-potential-divider-08",
+      "type": "numeric",
+      "q": "A variable resistor of 50 Ω is connected in series with a lamp of resistance 10 Ω and a 12 V supply. Calculate the smallest current in the lamp, when the variable resistor is set to its largest resistance.",
+      "answer": 0.2,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Total resistance = 50 + 10 = 60 Ω",
+        "I = V ÷ R = 12 ÷ 60",
+        "I = 0.20 A"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "In series, add the resistances.",
+        "Then use I = V ÷ R."
+      ],
+      "why": "The resistances add in series, and the largest resistance gives the smallest current, 0.20 A. With the variable resistor at zero the current would be 1.2 A."
+    },
+    {
+      "id": "phy-sensors-potential-divider-09",
+      "type": "short",
+      "q": "State what is meant by a diode, and explain why an LED is always connected in series with a resistor.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A diode conducts (lets current pass) in one direction only.",
+          "any": [
+            "one direction",
+            "one way",
+            "only one direction",
+            "forward direction"
+          ]
+        },
+        {
+          "text": "The resistor limits the current, which would otherwise be too large and burn out the LED.",
+          "any": [
+            "limit",
+            "protect",
+            "too large",
+            "too much current",
+            "burn out",
+            "damage",
+            "reduce the current",
+            "high current"
+          ]
+        }
+      ],
+      "model": "A diode lets current flow in one direction only and blocks it in the other. An LED has a very low resistance once it conducts, so a series resistor is needed to limit the current, which would otherwise burn it out.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Two marks: one-way conduction, and the protective role of the resistor. Saying 'because it needs a resistor' with no reason does not earn the mark.",
+      "hints": [
+        "Think about the direction in which current can flow.",
+        "What would happen to the current without a resistor?"
+      ]
+    },
+    {
+      "id": "phy-sensors-potential-divider-10",
+      "type": "short",
+      "q": "Explain how a diode connected in series with a lamp and an a.c. supply changes the current in the lamp.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The diode conducts in one direction only.",
+          "any": [
+            "one direction",
+            "one way",
+            "only one",
+            "forward"
+          ]
+        },
+        {
+          "text": "So current flows only in half of each cycle, when the supply pushes the current in the forward direction.",
+          "any": [
+            "half",
+            "positive half",
+            "alternate",
+            "every other",
+            "one half",
+            "half cycle",
+            "half-cycle"
+          ]
+        },
+        {
+          "text": "So the lamp current is a pulsing d.c.: the a.c. has been rectified.",
+          "any": [
+            "rectif",
+            "d.c",
+            "pulsing",
+            "pulses",
+            "direct current",
+            "does not reverse"
+          ]
+        }
+      ],
+      "model": "The diode allows current in one direction only. Current flows only in the half of each cycle when the supply pushes in the forward direction, and is blocked in the other half. The current in the lamp is therefore in one direction only, in pulses: the a.c. has been rectified.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas: one-way conduction, current in only half of each cycle, and the result is a pulsing d.c. (rectification). A frequent slip is to say that the diode makes the current smaller all the time.",
+      "hints": [
+        "What does the diode do during the half-cycle in which the supply tries to push current the wrong way?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-sensors-potential-divider-11",
+      "type": "short",
+      "q": "Explain how a circuit containing a thermistor, a fixed resistor and an alarm can warn of a fire. In your answer, the output p.d. is measured across the fixed resistor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "When the temperature rises, the resistance of the thermistor decreases.",
+          "any": [
+            "resistance decrease",
+            "resistance falls",
+            "resistance goes down",
+            "lower resistance",
+            "less resistance",
+            "resistance drops",
+            "resistance reduce"
+          ]
+        },
+        {
+          "text": "The thermistor then takes a smaller share of the supply p.d., so the p.d. across the fixed resistor increases.",
+          "any": [
+            "smaller share",
+            "less share",
+            "p.d. across the fixed",
+            "voltage across the fixed",
+            "output increases",
+            "output rises",
+            "output p.d. increases",
+            "p.d. increases",
+            "voltage increases"
+          ]
+        },
+        {
+          "text": "When the p.d. reaches a set value, it switches on the alarm (through a transistor or relay).",
+          "any": [
+            "switch",
+            "triggers",
+            "turns on",
+            "activates",
+            "sounds",
+            "transistor",
+            "relay",
+            "set value",
+            "certain value",
+            "high enough"
+          ]
+        }
+      ],
+      "model": "In a fire the temperature rises and the thermistor's resistance falls. The thermistor then takes a smaller share of the supply p.d., so the p.d. across the fixed resistor rises. When it reaches a set value, a switching circuit (a transistor or relay) turns on the alarm.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A complete answer follows the chain: temperature up, resistance down, share of p.d. changes, output p.d. rises, alarm switched. Skipping the 'share of the p.d.' link is the usual way to lose a mark.",
+      "hints": [
+        "What happens to the resistance of the thermistor?",
+        "The p.d. is shared in proportion to resistance. Which resistor now has the larger share?"
+      ]
+    }
+  ]
+}

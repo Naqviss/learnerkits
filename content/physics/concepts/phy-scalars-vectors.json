@@ -1,0 +1,406 @@
+{
+  "id": "phy-scalars-vectors",
+  "title": "Scalars and vectors",
+  "level": "igcse",
+  "summary": "Tell scalar and vector quantities apart, add vectors in a line and at right angles, and (for the Supplement or Higher tier) split a force into perpendicular components.",
+  "sections": [
+    {
+      "heading": "Scalars and vectors",
+      "tier": "supplement",
+      "body": "Some quantities are completely described by a number and a unit: a mass of 3 kg, a time of 12 s, a temperature of 20 °C. These are **scalar** quantities. A scalar has **magnitude** (size) only. Other quantities need a direction as well. Telling someone that a force is 10 N does not say which way it pushes. A **vector** quantity has both magnitude and direction.\n\nScalars you will meet include distance, speed, mass, time, energy, power, temperature and density. Vectors include displacement, velocity, acceleration, force, weight and momentum. Several of them come in pairs, and the pairs are a favourite exam topic:\n\n- **distance** is the total length of the path travelled (scalar), while **displacement** is the straight-line distance from the start to the finish together with its direction (vector)\n- **speed** is how fast something moves (scalar), while **velocity** is speed in a stated direction (vector)\n- **mass** is the amount of matter in an object, measured in kg and the same everywhere (scalar), while **weight** is the gravitational force on it, measured in N and pointing towards the centre of the Earth (vector)\n\nA runner who completes one lap of a 400 m track has travelled a distance of 400 m but finishes where she started, so her displacement is zero. A car driving round a roundabout at a steady 15 m s⁻¹ has constant speed, but its velocity is changing all the time, because its direction is changing."
+    },
+    {
+      "heading": "Drawing vectors as arrows",
+      "body": "A vector is drawn as an arrow. The **length** of the arrow shows the magnitude, drawn to a scale you choose, and the **arrowhead** shows the direction. If 1 cm stands for 5 N, a 30 N force is drawn as an arrow 6 cm long. Arrows for forces are drawn starting at the point where the force acts.\n\nWhen everything happens along one straight line, you can use a plus or minus sign to show direction. Choose one direction to be positive, for example to the right. A velocity of −3 m s⁻¹ then means 3 m s⁻¹ to the left. The sign belongs to the vector, so always say which way is positive when you use it.\n\nThe quantity that matters when several vectors act together is their **resultant**: the single vector that has the same effect as all of them combined. For forces it is called the resultant force, and it decides whether an object speeds up, slows down, changes direction or carries on as before."
+    },
+    {
+      "heading": "Adding vectors along a line",
+      "body": "When vectors act in the same direction, add the magnitudes. When they act in opposite directions, subtract the smaller from the larger. The resultant points the way of the larger one.\n\nSuppose a crate is pushed to the right with a force of 12 N while friction pulls it to the left with 5 N. The resultant is 12 − 5 = 7 N to the right. If a walker goes 60 m east and then 25 m west, her distance is 60 + 25 = 85 m (scalars always add), but her displacement is 60 − 25 = 35 m east.\n\nThe resultant of two forces is not always bigger than both of them. It is largest when the forces point the same way, and smallest when they point in opposite directions. For any angle in between, the size of the resultant lies somewhere between these two values. This is a quick check on any answer: two forces of 10 N and 4 N can never combine to give 15 N, and cannot give less than 6 N."
+    },
+    {
+      "heading": "Adding vectors at right angles",
+      "tier": "supplement",
+      "body": "When two vectors are at right angles you cannot just add the numbers. A boat that is rowed straight across a river at 4.0 m s⁻¹ while the current carries it downstream at 3.0 m s⁻¹ does not end up moving at 7.0 m s⁻¹. It moves diagonally.\n\nThere are two ways to find the resultant.\n\n**Scale drawing.** Choose a scale, such as 1 cm to 1 m s⁻¹. Draw the first vector as a line of the right length. From the **end** of that line, draw the second vector at a right angle to it. The resultant is the line from the start of the first vector to the end of the second one. Measure its length and convert it back with the scale, then measure its angle with a protractor.\n\n**Calculation.** The two vectors and the resultant form a right-angled triangle, with the resultant as the longest side (the hypotenuse). Use Pythagoras to find the size: R² = a² + b², so R = √(a² + b²). For the boat, R = √(4.0² + 3.0²) = √25 = 5.0 m s⁻¹. To find the direction, use tan θ = opposite ÷ adjacent, then press the inverse tangent button on your calculator. The angle between the boat's path and the line straight across the river has tan θ = 3.0 ÷ 4.0, which gives θ = 37°.\n\nThe same method works for any two perpendicular vectors, including two forces, two velocities or two displacements."
+    },
+    {
+      "heading": "Resolving a force into components",
+      "tier": "supplement",
+      "body": "Combining vectors replaces two vectors with one. **Resolving** does the opposite: it replaces one vector with two perpendicular **components** that together have exactly the same effect. It is useful when a force acts at an angle, because only the part of the force along a direction can change the motion in that direction.\n\nImagine a child pulling a sledge with a rope that makes an angle θ above the horizontal. If the force in the rope is F, then:\n\n- horizontal component = F cos θ, which makes the sledge move forwards\n- vertical component = F sin θ, which lifts slightly and so reduces the force pressing the sledge into the snow\n\nThese formulae are for an angle measured from the horizontal. Test them at the extremes: when θ = 0° the whole force is horizontal (cos 0° = 1 and sin 0° = 0), and when θ = 90° it is all vertical. If the angle is measured from the vertical instead, the sine and cosine swap round. Make sure your calculator is in degree mode. The components should also pass the Pythagoras check: the square root of the sum of their squares gives back F."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Distance and displacement in a line",
+      "problem": "A walker goes 60 m east along a road and then turns round and walks 25 m west. Calculate her distance travelled and her displacement from the start.",
+      "steps": [
+        "Distance is a scalar, so add the lengths: 60 m + 25 m = 85 m",
+        "Displacement is a vector. Take east as positive: +60 m + (−25 m) = +35 m",
+        "Her displacement is 35 m east of the start"
+      ],
+      "answer": "distance 85 m, displacement 35 m east"
+    },
+    {
+      "title": "Two forces at right angles",
+      "problem": "A force of 6.0 N acts due east on an object and a force of 8.0 N acts due north on the same object. Find the size and direction of the resultant force.",
+      "steps": [
+        "The forces are at right angles, so use Pythagoras: R² = 6.0² + 8.0² = 36 + 64 = 100",
+        "R = √100 = 10 N",
+        "tan θ = opposite ÷ adjacent = 8.0 ÷ 6.0, so θ = 53° (measured from the east direction towards north)"
+      ],
+      "answer": "10 N at 53° north of east"
+    },
+    {
+      "title": "Resolving a force",
+      "problem": "A rope pulls a sledge with a force of 50 N at 30° above the horizontal. Calculate the horizontal and vertical components of the force.",
+      "steps": [
+        "Horizontal component = F cos θ = 50 × cos 30° = 50 × 0.866 = 43 N",
+        "Vertical component = F sin θ = 50 × sin 30° = 50 × 0.500 = 25 N",
+        "Check: √(43² + 25²) ≈ 50 N, which is the original force"
+      ],
+      "answer": "horizontal 43 N, vertical 25 N"
+    }
+  ],
+  "mistakes": [
+    "Distance and displacement are the same thing. → Distance is the length of the whole path (a scalar). Displacement is the straight-line separation from start to finish, with a direction (a vector). After a full lap of a track the distance is large and the displacement is zero.",
+    "Two forces of 6 N and 8 N at right angles make 14 N. → Simply adding the numbers only works for forces in the same line and direction. At right angles use Pythagoras or a scale drawing: √(6² + 8²) = 10 N.",
+    "The resultant of two forces must be bigger than each of them. → Forces that point in opposite directions partly cancel. A 12 N force and a 5 N force in opposite directions have a resultant of only 7 N.",
+    "Weight and mass are both measured in kilograms. → Mass is in kg and is a scalar. Weight is a force, measured in newtons, and has a direction (downwards).",
+    "In a scale drawing, drawing the second vector from the same starting point as the first. → For adding, draw the vectors tail to head: the second starts where the first ends. The resultant joins the start of the first to the end of the second."
+  ],
+  "glossary": [
+    {
+      "term": "scalar quantity",
+      "definition": "A quantity that has magnitude (size) only, with no direction.",
+      "markScheme": "Say \"magnitude only\" or \"size but no direction\". Examples must be real scalars, such as mass, speed, distance or energy."
+    },
+    {
+      "term": "vector quantity",
+      "definition": "A quantity that has both magnitude and direction.",
+      "markScheme": "Both words are needed: magnitude (size) and direction. \"A quantity with a direction\" alone loses the first mark."
+    },
+    {
+      "term": "displacement",
+      "definition": "The straight-line distance from the starting point to the finishing point, in a stated direction.",
+      "markScheme": "Say \"in a straight line from start to finish\" and include direction. \"Distance travelled\" is wrong because that is distance."
+    },
+    {
+      "term": "resultant force",
+      "definition": "The single force that has the same effect on an object as all the forces acting on it together.",
+      "markScheme": "Say \"single force\" with \"same effect as\" all the forces. Saying it is the sum of the forces is acceptable only if direction is mentioned."
+    },
+    {
+      "term": "component of a force",
+      "definition": "One of two perpendicular parts into which a force can be split, each acting along one direction and together having the same effect as the original force.",
+      "markScheme": "Say that the components are at right angles and that together they are equivalent to the original force. This is Supplement and Higher-tier content."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-scalars-vectors-01",
+      "type": "mcq",
+      "q": "Which of these quantities is a vector?",
+      "options": [
+        "Energy",
+        "Force",
+        "Temperature",
+        "Mass"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "A force has a size and a direction, so it is a vector. Energy, temperature and mass have a size only, so they are scalars. Mass is the tempting choice because it is so often confused with weight, which is the vector."
+    },
+    {
+      "id": "phy-scalars-vectors-02",
+      "type": "mcq",
+      "q": "A student walks 5 m north and then walks 5 m south, back to where she started. What are her distance travelled and her displacement?",
+      "options": [
+        "distance 0 m, displacement 10 m",
+        "distance 10 m, displacement 10 m",
+        "distance 0 m, displacement 0 m",
+        "distance 10 m, displacement 0 m"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Distance adds the lengths of the whole journey, 5 + 5 = 10 m. She finishes at her starting point, so the displacement is zero. Giving 10 m for both treats displacement as if it were distance."
+    },
+    {
+      "id": "phy-scalars-vectors-03",
+      "type": "mcq",
+      "q": "Two forces of 6.0 N and 8.0 N act at right angles to each other on an object. What is the size of the resultant force?",
+      "options": [
+        "2.0 N",
+        "14 N",
+        "48 N",
+        "10 N"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "The forces are at right angles, so R = √(6.0² + 8.0²) = √100 = 10 N. Adding the magnitudes to get 14 N is the most tempting slip, as it only works when the forces point the same way."
+    },
+    {
+      "id": "phy-scalars-vectors-04",
+      "type": "mcq",
+      "q": "A force of 10 N and a force of 4 N act on the same object, at various angles to each other. Which of these could NOT be the size of the resultant force?",
+      "options": [
+        "6 N",
+        "9 N",
+        "14 N",
+        "15 N"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The resultant is largest, 10 + 4 = 14 N, when the forces act in the same direction and smallest, 10 − 4 = 6 N, when they act in opposite directions. Any angle in between gives a value between 6 N and 14 N, so 15 N is impossible."
+    },
+    {
+      "id": "phy-scalars-vectors-05",
+      "type": "numeric",
+      "q": "Two forces act on a crate along the same straight line. A force of 35 N pushes it to the right and a force of 20 N pushes it to the left. Calculate the size of the resultant force.",
+      "answer": 15,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The forces are in opposite directions, so subtract",
+        "Resultant = 35 N − 20 N",
+        "Resultant = 15 N, to the right"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Are the two forces pushing the same way or opposite ways?"
+      ],
+      "why": "Forces in opposite directions subtract. The resultant is 15 N in the direction of the larger force, to the right."
+    },
+    {
+      "id": "phy-scalars-vectors-06",
+      "type": "numeric",
+      "q": "A hiker walks 8.0 km due east and then 5.0 km due north. Calculate the size of her displacement from the starting point.",
+      "answer": 9.43398113206,
+      "unit": "km",
+      "tolerance": 0.01,
+      "sf": 3,
+      "tier": "supplement",
+      "working": [
+        "The two legs are at right angles, so use Pythagoras",
+        "d² = 8.0² + 5.0² = 64 + 25 = 89",
+        "d = √89 = 9.43 km"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The displacement is the straight line from the start to the finish, which is the longest side of a right-angled triangle.",
+        "Square both distances, add them, then take the square root."
+      ],
+      "why": "The displacement is the hypotenuse of the triangle formed by the two legs. The distance she walked is 13 km, but her displacement is shorter, 9.43 km, because it is the straight-line separation."
+    },
+    {
+      "id": "phy-scalars-vectors-07",
+      "type": "numeric",
+      "q": "A swimmer swims at 1.5 m s⁻¹ directly across a river. The river flows at 0.80 m s⁻¹ at right angles to the direction the swimmer is pointing. Calculate the angle between the swimmer's resultant velocity and the line straight across the river.",
+      "answer": 28.0724869359,
+      "unit": "°",
+      "tolerance": 0.02,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "The two velocities are at right angles, so tan θ = opposite ÷ adjacent",
+        "tan θ = 0.80 ÷ 1.5 = 0.533",
+        "θ = 28°"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Sketch a right-angled triangle with the 1.5 m s⁻¹ side across and the 0.80 m s⁻¹ side along the river.",
+        "The angle is between the resultant and the 1.5 m s⁻¹ side. Use the inverse tangent of (0.80 ÷ 1.5)."
+      ],
+      "why": "The side opposite the angle is the river speed and the side next to it is the swimming speed, so tan θ = 0.80 ÷ 1.5. Using 1.5 ÷ 0.80 would give the angle from the river bank instead, 62°."
+    },
+    {
+      "id": "phy-scalars-vectors-08",
+      "type": "numeric",
+      "q": "A rope pulls a sledge with a force of 80 N at an angle of 25° above the horizontal. Calculate the horizontal component of the force.",
+      "answer": 72.5046229629,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The angle is measured from the horizontal, so horizontal component = F cos θ",
+        "Horizontal component = 80 × cos 25°",
+        "Horizontal component = 80 × 0.906 = 72.5 N"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "tier": "supplement",
+      "hints": [
+        "Which of sine and cosine gives the full force when the angle is 0°?",
+        "Check your calculator is in degree mode."
+      ],
+      "why": "The component along the angle's adjacent side is F cos θ, so 80 cos 25° = 72.5 N. Using sine gives 33.8 N, which is the vertical component."
+    },
+    {
+      "id": "phy-scalars-vectors-09",
+      "type": "short",
+      "q": "State what is meant by a vector quantity and give one example.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A vector has both magnitude (size) and direction.",
+          "any": [
+            "magnitude and direction",
+            "size and direction",
+            "direction and magnitude",
+            "direction and size"
+          ]
+        },
+        {
+          "text": "A correct example: force, weight, velocity, displacement, acceleration or momentum.",
+          "any": [
+            "force",
+            "weight",
+            "velocity",
+            "displacement",
+            "acceleration",
+            "momentum"
+          ]
+        }
+      ],
+      "model": "A vector quantity has both magnitude and direction. An example is force (or velocity, displacement, weight).",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "A vector needs both a size and a direction. Giving only \"it has a direction\" is borderline, and an example that is a scalar, such as speed or mass, does not earn the second mark."
+    },
+    {
+      "id": "phy-scalars-vectors-10",
+      "type": "short",
+      "q": "A car drives round a circular roundabout at a constant speed of 12 m s⁻¹. Explain why its speed is constant but its velocity is not.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Speed is a scalar and has magnitude only (no direction).",
+          "any": [
+            "scalar",
+            "magnitude only",
+            "no direction",
+            "size only",
+            "only has size",
+            "doesn't have a direction",
+            "does not have a direction",
+            "not have direction"
+          ]
+        },
+        {
+          "text": "Velocity is a vector: it has magnitude and direction.",
+          "any": [
+            "vector",
+            "speed and direction",
+            "speed in a given direction",
+            "speed in a stated direction",
+            "has direction",
+            "has a direction"
+          ]
+        },
+        {
+          "text": "The direction of motion changes continuously round the roundabout, so the velocity changes even though the speed stays the same.",
+          "any": [
+            "direction changes",
+            "changing direction",
+            "direction is changing",
+            "changes direction",
+            "keeps changing direction",
+            "constantly changing",
+            "direction of motion changes",
+            "direction of travel changes",
+            "direction of the car changes"
+          ]
+        }
+      ],
+      "model": "Speed is a scalar, so it only has a size, and this stays at 12 m s⁻¹. Velocity is a vector, so it has a direction as well as a size. The car's direction of motion changes all the time as it goes round, so its velocity is changing even though its speed is constant.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Three separate ideas earn the marks: speed has no direction, velocity does, and the direction of the car changes. Candidates often lose the last mark by saying only that the car is \"turning\"."
+    },
+    {
+      "id": "phy-scalars-vectors-11",
+      "type": "short",
+      "q": "Describe how to find the resultant of a 3.0 N force acting east and a 4.0 N force acting north on an object by scale drawing.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Choose a suitable scale (for example 1 cm to 1 N) and draw the first force as a line of the correct length in its direction.",
+          "any": [
+            "scale",
+            "1 cm",
+            "3.0 cm",
+            "3 cm",
+            "to scale"
+          ]
+        },
+        {
+          "text": "From the end of the first line, draw the second force at 90° to it, to the same scale.",
+          "any": [
+            "end of",
+            "tail to head",
+            "head to tail",
+            "90",
+            "right angle",
+            "perpendicular",
+            "from the tip",
+            "from the end"
+          ]
+        },
+        {
+          "text": "Join the start of the first line to the end of the second; measure this line and convert its length with the scale (5.0 N).",
+          "any": [
+            "join",
+            "measure the length",
+            "measure the line",
+            "measure the resultant",
+            "5.0",
+            "5 n",
+            "diagonal",
+            "hypotenuse",
+            "5 cm"
+          ]
+        },
+        {
+          "text": "Measure the angle of the resultant with a protractor to give the direction.",
+          "any": [
+            "protractor",
+            "measure the angle",
+            "measure its angle",
+            "bearing"
+          ]
+        }
+      ],
+      "model": "Choose a scale such as 1 cm to 1 N. Draw a line 3.0 cm long towards the east. From its end, draw a line 4.0 cm long at 90° to it towards the north. Join the start of the first line to the end of the second line: this is the resultant. Measure its length (5.0 cm, so 5.0 N) and measure its angle from the east line with a protractor (about 53°).",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "The four marks are the scale, drawing tail to head at 90°, joining and measuring the resultant, and finding the angle. Many answers lose marks by forgetting to convert the measured length back using the scale."
+    }
+  ]
+}

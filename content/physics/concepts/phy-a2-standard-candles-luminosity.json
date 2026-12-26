@@ -1,0 +1,357 @@
+{
+  "id": "phy-a2-standard-candles-luminosity",
+  "title": "Luminosity, radiant flux and standard candles",
+  "level": "a2",
+  "summary": "Use luminosity, radiant flux and the inverse-square law with standard candles and parallax to find astronomical distances, and explain the distance ladder and its uncertainties.",
+  "sections": [
+    {
+      "heading": "Luminosity and radiant flux",
+      "body": "A star pours energy into space in every direction. Its **luminosity** L is the total power it radiates, measured in watts. The Sun has a luminosity of about 3.85 × 10²⁶ W. Luminosity belongs to the star and does not depend on where the observer stands.\n\nWhat an observer measures is different. The **radiant flux** F (often called the intensity) is the power from the star that arrives per unit area of a surface held at right angles to the light, in W m⁻². It depends on how far away the observer is.\n\nImagine a sphere of radius d centred on the star. All the radiated power passes through the surface of that sphere, and the area of the sphere is 4π d². If the star radiates equally in all directions and nothing absorbs the light on the way, the power is spread evenly over that area, so\n\n**F = L ÷ (4π d²)**\n\nAt the Earth, 1.50 × 10¹¹ m from the Sun, this gives about 1.36 × 10³ W m⁻², which is the figure called the solar constant."
+    },
+    {
+      "heading": "The inverse-square law",
+      "body": "The equation says F ∝ 1 ÷ d². Double the distance and the same power is spread over four times the area, so the flux falls to a quarter. Triple the distance and it falls to a ninth. This is the **inverse-square law**, and it holds for any source that spreads out evenly in three dimensions with no absorption.\n\nTwo things can be found from the equation. If L and d are both known, F follows. If F is measured and L is known, rearrange to find the distance:\n\n**d = √(L ÷ (4π F))**\n\nThe second form is the key to measuring the Universe. Brightness alone tells you nothing about distance, because a faint star may be far away or may simply be dim. If you know the star's luminosity, though, the flux you measure gives the distance directly. Objects whose luminosity can be found some other way are called **standard candles**.\n\nA practical point: do not mix up the distance in the equation with the distance in the sky. The distance d is in metres, so a distance given in parsecs, light years or kiloparsecs must be converted first."
+    },
+    {
+      "heading": "Units of distance and the parallax method",
+      "body": "Distances to stars are so large that metres are awkward, so astronomers use three other units.\n\n- The **astronomical unit** (AU) is the mean distance from the Earth to the Sun, 1.50 × 10¹¹ m.\n- The **light year** (ly) is the distance light travels in one year, 9.46 × 10¹⁵ m.\n- The **parsec** (pc) is the distance at which 1 AU subtends an angle of one arcsecond (1/3600 of a degree). It equals 3.09 × 10¹⁶ m, or 3.26 light years.\n\nThe parsec comes from the first rung of the distance ladder, **parallax**. As the Earth orbits the Sun, a nearby star seems to move against the pattern of far more distant stars. Photograph it six months apart and the apparent shift is twice the parallax angle p, where p is the angle that the 1 AU radius of the Earth's orbit subtends at the star. For small angles, tan p ≈ p in radians, so the distance is the baseline divided by the angle. With p in arcseconds this reduces to\n\n**d (in parsecs) = 1 ÷ p (in arcseconds)**\n\nA star with a parallax of 0.050 arcsecond is 20 pc away. Parallax needs no assumptions about the star itself, only geometry. Its limit is the smallness of the angle: for a star at 1000 pc the angle is a thousandth of an arcsecond, which only space telescopes can measure well. Beyond that range another method is needed."
+    },
+    {
+      "heading": "Standard candles",
+      "body": "A standard candle is a type of object whose luminosity is known, so that measuring its flux gives its distance by d = √(L ÷ (4π F)).\n\n**Cepheid variables** are giant stars that brighten and fade regularly with periods from a few days to a few months. The period is linked to the luminosity: the longer the period, the more luminous the star. The period can be measured by watching the star, and it does not depend on distance. Find the period, read off the luminosity from the calibrated relation, measure the flux, and calculate the distance. Cepheids are luminous enough to be picked out in galaxies tens of megaparsecs away.\n\n**Type Ia supernovae** occur when a white dwarf in a binary system gains matter until it approaches a limiting mass of about 1.4 solar masses and explodes. Because the trigger is the same each time, the peak luminosity is almost the same too, roughly 10³⁶ W, billions of times the Sun. Such a supernova can rival the light of its whole host galaxy for some weeks and can be seen at hundreds or even thousands of megaparsecs.\n\nTogether with parallax they make a **distance ladder**. Parallax gives distances to nearby stars, including some Cepheids, which calibrates the Cepheid relation. Cepheids give distances to nearby galaxies, which calibrates the peak luminosity of type Ia supernovae seen in those galaxies. Those supernovae then reach galaxies too far away for any other method."
+    },
+    {
+      "heading": "Limits and uncertainties of the ladder",
+      "body": "Each rung is only as good as the one below it. A mistake in the parallax distances to nearby Cepheids is carried into every distance based on Cepheids and then into every distance based on the supernovae they calibrated.\n\nOther sources of error are specific to the method. Interstellar dust absorbs and scatters some of the light, so the measured flux is lower than the inverse-square law predicts and the object is judged to be further away than it is. Standard candles are not perfectly standard: Cepheids of different composition do not obey exactly the same period–luminosity relation, and type Ia supernovae vary a little in peak luminosity, which is corrected using how fast each fades. It can also be hard to be sure that an object really belongs to the type that has been assumed.\n\nUncertainties combine in a simple way. Since d = √(L ÷ (4π F)), the square root halves the fractional uncertainty from each quantity: percentage uncertainty in d = ½ × (percentage uncertainty in L + percentage uncertainty in F). A luminosity known to ±20% and a flux known to ±4% give a distance known to ±12%. Parallax distances become unreliable as the angle approaches the smallest that can be measured, because then the percentage uncertainty in p is large and d = 1 ÷ p inherits it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Flux from luminosity, and the inverse-square law",
+      "problem": "The Sun has a luminosity of 3.85 × 10²⁶ W and the Earth is 1.50 × 10¹¹ m from it. Calculate the radiant flux at the Earth. Then find the flux at Jupiter, which is 5.2 times as far from the Sun.",
+      "steps": [
+        "F = L ÷ (4π d²)",
+        "F = 3.85 × 10²⁶ ÷ (4π × (1.50 × 10¹¹)²) = 3.85 × 10²⁶ ÷ 2.83 × 10²³",
+        "F = 1.36 × 10³ W m⁻² at the Earth",
+        "Jupiter is 5.2 times further, so the flux is smaller by 5.2² = 27.04",
+        "F = 1.36 × 10³ ÷ 27.04 = 50.3 W m⁻²"
+      ],
+      "answer": "1.36 × 10³ W m⁻² at the Earth; 50.3 W m⁻² at Jupiter"
+    },
+    {
+      "title": "Distance from a standard candle",
+      "problem": "A type Ia supernova has a peak luminosity of 1.7 × 10³⁶ W. Its measured peak flux at the Earth is 2.0 × 10⁻¹⁴ W m⁻². Calculate the distance to the galaxy in megaparsecs. (1 pc = 3.09 × 10¹⁶ m)",
+      "steps": [
+        "Rearrange F = L ÷ (4π d²) to give d = √(L ÷ (4π F))",
+        "4π F = 4π × 2.0 × 10⁻¹⁴ = 2.51 × 10⁻¹³ W m⁻²",
+        "d² = 1.7 × 10³⁶ ÷ 2.51 × 10⁻¹³ = 6.76 × 10⁴⁸ m²",
+        "d = 2.60 × 10²⁴ m",
+        "1 Mpc = 3.09 × 10²² m, so d = 2.60 × 10²⁴ ÷ 3.09 × 10²² = 84.2 Mpc"
+      ],
+      "answer": "2.60 × 10²⁴ m, which is 84 Mpc"
+    }
+  ],
+  "mistakes": [
+    "Using F = L ÷ (4π d) or leaving out the square. → The power spreads over the area of a sphere, 4π d², so flux falls with the square of the distance. Doubling the distance gives one quarter of the flux, not one half.",
+    "Putting a distance in light years or parsecs straight into the equation. → d must be in metres to give F in W m⁻². Convert first: 1 pc = 3.09 × 10¹⁶ m and 1 ly = 9.46 × 10¹⁵ m.",
+    "The parallax angle is the whole shift of the star between two observations six months apart. → The parallax angle is half that shift: the angle subtended by 1 AU at the star. Using the full shift gives a distance half the true one.",
+    "A standard candle is a star that always looks equally bright. → It is a source of known luminosity, which is a fixed power output at the source. How bright it looks depends on its distance, and that is what lets us find the distance.",
+    "Dust between us and a supernova makes it look closer. → Dust dims the light, so the flux is lower than expected and the calculated distance is too large."
+  ],
+  "glossary": [
+    {
+      "term": "luminosity",
+      "definition": "The total power radiated by a star in all directions, in watts.",
+      "markScheme": "Say \"total power emitted\" (or energy per second) by the star. \"How bright it looks\" is the flux and loses the mark."
+    },
+    {
+      "term": "radiant flux",
+      "definition": "The power from a source received per unit area, measured at right angles to the radiation: F = L ÷ (4π d²), in W m⁻².",
+      "markScheme": "Include \"per unit area\" and \"perpendicular to the direction of the light\". Quote W m⁻² as the unit."
+    },
+    {
+      "term": "standard candle",
+      "definition": "An astronomical object whose luminosity is known, so that its distance can be found from the flux measured at the Earth.",
+      "markScheme": "Refer to a known (or calculable) luminosity. \"Constant brightness\" as seen from the Earth is wrong."
+    },
+    {
+      "term": "parallax",
+      "definition": "The apparent shift in position of a nearby star against distant stars as the Earth orbits the Sun; the parallax angle is half the shift seen over six months.",
+      "markScheme": "Mention the Earth's orbit and the nearer star shifting against more distant stars. State that the angle is the angle subtended by 1 AU at the star."
+    },
+    {
+      "term": "parsec",
+      "definition": "The distance at which a baseline of 1 astronomical unit subtends an angle of one arcsecond; 1 pc = 3.09 × 10¹⁶ m.",
+      "markScheme": "\"1 AU subtends 1 arcsecond\" is the definition. Quoting 3.26 light years without the definition is a conversion, not a definition."
+    },
+    {
+      "term": "light year",
+      "definition": "The distance travelled by light in a vacuum in one year, 9.46 × 10¹⁵ m.",
+      "markScheme": "It is a unit of distance, not time. \"The time light takes to travel a year\" loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-standard-candles-luminosity-01",
+      "type": "mcq",
+      "q": "Two stars have the same luminosity. Star A is twice as far from the Earth as star B. How does the flux from A compare with the flux from B?",
+      "options": [
+        "One quarter as large",
+        "One half as large",
+        "Twice as large",
+        "Four times as large"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Flux falls with the square of the distance, so doubling d divides F by 4. One half comes from using the distance instead of its square."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-02",
+      "type": "mcq",
+      "q": "Why can a Cepheid variable be used as a standard candle?",
+      "options": [
+        "All Cepheids have exactly the same luminosity and colour, so their flux shows their distance",
+        "All Cepheids in a galaxy are the same distance away, so their flux is the same",
+        "The time between its brightness peaks is related to its luminosity and can be measured without knowing the distance",
+        "Cepheids do not change in brightness, so their flux is constant and easy to measure"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The period of the pulsation gives the luminosity from a calibrated relation. Cepheids do not all have the same luminosity (longer periods mean more luminous stars), and the brightness does vary, which is why they are called variables."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-03",
+      "type": "mcq",
+      "q": "Which list gives the methods in the order in which each one is used to calibrate the next, starting with the nearest objects?",
+      "options": [
+        "Type Ia supernovae, Cepheid variables, parallax",
+        "Parallax, Cepheid variables, type Ia supernovae",
+        "Cepheid variables, parallax, type Ia supernovae",
+        "Parallax, type Ia supernovae, Cepheid variables"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Parallax is pure geometry and works for nearby stars; it calibrates the Cepheid relation, and Cepheids in nearby galaxies calibrate the peak luminosity of type Ia supernovae, which reach the furthest."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-04",
+      "type": "numeric",
+      "q": "A star has a luminosity of 5.0 × 10²⁷ W and is 8.0 pc from the Earth. Calculate the radiant flux at the Earth, assuming no light is absorbed on the way. (1 pc = 3.09 × 10¹⁶ m) Give your answer in standard form.",
+      "answer": 6.511232564098786e-09,
+      "unit": "W m⁻²",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 8.0 × 3.09 × 10¹⁶ = 2.47 × 10¹⁷ m",
+        "F = L ÷ (4π d²)",
+        "F = 5.0 × 10²⁷ ÷ (4π × (2.47 × 10¹⁷)²) = 6.51 × 10⁻⁹ W m⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Distances in the flux equation must be in metres.",
+        "Use F = L ÷ (4π d²)."
+      ],
+      "why": "Convert the distance to metres first, then divide by the area of the sphere. Forgetting the conversion leaves a distance of 8.0 and an answer about 10³³ times too large."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-05",
+      "type": "numeric",
+      "q": "A nearby star has a parallax of 0.050 arcsecond. Calculate its distance in light years. (1 pc = 3.09 × 10¹⁶ m; 1 ly = 9.46 × 10¹⁵ m)",
+      "answer": 65.3276955602537,
+      "unit": "ly",
+      "units": [
+        "light years",
+        "light-years"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d in parsecs = 1 ÷ p = 1 ÷ 0.050 = 20 pc",
+        "d in metres = 20 × 3.09 × 10¹⁶ = 6.18 × 10¹⁷ m",
+        "d in light years = 6.18 × 10¹⁷ ÷ 9.46 × 10¹⁵ = 65.3 ly"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For p in arcseconds, d in parsecs = 1 ÷ p.",
+        "Convert parsecs to metres, then metres to light years."
+      ],
+      "why": "Parallax in arcseconds gives the distance in parsecs directly as 1 ÷ p. The conversion to light years then uses the two metre values given. Multiplying by p instead of dividing is the common slip."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-06",
+      "type": "numeric",
+      "q": "A Cepheid variable has a luminosity of 1.9 × 10³⁰ W, found from its period. Its measured flux at the Earth is 6.3 × 10⁻¹⁴ W m⁻². Calculate its distance in kiloparsecs. (1 pc = 3.09 × 10¹⁶ m)",
+      "answer": 50.13524185179341,
+      "unit": "kpc",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "d = √(L ÷ (4π F))",
+        "d² = 1.9 × 10³⁰ ÷ (4π × 6.3 × 10⁻¹⁴) = 2.40 × 10⁴² m²",
+        "d = 1.55 × 10²¹ m",
+        "1 kpc = 3.09 × 10¹⁹ m, so d = 50.1 kpc"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange F = L ÷ (4π d²) to make d the subject.",
+        "Remember the square root at the end.",
+        "1 kiloparsec is 1000 parsecs."
+      ],
+      "why": "Rearrange the flux equation for d, take the square root, then convert. Forgetting the square root gives a distance of about 10⁴² m, which is clearly absurd."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-07",
+      "type": "numeric",
+      "q": "A type Ia supernova reaches a peak luminosity of 1.5 × 10³⁶ W. Its peak flux at the Earth is 1.2 × 10⁻¹⁵ W m⁻². Calculate the distance to its galaxy in megaparsecs. (1 pc = 3.09 × 10¹⁶ m)",
+      "answer": 322.76883527624005,
+      "unit": "Mpc",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "d = √(L ÷ (4π F))",
+        "d² = 1.5 × 10³⁶ ÷ (4π × 1.2 × 10⁻¹⁵) = 9.95 × 10⁴⁹ m²",
+        "d = 9.97 × 10²⁴ m",
+        "d = 9.97 × 10²⁴ ÷ 3.09 × 10²² = 323 Mpc"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make d the subject of F = L ÷ (4π d²).",
+        "1 Mpc = 10⁶ pc."
+      ],
+      "why": "A fainter supernova is further away, here about 320 Mpc. The steps are the same as for any standard candle: d from L and F, then convert metres to megaparsecs (1 Mpc = 3.09 × 10²² m)."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-08",
+      "type": "numeric",
+      "q": "The luminosity of a standard candle is known to within ±15% and its measured flux to within ±6%. Calculate the percentage uncertainty in the distance found from d = √(L ÷ (4π F)).",
+      "answer": 10.5,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Fractional uncertainty in d = ½ × (fractional uncertainty in L + fractional uncertainty in F)",
+        "Percentage uncertainty in d = ½ × (15 + 6)",
+        "Percentage uncertainty in d = 10.5%"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "d is the square root of L ÷ (4π F), so d has a power of ½ in L and a power of −½ in F.",
+        "Uncertainties in quantities that are multiplied or divided add; a power of ½ halves each."
+      ],
+      "why": "Because d depends on the square root of L ÷ F, each percentage uncertainty is halved. Adding 15% and 6% without halving gives 21%, which is the uncertainty in d² and not in d."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-09",
+      "type": "short",
+      "q": "Describe how the distance to a remote galaxy can be found using a type Ia supernova observed in it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The peak luminosity of a type Ia supernova is known (it is a standard candle), because it has been calibrated using nearer objects.",
+          "any": [
+            "known luminosity",
+            "standard candle",
+            "same luminosity",
+            "calibrat",
+            "peak luminosity"
+          ]
+        },
+        {
+          "text": "Measure the peak flux (apparent brightness) of the supernova at the Earth.",
+          "any": [
+            "flux",
+            "apparent brightness",
+            "peak brightness",
+            "intensity",
+            "measure the peak"
+          ]
+        },
+        {
+          "text": "Use F = L ÷ (4π d²) rearranged for d, so d = √(L ÷ (4π F)).",
+          "any": [
+            "4π",
+            "4pi",
+            "inverse square",
+            "inverse-square",
+            "√",
+            "square root",
+            "rearrang"
+          ]
+        }
+      ],
+      "model": "A type Ia supernova has a peak luminosity that is known from calibration against nearer objects. Measure the peak flux received at the Earth, then use the inverse-square law, F = L ÷ (4π d²), rearranged to d = √(L ÷ (4π F)), to find the distance to the galaxy.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three steps are credited: the luminosity is known, the flux is measured, and the inverse-square equation links them to the distance. Saying only \"it is very bright\" earns nothing."
+    },
+    {
+      "id": "phy-a2-standard-candles-luminosity-10",
+      "type": "short",
+      "q": "Discuss why distances found using standard candles have uncertainties that are difficult to reduce.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Interstellar (or intergalactic) dust absorbs some light, so the flux is too low and the distance is overestimated.",
+          "any": [
+            "dust",
+            "absorb",
+            "dimm",
+            "extinction",
+            "scatter"
+          ]
+        },
+        {
+          "text": "The luminosity of the candles is not exactly the same for every object of that type (intrinsic variation, composition), so the assumed luminosity is uncertain.",
+          "any": [
+            "not exactly the same",
+            "not identical",
+            "not all the same",
+            "intrinsic variation",
+            "variation in luminosity",
+            "varies from",
+            "composition",
+            "metallicity"
+          ]
+        },
+        {
+          "text": "Each rung of the ladder is calibrated using the one below, so errors in the nearer distances (such as parallax) are carried up to all the larger distances.",
+          "any": [
+            "calibrat",
+            "ladder",
+            "carried up",
+            "carried into",
+            "propagat",
+            "rung"
+          ]
+        }
+      ],
+      "model": "Dust dims the light so that objects look further away than they are. The luminosity of Cepheids and supernovae is not exactly the same for every object of the type. And because each method is calibrated against the one below it, any error in the nearby distances, such as in parallax, is carried into every larger distance.",
+      "command": "discuss",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Good answers name three different sources of uncertainty. Repeating that the stars are far away is not an uncertainty in the method."
+    }
+  ]
+}

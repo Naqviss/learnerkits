@@ -1,0 +1,431 @@
+{
+  "id": "as-enthalpy-changes",
+  "title": "Enthalpy changes and calorimetry",
+  "level": "as",
+  "summary": "Use enthalpy profile diagrams, define the standard enthalpy changes of reaction, formation, combustion, neutralisation and atomisation, and calculate ΔH per mole from calorimetry data using q = mcΔT.",
+  "sections": [
+    {
+      "heading": "Exothermic and endothermic reactions",
+      "body": "In a chemical reaction, bonds in the reactants are broken, which takes in energy, and new bonds in the products form, which releases energy. The **enthalpy change, ΔH**, is the heat energy change at constant pressure, measured in kJ mol⁻¹.\n\n- In an **exothermic** reaction, more energy is released in forming the new bonds than is taken in to break the old ones. Heat passes to the surroundings, so the temperature rises, and ΔH is **negative**. Combustion and neutralisation are always exothermic.\n- In an **endothermic** reaction, more energy is taken in to break bonds than is released on forming new ones. Heat is taken from the surroundings, so the temperature falls, and ΔH is **positive**. Thermal decomposition of calcium carbonate and the dissolving of ammonium nitrate in water are endothermic.\n\nThe sign of ΔH is always from the point of view of the chemicals (the system), and it is easily confused with the temperature change of the surroundings, which has the opposite direction. A rise in the temperature of the water means ΔH is negative. Always write the sign: +25 kJ mol⁻¹ and −57 kJ mol⁻¹ are different answers, even though the size of the number is the same."
+    },
+    {
+      "heading": "Enthalpy profile diagrams",
+      "body": "An **enthalpy profile diagram** (energy level diagram) shows how the enthalpy changes during a reaction. The vertical axis is enthalpy and the horizontal axis is the progress of the reaction.\n\n- The reactants are drawn as a level line on the left and the products as a level line on the right.\n- For an **exothermic** reaction the products are **lower** than the reactants, and ΔH is shown by an arrow pointing down from the reactant line to the product line.\n- For an **endothermic** reaction the products are **higher** and the ΔH arrow points up.\n- The curve rises from the reactants to a peak and falls to the products. The height from the reactants to the top of the peak is the **activation energy, Ea**, the minimum energy that colliding particles need for a reaction.\n\nA **catalyst** provides an alternative route with a lower activation energy, so the peak is lower. It does not change the energy of the reactants or products, so ΔH is exactly the same. On a diagram you can show the catalysed route as a second, lower curve between the same two levels."
+    },
+    {
+      "heading": "Standard conditions and named enthalpy changes",
+      "body": "To compare enthalpy changes, measurements are given under **standard conditions**: a temperature of 298 K, a pressure of about 1 atmosphere (100 kPa or 101 kPa, depending on the specification; the difference is too small to matter in calculations), solutions at a concentration of 1 mol dm⁻³, and all substances in their **standard states**, the physical states they are in under those conditions. The symbol is ΔH° (written ΔH with a plimsoll sign in the specifications). The standard state of carbon is graphite, of oxygen is O₂(g), and of bromine is Br₂(l).\n\n- **Standard enthalpy change of reaction, ΔH°r:** the enthalpy change when the amounts of reactants shown in the equation react to give the products, all substances in their standard states.\n- **Standard enthalpy change of formation, ΔH°f:** the enthalpy change when **one mole** of a compound is formed from its **elements** in their standard states. The ΔH°f of an element in its standard state is zero. Example: 2C(graphite) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l).\n- **Standard enthalpy change of combustion, ΔH°c:** the enthalpy change when **one mole** of a substance is **completely burned in oxygen** under standard conditions. Always negative.\n- **Standard enthalpy change of neutralisation, ΔH°neut:** the enthalpy change when an acid and an alkali react to form **one mole of water**, under standard conditions. For strong acid with strong alkali it is about −57 kJ mol⁻¹, because the reaction is just H⁺(aq) + OH⁻(aq) → H₂O(l).\n- **Standard enthalpy change of atomisation, ΔH°at:** the enthalpy change when **one mole of gaseous atoms** is formed from an element in its standard state. Always positive, because bonds must be broken.\n\nWhen writing an equation for a definition, put the state symbols on every species and use fractions to keep the amount at one mole (½O₂, not O)."
+    },
+    {
+      "heading": "Measuring enthalpy changes: q = mcΔT",
+      "body": "In a calorimetry experiment the heat released or absorbed by a reaction is measured by the temperature change of a known mass of water (or solution):\n\n**q = m × c × ΔT**\n\nwhere q is the heat energy in joules, m is the mass of water in grams, c is the specific heat capacity of water (4.18 J g⁻¹ K⁻¹) and ΔT is the temperature change in kelvin (the same size as the change in °C). A solution is treated as water with a density of 1.00 g cm⁻³, so 50.0 cm³ is 50.0 g. The mass used is the mass of the liquid whose temperature changes, not the mass of the fuel.\n\nThen:\n\n- convert q to kJ by dividing by 1000\n- calculate the amount in moles of the substance the ΔH refers to (the fuel burnt, the water formed, or the solid dissolved)\n- **ΔH = −q ÷ n** for a reaction that warms the water, since heat gained by the water was lost by the reaction. If the temperature falls, the reaction is endothermic, q is negative for the water, and ΔH is positive.\n\nFinish with the sign and the unit, kJ mol⁻¹. A temperature rise gives a negative ΔH, and a fall gives a positive ΔH."
+    },
+    {
+      "heading": "Experiments and sources of error",
+      "body": "**Combustion.** A spirit burner containing the fuel is placed under a metal can of water. The burner is weighed before and after, the can is stirred, and the temperature rise of the water is recorded. This gives results that are usually only about half of the data-book value. The main causes are **heat loss** to the surroundings (to the air, and to heating the can and the thermometer), **incomplete combustion** (soot or carbon monoxide are formed, releasing less heat), and **evaporation of the fuel** from the wick when the burner is not capped. Improvements: use a draught shield, put the can close to the flame, insulate the can, stir throughout, and cap the burner as soon as the flame is out.\n\n**Solution and neutralisation.** The reaction takes place in a polystyrene cup with a lid, which has a low thermal conductivity. Reactants are mixed, the mixture is stirred, and the temperature is recorded every 30 seconds. Because the reaction is quick but cooling starts immediately, the **maximum temperature change** is found by plotting a graph of temperature against time and extrapolating the cooling line back to the time of mixing. The error is smaller than in the combustion experiment, as there is less heat lost.\n\nOther sources of error include the accuracy of the thermometer (±0.5 K is large for a rise of 6 K), the heat capacity of the cup, and assuming that the solution has the same specific heat capacity and density as water. A larger temperature change reduces the percentage uncertainty, and a thermometer with finer divisions improves the precision."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Enthalpy change of combustion from an experiment",
+      "problem": "0.480 g of ethanol, C₂H₅OH, is burned and heats 150 g of water from 19.8 °C to 31.2 °C. Calculate the enthalpy change of combustion of ethanol. (Ar: C = 12.0, H = 1.0, O = 16.0; c = 4.18 J g⁻¹ K⁻¹)",
+      "steps": [
+        "ΔT = 31.2 − 19.8 = 11.4 K; q = mcΔT = 150 × 4.18 × 11.4 = 7148 J = 7.148 kJ",
+        "Mr of C₂H₅OH = 46.0, so n = 0.480 ÷ 46.0 = 0.01043 mol",
+        "ΔH = −q ÷ n = −7.148 ÷ 0.01043 = −685 kJ mol⁻¹",
+        "The data-book value is −1367 kJ mol⁻¹, about twice as large: much of the heat was lost to the surroundings."
+      ],
+      "answer": "−685 kJ mol⁻¹"
+    },
+    {
+      "title": "Enthalpy change of neutralisation",
+      "problem": "25.0 cm³ of 2.00 mol dm⁻³ hydrochloric acid is mixed with 25.0 cm³ of 2.00 mol dm⁻³ sodium hydroxide in a polystyrene cup. The maximum temperature rise is 13.7 K. Calculate the enthalpy change of neutralisation. (c = 4.18 J g⁻¹ K⁻¹; density of solution 1.00 g cm⁻³)",
+      "steps": [
+        "Mass of solution = 50.0 g; q = 50.0 × 4.18 × 13.7 = 2863 J = 2.863 kJ",
+        "n(H₂O) = n(HCl) = 0.0250 × 2.00 = 0.0500 mol (the acid and alkali react 1 : 1)",
+        "ΔH = −2.863 ÷ 0.0500 = −57.3 kJ mol⁻¹"
+      ],
+      "answer": "−57.3 kJ mol⁻¹"
+    },
+    {
+      "title": "An endothermic enthalpy change of solution",
+      "problem": "5.00 g of ammonium nitrate, NH₄NO₃, dissolves in 50.0 g of water. The temperature falls from 21.0 °C to 13.5 °C. Calculate the enthalpy change of solution per mole. (Ar: N = 14.0, H = 1.0, O = 16.0; c = 4.18 J g⁻¹ K⁻¹. Use 50.0 g as the mass of liquid.)",
+      "steps": [
+        "ΔT = 7.5 K; q = 50.0 × 4.18 × 7.5 = 1567.5 J = 1.5675 kJ",
+        "Mr of NH₄NO₃ = 28.0 + 4.0 + 48.0 = 80.0, so n = 5.00 ÷ 80.0 = 0.0625 mol",
+        "The temperature fell, so the dissolving is endothermic: ΔH = +1.5675 ÷ 0.0625 = +25.1 kJ mol⁻¹"
+      ],
+      "answer": "+25.1 kJ mol⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Giving a positive ΔH for combustion or neutralisation because the water temperature rose. → A temperature rise means heat was released by the reaction, so ΔH is negative. Always check the sign.",
+    "Using the mass of the fuel as m in q = mcΔT. → m is the mass of the water (or solution) that is heated, whose temperature change you measured.",
+    "Leaving q in joules and dividing by moles to give kJ mol⁻¹. → Divide by 1000 to convert J to kJ before dividing by the number of moles.",
+    "Writing the formation equation with atoms or with the compound as a reactant, for example C(g) + 2H(g) + O(g) → CH₃OH. → The reactants must be the elements in their standard states (C(graphite), H₂(g), O₂(g)) and exactly one mole of the compound must form. Use halves if necessary.",
+    "Saying that a catalyst makes a reaction more exothermic. → A catalyst lowers the activation energy only; the reactants and products are the same, so ΔH is unchanged.",
+    "Giving \"human error\" as the source of error in a calorimetry experiment. → Name the specific causes: heat loss to the surroundings and the apparatus, incomplete combustion, evaporation of the fuel or non-standard conditions."
+  ],
+  "glossary": [
+    {
+      "term": "enthalpy change (ΔH)",
+      "definition": "The heat energy change measured at constant pressure.",
+      "markScheme": "Include \"at constant pressure\". Quote it with a sign and the unit kJ mol⁻¹."
+    },
+    {
+      "term": "standard enthalpy change of formation",
+      "definition": "The enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.",
+      "markScheme": "Say \"one mole of the compound\", \"from its elements in their standard states\" and \"standard conditions\"."
+    },
+    {
+      "term": "standard enthalpy change of combustion",
+      "definition": "The enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions.",
+      "markScheme": "Mention \"one mole\", \"completely burned in oxygen\" (or excess oxygen) and \"standard conditions\"."
+    },
+    {
+      "term": "standard enthalpy change of neutralisation",
+      "definition": "The enthalpy change when an acid and an alkali react to form one mole of water under standard conditions.",
+      "markScheme": "Say \"one mole of water\" formed. For strong acid and strong alkali the value is about −57 kJ mol⁻¹."
+    },
+    {
+      "term": "standard enthalpy change of atomisation",
+      "definition": "The enthalpy change when one mole of gaseous atoms is formed from an element in its standard state.",
+      "markScheme": "Say \"one mole of gaseous atoms\" and \"from the element in its standard state\". It is always endothermic."
+    },
+    {
+      "term": "activation energy",
+      "definition": "The minimum energy that colliding particles must have for a reaction to occur.",
+      "markScheme": "Say \"minimum energy needed for a reaction to happen\" (for the collision to be successful). It is shown from reactants to the top of the peak."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the enthalpy change of combustion of an alcohol",
+    "steps": [
+      {
+        "do": "Measure 150 cm³ of water into a metal can (a copper calorimeter is best) with a measuring cylinder, and record the mass as 150 g. Clamp the can above the spirit burner at a fixed height.",
+        "why": "The mass of water is needed for q = mcΔT, and a fixed height keeps the distance to the flame the same between repeats."
+      },
+      {
+        "do": "Stir the water and record its starting temperature to 0.1 °C.",
+        "why": "This is the first temperature in ΔT. A thermometer reading to 0.1 °C gives a smaller percentage uncertainty in the rise than one marked in whole degrees."
+      },
+      {
+        "do": "Weigh the spirit burner with its cap and the alcohol, and record the mass to 0.01 g.",
+        "why": "The mass of alcohol burnt will be found by difference."
+      },
+      {
+        "do": "Remove the cap, light the burner, and place it under the can inside a draught shield. Stir the water throughout and heat it for a rise of about 20 K.",
+        "why": "Stirring spreads the heat evenly through the water, and the shield reduces the heat lost to draughts."
+      },
+      {
+        "do": "Put out the flame by replacing the cap at once, and record the highest temperature reached by the water.",
+        "why": "Capping prevents the alcohol from evaporating from the wick and gives a clear end-point, so the mass lost is the mass that burned."
+      },
+      {
+        "do": "Reweigh the cooled burner with its cap to find the mass of alcohol burned. Calculate q = mcΔT, then n = mass ÷ Mr, then ΔH = −q ÷ n.",
+        "why": "A small mass of fuel and a small temperature rise make the percentage error large, so a larger burn improves accuracy."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "as-enthalpy-changes-01",
+      "type": "mcq",
+      "q": "Which equation represents the standard enthalpy change of formation of ethanol, C₂H₅OH(l)?",
+      "options": [
+        "C₂H₄(g) + H₂O(l) → C₂H₅OH(l)",
+        "2C(g) + 6H(g) + O(g) → C₂H₅OH(l)",
+        "2C(graphite) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l)",
+        "C₂H₅OH(l) → 2C(graphite) + 3H₂(g) + ½O₂(g)"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A formation equation makes one mole of the compound from its elements in their standard states: graphite, hydrogen gas and oxygen gas. The reaction of ethene with water is a hydration reaction, the equation starting from gaseous atoms describes the atomisation of each element, and the decomposition of ethanol into its elements is the reverse of the formation."
+    },
+    {
+      "id": "as-enthalpy-changes-02",
+      "type": "mcq",
+      "q": "Which of these has a standard enthalpy change of formation of zero?",
+      "options": [
+        "CO₂(g)",
+        "H₂O(l)",
+        "Br₂(g)",
+        "Br₂(l)"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The standard enthalpy change of formation of an element in its standard state is zero, and bromine is a liquid under standard conditions, so only Br₂(l) qualifies. Br₂(g) is not the standard state and has a positive ΔH°f, because energy is needed to vaporise the liquid."
+    },
+    {
+      "id": "as-enthalpy-changes-03",
+      "type": "mcq",
+      "q": "Which of these standard enthalpy changes is always endothermic?",
+      "options": [
+        "Combustion",
+        "Atomisation",
+        "Neutralisation",
+        "Formation"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Atomisation is the formation of gaseous atoms from an element, which requires bonds or attractions to be broken, so ΔH is always positive. Combustion and neutralisation are always exothermic. Formation can be either: it is negative for most compounds, but positive for some, such as NO(g)."
+    },
+    {
+      "id": "as-enthalpy-changes-04",
+      "type": "numeric",
+      "q": "Calculate the heat energy, in kJ, absorbed by 200 g of water when its temperature rises from 18.0 °C to 27.5 °C. (Specific heat capacity of water = 4.18 J g⁻¹ K⁻¹)",
+      "answer": 7.942,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔT = 27.5 − 18.0 = 9.5 K",
+        "q = mcΔT = 200 × 4.18 × 9.5 = 7942 J",
+        "q = 7942 ÷ 1000 = 7.94 kJ"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the temperature change in K?",
+        "Divide your answer in J by 1000."
+      ],
+      "why": "Use q = mcΔT with the mass of the water, then divide by 1000 to convert to kilojoules. A temperature difference in °C is the same size as in K."
+    },
+    {
+      "id": "as-enthalpy-changes-05",
+      "type": "numeric",
+      "q": "0.600 g of propan-1-ol, C₃H₇OH, is burned and heats 200 g of water by 14.6 K. Calculate the enthalpy change of combustion of propan-1-ol in kJ mol⁻¹. Include the sign. (Ar: C = 12.0, H = 1.0, O = 16.0; c = 4.18 J g⁻¹ K⁻¹)",
+      "answer": -1220.56,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "q = mcΔT = 200 × 4.18 × 14.6 = 12 206 J = 12.21 kJ",
+        "Mr of C₃H₇OH = 36.0 + 8.0 + 16.0 = 60.0, so n = 0.600 ÷ 60.0 = 0.0100 mol",
+        "ΔH = −q ÷ n = −12.21 ÷ 0.0100 = −1221 kJ mol⁻¹ (−1220 kJ mol⁻¹ to 3 s.f.)"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "m is the mass of the water, not the propanol.",
+        "ΔH = −q ÷ n with q in kJ."
+      ],
+      "why": "The water gained heat, so the combustion released it: ΔH is negative. The value is much smaller in size than the data-book figure of about −2020 kJ mol⁻¹, because of heat loss and incomplete combustion."
+    },
+    {
+      "id": "as-enthalpy-changes-06",
+      "type": "numeric",
+      "q": "50.0 cm³ of 1.00 mol dm⁻³ nitric acid is added to 50.0 cm³ of 1.00 mol dm⁻³ potassium hydroxide in a polystyrene cup. The temperature rises by 6.8 K. Calculate the enthalpy change of neutralisation in kJ per mole of water formed. Include the sign. (Assume the density of the solution is 1.00 g cm⁻³ and c = 4.18 J g⁻¹ K⁻¹.)",
+      "answer": -56.848,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mass of solution = 50.0 + 50.0 = 100.0 g",
+        "q = mcΔT = 100.0 × 4.18 × 6.8 = 2842 J = 2.842 kJ",
+        "n(H₂O) = 0.0500 × 1.00 = 0.0500 mol",
+        "ΔH = −2.842 ÷ 0.0500 = −56.8 kJ mol⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the total mass of solution?",
+        "n(H₂O) formed equals the moles of acid (1 : 1)."
+      ],
+      "why": "The mass heated is that of both solutions together, 100.0 g, and the amount of water is the amount of acid (or alkali) that reacted. The value agrees with the typical figure of about −57 kJ mol⁻¹."
+    },
+    {
+      "id": "as-enthalpy-changes-07",
+      "type": "numeric",
+      "q": "3.20 g of ammonium chloride, NH₄Cl, dissolves in 60.0 g of water and the temperature falls by 3.5 K. Calculate the enthalpy change of solution of ammonium chloride in kJ mol⁻¹. Include the sign. (Ar: N = 14.0, H = 1.0, Cl = 35.5; c = 4.18 J g⁻¹ K⁻¹. Use 60.0 g as the mass of liquid.)",
+      "answer": 14.6757,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "q = mcΔT = 60.0 × 4.18 × 3.5 = 877.8 J = 0.8778 kJ",
+        "Mr of NH₄Cl = 14.0 + 4.0 + 35.5 = 53.5, so n = 3.20 ÷ 53.5 = 0.05981 mol",
+        "The temperature falls, so heat was absorbed: ΔH = +0.8778 ÷ 0.05981 = +14.7 kJ mol⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "A fall in temperature means the reaction is endothermic.",
+        "n = mass ÷ Mr for NH₄Cl."
+      ],
+      "why": "The solution cooled, so the process is endothermic and ΔH is positive. Forgetting this and giving −14.7 is the most common loss of marks."
+    },
+    {
+      "id": "as-enthalpy-changes-08",
+      "type": "numeric",
+      "q": "The standard enthalpy change of combustion of methane, CH₄, is −890 kJ mol⁻¹. A student burns methane to heat 250 g of water from 20.0 °C to 60.0 °C. Only 60.0% of the heat released by the methane is transferred to the water. Calculate the mass of methane that must be burned. (Ar: C = 12.0, H = 1.0; c = 4.18 J g⁻¹ K⁻¹)",
+      "answer": 1.2524,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Heat needed by the water: q = 250 × 4.18 × 40.0 = 41 800 J = 41.8 kJ",
+        "Heat that must be released = 41.8 ÷ 0.600 = 69.67 kJ",
+        "n(CH₄) = 69.67 ÷ 890 = 0.07828 mol; Mr = 16.0",
+        "Mass = 0.07828 × 16.0 = 1.25 g"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much heat does the water need?",
+        "The heat released is greater than this: divide by the 60.0% efficiency."
+      ],
+      "why": "Because only 60% of the heat reaches the water, the methane must release more than 41.8 kJ: divide, not multiply, by 0.600. Multiplying would give 25.1 kJ released and a mass of only 0.45 g."
+    },
+    {
+      "id": "as-enthalpy-changes-09",
+      "type": "short",
+      "q": "Define the term standard enthalpy change of combustion.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The enthalpy change when one mole of a substance is burned (reacts) in oxygen.",
+          "any": [
+            "one mole",
+            "1 mole",
+            "mole of a substance",
+            "burned",
+            "burnt"
+          ]
+        },
+        {
+          "text": "The substance is completely burned (in excess oxygen) to form the products such as CO₂ and H₂O.",
+          "any": [
+            "completely",
+            "excess oxygen",
+            "fully",
+            "complete combustion"
+          ]
+        },
+        {
+          "text": "Under standard conditions, with all substances in their standard states (298 K, about 1 atm).",
+          "any": [
+            "standard conditions",
+            "standard states",
+            "298",
+            "100 kpa",
+            "101 kpa",
+            "1 atm"
+          ]
+        }
+      ],
+      "model": "The standard enthalpy change of combustion is the enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions, with all substances in their standard states.",
+      "command": "define",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "There are three points: one mole of the substance, complete combustion in oxygen, and standard conditions. Defining it as \"the energy released when a fuel burns\" earns no marks, because it has none of these."
+    },
+    {
+      "id": "as-enthalpy-changes-10",
+      "type": "short",
+      "q": "Describe how an enthalpy profile diagram for an exothermic reaction is drawn, and show on it the effect of adding a catalyst.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The reactants are drawn as a level line above the products, and ΔH is an arrow pointing down from the reactants to the products (enthalpy on the vertical axis, progress of reaction on the horizontal).",
+          "any": [
+            "above the products",
+            "lower than",
+            "arrow down",
+            "downward",
+            "products are lower",
+            "products lower",
+            "downwards"
+          ]
+        },
+        {
+          "text": "The curve rises from the reactants to a peak, and the activation energy is the height from the reactants to the top of the peak.",
+          "any": [
+            "peak",
+            "activation energy",
+            "ea",
+            "hump"
+          ]
+        },
+        {
+          "text": "The catalysed pathway is a second curve with a lower peak between the same reactants and products, so the activation energy is lower but ΔH is unchanged.",
+          "any": [
+            "lower peak",
+            "lower activation",
+            "same δh",
+            "same products",
+            "unchanged",
+            "does not change"
+          ]
+        }
+      ],
+      "model": "Enthalpy is plotted on the vertical axis against progress of reaction. The reactants are a line at a higher level on the left, the products a lower line on the right, and ΔH is shown by an arrow pointing down between the two levels. A curve goes up from the reactants to a peak, and back down to the products, and the activation energy is marked from the reactants to the top of the peak. The catalysed pathway is drawn as a second curve with a lower peak, joining the same reactants and products, so Ea falls but ΔH does not change.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The examiner looks for the correct relative levels, a labelled ΔH arrow and a labelled Ea, and a lower peak for the catalyst with the same start and end. A catalyst does not move the product line."
+    },
+    {
+      "id": "as-enthalpy-changes-11",
+      "type": "short",
+      "q": "In an experiment to find the enthalpy change of combustion of an alcohol, the value obtained is much less exothermic than the value in a data book. Suggest three reasons.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Heat is lost to the surroundings (the air, the can, the thermometer), so the water does not receive all the heat.",
+          "any": [
+            "heat loss",
+            "heat is lost",
+            "lost to the surroundings",
+            "lost to the air",
+            "surroundings",
+            "heat lost"
+          ]
+        },
+        {
+          "text": "Incomplete combustion occurs (soot or carbon monoxide), so less heat is released than from complete combustion.",
+          "any": [
+            "incomplete combustion",
+            "soot",
+            "carbon monoxide",
+            "not complete",
+            "incomplete"
+          ]
+        },
+        {
+          "text": "Some alcohol evaporates from the wick, so the mass burnt is overestimated, or the water formed is vapour, not liquid (the data-book value is for H₂O(l)), so less heat is released.",
+          "any": [
+            "evaporat",
+            "wick",
+            "mass loss",
+            "water vapour",
+            "vapour",
+            "h₂o(l)",
+            "liquid water"
+          ]
+        }
+      ],
+      "model": "Any three of: heat is lost to the surroundings, to the air, the apparatus and the thermometer; the combustion is incomplete, forming soot or carbon monoxide, which releases less heat; the alcohol evaporates from the wick, so the mass loss is greater than the mass burnt; the water formed is vapour, not liquid as in the data-book value.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give specific causes that make the experimental value smaller in size. \"Human error\" and \"the thermometer is inaccurate\" do not explain a result that is consistently too low."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "phy-a2-ideal-gas-equation",
+  "title": "The mole and the ideal gas equation",
+  "level": "a2",
+  "summary": "Count gas particles in moles, use pV = nRT and pV = NkT with correct units, and say when a real gas stops behaving like an ideal one.",
+  "sections": [
+    {
+      "heading": "Counting molecules: the mole and the Avogadro constant",
+      "body": "At AS level you described a gas by its pressure, volume and temperature. To explain how those three are linked you have to know how many particles are in the gas, and there are far too many to count one by one. Physicists count them in batches called moles.\n\nOne **mole** is the amount of substance that contains as many particles as there are atoms in 12 g of carbon-12. The number of particles in one mole is the **Avogadro constant**, symbol NA, with the value 6.02 × 10²³ mol⁻¹. So the number of particles N in n moles is N = n × NA.\n\nThe **molar mass** M is the mass of one mole, usually written in g mol⁻¹ or kg mol⁻¹. It is numerically equal to the relative atomic or molecular mass: carbon is 12 g mol⁻¹, and nitrogen gas, which is N₂, is 28 g mol⁻¹. The mass of n moles is m = n × M, and the mass of a single molecule is M ÷ NA.\n\nAlways name the particle. A mole of oxygen atoms has a mass of 16 g, but oxygen gas is made of O₂ molecules, so a mole of oxygen gas has a mass of 32 g and holds 6.02 × 10²³ molecules."
+    },
+    {
+      "heading": "The gas laws you can test in a laboratory",
+      "body": "Three laws describe a fixed mass of gas when one of the three variables is held constant.\n\n- **Boyle's law:** at constant temperature the pressure is inversely proportional to the volume, so pV is constant.\n- **Pressure law:** at constant volume the pressure is proportional to the thermodynamic (kelvin) temperature.\n- **Charles's law:** at constant pressure the volume is proportional to the kelvin temperature.\n\nThe temperature must be in kelvin. The conversion is T ÷ K = θ ÷ °C + 273 (273.15 if you want more precision). Plot the pressure of a gas at constant volume against Celsius temperature and you get a straight line that does not pass through the origin; extend it backwards and the pressure reaches zero at about −273 °C. That point is absolute zero, and it is the reason the kelvin scale starts where it does.\n\nBecause pressure is proportional to the kelvin temperature and not the Celsius one, warming a gas from 20 °C to 40 °C does not double its pressure. The kelvin temperature only changes from 293 K to 313 K."
+    },
+    {
+      "heading": "The ideal gas equation: pV = nRT",
+      "body": "Combining the three laws gives one statement: for a fixed mass of gas, pV ÷ T is constant. The constant is proportional to the amount of gas, which leads to the **equation of state**\n\n**pV = nRT**\n\nwhere p is the pressure in pascals, V the volume in cubic metres, n the amount in moles, T the kelvin temperature and R = 8.31 J K⁻¹ mol⁻¹ the molar gas constant. An **ideal gas** is one that obeys this equation at all pressures, volumes and temperatures.\n\nThe units decide most of the marks. A pascal is a newton per square metre, so p × V has the unit N m⁻² × m³ = N m = J, which matches nRT in joules. If you keep the pressure in kPa or the volume in dm³ or cm³, the answer will be wrong by a power of ten. Convert first:\n\n- 1 dm³ = 10⁻³ m³ (one litre)\n- 1 cm³ = 10⁻⁶ m³\n- 1 kPa = 10³ Pa\n\nA useful check: one mole of ideal gas at 273 K and 1.01 × 10⁵ Pa has a volume of 8.31 × 273 ÷ (1.01 × 10⁵) = 0.0225 m³, which is close to the familiar 22.4 dm³."
+    },
+    {
+      "heading": "Counting molecules directly: pV = NkT",
+      "body": "Sometimes the question gives a number of molecules, not moles. Since N = n × NA, you can write nR = (N ÷ NA) × R, so\n\n**pV = NkT**\n\nwhere N is the number of molecules and k = R ÷ NA is the **Boltzmann constant**. Its value is 8.31 ÷ 6.02 × 10²³ = 1.38 × 10⁻²³ J K⁻¹. You can think of k as the gas constant for a single molecule. Use R with moles and k with molecules; mixing them is the most common slip in this topic.\n\nRearranged, the number density is N ÷ V = p ÷ (kT). For room air at 1.0 × 10⁵ Pa and 293 K that is about 2.5 × 10²⁵ molecules in every cubic metre, which shows how enormous the numbers are and why a mole is such a convenient batch.\n\nThe equation also gives the density of a gas. Put n = m ÷ M into pV = nRT and divide by V, and you find ρ = pM ÷ (RT). At the same pressure and temperature, a gas with a larger molar mass is denser, which is why carbon dioxide sinks below air."
+    },
+    {
+      "heading": "A fixed mass of gas changing state",
+      "body": "When the amount of gas does not change (nothing leaks in or out), nR is constant, so pV ÷ T has the same value before and after:\n\n**p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂**\n\nThe pressures can stay in any unit as long as both are in the same one, and the same goes for the volumes. The temperatures cannot: they must be in kelvin. A reliable method is to write p, V and T before and after in a small table, convert the temperatures, then solve for the unknown.\n\nCheck the direction of the answer. Compressing a gas into a smaller volume raises its pressure; warming it raises the pressure again. A weather balloon swells as it rises because the pressure outside falls, and the lower air temperature only partly offsets this. A bicycle pump gets hot because the quick compression raises the temperature of the trapped air.\n\nIf the amount of gas does change, for example when air leaks from a tyre, the combined equation no longer applies. Go back to pV = nRT and treat the amount as a variable."
+    },
+    {
+      "heading": "Real gases and testing Boyle's law",
+      "body": "A real gas only approximates an ideal one. The ideal-gas model assumes that the molecules have negligible volume compared with the container and that there are no forces between them except during collisions. These assumptions hold when the molecules are far apart and moving fast, so a real gas behaves most like an ideal gas at **low pressure and high temperature**. At high pressure the molecules are close enough that their own volume matters. At low temperature, close to the boiling point, the attractive forces between molecules become important and the gas can condense into a liquid, which an ideal gas could never do.\n\nBoyle's law is tested with a fixed mass of air trapped in a uniform tube. The volume is proportional to the length of the air column, so a student can measure the length with a ruler and read the pressure from a gauge. Plotting p against 1 ÷ V gives a straight line through the origin if the law holds, and the gradient is the constant value of pV. Compressing the gas warms it, so the student must pause after each change to let the temperature return to that of the room; otherwise the temperature is not constant and the points drift off the line."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Pressure from the equation of state",
+      "problem": "A rigid cylinder of volume 2.0 × 10⁻³ m³ holds 0.15 mol of an ideal gas at 300 K. Calculate the pressure of the gas. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "pV = nRT, so p = nRT ÷ V",
+        "p = (0.15 × 8.31 × 300) ÷ (2.0 × 10⁻³)",
+        "p = 374 ÷ (2.0 × 10⁻³)",
+        "p = 1.87 × 10⁵ Pa"
+      ],
+      "answer": "1.87 × 10⁵ Pa"
+    },
+    {
+      "title": "A fixed mass of gas changing state",
+      "problem": "Air in a sealed syringe occupies 60 cm³ at 1.0 × 10⁵ Pa and 20 °C. The plunger is pushed in until the volume is 40 cm³ and the air is warmed to 80 °C. Calculate the new pressure.",
+      "steps": [
+        "T₁ = 20 + 273 = 293 K and T₂ = 80 + 273 = 353 K",
+        "p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂, so p₂ = p₁V₁T₂ ÷ (V₂T₁)",
+        "p₂ = (1.0 × 10⁵ × 60 × 353) ÷ (40 × 293)",
+        "p₂ = 1.81 × 10⁵ Pa (the cm³ cancel, so no conversion is needed)"
+      ],
+      "answer": "1.81 × 10⁵ Pa"
+    }
+  ],
+  "mistakes": [
+    "Putting the Celsius temperature into pV = nRT. → The equation needs the kelvin temperature. Add 273 first; 20 °C is 293 K, not 20 K, and doubling the Celsius value does not double the pressure.",
+    "Leaving the volume in dm³ or cm³ and the pressure in kPa. → The gas constant R = 8.31 J K⁻¹ mol⁻¹ goes with pascals and cubic metres. Convert: 1 cm³ = 10⁻⁶ m³ and 1 dm³ = 10⁻³ m³.",
+    "Using R in pV = NkT or k in pV = nRT. → R goes with moles (n), k goes with the number of molecules (N). A result of 10²³ moles, or 10⁻²³ molecules, means the wrong constant was used.",
+    "Saying a real gas is most ideal at low temperature because the molecules move slowly and collide gently. → Low temperature brings a gas close to condensing, when intermolecular forces matter. Ideal behaviour needs high temperature and low pressure.",
+    "Using p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂ when gas has escaped. → That relation only works for a fixed mass of gas. If the amount changes, work from pV = nRT for each state and compare the values of n."
+  ],
+  "glossary": [
+    {
+      "term": "mole",
+      "definition": "The amount of substance that contains as many particles as there are atoms in 12 g of carbon-12.",
+      "markScheme": "Say \"amount of substance\" and name the particles or link to the 12 g of carbon-12. \"A mole is 6.02 × 10²³\" alone, with no particles mentioned, loses the mark."
+    },
+    {
+      "term": "Avogadro constant",
+      "definition": "The number of particles in one mole of a substance, 6.02 × 10²³ mol⁻¹.",
+      "markScheme": "Give the value and the unit mol⁻¹, or say \"number of atoms in 12 g of carbon-12\". Quoting the value with no unit is incomplete."
+    },
+    {
+      "term": "molar mass",
+      "definition": "The mass of one mole of a substance, in g mol⁻¹ or kg mol⁻¹.",
+      "markScheme": "State the mass of one mole and give a unit. Do not confuse it with the mass of one molecule, which is M ÷ NA."
+    },
+    {
+      "term": "ideal gas",
+      "definition": "A gas that obeys pV = nRT at all pressures, volumes and temperatures.",
+      "markScheme": "Credit is given for \"obeys the equation of state at all pressures and temperatures\". \"A gas with no forces\" on its own is a property of the model, not the definition."
+    },
+    {
+      "term": "Boltzmann constant",
+      "definition": "The gas constant per molecule, k = R ÷ NA = 1.38 × 10⁻²³ J K⁻¹.",
+      "markScheme": "Give k = R ÷ NA or the value with unit J K⁻¹. A unit of J mol⁻¹ K⁻¹ belongs to R, not to k."
+    },
+    {
+      "term": "absolute zero",
+      "definition": "The temperature, 0 K or about −273 °C, at which the pressure of an ideal gas at constant volume would extrapolate to zero.",
+      "markScheme": "Link it to the lowest temperature on the kelvin scale, 0 K or about −273 °C. Avoid \"where all motion stops\": a real substance keeps some zero-point energy, so say that the pressure of an ideal gas extrapolates to zero."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-ideal-gas-equation-01",
+      "type": "mcq",
+      "q": "Under which conditions does a real gas behave most like an ideal gas?",
+      "options": [
+        "High pressure and low temperature",
+        "High pressure and high temperature",
+        "Low pressure and high temperature",
+        "Low pressure and low temperature"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "At low pressure the molecules are far apart, so their own volume and the forces between them matter little. At high temperature they move fast and the gas is far from condensing. Low pressure with low temperature is the tempting answer, but a cold gas is close to liquefying, when intermolecular forces matter."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-02",
+      "type": "mcq",
+      "q": "A fixed mass of ideal gas in a rigid container is heated from 27 °C to 54 °C. What happens to its pressure?",
+      "options": [
+        "It doubles",
+        "It rises by about 9%",
+        "It falls by about 8%",
+        "It stays the same because the volume is constant"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Convert both temperatures to kelvin before comparing.",
+        "At constant volume the pressure is proportional to T, in kelvin."
+      ],
+      "why": "The pressure is proportional to the kelvin temperature, which rises from 300 K to 327 K, a factor of 327 ÷ 300 = 1.09. Doubling comes from using the Celsius values (54 ÷ 27). Keeping the volume constant does not keep the pressure constant when the temperature changes."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-03",
+      "type": "mcq",
+      "q": "Four sealed vessels hold different ideal gases. The pressure, volume and temperature of each are given as multiples of p₀, V₀ and T₀. Which vessel holds the greatest number of molecules?",
+      "options": [
+        "Pressure 4p₀, volume V₀, temperature 4T₀",
+        "Pressure 3p₀, volume V₀, temperature 2T₀",
+        "Pressure p₀, volume 3V₀, temperature 3T₀",
+        "Pressure 2p₀, volume 2V₀, temperature 2T₀"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Rearrange pV = NkT to make N the subject.",
+        "Work out pV ÷ T for each vessel in units of p₀V₀ ÷ T₀."
+      ],
+      "why": "From pV = NkT the number of molecules N is proportional to pV ÷ T. The values are 4 × 1 ÷ 4 = 1, 3 × 1 ÷ 2 = 1.5, 1 × 3 ÷ 3 = 1 and 2 × 2 ÷ 2 = 2, so the vessel at 2p₀, 2V₀ and 2T₀ holds the most. The vessel at 4p₀, V₀ and 4T₀ looks largest if you forget to divide by the temperature (4 × 1 = 4)."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-04",
+      "type": "numeric",
+      "q": "Calculate the pressure of 0.50 mol of an ideal gas in a container of volume 0.012 m³ at 300 K. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 103875.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "pV = nRT, so p = nRT ÷ V",
+        "p = (0.50 × 8.31 × 300) ÷ 0.012",
+        "p = 1.04 × 10⁵ Pa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links p, V, n and T?",
+        "Make p the subject before substituting."
+      ],
+      "why": "Rearrange the equation of state to p = nRT ÷ V. The volume is already in cubic metres and the temperature in kelvin, so no conversion is needed."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-05",
+      "type": "numeric",
+      "q": "A 2.5 dm³ flask contains helium at 1.5 × 10⁵ Pa and 27 °C. Calculate the amount of helium in moles. Use T ÷ K = θ ÷ °C + 273 and R = 8.31 J K⁻¹ mol⁻¹.",
+      "answer": 0.15042117930204574,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = 2.5 dm³ = 2.5 × 10⁻³ m³ and T = 27 + 273 = 300 K",
+        "n = pV ÷ (RT)",
+        "n = (1.5 × 10⁵ × 2.5 × 10⁻³) ÷ (8.31 × 300) = 375 ÷ 2493",
+        "n = 0.150 mol"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the volume to m³ and the temperature to kelvin first.",
+        "Rearrange pV = nRT to make n the subject."
+      ],
+      "why": "Two conversions come before the substitution: dm³ to m³ (× 10⁻³) and °C to K (+ 273). Leaving the volume in dm³ gives an answer 1000 times too big."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-06",
+      "type": "numeric",
+      "q": "A 500 cm³ flask contains gas at 2.0 × 10⁵ Pa and 20 °C. Calculate the number of molecules in the flask. (k = 1.38 × 10⁻²³ J K⁻¹; use T ÷ K = θ ÷ °C + 273.) Give your answer in standard form, for example 7.5 × 10¹⁹ or 7.5e19.",
+      "answer": 2.4731661473017758e+22,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = 500 cm³ = 5.00 × 10⁻⁴ m³ and T = 293 K",
+        "pV = NkT, so N = pV ÷ (kT)",
+        "N = (2.0 × 10⁵ × 5.00 × 10⁻⁴) ÷ (1.38 × 10⁻²³ × 293)",
+        "N = 2.47 × 10²²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the form of the equation that contains the Boltzmann constant.",
+        "1 cm³ = 10⁻⁶ m³."
+      ],
+      "why": "Because the question gives the number of molecules, use pV = NkT with k, not R. The conversion 500 cm³ = 5.00 × 10⁻⁴ m³ uses the factor 10⁻⁶ for cm³."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-07",
+      "type": "numeric",
+      "q": "A weather balloon holds 8.0 m³ of helium at the ground, where the pressure is 1.0 × 10⁵ Pa and the temperature is 15 °C. At a high altitude the pressure is 2.5 × 10⁴ Pa and the temperature is −45 °C. Assuming that no gas escapes and the gas is ideal, calculate the volume of the balloon at that altitude. Use T ÷ K = θ ÷ °C + 273.",
+      "answer": 25.333333333333332,
+      "unit": "m³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T₁ = 15 + 273 = 288 K and T₂ = −45 + 273 = 228 K",
+        "p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂, so V₂ = p₁V₁T₂ ÷ (p₂T₁)",
+        "V₂ = (1.0 × 10⁵ × 8.0 × 228) ÷ (2.5 × 10⁴ × 288)",
+        "V₂ = 25.3 m³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The gas is a fixed mass, so pV ÷ T has the same value at both heights.",
+        "Convert −45 °C to kelvin carefully."
+      ],
+      "why": "The pressure falls to a quarter, which multiplies the volume by 4, and the temperature falls by a factor of 228 ÷ 288, which shrinks it again slightly: 8.0 × 4 × 0.79 = 25.3 m³. The key step is converting to kelvin, including the negative Celsius temperature."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-08",
+      "type": "numeric",
+      "q": "Treating air as an ideal gas of molar mass 0.029 kg mol⁻¹, calculate its density at 1.01 × 10⁵ Pa and 20 °C. (R = 8.31 J K⁻¹ mol⁻¹; use T ÷ K = θ ÷ °C + 273.)",
+      "answer": 1.2029587281247562,
+      "unit": "kg m⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 20 + 273 = 293 K",
+        "Amount per unit volume: n ÷ V = p ÷ (RT)",
+        "Density = (n ÷ V) × M = pM ÷ (RT)",
+        "ρ = (1.01 × 10⁵ × 0.029) ÷ (8.31 × 293)",
+        "ρ = 1.20 kg m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write n as m ÷ M in pV = nRT.",
+        "Density is mass divided by volume."
+      ],
+      "why": "Each mole has a mass M and the equation of state gives the number of moles in each cubic metre, so ρ = pM ÷ (RT). The result of about 1.2 kg m⁻³ is the density of room air."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-09",
+      "type": "short",
+      "q": "A student compresses a column of trapped air in steps to test Boyle's law. Explain why the student should wait before reading the pressure and length after each step.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Compressing the gas does work on it, so its temperature rises (it warms up).",
+          "any": [
+            "warm",
+            "heat",
+            "hotter",
+            "temperature rise",
+            "temperature increase",
+            "temperature goes up",
+            "temperature rises",
+            "temperature increases"
+          ]
+        },
+        {
+          "text": "Boyle's law applies only at constant temperature, so the air must be allowed to return to room temperature before measuring.",
+          "any": [
+            "constant temperature",
+            "same temperature",
+            "room temperature",
+            "cool",
+            "return",
+            "back to"
+          ]
+        }
+      ],
+      "model": "Compression does work on the air and warms it. Boyle's law only holds at constant temperature, so the student must wait for the air to cool back to room temperature before taking each reading.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both ideas are needed: the cause (compression warms the gas) and the reason it matters (the law needs constant temperature)."
+    },
+    {
+      "id": "phy-a2-ideal-gas-equation-10",
+      "type": "short",
+      "q": "Explain why a real gas does not obey pV = nRT closely at very high pressure or at a temperature just above its boiling point.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "At high pressure the molecules are close together, so their own volume is no longer negligible compared with the container.",
+          "any": [
+            "volume of the molecules",
+            "volume of molecules",
+            "own volume",
+            "size of the molecules",
+            "negligible volume",
+            "not negligible"
+          ]
+        },
+        {
+          "text": "At low temperature (near the boiling point) the attractive forces between molecules become significant.",
+          "any": [
+            "attract",
+            "intermolecular",
+            "forces between",
+            "force between",
+            "liquefy",
+            "condense"
+          ]
+        }
+      ],
+      "model": "At high pressure the molecules are packed so closely that their own volume is a significant fraction of the container, so the gas cannot be treated as point particles. Near the boiling point the molecules move slowly enough for attractive forces between them to matter, and the gas can condense. The ideal-gas equation assumes neither effect exists, so it only works when the gas is at low pressure and high temperature.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: molecular volume at high pressure, and intermolecular forces at low temperature. Linking each to an assumption of the ideal model (negligible volume, no forces) is how the explanation is made, but it is not a third idea."
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "phy-alpha-beta-gamma",
+  "title": "Alpha, beta and gamma radiation",
+  "level": "igcse",
+  "summary": "Describe the nature, charge, ionising power, penetration and origin of alpha, beta and gamma radiation, and use absorption data to decide which radiation a source emits.",
+  "sections": [
+    {
+      "heading": "Three kinds of emission from the nucleus",
+      "body": "An unstable nucleus can become more stable by emitting radiation. Three kinds matter at this level. All three come from the nucleus, not from the electrons around it.\n\n**Alpha radiation (α)** is a stream of **alpha particles**. Each one is a helium nucleus: 2 protons and 2 neutrons bound together. It has relative mass 4 and relative charge +2. Heavy nuclei such as uranium, radium and americium emit alpha particles. They leave the source with speeds of the order of a few per cent of the speed of light.\n\n**Beta radiation (β⁻)** is a stream of **beta particles**, which are fast-moving electrons. Each has a relative charge of −1 and a mass that is tiny, about 1/1840 of that of a proton. A beta particle is not an electron that was circling the nucleus. It is created in the nucleus when a neutron changes into a proton: the proton stays in the nucleus and the electron is thrown out at high speed. Beta particles can travel at a large fraction of the speed of light.\n\n**Gamma radiation (γ)** is not a particle but a high-frequency electromagnetic wave, with the shortest wavelengths and highest energies in the electromagnetic spectrum. It has no mass and no charge and travels at 3.0 × 10⁸ m s⁻¹ in a vacuum. It is emitted when a nucleus is left with surplus energy, often straight after an alpha or beta emission. The nucleus loses energy, but it does not change its numbers of protons or neutrons."
+    },
+    {
+      "heading": "Ionising power and penetration",
+      "body": "Radiation is called **ionising** because it can knock electrons out of atoms, leaving positive ions. Each ionisation transfers a little of the radiation's energy to the material, so radiation that ionises strongly loses its energy quickly and does not go far. That is the key link between ionising power and penetration: they work in opposite directions.\n\n- **Alpha** is the most strongly ionising, because it is heavy, slow and carries a charge of +2. It transfers its energy over a very short distance. It travels only a few centimetres in air and is stopped by a sheet of paper or the outer layer of dead skin.\n- **Beta** is moderately ionising. It travels about a metre or so in air (the range depends on its energy) and is stopped by a few millimetres of aluminium.\n- **Gamma** is weakly ionising. It is very penetrating. It travels a long way in air, its intensity falling as it spreads out, and a thick layer of lead or several metres of concrete is needed to reduce it to a safe level. Gamma radiation is never stopped completely: each layer of material removes a fraction of what arrives.\n\nA safe summary is: the more strongly the radiation ionises, the less it penetrates. Alpha is the most ionising and least penetrating; gamma is the least ionising and most penetrating."
+    },
+    {
+      "heading": "Deflection in electric and magnetic fields",
+      "body": "Charged particles are deflected when they move through electric and magnetic fields, and uncharged radiation is not.\n\nIn an electric field, such as between two parallel plates, positively charged alpha particles bend towards the negative plate and negatively charged beta particles bend towards the positive plate. Gamma rays carry no charge and go straight on. The beta deflection is much larger than the alpha deflection, because a beta particle has a far smaller mass: it is about 7000 times lighter than an alpha particle. Its charge is only half as big, so the force on it is smaller, but that smaller force changes the direction of such a light particle far more.\n\nIn a magnetic field the force on a moving charge is at right angles to both its velocity and the field, found with Fleming's left-hand rule. Alpha and beta particles are bent in opposite directions, because their charges have opposite signs, and beta is bent in a much tighter curve. Remember that the rule uses the direction of conventional current, which for beta particles is opposite to the direction they move. Gamma rays are again undeflected.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Identifying radiation with absorbers",
+      "body": "To find out which radiations a source emits, place a detector (a GM tube and counter) at a fixed distance from the source, measure the background count rate, and then measure the count rate with different absorbers between source and tube. Always subtract the background before comparing.\n\n- If a sheet of paper makes the corrected count rate drop sharply, alpha radiation is present. The source must be only a few centimetres from the tube, because alpha is absorbed by air.\n- If paper has no effect but a few millimetres of aluminium cause a large drop, beta radiation is present.\n- If the count rate falls only a little behind aluminium and needs thick lead to reduce it further, gamma radiation is present.\n\nMany sources emit more than one kind, so work through the absorbers in order. For example, if paper produces no change, aluminium removes most of the count but a steady count remains, and lead then reduces it, the source emits beta and gamma but no alpha. Be careful when you describe a result: a drop in count rate means the radiation has been absorbed, and a count rate that stays the same means that radiation passes through. A source that is pure gamma shows almost no change behind paper or aluminium."
+    },
+    {
+      "heading": "Choosing a source for a job",
+      "body": "The properties of the radiations decide which one is used.\n\n- **Smoke alarms** contain a small alpha source. Alpha ionises the air in a small chamber, so a tiny current flows. Smoke absorbs some of the ions and the current falls, setting off the alarm. Alpha is chosen because it ionises strongly and is stopped by the case, so little radiation escapes.\n- **Thickness gauges for paper, foil and plastic sheet** use beta. Beta passes through thin material, but the amount absorbed depends on the thickness. Alpha would not get through at all, and gamma would pass through almost unchanged, so the count would hardly vary.\n- **Medical tracers, sterilising and checking welds** use gamma, because it is penetrating enough to leave the body, pass through packaging or pass through metal.\n\nThe half-life of the source also matters, as the later lessons on half-life and on safety show. For now, remember that penetration decides whether the radiation reaches the detector or the target."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Identifying the radiations from data",
+      "problem": "A source with a background count rate of 24 counts per minute gives a measured count rate of 400 counts per minute with nothing in front of it. With a sheet of paper the measured rate is 396 counts per minute. With 3 mm of aluminium it is 176 counts per minute, and with 30 mm of lead it is 30 counts per minute. Which radiations does the source emit?",
+      "steps": [
+        "Subtract the background of 24 from each reading: no absorber 376, paper 372, aluminium 152, lead 6 counts per minute",
+        "Paper: 376 → 372, hardly any change, so no alpha (alpha would be stopped by paper)",
+        "Aluminium: 372 → 152, a large fall, so beta is present",
+        "A count of 152 remains behind the aluminium, well above the background, and thick lead removes almost all of it, so gamma is present"
+      ],
+      "answer": "Beta and gamma radiation, and no alpha"
+    },
+    {
+      "title": "Choosing a radiation for a thickness gauge",
+      "problem": "A factory monitors the thickness of paper as it is made. A source is placed on one side and a detector on the other. Which radiation should be used, and why?",
+      "steps": [
+        "Alpha would be stopped by even the thinnest paper, so the detector would read almost zero whatever the thickness",
+        "Gamma would pass through almost unchanged, so the count would barely change when the thickness changed",
+        "Beta is partly absorbed, and the thicker the paper the more is absorbed, so the count rate falls as the paper gets thicker"
+      ],
+      "answer": "Beta, because the count rate depends on the thickness"
+    }
+  ],
+  "mistakes": [
+    "Alpha is the most dangerous radiation because it is the most penetrating. → Alpha is the most ionising but the least penetrating. It is stopped by paper, so it is not a danger outside the body, but if it is swallowed or inhaled all of its energy is absorbed in a tiny volume of tissue.",
+    "Thick lead stops gamma rays completely. → Lead reduces the intensity by a fraction for each thickness. More lead means less radiation, but some always gets through.",
+    "Beta particles are electrons from the atom's orbits. → A beta particle is made inside the nucleus when a neutron changes into a proton and an electron. It travels much faster than an orbiting electron.",
+    "An alpha particle is a helium atom. → It is a helium nucleus, with no electrons, so it has a charge of +2. A helium atom would be neutral.",
+    "Gamma rays are deflected by magnets like beta particles. → Gamma radiation is an electromagnetic wave with no charge, so electric and magnetic fields do not deflect it."
+  ],
+  "glossary": [
+    {
+      "term": "alpha particle",
+      "definition": "A helium nucleus, made of 2 protons and 2 neutrons, with relative charge +2 and relative mass 4.",
+      "markScheme": "Say \"helium nucleus\" or \"2 protons and 2 neutrons\". \"A helium atom\" loses the mark."
+    },
+    {
+      "term": "beta particle (β⁻)",
+      "definition": "A fast electron, relative charge −1, created in the nucleus when a neutron changes into a proton.",
+      "markScheme": "Say \"fast-moving electron\" from the nucleus. \"An electron from the outer shell\" is wrong."
+    },
+    {
+      "term": "gamma ray",
+      "definition": "A high-frequency electromagnetic wave emitted by a nucleus that has surplus energy; it has no charge and no mass.",
+      "markScheme": "Say \"electromagnetic radiation\" or \"wave\" with no charge and no mass. Calling it a particle with a positive charge loses the mark."
+    },
+    {
+      "term": "ionisation",
+      "definition": "The removal of electrons from atoms or molecules to make positive ions.",
+      "markScheme": "Say that electrons are removed (knocked off) atoms. \"Radiation making atoms radioactive\" is wrong."
+    },
+    {
+      "term": "penetrating power",
+      "definition": "How far radiation can travel through a material before it is absorbed.",
+      "markScheme": "Compare materials: alpha is stopped by paper, beta by a few millimetres of aluminium and gamma is reduced by thick lead. \"How strong it is\" is too vague."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-alpha-beta-gamma-01",
+      "type": "mcq",
+      "q": "Which row correctly names the most strongly ionising radiation and the most penetrating radiation?",
+      "options": [
+        "most ionising: alpha; most penetrating: gamma",
+        "most ionising: gamma; most penetrating: alpha",
+        "most ionising: beta; most penetrating: gamma",
+        "most ionising: alpha; most penetrating: beta"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Alpha is heavy and highly charged, so it ionises most strongly and loses its energy quickly, which also makes it the least penetrating. Gamma is the opposite. The row with ionising and penetrating swapped is the most tempting wrong answer."
+    },
+    {
+      "id": "phy-alpha-beta-gamma-02",
+      "type": "mcq",
+      "q": "A beam from a radioactive source passes between two oppositely charged plates. One part bends strongly towards the positive plate, one part bends slightly towards the negative plate and one part is not deflected. Which row matches the three parts in that order?",
+      "options": [
+        "alpha, beta, gamma",
+        "beta, gamma, alpha",
+        "beta, alpha, gamma",
+        "gamma, alpha, beta"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Beta is negative, so it is attracted to the positive plate, and its small mass makes the bend large. Alpha is positive and heavy, so it bends slightly towards the negative plate. Gamma has no charge and goes straight. The tempting wrong answer swaps alpha and beta, forgetting that beta is negative.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-alpha-beta-gamma-03",
+      "type": "mcq",
+      "q": "Which statement about beta particles is correct?",
+      "options": [
+        "They are electrons removed from the outer shell of an atom",
+        "They are fast electrons created in the nucleus when a neutron changes into a proton",
+        "They are helium nuclei emitted by heavy nuclei",
+        "They are electromagnetic waves emitted when a nucleus loses energy"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A beta particle is made inside the nucleus as a neutron turns into a proton. The helium nucleus is an alpha particle and the electromagnetic wave is gamma radiation. Choosing the outer-shell electron confuses beta decay with ionisation."
+    },
+    {
+      "id": "phy-alpha-beta-gamma-04",
+      "type": "mcq",
+      "q": "The corrected count rate from a source is 300 counts per minute. With a sheet of paper in front of the tube it is 298 counts per minute, and with 3 mm of aluminium it is 2 counts per minute. Which radiation is the source emitting?",
+      "options": [
+        "alpha particles only",
+        "gamma rays only",
+        "alpha particles and gamma rays",
+        "beta particles only"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Paper hardly changes the count, so there is no alpha. Aluminium removes almost everything, so the radiation is beta, and nothing is left that could be gamma. Gamma would still give a high count behind 3 mm of aluminium."
+    },
+    {
+      "id": "phy-alpha-beta-gamma-05",
+      "type": "numeric",
+      "q": "A source emits gamma rays towards a detector 4.5 m away. The speed of gamma rays is 3.0 × 10⁸ m s⁻¹. Calculate the time taken for the gamma rays to reach the detector. Give your answer in standard form, for example 2.5 × 10⁻⁷ or 2.5e-7.",
+      "answer": 1.5e-08,
+      "unit": "s",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "time = distance ÷ speed",
+        "time = 4.5 ÷ (3.0 × 10⁸)",
+        "time = 1.5 × 10⁻⁸ s"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, distance and time?",
+        "Divide the distance by the speed."
+      ],
+      "why": "Gamma rays are electromagnetic waves and travel at 3.0 × 10⁸ m s⁻¹, so t = 4.5 ÷ (3.0 × 10⁸) = 1.5 × 10⁻⁸ s. Multiplying the distance by the speed gives a huge number, which is the slip of using the wrong rearrangement."
+    },
+    {
+      "id": "phy-alpha-beta-gamma-06",
+      "type": "numeric",
+      "q": "A source gives a count rate of 480 counts per minute with nothing between it and the GM tube. The background count rate is 20 counts per minute. When a 3 mm sheet of aluminium is placed in front of the tube, the count rate falls to 36 counts per minute. Calculate the percentage of the radiation from the source that was absorbed by the aluminium.",
+      "answer": 96.52173913043478,
+      "unit": "%",
+      "units": [
+        "percent",
+        "per cent"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Corrected count rate without aluminium = 480 − 20 = 460 counts per minute",
+        "Corrected count rate with aluminium = 36 − 20 = 16 counts per minute",
+        "Fraction absorbed = (460 − 16) ÷ 460 = 0.965",
+        "Percentage absorbed = 96.5 %"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Correct both readings for background first.",
+        "Find the fraction that disappeared, then multiply by 100."
+      ],
+      "why": "Subtract the background from both readings before comparing. The aluminium absorbed 444 of the 460 corrected counts per minute, which is 96.5 %. Using the uncorrected readings gives 92.5 %, which forgets that the background is not affected by the absorber."
+    },
+    {
+      "id": "phy-alpha-beta-gamma-07",
+      "type": "short",
+      "q": "Explain why alpha radiation is the most strongly ionising but the least penetrating of the three radiations.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Alpha particles are heavy and have a high charge (+2), so they ionise many atoms over a short distance.",
+          "any": [
+            "heavy",
+            "+2",
+            "charge of 2",
+            "highly charged",
+            "many atoms",
+            "many ions",
+            "ionises many"
+          ]
+        },
+        {
+          "text": "Each ionisation takes energy from the particle, so it loses its energy quickly and is soon stopped (by paper or a few centimetres of air).",
+          "any": [
+            "loses energy",
+            "lose energy",
+            "loses its energy",
+            "loses all",
+            "quickly stopped",
+            "stopped quickly",
+            "short range",
+            "stopped by paper"
+          ]
+        }
+      ],
+      "model": "An alpha particle is heavy and has a charge of +2, so it ionises many atoms along a very short path. Each ionisation takes energy from it, so it loses all of its energy quickly and is stopped by paper or a few centimetres of air.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the two properties: strong ionisation uses up the energy quickly, so the range is short. Saying that alpha is \"weak\" is wrong, as it is the most strongly ionising.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-alpha-beta-gamma-08",
+      "type": "short",
+      "q": "Describe an experiment to find out whether a source emits alpha, beta or gamma radiation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the background count rate with the source absent, using a GM tube and counter.",
+          "any": [
+            "background",
+            "no source",
+            "source removed",
+            "source absent",
+            "without the source",
+            "source away"
+          ]
+        },
+        {
+          "text": "Place the source at a fixed distance from the tube and measure the count rate with no absorber, then with paper, aluminium and lead in turn.",
+          "any": [
+            "paper",
+            "aluminium",
+            "aluminum",
+            "absorber",
+            "in turn"
+          ]
+        },
+        {
+          "text": "Subtract the background and compare: a fall with paper means alpha, a fall with aluminium means beta, and a fall only with thick lead means gamma.",
+          "any": [
+            "subtract",
+            "corrected",
+            "takes away the background",
+            "fall with paper",
+            "falls with paper",
+            "drop with paper",
+            "falls when",
+            "fall when",
+            "drop when"
+          ]
+        }
+      ],
+      "model": "Measure the background count rate with the source removed. Put the source a fixed short distance from a GM tube and record the count rate with no absorber, then with paper, a few millimetres of aluminium and thick lead in turn. Subtract the background from each reading. A fall when paper is added means alpha, a fall when aluminium is added means beta and a fall only when thick lead is added means gamma.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A full answer measures background, uses the three absorbers in turn at a fixed distance, and explains what each change shows. Forgetting the background or the fixed distance loses marks.",
+      "hints": [
+        "What must be measured before the source is used?",
+        "Which three materials are placed between source and tube?"
+      ]
+    },
+    {
+      "id": "phy-alpha-beta-gamma-09",
+      "type": "short",
+      "q": "A source has a background count rate of 24 counts per minute. With no absorber it gives 376 counts per minute above background. With a sheet of paper the corrected rate is 372. With 3 mm of aluminium it is 152, and with 30 mm of lead it is 6. Deduce which radiations the source emits.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Paper makes almost no difference, so there is no alpha radiation.",
+          "any": [
+            "no alpha",
+            "not alpha",
+            "alpha is not",
+            "alpha absent",
+            "no change with paper",
+            "hardly changes",
+            "paper makes"
+          ]
+        },
+        {
+          "text": "Aluminium causes a large fall, so beta radiation is present.",
+          "any": [
+            "beta is present",
+            "beta present",
+            "beta radiation is present",
+            "emits beta",
+            "contains beta",
+            "is beta",
+            "beta radiation"
+          ]
+        },
+        {
+          "text": "A count remains well above background behind the aluminium and falls with lead, so gamma radiation is present.",
+          "any": [
+            "gamma is present",
+            "gamma present",
+            "gamma radiation",
+            "emits gamma",
+            "and gamma",
+            "contains gamma"
+          ]
+        }
+      ],
+      "model": "Paper hardly changes the count, so there is no alpha. Aluminium reduces the count rate from 372 to 152, so beta is present. A count of 152 remains behind the aluminium and thick lead reduces it, so gamma is present. The source emits beta and gamma.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each absorber test gives one mark: no fall with paper rules out alpha, a large fall with aluminium shows beta, and the count that remains and is cut by lead shows gamma."
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "a2-organic-synthesis",
+  "title": "Multistep organic synthesis",
+  "level": "a2",
+  "summary": "Plan two- to four-step routes with reagents and conditions, use directing effects to order steps, choose practical techniques, calculate overall yields and identify functional groups by tests.",
+  "sections": [
+    {
+      "heading": "Planning a route: work backwards",
+      "body": "A synthesis converts a starting material into a target compound in one or more steps. Each step is a reaction you know, with a defined reagent and set of conditions, and the product of one step is the reactant of the next. For multistep problems the most reliable method is to **work backwards** from the target.\n\n- Identify the functional group(s) in the target and ask which compound could give it in one step. That is the **precursor** one step back.\n- Repeat from that precursor until you reach the starting material, or a compound you can make from it.\n- Count carbon atoms. If the target has more carbons than the starting material, a step must make a new C–C bond: nitrile formation (CN⁻), addition of HCN to a carbonyl, Friedel–Crafts alkylation or acylation.\n- For each step, write the reagent, the conditions (solvent, temperature, reflux or distillation) and the name of the product. Marks are given for all three.\n- Check the order. Another group already in the molecule may react with your reagent, and with aromatic rings the directing effect of groups already present decides where the next group goes.\n\nChoose the **selective** reagent. NaBH₄ in aqueous ethanol reduces aldehydes and ketones to alcohols and leaves C=C and carboxylic acid groups untouched. LiAlH₄ in dry ether also reduces carboxylic acids, nitriles and amides, so it is used when those groups must be reduced; it reacts violently with water and so needs dry ether, followed by careful addition of dilute acid."
+    },
+    {
+      "heading": "The aliphatic reaction toolbox",
+      "body": "These are the standard conversions. Learn each as a triplet of reagent, conditions and product type.\n\n- Alkane → halogenoalkane: Cl₂ or Br₂ with UV light (free-radical, gives a mixture).\n- Alkene → halogenoalkane: HBr at room temperature. Alkene → dibromoalkane: Br₂ at room temperature.\n- Alkene → alcohol: steam with a phosphoric acid catalyst (industrial), or concentrated sulfuric acid followed by water.\n- Halogenoalkane → alcohol: NaOH(aq), heat under reflux.\n- Halogenoalkane → alkene: NaOH or KOH dissolved in ethanol, heat under reflux (elimination).\n- Halogenoalkane → nitrile: KCN in ethanol, heat under reflux (one more carbon).\n- Halogenoalkane → primary amine: excess ammonia in ethanol, heated in a sealed tube.\n- Alcohol → halogenoalkane: PCl₅ at room temperature (chloroalkane), or SOCl₂; or HBr made in situ from NaBr and concentrated phosphoric acid (bromoalkane).\n- Alcohol → alkene: concentrated H₃PO₄ or H₂SO₄ heated, or the vapour passed over hot Al₂O₃ (dehydration).\n- Primary alcohol → aldehyde: K₂Cr₂O₇ with dilute H₂SO₄, warm, and distil off the aldehyde as it forms. Primary alcohol → carboxylic acid: excess K₂Cr₂O₇/H₂SO₄, heat under reflux. Secondary alcohol → ketone: K₂Cr₂O₇/H₂SO₄, reflux or distil.\n- Aldehyde or ketone → alcohol: NaBH₄ in aqueous ethanol, or LiAlH₄ in dry ether then dilute acid.\n- Aldehyde or ketone → hydroxynitrile: KCN with dilute acid (HCN), cold.\n- Nitrile → carboxylic acid: heat under reflux with dilute HCl or H₂SO₄. Nitrile → primary amine: LiAlH₄ in dry ether.\n- Carboxylic acid → ester: alcohol with a few drops of concentrated H₂SO₄, heat under reflux. Carboxylic acid → acyl chloride: SOCl₂ or PCl₅. Carboxylic acid → primary alcohol: LiAlH₄ in dry ether.\n- Acyl chloride → ester, amide or N-substituted amide: with an alcohol, ammonia or an amine at room temperature.\n- Amide → amine: LiAlH₄ in dry ether."
+    },
+    {
+      "heading": "Aromatic and combined routes",
+      "body": "The aromatic toolbox is shorter but each step has strict conditions.\n\n- Benzene → nitrobenzene: concentrated HNO₃ and concentrated H₂SO₄, at about 50 °C.\n- Nitrobenzene → phenylamine: tin and concentrated HCl, heat under reflux, then excess NaOH(aq).\n- Benzene → halogenobenzene: Cl₂ or Br₂ with anhydrous AlCl₃ or FeBr₃, at room temperature.\n- Benzene → alkylbenzene: a halogenoalkane with anhydrous AlCl₃. Benzene → phenyl ketone: an acyl chloride with anhydrous AlCl₃.\n- Alkyl side chain → carboxylic acid: alkaline KMnO₄, heat under reflux, then acidify.\n- Methylbenzene → side-chain halogen: Cl₂ or Br₂ with UV light; ring halogen: the halogen with a carrier, in the dark.\n- Phenylamine → diazonium salt: NaNO₂ and HCl below 10 °C. Diazonium salt → phenol: warm with water. Diazonium salt → azo dye: couple with alkaline phenol or naphthalen-2-ol below 10 °C.\n- Phenol or phenylamine → ester or amide: acylate with an acyl chloride or anhydride.\n\nAromatic synthesis depends on the **order of steps**. A 3-directing group (NO₂, COOH, COR) must be on the ring before the second substituent if the two groups are to be 1,3; a 2,4-directing group (alkyl, OH, NH₂) gives the 1,2 and 1,4 isomers, which then have to be separated. For example, to make 3-bromonitrobenzene from benzene, nitrate first and then brominate; to make 4-nitrobenzoic acid from methylbenzene, nitrate first and oxidise the CH₃ group afterwards."
+    },
+    {
+      "heading": "Practical techniques for making and purifying a compound",
+      "body": "**Heating under reflux** uses a vertical condenser fitted to the flask, so volatile liquids are condensed and returned to the flask. It allows a reaction to be heated for a long time at the boiling point of the mixture without any loss of reactant, solvent or product. Anti-bumping granules are added, and flammable liquids are heated with a water bath, electric mantle or heating block, never a naked flame.\n\n**Distillation** separates a liquid from non-volatile material or from liquids with different boiling points, because the lower boiling point component evaporates first and is condensed. Fractional distillation, with a fractionating column, separates liquids with closer boiling points. Distillation is also used to remove the product as it forms when the product would otherwise react further, such as an aldehyde made from a primary alcohol.\n\n**Solvent extraction.** An organic product in water is shaken with an immiscible solvent such as ethoxyethane in a separating funnel, and the layers are separated. Washing the organic layer with sodium hydrogencarbonate solution removes acidic impurities (CO₂ is released, so the funnel is vented). The organic layer is dried by adding a drying agent, such as anhydrous magnesium sulfate or calcium chloride, until the solid no longer clumps and flows freely, then filtered or decanted and distilled.\n\n**Recrystallisation** purifies a solid. The solid is dissolved in the minimum volume of hot solvent, the hot solution is filtered to remove insoluble impurities, and it is cooled slowly so pure crystals form while soluble impurities stay dissolved. The crystals are filtered under suction, washed with a little ice-cold solvent and dried.\n\n**Melting point** checks purity. A pure solid melts sharply at a temperature close to its data-book value, whereas an impure solid melts at a lower temperature and over a wider range. Thin-layer chromatography is also used: a pure product gives a single spot."
+    },
+    {
+      "heading": "Yield in multistep syntheses",
+      "body": "The **percentage yield** of one step is (actual mass or moles of pure product ÷ theoretical mass or moles) × 100, where the theoretical amount is worked out from the limiting reactant. Real yields are below 100 % because of incomplete reactions, side reactions, equilibria, and losses on transfer, filtration and purification.\n\nIn a multistep synthesis the amount that reaches the end is the amount from the first step multiplied by the yield of each later step. The **overall yield** is therefore the **product** of the individual yield fractions, not their sum or average:\n\noverall yield = yield₁ × yield₂ × yield₃ …\n\nFor three steps of 80 %, 65 % and 90 %, the overall yield is 0.80 × 0.65 × 0.90 = 0.468, or 46.8 %. A single poor step drags the overall figure down, and the more steps there are the lower the overall yield falls, which is why chemists plan the shortest route possible.\n\nYields can also be used to plan how much starting material is needed: required moles of starting material = moles of target ÷ overall yield fraction. Also remember that every step uses the stoichiometry of its own equation. If a step needs 2 mol of reactant for 1 mol of product, the moles must be adjusted."
+    },
+    {
+      "heading": "Identifying functional groups with tests",
+      "body": "A synthesis is checked by testing the product. The standard tests are:\n\n- **Alkene:** shake with bromine water. The orange colour disappears quickly.\n- **Halogenoalkane:** warm with NaOH(aq) to release the halide ion, acidify with dilute HNO₃ (to remove OH⁻, which would give a brown precipitate with Ag⁺), then add AgNO₃(aq). A white precipitate (chloride) dissolves in dilute ammonia; a cream precipitate (bromide) dissolves in concentrated ammonia; a yellow precipitate (iodide) does not dissolve in ammonia.\n- **Primary and secondary alcohols and aldehydes:** warm with acidified K₂Cr₂O₇. The colour changes from orange to green. Tertiary alcohols and ketones do not react.\n- **Aldehyde (not ketone):** warm with Tollens' reagent, which gives a silver mirror, or with Fehling's solution, which gives a brick-red precipitate.\n- **Aldehyde or ketone:** 2,4-dinitrophenylhydrazine gives an orange or yellow-orange precipitate. The melting point of the purified precipitate, compared with data, identifies the carbonyl compound.\n- **Methyl ketone or CH₃CH(OH)– group:** warm with iodine and aqueous NaOH. A pale yellow precipitate of tri-iodomethane (CHI₃) with an antiseptic smell forms. Ethanal and ethanol also give a positive result.\n- **Carboxylic acid:** add sodium carbonate solution. Effervescence of CO₂ that turns limewater milky.\n- **Phenol:** neutral iron(III) chloride gives a violet colour; bromine water gives a white precipitate.\n- **Acyl chloride:** reacts with water giving steamy HCl fumes, and with AgNO₃(aq) gives an immediate white precipitate.\n\nFor identification, combine tests and think about which functional groups the formula allows: each test result removes some isomers."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Chain extension in three steps",
+      "problem": "Suggest a synthesis of propanoic acid from ethanol, giving reagents, conditions and the intermediate compounds.",
+      "steps": [
+        "Work backwards: propanoic acid has three carbons and can be made by hydrolysing propanenitrile, CH₃CH₂CN. A nitrile comes from a halogenoalkane with CN⁻, so the precursor is chloroethane, CH₃CH₂Cl. Chloroethane comes from ethanol.",
+        "Step 1: ethanol + PCl₅ at room temperature gives chloroethane (HCl and POCl₃ are by-products).",
+        "Step 2: chloroethane + KCN in ethanol, heat under reflux, gives propanenitrile. This step adds the extra carbon.",
+        "Step 3: propanenitrile + dilute HCl, heat under reflux, gives propanoic acid (and ammonium chloride)."
+      ],
+      "answer": "ethanol → chloroethane (PCl₅) → propanenitrile (KCN/ethanol, reflux) → propanoic acid (dilute HCl, reflux)"
+    },
+    {
+      "title": "From benzene to phenylethene in three steps",
+      "problem": "Suggest a three-step route from benzene to phenylethene, C₆H₅CH=CH₂, and say whether the intermediate alcohol is optically active.",
+      "steps": [
+        "Step 1, Friedel–Crafts acylation: CH₃COCl with anhydrous AlCl₃, warm in dry conditions, gives phenylethanone, C₆H₅COCH₃.",
+        "Step 2, reduction: NaBH₄ in aqueous ethanol (or LiAlH₄ in dry ether, then dilute acid) gives 1-phenylethanol, C₆H₅CH(OH)CH₃. NaBH₄ reduces the C=O but leaves the ring untouched.",
+        "Step 3, dehydration: heat with concentrated H₃PO₄ (or pass over hot Al₂O₃) to eliminate water and give phenylethene.",
+        "1-Phenylethanol has a carbon with H, OH, CH₃ and C₆H₅, so it is chiral. The C=O in step 2 was planar and was attacked from either face by H⁻, so the product is a racemic mixture and is not optically active."
+      ],
+      "answer": "benzene → phenylethanone → 1-phenylethanol (racemic) → phenylethene"
+    },
+    {
+      "title": "Overall yield and mass of product",
+      "problem": "Benzene (15.6 g) is converted into phenylamine in two steps: nitration (78 % yield), then reduction (85 % yield). Calculate the mass of phenylamine. (Ar: H = 1.0, C = 12.0, N = 14.0)",
+      "steps": [
+        "Moles of benzene = 15.6 ÷ 78.0 = 0.200 mol. Every step is 1 : 1.",
+        "Overall yield = 0.78 × 0.85 = 0.663.",
+        "Moles of phenylamine = 0.200 × 0.663 = 0.1326 mol.",
+        "Mr of C₆H₅NH₂ = 93.0, so mass = 0.1326 × 93.0 = 12.3 g."
+      ],
+      "answer": "12.3 g"
+    },
+    {
+      "title": "Identifying a compound from tests",
+      "problem": "A compound X, C₃H₆O, forms an orange precipitate with 2,4-dinitrophenylhydrazine, gives no silver mirror with Tollens' reagent, and gives a pale yellow precipitate with alkaline iodine. Identify X.",
+      "steps": [
+        "The orange precipitate with 2,4-DNPH shows a carbonyl group (aldehyde or ketone).",
+        "No silver mirror means it is not an aldehyde, so it is a ketone.",
+        "The yellow precipitate (CHI₃) shows a CH₃C=O group. The only ketone with the formula C₃H₆O is propanone, CH₃COCH₃, which has this group."
+      ],
+      "answer": "X is propanone, CH₃COCH₃"
+    }
+  ],
+  "mistakes": [
+    "Using NaBH₄ to reduce a carboxylic acid, or adding LiAlH₄ to an aqueous solution. → NaBH₄ in aqueous ethanol reduces only aldehydes and ketones. A carboxylic acid needs LiAlH₄, which reacts violently with water, so it is used in dry ether and the mixture is acidified afterwards.",
+    "Heating a primary alcohol under reflux with acidified dichromate when the aldehyde is wanted. → Reflux gives the carboxylic acid. To obtain the aldehyde, use gentle heating and distil it off as it forms.",
+    "Adding or averaging the yields of the steps in a multistep synthesis. → The overall yield is the product of the individual yield fractions, e.g. 80 % × 65 % × 90 % = 46.8 %.",
+    "Saying that 'KCN in water' converts a halogenoalkane to a nitrile. → Water competes as a nucleophile and gives an alcohol. Use KCN in ethanol and heat under reflux.",
+    "Putting aromatic substituents on in the wrong order. → The first group controls where the second goes: 3-directing groups (NO₂, COOH) first for 1,3-products; 2,4-directing groups (alkyl, NH₂, OH) first for 1,2- and 1,4-products.",
+    "Recrystallising with a large volume of solvent, or washing the crystals with warm solvent. → Use the minimum volume of hot solvent and wash with a small volume of ice-cold solvent; otherwise much of the product stays in solution.",
+    "Forgetting to acidify with nitric acid before adding silver nitrate in the halide test. → Without acidification OH⁻ from the hydrolysis forms a brown silver oxide precipitate that hides the halide result."
+  ],
+  "glossary": [
+    {
+      "term": "heating under reflux",
+      "definition": "Heating a reaction mixture in a flask fitted with a vertical condenser, so that vapours condense and return to the flask and nothing is lost.",
+      "markScheme": "Mention the condenser returning vapour (condensed liquid) to the flask, which lets the mixture boil for a long time without loss of volatile reactants or solvent."
+    },
+    {
+      "term": "recrystallisation",
+      "definition": "Purification of a solid by dissolving it in the minimum volume of hot solvent, filtering, cooling to crystallise the pure compound, then filtering and drying the crystals.",
+      "markScheme": "Include 'minimum volume of hot solvent' and 'cool so crystals form while impurities stay in solution'."
+    },
+    {
+      "term": "overall yield",
+      "definition": "The percentage yield for a complete multistep synthesis, found by multiplying the yield fractions of all of the steps.",
+      "markScheme": "Say 'multiply' the yields of the individual steps. Adding or averaging is wrong."
+    },
+    {
+      "term": "solvent extraction",
+      "definition": "Separation of a compound from a mixture by shaking with a second immiscible solvent in which it is more soluble, then separating the layers in a separating funnel.",
+      "markScheme": "Mention two immiscible solvents and the compound being more soluble in one of them (the organic solvent)."
+    },
+    {
+      "term": "melting point range",
+      "definition": "The temperature interval over which a solid melts; a pure compound melts sharply at its known value, while an impure one melts lower and over a wider range.",
+      "markScheme": "To judge purity, give both effects of impurities: a lower melting point and a wider range."
+    }
+  ],
+  "practical": {
+    "title": "Purifying a solid product by recrystallisation",
+    "steps": [
+      {
+        "do": "Place the impure solid in a conical flask and add a small volume of the chosen solvent. Heat gently (in a water bath if the solvent is flammable) and add more hot solvent a little at a time until the solid just dissolves.",
+        "why": "Using the minimum volume gives a solution that is nearly saturated at the high temperature, so most of the product crystallises when it is cooled."
+      },
+      {
+        "do": "If there are insoluble impurities, filter the hot solution quickly through a pre-warmed funnel and fluted filter paper.",
+        "why": "The product remains in solution while insoluble impurities are removed; warming the funnel prevents crystals forming in it."
+      },
+      {
+        "do": "Leave the filtrate to cool slowly to room temperature, then place it in an ice bath.",
+        "why": "Slow cooling gives larger, purer crystals; soluble impurities are present in low concentration and so stay in solution."
+      },
+      {
+        "do": "Filter the crystals under reduced pressure with a Buchner funnel and wash with a small volume of ice-cold solvent.",
+        "why": "Suction removes the solution quickly; ice-cold solvent washes impurities off the surface without dissolving much product."
+      },
+      {
+        "do": "Dry the crystals between filter papers or in a desiccator, weigh them, and measure the melting point.",
+        "why": "The mass gives the yield and a sharp melting point close to the data value shows the product is pure."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-organic-synthesis-01",
+      "type": "mcq",
+      "q": "Which reagent would distinguish an aldehyde from a ketone?",
+      "options": [
+        "2,4-Dinitrophenylhydrazine",
+        "Tollens' reagent, warmed",
+        "Bromine water",
+        "Sodium carbonate solution"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Tollens' reagent is reduced to a silver mirror by an aldehyde but not by a ketone. 2,4-DNPH is the tempting choice, but it forms an orange precipitate with both aldehydes and ketones, so it only shows that a carbonyl group is present. Bromine water and sodium carbonate test for C=C and for a carboxylic acid."
+    },
+    {
+      "id": "a2-organic-synthesis-02",
+      "type": "mcq",
+      "q": "Which sequence converts 1-bromopropane into butanoic acid?",
+      "options": [
+        "NaOH(aq) under reflux, then K₂Cr₂O₇/H₂SO₄ under reflux",
+        "Excess NH₃ in ethanol in a sealed tube, then hot alkaline KMnO₄",
+        "HCN with KCN at room temperature, then dilute HCl under reflux",
+        "KCN in ethanol under reflux, then dilute HCl under reflux"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The nitrile route adds one carbon: CH₃CH₂CH₂Br → CH₃CH₂CH₂CN → CH₃CH₂CH₂COOH. The first option gives propanoic acid, with the same number of carbons as the starting material, which is the tempting error. HCN adds to carbonyl groups, not halogenoalkanes."
+    },
+    {
+      "id": "a2-organic-synthesis-03",
+      "type": "mcq",
+      "q": "What is the purpose of adding anhydrous magnesium sulfate to an organic liquid at the end of a work-up?",
+      "options": [
+        "To remove traces of water from the organic liquid",
+        "To neutralise any acid that is present",
+        "To catalyse the reaction so that it goes to completion",
+        "To separate the organic and aqueous layers"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Anhydrous MgSO₄ absorbs small amounts of dissolved water to form the hydrated salt, which can be filtered off. It is added until some stays free-flowing. It is a neutral salt, so it does not neutralise acids (that is the job of sodium hydrogencarbonate solution), and the layers are separated before it is added."
+    },
+    {
+      "id": "a2-organic-synthesis-04",
+      "type": "mcq",
+      "q": "A student measures the melting point of a recrystallised solid and compares it with the data-book value for the pure compound. The sample is still slightly impure. What is observed?",
+      "options": [
+        "A higher melting point, over a narrow range",
+        "The same melting point, because impurities do not affect it",
+        "A lower melting point, over a wider range",
+        "A higher melting point, over a wider range"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Impurities disrupt the regular lattice, so the solid melts at a lower temperature and over a range of temperatures. A sharp melting point at the data value indicates purity. A higher melting point would not be expected from an impure sample."
+    },
+    {
+      "id": "a2-organic-synthesis-05",
+      "type": "numeric",
+      "q": "A three-step synthesis has step yields of 80 %, 65 % and 90 %. Calculate the overall percentage yield.",
+      "answer": 46.8,
+      "unit": "%",
+      "units": [
+        "%",
+        "percent"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Overall yield = 0.80 × 0.65 × 0.90",
+        "= 0.468",
+        "= 46.8 %"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Yields multiply along the sequence because each step starts from what the previous step delivered. Averaging the three values gives 78 %, which is much too high.",
+      "hints": [
+        "Convert each percentage into a fraction.",
+        "Multiply, don't add."
+      ]
+    },
+    {
+      "id": "a2-organic-synthesis-06",
+      "type": "numeric",
+      "q": "Benzene (15.6 g) is converted into phenylamine in two steps: nitration to nitrobenzene (78 % yield) followed by reduction to phenylamine (85 % yield). Calculate the mass of phenylamine obtained. (Ar: H = 1.0, C = 12.0, N = 14.0)",
+      "answer": 12.33,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of C₆H₆ = 78.0; moles of benzene = 15.6 ÷ 78.0 = 0.200 mol",
+        "Overall yield = 0.78 × 0.85 = 0.663; moles of C₆H₅NH₂ = 0.200 × 0.663 = 0.1326 mol",
+        "Mr of C₆H₅NH₂ = 6 × 12.0 + 7 × 1.0 + 14.0 = 93.0",
+        "Mass = 0.1326 × 93.0 = 12.3 g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Each step is 1 : 1, so the moles of phenylamine are the moles of benzene multiplied by the overall yield fraction. The maximum possible is 0.200 × 93.0 = 18.6 g, and 66.3 % of that is 12.3 g. Forgetting the second step's yield gives 14.5 g.",
+      "hints": [
+        "Find the moles of benzene first.",
+        "Multiply the two yield fractions."
+      ]
+    },
+    {
+      "id": "a2-organic-synthesis-07",
+      "type": "short",
+      "q": "Describe how a student would purify an impure sample of a solid organic product by recrystallisation.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Dissolve the impure solid in the minimum volume of hot solvent.",
+          "any": [
+            "minimum",
+            "hot solvent",
+            "dissolve"
+          ]
+        },
+        {
+          "text": "Filter the hot solution to remove any insoluble impurities.",
+          "any": [
+            "filter hot",
+            "hot filter",
+            "insoluble",
+            "filter the hot",
+            "filter while hot"
+          ]
+        },
+        {
+          "text": "Cool the solution (slowly, then in ice) so pure crystals form while the soluble impurities remain in solution.",
+          "any": [
+            "cool",
+            "crystallis",
+            "crystals form",
+            "remain in solution",
+            "stay in solution"
+          ]
+        },
+        {
+          "text": "Filter off the crystals under suction, wash with a small amount of ice-cold solvent, and dry.",
+          "any": [
+            "suction",
+            "buchner",
+            "wash",
+            "cold solvent",
+            "dry"
+          ]
+        }
+      ],
+      "model": "Dissolve the impure solid in the minimum volume of hot solvent, then filter the hot solution to remove insoluble impurities. Cool the filtrate slowly and then in an ice bath, so pure crystals form while soluble impurities remain in solution. Filter off the crystals under suction, wash them with a small volume of ice-cold solvent and dry them.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The marks are for 'minimum' hot solvent, hot filtration, cooling to crystallise and the final filtration and washing. Using a large volume of solvent would leave most of the product in solution.",
+      "hints": [
+        "Why is the minimum volume of solvent used?"
+      ]
+    },
+    {
+      "id": "a2-organic-synthesis-08",
+      "type": "short",
+      "q": "Propan-1-ol is converted into butanoic acid in three steps. Give the reagents and conditions for each step and name the two intermediate compounds.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Step 1: propan-1-ol is converted to 1-bromopropane using HBr (from NaBr and concentrated acid), or PBr₃ (red phosphorus and bromine), heated.",
+          "any": [
+            "hbr",
+            "pbr₃",
+            "nabr",
+            "red phosphorus",
+            "1-bromopropane"
+          ]
+        },
+        {
+          "text": "Step 2: 1-bromopropane is heated under reflux with KCN in ethanol.",
+          "any": [
+            "kcn",
+            "cyanide",
+            "ethanol",
+            "reflux"
+          ]
+        },
+        {
+          "text": "The second intermediate is butanenitrile, CH₃CH₂CH₂CN.",
+          "any": [
+            "butanenitrile",
+            "ch₃ch₂ch₂cn",
+            "nitrile"
+          ]
+        },
+        {
+          "text": "Step 3: butanenitrile is heated under reflux with dilute hydrochloric (or sulfuric) acid to give butanoic acid.",
+          "any": [
+            "dilute hcl",
+            "dilute acid",
+            "hydrochloric",
+            "sulfuric",
+            "hydrolysis",
+            "hydrolyse"
+          ]
+        }
+      ],
+      "model": "Step 1: convert propan-1-ol to 1-bromopropane using HBr made from NaBr and concentrated phosphoric acid (or PBr₃), with heating. Step 2: heat 1-bromopropane under reflux with KCN dissolved in ethanol to give butanenitrile, CH₃CH₂CH₂CN, which has the extra carbon atom. Step 3: heat butanenitrile under reflux with dilute hydrochloric acid to hydrolyse the nitrile to butanoic acid.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The key idea is that the alcohol has three carbons and the acid has four, so a nitrile step is needed. Oxidising propan-1-ol gives propanoic acid, which has only three carbons.",
+      "hints": [
+        "How can one extra carbon atom be added?",
+        "Which functional group hydrolyses to a carboxylic acid?"
+      ]
+    },
+    {
+      "id": "a2-organic-synthesis-09",
+      "type": "mcq",
+      "q": "A compound gives an orange precipitate with 2,4-dinitrophenylhydrazine and a silver mirror with Tollens' reagent. Which compound could it be?",
+      "options": [
+        "Ethanal",
+        "Propanone",
+        "Ethanoic acid",
+        "Ethanol"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The precipitate with 2,4-DNPH shows an aldehyde or ketone, and the silver mirror shows that it is an aldehyde, so ethanal fits. Propanone is a ketone and so does not give a silver mirror. Ethanoic acid and ethanol do not react with 2,4-DNPH."
+    },
+    {
+      "id": "a2-organic-synthesis-10",
+      "type": "mcq",
+      "q": "Which route gives 3-bromonitrobenzene from benzene?",
+      "options": [
+        "Br₂ with FeBr₃, then concentrated HNO₃ and concentrated H₂SO₄",
+        "Br₂ with UV light, then concentrated HNO₃ and concentrated H₂SO₄",
+        "Concentrated HNO₃ and concentrated H₂SO₄, then Br₂ with FeBr₃",
+        "Concentrated HNO₃ and concentrated H₂SO₄, then Br₂ with UV light"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The nitro group is 3-directing, so it must be added first and the bromine then enters at the 3-position. Brominating first and nitrating second puts the nitro group at the 2- and 4-positions. UV light promotes free-radical reactions, which do not substitute the ring of benzene."
+    },
+    {
+      "id": "a2-organic-synthesis-11",
+      "type": "mcq",
+      "q": "A compound C₄H₈O gives an orange precipitate with 2,4-dinitrophenylhydrazine, no silver mirror with Tollens' reagent, and a yellow precipitate with alkaline iodine. What is the compound?",
+      "options": [
+        "Butanal",
+        "Butanone",
+        "2-Methylpropanal",
+        "But-3-en-1-ol"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The 2,4-DNPH result shows a carbonyl group and the negative Tollens' test excludes aldehydes (butanal and 2-methylpropanal). The yellow precipitate with alkaline iodine shows a CH₃C=O group, which butanone, CH₃COCH₂CH₃, has. But-3-en-1-ol has the same formula but is an alkenol, which would not give an orange precipitate with 2,4-DNPH."
+    }
+  ]
+}

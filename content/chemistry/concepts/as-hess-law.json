@@ -1,0 +1,353 @@
+{
+  "id": "as-hess-law",
+  "title": "Hess's law",
+  "level": "as",
+  "summary": "Use Hess's law to build energy cycles from enthalpies of formation and combustion, get the arrow directions and signs right, and calculate enthalpy changes that cannot be measured directly.",
+  "sections": [
+    {
+      "heading": "Standard conditions and the two enthalpy changes you must know",
+      "body": "An enthalpy change, ΔH, is the heat energy transferred at constant pressure. It is negative for an exothermic reaction (heat given out) and positive for an endothermic one. To compare values from different reactions they are quoted under **standard conditions**: a temperature of 298 K, a pressure of 100 kPa (some data books use 101 kPa, which makes no practical difference here), solutions at 1 mol dm⁻³, and every substance in its **standard state**, the physical form it takes under those conditions. The symbol ° after ΔH means standard conditions.\n\nThe **standard enthalpy change of formation**, ΔHf° (also written ΔfH°), is the enthalpy change when one mole of a compound is formed from its elements in their standard states. The equation must have exactly one mole of the compound on the right, so fractions are normal: ½H₂(g) + ½Cl₂(g) → HCl(g). By definition, the ΔHf° of an element in its standard state is zero, because nothing has to happen to make it.\n\nThe **standard enthalpy change of combustion**, ΔHc°, is the enthalpy change when one mole of a substance is completely burned in excess oxygen under standard conditions. Complete combustion gives CO₂(g) and H₂O(l), and ΔHc° is always negative."
+    },
+    {
+      "heading": "Hess's law: the route does not matter",
+      "body": "**Hess's law** states that the total enthalpy change for a reaction is the same whichever route is taken, provided the starting conditions and the final conditions are the same. It is the conservation of energy applied to chemical change: if two routes between the same reactants and products gave different totals, you could cycle between them and create energy from nothing.\n\nThe law matters because many enthalpy changes cannot be measured in a calorimeter. The reaction may be too slow, may give a mixture of products, or may need conditions that cannot be controlled. Hess's law lets us combine other reactions, whose enthalpy changes can be measured, into a cycle that gives the one we want.\n\nA cycle is built from boxes (reactants, products, a third reference species) joined by arrows. Each arrow is a reaction and carries its own ΔH. The law says that going round one way, the arrows must add up to the same value as going round the other way. When you follow an arrow in the direction it points, you add its ΔH; when you travel against an arrow, you subtract it, which means you reverse the sign."
+    },
+    {
+      "heading": "Cycles using enthalpies of formation",
+      "body": "To find ΔHr for reactants → products using formation data, put the **elements in their standard states** in a box below the reaction. Draw one arrow from the elements **up to the reactants**, labelled ΔHf° of the reactants, and a second arrow from the elements **up to the products**, labelled ΔHf° of the products. Both formation arrows point away from the elements.\n\nNow compare routes from reactants to products. The direct route follows the reaction arrow, ΔHr. The indirect route goes **against** the first formation arrow (reactants down to elements, so the sign is reversed) and then **with** the second formation arrow (elements up to products). Hess's law gives:\n\n**ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants)**\n\nEach ΔHf° is multiplied by the number of moles in the balanced equation. For CaCO₃(s) → CaO(s) + CO₂(g), the indirect route gives ΔHr = [ΔHf°(CaO) + ΔHf°(CO₂)] − ΔHf°(CaCO₃). Elements such as O₂(g) or C(graphite) contribute zero, which is why they never appear in the sum."
+    },
+    {
+      "heading": "Cycles using enthalpies of combustion",
+      "body": "With combustion data the reference species is different: the **combustion products**, usually CO₂(g) and H₂O(l), which sit in a box below the reaction. This time **both combustion arrows point down** to that box: one from the reactants and one from the products, each labelled with the sum of the ΔHc° values.\n\nThe indirect route from reactants to products goes **down** the reactants' combustion arrow (with the arrow, so add ΔHc° of the reactants) and then **up** the products' combustion arrow (against the arrow, so subtract ΔHc° of the products). Hess's law gives:\n\n**ΔHr = ΣΔHc°(reactants) − ΣΔHc°(products)**\n\nNotice the order is the reverse of the formation expression. A reliable way to avoid mixing them up is to ask where the arrows point. Formation arrows start at the elements and go up to the compounds; combustion arrows start at the compounds and go down to the oxides. Draw the cycle every time rather than relying on memory.\n\nCombustion data are very useful for organic compounds, because the elements cannot usually be combined directly to make them. The enthalpy of formation of ethanol, for instance, is found from combustion data for carbon, hydrogen and ethanol."
+    },
+    {
+      "heading": "Indirect determination: carbonates and hydration",
+      "body": "Many real investigations use Hess's law because the target reaction is impossible to carry out cleanly in a polystyrene cup. Two classic examples:\n\n- **Decomposition of a carbonate.** Heating calcium carbonate to give CaO and CO₂ happens at hundreds of degrees, so the enthalpy change cannot be measured by simple calorimetry. Instead, CaCO₃ and CaO are each reacted with dilute hydrochloric acid at room temperature. The cycle has CaCO₃ → CaO (the target) across the top, and both oxides going down to CaCl₂(aq) + H₂O (+ CO₂). Subtracting the two measured enthalpy changes gives the decomposition enthalpy.\n- **Hydration of an anhydrous salt.** Adding exactly five moles of water to anhydrous copper(II) sulfate to make the blue pentahydrate does not go to completion in a calorimeter: the solid cakes and some of it dissolves, so the heat released cannot be measured cleanly. The standard method measures the enthalpy of solution of each solid, and the cycle (anhydrous solid + water → hydrated solid across the top; both solids going down to CuSO₄(aq)) gives the hydration enthalpy as a difference.\n\nIn both cases the cycle arrows are the measured reactions, and the unknown is found by adding the arrows in the direction you travel."
+    },
+    {
+      "heading": "Getting the signs, multiples and states right",
+      "body": "Most lost marks in this topic come from a handful of slips. Check these before you write the final answer.\n\n- **Direction of the arrow.** Going against an arrow reverses the sign of its ΔH. Write the route out in words if necessary: reactants → elements is the reverse of formation, so it is −ΣΔHf°.\n- **Multiples.** If the equation has 2 mol of a product, multiply its ΔH value by 2. The ΔHf° value is per mole of compound, not per mole of equation.\n- **State symbols.** ΔHf° of H₂O(l) is −286 kJ mol⁻¹ but of H₂O(g) is −242 kJ mol⁻¹. Use the value that matches the equation.\n- **Units and sign.** Give the answer in kJ mol⁻¹ with its sign. A positive answer means endothermic.\n- **Sense check.** Decomposition reactions are usually endothermic and combustion reactions always exothermic. If your sign disagrees, the cycle has been read the wrong way round."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Decomposition of calcium carbonate from formation data",
+      "problem": "Calculate ΔHr for CaCO₃(s) → CaO(s) + CO₂(g) using these standard enthalpies of formation in kJ mol⁻¹: CaCO₃(s) −1207, CaO(s) −635, CO₂(g) −394.",
+      "steps": [
+        "Draw the cycle: CaCO₃(s) → CaO(s) + CO₂(g) across the top with ΔHr. Put 'Ca(s) + C(graphite) + 1½O₂(g)' in a box below. One arrow points UP from the elements to CaCO₃ (ΔHf° = −1207); a second arrow points UP from the elements to CaO + CO₂ (ΔHf° = −635 + −394).",
+        "Indirect route: go DOWN against the first arrow (reverse its sign, so +1207) and then UP along the second arrow (−635 − 394 = −1029).",
+        "ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants) = (−635 − 394) − (−1207)",
+        "ΔHr = −1029 + 1207 = +178 kJ mol⁻¹"
+      ],
+      "answer": "+178 kJ mol⁻¹ (endothermic, as expected for a thermal decomposition)"
+    },
+    {
+      "title": "Enthalpy of formation of ethanol from combustion data",
+      "problem": "Calculate ΔHf° of ethanol, C₂H₅OH(l), for the reaction 2C(graphite) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l). Standard enthalpies of combustion in kJ mol⁻¹: C(graphite) −394, H₂(g) −286, C₂H₅OH(l) −1367.",
+      "steps": [
+        "Draw the cycle: the elements 2C + 3H₂ + ½O₂ across the top on the left, ethanol on the right, linked by an arrow pointing RIGHT labelled ΔHf° (the unknown). Below both, a box '2CO₂(g) + 3H₂O(l)'.",
+        "Both combustion arrows point DOWN to the box. From the elements: 2 × (−394) + 3 × (−286) = −788 − 858 = −1646 kJ mol⁻¹. From ethanol: −1367 kJ mol⁻¹.",
+        "Route 1 (direct): ΔHf° is the unknown. Route 2: go down the elements' arrow (−1646) and then up the ethanol arrow, against it (+1367).",
+        "ΔHf° = ΣΔHc°(reactants) − ΣΔHc°(products) = −1646 − (−1367) = −279 kJ mol⁻¹"
+      ],
+      "answer": "−279 kJ mol⁻¹"
+    },
+    {
+      "title": "Hydration of anhydrous copper(II) sulfate",
+      "problem": "The enthalpy change of solution of CuSO₄(s) is −66 kJ mol⁻¹ and that of CuSO₄·5H₂O(s) is +11 kJ mol⁻¹. Calculate ΔH for CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s).",
+      "steps": [
+        "Draw the cycle: CuSO₄(s) + 5H₂O(l) on the left, CuSO₄·5H₂O(s) on the right, an arrow RIGHT labelled ΔH (the unknown). Both solids have an arrow pointing DOWN to a box CuSO₄(aq).",
+        "Left arrow down: dissolving anhydrous CuSO₄ in water, −66 kJ mol⁻¹. Right arrow down: dissolving the hydrated salt, +11 kJ mol⁻¹.",
+        "Indirect route: down the left arrow (−66), then up the right arrow, which is against it, so the sign reverses (−11).",
+        "ΔH = −66 − (+11) = −77 kJ mol⁻¹"
+      ],
+      "answer": "−77 kJ mol⁻¹ (exothermic: the salt warms up when it takes in its water of crystallisation)"
+    }
+  ],
+  "mistakes": [
+    "Writing ΔHr = ΣΔHf°(reactants) − ΣΔHf°(products) for formation data. → Both formation arrows point up from the elements, so products come first: ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants). For combustion data the order flips, because the arrows point down.",
+    "Forgetting to multiply by the stoichiometric number. → ΔHf° and ΔHc° are per mole of compound, so 2CO₂ in the equation means 2 × ΔHf°(CO₂). Write the multiplier into every term.",
+    "Using ΔHf° = 0 for the wrong substance, such as Br₂(g), O₃(g) or diamond. → Only an element in its standard state is zero: O₂(g), H₂(g), Br₂(l), C(graphite). Gaseous bromine and diamond are not the standard states and have non-zero values.",
+    "Mixing H₂O(l) and H₂O(g) data. → The state symbol in the equation tells you which value to use. A reaction that gives steam has a smaller magnitude of ΔH than the same reaction giving liquid water, because condensing the steam releases more heat.",
+    "Leaving the sign off, or giving kJ instead of kJ mol⁻¹. → State the sign (+ for endothermic) and the unit kJ mol⁻¹; the value is per mole of reaction as written."
+  ],
+  "glossary": [
+    {
+      "term": "Hess's law",
+      "definition": "The total enthalpy change for a reaction is independent of the route taken, provided the initial and final conditions are the same.",
+      "markScheme": "Credit \"independent of the route\" AND \"same initial and final conditions (or same reactants and products)\". Saying only that energy is conserved, or that the enthalpy change depends on the start and end, is incomplete without the idea of route."
+    },
+    {
+      "term": "standard enthalpy change of formation (ΔHf°)",
+      "definition": "The enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.",
+      "markScheme": "Must say \"one mole of the compound\" and \"from its elements in their standard states\". Marks are lost for \"one mole of the reactants\" or for forgetting standard states."
+    },
+    {
+      "term": "standard enthalpy change of combustion (ΔHc°)",
+      "definition": "The enthalpy change when one mole of a substance is completely burned in excess oxygen under standard conditions.",
+      "markScheme": "Say \"one mole of substance\", \"completely\" (or \"in excess oxygen\") and \"standard conditions\". \"One mole of oxygen\" loses the mark."
+    },
+    {
+      "term": "standard state",
+      "definition": "The physical state of a substance at a pressure of 100 kPa (or 101 kPa) and a stated temperature, usually 298 K, with solutions at 1 mol dm⁻³.",
+      "markScheme": "Mention pressure and the stated temperature (298 K). For an element, name the most stable form, such as graphite for carbon."
+    },
+    {
+      "term": "exothermic",
+      "definition": "A change in which heat energy is released to the surroundings, so the enthalpy change ΔH is negative.",
+      "markScheme": "Credit \"gives out heat to the surroundings\" and \"ΔH is negative\". Do not describe it only as \"the temperature goes down\", which is the endothermic case."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-hess-law-01",
+      "type": "mcq",
+      "q": "Which statement is Hess's law?",
+      "options": [
+        "The enthalpy change for a reaction is larger when the reaction is carried out by the faster route",
+        "The total enthalpy change for a reaction is the same whichever route is taken, if the starting and finishing conditions are the same",
+        "The enthalpy change for a reaction is the same at every temperature",
+        "The enthalpy change for a reaction is equal to the enthalpy change of the reverse reaction"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Hess's law is about independence of route for the same start and end. The tempting option about the faster route confuses enthalpy (a fixed property of start and end) with rate, and the 'reverse reaction' option forgets that reversing a reaction changes the sign of ΔH."
+    },
+    {
+      "id": "as-hess-law-02",
+      "type": "mcq",
+      "q": "Which substance has a standard enthalpy change of formation, ΔHf°, equal to zero at 298 K?",
+      "options": [
+        "Carbon as diamond, C(diamond)",
+        "Oxygen as ozone, O₃(g)",
+        "Bromine as a liquid, Br₂(l)",
+        "Water as a liquid, H₂O(l)"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "ΔHf° is zero only for an element in its standard state. At 298 K, bromine is a liquid, so Br₂(l) qualifies. Diamond is an element but graphite is the standard state of carbon, and ozone is not the standard form of oxygen (O₂ is), so both have non-zero values. Water is a compound formed from its elements, so its ΔHf° is −286 kJ mol⁻¹."
+    },
+    {
+      "id": "as-hess-law-03",
+      "type": "mcq",
+      "q": "A reaction enthalpy ΔHr is to be found from standard enthalpies of combustion, ΔHc°. Which expression is correct?",
+      "options": [
+        "ΔHr = ΣΔHc°(reactants) − ΣΔHc°(products)",
+        "ΔHr = ΣΔHc°(products) − ΣΔHc°(reactants)",
+        "ΔHr = ΣΔHc°(reactants) + ΣΔHc°(products)",
+        "ΔHr = −ΣΔHc°(reactants) − ΣΔHc°(products)"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Both combustion arrows point down to the combustion products. The route reactants → products goes down the reactants' arrow (+ΣΔHc°) and up the products' arrow (−ΣΔHc°). The second option is the formation expression, copied across by mistake."
+    },
+    {
+      "id": "as-hess-law-04",
+      "type": "mcq",
+      "q": "The enthalpy change of formation of carbon monoxide, CO(g), cannot be measured directly because burning carbon in a limited supply of oxygen gives a mixture of CO and CO₂. How can it be determined?",
+      "options": [
+        "Burn carbon in limited oxygen and measure the heat released, treating all the product as CO",
+        "Measure only the enthalpy change of combustion of carbon dioxide",
+        "Use a cycle with the enthalpy of combustion of carbon and the enthalpy of combustion of carbon monoxide",
+        "Add the enthalpy changes of formation of C(graphite) and O₂(g), which are both zero"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Hess's law lets us combine two measurable reactions: C(s) + O₂ → CO₂ and CO + ½O₂ → CO₂. Subtracting them gives C(s) + ½O₂ → CO. The first option assumes a clean product that does not exist; the last confuses 'ΔHf° of an element is zero' with 'ΔHf° of the compound is zero'.",
+      "hints": [
+        "Which two reactions both end at CO₂?",
+        "Going from carbon to CO via CO₂ means going against the CO combustion arrow."
+      ]
+    },
+    {
+      "id": "as-hess-law-05",
+      "type": "numeric",
+      "q": "Calculate the standard enthalpy change, in kJ mol⁻¹, for the thermal decomposition MgCO₃(s) → MgO(s) + CO₂(g). Standard enthalpies of formation in kJ mol⁻¹: MgCO₃(s) = −1096, MgO(s) = −602, CO₂(g) = −394. Include the sign.",
+      "answer": 100,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants)",
+        "ΔHr = (−602 + −394) − (−1096) = −996 + 1096",
+        "ΔHr = +100 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The elements are at the bottom of the cycle and both arrows point up.",
+        "Products minus reactants."
+      ],
+      "why": "Products minus reactants: −996 − (−1096) = +100 kJ mol⁻¹. The positive sign fits a thermal decomposition, which absorbs heat."
+    },
+    {
+      "id": "as-hess-law-06",
+      "type": "numeric",
+      "q": "Calculate the enthalpy change, in kJ mol⁻¹, for the thermite reaction Fe₂O₃(s) + 2Al(s) → Al₂O₃(s) + 2Fe(s). Standard enthalpies of formation in kJ mol⁻¹: Fe₂O₃(s) = −824, Al₂O₃(s) = −1676. Include the sign.",
+      "answer": -852,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "ΔHf° of Al(s) and Fe(s) are zero because they are elements in their standard states",
+        "ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants) = (−1676 + 0) − (−824 + 0)",
+        "ΔHr = −852 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which of the four substances have ΔHf° = 0?",
+        "Only one compound appears on each side."
+      ],
+      "why": "The two elements contribute nothing, so ΔHr = −1676 − (−824) = −852 kJ mol⁻¹. Strongly exothermic, which is why this reaction is used to weld rails."
+    },
+    {
+      "id": "as-hess-law-07",
+      "type": "numeric",
+      "q": "Use the enthalpy changes of combustion to calculate the enthalpy change of formation of propane, C₃H₈(g), for 3C(graphite) + 4H₂(g) → C₃H₈(g). Standard enthalpies of combustion in kJ mol⁻¹: C(graphite) = −394, H₂(g) = −286, C₃H₈(g) = −2220. Give the answer in kJ mol⁻¹ with its sign.",
+      "answer": -106,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.02,
+      "working": [
+        "Both combustion arrows point down to 3CO₂(g) + 4H₂O(l)",
+        "ΣΔHc°(reactants) = 3 × (−394) + 4 × (−286) = −1182 − 1144 = −2326",
+        "ΔHf° = ΣΔHc°(reactants) − ΣΔHc°(products) = −2326 − (−2220)",
+        "ΔHf° = −106 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write out the equation with the multiples first: 3 mol carbon and 4 mol hydrogen.",
+        "Elements (the reactants of the formation equation) come first in the combustion expression."
+      ],
+      "why": "The 'reactants' of the formation equation are the elements, so their combustion enthalpies, multiplied by 3 and 4, are summed and then propane's ΔHc° is subtracted. Writing propane first would give +106."
+    },
+    {
+      "id": "as-hess-law-08",
+      "type": "numeric",
+      "q": "Calculate the standard enthalpy change of combustion of propan-1-ol, C₃H₇OH(l), for C₃H₇OH(l) + 4½O₂(g) → 3CO₂(g) + 4H₂O(l). Standard enthalpies of formation in kJ mol⁻¹: C₃H₇OH(l) = −303, CO₂(g) = −394, H₂O(l) = −286. Give the answer in kJ mol⁻¹ with its sign.",
+      "answer": -2023,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "ΔHf° of O₂(g) is zero",
+        "ΣΔHf°(products) = 3 × (−394) + 4 × (−286) = −1182 − 1144 = −2326",
+        "ΔHc° = −2326 − (−303)",
+        "ΔHc° = −2023 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Multiply CO₂ by 3 and H₂O by 4.",
+        "Subtract the formation enthalpy of the alcohol, which is a reactant."
+      ],
+      "why": "Products minus reactants, with the multiples applied. Forgetting to multiply H₂O by 4 gives −1165, and adding instead of subtracting the −303 gives −2629."
+    },
+    {
+      "id": "as-hess-law-09",
+      "type": "numeric",
+      "q": "The decomposition 2NaHCO₃(s) → Na₂CO₃(s) + H₂O(l) + CO₂(g) has ΔHr = +85 kJ mol⁻¹ for the equation as written. Standard enthalpies of formation in kJ mol⁻¹: Na₂CO₃(s) = −1131, H₂O(l) = −286, CO₂(g) = −394. Calculate the standard enthalpy of formation of NaHCO₃(s), in kJ mol⁻¹. Include the sign.",
+      "answer": -948,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "ΔHr = ΣΔHf°(products) − ΣΔHf°(reactants)",
+        "+85 = (−1131 − 286 − 394) − 2 × ΔHf°(NaHCO₃)",
+        "+85 = −1811 − 2ΔHf°(NaHCO₃)",
+        "2ΔHf°(NaHCO₃) = −1811 − 85 = −1896, so ΔHf°(NaHCO₃) = −948 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the unknown as 2 × ΔHf°(NaHCO₃) because the equation has 2 mol.",
+        "Rearrange the equation after you have substituted every other value."
+      ],
+      "why": "The unknown appears twice (2 mol), so it must be divided by 2 at the end. Stopping at −1896 gives the enthalpy for 2 mol, not for 1 mol, which is the usual slip."
+    },
+    {
+      "id": "as-hess-law-10",
+      "type": "short",
+      "q": "State Hess's law for enthalpy changes.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The total (overall) enthalpy change for a reaction is independent of the route taken.",
+          "any": [
+            "independent of the route",
+            "does not depend on the route",
+            "same whichever route",
+            "same whatever route",
+            "no matter which route",
+            "route"
+          ]
+        },
+        {
+          "text": "Provided the initial and final conditions (the reactants and products and their states) are the same.",
+          "any": [
+            "initial and final",
+            "same start",
+            "same reactants",
+            "same conditions",
+            "starting and finishing",
+            "same initial"
+          ]
+        }
+      ],
+      "model": "The total enthalpy change for a reaction is the same whichever route is taken, provided the starting conditions and the final conditions are the same for each route.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: the route does not affect the total, and the start and end must be identical. Writing only 'energy is conserved' does not state the law."
+    },
+    {
+      "id": "as-hess-law-11",
+      "type": "short",
+      "q": "The standard enthalpy change of combustion of carbon (graphite) is −394 kJ mol⁻¹ and the standard enthalpy change of formation of carbon dioxide is also −394 kJ mol⁻¹. Explain why the two values are the same.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Both refer to the same reaction: C(graphite) + O₂(g) → CO₂(g).",
+          "any": [
+            "same reaction",
+            "same equation",
+            "c(s) + o₂",
+            "c + o₂"
+          ]
+        },
+        {
+          "text": "Carbon and oxygen are elements in their standard states, and exactly one mole of CO₂ is formed (so it is both a formation and a combustion).",
+          "any": [
+            "elements in their standard states",
+            "one mole of carbon dioxide",
+            "one mole of co₂",
+            "standard state",
+            "1 mol",
+            "one mole of carbon"
+          ]
+        }
+      ],
+      "model": "Burning one mole of graphite in excess oxygen gives one mole of CO₂, and graphite and oxygen are elements in their standard states, so the equation C(graphite) + O₂(g) → CO₂(g) is both the combustion of carbon and the formation of carbon dioxide.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners want you to recognise that one equation satisfies both definitions. The same trick works for hydrogen: the combustion of H₂(g) to H₂O(l) is the formation of liquid water."
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "phy-stopping-distance",
+  "title": "Stopping distances",
+  "level": "igcse",
+  "summary": "Split a stopping distance into thinking and braking distance, explain what changes each part, and calculate both using speed, reaction time, kinetic energy and braking force.",
+  "sections": [
+    {
+      "heading": "Three distances make up a stopping distance",
+      "body": "When a driver sees a hazard, the car does not stop at once. It travels some distance before the driver reacts and then some more distance while the brakes slow it down. The **overall stopping distance** is the sum of these two:\n\n**stopping distance = thinking distance + braking distance**\n\nThe **thinking distance** is the distance travelled in the time between the driver seeing the hazard and pressing the brake pedal. The car keeps moving at its original speed throughout, because nothing is slowing it down. The **braking distance** is the distance the car travels from the moment the brakes begin to act until it has stopped.\n\nTo give a sense of scale, the figures printed for UK drivers say a car at about 13 m s⁻¹ (30 miles per hour) needs about 23 m to stop in total: roughly 9 m of thinking distance and 14 m of braking distance. At about 31 m s⁻¹ (70 miles per hour) the total is about 96 m, and most of that is braking distance. You can see that doubling the speed more than doubles the overall distance."
+    },
+    {
+      "heading": "Thinking distance and reaction time",
+      "body": "The **reaction time** is the time between a stimulus, such as brake lights appearing in front, and the start of the driver's response. For a typical alert driver it is somewhere between about 0.2 s and 0.9 s. Because the car moves at constant speed during the reaction time, the thinking distance follows the equation for uniform motion:\n\n**thinking distance = speed × reaction time**\n\nThis means thinking distance is directly proportional to the speed: twice the speed gives twice the thinking distance, if the driver's reaction time does not change.\n\nThe reaction time is longer, and therefore the thinking distance is longer, when the driver is:\n\n- tired\n- affected by alcohol or certain drugs, including some medicines\n- distracted, for example by using a mobile phone, talking to passengers or loud music\n\nA driver's speed does not change the reaction time. It changes the distance travelled in that time. Be careful with units: reaction time is in seconds, so a speed in km h⁻¹ must be converted to m s⁻¹ first (divide by 3.6)."
+    },
+    {
+      "heading": "Braking distance, work done and kinetic energy",
+      "body": "To stop the car, the brakes must remove all of its kinetic energy. The brakes press pads against discs (or shoes against drums) and the friction transfers kinetic energy to thermal energy, which is why brakes get hot. The tyres also grip the road, and the road surface provides the force that slows the car. A force that acts over a distance does work, so the work done by the braking force equals the kinetic energy lost:\n\n**braking force × braking distance = ½ × m × v²**\n\nThe right-hand side is the kinetic energy of a car of mass m moving at speed v. Rearranged for the braking distance:\n\n**braking distance = (½ × m × v²) ÷ braking force**\n\nThis equation tells you three things. For the same braking force, the braking distance is:\n\n- proportional to the **square of the speed**: doubling the speed makes the kinetic energy four times larger, so the car needs four times the distance, and trebling the speed needs nine times the distance;\n- proportional to the **mass**: a vehicle with twice the mass has twice the kinetic energy to get rid of, so it needs twice the distance;\n- inversely proportional to the **braking force**: a smaller force that acts for longer does the same work.\n\nThe same equation rearranged, braking force = (½ × m × v²) ÷ braking distance, gives the average force that was needed to stop a car in a measured distance."
+    },
+    {
+      "heading": "What changes the braking distance",
+      "body": "Several things reduce the maximum braking force the car can use, or increase the energy it must lose, so that the braking distance gets longer:\n\n- **Higher speed.** The braking distance grows with the square of the speed.\n- **A heavier vehicle or load.** More kinetic energy has to be removed for the same braking force. A fully loaded lorry takes far longer to stop than an empty one.\n- **Wet, icy or gravelly roads.** There is less friction between the tyres and the road, so the largest force available is smaller. If the brakes are pressed too hard for the surface, the wheels lock and skid, and the force falls even further. Anti-lock brakes (ABS) prevent this.\n- **Worn tyres.** Tyre tread channels water away from under the tyre. With little tread on a wet road, the tyre rides over a film of water and grips poorly.\n- **Worn or poorly maintained brakes,** which cannot provide as much force, or brakes that have become very hot.\n- **A downhill slope,** where part of the car's weight helps it along the slope and the car has to lose gravitational potential energy as well.\n\nNotice that tiredness, alcohol and phone use do not appear in this list. Those affect the driver's reaction time and so only change the thinking distance."
+    },
+    {
+      "heading": "Using the equations",
+      "body": "A good routine for a stopping distance problem is:\n\n- Convert the speed to m s⁻¹ and the mass to kg.\n- Find the thinking distance from speed × reaction time.\n- Find the braking distance from the kinetic energy and the braking force, or use the proportionality rule if you are told how it changes.\n- Add the two. Check that the units are metres and that the answer is sensible.\n\nThe proportionality rule is very useful in a short question. If a car has a thinking distance of 8 m and a braking distance of 6 m at 10 m s⁻¹, then at 20 m s⁻¹ the thinking distance doubles to 16 m and the braking distance is four times as great, 24 m. The overall stopping distance has grown from 14 m to 40 m, nearly three times as great for twice the speed. That is why a small reduction in speed limits has a large effect on how far a car needs to stop, and why a speed limit of 20 miles per hour is used near schools."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Overall stopping distance",
+      "problem": "A car of mass 1200 kg is travelling at 20 m s⁻¹. The driver's reaction time is 0.60 s and the braking force is a constant 6000 N. Calculate the overall stopping distance.",
+      "steps": [
+        "Thinking distance = speed × reaction time = 20 × 0.60 = 12 m",
+        "Kinetic energy = ½ × m × v² = ½ × 1200 × 20² = 240 000 J",
+        "Work done by brakes = kinetic energy, so 6000 × braking distance = 240 000",
+        "Braking distance = 240 000 ÷ 6000 = 40 m",
+        "Overall stopping distance = 12 + 40 = 52 m"
+      ],
+      "answer": "52 m"
+    },
+    {
+      "title": "Average braking force",
+      "problem": "A lorry of mass 8000 kg travelling at 15 m s⁻¹ stops in a braking distance of 45 m. Calculate the average braking force.",
+      "steps": [
+        "Kinetic energy = ½ × 8000 × 15² = 900 000 J",
+        "Work done by the brakes = force × distance = 900 000 J",
+        "Force = 900 000 ÷ 45 = 20 000 N"
+      ],
+      "answer": "20 000 N (20 kN)"
+    }
+  ],
+  "mistakes": [
+    "Stopping distance is proportional to speed, so doubling the speed doubles it. → Only the thinking distance is proportional to speed. The braking distance is proportional to speed squared, so it quadruples, and the overall stopping distance more than doubles.",
+    "The car begins to slow down as soon as the driver sees the hazard. → During the reaction time the car carries on at full speed. The slowing only starts when the brakes act, and that is the braking distance.",
+    "A wet road makes the driver's reaction time longer. → Rain or ice changes the grip between tyres and road, so it affects the braking distance. Tiredness, alcohol and distractions change the reaction time, so they affect the thinking distance.",
+    "A heavier vehicle takes the same distance to stop because it is the same road. → For the same braking force, a heavier vehicle has more kinetic energy to lose, so it needs a longer distance. A loaded lorry is much harder to stop than an empty one.",
+    "Putting speed in km h⁻¹ straight into speed × time. → The time is in seconds, so the speed must be in m s⁻¹. Divide km h⁻¹ by 3.6."
+  ],
+  "glossary": [
+    {
+      "term": "thinking distance",
+      "definition": "The distance a vehicle travels, at its original speed, between the driver seeing a hazard and applying the brakes.",
+      "markScheme": "Say \"the distance travelled during the reaction time\". It is not the distance travelled while the car is slowing down."
+    },
+    {
+      "term": "braking distance",
+      "definition": "The distance a vehicle travels while the brakes are slowing it, from the moment they are applied until it stops.",
+      "markScheme": "Say \"after the brakes are applied\". Do not include the reaction time."
+    },
+    {
+      "term": "overall stopping distance",
+      "definition": "The total distance travelled from the driver seeing a hazard to the vehicle stopping: thinking distance + braking distance.",
+      "markScheme": "Write the addition of both parts. Giving only the braking distance loses the mark."
+    },
+    {
+      "term": "reaction time",
+      "definition": "The time between a stimulus and the start of a person's response to it.",
+      "markScheme": "Say \"the time between seeing the hazard and responding (for example, pressing the brake)\". It does not include the time the car takes to stop."
+    },
+    {
+      "term": "work done",
+      "definition": "The energy transferred when a force moves an object, equal to force × distance moved in the direction of the force.",
+      "markScheme": "Give both parts: force and distance moved in the direction of the force. Say that the unit is the joule."
+    }
+  ],
+  "practical": {
+    "title": "Measuring reaction time with a falling ruler",
+    "steps": [
+      {
+        "do": "Student A holds a 30 cm ruler vertically so that the zero end hangs between the open thumb and finger of student B, level with the top of B's thumb. B's hand must not touch the ruler.",
+        "why": "The ruler starts at the same position each time, so the distance fallen depends only on how long B takes to react."
+      },
+      {
+        "do": "A releases the ruler without warning. B closes thumb and finger as quickly as possible. Read the position of the top of B's thumb on the ruler, to the nearest millimetre, and write down the distance fallen in metres.",
+        "why": "A surprise release stops B anticipating. The distance fallen is the measured quantity, and millimetre resolution gives about 0.001 m."
+      },
+      {
+        "do": "Repeat at least ten times. Remove any result that is far from the others and find the mean distance.",
+        "why": "Repeating reduces the effect of random variation in the reaction. An anomalous result, such as when B was not ready, should not affect the mean."
+      },
+      {
+        "do": "Convert the mean distance d to a time with t = √(2 × d ÷ g), using g = 10 N kg⁻¹ (or use a conversion table that your teacher provides).",
+        "why": "The ruler falls freely from rest, so d = ½ × g × t², which gives the time. A distance of 0.20 m corresponds to 0.20 s."
+      },
+      {
+        "do": "To test a factor, such as a distraction, repeat the whole procedure with B counting backwards in sevens. Use the same people, the same ruler and the same release height. Only the distraction changes.",
+        "why": "The distraction is the independent variable and the distance fallen is the dependent variable. Controlling everything else makes it a fair test."
+      },
+      {
+        "do": "Compare the two means. A larger mean distance means a longer reaction time. Comment on how far apart the results are compared with how much the repeat readings vary.",
+        "why": "If the difference is much bigger than the spread in the repeats, the effect is probably real."
+      },
+      {
+        "do": "Take care not to use anything harmful, such as alcohol or caffeine, as the factor. Use tiredness, noise or a task as the variable and keep the ruler clear of the floor and feet.",
+        "why": "People must not be put at risk in an investigation, so the factor should be a safe, ethical one."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-stopping-distance-01",
+      "type": "mcq",
+      "q": "Which of the following changes the thinking distance of a car, but not its braking distance?",
+      "options": [
+        "The tyres are worn",
+        "The driver is tired",
+        "The road is wet",
+        "The brakes are worn"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Tiredness lengthens the reaction time, so the car travels further before the brakes are applied: the thinking distance increases. Worn tyres, a wet road and worn brakes all reduce the force the brakes can exert once they are working, so they affect only the braking distance."
+    },
+    {
+      "id": "phy-stopping-distance-02",
+      "type": "mcq",
+      "q": "A car travels at a certain speed and has a thinking distance of 10 m and a braking distance of 12 m. The speed is doubled. The driver's reaction time and the braking force stay the same. What is the new overall stopping distance?",
+      "options": [
+        "68 m",
+        "44 m",
+        "56 m",
+        "88 m"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Thinking distance is proportional to speed, so 10 m becomes 20 m. Braking distance is proportional to speed squared, so 12 m becomes 48 m. The total is 20 + 48 = 68 m. Doubling the whole 22 m gives 44 m, which treats both parts as proportional to speed. Multiplying both by four gives 88 m, which treats both as proportional to speed squared."
+    },
+    {
+      "id": "phy-stopping-distance-03",
+      "type": "mcq",
+      "q": "A lorry carries a load, which doubles its mass. It travels at the same speed and the brakes provide the same force as before. Compared with the empty lorry, the braking distance is",
+      "options": [
+        "half as long",
+        "four times as long",
+        "twice as long",
+        "unchanged"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Doubling the mass doubles the kinetic energy at a given speed. The work done by the brakes, force × distance, must equal the kinetic energy, so with the same force the distance doubles. The speed was not changed, so there is no square to apply."
+    },
+    {
+      "id": "phy-stopping-distance-04",
+      "type": "numeric",
+      "q": "A driver is travelling at 108 km h⁻¹ and has a reaction time of 0.60 s. Calculate the thinking distance.",
+      "answer": 18.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Speed = 108 ÷ 3.6 = 30 m s⁻¹",
+        "Thinking distance = speed × time = 30 × 0.60",
+        "Thinking distance = 18 m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert the speed to m s⁻¹ before multiplying by a time in seconds. Using 108 directly would give 64.8 m.",
+      "hints": [
+        "The reaction time is in seconds, so the speed must be in m s⁻¹.",
+        "Divide km h⁻¹ by 3.6."
+      ]
+    },
+    {
+      "id": "phy-stopping-distance-05",
+      "type": "numeric",
+      "q": "A car of mass 800 kg is moving at 15 m s⁻¹. It stops in a braking distance of 25 m. Calculate the average braking force.",
+      "answer": 3600.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Kinetic energy = ½ × m × v² = ½ × 800 × 15² = 90 000 J",
+        "Work done by brakes = kinetic energy, so F × 25 = 90 000",
+        "F = 90 000 ÷ 25 = 3600 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The brakes remove all the kinetic energy over the braking distance, so force = kinetic energy ÷ distance. The speed must be squared in the kinetic energy.",
+      "hints": [
+        "First find the kinetic energy of the car.",
+        "Work done = force × distance, and it equals the kinetic energy."
+      ]
+    },
+    {
+      "id": "phy-stopping-distance-06",
+      "type": "numeric",
+      "q": "A car of mass 1500 kg is travelling at 16 m s⁻¹. The brakes provide a constant force of 6400 N. Calculate the braking distance.",
+      "answer": 30.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Kinetic energy = ½ × 1500 × 16² = 192 000 J",
+        "Force × distance = kinetic energy, so 6400 × d = 192 000",
+        "d = 192 000 ÷ 6400 = 30 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Here the same relationship is rearranged to find the distance: distance = kinetic energy ÷ force. A distance of 30 m for 16 m s⁻¹ is a realistic value for a car.",
+      "hints": [
+        "Calculate the kinetic energy first.",
+        "Rearrange force × distance = kinetic energy for the distance."
+      ]
+    },
+    {
+      "id": "phy-stopping-distance-07",
+      "type": "numeric",
+      "q": "A car of mass 1200 kg is travelling at 90 km h⁻¹. The driver's reaction time is 0.70 s and the braking force is a constant 7500 N. Calculate the overall stopping distance.",
+      "answer": 67.5,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Speed = 90 ÷ 3.6 = 25 m s⁻¹",
+        "Thinking distance = 25 × 0.70 = 17.5 m",
+        "Kinetic energy = ½ × 1200 × 25² = 375 000 J, so braking distance = 375 000 ÷ 7500 = 50 m",
+        "Overall stopping distance = 17.5 + 50 = 67.5 m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Three steps: convert the speed, find the thinking distance and the braking distance separately, and then add them. The final answer of about 68 m is the sum, not either part on its own.",
+      "hints": [
+        "Convert 90 km h⁻¹ to m s⁻¹.",
+        "Find thinking distance and braking distance separately.",
+        "Add the two distances."
+      ]
+    },
+    {
+      "id": "phy-stopping-distance-08",
+      "type": "short",
+      "q": "Explain why a driver who has been drinking alcohol has a greater overall stopping distance.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Alcohol makes the driver's reaction time longer.",
+          "any": [
+            "reaction time",
+            "slower reaction",
+            "reactions are slower",
+            "slows reactions",
+            "slower to react",
+            "react slower",
+            "longer to react",
+            "slows down reaction"
+          ]
+        },
+        {
+          "text": "So the car travels further at its original speed before the brakes are applied, increasing the thinking distance (and so the overall stopping distance).",
+          "any": [
+            "thinking distance",
+            "further",
+            "travels more",
+            "greater distance",
+            "more distance",
+            "longer distance"
+          ]
+        }
+      ],
+      "model": "Alcohol slows the driver's reactions, so the reaction time is longer. In that longer time the car travels further at its original speed before the driver applies the brakes. The thinking distance is greater, so the overall stopping distance is greater.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: reaction time is longer, and the thinking distance increases because the car keeps moving at the same speed. Saying that the braking distance is greater is the common slip: the brakes work the same once applied."
+    },
+    {
+      "id": "phy-stopping-distance-09",
+      "type": "short",
+      "q": "Explain why the braking distance of a car is four times greater when its speed is doubled, assuming the braking force is the same.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Kinetic energy is proportional to the speed squared, so doubling the speed makes the kinetic energy four times greater.",
+          "any": [
+            "speed squared",
+            "v²",
+            "v2",
+            "square of the speed",
+            "four times the kinetic energy",
+            "kinetic energy quadruples",
+            "4 times the kinetic energy",
+            "ke is four times",
+            "kinetic energy is four times",
+            "kinetic energy increases by four",
+            "kinetic energy x4",
+            "energy is four times"
+          ]
+        },
+        {
+          "text": "The work done by the brakes (force × distance) must equal the kinetic energy, so with the same force the distance is four times greater.",
+          "any": [
+            "work done",
+            "force × distance",
+            "force x distance",
+            "four times the distance",
+            "four times as far",
+            "distance is four times",
+            "4 times the distance",
+            "4 times as far",
+            "distance quadruples",
+            "four times longer",
+            "4 times longer",
+            "do work",
+            "does work",
+            "force × braking distance",
+            "force x braking distance",
+            "distance has to be four times"
+          ]
+        }
+      ],
+      "model": "The kinetic energy is ½ m v², so doubling v makes the kinetic energy four times greater. The brakes must do work equal to this kinetic energy, and the work is force × braking distance. With the same braking force, the braking distance has to be four times greater.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Credit the idea that kinetic energy depends on speed squared, and the link between work done by the brakes and distance. Saying that \"it is twice as fast so it takes twice as long\" does not explain the four."
+    },
+    {
+      "id": "phy-stopping-distance-10",
+      "type": "short",
+      "q": "A van is driven at 20 m s⁻¹ on a dry road. The brakes can provide the same maximum force whether the van is empty or fully loaded. Explain why the braking distance is greater when the van is fully loaded.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The loaded van has greater mass, so at the same speed it has more kinetic energy.",
+          "any": [
+            "more kinetic energy",
+            "greater kinetic energy",
+            "larger kinetic energy",
+            "higher kinetic energy",
+            "greater mass",
+            "more mass",
+            "heavier"
+          ]
+        },
+        {
+          "text": "The brakes have to do an amount of work equal to this kinetic energy.",
+          "any": [
+            "work",
+            "do work",
+            "transfer all the",
+            "remove all the",
+            "remove the kinetic energy",
+            "transfer the kinetic energy"
+          ]
+        },
+        {
+          "text": "Work = force × distance, so with the same force the distance has to be greater.",
+          "any": [
+            "force × distance",
+            "force x distance",
+            "greater distance",
+            "longer distance",
+            "further",
+            "same force"
+          ]
+        }
+      ],
+      "model": "The loaded van has a greater mass, so at 20 m s⁻¹ it has more kinetic energy. The brakes must do work equal to this kinetic energy. Since work is force × distance and the force is the same, the braking distance must be greater.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link three ideas: greater mass means more kinetic energy, the brakes must do work equal to it, and the same force over a greater distance. Answers that only say \"it is heavier so it is harder to stop\" restate the question."
+    }
+  ]
+}

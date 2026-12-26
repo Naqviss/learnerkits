@@ -1,0 +1,372 @@
+{
+  "id": "phy-a2-kinetic-theory",
+  "title": "Kinetic theory of gases",
+  "level": "a2",
+  "summary": "Use the kinetic model to derive pV = ⅓Nm⟨c²⟩, link temperature to the mean kinetic energy of molecules, and calculate root-mean-square speeds.",
+  "sections": [
+    {
+      "heading": "The kinetic model of an ideal gas",
+      "body": "The ideal gas equation pV = nRT was found by experiment. Kinetic theory explains it by picturing a gas as a very large number of tiny particles and then applying Newton's laws to them. The model makes these assumptions:\n\n- The gas contains a very large number of identical molecules in continuous, random motion.\n- The volume of the molecules is negligible compared with the volume of the container.\n- There are no forces between molecules except during collisions, so between collisions each molecule moves in a straight line at constant speed.\n- Collisions between molecules, and with the walls, are perfectly elastic, so no kinetic energy is lost.\n- The time a collision lasts is negligible compared with the time between collisions.\n- Gravity has no noticeable effect on the motion of the molecules.\n\nThe assumptions are not all true of a real gas, which is why the model works best at low pressure and high temperature, and why it predicts pV = nRT exactly only for an ideal gas."
+    },
+    {
+      "heading": "Deriving pV = ⅓Nm⟨c²⟩",
+      "body": "Take a cube of side L containing N molecules of mass m, so the volume is V = L³. Follow one molecule with velocity components cx, cy and cz.\n\n- It hits the wall perpendicular to the x-axis with speed cx and bounces back elastically, so its momentum changes by 2m cx.\n- To hit the same wall again it travels across the cube and back, a distance 2L, which takes a time 2L ÷ cx.\n- The force on the wall from this molecule is the rate of change of momentum (Newton's second law) = 2m cx ÷ (2L ÷ cx) = m cx² ÷ L. By Newton's third law the wall feels an equal and opposite force.\n- For all N molecules, the total force is F = (m ÷ L) × (the sum of cx²) = N m ⟨cx²⟩ ÷ L, where ⟨cx²⟩ is the mean value of cx².\n- The pressure is force ÷ area = F ÷ L², so p = N m ⟨cx²⟩ ÷ L³ = N m ⟨cx²⟩ ÷ V.\n- Each molecule has c² = cx² + cy² + cz², so ⟨c²⟩ = ⟨cx²⟩ + ⟨cy²⟩ + ⟨cz²⟩. The motion is random and no direction is special, so the three means are equal and ⟨cx²⟩ = ⅓⟨c²⟩.\n\nThe result is **pV = ⅓ N m ⟨c²⟩**, where ⟨c²⟩ is the **mean square speed**. The shape of the container does not matter; the cube just makes the algebra easy. Since the density is ρ = N m ÷ V, the equation can also be written p = ⅓ ρ ⟨c²⟩."
+    },
+    {
+      "heading": "Temperature and the kinetic energy of molecules",
+      "body": "Now compare the kinetic-theory result pV = ⅓Nm⟨c²⟩ with the experimental equation pV = NkT. The left sides are equal, so ⅓ N m ⟨c²⟩ = N k T, which gives ⅓ m ⟨c²⟩ = kT. Multiply by 3 ÷ 2:\n\n**½ m ⟨c²⟩ = 3kT ÷ 2**\n\nThe left side is the **mean translational kinetic energy** of one molecule. It depends on the kelvin temperature only: it does not depend on the mass of the molecule, on the pressure, or on which gas it is. At the same temperature, a gas of heavy molecules and a gas of light molecules have the same mean kinetic energy per molecule, though not the same speed.\n\nThis is the microscopic meaning of temperature: the thermodynamic temperature is proportional to the mean random kinetic energy of the molecules. At absolute zero, an ideal gas would have no translational kinetic energy. For n moles, the total translational kinetic energy is 3nRT ÷ 2, since N k = n R."
+    },
+    {
+      "heading": "Root-mean-square speed",
+      "body": "A gas contains molecules with a wide spread of speeds, so we describe them with the **root-mean-square speed**, the square root of the mean square speed:\n\n**c(r.m.s.) = √⟨c²⟩ = √(3kT ÷ m) = √(3RT ÷ M)**\n\nIn the second form M is the molar mass in kg mol⁻¹, not g mol⁻¹. The three forms are the same expression, because k ÷ m = R ÷ M.\n\nTwo features follow. First, the speed varies as the square root of the temperature, so doubling the kelvin temperature multiplies the r.m.s. speed by √2, about 1.4, and not by 2. Second, at the same temperature the lighter molecules are faster: the r.m.s. speed is inversely proportional to √M. Hydrogen (M = 0.0020 kg mol⁻¹) is four times faster than oxygen (M = 0.032 kg mol⁻¹) because the ratio of molar masses is 16 and √16 = 4.\n\nFor scale, nitrogen at 300 K has an r.m.s. speed of about 520 m s⁻¹ and helium about 1400 m s⁻¹. The r.m.s. speed is slightly greater than the plain mean speed, because squaring gives more weight to the fastest molecules."
+    },
+    {
+      "heading": "Explaining the gas laws with molecules",
+      "body": "The kinetic model explains the pressure of a gas as the result of countless molecular collisions with the walls. Each collision gives the wall a small push, and the average of the pushes is a steady force.\n\n- **Raising the temperature at constant volume:** the molecules move faster. Each collision changes the molecule's momentum by more, and collisions happen more often, so the pressure rises. This is the pressure law.\n- **Reducing the volume at constant temperature:** the speeds are the same but the molecules travel shorter distances between wall impacts, so there are more collisions per second on each square metre of wall and the pressure rises. This is Boyle's law.\n- **Adding more molecules at constant volume and temperature:** there are more collisions per second, so the pressure rises in proportion to the number of molecules.\n\nA good short answer always names the two effects of a faster molecule: a greater change of momentum per collision, and more collisions per second. Giving only one of them loses a mark."
+    },
+    {
+      "heading": "Brownian motion as evidence",
+      "body": "Molecules are too small to see, so the evidence for the kinetic model is indirect. In the classic demonstration, smoke from a burning strip of paper is trapped in a glass cell and lit from the side. Under a microscope you see tiny bright specks that jiggle in a random zigzag path.\n\nThe specks are smoke particles, not molecules. They are very much larger than air molecules but still small enough to be pushed around. The air molecules, moving at hundreds of metres per second, bombard the smoke particle from all sides. At any instant the impacts are not perfectly balanced, so the particle receives a small net force in a changing random direction. This is **Brownian motion**, named after the botanist who first saw pollen grains moving in water.\n\nThe jiggling supports two ideas of the model: that gas molecules exist and that they are in continuous random motion. The motion is more vigorous at a higher temperature or for a smaller particle, as the model predicts."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Root-mean-square speed from temperature",
+      "problem": "Calculate the root-mean-square speed of helium atoms at 300 K. The mass of a helium atom is 6.64 × 10⁻²⁷ kg and k = 1.38 × 10⁻²³ J K⁻¹.",
+      "steps": [
+        "½ m ⟨c²⟩ = 3kT ÷ 2, so ⟨c²⟩ = 3kT ÷ m",
+        "⟨c²⟩ = (3 × 1.38 × 10⁻²³ × 300) ÷ (6.64 × 10⁻²⁷) = 1.87 × 10⁶ m² s⁻²",
+        "c(r.m.s.) = √⟨c²⟩ = 1370 m s⁻¹"
+      ],
+      "answer": "1370 m s⁻¹"
+    },
+    {
+      "title": "Pressure from molecular data",
+      "problem": "A container of volume 0.020 m³ holds 5.0 × 10²³ molecules, each of mass 4.8 × 10⁻²⁶ kg, with a root-mean-square speed of 480 m s⁻¹. Calculate the pressure.",
+      "steps": [
+        "⟨c²⟩ = 480² = 2.30 × 10⁵ m² s⁻²",
+        "pV = ⅓ N m ⟨c²⟩, so p = N m ⟨c²⟩ ÷ (3V)",
+        "p = (5.0 × 10²³ × 4.8 × 10⁻²⁶ × 2.304 × 10⁵) ÷ (3 × 0.020)",
+        "p = 9.22 × 10⁴ Pa"
+      ],
+      "answer": "9.22 × 10⁴ Pa"
+    }
+  ],
+  "mistakes": [
+    "Using the temperature in °C in ½m⟨c²⟩ = 3kT ÷ 2. → T must be in kelvin. The mean kinetic energy is proportional to the kelvin temperature, so doubling the Celsius value does not double it.",
+    "Saying that doubling the temperature doubles the r.m.s. speed. → The kinetic energy doubles, and kinetic energy goes as the speed squared, so the r.m.s. speed rises by a factor of √2, about 1.4.",
+    "Using g mol⁻¹ for the molar mass in c = √(3RT ÷ M). → R is in J K⁻¹ mol⁻¹ so M must be in kg mol⁻¹. Nitrogen is 0.028 kg mol⁻¹, not 28; using 28 gives an answer about 30 times too small.",
+    "Saying that all molecules at the same temperature have the same speed, or that light and heavy molecules move equally fast. → At the same temperature they have the same mean kinetic energy, so the lighter molecules are faster. Their speeds are spread over a range.",
+    "Describing the smoke specks in Brownian motion as gas molecules. → The specks are smoke particles, large enough to see. They move because they are hit by invisible air molecules, which is the evidence for the molecules, not the molecules themselves."
+  ],
+  "glossary": [
+    {
+      "term": "mean square speed",
+      "definition": "The mean of the squares of the speeds of all the molecules, written ⟨c²⟩.",
+      "markScheme": "Say \"mean of the squares of the speeds\". The square of the mean speed is a different quantity and earns no mark."
+    },
+    {
+      "term": "root-mean-square speed",
+      "definition": "The square root of the mean square speed, √⟨c²⟩.",
+      "markScheme": "State \"square root of the mean of the squares of the speeds\". The r.m.s. speed is not the same as the average speed."
+    },
+    {
+      "term": "Boltzmann constant",
+      "definition": "The gas constant for one molecule, k = R ÷ NA = 1.38 × 10⁻²³ J K⁻¹.",
+      "markScheme": "Give k = R ÷ NA or its value with the unit J K⁻¹. A unit with mol⁻¹ in it belongs to R."
+    },
+    {
+      "term": "mean translational kinetic energy",
+      "definition": "The average kinetic energy of a molecule due to its motion from place to place, equal to 3kT ÷ 2 for an ideal gas.",
+      "markScheme": "State that it is the mean kinetic energy of a molecule and that it is proportional to the kelvin temperature. It does not depend on the mass of the molecule."
+    },
+    {
+      "term": "Brownian motion",
+      "definition": "The random motion of small visible particles suspended in a fluid, caused by uneven bombardment from the molecules of the fluid.",
+      "markScheme": "Mention collisions with fast-moving fluid molecules and the random, unbalanced impacts. \"Particles moving about\" alone does not earn the mark."
+    },
+    {
+      "term": "elastic collision",
+      "definition": "A collision in which the total kinetic energy of the colliding bodies is the same before and after.",
+      "markScheme": "Say that kinetic energy is conserved. Saying momentum is conserved is true of all collisions and does not identify an elastic one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-kinetic-theory-01",
+      "type": "mcq",
+      "q": "Which statement is an assumption of the kinetic model of an ideal gas?",
+      "options": [
+        "All the molecules move with the same speed",
+        "Collisions between molecules are perfectly elastic",
+        "Molecules attract each other with weak forces between collisions",
+        "The time a collision lasts is much longer than the time between collisions"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The model treats collisions as elastic, so the molecules lose no kinetic energy. The molecules have a spread of speeds, there are no forces between collisions, and each collision is very brief compared with the free flight between them; the other three options reverse these."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-02",
+      "type": "mcq",
+      "q": "Hydrogen (molar mass 2 g mol⁻¹) and oxygen (molar mass 32 g mol⁻¹) gases are at the same temperature. How do the root-mean-square speeds of their molecules compare?",
+      "options": [
+        "Oxygen molecules are 4 times faster than hydrogen molecules",
+        "Hydrogen molecules are 16 times faster than oxygen molecules",
+        "Hydrogen molecules are 4 times faster than oxygen molecules",
+        "They are equal because the mean kinetic energy of each is the same"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "c(r.m.s.) = √(3RT ÷ M).",
+        "Take the ratio of the two speeds at the same T."
+      ],
+      "why": "At the same temperature, c is proportional to 1 ÷ √M. The molar masses are in the ratio 16 ÷ 1, so the speeds are in the ratio √16 = 4, with hydrogen faster. A ratio of 16 forgets the square root, and equal speeds confuse equal mean kinetic energy with equal speed."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-03",
+      "type": "mcq",
+      "q": "In the derivation of pV = ⅓Nm⟨c²⟩, the mean value ⟨cx²⟩ is replaced by ⅓⟨c²⟩. What is the reason for this?",
+      "options": [
+        "Each molecule has only one third of its speed along each axis",
+        "Only one third of the molecules are moving towards a given wall",
+        "The collisions of the molecules with the walls are elastic",
+        "The molecules move randomly, so no direction is special and the three components have the same mean square"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Start from c² = cx² + cy² + cz² for a single molecule.",
+        "What does random motion say about the three directions?"
+      ],
+      "why": "Because ⟨c²⟩ = ⟨cx²⟩ + ⟨cy²⟩ + ⟨cz²⟩ and the motion has no preferred direction, the three terms are equal, so each is ⅓⟨c²⟩. It is mean squares that are shared equally, not speeds or numbers of molecules."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-04",
+      "type": "numeric",
+      "q": "Calculate the mean translational kinetic energy of a molecule of an ideal gas at 300 K. (k = 1.38 × 10⁻²³ J K⁻¹)",
+      "answer": 6.2099999999999996e-21,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "½ m ⟨c²⟩ = 3kT ÷ 2",
+        "Energy = 3 × 1.38 × 10⁻²³ × 300 ÷ 2",
+        "Energy = 6.21 × 10⁻²¹ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the equation that links mean kinetic energy to temperature.",
+        "It is 3kT ÷ 2."
+      ],
+      "why": "The mean translational kinetic energy per molecule is 3kT ÷ 2, whichever gas it is. The temperature is already in kelvin."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-05",
+      "type": "numeric",
+      "q": "A nitrogen molecule has a mass of 4.65 × 10⁻²⁶ kg. Calculate the root-mean-square speed of nitrogen molecules at 27 °C. (k = 1.38 × 10⁻²³ J K⁻¹; use T ÷ K = θ ÷ °C + 273.)",
+      "answer": 516.8140615284653,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 27 + 273 = 300 K",
+        "⟨c²⟩ = 3kT ÷ m = (3 × 1.38 × 10⁻²³ × 300) ÷ (4.65 × 10⁻²⁶)",
+        "⟨c²⟩ = 2.67 × 10⁵ m² s⁻²",
+        "c(r.m.s.) = √⟨c²⟩ = 517 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the temperature to kelvin first.",
+        "The question asks for the root-mean-square speed, so take a square root at the end."
+      ],
+      "why": "Convert to kelvin, find the mean square speed from ½m⟨c²⟩ = 3kT ÷ 2, then take the square root. Stopping at ⟨c²⟩ is a common slip, as the unit m² s⁻² should alert you."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-06",
+      "type": "numeric",
+      "q": "A cubic box of side 0.20 m contains 3.0 × 10²² molecules, each of mass 6.6 × 10⁻²⁶ kg. The root-mean-square speed of the molecules is 520 m s⁻¹. Calculate the pressure of the gas.",
+      "answer": 22307.999999999993,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "V = 0.20³ = 8.0 × 10⁻³ m³ and ⟨c²⟩ = 520² = 2.704 × 10⁵ m² s⁻²",
+        "pV = ⅓ N m ⟨c²⟩, so p = N m ⟨c²⟩ ÷ (3V)",
+        "p = (3.0 × 10²² × 6.6 × 10⁻²⁶ × 2.704 × 10⁵) ÷ (3 × 8.0 × 10⁻³)",
+        "p = 2.23 × 10⁴ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out V from the side of the cube.",
+        "The equation needs ⟨c²⟩, not the r.m.s. speed itself.",
+        "Rearrange pV = ⅓Nm⟨c²⟩ to make p the subject."
+      ],
+      "why": "Find the volume of the cube (side cubed), square the r.m.s. speed to get the mean square speed, then use pV = ⅓Nm⟨c²⟩. Cubing 0.20 rather than squaring it is the usual slip."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-07",
+      "type": "numeric",
+      "q": "A gas has a density of 1.25 kg m⁻³ at a pressure of 1.0 × 10⁵ Pa. Use p = ⅓ρ⟨c²⟩ to calculate the root-mean-square speed of its molecules.",
+      "answer": 489.89794855663564,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "p = ⅓ ρ ⟨c²⟩, so ⟨c²⟩ = 3p ÷ ρ",
+        "⟨c²⟩ = (3 × 1.0 × 10⁵) ÷ 1.25 = 2.40 × 10⁵ m² s⁻²",
+        "c(r.m.s.) = √(2.40 × 10⁵) = 490 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The density is ρ = Nm ÷ V, so pV = ⅓Nm⟨c²⟩ can be written p = ⅓ρ⟨c²⟩.",
+        "Find ⟨c²⟩ first."
+      ],
+      "why": "The mass and number of molecules are not needed because the density already combines them (ρ = Nm ÷ V). Remember to take the square root of ⟨c²⟩ at the end."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-08",
+      "type": "numeric",
+      "q": "Oxygen has a molar mass of 0.032 kg mol⁻¹. At what temperature is the root-mean-square speed of oxygen molecules equal to 600 m s⁻¹? Give your answer in kelvin. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 462.0938628158845,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "c(r.m.s.)² = 3RT ÷ M, so T = M c² ÷ (3R)",
+        "T = (0.032 × 600²) ÷ (3 × 8.31)",
+        "T = 11520 ÷ 24.93 = 462 K"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Square both sides of c = √(3RT ÷ M) first.",
+        "Use M = 0.032 kg mol⁻¹ as given."
+      ],
+      "why": "Rearrange c = √(3RT ÷ M) to make T the subject; the speed has to be squared. The molar mass must be in kg mol⁻¹ with R in J K⁻¹ mol⁻¹."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-09",
+      "type": "short",
+      "q": "Use the kinetic model to explain why the pressure of a fixed mass of gas in a rigid container rises when the gas is heated.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The molecules move faster, with a higher mean speed and mean kinetic energy.",
+          "any": [
+            "faster",
+            "higher speed",
+            "greater speed",
+            "more kinetic energy",
+            "greater kinetic energy",
+            "higher kinetic energy",
+            "speed increases",
+            "higher average speed"
+          ]
+        },
+        {
+          "text": "Each collision with the wall causes a greater change in momentum, so a greater force.",
+          "any": [
+            "greater change in momentum",
+            "more change in momentum",
+            "change of momentum",
+            "change in momentum",
+            "momentum change",
+            "greater force",
+            "larger force",
+            "harder"
+          ]
+        },
+        {
+          "text": "The molecules hit the walls more often, so the average force per unit area increases.",
+          "any": [
+            "more often",
+            "more frequent",
+            "more collisions",
+            "greater rate",
+            "higher rate",
+            "frequency of collisions",
+            "per second"
+          ]
+        }
+      ],
+      "model": "When the gas is heated the molecules move faster. Each collision with a wall changes the molecule's momentum by more, which gives a larger force. The faster molecules also reach the walls more often, so there are more collisions per second. Both effects raise the average force per unit area, so the pressure increases.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas are needed: faster molecules, a bigger momentum change in each collision, and more collisions per second. The most common slip is to give only one effect of the extra speed."
+    },
+    {
+      "id": "phy-a2-kinetic-theory-10",
+      "type": "short",
+      "q": "Smoke particles in a glass cell of air are seen under a microscope to move in a random zigzag path. Explain how this observation supports the kinetic model of gases.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The smoke particles are bombarded by air molecules (the smoke particles are hit by the molecules).",
+          "any": [
+            "bombard",
+            "collide",
+            "hit by",
+            "collisions",
+            "strike",
+            "knocked"
+          ]
+        },
+        {
+          "text": "The impacts are unbalanced, so the net force on a particle is random and changes direction.",
+          "any": [
+            "unbalanced",
+            "net force",
+            "random",
+            "uneven",
+            "more on one side",
+            "different sides",
+            "not equal"
+          ]
+        },
+        {
+          "text": "So the air molecules must be in continuous random motion and moving fast enough to move the particles.",
+          "any": [
+            "random motion",
+            "constant motion",
+            "continuous",
+            "moving fast",
+            "fast moving",
+            "always moving",
+            "rapid"
+          ]
+        }
+      ],
+      "model": "The smoke particles are visible and much larger than air molecules. They are hit by the invisible, fast-moving air molecules from all directions. The impacts on the different sides are unbalanced at any instant, so each particle receives a changing, random net force and moves in a zigzag. This shows that air consists of molecules that are in continuous, random motion.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name the cause (bombardment by molecules), explain why it looks random (unbalanced impacts) and state what that shows about molecules (continuous random motion). Saying that the molecules themselves are seen is wrong."
+    }
+  ]
+}

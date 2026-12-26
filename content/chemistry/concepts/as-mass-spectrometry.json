@@ -1,0 +1,376 @@
+{
+  "id": "as-mass-spectrometry",
+  "title": "Mass spectrometry",
+  "level": "as",
+  "summary": "Describe how a mass spectrometer works, calculate relative atomic mass from isotope abundances, and use the molecular ion, M+1 peak, fragment ions and chlorine or bromine isotope patterns to deduce the structure of a compound.",
+  "sections": [
+    {
+      "heading": "How a mass spectrometer works: four stages",
+      "body": "A mass spectrometer measures the mass-to-charge ratio (m/z) of ions. The whole instrument is kept under a high **vacuum** so that the ions do not collide with air molecules, and the sample is vaporised first. There are four stages.\n\n- **Ionisation.** In electron impact ionisation, the gaseous sample is bombarded with high-energy electrons, which knock an electron out of some of the particles to form positive ions: **X(g) + e⁻ → X⁺(g) + 2e⁻**. Most ions formed have a single positive charge, so the m/z value is the mass of the ion.\n- **Acceleration.** The positive ions are accelerated by an electric field, so they all gain the same kinetic energy.\n- **Deflection.** The beam of ions passes through a magnetic field, which deflects them. The amount of deflection depends on the mass-to-charge ratio: **lighter ions (smaller m/z) are deflected more**, heavier ions less. By changing the field strength, ions of each m/z are brought in turn to the detector.\n- **Detection.** The ions hit a detector, where they gain electrons and produce a small current. The size of the current is proportional to the **abundance** of ions with that m/z.\n\nThe result is a **mass spectrum**: a bar chart with m/z on the x-axis and relative abundance (or intensity) on the y-axis. Only positive ions are detected; neutral species and radicals are not."
+    },
+    {
+      "heading": "Isotopes and relative atomic mass",
+      "body": "**Isotopes** are atoms of the same element with different numbers of neutrons, so they have the same chemical properties but different masses. A mass spectrum of an element shows a peak for each isotope, with its m/z equal to the mass number and its height proportional to the abundance. For chlorine, the peaks are at m/z 35 (75.8 %) and 37 (24.2 %).\n\nThe **relative atomic mass**, Ar, is the weighted mean of the isotope masses compared with one twelfth of the mass of a carbon-12 atom:\n\n**Ar = Σ(isotope mass × abundance) ÷ Σ(abundance)**\n\nFor chlorine: (75.8 × 35 + 24.2 × 37) ÷ 100 = 35.5. The value is not a whole number because it is an average over the isotope mixture. The same method works in reverse: if Ar and the mass numbers of two isotopes are known, the abundances can be found by letting one be x % and the other (100 − x) %. For an element with two isotopes, the Ar is always between the two mass numbers, nearer to the more abundant one. This gives a useful check on the answer."
+    },
+    {
+      "heading": "The molecular ion peak and relative molecular mass",
+      "body": "When a molecule is bombarded with electrons, it loses an electron and becomes a **molecular ion**, M⁺ (written as M⁺• to show the unpaired electron, a radical cation). The molecular ion usually has the same mass as the molecule, so the peak with the highest m/z (not counting the small M+1 or M+2 peaks) gives the **relative molecular mass, Mr**. For ethanol, C₂H₅OH, the molecular ion is at m/z 46. For propanone, CH₃COCH₃, it is at m/z 58.\n\nThe molecular ion sometimes breaks apart so quickly that its peak is very small or absent, which is why the fragment pattern is also useful. In an exam question, assume the peak with the highest m/z that matches a sensible formula is the molecular ion. Accurate m/z values (to 4 decimal places) allow different molecular formulae with the same whole-number mass to be distinguished, but at AS the whole-number value is enough."
+    },
+    {
+      "heading": "The M+1 peak and the number of carbon atoms",
+      "body": "A small peak sits one mass unit above the molecular ion, at m/z = M + 1. It arises because about **1.1 %** of carbon atoms are the isotope ¹³C. In a molecule with n carbon atoms, the chance that one of them is ¹³C is about 1.1 % × n, so the M+1 peak is about 1.1 × n percent of the height of the M peak.\n\nTo find the number of carbons:\n\n**n = (height of M+1 peak ÷ height of M peak) × (100 ÷ 1.1)**\n\nFor example, if the M peak is 40.0 units tall and the M+1 peak is 2.2 units, then n = (2.2 ÷ 40.0) × 100 ÷ 1.1 = 5.0, so the compound has five carbon atoms. The answer should be a whole number, so round it. Other isotopes, such as ²H and ¹⁵N, contribute far less and are ignored at this level.\n\nThe M+1 peak is not an extra fragment. It is a molecular ion that contains one ¹³C atom. Combined with the Mr, the number of carbons helps fix the molecular formula: if Mr = 58 and n = 4, then the formula is C₄H₁₀ (4 × 12 + 10 = 58), whereas n = 3 would suggest C₃H₆O."
+    },
+    {
+      "heading": "Fragmentation patterns",
+      "body": "The molecular ion has excess energy and can split into pieces. A fragmentation produces one **positive fragment ion**, which is detected, and one neutral fragment, often a **radical** (a species with an unpaired electron), which is not detected. For example, [CH₃CH₂CH₃]⁺• → CH₃CH₂⁺ + •CH₃, giving a peak at m/z 29. The bonds that break most easily give the most stable fragment ions, so the pattern acts as a fingerprint for the structure.\n\nThe tallest peak is the **base peak**, and it is assigned a relative abundance of 100 %. Useful fragments to remember:\n\n- **m/z 15**: CH₃⁺\n- **m/z 29**: C₂H₅⁺ (or CHO⁺ in an aldehyde)\n- **m/z 43**: C₃H₇⁺ (or CH₃CO⁺ in a methyl ketone such as propanone)\n- **m/z 57**: C₄H₉⁺\n- **m/z 77**: C₆H₅⁺, a sign of a benzene ring\n- **m/z 31**: CH₂OH⁺, found in primary alcohols\n\nTo identify a fragment, subtract the peak from the molecular ion: M − 15 means loss of •CH₃, M − 17 loss of •OH, M − 18 loss of H₂O (common for alcohols) and M − 29 loss of •C₂H₅ (or •CHO). Each fragment peak must be written as an ion with a + charge, such as C₃H₇⁺, never as a neutral group."
+    },
+    {
+      "heading": "Halogen isotope patterns",
+      "body": "Chlorine and bromine have two common isotopes, and this gives their compounds a distinctive pattern. Chlorine is ³⁵Cl and ³⁷Cl in the ratio about **3 : 1**. Bromine is ⁷⁹Br and ⁸¹Br in the ratio about **1 : 1**.\n\nA compound with **one chlorine atom** therefore has two molecular ion peaks, M and M+2, with heights in the ratio 3 : 1. For chloromethane, CH₃Cl, there are peaks at m/z 50 and 52 in the ratio 3 : 1. A compound with **one bromine atom** has M and M+2 peaks of about equal height: bromomethane has peaks at m/z 94 and 96 in the ratio 1 : 1.\n\nWith two halogen atoms, three peaks appear. Two chlorine atoms give M, M+2 and M+4 in the ratio **9 : 6 : 1**, which comes from expanding (3 + 1)². Two bromine atoms give **1 : 2 : 1**. For dichloromethane, CH₂Cl₂, the peaks are at m/z 84, 86 and 88. Note that the heavier peak at M+2 comes from an isotope, not from the M+1 effect of ¹³C, and that a fragment still containing the halogen shows the same pattern, shifted down by the mass of the part that was lost."
+    },
+    {
+      "heading": "A strategy for deducing a structure",
+      "body": "Treat a mass spectrum like a puzzle and work through a fixed order:\n\n- Find the **molecular ion** (highest m/z, apart from isotope peaks) to give Mr.\n- Look for a **M+2 pair**: 3 : 1 means Cl and 1 : 1 means Br. Subtract the mass of the halogen from Mr to find what is left.\n- Use the **M+1 peak** (if heights are given) to count the carbon atoms.\n- Combine Mr and the number of carbons to propose a **molecular formula**.\n- **Subtract fragment peaks from M** to see what has been lost, and match the fragments to the standard list.\n- Propose a structure and check that every major peak can be explained by a sensible fragmentation.\n\nMark schemes reward the matching: 'the peak at m/z 43 is due to C₃H₇⁺' earns a mark, while 'the peak at 43 shows a propyl group' without a formula does not always. Always write the formula of the ion with its charge."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Relative atomic mass of neon from a spectrum",
+      "problem": "The mass spectrum of neon has peaks at m/z 20 (90.5 %), 21 (0.3 %) and 22 (9.2 %). Calculate the relative atomic mass of neon.",
+      "steps": [
+        "Multiply each mass by its abundance: 20 × 90.5 = 1810; 21 × 0.3 = 6.3; 22 × 9.2 = 202.4",
+        "Add the products: 1810 + 6.3 + 202.4 = 2018.7",
+        "Divide by the total abundance (90.5 + 0.3 + 9.2 = 100.0): Ar = 2018.7 ÷ 100.0 = 20.187"
+      ],
+      "answer": "Ar = 20.2 (to 3 significant figures)"
+    },
+    {
+      "title": "Number of carbon atoms from the M+1 peak",
+      "problem": "A hydrocarbon has a molecular ion peak at m/z 58 with a height of 63 units and an M+1 peak at m/z 59 with a height of 2.8 units. Deduce its molecular formula.",
+      "steps": [
+        "Number of carbons n = (2.8 ÷ 63) × (100 ÷ 1.1) = 0.0444 × 90.9 = 4.04, which is 4 to the nearest whole number.",
+        "Mr = 58, and 4 carbons account for 4 × 12 = 48. The remaining 10 must be hydrogen.",
+        "The formula is C₄H₁₀ (butane or methylpropane)."
+      ],
+      "answer": "C₄H₁₀"
+    },
+    {
+      "title": "Using chlorine isotope peaks",
+      "problem": "A compound has molecular ion peaks at m/z 64 and 66 in a height ratio of 3 : 1. Deduce the number of chlorine atoms and a likely molecular formula.",
+      "steps": [
+        "Peaks two units apart in a 3 : 1 ratio indicate one chlorine atom (³⁵Cl and ³⁷Cl).",
+        "Using ³⁵Cl for the m/z 64 peak: 64 − 35 = 29, which is C₂H₅ (24 + 5 = 29).",
+        "The formula is C₂H₅Cl (chloroethane); the peaks are for [C₂H₅³⁵Cl]⁺ and [C₂H₅³⁷Cl]⁺."
+      ],
+      "answer": "One Cl atom; C₂H₅Cl"
+    }
+  ],
+  "mistakes": [
+    "Describing the M+1 peak as a fragment or as the molecular ion gaining a hydrogen. → The M+1 peak is caused by molecules that contain one ¹³C atom. It is used to count carbon atoms.",
+    "Saying that the heaviest ions are deflected the most. → For ions with the same charge and kinetic energy, the lightest ions (smallest m/z) are deflected the most by the magnetic field.",
+    "Writing a fragment as a neutral group, such as 'CH₃', or giving the detected species as a radical. → The detected fragment is a positive ion such as CH₃⁺. The radical (•CH₃) is the neutral particle that is lost and not seen.",
+    "Calculating Ar as a simple average of the isotope masses. → Ar is a weighted mean: multiply each mass by its abundance, add the products and divide by the total abundance. The result lies closer to the mass of the more abundant isotope.",
+    "Giving the ratio for a compound with two chlorine atoms as 3 : 1 : 1 or 1 : 2 : 1. → Two chlorines give 9 : 6 : 1; the 1 : 2 : 1 pattern belongs to two bromine atoms.",
+    "Forgetting that the mass spectrometer must be under vacuum, or that the sample is ionised before it is accelerated. → The vacuum stops ions colliding with air molecules, and only ions (not neutral molecules) can be accelerated and deflected."
+  ],
+  "glossary": [
+    {
+      "term": "isotopes",
+      "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "markScheme": "Say \"same number of protons, different number of neutrons\". Do not write \"different mass\" without neutrons."
+    },
+    {
+      "term": "relative atomic mass",
+      "definition": "The weighted mean mass of an atom of an element compared with one twelfth of the mass of a carbon-12 atom.",
+      "markScheme": "Use \"weighted mean (average) mass of the isotopes\" and \"one twelfth of the mass of carbon-12\"."
+    },
+    {
+      "term": "molecular ion",
+      "definition": "The ion formed when a molecule loses one electron in the mass spectrometer, M⁺, whose m/z value gives the relative molecular mass.",
+      "markScheme": "\"The molecule minus one electron\", positive, at the highest m/z. The peak gives Mr."
+    },
+    {
+      "term": "base peak",
+      "definition": "The tallest peak in a mass spectrum, assigned a relative abundance of 100 %.",
+      "markScheme": "\"The most abundant ion\". It is not necessarily the molecular ion."
+    },
+    {
+      "term": "fragmentation",
+      "definition": "The breaking up of a molecular ion into a positive fragment ion, which is detected, and a neutral radical, which is not.",
+      "markScheme": "Credit: molecular ion splits into a positive ion and a radical. The equation should show the charge on the ion."
+    },
+    {
+      "term": "mass-to-charge ratio (m/z)",
+      "definition": "The mass of an ion divided by its charge, in units of the unified atomic mass unit per elementary charge. For singly charged ions it equals the mass number.",
+      "markScheme": "\"Mass divided by charge\". For a 1+ ion, m/z is the same as its mass."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-mass-spectrometry-01",
+      "type": "mcq",
+      "q": "What is the role of the magnetic field in a mass spectrometer?",
+      "options": [
+        "To ionise the sample by removing electrons",
+        "To deflect the ions by an amount that depends on their mass-to-charge ratio",
+        "To accelerate the ions so they all have the same kinetic energy",
+        "To detect the ions by producing an electric current"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The magnetic field bends the path of the ions, and ions with different m/z are bent by different amounts, so only one m/z at a time reaches the detector. Ionisation uses electrons, acceleration uses an electric field, and detection uses the detector plate."
+    },
+    {
+      "id": "as-mass-spectrometry-02",
+      "type": "mcq",
+      "q": "A small peak is seen at one mass unit above the molecular ion peak, M. What is the cause?",
+      "options": [
+        "Some molecules contain a ¹³C atom",
+        "The molecular ion has gained a hydrogen atom",
+        "The ionising electron has joined the molecule",
+        "The molecular ion has fragmented"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "About 1.1 % of carbon atoms are ¹³C, so a few molecules are one unit heavier. A fragmentation produces peaks at lower m/z, not higher, and ions do not gain hydrogen atoms in the spectrometer."
+    },
+    {
+      "id": "as-mass-spectrometry-03",
+      "type": "mcq",
+      "q": "In a mass spectrometer, singly charged ions with the same kinetic energy pass through the magnetic field. Which ion is deflected the most?",
+      "options": [
+        "³⁷Cl⁺",
+        "³⁵Cl⁺",
+        "¹³C⁺",
+        "¹²C⁺"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Lighter ions are deflected more than heavier ones, and ¹²C⁺ has the smallest m/z. The tempting answer is the chlorine ion, which assumes that the heavier ion is pushed harder, but a heavier ion has more inertia and bends less."
+    },
+    {
+      "id": "as-mass-spectrometry-04",
+      "type": "mcq",
+      "q": "The mass spectrum of a compound has molecular ion peaks at m/z 64 and 66 in the ratio 3 : 1. Which compound is it? (Ar: H = 1.0, C = 12.0, O = 16.0, Cl = 35, Br = 79 for the lighter isotopes)",
+      "options": [
+        "CH₃CH₂Br",
+        "CH₂Cl₂",
+        "CH₃CH₂Cl",
+        "CH₃CH₂OH"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A 3 : 1 pair of peaks shows one chlorine atom, and 24 + 5 + 35 = 64 fits C₂H₅Cl. Bromoethane would show a 1 : 1 pair at 108 and 110, dichloromethane would show three peaks from 84, and ethanol has Mr 46 and no M+2 pair."
+    },
+    {
+      "id": "as-mass-spectrometry-05",
+      "type": "mcq",
+      "q": "The molecular ion region of dichloromethane, CH₂Cl₂, shows peaks at m/z 84, 86 and 88. Chlorine consists of ³⁵Cl and ³⁷Cl in the ratio 3 : 1. What are the relative heights of the three peaks?",
+      "options": [
+        "1 : 2 : 1",
+        "9 : 6 : 1",
+        "3 : 3 : 1",
+        "3 : 1 : 1"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "With two chlorine atoms the probabilities follow (3 + 1)² = 9 + 6 + 1, so the peaks at 84, 86 and 88 are in the ratio 9 : 6 : 1. The 1 : 2 : 1 pattern is what two bromine atoms give, because ⁷⁹Br and ⁸¹Br are about equally abundant."
+    },
+    {
+      "id": "as-mass-spectrometry-06",
+      "type": "numeric",
+      "q": "A sample of boron has two isotopes: ¹⁰B with an abundance of 19.9 % and ¹¹B with an abundance of 80.1 %. Calculate the relative atomic mass of boron to 3 significant figures.",
+      "answer": 10.801,
+      "tolerance": 0.005,
+      "sf": 3,
+      "working": [
+        "Ar = Σ(mass × abundance) ÷ Σ(abundance)",
+        "Ar = (10 × 19.9 + 11 × 80.1) ÷ 100 = (199 + 881.1) ÷ 100",
+        "Ar = 10.8"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Multiply each mass number by its percentage abundance.",
+        "The answer must lie between 10 and 11, nearer to 11."
+      ],
+      "why": "The answer is a weighted mean, so it is nearer to the mass of the more abundant isotope. A value of 10.5, the simple average, ignores the abundances."
+    },
+    {
+      "id": "as-mass-spectrometry-07",
+      "type": "numeric",
+      "q": "The mass spectrum of magnesium shows peaks at m/z 24 (78.6 %), 25 (10.1 %) and 26 (11.3 %). Calculate the relative atomic mass of magnesium to 3 significant figures.",
+      "answer": 24.327,
+      "tolerance": 0.005,
+      "sf": 3,
+      "working": [
+        "24 × 78.6 = 1886.4; 25 × 10.1 = 252.5; 26 × 11.3 = 293.8",
+        "Sum = 1886.4 + 252.5 + 293.8 = 2432.7",
+        "Ar = 2432.7 ÷ 100.0 = 24.3"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "With three isotopes, add three products.",
+        "The abundances add up to 100, so divide by 100."
+      ],
+      "why": "The process is the same with three isotopes. A check: the result must be between 24 and 26, and close to 24 because ²⁴Mg is by far the most abundant."
+    },
+    {
+      "id": "as-mass-spectrometry-08",
+      "type": "numeric",
+      "q": "Copper has two isotopes, ⁶³Cu and ⁶⁵Cu, and a relative atomic mass of 63.5. Calculate the percentage abundance of ⁶³Cu.",
+      "answer": 75,
+      "unit": "%",
+      "tolerance": 0.01,
+      "working": [
+        "Let the abundance of ⁶³Cu be x %, so that of ⁶⁵Cu is (100 − x) %",
+        "63x + 65(100 − x) = 63.5 × 100 = 6350",
+        "6500 − 2x = 6350, so 2x = 150 and x = 75"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Let ⁶³Cu be x % and ⁶⁵Cu be 100 − x %.",
+        "Set up the weighted mean equal to 63.5 and solve for x."
+      ],
+      "why": "Reversing the weighted-mean calculation needs an equation in x. A quick check: 63.5 is a quarter of the way from 63 to 65 (0.5 ÷ 2), so ⁶⁵Cu is 25 % and ⁶³Cu is 75 %."
+    },
+    {
+      "id": "as-mass-spectrometry-09",
+      "type": "numeric",
+      "q": "In the mass spectrum of a hydrocarbon, the molecular ion peak at m/z 70 is 40.0 units high and the M+1 peak at m/z 71 is 2.2 units high. Use the fact that about 1.1 % of carbon atoms are ¹³C to calculate the number of carbon atoms in one molecule.",
+      "answer": 5,
+      "tolerance": 0.01,
+      "sf": 1,
+      "working": [
+        "Number of carbon atoms = (height of M+1 ÷ height of M) × (100 ÷ 1.1)",
+        "= (2.2 ÷ 40.0) × (100 ÷ 1.1) = 0.055 × 90.9",
+        "= 5.0, so there are 5 carbon atoms (the hydrocarbon is C₅H₁₀, Mr = 70)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The M+1 peak height is about 1.1 % of the M height for each carbon atom.",
+        "Divide the percentage height by 1.1."
+      ],
+      "why": "The M+1 : M ratio is 5.5 %, and each carbon contributes 1.1 %. The result must be a whole number; a value of 0.055 or 5.5 means the final step was missed."
+    },
+    {
+      "id": "as-mass-spectrometry-10",
+      "type": "short",
+      "q": "Describe the four main stages in the operation of a mass spectrometer.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Ionisation: the vaporised sample is bombarded with high-energy electrons, which knock out an electron to form positive ions.",
+          "any": [
+            "ionisation",
+            "ionised",
+            "bombard",
+            "electrons",
+            "positive ions"
+          ]
+        },
+        {
+          "text": "Acceleration: the positive ions are accelerated by an electric field.",
+          "any": [
+            "acceleration",
+            "accelerated",
+            "electric field"
+          ]
+        },
+        {
+          "text": "Deflection: a magnetic field deflects the ions, and the amount of deflection depends on the mass-to-charge (m/z) ratio.",
+          "any": [
+            "deflection",
+            "deflected",
+            "magnetic field",
+            "m/z",
+            "mass-to-charge",
+            "mass to charge"
+          ]
+        },
+        {
+          "text": "Detection: ions that arrive at the detector produce a current, which is proportional to the abundance of ions.",
+          "any": [
+            "detection",
+            "detector",
+            "current",
+            "abundance"
+          ]
+        }
+      ],
+      "model": "First the sample is vaporised and ionised by bombarding it with high-energy electrons, forming positive ions. The ions are then accelerated by an electric field. They pass through a magnetic field, which deflects them by an amount that depends on their mass-to-charge ratio. Finally, ions of the selected m/z reach the detector, which produces a current proportional to the number of ions.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for each stage, with the key action named. The most common omission is the dependence of deflection on m/z, and the fact that the instrument is kept under vacuum so that ions do not collide with air molecules is useful extra detail but is not one of the four mark points."
+    },
+    {
+      "id": "as-mass-spectrometry-11",
+      "type": "short",
+      "q": "A compound containing only carbon, hydrogen and chlorine has a mass spectrum with peaks at m/z 78 and 80 in the ratio 3 : 1, a base peak at m/z 43, and peaks at m/z 63 and 65 in the ratio 3 : 1. Deduce the molecular formula of the compound and explain the evidence from the peaks at 78 and 80, and at 43.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The pair of peaks two units apart with ratio 3 : 1 shows one chlorine atom (³⁵Cl and ³⁷Cl), so M = 78 for the compound containing ³⁵Cl.",
+          "any": [
+            "one chlorine",
+            "1 chlorine",
+            "³⁵cl",
+            "³⁷cl",
+            "3 : 1",
+            "3:1",
+            "chlorine"
+          ]
+        },
+        {
+          "text": "78 − 35 = 43, which is C₃H₇, so the molecular formula is C₃H₇Cl.",
+          "any": [
+            "c₃h₇cl",
+            "c₃h₇",
+            "78 - 35",
+            "78 − 35",
+            "43"
+          ]
+        },
+        {
+          "text": "The peak at m/z 43 is the fragment ion C₃H₇⁺, formed by loss of a chlorine atom (•Cl) from the molecular ion.",
+          "any": [
+            "c₃h₇⁺",
+            "loss of cl",
+            "loses cl",
+            "loss of a chlorine",
+            "lost cl",
+            "•cl",
+            "m − 35"
+          ]
+        }
+      ],
+      "model": "The peaks at 78 and 80 in a 3 : 1 ratio show that there is one chlorine atom, because ³⁵Cl and ³⁷Cl occur in that ratio. The molecular ion with ³⁵Cl is at 78, so the rest of the molecule has mass 78 − 35 = 43, which is C₃H₇, and the formula is C₃H₇Cl. The peak at 43 is C₃H₇⁺, formed when the molecular ion loses a chlorine atom, and the pair at 63 and 65 is the loss of •CH₃ from the molecular ion, leaving C₂H₄Cl⁺.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Chlorine is identified from the isotope pattern, the formula from the mass left after subtracting 35, and the fragment from the difference between M and the fragment peak. Writing the fragment without its + charge loses the third mark."
+    }
+  ]
+}

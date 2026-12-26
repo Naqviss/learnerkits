@@ -1,0 +1,398 @@
+{
+  "id": "phy-as-equilibrium",
+  "title": "Equilibrium of forces",
+  "level": "as",
+  "summary": "Apply the two conditions for equilibrium, force triangles and resolving, to solve problems with hanging signs, ladders, hinged beams and cables, and explain what makes an object stable.",
+  "sections": [
+    {
+      "heading": "The two conditions for equilibrium",
+      "body": "An object is in **equilibrium** when it has no tendency to accelerate, either along a line or round a turn. Two conditions must both be met for a rigid body acted on by forces in one plane:\n\n- the resultant force is zero, so the sum of the forces in any direction is zero (no linear acceleration)\n- the resultant moment is zero, so the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about that point (no angular acceleration)\n\nThe first condition on its own is not enough. A couple has zero resultant force but a turning effect, and a plank on a smooth table pushed by two equal and opposite forces at different points would spin.\n\nEquilibrium does not mean at rest. An object moving at constant velocity, such as a car at a steady speed on a straight road, is also in equilibrium. Static equilibrium, with no motion at all, applies to hanging signs, ladders and beams."
+    },
+    {
+      "heading": "Three forces and the force triangle",
+      "body": "When a body is in equilibrium under three forces that all act in one plane, two things are true.\n\nFirst, the vector sum of the forces is zero, so if you draw the three forces head to tail, they form a **closed triangle**. You can find an unknown force by drawing the triangle to scale and measuring it, or by calculation using Pythagoras, trigonometry or the sine rule. A test for any set of three forces: each one must be no greater than the sum of the other two, otherwise a triangle cannot be formed. Forces of 3.0 N, 4.0 N and 5.0 N can balance, but 3.0 N, 4.0 N and 8.0 N cannot, because 3.0 + 4.0 is less than 8.0.\n\nSecond, unless the forces are parallel, their **lines of action pass through a single point**. The reason is that, if you take moments about the point where two of the lines cross, those two forces have no moment about it, so the third must have none either, which means its line of action passes through that same point. This tells you the direction of an unknown force at a hinge or a ladder foot."
+    },
+    {
+      "heading": "Resolving forces: hanging signs and cables",
+      "body": "The most reliable method is to resolve. Pick two perpendicular directions, usually horizontal and vertical, and write that the sum of the components in each direction is zero. This gives two equations, enough to find two unknowns.\n\nConsider a sign of weight W hung from two cables, each making an angle θ with the horizontal. The cables are symmetrical so the two tensions T are equal. The horizontal components cancel. Vertically, the two upward components T sin θ together support the weight:\n\n**2T sin θ = W**\n\nso T = W ÷ (2 sin θ). Notice that as the cables get closer to horizontal, sin θ becomes small and the tension becomes very large, which is why a washing line or a power cable can never be pulled perfectly straight with a load in the middle. With θ = 30°, each tension equals W, and with θ = 10° it is nearly three times W.\n\nIf the cables are at different angles, the tensions are different. The horizontal components still balance, and the vertical components still add up to W, giving two simultaneous equations. A tension is always along the cable, away from the object, and a cable can pull but not push."
+    },
+    {
+      "heading": "Ladders against smooth walls",
+      "body": "A uniform ladder of weight W and length L rests with its top against a smooth vertical wall and its foot on rough ground, at an angle θ to the horizontal ground. Four forces act on it:\n\n- the weight W, acting down at the midpoint of the ladder\n- the normal reaction R from the wall, which is horizontal because the wall is smooth and has no friction to give\n- the normal reaction N from the ground, acting vertically upwards\n- the friction force F at the foot, which is horizontal and points towards the wall, opposing the tendency of the foot to slide away\n\nResolving vertically gives N = W, and resolving horizontally gives F = R. Take moments about the foot of the ladder, so N and F have no moment. The weight acts at a horizontal distance (L ÷ 2) cos θ from the foot and the wall's force R acts at a height L sin θ above it:\n\n**R × L sin θ = W × (L ÷ 2) cos θ**\n\nand so R = W ÷ (2 tan θ). The friction needed is F = R, so the ladder is safe only if the ground can supply this much. A steeper ladder (larger θ) needs less friction, which is why a ladder at a shallow angle slips. A climber adds a moment about the foot that grows as they climb, so the friction needed grows too."
+    },
+    {
+      "heading": "Hinged beams and cables",
+      "body": "A beam that is hinged to a wall, and held horizontal by a cable, is a standard problem. The hinge can provide a force in any direction, so it has two unknown components, one horizontal and one vertical. The way to deal with it is to take moments about the hinge first. The hinge force has no moment about its own position, so the only unknown in the moment equation is the tension in the cable. Then resolve horizontally and vertically to find the two components of the hinge force, and combine them with Pythagoras (and tan φ = vertical ÷ horizontal for the direction).\n\nFor a uniform beam of length L and weight W, held by a cable attached at the free end at an angle α to the beam, with a load w hanging from the free end, moments about the hinge give:\n\n**T sin α × L = W × (L ÷ 2) + w × L**\n\nOnly the component of the tension perpendicular to the beam, T sin α, has a moment about the hinge. If the cable is vertical, α is 90° and sin α = 1. If the cable is almost along the beam, α is small and the tension needs to be very large."
+    },
+    {
+      "heading": "Stability and the centre of gravity",
+      "body": "An object is in **stable equilibrium** if, after a small displacement, it returns to its original position. It is in unstable equilibrium if a small displacement makes it move further away, and in neutral equilibrium if it stays in its new position, like a ball on a flat table. For an object resting on a base, stability depends on the position of the centre of gravity relative to the base.\n\nWhen an object tilts about an edge, the weight acts at the centre of gravity and has a moment about that edge. While the vertical line through the centre of gravity falls inside the base, the moment of the weight about the tipping edge restores the object. Once the object is tilted so far that this line passes outside the edge, the moment of the weight turns it over and it topples. The angle at which this happens is the greater, and so the object is more stable, when:\n\n- the centre of gravity is low, and\n- the base is wide.\n\nThis is why racing cars are low and wide, why a heavy base on a lamp or a Bunsen burner makes it hard to knock over, and why a van with a heavy load on the roof is easier to topple than one with the same load on the floor."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A sign supported by two cables",
+      "problem": "A sign of mass 40 kg hangs from two identical cables that are attached to the same point on the sign. Each cable makes an angle of 30° with the horizontal. Calculate the tension in each cable (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Weight W = 40 × 9.81 = 392.4 N, acting downwards",
+        "By symmetry the two tensions T are equal, and their horizontal components cancel.",
+        "Resolve vertically: 2T sin 30° = W",
+        "2T × 0.50 = 392.4, so T = 392.4 N",
+        "Check: the tension equals the weight at 30°, which fits T = W ÷ (2 sin 30°) = W."
+      ],
+      "answer": "392 N in each cable"
+    },
+    {
+      "title": "A ladder leaning against a smooth wall",
+      "problem": "A uniform ladder of length 5.0 m and mass 20 kg rests with its top against a smooth vertical wall. It makes an angle of 60° with the horizontal ground. Calculate the force of the wall on the ladder, the friction at the foot and the ratio of the friction to the normal reaction of the ground (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Weight W = 20 × 9.81 = 196.2 N, acting at the midpoint of the ladder",
+        "Vertically: ground reaction N = W = 196.2 N",
+        "Moments about the foot: R × (5.0 sin 60°) = 196.2 × (2.5 cos 60°)",
+        "R × 4.330 = 196.2 × 1.25 = 245.25, so R = 56.6 N",
+        "Horizontally: friction F = R = 56.6 N",
+        "F ÷ N = 56.6 ÷ 196.2 = 0.29, so the ground must be rough enough to provide friction equal to 29 % of the normal reaction"
+      ],
+      "answer": "wall force 56.6 N, friction 56.6 N, ratio F ÷ N = 0.29"
+    }
+  ],
+  "mistakes": [
+    "Saying that a body is in equilibrium if the resultant force is zero. → The resultant moment must also be zero. A couple has zero resultant force and still turns the body.",
+    "Thinking equilibrium means the object is at rest. → An object moving at constant velocity is also in equilibrium. Static equilibrium is the special case of no motion.",
+    "Adding the magnitudes of forces at an angle, such as 3.0 N and 4.0 N at right angles making 7.0 N. → Forces are vectors. At right angles the resultant is √(3.0² + 4.0²) = 5.0 N, and the equilibrant has that size in the opposite direction.",
+    "Drawing the friction at the foot of a ladder pointing away from the wall. → The wall's horizontal push on the ladder points away from the wall, so the friction at the foot must point towards the wall to balance it.",
+    "Taking the force at a hinge as vertical only. → A hinge can supply a force in any direction. Take moments about the hinge to remove it, then resolve horizontally and vertically to find both of its components.",
+    "Using the full tension in a moment about a hinge when the cable is at an angle to the beam. → Only the component of the tension perpendicular to the beam has a moment. Use T sin α, or the perpendicular distance from the hinge to the cable."
+  ],
+  "glossary": [
+    {
+      "term": "equilibrium",
+      "definition": "The state of a body when the resultant force on it is zero and the resultant moment about any point is zero, so it has no linear or angular acceleration.",
+      "markScheme": "Give both conditions: resultant force zero and resultant moment zero. Giving only one loses the mark."
+    },
+    {
+      "term": "line of action",
+      "definition": "The straight line along which a force acts, passing through the point of application in the direction of the force.",
+      "markScheme": "Say it is the line along which the force acts. A moment is measured from the point to the line of action."
+    },
+    {
+      "term": "normal reaction",
+      "definition": "The contact force exerted by a surface on an object, perpendicular to the surface.",
+      "markScheme": "Say 'perpendicular to the surface'. Friction is the component parallel to the surface, and is not part of the normal reaction."
+    },
+    {
+      "term": "tension",
+      "definition": "The pulling force in a rope, string or cable, which acts along its length, away from the object that it supports.",
+      "markScheme": "Say that it acts along the cable and pulls. A cable cannot push, so a push is never a tension."
+    },
+    {
+      "term": "stable equilibrium",
+      "definition": "The state in which, after a small displacement, an object returns to its original position because the resultant force or moment acts to restore it.",
+      "markScheme": "Say that after a small displacement it returns to its original position. For a tilting object, add that the line of action of the weight falls inside the base."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-equilibrium-01",
+      "type": "mcq",
+      "q": "Which statement gives the conditions for a rigid body to be in equilibrium?",
+      "options": [
+        "The resultant force is zero, whatever the moments.",
+        "The resultant force is zero and the resultant moment about any point is zero.",
+        "The resultant moment about the centre of gravity is zero, whatever the forces.",
+        "The forces are all equal in size and opposite in direction."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A body must have no linear acceleration (zero resultant force) and no angular acceleration (zero resultant moment). A couple is a counter-example to the first alternative: the resultant force is zero, but the body turns. The condition that every force must be equal and opposite to another is much too restrictive and is not required."
+    },
+    {
+      "id": "phy-as-equilibrium-02",
+      "type": "mcq",
+      "q": "Which set of three forces, acting at a point in one plane, could be in equilibrium?",
+      "options": [
+        "3.0 N, 4.0 N and 5.0 N",
+        "2.0 N, 3.0 N and 7.0 N",
+        "1.0 N, 2.0 N and 4.0 N",
+        "5.0 N, 5.0 N and 11 N"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Think about the closed triangle made by the three force vectors.",
+        "Which side of a triangle can be longer than the sum of the other two?"
+      ],
+      "why": "Three forces can balance only if they form a closed triangle, so each must be no larger than the sum of the other two. 3.0 + 4.0 is greater than 5.0, so the triangle exists. In the other sets, the largest force is greater than the sum of the other two (2.0 + 3.0 < 7.0, 1.0 + 2.0 < 4.0, 5.0 + 5.0 < 11), so they cannot balance. The slip is to add all the numbers."
+    },
+    {
+      "id": "phy-as-equilibrium-03",
+      "type": "mcq",
+      "q": "A uniform ladder rests with its top against a smooth vertical wall and its foot on rough horizontal ground. Which describes the total force that the ground exerts on the ladder?",
+      "options": [
+        "Vertically upwards",
+        "Upwards and away from the wall",
+        "Upwards and towards the wall",
+        "Horizontally towards the wall"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "What is the direction of the force from a smooth wall on the ladder?",
+        "Which horizontal force must balance it?"
+      ],
+      "why": "The smooth wall pushes the ladder horizontally away from the wall, so the ground must provide an equal horizontal force towards the wall: friction. Together with the vertical normal reaction, the total force from the ground is upwards and towards the wall. Saying that it is vertically upwards forgets friction, and friction acting away from the wall would not balance the wall's push."
+    },
+    {
+      "id": "phy-as-equilibrium-04",
+      "type": "numeric",
+      "q": "Two forces of 3.0 N and 4.0 N act at a point at right angles to each other. Calculate the size of the third force that is needed to keep the point in equilibrium.",
+      "answer": 5.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The third force must be equal and opposite to the resultant of the other two",
+        "Resultant = √(3.0² + 4.0²) = √25",
+        "Third force = 5.0 N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What must the three forces form if they are in equilibrium?",
+        "Use Pythagoras for the resultant of two perpendicular forces."
+      ],
+      "why": "The equilibrant is equal in size and opposite in direction to the resultant of the other two forces. Adding the sizes gives 7.0 N, which treats the forces as if they were in the same direction."
+    },
+    {
+      "id": "phy-as-equilibrium-05",
+      "type": "numeric",
+      "q": "A sign of mass 25 kg hangs in equilibrium from two cables, each at an angle of 40° to the horizontal. Calculate the tension in each cable. Take g = 9.81 N kg⁻¹.",
+      "answer": 190.7706343,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Weight = 25 × 9.81 = 245.25 N",
+        "Vertical components support the weight: 2T sin 40° = 245.25",
+        "T = 245.25 ÷ (2 × 0.6428)",
+        "T = 191 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which component of each tension is vertical?",
+        "How many cables share the weight?"
+      ],
+      "why": "Resolve vertically, with two upward components. Forgetting the 2 (using one cable only) gives 382 N, and using cos instead of sin gives the wrong component: 160 N."
+    },
+    {
+      "id": "phy-as-equilibrium-06",
+      "type": "numeric",
+      "q": "A uniform horizontal beam of length 3.0 m and mass 12 kg is hinged to a wall at one end. A vertical cable is attached to the free end, and a load of mass 20 kg hangs from the free end. The beam is in equilibrium. Calculate the tension in the cable. Take g = 9.81 N kg⁻¹.",
+      "answer": 255.06,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Take moments about the hinge so the hinge force has no moment",
+        "Anticlockwise: T × 3.0",
+        "Clockwise: 12 × 9.81 × 1.5 + 20 × 9.81 × 3.0 = 765.2 N m",
+        "T = 765.2 ÷ 3.0 = 255 N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Choose the hinge as the point for moments.",
+        "Where does the weight of a uniform beam act?"
+      ],
+      "why": "The weight of the beam acts at its midpoint, 1.5 m from the hinge, and the load and cable both act at 3.0 m. Moments about the hinge remove the unknown hinge force. Placing the weight of the beam at the free end instead would give 314 N."
+    },
+    {
+      "id": "phy-as-equilibrium-07",
+      "type": "numeric",
+      "q": "A uniform horizontal beam of length 2.4 m and mass 15 kg is hinged to a wall. A cable joins the free end of the beam to the wall, above the hinge, and makes an angle of 35° with the beam. A load of mass 10 kg hangs from the free end. Calculate the tension in the cable. Take g = 9.81 N kg⁻¹.",
+      "answer": 299.3062286,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Moments about the hinge: only the component of T perpendicular to the beam has a moment: T sin 35° × 2.4",
+        "Clockwise moments: 15 × 9.81 × 1.2 + 10 × 9.81 × 2.4 = 412.0 N m",
+        "T sin 35° × 2.4 = 412.0",
+        "T = 412.0 ÷ (2.4 × 0.5736) = 299 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Take moments about the hinge.",
+        "Which component of the tension is perpendicular to the beam?",
+        "Add the moments of the beam's weight and the load."
+      ],
+      "why": "The angled cable has a perpendicular component T sin 35° that produces the moment. Using the whole tension would give only 172 N, which is too small. Taking moments about the hinge removes the unknown hinge force."
+    },
+    {
+      "id": "phy-as-equilibrium-08",
+      "type": "numeric",
+      "q": "A uniform ladder of length 4.0 m and mass 15 kg rests against a smooth vertical wall at an angle of 70° to the horizontal ground. Calculate the friction force at the foot of the ladder. Take g = 9.81 N kg⁻¹.",
+      "answer": 26.77910999,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Weight = 15 × 9.81 = 147.15 N, acting at the midpoint",
+        "Moments about the foot: R × 4.0 sin 70° = 147.15 × 2.0 cos 70°",
+        "R = 147.15 ÷ (2 tan 70°) = 26.8 N",
+        "Horizontally: friction = R = 26.8 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Choose the foot of the ladder for moments.",
+        "The wall force is horizontal; write down its perpendicular distance from the foot.",
+        "Horizontal forces must balance."
+      ],
+      "why": "Taking moments about the foot removes the ground reaction and the friction. The wall force is horizontal because the wall is smooth, and it equals the friction at the foot. Using 70° as the angle with the vertical would give 202 N, which is much too large."
+    },
+    {
+      "id": "phy-as-equilibrium-09",
+      "type": "short",
+      "q": "A lorry carries the same load once on the floor of the trailer and once on the roof. The road slopes sideways, so the lorry is tilted. Explain why the lorry is more likely to topple over when the load is on the roof.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Putting the load on the roof raises the centre of gravity of the lorry.",
+          "any": [
+            "raises the centre of gravity",
+            "higher centre of gravity",
+            "centre of gravity is higher",
+            "centre of gravity higher",
+            "raised centre of gravity",
+            "higher centre of mass"
+          ]
+        },
+        {
+          "text": "The lorry tips when the vertical line through the centre of gravity passes outside the wheels (the tipping edge), and with a higher centre of gravity this happens at a smaller tilt.",
+          "any": [
+            "outside the base",
+            "outside the wheels",
+            "outside the edge",
+            "line of action of the weight",
+            "vertical line",
+            "smaller tilt",
+            "smaller angle",
+            "less tilt"
+          ]
+        },
+        {
+          "text": "Then the moment of the weight about the tipping edge turns the lorry over rather than back.",
+          "any": [
+            "moment of the weight",
+            "weight has a moment",
+            "turns the lorry over",
+            "turns it over",
+            "overturn",
+            "turning effect",
+            "tips over",
+            "moment about"
+          ]
+        }
+      ],
+      "model": "The load on the roof raises the centre of gravity of the lorry. A smaller tilt is then enough for the vertical line through the centre of gravity to fall outside the line of the wheels. The weight then has a moment about the tipping edge that turns the lorry over instead of restoring it.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas are needed: the centre of gravity is higher, the weight line passes outside the base at a smaller angle, and the moment of the weight about the tipping edge turns the lorry over. 'It is top-heavy' is not enough."
+    },
+    {
+      "id": "phy-as-equilibrium-10",
+      "type": "short",
+      "q": "Three non-parallel forces act on a rigid body in equilibrium. Explain why the lines of action of the three forces must pass through a single point.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Take moments about the point where the lines of action of two of the forces cross: these two forces have zero moment about that point.",
+          "any": [
+            "moments about",
+            "two forces",
+            "cross",
+            "intersect",
+            "meet",
+            "zero moment",
+            "no moment"
+          ]
+        },
+        {
+          "text": "The resultant moment must be zero for equilibrium, so the third force must have zero moment too, so its line of action passes through the same point.",
+          "any": [
+            "third force",
+            "line of action",
+            "passes through",
+            "also zero moment",
+            "must be zero",
+            "resultant moment is zero",
+            "no resultant moment"
+          ]
+        }
+      ],
+      "model": "Take moments about the point where the lines of action of two of the forces meet. Those two forces have no moment about this point. For equilibrium the total moment must be zero, so the third force must also have zero moment about the point, which means that its line of action passes through it.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The argument needs the choice of the point where two lines cross, and the conclusion that the third force must have no moment about it. Saying that the lines 'just meet' without giving the argument earns no marks."
+    },
+    {
+      "id": "phy-as-equilibrium-11",
+      "type": "short",
+      "q": "A sign hangs from two cables. Explain why the tension in each cable is greater when the cables are nearly horizontal than when they are steeply inclined, even though the weight of the sign is the same.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The vertical components of the two tensions together must equal the weight, 2T sin θ = W.",
+          "any": [
+            "vertical component",
+            "vertical components",
+            "2t sin",
+            "2t sinθ",
+            "sin θ",
+            "upward component",
+            "components"
+          ]
+        },
+        {
+          "text": "When θ is small, sin θ is small, so T = W ÷ 2 sin θ must be large to supply the same vertical force.",
+          "any": [
+            "small angle",
+            "sin θ is small",
+            "small component",
+            "sin is small",
+            "larger tension",
+            "greater tension",
+            "very large",
+            "bigger tension"
+          ]
+        }
+      ],
+      "model": "The two cables together must provide an upward force equal to the weight, so 2T sin θ = W. When the cables are nearly horizontal, θ is small and sin θ is small, so each tension has to be large for its vertical component to be big enough to support the weight.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the vertical balance to the angle: T = W ÷ (2 sin θ). A cable can never be pulled perfectly horizontal while carrying a weight, because that would need an infinite tension."
+    }
+  ]
+}

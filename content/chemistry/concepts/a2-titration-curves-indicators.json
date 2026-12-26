@@ -1,0 +1,406 @@
+{
+  "id": "a2-titration-curves-indicators",
+  "title": "Titration curves and indicators",
+  "level": "a2",
+  "summary": "Describe and interpret pH curves for strong and weak acids and bases, find pKa from the half-equivalence point, and choose a suitable indicator from the steep part of the curve.",
+  "sections": [
+    {
+      "heading": "Reading a titration curve",
+      "body": "A pH curve plots the pH of the solution in the flask (vertical axis) against the volume of the solution added from the burette (horizontal axis). Its shape tells you the strength of the acid and the base, the volume at which the reaction is complete, and the pKa of a weak acid.\n\nThe **equivalence point** is the volume at which the acid and the base have been mixed in exactly the proportions in the balanced equation. On the curve it is in the middle of the near-vertical section, where a tiny addition of titrant, a single drop, changes the pH by several units. The **end-point** is where the indicator changes colour. A good titration is one where the two coincide closely.\n\nAll the curves in this lesson describe the addition of 0.100 mol dm⁻³ alkali or acid from a burette into 25.0 cm³ of a 0.100 mol dm⁻³ solution in the flask, so the equivalence point is at 25.0 cm³. A curve has four regions: an initial pH set by the solution in the flask, a gradual change as the reaction proceeds, a steep rise or fall around the equivalence point, and a flat portion at the end, where the pH is controlled by the excess of the solution added. To find the equivalence volume from a graph, take the midpoint of the steep section."
+    },
+    {
+      "heading": "The four types of curve",
+      "body": "**Strong acid with strong base** (HCl in the flask, NaOH added). The curve starts at pH 1.00 and rises very slowly: pH 1.37 after 10.0 cm³, and 1.95 after 20.0 cm³. Near the end it accelerates: pH 2.69 after 24.0 cm³ and 3.70 after 24.9 cm³. Then comes a vertical section, with pH 7.00 at 25.0 cm³ and pH 10.30 at 25.1 cm³. After that it levels off, at 11.96 after 30.0 cm³ and approaching 13 for excess 0.100 mol dm⁻³ NaOH. The equivalence pH is 7.\n\n**Weak acid with strong base** (ethanoic acid in the flask, NaOH added). It starts higher, at about pH 2.9. It rises quickly at first and then flattens into a buffer region, passing pH 4.16 after 5.0 cm³, pH 4.76 (equal to the pKa) after 12.5 cm³ and pH 5.36 after 20.0 cm³. The vertical section is shorter and starts higher, from about pH 7.2 at 24.9 cm³ to pH 10.3 at 25.1 cm³, with the equivalence point at pH 8.73. After that it looks the same as the strong acid and strong base curve.\n\n**Strong acid with weak base** (HCl in the flask, ammonia solution added). It starts at pH 1 and follows the strong acid curve up to 24.9 cm³ (pH 3.70). The vertical section runs from about pH 3.7 to about pH 6.9 at 25.1 cm³, with the equivalence point at pH 5.28. It then flattens in a buffer region of ammonia and ammonium ions, pH 8.55 after 30.0 cm³.\n\n**Weak acid with weak base** (ethanoic acid with ammonia). The pH rises gradually and there is no vertical section. Around the equivalence point the pH changes by only about one or two units over several cm³, so no indicator gives a sharp end-point, and a pH meter or a conductivity probe must be used instead."
+    },
+    {
+      "heading": "Why the equivalence point is not always at pH 7",
+      "body": "At the equivalence point for a strong acid and a strong base, the flask contains only a neutral salt (NaCl) and water, so the pH is 7.00 at 298 K. When one of the two is weak, the salt that is formed reacts with water.\n\n- **Weak acid and strong base:** the salt contains ethanoate ions, the conjugate base of a weak acid. They accept protons from water: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. The solution is alkaline at the equivalence point. For 0.0500 mol dm⁻³ ethanoate (the concentration after the 25.0 cm³ of acid and 25.0 cm³ of alkali are combined), the expression Kb = Kw ÷ Ka = 5.75 × 10⁻¹⁰ gives [OH⁻] = √(5.75 × 10⁻¹⁰ × 0.0500) = 5.36 × 10⁻⁶ mol dm⁻³, pOH = 5.27 and pH = 8.73.\n- **Strong acid and weak base:** the salt contains ammonium ions, the conjugate acid of a weak base. They donate protons to water: NH₄⁺ ⇌ NH₃ + H⁺. The solution is acidic at the equivalence point. With 0.0500 mol dm⁻³ NH₄⁺ and Ka = 5.6 × 10⁻¹⁰ mol dm⁻³, [H⁺] = √(5.6 × 10⁻¹⁰ × 0.0500) = 5.3 × 10⁻⁶ mol dm⁻³, and pH = 5.28.\n\nThe equivalence pH is a good way to identify a curve. Chloride ions, the conjugate base of the strong acid HCl, do not react with water to any significant extent, so they do not contribute to the pH."
+    },
+    {
+      "heading": "The buffer region and the half-equivalence point",
+      "body": "When a weak acid is being titrated with a strong base, the region before the steep rise contains both unreacted acid (HA) and its salt (A⁻). This is a buffer solution, and so the pH changes slowly there. The pH in this region is given by pH = pKa + log([A⁻] ÷ [HA]).\n\nAt the **half-equivalence point**, exactly half of the acid has been converted to its salt. Then [A⁻] = [HA], the log term is zero, and **pH = pKa**. This gives a direct way to find Ka from a graph or from experimental data:\n\n- Find the equivalence volume from the middle of the steep section.\n- Halve it to find the half-equivalence volume.\n- Read the pH at that volume. This is the pKa, and Ka = 10⁻pKa.\n\nFor example, if the steep section is centred on 22.50 cm³, the pH at 11.25 cm³ is the pKa. If it reads 4.20, Ka = 10⁻⁴.²⁰ = 6.3 × 10⁻⁵ mol dm⁻³. Note that the half-equivalence point is half the **volume**, and not half the pH.\n\nThe curve is flattest at the half-equivalence point, so this is where the buffer is the most effective at resisting change in pH. A strong acid curve has no such flat region, because a strong acid has no buffer region: it is completely dissociated."
+    },
+    {
+      "heading": "How indicators work",
+      "body": "An acid-base indicator is a weak acid, HIn, in which the acid and its conjugate base have different colours:\n\nHIn ⇌ H⁺ + In⁻\n\nIn acid solution, the equilibrium is pushed to the left and the solution shows the colour of HIn. In alkaline solution, the equilibrium moves to the right and the colour is that of In⁻. The colour changes across a range of about two pH units centred on the pH at which [HIn] = [In⁻], where pH = pKin. The three indicators that you should know are:\n\n- **Methyl orange:** red in acid, yellow in alkali, changes from about pH 3.1 to 4.4 (orange in between).\n- **Bromothymol blue:** yellow in acid, blue in alkali, changes from about pH 6.0 to 7.6 (green in between).\n- **Phenolphthalein:** colourless in acid, pink in alkali, changes from about pH 8.3 to 10.0.\n\nOnly a few drops of indicator are used. It is itself a weak acid, so a large amount would react with the alkali and affect the result."
+    },
+    {
+      "heading": "Choosing an indicator",
+      "body": "The rule is that the colour-change range of the indicator must lie entirely within the steep part of the curve, so that a single drop of titrant changes the colour fully. Then the end-point matches the equivalence point to within one drop.\n\n- **Strong acid with strong base** (steep from about pH 3.7 to 10.3): all three indicators change colour within the vertical section, so any can be used, although methyl orange or bromothymol blue are common because their colour changes are easy to see.\n- **Weak acid with strong base** (steep from about pH 7.2 to 10.3): phenolphthalein is suitable, because its range of 8.3 to 10.0 falls in the steep section. Methyl orange is not suitable because it changes at pH 3.1 to 4.4, in the buffer region, when only about 2% to 30% of the acid has been neutralised. Bromothymol blue begins to change before the steep part and gives a gradual end-point.\n- **Strong acid with weak base** (steep from about pH 3.7 to 6.9): methyl orange is suitable, with a range of 3.1 to 4.4. Phenolphthalein is not suitable, since it does not begin to turn pink until about 3 cm³ of excess ammonia has been added, well beyond the equivalence point.\n- **Weak acid with weak base:** there is no steep section, so no indicator is suitable.\n\nIn an exam, a good justification uses numbers: give the pH range of the steep section, give the colour-change range of the indicator, and show that one lies within the other. An unsuitable indicator causes errors because the colour changes gradually over several cm³ instead of at once, so the end-point is imprecise or reached at the wrong volume."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding Ka and the concentration from a titration curve",
+      "problem": "25.0 cm³ of a weak monobasic acid HA is titrated with 0.100 mol dm⁻³ sodium hydroxide. The steep section is centred on 20.0 cm³, and the pH after 10.0 cm³ has been added is 4.85. Calculate the concentration of the acid and its Ka.",
+      "steps": [
+        "The equivalence volume is 20.0 cm³, so n(NaOH) = 0.100 × 0.0200 = 2.00 × 10⁻³ mol and n(HA) = 2.00 × 10⁻³ mol (1 : 1)",
+        "[HA] = 2.00 × 10⁻³ ÷ 0.0250 = 0.0800 mol dm⁻³",
+        "10.0 cm³ is half of 20.0 cm³, so this is the half-equivalence point and pH = pKa = 4.85",
+        "Ka = 10⁻⁴.⁸⁵ = 1.41 × 10⁻⁵ mol dm⁻³"
+      ],
+      "answer": "[HA] = 0.0800 mol dm⁻³; Ka = 1.41 × 10⁻⁵ mol dm⁻³"
+    },
+    {
+      "title": "Justifying the choice of indicator",
+      "problem": "0.100 mol dm⁻³ sodium hydroxide is added to 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid. The pH is 7.16 after 24.90 cm³, 8.73 at 25.00 cm³ and 10.30 after 25.10 cm³. Which of methyl orange (3.1 to 4.4), bromothymol blue (6.0 to 7.6) and phenolphthalein (8.3 to 10.0) is most suitable?",
+      "steps": [
+        "The steep section runs from about pH 7.2 to 10.3 over the last 0.2 cm³",
+        "Phenolphthalein changes from pH 8.3 to 10.0, which lies completely within the steep section, so one drop gives a full colour change at the equivalence point",
+        "Methyl orange changes at pH 3.1 to 4.4, which is in the buffer region, long before the equivalence point",
+        "Bromothymol blue changes at pH 6.0 to 7.6, which starts below the steep section, so the change would be gradual and early",
+        "The most suitable indicator is phenolphthalein (colourless to pink)"
+      ],
+      "answer": "Phenolphthalein"
+    }
+  ],
+  "mistakes": [
+    "Saying that the equivalence point is always at pH 7. → This is true only for a strong acid with a strong base. A weak acid with a strong base has an equivalence pH above 7 (about 8.7 for ethanoic acid), and a strong acid with a weak base has one below 7 (about 5.3 for ammonia).",
+    "Using 'end-point' and 'equivalence point' as if they meant the same thing. → The equivalence point is where the reactants are in the exact ratio of the equation. The end-point is where the indicator changes colour. A suitable indicator makes them coincide.",
+    "Choosing an indicator because its pKin is close to 7. → The indicator must change colour within the steep part of the particular curve, so use the pH range of the steep section and the range of the indicator.",
+    "Reading the pKa at half of the equivalence pH, or at the middle of the buffer region. → Find the equivalence volume from the middle of the steep section, halve the volume, and read the pH at that volume.",
+    "Drawing a weak acid curve that begins at pH 1 or that has no buffer region. → A weak acid at 0.100 mol dm⁻³ starts at about pH 3 and rises in a flat buffer region, where pH = pKa at half the equivalence volume.",
+    "Adding a large amount of indicator. → Indicators are weak acids, so a large amount reacts with the alkali. A few drops are enough."
+  ],
+  "glossary": [
+    {
+      "term": "equivalence point",
+      "definition": "The point in a titration where the acid and base have reacted in exactly the proportions of the balanced equation.",
+      "markScheme": "Say that the amounts of acid and alkali are in the ratio of the balanced equation. It is the middle of the vertical section of the curve."
+    },
+    {
+      "term": "end-point",
+      "definition": "The point in a titration at which the indicator changes colour.",
+      "markScheme": "State that this is the colour change of the indicator. A suitable indicator gives an end-point that matches the equivalence point."
+    },
+    {
+      "term": "half-equivalence point",
+      "definition": "The point at which half of the weak acid has been neutralised, so [HA] = [A⁻] and pH = pKa.",
+      "markScheme": "Give the condition [HA] = [A⁻] and the result pH = pKa. It occurs at half of the volume needed to reach the equivalence point."
+    },
+    {
+      "term": "buffer region",
+      "definition": "The portion of the titration curve before the steep rise for a weak acid or weak base, where the solution contains the weak acid and its salt (or the weak base and its salt) and the pH changes slowly.",
+      "markScheme": "Mention the two components in the flask and that the pH changes only slightly with added titrant."
+    },
+    {
+      "term": "acid-base indicator",
+      "definition": "A weak acid whose undissociated form and conjugate base have different colours, so that its colour changes over a narrow range of pH.",
+      "markScheme": "Say that it is a weak acid, give the two colours and say that it changes colour over a range of about two pH units centred on its pKin."
+    },
+    {
+      "term": "steep section (vertical portion)",
+      "definition": "The part of a titration curve around the equivalence point where a very small volume of titrant changes the pH by several units.",
+      "markScheme": "Quote the range of pH of the steep section when justifying an indicator, and say that the indicator's colour-change range must lie within it."
+    }
+  ],
+  "practical": {
+    "title": "Plotting a pH curve with a pH meter",
+    "steps": [
+      {
+        "do": "Calibrate the pH meter with buffer solutions of known pH, for example pH 4, 7 and 10, rinsing the probe with distilled water between each.",
+        "why": "The reading is only reliable if the meter has been checked against standards that bracket the pH range of the titration."
+      },
+      {
+        "do": "Pipette 25.0 cm³ of the acid into a beaker, put in the probe so that the bulb is submerged, and record the starting pH.",
+        "why": "The pH at zero titrant is the starting point of the curve and shows whether the acid is strong or weak."
+      },
+      {
+        "do": "Add the alkali from the burette in 2.0 cm³ portions, stirring and recording the pH each time. Change to 0.1 cm³ portions when the pH begins to rise quickly.",
+        "why": "Small additions near the equivalence point reveal the steep section accurately, and large additions elsewhere save time."
+      },
+      {
+        "do": "Carry on adding about 10 cm³ beyond the steep section, and then plot pH against volume added.",
+        "why": "The flat region at the end confirms that the curve has levelled off, and the full curve allows the equivalence volume and half-equivalence pH to be read."
+      },
+      {
+        "do": "Find the equivalence volume as the midpoint of the vertical section, and read the pH at half of that volume.",
+        "why": "The pH at the half-equivalence point is the pKa of a weak acid, which gives Ka."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-titration-curves-indicators-01",
+      "type": "mcq",
+      "q": "Ethanoic acid is titrated with sodium hydroxide solution. Which indicator is most suitable for finding the end-point?",
+      "options": [
+        "Methyl orange",
+        "Bromothymol blue",
+        "Universal indicator",
+        "Phenolphthalein"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The equivalence point is at about pH 8.7, and the steep section runs from about pH 7 to 10, which contains the colour-change range of phenolphthalein (8.3 to 10.0). Bromothymol blue is tempting because of pH 7, but its range is mostly below the steep part. Methyl orange changes in the buffer region, and universal indicator changes colour gradually through many shades."
+    },
+    {
+      "id": "a2-titration-curves-indicators-02",
+      "type": "numeric",
+      "q": "25.0 cm³ of hydrochloric acid is neutralised by 18.40 cm³ of 0.0850 mol dm⁻³ sodium hydroxide at the equivalence point of a titration. Calculate the concentration of the hydrochloric acid, in mol dm⁻³.",
+      "answer": 0.06256,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(NaOH) = 0.0850 × 18.40 ÷ 1000 = 1.564 × 10⁻³ mol",
+        "HCl + NaOH → NaCl + H₂O, so n(HCl) = 1.564 × 10⁻³ mol",
+        "[HCl] = 1.564 × 10⁻³ ÷ 0.0250 = 0.0626 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "At the equivalence point, the moles of acid equal the moles of alkali for a 1 : 1 reaction. The concentration is found by dividing by the 25.0 cm³ volume of acid in the flask. Dividing by 18.40 cm³ instead gives 0.085, which is just the concentration of the alkali.",
+      "hints": [
+        "Moles of NaOH first.",
+        "Use the 1 : 1 ratio and divide by the volume of acid."
+      ]
+    },
+    {
+      "id": "a2-titration-curves-indicators-03",
+      "type": "mcq",
+      "q": "A titration curve starts at pH 2.9 and rises gradually through a flat region around pH 4 to 5. Then there is a near-vertical rise from about pH 7.5 to 10.5, and finally the curve levels off at about pH 12.8. Which acid and base were used?",
+      "options": [
+        "A weak acid in the flask and a strong base added",
+        "A strong acid in the flask and a strong base added",
+        "A strong acid in the flask and a weak base added",
+        "A weak acid in the flask and a weak base added"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A starting pH of 2.9 for a 0.1 mol dm⁻³ acid shows that the acid is weak, and the final pH of nearly 13 shows that the base is strong. The flat region is the buffer region of a weak acid, and the vertical section above pH 7 shows that the equivalence point is alkaline. A strong acid would start at about pH 1, and a weak base could not take the pH up to 12.8."
+    },
+    {
+      "id": "a2-titration-curves-indicators-04",
+      "type": "numeric",
+      "q": "25.0 cm³ of a weak monobasic acid HA is titrated with 0.100 mol dm⁻³ sodium hydroxide. The steep section of the curve is centred on 22.50 cm³, and the pH after 11.25 cm³ is 4.20. Calculate Ka for HA, giving your answer in standard form such as 2.4e-8.",
+      "answer": 6.309573445e-05,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "The equivalence volume is 22.50 cm³, so 11.25 cm³ is the half-equivalence point",
+        "At this point [HA] = [A⁻], so pH = pKa = 4.20",
+        "Ka = 10⁻⁴.²⁰ = 6.3 × 10⁻⁵ mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The half-equivalence volume is half of the equivalence volume, 11.25 cm³, and the pH there equals pKa. Ka is the antilog of −pKa. Using the pH at 22.50 cm³, the equivalence point, would instead give a value linked to the salt, not to the acid.",
+      "hints": [
+        "What is the relationship between pH and pKa at half-equivalence?",
+        "Ka = 10⁻pKa."
+      ]
+    },
+    {
+      "id": "a2-titration-curves-indicators-05",
+      "type": "mcq",
+      "q": "Why is the pH of the solution at the equivalence point below 7 when hydrochloric acid is titrated with ammonia solution?",
+      "options": [
+        "Some hydrochloric acid is always left unreacted, because ammonia is a weak base",
+        "Ammonia is a weaker base than sodium hydroxide, so the reaction is incomplete at the equivalence point",
+        "Ammonium ions in the solution partly dissociate, NH₄⁺ ⇌ NH₃ + H⁺, releasing H⁺",
+        "Chloride ions react with water to form hydrochloric acid and hydroxide ions"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At the equivalence point, all the acid has reacted and the solution contains NH₄⁺ and Cl⁻. The ammonium ion is the conjugate acid of a weak base, so it releases H⁺, giving a pH of about 5.3. Chloride is the conjugate base of a strong acid, so it does not react with water. Ammonia reacts completely with HCl, even though it is a weak base."
+    },
+    {
+      "id": "a2-titration-curves-indicators-06",
+      "type": "short",
+      "q": "Describe the shape of the pH curve when 0.100 mol dm⁻³ sodium hydroxide is added from a burette to 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The curve starts at a pH of about 3 (not 1) and rises gradually through a flat buffer region.",
+          "any": [
+            "about 3",
+            "ph 3",
+            "buffer",
+            "flat",
+            "gradual",
+            "2.9",
+            "2.88"
+          ]
+        },
+        {
+          "text": "There is a near-vertical rise at 25 cm³ of sodium hydroxide, from about pH 7 to about pH 10, and the equivalence point is above pH 7 (about 8.7).",
+          "any": [
+            "25 cm",
+            "vertical",
+            "steep",
+            "8.7",
+            "above 7",
+            "alkaline"
+          ]
+        },
+        {
+          "text": "After the vertical section, the pH levels off at about 12 to 13.",
+          "any": [
+            "levels off",
+            "flattens",
+            "12",
+            "13",
+            "plateau"
+          ]
+        }
+      ],
+      "model": "The curve starts at about pH 3 and rises gradually through a flat buffer region, where the pH is 4.76 after 12.5 cm³ has been added. It then rises almost vertically at 25 cm³, from about pH 7 to about pH 10, with the equivalence point at about pH 8.7. Beyond this, the curve levels off at a pH of about 12 to 13.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Use numbers when you describe a curve: the starting pH, the volume at the vertical section and the range of pH covered, and the final pH. Starting at pH 1 or placing the equivalence point at pH 7 shows that the acid has been treated as strong."
+    },
+    {
+      "id": "a2-titration-curves-indicators-07",
+      "type": "short",
+      "q": "Explain why there is no suitable indicator for the titration of ethanoic acid with ammonia solution.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The pH curve has no vertical (steep) section; the pH changes gradually around the equivalence point.",
+          "any": [
+            "no vertical",
+            "no steep",
+            "gradual",
+            "no sharp",
+            "no rapid"
+          ]
+        },
+        {
+          "text": "Every indicator changes colour gradually over about two pH units, which takes several cm³ of titrant, so the end-point cannot be identified precisely.",
+          "any": [
+            "several",
+            "gradual",
+            "range",
+            "not sharp",
+            "imprecise",
+            "cm"
+          ]
+        }
+      ],
+      "model": "When both the acid and the base are weak, the pH changes gradually around the equivalence point and there is no steep section. An indicator changes colour over a range of about two pH units, which would take several cm³ of titrant, so the end-point is not sharp and cannot be used to find the equivalence volume. A pH meter or a conductivity probe can be used.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the lack of a steep section to the gradual colour change of the indicator. Saying only that the indicator 'does not work' is not enough."
+    },
+    {
+      "id": "a2-titration-curves-indicators-08",
+      "type": "numeric",
+      "q": "25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (Ka = 1.74 × 10⁻⁵ mol dm⁻³) is titrated with 0.100 mol dm⁻³ sodium hydroxide. Calculate the pH after 24.90 cm³ of sodium hydroxide has been added. Give your answer to two decimal places.",
+      "answer": 7.155650099,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(CH₃COOH) at the start = 0.100 × 0.0250 = 2.50 × 10⁻³ mol and n(OH⁻) added = 0.100 × 0.02490 = 2.49 × 10⁻³ mol",
+        "n(CH₃COO⁻) = 2.49 × 10⁻³ mol and n(CH₃COOH) left = 1.0 × 10⁻⁵ mol",
+        "pH = pKa + log(2.49 × 10⁻³ ÷ 1.0 × 10⁻⁵) = 4.76 + log(249) = 4.76 + 2.40 = 7.16"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Just before the equivalence point the solution is still a buffer, so the Henderson-Hasselbalch relationship applies, with only 1.0 × 10⁻⁵ mol of acid remaining. The pH is 7.16, which is near the start of the steep section. Treating ethanoic acid as a strong acid, as in the hydrochloric acid curve, would wrongly give 3.70 at this point.",
+      "hints": [
+        "Is the solution still a buffer?",
+        "Work in moles to find the amounts of acid and salt."
+      ]
+    },
+    {
+      "id": "a2-titration-curves-indicators-09",
+      "type": "numeric",
+      "q": "25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid is exactly neutralised by 25.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide. Calculate the pH at the equivalence point. (Ka of ethanoic acid = 1.74 × 10⁻⁵ mol dm⁻³; Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶) Give your answer to two decimal places.",
+      "answer": 8.729210378,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "After mixing, [CH₃COO⁻] = 2.50 × 10⁻³ mol ÷ 0.0500 dm³ = 0.0500 mol dm⁻³",
+        "Kb = Kw ÷ Ka = 1.00 × 10⁻¹⁴ ÷ 1.74 × 10⁻⁵ = 5.75 × 10⁻¹⁰ mol dm⁻³, so [OH⁻] = √(5.75 × 10⁻¹⁰ × 0.0500) = 5.36 × 10⁻⁶ mol dm⁻³",
+        "pOH = 5.27, so pH = 14.00 − 5.27 = 8.73"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "At the equivalence point the solution contains only the ethanoate ion, a weak base, and its concentration is halved by the mixing. The answer, 8.73, is above 7, as expected for a weak acid with a strong base. Forgetting the dilution to 50.0 cm³ would give [CH₃COO⁻] = 0.100 and pH 8.88.",
+      "hints": [
+        "The salt is a weak base, so find [OH⁻] first.",
+        "What is the concentration of ethanoate after mixing?"
+      ]
+    },
+    {
+      "id": "a2-titration-curves-indicators-10",
+      "type": "mcq",
+      "q": "Methyl orange (colour change from pH 3.1 to 4.4) is used by mistake as the indicator when 0.100 mol dm⁻³ ethanoic acid is titrated with 0.100 mol dm⁻³ sodium hydroxide. What is the most likely result?",
+      "options": [
+        "The colour change is sharp at the equivalence point, but the end-point colour is orange instead of yellow",
+        "The colour change is gradual and complete long before the equivalence point, so the titre is much too small",
+        "The colour change happens after the equivalence point, so the titre is too large",
+        "The indicator never changes colour, because ethanoic acid is too weak to affect it"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Between pH 3.1 and 4.4, only about 2% to 30% of the ethanoic acid has been neutralised, so the colour has finished changing after about 7.6 cm³ of the 25.0 cm³ needed. The change is spread over several cm³. The equivalence point at pH 8.7 is far above the indicator's range, so the colour change cannot occur after it.",
+      "hints": [
+        "Where on the curve is the pH 3.1 to 4.4 region for ethanoic acid?"
+      ]
+    },
+    {
+      "id": "a2-titration-curves-indicators-11",
+      "type": "short",
+      "q": "Explain why methyl orange, but not phenolphthalein, is a suitable indicator for the titration of hydrochloric acid with ammonia solution.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The steep section of the curve runs from about pH 3.7 to about pH 6.9, and the equivalence point is at about pH 5.3 (below 7).",
+          "any": [
+            "3.7",
+            "6.9",
+            "5.3",
+            "below 7",
+            "steep",
+            "acidic"
+          ]
+        },
+        {
+          "text": "The colour-change range of methyl orange (3.1 to 4.4) overlaps the lower part of the steep section (3.7 to 4.4), so one drop gives the colour change close to the equivalence point.",
+          "any": [
+            "3.1",
+            "4.4",
+            "within",
+            "range",
+            "lies in"
+          ]
+        },
+        {
+          "text": "Phenolphthalein changes at pH 8.3 to 10.0, which is above the steep section, so it would not change until excess ammonia has been added well after the equivalence point.",
+          "any": [
+            "8.3",
+            "10",
+            "above",
+            "after",
+            "excess",
+            "beyond"
+          ]
+        }
+      ],
+      "model": "The equivalence point is at about pH 5.3, because ammonium ions make the solution acidic, and the steep section runs from about pH 3.7 to 6.9. Methyl orange changes colour between pH 3.1 and 4.4, overlaps the lower part of the steep section, so one drop gives a sharp colour change close to the equivalence point. Phenolphthalein changes between pH 8.3 and 10.0, which is above the steep section, so it would change colour only after a large excess of ammonia solution has been added.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Numbers are needed: the range of the steep section against the colour-change range of each indicator. Saying that 'methyl orange is for acids and phenolphthalein is for alkalis' does not earn marks."
+    }
+  ]
+}

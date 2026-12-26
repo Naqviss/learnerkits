@@ -1,0 +1,342 @@
+{
+  "id": "phy-doppler-effect-intro",
+  "title": "The Doppler effect (introduction)",
+  "level": "igcse",
+  "summary": "Explain why the observed frequency and wavelength of a wave change when a source and observer move relative to each other, with wavefront pictures and examples from sirens, radar and red-shift.",
+  "sections": [
+    {
+      "heading": "The siren that changes pitch",
+      "body": "Stand at the side of a road as an ambulance races past with its siren on. As it comes towards you the siren sounds high-pitched. At the moment it passes, the pitch drops, and as it moves away the siren sounds lower. Yet the siren itself makes exactly the same note throughout, and the driver hears no change at all.\n\nThis is the **Doppler effect**: the **observed** frequency and wavelength of a wave change when the source of the wave and the observer are moving relative to each other. If they are moving towards each other, the observed frequency is **higher** and the observed wavelength **shorter**. If they are moving apart, the observed frequency is **lower** and the wavelength **longer**. The effect is named after the Austrian physicist Christian Doppler, who explained it in the nineteenth century.\n\nFor sound, the frequency is linked to **pitch**. A higher frequency sounds higher in pitch. The Doppler effect applies to all waves, not just sound. It happens with water waves, with light and with radio waves."
+    },
+    {
+      "heading": "Explaining it with wavefronts",
+      "body": "A source of sound makes a wave by sending out a wavefront each period, once per vibration. Picture the wavefronts as circles spreading out from the point where each one was produced. Once a wavefront has been emitted, it travels through the air at the speed of sound, which depends only on the air and not on the source.\n\n**A stationary source.** The source sits at the centre of a set of circles which are the same distance apart in every direction. Listeners all around receive the same number of wavefronts each second, so everyone hears the same frequency, which equals the frequency of the source.\n\n**A moving source.** Suppose the source moves to the right. By the time it makes the next wavefront, it has moved a little to the right, so the new circle is centred further along. The circles are squeezed together in front of the source and are stretched apart behind it. In front the wavelength is shorter, so the wavefronts reach a listener more often: a higher frequency. Behind, the wavelength is longer, and the frequency is lower.\n\n**A moving observer.** If the observer moves towards a stationary source, they run into the wavefronts more often than someone standing still, so they receive more waves each second and hear a higher frequency, although the wavelength in the air has not changed. If they move away, they meet the wavefronts less often and the frequency is lower."
+    },
+    {
+      "heading": "How big is the effect?",
+      "body": "Only the **relative** motion matters. An observer driving towards a fixed siren hears a similar shift to one standing still while the siren is driven towards them at the same speed. The bigger the speed of approach or recession compared with the speed of the wave, the larger the change in frequency.\n\nFor sound, which travels at about 330 m s⁻¹ in air, a speed of 30 m s⁻¹ (about 70 miles per hour) is a tenth of the speed of the waves, so the effect is easily heard. Light travels at 3.0 × 10⁸ m s⁻¹, so a noticeable shift in light needs speeds that are a good fraction of that, such as the speeds at which distant galaxies move away from us.\n\nYou can see this with a numerical example without a special formula. This calculation goes beyond the qualitative explanation needed at this level, so treat it, the worked example and the last numerical question as a stretch. A siren emits 550 Hz, so its stationary wavelength is 330 ÷ 550 = 0.60 m. If the ambulance is moving at 30 m s⁻¹ towards you, in one period of 1 ÷ 550 s it moves 30 ÷ 550 = 0.0545 m. The next wavefront starts 0.0545 m closer, so the wavelength in front is shorter by that distance: 0.600 − 0.0545 = 0.5455 m. The sound still travels at 330 m s⁻¹, so you receive 330 ÷ 0.5455 = 605 waves each second: the frequency is higher, 605 Hz instead of 550 Hz."
+    },
+    {
+      "heading": "Using the Doppler effect",
+      "body": "- **Speed guns and speed cameras.** A police radar gun sends out a beam of radio waves or microwaves towards a moving vehicle. The waves reflected from the car have a different frequency from those sent out, because the car is moving. A car moving towards the gun reflects waves of a higher frequency. The size of the change is directly related to the speed of the vehicle, which the instrument calculates and displays.\n- **Weather radar.** Radar can detect rain and the speed and direction the raindrops are moving. A change in the frequency of the reflected waves shows how fast the rain is moving towards or away from the radar, so forecasters can detect strong winds in storms.\n- **Medical ultrasound.** Doppler ultrasound is used to measure how fast blood moves through the vessels. Ultrasound reflects from moving red blood cells with a shift in frequency that depends on the speed of the blood.\n- **Astronomy and redshift.** Light from a galaxy moving away from us has its wavelengths stretched, so lines in the spectrum move towards the red end of the spectrum. This is called **red-shift**. Light from distant galaxies is nearly always red-shifted, and the more distant the galaxy, the greater the red-shift. This shows that galaxies are moving away from us and the Universe is expanding, which supports the Big Bang theory."
+    },
+    {
+      "heading": "Common traps",
+      "body": "The most common error is to say that the source itself changes pitch: \"the siren gets higher in pitch as it approaches\". The siren emits the same frequency all the time. It is the frequency that the observer **receives** that changes.\n\nA second error is to say that the speed of the sound changes. The speed of sound in air depends on the air, not on the motion of the source, so the sound waves travel at the same speed whatever the ambulance is doing. What changes is the spacing of the wavefronts, and therefore the wavelength, in each direction, or the rate at which an observer meets them.\n\nA third is to treat the effect as loudness. When an ambulance goes past, the sound is louder when it is close and quieter when it is far away, but this is amplitude and not the Doppler effect. The Doppler effect is a change in **pitch** (frequency).\n\nFinally, a stationary source and a stationary observer have no Doppler effect, however loud the siren is. There must be relative motion along the line between them."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Frequency heard from an approaching siren (stretch)",
+      "problem": "A stationary ambulance siren produces sound of frequency 400 Hz. The speed of sound in air is 330 m s⁻¹. The ambulance then moves at 20 m s⁻¹ towards a stationary listener. Calculate the frequency that the listener hears.",
+      "steps": [
+        "Wavelength when stationary: λ = v ÷ f = 330 ÷ 400 = 0.825 m",
+        "Distance moved by the siren in one period = speed × time = 20 × (1 ÷ 400) = 0.050 m",
+        "Wavelength in front of the ambulance = 0.825 − 0.050 = 0.775 m",
+        "Frequency heard = v ÷ λ = 330 ÷ 0.775 = 426 Hz (higher than 400 Hz)"
+      ],
+      "answer": "426 Hz"
+    }
+  ],
+  "mistakes": [
+    "The siren changes pitch as it approaches. → The siren makes the same frequency all the time. It is the frequency received by the listener that is higher as the source approaches and lower as it moves away.",
+    "The speed of sound is faster when the source moves towards you. → The speed of sound in air is fixed by the air. The change in observed frequency is due to the changed spacing of the wavefronts (the wavelength) when the source moves, or to the observer meeting the waves more often.",
+    "The Doppler effect makes a siren louder as it approaches. → Loudness is related to the amplitude and depends mainly on the distance from the source. The Doppler effect changes the pitch (the frequency) and does not change the amplitude.",
+    "Red-shift means that the galaxy is red. → Red-shift means that the wavelengths of light from the galaxy are longer than they should be, so the spectrum is shifted towards the red end. It indicates motion away from us.",
+    "There is a Doppler shift whenever the source and the observer are at some distance. → The shift only occurs when the distance between them is changing, that is when there is relative motion towards or away from each other."
+  ],
+  "glossary": [
+    {
+      "term": "Doppler effect",
+      "definition": "The change in the observed frequency (and wavelength) of a wave when the source and the observer are moving relative to each other.",
+      "markScheme": "Say that the frequency or wavelength observed changes because of relative motion. Saying that the source changes its frequency loses the mark."
+    },
+    {
+      "term": "observed frequency",
+      "definition": "The frequency of a wave received by the observer, which may differ from the frequency emitted by the source.",
+      "markScheme": "Distinguish it from the frequency emitted. The emitted frequency is unchanged by the motion."
+    },
+    {
+      "term": "pitch",
+      "definition": "How high or low a sound seems to a listener, which depends on its frequency.",
+      "markScheme": "Link pitch to frequency: higher frequency means higher pitch. Do not link pitch to loudness."
+    },
+    {
+      "term": "red-shift",
+      "definition": "The increase in the wavelength of light from a source that is moving away from the observer, so that spectral lines move towards the red end.",
+      "markScheme": "State that wavelengths increase, shifting towards red, because the source is moving away."
+    },
+    {
+      "term": "relative motion",
+      "definition": "The movement of a source and an observer towards or away from each other, as seen from one of them.",
+      "markScheme": "State that it is the motion of one with respect to the other. Both can be moving."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-doppler-effect-intro-01",
+      "type": "mcq",
+      "q": "An ambulance with its siren on approaches a person standing at the side of the road. Which statement is correct?",
+      "options": [
+        "The frequency that the person hears is higher than the frequency that the siren emits",
+        "The siren emits a higher frequency as the ambulance moves towards the person",
+        "The sound waves travel through the air faster than they would from a stationary siren",
+        "The wavelength of the sound that the person receives is longer than the stationary wavelength"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The siren always emits the same frequency, but the wavefronts are squeezed together in front of the moving source, so the wavelength is shorter and the received frequency is higher. The speed of sound in air does not change."
+    },
+    {
+      "id": "phy-doppler-effect-intro-02",
+      "type": "mcq",
+      "q": "An ambulance with its siren on moves away from a listener. Which row correctly describes the sound that the listener receives, compared with a stationary siren?",
+      "options": [
+        "A shorter wavelength and a lower frequency",
+        "A longer wavelength and a lower frequency",
+        "A longer wavelength and a higher frequency",
+        "The same wavelength and a lower frequency"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Behind a moving source the wavefronts are stretched, so the wavelength is longer. The speed of the sound is unchanged, so v = f × λ means that a longer wavelength gives a lower frequency."
+    },
+    {
+      "id": "phy-doppler-effect-intro-03",
+      "type": "mcq",
+      "q": "Light from a distant galaxy is found to have longer wavelengths than light from the same elements in a laboratory on Earth. What does this suggest?",
+      "options": [
+        "The galaxy is moving towards the Earth",
+        "The galaxy is stationary compared with the Earth",
+        "The galaxy is moving away from the Earth",
+        "The galaxy is closer to the Earth than expected"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Longer wavelengths (red-shift) are what the Doppler effect gives for a source moving away. A source moving towards us would show shorter wavelengths (blue-shift)."
+    },
+    {
+      "id": "phy-doppler-effect-intro-04",
+      "type": "mcq",
+      "q": "A listener walks towards a stationary loudspeaker that is playing a steady note. Which statement describes the sound waves?",
+      "options": [
+        "The wavelength of the sound in the air becomes shorter, so the listener hears a higher frequency",
+        "The loudspeaker produces a higher frequency because the listener is closer",
+        "The listener meets fewer wavefronts each second, so hears a lower frequency",
+        "The listener meets more wavefronts each second, so hears a higher frequency, but the wavelength of the sound in the air has not changed"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The source is stationary, so the spacing of the wavefronts in the air is unchanged. The moving listener runs into the wavefronts more often, which raises the observed frequency. A shorter wavelength in the air is the effect of a moving source, not a moving observer."
+    },
+    {
+      "id": "phy-doppler-effect-intro-05",
+      "type": "numeric",
+      "q": "A stationary siren emits sound of frequency 550 Hz. The speed of sound in air is 330 m s⁻¹. Calculate the wavelength of the sound.",
+      "answer": 0.6,
+      "unit": "m",
+      "units": [
+        "metres"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "v = f × λ, so λ = v ÷ f",
+        "λ = 330 ÷ 550",
+        "λ = 0.60 m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, frequency and wavelength?",
+        "Rearrange it to make wavelength the subject."
+      ],
+      "why": "Use the wave equation rearranged for the wavelength. This is the wavelength that a listener would measure when neither the siren nor the listener is moving."
+    },
+    {
+      "id": "phy-doppler-effect-intro-06",
+      "type": "numeric",
+      "q": "Stretch question. A siren produces sound of frequency 550 Hz when stationary. The speed of sound in air is 330 m s⁻¹. The siren then moves at 30 m s⁻¹ towards a stationary listener. Calculate the frequency that the listener hears.",
+      "answer": 605.0,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Wavelength when stationary: λ = 330 ÷ 550 = 0.600 m",
+        "In one period (1 ÷ 550 s) the siren moves 30 × (1 ÷ 550) = 0.0545 m",
+        "Wavelength in front of the siren = 0.600 − 0.0545 = 0.5455 m",
+        "Frequency heard = v ÷ λ = 330 ÷ 0.5455 = 605 Hz"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the siren move during one period of the wave?",
+        "The wavelength in front is shorter by that distance.",
+        "Use f = v ÷ λ with the new wavelength."
+      ],
+      "why": "The moving source shortens the wavelength in front of it by the distance it moves in one period. The sound still travels at 330 m s⁻¹, so the shorter wavelength gives a higher frequency, 605 Hz."
+    },
+    {
+      "id": "phy-doppler-effect-intro-07",
+      "type": "short",
+      "q": "Explain why the pitch of the siren of an ambulance seems to fall as the ambulance passes a person at the roadside.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "As the ambulance approaches, the wavefronts are squeezed together in front of it, so the person receives more waves each second (higher frequency).",
+          "any": [
+            "more waves",
+            "closer together",
+            "squashed",
+            "squeezed",
+            "compressed",
+            "shorter wavelength",
+            "higher frequency",
+            "bunched",
+            "more wavefronts"
+          ]
+        },
+        {
+          "text": "After it has passed, the wavefronts are stretched apart, so the person receives fewer waves each second (lower frequency).",
+          "any": [
+            "fewer waves",
+            "further apart",
+            "stretched",
+            "spread out",
+            "longer wavelength",
+            "lower frequency",
+            "fewer wavefronts",
+            "farther apart"
+          ]
+        },
+        {
+          "text": "The siren emits the same frequency all the time; the change is due to the motion of the source relative to the listener.",
+          "any": [
+            "same frequency",
+            "constant frequency",
+            "does not change",
+            "doesn't change",
+            "relative motion",
+            "moving source",
+            "moving relative",
+            "motion of the",
+            "source is moving"
+          ]
+        }
+      ],
+      "model": "While the ambulance approaches, its moving source squeezes the wavefronts together in front of it, so the listener receives more waves each second and hears a higher pitch. After it has passed, the wavefronts are stretched apart behind it, so the listener receives fewer waves each second and hears a lower pitch. The siren itself emits the same frequency throughout; the change is caused by the relative motion.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The marks are for the higher frequency as it approaches, the lower frequency as it recedes, and that the emitted frequency is constant. Saying that the siren \"gets quieter\" confuses pitch with loudness."
+    },
+    {
+      "id": "phy-doppler-effect-intro-08",
+      "type": "short",
+      "q": "A radar speed gun is used to measure the speed of a car. Describe how the Doppler effect is used to find the speed.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The gun sends out radio waves (microwaves) of a known frequency, which reflect from the moving car.",
+          "any": [
+            "reflect",
+            "reflected",
+            "bounce",
+            "bounces",
+            "sends out",
+            "radio waves",
+            "microwave"
+          ]
+        },
+        {
+          "text": "The frequency of the reflected waves is different from the frequency sent out, and the size of the change shows the speed of the car.",
+          "any": [
+            "frequency change",
+            "changes the frequency",
+            "different frequency",
+            "change in frequency",
+            "shift",
+            "higher frequency",
+            "compare",
+            "difference in frequency",
+            "frequency of the reflected"
+          ]
+        }
+      ],
+      "model": "The gun sends out radio waves of a known frequency. These reflect from the moving car and return with a different frequency, higher if the car approaches. The size of the change in frequency tells the gun how fast the car is moving.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for waves reflected from the car and one mark for the change in frequency being used to calculate the speed. Saying that the gun measures distance and time describes a different method."
+    },
+    {
+      "id": "phy-doppler-effect-intro-09",
+      "type": "short",
+      "q": "Light from distant galaxies is red-shifted. Explain what red-shift is and what it tells us about the Universe.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Red-shift is an increase in the wavelength of the light (the spectral lines move towards the red end of the spectrum).",
+          "any": [
+            "longer wavelength",
+            "wavelength increases",
+            "wavelength is longer",
+            "wavelength is greater",
+            "towards the red",
+            "red end",
+            "stretched",
+            "increase in wavelength",
+            "increased wavelength"
+          ]
+        },
+        {
+          "text": "It shows that the galaxies are moving away from us.",
+          "any": [
+            "moving away",
+            "move away",
+            "moves away",
+            "receding",
+            "going away",
+            "away from us",
+            "away from the earth",
+            "away from earth"
+          ]
+        },
+        {
+          "text": "The more distant the galaxy, the greater the red-shift, so the more distant galaxies are moving away faster, which shows that the Universe is expanding (supporting the Big Bang).",
+          "any": [
+            "more distant",
+            "further away",
+            "farther away",
+            "expanding",
+            "expansion",
+            "big bang",
+            "faster",
+            "greater red-shift",
+            "greater redshift"
+          ]
+        }
+      ],
+      "model": "Red-shift is a stretching of the light to a longer wavelength, so that spectral lines move towards the red end of the spectrum. It happens because the galaxies are moving away from us. The more distant a galaxy is, the greater its red-shift, so the more distant galaxies move away faster, which shows that the Universe is expanding and supports the Big Bang theory.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas earn the marks: longer wavelength, motion away from us, and the greater shift for more distant galaxies leading to an expanding Universe. Saying that the galaxies \"look red\" is wrong."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "phy-acceleration-speed-time-graphs",
+  "title": "Acceleration and speed–time graphs",
+  "level": "igcse",
+  "summary": "Calculate acceleration, read the gradient and area of a speed–time graph, interpret whole journeys and (Supplement and Higher) use the equations for uniform acceleration.",
+  "sections": [
+    {
+      "heading": "Acceleration: how quickly velocity changes",
+      "tier": "supplement",
+      "body": "An object **accelerates** when its velocity changes. The **acceleration** is the change in velocity every second:\n\n**acceleration = change in velocity ÷ time taken**, or a = (v − u) ÷ t\n\nHere u is the initial (starting) velocity and v is the final velocity. Velocity is in m s⁻¹, time is in s, and acceleration is in **m s⁻²**. An acceleration of 3 m s⁻² means that the velocity increases by 3 m s⁻¹ every second: after 1 s it is 3 m s⁻¹ faster, after 2 s it is 6 m s⁻¹ faster, and so on.\n\nIf the velocity falls, the change in velocity is negative, so the acceleration is negative. This is called **deceleration** (or retardation). A car slowing from 20 m s⁻¹ to 10 m s⁻¹ in 5.0 s has an acceleration of (10 − 20) ÷ 5.0 = −2.0 m s⁻². When you are asked for the size of a deceleration, give the positive number and say it is a deceleration.\n\nTo keep a sense of scale, a family car accelerating hard from rest reaches 27 m s⁻¹ (about 100 km h⁻¹) in about 10 s, which is roughly 2.7 m s⁻². An object in free fall near the Earth's surface accelerates at about 10 m s⁻², and the deceleration in an emergency stop is around 8 m s⁻². When the acceleration is the same all the time, we call it **uniform** (or constant) acceleration."
+    },
+    {
+      "heading": "Reading a speed–time graph",
+      "body": "A **speed–time graph** has time on the horizontal axis and speed on the vertical axis. It looks like a distance–time graph, but the shapes mean different things, so check the axes first.\n\n- A line along the time axis (speed = 0) means the object is at rest.\n- A **horizontal** line above the axis means a **constant speed**. The acceleration is zero.\n- A **straight line sloping upwards** means the speed rises by equal amounts each second, which is **uniform acceleration**.\n- A **straight line sloping downwards** means uniform deceleration.\n- A **curved** line means the acceleration is changing. A curve that gets steeper means the acceleration is increasing; one that flattens out means it is decreasing."
+    },
+    {
+      "heading": "Gradient and acceleration",
+      "tier": "supplement",
+      "body": "The **gradient** of a speed–time graph is the **acceleration**. For a straight section, pick two points far apart and calculate\n\n**acceleration = gradient = change in speed ÷ change in time**\n\nA steeper line means a greater acceleration. A line that slopes downwards has a negative gradient, which is a negative acceleration. Be careful with the vertical axis: height tells you the speed, not how far the object has gone."
+    },
+    {
+      "heading": "Distance from the area under the graph",
+      "body": "The distance travelled equals the **area between the line and the time axis**. This makes sense because distance = speed × time, and speed × time is the height multiplied by the width of a rectangle on the graph.\n\nBreak the area into simple shapes:\n\n- a **rectangle** (constant speed): area = base × height = time × speed\n- a **triangle** (steady acceleration from rest, or steady slowing to rest): area = ½ × base × height\n- a **trapezium** (steady change from one non-zero speed to another): area = ½ × (sum of the two parallel sides) × width, which is the average of the starting and finishing speeds multiplied by the time\n\nFor a line that curves, count the squares between the line and the time axis. Multiply the number of whole squares by the distance that one square represents. Count a part-square as a whole one if it is more than half full, and ignore it if it is less than half full.\n\nThe **average speed** for a journey is the total distance (the total area) divided by the total time. For an object that accelerates steadily, the average speed is halfway between the starting and finishing speeds."
+    },
+    {
+      "heading": "Interpreting a journey",
+      "body": "Real journeys are sequences of stages, and a graph lets you describe each one. A train leaves a station: the speed rises uniformly from zero (a straight line sloping up), then it travels at a steady speed (a horizontal line), then it brakes to a halt (a line sloping down to the axis). To find the total distance, add the areas of the triangle, the rectangle and the final triangle. To find the average speed, divide that distance by the total time for the whole journey.\n\nWhen you describe a journey, say what the speed is doing and give numbers: \"the train accelerates uniformly from rest to 20 m s⁻¹ in 40 s\" is much better than \"it speeds up\". Quote values with units from the axes. Compare accelerations by comparing gradients. A car with the greater acceleration may still travel less far in a given time if the other car started with a higher speed. The gradient answers questions about acceleration, but only the area answers questions about distance."
+    },
+    {
+      "heading": "Equations for uniform acceleration",
+      "tier": "supplement",
+      "body": "Graphs and equations describe the same motion. When the acceleration is **constant**, and the object moves in a straight line, there are two equations that save you drawing the graph. Using u for the initial speed, v for the final speed, a for the acceleration, t for the time and s for the distance:\n\n**v = u + at**\n\n**v² = u² + 2as**\n\nThe first is the definition of acceleration rearranged. The second links speed and distance without needing the time. It comes from combining the first with s = average speed × time = ½ (u + v) t.\n\nBefore you use either equation, write down the quantities you know and the one you want, then choose the equation that has exactly those four. Take the direction of motion as positive, so a deceleration is a negative value of a. For an object that stops, v = 0. These equations do not work when the acceleration changes, for example for a car that is still building up speed under a changing driving force, and in that case the graph must be used.\n\nA useful consequence of v² = u² + 2as: for the same deceleration, the stopping distance is proportional to u². Doubling the starting speed makes the braking distance four times as great."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calculating acceleration",
+      "problem": "A car speeds up from 4.0 m s⁻¹ to 16 m s⁻¹ in 6.0 s. Calculate its acceleration.",
+      "steps": [
+        "a = (v − u) ÷ t",
+        "a = (16 − 4.0) ÷ 6.0 = 12 ÷ 6.0",
+        "a = 2.0 m s⁻²"
+      ],
+      "answer": "2.0 m s⁻²"
+    },
+    {
+      "title": "Distance and average speed from a speed–time graph",
+      "problem": "A train accelerates uniformly from rest to 20 m s⁻¹ in 40 s, then travels at 20 m s⁻¹ for 60 s, then brakes uniformly to rest in 20 s. Calculate the total distance and the average speed.",
+      "steps": [
+        "Accelerating stage (triangle): ½ × 40 s × 20 m s⁻¹ = 400 m",
+        "Steady stage (rectangle): 60 s × 20 m s⁻¹ = 1200 m",
+        "Braking stage (triangle): ½ × 20 s × 20 m s⁻¹ = 200 m",
+        "Total distance = 400 + 1200 + 200 = 1800 m",
+        "Total time = 40 + 60 + 20 = 120 s, so average speed = 1800 m ÷ 120 s = 15 m s⁻¹"
+      ],
+      "answer": "1800 m and 15 m s⁻¹"
+    },
+    {
+      "title": "Braking distance with a constant deceleration",
+      "problem": "A car travelling at 25 m s⁻¹ brakes with a constant deceleration of 5.0 m s⁻² until it stops. Calculate the distance it travels while braking and the time that this takes.",
+      "steps": [
+        "Take the direction of travel as positive, so a = −5.0 m s⁻², u = 25 m s⁻¹ and v = 0",
+        "v² = u² + 2as gives 0 = 25² + 2 × (−5.0) × s, so 10 s = 625",
+        "s = 62.5 m (about 63 m)",
+        "v = u + at gives 0 = 25 + (−5.0) × t, so t = 25 ÷ 5.0 = 5.0 s"
+      ],
+      "answer": "62.5 m in 5.0 s"
+    }
+  ],
+  "mistakes": [
+    "Acceleration = final speed ÷ time. → Acceleration is the change in speed divided by the time, so subtract the starting speed first. A car that goes from 20 to 24 m s⁻¹ in 2 s accelerates at 2 m s⁻², not 12 m s⁻².",
+    "A horizontal line on a speed–time graph means the object is at rest. → On a speed–time graph the height is the speed, so a horizontal line above the axis means a constant speed. The object is at rest only when the line lies along the time axis. (On a distance–time graph the reverse is true.)",
+    "The area of a triangle on the graph is base × height. → The area of a triangle is ½ × base × height. Forgetting the ½ doubles every distance for steady acceleration from rest.",
+    "A steeper line on a speed–time graph means the object is going faster. → Steepness is the acceleration. An object moving at a high but constant speed has a flat line high up the graph.",
+    "Quoting acceleration in m s⁻¹, or using v = u + at when the acceleration is changing. → Acceleration is in m s⁻², because it is a change in speed per second. The equations only work for constant acceleration, so check that before you use them."
+  ],
+  "glossary": [
+    {
+      "term": "acceleration",
+      "definition": "The rate of change of velocity: the change in velocity divided by the time taken, measured in m s⁻².",
+      "markScheme": "Say \"change in velocity per unit time\" or \"change in velocity ÷ time\". \"How fast it is going\" or \"speeding up\" alone loses the mark."
+    },
+    {
+      "term": "deceleration",
+      "definition": "A negative acceleration: the speed of an object decreases as time passes.",
+      "markScheme": "Say that the speed (velocity) decreases with time. Quote the value as a negative acceleration or state that it is a deceleration."
+    },
+    {
+      "term": "uniform acceleration",
+      "definition": "An acceleration that stays the same size all the time, so the speed changes by equal amounts every second.",
+      "markScheme": "\"Constant\" or \"the same\" acceleration, or equal changes of speed in equal times. On a speed–time graph, it is a straight sloping line."
+    },
+    {
+      "term": "gradient of a speed–time graph",
+      "definition": "The change in speed divided by the change in time, which equals the acceleration.",
+      "markScheme": "The gradient is the acceleration, not the speed and not the distance."
+    },
+    {
+      "term": "area under a speed–time graph",
+      "definition": "The area between the graph line and the time axis, which equals the distance travelled.",
+      "markScheme": "Distance travelled (not speed or acceleration). Add \"between the line and the time axis\" if asked to describe it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-acceleration-speed-time-graphs-01",
+      "type": "mcq",
+      "q": "What does the gradient of a speed–time graph represent?",
+      "options": [
+        "The distance travelled",
+        "The speed at that instant",
+        "The time taken",
+        "The acceleration"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "The gradient is the change in speed divided by the change in time, which is the definition of acceleration. The area under the graph gives the distance. The speed is read from the height of the line, not from its slope."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-02",
+      "type": "mcq",
+      "q": "Which of these is a unit of acceleration?",
+      "options": [
+        "m s⁻²",
+        "m s⁻¹",
+        "m² s⁻¹",
+        "m s"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Acceleration is a change in velocity (m s⁻¹) divided by a time (s), so the unit is m s⁻¹ ÷ s = m s⁻². The unit m s⁻¹ is the unit of speed, which is the slip in the second option."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-03",
+      "type": "mcq",
+      "q": "The speed–time graph for a car is a straight line from 0 m s⁻¹ at 0 s to 20 m s⁻¹ at 10 s. How far does the car travel in these 10 s?",
+      "options": [
+        "200 m",
+        "100 m",
+        "2.0 m",
+        "20 m"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The distance is the area of the triangle: ½ × 10 s × 20 m s⁻¹ = 100 m. The option of 200 m forgets the ½ in the area of a triangle."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-04",
+      "type": "mcq",
+      "q": "Car X accelerates uniformly from rest to 20 m s⁻¹ in 10 s. Car Y starts alongside it at 10 m s⁻¹ and accelerates uniformly to 20 m s⁻¹ in the same 10 s. Which statement is correct?",
+      "options": [
+        "X has the greater acceleration and travels the greater distance",
+        "X has the greater acceleration, but Y travels the greater distance",
+        "Y has the greater acceleration and travels the greater distance",
+        "X and Y have the same acceleration, but Y travels the greater distance"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "X changes speed by 20 m s⁻¹ in 10 s (2.0 m s⁻²) and Y by 10 m s⁻¹ in 10 s (1.0 m s⁻²), so X accelerates more. The distance is the area: X covers an average of 10 m s⁻¹ for 10 s = 100 m and Y an average of 15 m s⁻¹ for 10 s = 150 m. The first option assumes that a greater acceleration always means a greater distance."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-05",
+      "type": "numeric",
+      "q": "A cyclist accelerates uniformly from rest to 6.0 m s⁻¹ in 4.0 s. Calculate her acceleration.",
+      "answer": 1.5,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "a = (v − u) ÷ t",
+        "a = (6.0 − 0) ÷ 4.0",
+        "a = 1.5 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use acceleration = change in velocity ÷ time taken.",
+        "The cyclist starts from rest, so the starting speed is zero."
+      ],
+      "why": "Her speed changes by 6.0 m s⁻¹ in 4.0 s, so each second it increases by 1.5 m s⁻¹. The acceleration is 1.5 m s⁻²."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-06",
+      "type": "numeric",
+      "q": "A train slows down uniformly from 30 m s⁻¹ to 12 m s⁻¹ in 9.0 s. Calculate the size of its deceleration.",
+      "answer": 2,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Change in speed = 30 − 12 = 18 m s⁻¹",
+        "deceleration = 18 ÷ 9.0",
+        "deceleration = 2.0 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the change in speed first.",
+        "The question asks for the size, so give the positive value."
+      ],
+      "why": "The speed falls by 18 m s⁻¹ in 9.0 s, a deceleration of 2.0 m s⁻². As a signed acceleration it would be −2.0 m s⁻²."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-07",
+      "type": "numeric",
+      "q": "The speed–time graph for a runner is a straight line rising from 0 m s⁻¹ at 0 s to 8.0 m s⁻¹ at 4.0 s, followed by a horizontal line at 8.0 m s⁻¹ until 10 s. Calculate the total distance run in the 10 s.",
+      "answer": 64,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Accelerating stage (triangle): ½ × 4.0 s × 8.0 m s⁻¹ = 16 m",
+        "Steady stage (rectangle): (10 − 4.0) s × 8.0 m s⁻¹ = 48 m",
+        "Total distance = 16 + 48 = 64 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Distance is the area between the line and the time axis.",
+        "Split the area into a triangle and a rectangle."
+      ],
+      "why": "The distance is the total area under the graph. The triangle gives 16 m and the rectangle gives 48 m. The steady stage lasts 6.0 s, not 10 s."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-08",
+      "type": "numeric",
+      "q": "A car's speed rises uniformly from 18 km h⁻¹ to 90 km h⁻¹ in 8.0 s. Calculate its acceleration in m s⁻².",
+      "answer": 2.5,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "18 km h⁻¹ = 18 ÷ 3.6 = 5.0 m s⁻¹ and 90 km h⁻¹ = 90 ÷ 3.6 = 25 m s⁻¹",
+        "Change in speed = 25 − 5.0 = 20 m s⁻¹",
+        "a = 20 ÷ 8.0 = 2.5 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change both speeds into m s⁻¹ before you start.",
+        "Divide by 3.6 to change km h⁻¹ into m s⁻¹."
+      ],
+      "why": "The speeds must be in m s⁻¹ to get an answer in m s⁻². The change is 20 m s⁻¹ in 8.0 s, or 2.5 m s⁻². Using km h⁻¹ gives 9.0, which is the acceleration in km h⁻¹ per second."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-09",
+      "type": "numeric",
+      "q": "A car travelling at 20 m s⁻¹ brakes with a constant deceleration of 4.0 m s⁻² until it stops. Calculate the distance it travels while braking.",
+      "answer": 50,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Take the direction of travel as positive: u = 20 m s⁻¹, v = 0, a = −4.0 m s⁻²",
+        "v² = u² + 2as, so 0 = 20² + 2 × (−4.0) × s",
+        "s = 400 ÷ 8.0 = 50 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speeds, acceleration and distance without time?",
+        "The final speed is 0 and the acceleration is negative."
+      ],
+      "why": "With v = 0 the equation gives s = u² ÷ (2 × deceleration) = 400 ÷ 8.0 = 50 m. Forgetting to square u gives 2.5 m, an obviously unreasonable braking distance."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-10",
+      "type": "short",
+      "q": "Describe how to find the acceleration of an object and the distance it travels from its speed–time graph.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The acceleration is the gradient of the graph.",
+          "any": [
+            "gradient",
+            "slope",
+            "steepness"
+          ]
+        },
+        {
+          "text": "Gradient is change in speed divided by change in time.",
+          "any": [
+            "change in speed",
+            "change in velocity",
+            "speed ÷ time",
+            "up ÷ across",
+            "vertical ÷ horizontal",
+            "rise over run",
+            "y ÷ x",
+            "divided by the change in time",
+            "divide by the time"
+          ]
+        },
+        {
+          "text": "The distance travelled is the area under the graph (between the line and the time axis).",
+          "any": [
+            "area"
+          ]
+        }
+      ],
+      "model": "The acceleration is the gradient of the line: the change in speed divided by the change in time over the same interval. The distance travelled is the area between the line and the time axis.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Gradient gives acceleration (as change in speed ÷ change in time), and area gives distance. Mixing these up with a distance–time graph, where the gradient is speed, is the commonest slip."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-11",
+      "type": "short",
+      "q": "A car brakes to a stop with a constant deceleration. Use the equation v² = u² + 2as to explain what happens to the braking distance if the starting speed is doubled and the deceleration stays the same.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At the stop the final speed v is zero, so 0 = u² + 2as and s = u² ÷ 2a (with a as the size of the deceleration).",
+          "any": [
+            "v = 0",
+            "v is zero",
+            "v equals zero",
+            "final speed is zero",
+            "final velocity is zero",
+            "final speed = 0",
+            "final velocity = 0",
+            "0 = u",
+            "u² ÷ 2a",
+            "u²/2a",
+            "u² / 2a"
+          ]
+        },
+        {
+          "text": "So the braking distance s is proportional to u², the square of the starting speed.",
+          "any": [
+            "proportional to u²",
+            "proportional to the square",
+            "proportional to u squared",
+            "depends on the square",
+            "square of the starting",
+            "square of the speed",
+            "square of u",
+            "squared"
+          ]
+        },
+        {
+          "text": "Doubling u therefore makes the braking distance four times as great.",
+          "any": [
+            "4 times",
+            "four times",
+            "quadruple",
+            "×4",
+            "x4",
+            "multiplied by 4",
+            "multiplied by four",
+            "4 x",
+            "factor of 4",
+            "factor of four"
+          ]
+        }
+      ],
+      "model": "When the car stops, v = 0, so 0 = u² + 2as and s = u² ÷ 2a (with a as the size of the deceleration). The distance is proportional to u². If u is doubled, u² is multiplied by four, so the braking distance is four times as great.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Use the equation to show that the distance depends on the square of the starting speed. Saying that the distance \"doubles\" is the common slip, which comes from assuming that it is proportional to u."
+    },
+    {
+      "id": "phy-acceleration-speed-time-graphs-12",
+      "type": "numeric",
+      "q": "The speed–time graph for a cyclist is a straight line rising from 4.0 m s⁻¹ at 0 s to 12 m s⁻¹ at 5.0 s. Calculate the distance the cyclist travels in these 5.0 s.",
+      "answer": 40,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The area under the line is a trapezium with parallel sides 4.0 m s⁻¹ and 12 m s⁻¹ and width 5.0 s",
+        "Distance = ½ × (4.0 + 12) m s⁻¹ × 5.0 s",
+        "Distance = ½ × 16 × 5.0 = 40 m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Distance is the area between the line and the time axis.",
+        "The shape is a trapezium: use the average of the two parallel sides, multiplied by the time."
+      ],
+      "why": "The average speed is (4.0 + 12) ÷ 2 = 8.0 m s⁻¹, and 8.0 m s⁻¹ × 5.0 s = 40 m. Using only the final speed gives 12 × 5.0 = 60 m, which is too large because the cyclist starts at 4.0 m s⁻¹, not at rest."
+    }
+  ]
+}

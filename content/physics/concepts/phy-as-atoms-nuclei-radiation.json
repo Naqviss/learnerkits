@@ -1,0 +1,388 @@
+{
+  "id": "phy-as-atoms-nuclei-radiation",
+  "title": "Atoms, nuclei and radiation",
+  "level": "as",
+  "summary": "Explain how alpha scattering revealed the nucleus, use nuclide notation, compare alpha, beta and gamma radiation, and write and apply balanced nuclear decay equations.",
+  "sections": [
+    {
+      "heading": "Rutherford scattering and the nuclear atom",
+      "body": "Before 1909 the favoured picture of the atom was a ball of positive charge with electrons embedded in it, like fruit in a pudding. Geiger and Marsden, working with Rutherford, tested this by firing a narrow beam of **alpha particles** from a radioactive source at an extremely thin gold foil, in a vacuum so that air did not absorb them. A detector, a zinc sulfide screen viewed with a microscope, was moved round the foil to count the particles scattered at different angles.\n\nThe observations and what they show:\n\n- **Most alpha particles passed straight through** with little or no deflection. So most of the atom is empty space.\n- **A small fraction were deflected through large angles.** Alpha particles are positive, so a concentrated positive charge must be repelling them.\n- **A very small fraction, of the order of 1 in 10⁴ in the original experiment, bounced back through more than 90°.** To reverse a fast alpha particle, the repelling charge must be concentrated in a tiny region and be much more massive than the alpha particle. A uniform ball of positive charge could never do this.\n\nRutherford concluded that an atom has a tiny, dense, positively charged **nucleus** containing nearly all of the mass, surrounded by the electrons. The nucleus has a radius of the order of 10⁻¹⁵ to 10⁻¹⁴ m, while the atom is about 10⁻¹⁰ m across, so the nucleus is roughly ten thousand to a hundred thousand times smaller in diameter than the atom."
+    },
+    {
+      "heading": "Nucleon number, proton number and isotopes",
+      "body": "The nucleus is made of **protons** and **neutrons**, together called **nucleons**. Two numbers describe a nucleus:\n\n- the **proton number Z**, the number of protons (this fixes the element, and the charge of the nucleus is +Ze)\n- the **nucleon number A**, the total number of protons and neutrons, so the number of neutrons is N = A − Z\n\nA nuclide is written with A as a superscript and Z as a subscript before the symbol of the element, for example ²³⁵₉₂U, a nucleus of uranium with 92 protons and 235 − 92 = 143 neutrons.\n\n**Isotopes** are nuclei of the same element, with the same proton number, but with different numbers of neutrons, so different nucleon numbers. Carbon-12 (¹²₆C) has 6 neutrons and carbon-14 (¹⁴₆C) has 8. They have the same number of electrons in the neutral atom, so they behave in the same way chemically, but their nuclei have different masses, and may differ in stability."
+    },
+    {
+      "heading": "Alpha, beta and gamma radiation",
+      "body": "Some nuclei are unstable and emit radiation to become more stable. Three types are met at this level, and a fourth, positron emission, is a form of beta decay.\n\n- **Alpha (α):** a helium nucleus, ⁴₂He: 2 protons and 2 neutrons, charge +2e. It is the most strongly ionising, because it has a large charge and is slow and massive, so it removes electrons from atoms along a short track. Its range in air is a few centimetres, and a sheet of paper or the outer layer of skin stops it.\n- **Beta-minus (β⁻):** a fast electron from the nucleus, charge −e. It is less ionising than alpha and has a range of tens of centimetres to a few metres in air. A few millimetres of aluminium stops it. Beta particles from one type of nucleus have a continuous range of energies up to a maximum.\n- **Beta-plus (β⁺):** a positron, the antiparticle of the electron, with charge +e. It is emitted by some nuclei with too many protons. Soon after it comes to rest it meets an electron, and the two annihilate, producing two gamma photons.\n- **Gamma (γ):** a high-energy photon from a nucleus, with no charge and no mass. It is weakly ionising, but very penetrating, and travels at the speed of light. Several centimetres of lead reduce the intensity a lot, but never to exactly zero. It is emitted when a nucleus drops to a lower energy state after an alpha or beta decay.\n\nIn electric or magnetic fields, the charged radiations are deflected, and gamma is not. Alpha and beta-minus bend in opposite directions because their charges are opposite. Beta bends more because its mass is thousands of times smaller than that of an alpha particle. Ionisation is the process by which radiation knocks electrons off atoms, leaving charged ions, which is why it is hazardous to living cells and how it is detected in a Geiger–Müller tube."
+    },
+    {
+      "heading": "Nuclear decay equations",
+      "body": "In every nuclear equation, the **nucleon number** (the top numbers) and the **charge** (the proton numbers, bottom numbers) must balance on both sides. The decay of a nucleus X into a daughter nucleus Y follows a pattern.\n\n- **Alpha decay:** A decreases by 4 and Z decreases by 2. ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He\n- **Beta-minus decay:** A unchanged, Z increases by 1. A neutron changes into a proton, an electron and an antineutrino ν̄. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄\n- **Beta-plus decay:** A unchanged, Z decreases by 1. A proton changes into a neutron, a positron and a neutrino ν. ²²₁₁Na → ²²₁₀Ne + ⁰₊₁e + ν\n- **Gamma emission:** A and Z are both unchanged. The nucleus moves from an excited state to a lower one: ⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + γ\n\nThe neutrino and antineutrino are needed because the electron or positron in a beta decay carries a lepton number, and this must be conserved as well. The electron has lepton number +1 and the antineutrino −1, so their total is zero, the same as for the neutron before decay. Their existence also explains why beta particles have a continuous range of energies: the energy released is shared between the beta particle and the neutrino in different proportions each time. The neutrino has almost no mass, no charge and hardly ever interacts, so it was not detected directly for decades."
+    },
+    {
+      "heading": "Energy in decay, and random, spontaneous decay",
+      "body": "The total of the masses of the products of a decay is slightly less than the mass of the original nucleus. The difference Δm is transferred as energy, ΔE = Δm c², mainly as the kinetic energy of the products, and a gamma photon if one is emitted. Mass and energy are conserved together: the total mass-energy is the same before and after.\n\nIn alpha decay, the nucleus was at rest, so the momentum of the alpha particle and of the daughter nucleus must be equal and opposite. Since kinetic energy is p² ÷ 2m, the much lighter alpha particle takes nearly all of the kinetic energy: for uranium-238, about 234 ÷ 238 = 98 %.\n\nRadioactive decay is **random**: it is impossible to predict when a particular nucleus will decay. Each nucleus has the same fixed probability of decaying in any one second, and the count rate from a source fluctuates about an average. It is also **spontaneous**: the decay is not triggered by anything outside the nucleus, so heating, compressing or reacting the substance chemically makes no difference to it. Detectors also record **background radiation** from rocks, the air (radon) and cosmic rays, so a background count is measured and subtracted."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A nuclear equation",
+      "problem": "A nucleus of radium-226, ²²⁶₈₈Ra, decays by emitting an alpha particle to form a nucleus of radon (Rn). Write a balanced equation and state the nucleon number and the number of neutrons of the radon nucleus.",
+      "steps": [
+        "An alpha particle is ⁴₂He, so the equation is ²²⁶₈₈Ra → Rn + ⁴₂He, where the radon nucleus has nucleon number A and proton number Z",
+        "Nucleon number: 226 = A + 4, so A = 222",
+        "Proton number: 88 = Z + 2, so Z = 86",
+        "The equation is ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Neutrons in radon = 222 − 86 = 136"
+      ],
+      "answer": "²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He; A = 222 and 136 neutrons"
+    },
+    {
+      "title": "Energy released in a decay",
+      "problem": "In an alpha decay the total mass falls by 7.6 × 10⁻³⁰ kg. Calculate the energy released in joules and in MeV. (c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "steps": [
+        "ΔE = Δm c² = 7.6 × 10⁻³⁰ × (3.00 × 10⁸)²",
+        "ΔE = 6.8 × 10⁻¹³ J",
+        "In eV: 6.84 × 10⁻¹³ ÷ (1.60 × 10⁻¹⁹) = 4.28 × 10⁶ eV",
+        "ΔE = 4.28 MeV, which is about 4.3 MeV"
+      ],
+      "answer": "6.8 × 10⁻¹³ J, which is 4.3 MeV"
+    }
+  ],
+  "mistakes": [
+    "The alpha particles that were reflected back show that the atom is mostly empty space. → That is shown by the many particles that passed straight through. The few that reflected back show that the positive charge and most of the mass is in a tiny dense nucleus.",
+    "Isotopes have different numbers of protons. → Isotopes have the same proton number (the same element) and different neutron numbers. The nucleon number A is different.",
+    "In beta-minus decay the nucleon number goes down by 1 because an electron is lost. → The electron has negligible mass number, and the neutron has changed into a proton, so A is unchanged and Z increases by 1.",
+    "Alpha radiation is the most penetrating because it is the heaviest and most energetic. → Alpha is the most ionising and the least penetrating: it transfers its energy to the atoms it meets over a very short distance. Gamma is the least ionising and most penetrating.",
+    "Heating a radioactive sample makes it decay faster. → Decay is spontaneous. It is not affected by temperature, pressure or chemical state, because it happens inside the nucleus."
+  ],
+  "glossary": [
+    {
+      "term": "nucleon number (A)",
+      "definition": "The total number of protons and neutrons in a nucleus.",
+      "markScheme": "Say \"protons plus neutrons\". \"The number of particles in the nucleus\" is accepted only if it says protons and neutrons, and \"mass\" alone loses the mark."
+    },
+    {
+      "term": "proton number (Z)",
+      "definition": "The number of protons in a nucleus, which determines the element and the charge of the nucleus.",
+      "markScheme": "Give \"number of protons\". Calling it the atomic mass or the number of nucleons loses the mark."
+    },
+    {
+      "term": "isotopes",
+      "definition": "Nuclei with the same proton number but different numbers of neutrons.",
+      "markScheme": "Both parts are needed: the same number of protons and a different number of neutrons. \"Same element, different mass\" is incomplete."
+    },
+    {
+      "term": "ionisation",
+      "definition": "The process in which an atom or molecule gains or loses electrons to become a charged ion, for example when radiation knocks an electron off an atom.",
+      "markScheme": "Say that electrons are removed from (or added to) atoms to form ions. \"Making things radioactive\" is wrong."
+    },
+    {
+      "term": "random decay",
+      "definition": "A decay for which it is impossible to predict when a given nucleus will decay; each nucleus has the same probability of decay per unit time.",
+      "markScheme": "Say it cannot be predicted which nucleus decays or when. \"Decays at random\" without the idea of probability earns half the credit at most."
+    },
+    {
+      "term": "spontaneous decay",
+      "definition": "A decay that happens without any external stimulus, and is not affected by temperature, pressure or chemical conditions.",
+      "markScheme": "Say that nothing outside the nucleus causes or alters it. Do not confuse it with random."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-atoms-nuclei-radiation-01",
+      "type": "mcq",
+      "q": "Which observation in the alpha-particle scattering experiment provided evidence that the positive charge and most of the mass of an atom are concentrated in a tiny nucleus?",
+      "options": [
+        "A very small fraction of the alpha particles were scattered back through large angles.",
+        "Most of the alpha particles passed straight through the foil.",
+        "The alpha particles produced flashes of light on a fluorescent screen.",
+        "The gold foil became slightly radioactive after the experiment."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "To turn an alpha particle back, the repelling charge must be concentrated in a very small and massive region. The fact that most particles went straight through shows only that the atom is mostly empty space."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-02",
+      "type": "mcq",
+      "q": "A narrow beam containing alpha particles, beta-minus particles and gamma rays passes through a uniform magnetic field. Which statement is correct?",
+      "options": [
+        "The alpha and beta-minus particles are deflected in the same direction by the same amount.",
+        "The gamma rays are not deflected, and the alpha and beta-minus particles are deflected in opposite directions.",
+        "All three types of radiation are deflected, but gamma rays are deflected least.",
+        "The beta-minus particles are deflected less than the alpha particles because they are lighter."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Gamma rays have no charge and are undeviated. Alpha particles are positive and beta-minus negative, so they are deflected in opposite directions. The beta particles bend more because they have a much smaller mass."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-03",
+      "type": "mcq",
+      "q": "A nucleus of ²¹⁴₈₃Bi decays by beta-minus emission. What is produced?",
+      "options": [
+        "²¹⁴₈₂Pb, an electron and an antineutrino",
+        "²¹⁴₈₄Po, an electron and a neutrino",
+        "²¹⁴₈₄Po, an electron and an antineutrino",
+        "²¹⁰₈₁Tl and a helium nucleus"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In beta-minus decay A stays at 214 and Z rises from 83 to 84, giving polonium. An antineutrino is emitted so that lepton number is conserved. The lead version has Z decreasing, and the thallium version is an alpha decay."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-04",
+      "type": "mcq",
+      "q": "Which observation is evidence that radioactive decay is random?",
+      "options": [
+        "The count rate from a source is unchanged when the temperature of the source is increased.",
+        "The count rate from a source falls as time passes.",
+        "The alpha particles from a pure source all have the same energy.",
+        "The count rate from a long-lived source varies from one measurement to the next, even in identical conditions."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Random decay means that the number of nuclei decaying in a given time fluctuates around an average. The lack of any effect from temperature shows that decay is spontaneous, and a falling count rate shows only that the source is being used up."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-05",
+      "type": "numeric",
+      "q": "Calculate the number of neutrons in a nucleus of uranium-235, written ²³⁵₉₂U.",
+      "answer": 143,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Neutrons N = A − Z",
+        "N = 235 − 92",
+        "N = 143"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The nucleon number is the total of protons and neutrons."
+      ],
+      "why": "The nucleon number is 235 and 92 of them are protons, so the other 143 are neutrons."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-06",
+      "type": "numeric",
+      "q": "A nucleus of ²³⁸₉₂U emits one alpha particle, and the daughter nucleus then emits two beta-minus particles in turn. Calculate the number of neutrons in the final nucleus.",
+      "answer": 142,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "After the alpha decay: A = 238 − 4 = 234 and Z = 92 − 2 = 90",
+        "Each beta-minus decay raises Z by 1 and leaves A unchanged, so after two: A = 234 and Z = 92",
+        "N = A − Z = 234 − 92 = 142"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Alpha decay lowers A by 4 and Z by 2.",
+        "Beta-minus decay leaves A unchanged and raises Z by 1."
+      ],
+      "why": "Alpha decay changes A and Z, and the two beta decays only change Z. The final nucleus is ²³⁴₉₂U, an isotope of the original, with 142 neutrons."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-07",
+      "type": "numeric",
+      "q": "An alpha particle has a kinetic energy of 5.00 MeV. Calculate its speed. (Mass of an alpha particle = 6.64 × 10⁻²⁷ kg; 1 eV = 1.60 × 10⁻¹⁹ J.) Give your answer in standard form, for example 2.1 × 10⁶ or 2.1e6.",
+      "answer": 15523010.5141,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "KE = 5.00 × 10⁶ × 1.60 × 10⁻¹⁹ = 8.00 × 10⁻¹³ J",
+        "KE = ½ m v², so v = √(2 × KE ÷ m)",
+        "v = √(2 × 8.00 × 10⁻¹³ ÷ 6.64 × 10⁻²⁷)",
+        "v = 1.55 × 10⁷ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the energy from MeV to joules first.",
+        "Use KE = ½ m v² and make v the subject."
+      ],
+      "why": "The energy must be in joules before it is used in the kinetic energy equation. The speed is about 5 % of the speed of light, so using the non-relativistic equation is a good approximation."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-08",
+      "type": "numeric",
+      "q": "In a nuclear decay, the total mass of the products is 7.6 × 10⁻³⁰ kg less than the mass of the original nucleus. Calculate the energy released, in MeV. (c = 3.00 × 10⁸ m s⁻¹; 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 4.275,
+      "unit": "MeV",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "ΔE = Δm c² = 7.6 × 10⁻³⁰ × (3.00 × 10⁸)² = 6.84 × 10⁻¹³ J",
+        "ΔE in eV = 6.84 × 10⁻¹³ ÷ (1.60 × 10⁻¹⁹) = 4.28 × 10⁶ eV",
+        "ΔE = 4.28 MeV"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use ΔE = Δm c².",
+        "To convert joules to MeV, divide by 1.60 × 10⁻¹⁹ and then by 10⁶."
+      ],
+      "why": "The energy in joules, 6.84 × 10⁻¹³ J, is converted into MeV by dividing by e and then by 10⁶. This is a typical energy for an alpha particle emitted by a heavy nucleus."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-09",
+      "type": "short",
+      "q": "Describe the observations made when alpha particles were fired at a thin gold foil, and state what each observation shows about the structure of the atom.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Most alpha particles passed straight through undeflected, so most of the atom is empty space.",
+          "any": [
+            "straight through",
+            "undeflected",
+            "not deflected",
+            "passed through",
+            "empty space",
+            "mostly empty"
+          ]
+        },
+        {
+          "text": "A small number were deflected through large angles, so the nucleus has a positive charge (it repels the positive alpha particles).",
+          "any": [
+            "large angle",
+            "large angles",
+            "repel",
+            "repelled",
+            "repulsion",
+            "positive"
+          ]
+        },
+        {
+          "text": "A very few were scattered back through more than 90°, so the nucleus is very small and contains most of the mass of the atom.",
+          "any": [
+            "back",
+            "90",
+            "reflected",
+            "rebound",
+            "bounce",
+            "dense",
+            "most of the mass",
+            "concentrated"
+          ]
+        }
+      ],
+      "model": "Most alpha particles passed straight through, so the atom is mostly empty space. A small fraction were deflected through large angles, so the nucleus is positively charged and repels the alpha particles. A very few were scattered back, so the positive charge is concentrated in a tiny nucleus that contains most of the mass.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each mark needs an observation paired with the conclusion drawn from it. An observation without the conclusion earns no mark."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-10",
+      "type": "short",
+      "q": "State what is meant by radioactive decay being (a) random and (b) spontaneous.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "(a) Random: it cannot be predicted when a particular nucleus will decay (each nucleus has a fixed probability of decay in a given time).",
+          "any": [
+            "cannot be predicted",
+            "unpredictable",
+            "can't be predicted",
+            "impossible to predict",
+            "probability",
+            "chance",
+            "not possible to predict"
+          ]
+        },
+        {
+          "text": "(b) Spontaneous: the decay is not caused by, and is unaffected by, external conditions such as temperature, pressure or chemical state.",
+          "any": [
+            "not affected",
+            "unaffected",
+            "temperature",
+            "pressure",
+            "external",
+            "no outside",
+            "without any",
+            "not caused",
+            "nothing"
+          ]
+        }
+      ],
+      "model": "Random: it is impossible to predict when a given nucleus will decay, because each nucleus has the same fixed probability of decaying in a given time. Spontaneous: the decay is not triggered or changed by external factors such as temperature or pressure.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two separate ideas: unpredictability for random, and no dependence on outside conditions for spontaneous."
+    },
+    {
+      "id": "phy-as-atoms-nuclei-radiation-11",
+      "type": "short",
+      "q": "A stationary nucleus of uranium-238 decays by emitting an alpha particle. Explain why the alpha particle carries away nearly all of the kinetic energy released.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Momentum is conserved, and the nucleus was at rest, so the alpha particle and the daughter nucleus have equal and opposite momenta.",
+          "any": [
+            "momentum",
+            "equal and opposite",
+            "opposite directions",
+            "at rest"
+          ]
+        },
+        {
+          "text": "Kinetic energy = p² ÷ 2m, so for the same momentum the particle with the smaller mass has the larger kinetic energy.",
+          "any": [
+            "p²",
+            "p squared",
+            "p2",
+            "inversely proportional to mass",
+            "smaller mass",
+            "lighter",
+            "less mass",
+            "greater speed",
+            "faster",
+            "larger speed",
+            "higher speed"
+          ]
+        },
+        {
+          "text": "The alpha particle is much less massive than the daughter nucleus (about 4 compared with 234), so it takes about 98 % of the energy.",
+          "any": [
+            "98",
+            "much lighter",
+            "much smaller",
+            "much less massive",
+            "234",
+            "mass of the alpha",
+            "most of the energy",
+            "most of the kinetic"
+          ]
+        }
+      ],
+      "model": "The nucleus was at rest, so by conservation of momentum the alpha particle and the daughter nucleus have equal and opposite momenta. Since kinetic energy is p² ÷ 2m, the lighter particle has the greater kinetic energy. The alpha particle is about 4 u and the daughter 234 u, so it carries about 98 % of the energy.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The chain is momentum conservation, then E = p² ÷ 2m, then the mass comparison. Saying \"the alpha particle is faster\" without the reason earns only part credit."
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import { getStudySyllabus, isStudySubject, nodeSlug } from "@/lib/content/syllabus";
+
 // Exam Prep data. Syllabus names and codes come from published curricula; topic-to-lab matches are
 // LearnerKits editorial choices. Mappings where isVerified() is false are illustrative and stay noindex.
 
@@ -146,11 +148,12 @@ export const activeBoardIds: readonly string[] = ["cambridge", "pearson"];
 export const boards: Board[] = allBoards.filter((board) => activeBoardIds.includes(board.id));
 
 export type Subject = { id: string; name: string; icon: string; color: string; desc: string; soon?: boolean };
+// Chemistry and Physics are live. The others stay locked ("Coming soon") until their content is ready; remove `soon` to open one.
 export const subjects: Subject[] = [
   { id: "physics", name: "Physics", icon: "F", color: "#d69e09", desc: "Motion, forces, electricity, energy and waves" },
   { id: "chemistry", name: "Chemistry", icon: "⚗", color: "#8758d5", desc: "Particles, reactions, bonding, pH and gases" },
-  { id: "biology", name: "Biology", icon: "◉", color: "#269353", desc: "Cells, ecosystems, genetics and human systems" },
-  { id: "maths", name: "Mathematics", icon: "π", color: "#286fc4", desc: "Algebra, functions, geometry and probability" },
+  { id: "biology", name: "Biology", icon: "◉", color: "#269353", desc: "Cells, ecosystems, genetics and human systems", soon: true },
+  { id: "maths", name: "Mathematics", icon: "π", color: "#286fc4", desc: "Algebra, functions, geometry and probability", soon: true },
 ];
 export const liveSubjects = subjects.filter((subject) => !subject.soon);
 
@@ -207,7 +210,22 @@ export function syllabusKey({ board, level, subject }: Course): SyllabusKey {
   return syllabusMap[board]?.[level]?.[subject as SubjectId] ?? sampleKeys[subject as SubjectId] ?? "sample_physics";
 }
 
+const studyTopics = new Map<string, readonly Topic[]>();
+/** Chemistry and Physics topics come from the syllabus trees in content/<subject> (one topic per top-level heading); the study view reads the full tree. */
+function getStudyTopics(course: Course): readonly Topic[] | undefined {
+  const tree = getStudySyllabus(course.subject, course.board, course.level);
+  if (!tree) return undefined;
+  let topics = studyTopics.get(tree.id);
+  if (!topics) {
+    const content = course.subject === "physics" ? "quantities" : "chemical";
+    topics = tree.tree.map((node): Topic => ({ name: node.title, slug: nodeSlug(node), content, lab: null, section: node.ref ?? "", direct: false }));
+    studyTopics.set(tree.id, topics);
+  }
+  return topics;
+}
+
 export function getSyllabus(course: Course): readonly Topic[] {
+  if (isStudySubject(course.subject)) { const topics = getStudyTopics(course); if (topics) return topics; }
   const key = syllabusKey(course);
   // International AS covers IAL Units 1–3 only.
   return key.startsWith("pearson_ial_") && course.level === "ias" ? syllabi[key].slice(0, 3) : syllabi[key];
@@ -218,6 +236,8 @@ const verifiedSyllabi: ReadonlySet<SyllabusKey> = new Set(["cambridge_as_physics
 
 /** True when topic names follow a published specification we have checked; false = illustrative mapping (noindex). */
 export function isVerified(course: Course) {
+  // Every Chemistry and Physics tree was written from the exam board's own published specification (see content/<subject>/syllabi).
+  if (isStudySubject(course.subject)) return Boolean(getStudySyllabus(course.subject, course.board, course.level));
   return verifiedSyllabi.has(syllabusKey(course)) && !(course.board === "aqa" && course.level === "as");
 }
 
@@ -246,8 +266,7 @@ export function subjectCode({ board, level, subject }: Course) {
 }
 
 /** Two sample lessons per syllabus are free; the rest are part of Premium. */
-export function isFreeTopic(course: Course, topic: Topic, index: number) {
-  if (course.subject === "physics" && course.board === "cambridge" && (course.level === "as" || course.level === "a")) return topic.name === "Kinematics" || topic.name === "Dynamics";
+export function isFreeTopic(_course: Course, _topic: Topic, index: number) {
   return index < 2;
 }
 

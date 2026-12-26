@@ -1,0 +1,307 @@
+{
+  "id": "mole-and-mass",
+  "title": "The mole and calculations with mass",
+  "level": "igcse",
+  "summary": "Use the mole to link the mass of a substance to the number of particles in it, and rearrange n = m ÷ Mr with confidence.",
+  "sections": [
+    {
+      "heading": "Why chemists count in moles",
+      "body": "Atoms and molecules are far too small to count one at a time, and far too small to weigh individually on any balance. Chemists solve this by counting in very large batches, in the same way that a shop sells eggs by the dozen rather than one at a time.\n\nThe batch chemists use is the **mole**. One mole of a substance contains **6.02 × 10²³** particles. This number is the **Avogadro constant**. The particles can be atoms, molecules or ions, so you must always say which one you mean: one mole of oxygen atoms is not the same as one mole of oxygen molecules."
+    },
+    {
+      "heading": "Relative formula mass links a mole to a mass in grams",
+      "body": "The mass of one mole of a substance, in grams, is numerically equal to its relative formula mass (Mr). This is what makes the mole useful: you can weigh a mole on a balance.\n\nTo find Mr, add up the relative atomic masses (Ar) of every atom in the formula. For carbon dioxide, CO₂: 12 + (2 × 16) = 44, so one mole of CO₂ has a mass of 44 g. For calcium hydroxide, Ca(OH)₂, the 2 outside the bracket multiplies everything inside it: 40 + 2 × (16 + 1) = 74.\n\nThe mass of one mole is called the **molar mass**, written in g/mol. Mr itself has no unit because it is a ratio."
+    },
+    {
+      "heading": "The key relationship: n = m ÷ Mr",
+      "body": "Three quantities are linked by one equation:\n\n- n is the amount of substance in moles (mol)\n- m is the mass in grams (g)\n- Mr is the relative formula mass (the molar mass is Mr in g/mol)\n\n**n = m ÷ Mr**\n\nRearranged: **m = n × Mr** and **Mr = m ÷ n**. A triangle with m on top and n and Mr along the bottom helps you rearrange, but it is better to understand it: more mass means more moles, and a heavier particle means fewer moles in the same mass."
+    },
+    {
+      "heading": "From moles to particles",
+      "body": "To find how many particles are in a given number of moles, multiply by the Avogadro constant:\n\n**number of particles = n × 6.02 × 10²³**\n\nTo go from a mass to a number of particles you always go through moles first: mass → moles → particles. Check what the particle is. One mole of H₂O molecules has 6.02 × 10²³ molecules but 3 × 6.02 × 10²³ atoms, because each molecule has three atoms."
+    },
+    {
+      "heading": "Presenting a calculation",
+      "body": "Examiners give marks for method, so write each step: the equation, the substitution with units, and the answer with a unit. Use the Ar values you are given, and keep the unrounded number on your calculator until the end.\n\nCheck that the answer is sensible. A mole of a substance is a modest mass such as 18 g of water or 58.5 g of salt. If you find that 2 g of anything is 5000 mol, the equation has been turned upside down."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Moles from mass",
+      "problem": "How many moles are in 8.8 g of carbon dioxide, CO₂? (Ar: C = 12, O = 16)",
+      "steps": [
+        "Mr of CO₂ = 12 + (2 × 16) = 44",
+        "n = m ÷ Mr = 8.8 ÷ 44",
+        "n = 0.20 mol"
+      ],
+      "answer": "0.20 mol"
+    },
+    {
+      "title": "Mass from moles",
+      "problem": "What mass of calcium carbonate, CaCO₃, is 0.25 mol? (Ar: Ca = 40, C = 12, O = 16)",
+      "steps": [
+        "Mr of CaCO₃ = 40 + 12 + (3 × 16) = 100",
+        "m = n × Mr = 0.25 × 100",
+        "m = 25 g"
+      ],
+      "answer": "25 g"
+    },
+    {
+      "title": "Number of particles",
+      "problem": "How many water molecules are in 3.6 g of water? (Ar: H = 1, O = 16; Avogadro constant = 6.02 × 10²³ per mole)",
+      "steps": [
+        "Mr of H₂O = (2 × 1) + 16 = 18",
+        "n = 3.6 ÷ 18 = 0.20 mol",
+        "Number of molecules = 0.20 × 6.02 × 10²³ = 1.2 × 10²³"
+      ],
+      "answer": "1.2 × 10²³ molecules"
+    }
+  ],
+  "mistakes": [
+    "Multiplying the mass by Mr to find moles. → Moles = mass ÷ Mr. If the answer is much bigger than the mass you started with, the equation is upside down.",
+    "Using the Ar of one atom instead of the Mr of the whole formula. → Add up every atom in the formula, including the small numbers and anything inside a bracket multiplied by the number after it.",
+    "Mixing up atoms and molecules. → 1 mol of O₂ has a mass of 32 g and contains 6.02 × 10²³ molecules but twice as many atoms. State the particle you are counting."
+  ],
+  "glossary": [
+    {
+      "term": "mole",
+      "definition": "The amount of substance that contains 6.02 × 10²³ particles.",
+      "markScheme": "Say \"amount of substance\" and name the particles (atoms, molecules or ions). \"A mole is 6.02 × 10²³\" with no particle named is incomplete."
+    },
+    {
+      "term": "Avogadro constant",
+      "definition": "The number of particles in one mole: 6.02 × 10²³ per mole.",
+      "markScheme": "Give the value as 6.02 × 10²³ and, if a unit is asked for, mol⁻¹ (per mole)."
+    },
+    {
+      "term": "relative formula mass (Mr)",
+      "definition": "The sum of the relative atomic masses of all the atoms in the formula.",
+      "markScheme": "Use \"sum of the relative atomic masses\". Mr has no unit, so adding \"g\" after it is wrong."
+    },
+    {
+      "term": "molar mass",
+      "definition": "The mass of one mole of a substance, in grams per mole (g/mol).",
+      "markScheme": "Always give the unit g/mol. It is numerically equal to Mr."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mole-and-mass-01",
+      "type": "mcq",
+      "q": "What is the relative formula mass of calcium hydroxide, Ca(OH)₂? (Ar: Ca = 40, O = 16, H = 1)",
+      "options": [
+        "57",
+        "58",
+        "74",
+        "114"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Ca(OH)₂ = 40 + 2 × (16 + 1) = 74. The 2 multiplies both the O and the H. Choosing 57 means the bracket was ignored."
+    },
+    {
+      "id": "mole-and-mass-02",
+      "type": "mcq",
+      "q": "Which sample contains the greatest number of moles? (Ar: H = 1, C = 12, O = 16)",
+      "options": [
+        "4.0 g of hydrogen, H₂",
+        "16 g of oxygen, O₂",
+        "22 g of carbon dioxide, CO₂",
+        "18 g of water, H₂O"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "H₂ is 4.0 ÷ 2 = 2.0 mol, O₂ is 16 ÷ 32 = 0.50 mol, CO₂ is 22 ÷ 44 = 0.50 mol and H₂O is 18 ÷ 18 = 1.0 mol. The heaviest sample (22 g) is not the one with the most moles, because a heavier particle means fewer moles in the same mass."
+    },
+    {
+      "id": "mole-and-mass-03",
+      "type": "mcq",
+      "q": "Which statement is correct? (Ar: C = 12, Mg = 24)",
+      "options": [
+        "12 g of carbon and 12 g of magnesium contain the same number of atoms",
+        "12 g of carbon and 24 g of magnesium contain the same number of atoms",
+        "1 mol of carbon and 1 mol of magnesium have the same mass",
+        "24 g of carbon contains half as many atoms as 24 g of magnesium"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "12 g of carbon is 1 mol and 24 g of magnesium is 1 mol, so both hold 6.02 × 10²³ atoms. Equal masses of different elements do not contain equal numbers of atoms, because the atoms have different masses."
+    },
+    {
+      "id": "mole-and-mass-04",
+      "type": "mcq",
+      "q": "0.10 mol of a gas has a mass of 4.4 g. What is its relative formula mass?",
+      "options": [
+        "0.44",
+        "4.4",
+        "44",
+        "440"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Mr = m ÷ n = 4.4 ÷ 0.10 = 44. Choosing 4.4 comes from forgetting to divide by the 0.10 mol."
+    },
+    {
+      "id": "mole-and-mass-05",
+      "type": "numeric",
+      "q": "Calculate the amount, in moles, in 10.0 g of sodium hydroxide, NaOH. (Ar: Na = 23, O = 16, H = 1)",
+      "answer": 0.25,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Mr of NaOH = 23 + 16 + 1 = 40",
+        "n = m ÷ Mr = 10.0 ÷ 40",
+        "n = 0.25 mol"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links mass, moles and Mr?",
+        "Work out Mr for NaOH by adding the Ar of each atom.",
+        "Divide the mass by the Mr."
+      ],
+      "why": "First find Mr (40), then divide the mass by it. The answer is a quarter of a mole, which is sensible because 10 g is a quarter of the 40 g molar mass."
+    },
+    {
+      "id": "mole-and-mass-06",
+      "type": "numeric",
+      "q": "Calculate the mass of 0.50 mol of sulfuric acid, H₂SO₄. (Ar: H = 1, S = 32, O = 16)",
+      "answer": 49,
+      "unit": "g",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98",
+        "m = n × Mr = 0.50 × 98",
+        "m = 49 g"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange n = m ÷ Mr to make m the subject.",
+        "Count all four oxygen atoms in the Mr."
+      ],
+      "why": "Rearrange to m = n × Mr. Half a mole of a substance with a molar mass of 98 g/mol has half that mass, 49 g."
+    },
+    {
+      "id": "mole-and-mass-07",
+      "type": "numeric",
+      "q": "Calculate the number of molecules in 3.6 g of water, H₂O. (Ar: H = 1, O = 16. Avogadro constant = 6.02 × 10²³ per mole.) Give your answer in standard form, for example 5.6 × 10²² or 5.6e22.",
+      "answer": 1.204e+23,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Mr of H₂O = (2 × 1) + 16 = 18",
+        "n = 3.6 ÷ 18 = 0.20 mol",
+        "Number of molecules = 0.20 × 6.02 × 10²³ = 1.2 × 10²³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Go through moles first: mass → moles → particles.",
+        "Multiply the moles by the Avogadro constant."
+      ],
+      "why": "Convert mass to moles (0.20 mol) and then multiply by 6.02 × 10²³. Going straight from mass to particles skips the step that links them."
+    },
+    {
+      "id": "mole-and-mass-08",
+      "type": "numeric",
+      "q": "Calculate the mass of 1.5 mol of calcium nitrate, Ca(NO₃)₂. (Ar: Ca = 40, N = 14, O = 16)",
+      "answer": 246,
+      "unit": "g",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of Ca(NO₃)₂ = 40 + 2 × (14 + 3 × 16) = 40 + 2 × 62 = 164",
+        "m = n × Mr = 1.5 × 164",
+        "m = 246 g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The 2 outside the bracket multiplies N and all three O atoms.",
+        "Find Mr first, then multiply by the moles."
+      ],
+      "why": "The bracket is the trap: there are 2 nitrogen atoms and 6 oxygen atoms. With Mr = 164, 1.5 mol has a mass of 246 g."
+    },
+    {
+      "id": "mole-and-mass-09",
+      "type": "short",
+      "q": "One mole of carbon dioxide has a mass of 44 g, but one mole of hydrogen has a mass of only 2 g. Explain why, even though each contains the same number of molecules.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One mole of each substance contains the same number of molecules (6.02 × 10²³).",
+          "any": [
+            "same number",
+            "6.02",
+            "equal number"
+          ]
+        },
+        {
+          "text": "A carbon dioxide molecule has a greater mass than a hydrogen molecule (its atoms are heavier / it has a larger Mr).",
+          "any": [
+            "greater mass",
+            "heavier",
+            "larger mass",
+            "more massive",
+            "bigger mass",
+            "larger mr",
+            "higher mr"
+          ]
+        }
+      ],
+      "model": "A mole is a fixed number of particles, 6.02 × 10²³, whatever the substance. A carbon dioxide molecule is much heavier than a hydrogen molecule, so the same number of them has a much greater mass.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: the number of particles in a mole is fixed, and the mass depends on how heavy each particle is."
+    },
+    {
+      "id": "mole-and-mass-10",
+      "type": "short",
+      "q": "A student works out the number of moles in 20 g of calcium carbonate (Mr = 100) as 20 × 100 = 2000 mol. Describe the mistake and give the correct answer.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The student multiplied the mass by Mr instead of dividing (the equation was the wrong way round).",
+          "any": [
+            "divide",
+            "÷",
+            "multiplied",
+            "wrong way",
+            "upside down",
+            "rearrang"
+          ]
+        },
+        {
+          "text": "Correct answer: 20 ÷ 100 = 0.20 mol.",
+          "any": [
+            "0.2",
+            "0.20"
+          ]
+        }
+      ],
+      "model": "The student multiplied by Mr, but moles = mass ÷ Mr. The correct calculation is 20 ÷ 100 = 0.20 mol.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "A result of 2000 mol from only 20 g should always raise a flag: a mole of calcium carbonate is 100 g, so 20 g must be less than one mole."
+    }
+  ]
+}

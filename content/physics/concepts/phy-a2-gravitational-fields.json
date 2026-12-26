@@ -1,0 +1,354 @@
+{
+  "id": "phy-a2-gravitational-fields",
+  "title": "Gravitational fields and Newton's law of gravitation",
+  "level": "a2",
+  "summary": "Use g = F ÷ m, Newton's law F = G M m ÷ r² and the point-mass field g = G M ÷ r² to compare fields, find the mass of a planet, and locate points where fields cancel.",
+  "sections": [
+    {
+      "heading": "Gravitational fields and field strength",
+      "body": "A **field** is a region of space in which a body experiences a force without touching anything. A **gravitational field** is a region in which a mass experiences a force because of other masses. The force on a small mass is always attractive.\n\nThe **gravitational field strength** g at a point is the force per unit mass acting on a small test mass placed there:\n\n**g = F ÷ m**\n\nIts unit is N kg⁻¹. It is a vector, pointing in the direction of the force on a mass, which is towards the attracting body. Since F = m g, the field strength is the same quantity as the acceleration of free fall. A field strength of 9.81 N kg⁻¹ is the same as an acceleration of 9.81 m s⁻².\n\nField lines show the direction of the field, and the closeness of the lines shows its strength. Near the surface of the Earth, over heights that are small compared with the radius, the lines are parallel and equally spaced, so the field is **uniform**: g is practically constant. Far from the Earth, and for a sphere or point mass, the lines are straight and point radially inwards, closer together near the mass. This is a **radial field**, and its strength falls with distance."
+    },
+    {
+      "heading": "Newton's law of gravitation",
+      "body": "Newton's law of gravitation states that any two point masses attract each other with a force that is proportional to the product of their masses and inversely proportional to the square of their separation:\n\n**F = G M m ÷ r²**\n\nwhere G = 6.67 × 10⁻¹¹ N m² kg⁻² is the gravitational constant. Four points are important.\n\n- The force is always attractive.\n- The two forces, on M and on m, are equal and opposite, whatever the masses. They form a Newton's third law pair. The Moon pulls on the Earth as hard as the Earth pulls on the Moon.\n- The law applies exactly to point masses. For a uniform sphere, it works with all the mass of the sphere taken to be at its centre, and r is measured from centre to centre. For a satellite at height h above the surface of a planet of radius R, r = R + h.\n- G is tiny, so the force between everyday objects is negligible. Two people one metre apart attract each other with about 10⁻⁷ N. We notice gravity only when one of the masses is the size of a planet.\n\nThe inverse-square law means that doubling the distance reduces the force to one quarter, and trebling it reduces the force to one ninth."
+    },
+    {
+      "heading": "The field of a point mass",
+      "body": "To find the field strength at a distance r from a point mass or spherical mass M, put a small test mass m there. The force on it is G M m ÷ r², so g = F ÷ m gives\n\n**g = G M ÷ r²**\n\nThis is independent of the test mass, which cancels. The field strength falls with the square of the distance from the centre: at twice the distance g is one quarter, and the graph of g against r is a curve that falls steeply and then flattens.\n\nAt the surface of a planet of radius R, g = G M ÷ R². Rearranging gives the mass of the planet, M = g R² ÷ G. This is how the Earth was first \"weighed\": with g = 9.81 N kg⁻¹ and R = 6.37 × 10⁶ m, M = 9.81 × (6.37 × 10⁶)² ÷ 6.67 × 10⁻¹¹ = 5.97 × 10²⁴ kg. A planet with a given mass and a smaller radius has a stronger surface field, since g ∝ M ÷ R². At height h above the surface, g = G M ÷ (R + h)². It falls slowly at first, being about 8.7 N kg⁻¹ at 400 km, which is why astronauts on the space station are still strongly attracted to the Earth.\n\nTo compare fields, use ratios. For two bodies, g₁ ÷ g₂ = (M₁ ÷ M₂) × (r₂ ÷ r₁)². Planet X with twice the mass of Earth and twice its radius has a surface field of 2 ÷ 2² = ½ that of Earth."
+    },
+    {
+      "heading": "Combining fields",
+      "body": "Gravitational fields are vectors and add. Between two bodies, their fields point in opposite directions, and somewhere on the line between them the two cancel. This is a **neutral point**, where the resultant field is zero, and a small mass placed there feels no net force.\n\nFor the Earth (5.97 × 10²⁴ kg) and the Moon (7.35 × 10²² kg), whose centres are 3.84 × 10⁸ m apart, let the neutral point be a distance x from the Earth. There G M(Earth) ÷ x² = G M(Moon) ÷ (d − x)². Taking the square root of both sides gives x ÷ (d − x) = √(M(Earth) ÷ M(Moon)) = 9.01, so x = 0.90 d, about 3.5 × 10⁸ m from the Earth. The Moon is much lighter, but it still dominates the last tenth of the journey.\n\nThe same method works for any pair of masses. Look for the neutral point on the side nearer the smaller mass, and always take distances from centres."
+    },
+    {
+      "heading": "Calculating with fields: checks and slips",
+      "body": "Before using the equations, decide whether you are being asked for a force (in N, from G M m ÷ r²) or for a field strength (in N kg⁻¹, from G M ÷ r²). A field strength has no m in it, and the mass of the object in the field never changes it.\n\nWatch the distance. The distance r is always from the centre of the body, not from its surface. A question that gives the height of a satellite above the surface needs the radius of the planet added. Convert kilometres to metres.\n\nIf the question compares situations, use ratios and let G and M cancel. If you are asked for the mass of a planet, use M = g R² ÷ G. Always check the answer for sense: a field strength of the order of 10 N kg⁻¹ is typical for a planet like the Earth, and the field for the Moon (about 1.6 N kg⁻¹) is about a sixth of the Earth's. The force between laboratory masses is of order 10⁻⁷ N and not 10⁷ N."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Field strength at the height of a space station",
+      "problem": "Calculate the gravitational field strength at a height of 400 km above the surface of the Earth. (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m)",
+      "steps": [
+        "r = R + h = 6.37 × 10⁶ m + 4.00 × 10⁵ m = 6.77 × 10⁶ m",
+        "g = G M ÷ r²",
+        "g = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.77 × 10⁶)² = 3.982 × 10¹⁴ ÷ 4.583 × 10¹³",
+        "g = 8.69 N kg⁻¹"
+      ],
+      "answer": "8.69 N kg⁻¹, about 89 % of the surface value"
+    },
+    {
+      "title": "Mass of a planet from its surface field",
+      "problem": "The gravitational field strength at the surface of Mars is 3.7 N kg⁻¹ and the radius of Mars is 3.39 × 10⁶ m. Calculate the mass of Mars. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+      "steps": [
+        "g = G M ÷ R², so M = g R² ÷ G",
+        "M = 3.7 N kg⁻¹ × (3.39 × 10⁶ m)² ÷ 6.67 × 10⁻¹¹ N m² kg⁻²",
+        "M = 4.25 × 10¹³ ÷ 6.67 × 10⁻¹¹ = 6.4 × 10²³ kg"
+      ],
+      "answer": "6.4 × 10²³ kg"
+    }
+  ],
+  "mistakes": [
+    "Using the distance from the surface of the planet as r in F = G M m ÷ r². → r is measured from the centre of the planet. For a satellite at height h, r = R + h.",
+    "Forgetting to square r. → The law is an inverse-square law: g = G M ÷ r². Doubling the distance gives a quarter of the field, not a half.",
+    "Saying the Earth pulls harder on the Moon than the Moon pulls on the Earth. → The two forces are equal and opposite, a Newton's third law pair. The accelerations differ because the masses differ.",
+    "Including the mass of the small object in the field strength. → g = G M ÷ r² depends only on the mass M that makes the field. The small mass m cancels, so all masses fall with the same acceleration.",
+    "Mixing up G and g. → G = 6.67 × 10⁻¹¹ N m² kg⁻² is a universal constant. g is the field strength, which depends on where you are, and is 9.81 N kg⁻¹ at the Earth's surface.",
+    "Leaving r in kilometres. → G is in SI units, so convert: 6400 km is 6.4 × 10⁶ m."
+  ],
+  "glossary": [
+    {
+      "term": "gravitational field strength",
+      "definition": "The gravitational force per unit mass acting on a small test mass placed at that point in the field; g = F ÷ m, in N kg⁻¹.",
+      "markScheme": "Say force per unit mass. Add \"on a small test mass\" and give the unit N kg⁻¹. \"The force of gravity\" alone loses the mark."
+    },
+    {
+      "term": "Newton's law of gravitation",
+      "definition": "Any two point masses attract each other with a force proportional to the product of their masses and inversely proportional to the square of their separation.",
+      "markScheme": "Credit proportional to the product of the masses and inversely proportional to the square of the separation. Mention that the force is attractive, for point masses."
+    },
+    {
+      "term": "uniform field",
+      "definition": "A field in which the field strength has the same magnitude and direction everywhere, shown by parallel, equally spaced field lines.",
+      "markScheme": "Say same magnitude and direction at all points, with parallel equally spaced lines. The Earth's field is approximately uniform near the surface."
+    },
+    {
+      "term": "radial field",
+      "definition": "A field whose field lines point towards (or away from) a single point, so that the field strength depends on the distance from that point.",
+      "markScheme": "Say field lines converge on a point (the centre of the mass); strength decreases with distance. \"A field that goes in a circle\" loses the mark."
+    },
+    {
+      "term": "neutral point",
+      "definition": "A point where the resultant gravitational field strength of two or more bodies is zero.",
+      "markScheme": "Say resultant field is zero, because the fields are equal and opposite. A mass placed there experiences no resultant force."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-gravitational-fields-01",
+      "type": "mcq",
+      "q": "Which is a correct unit of gravitational field strength?",
+      "options": [
+        "N kg",
+        "N m² kg⁻²",
+        "N kg⁻¹",
+        "kg N⁻¹"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "g = F ÷ m, so its unit is newton per kilogram, N kg⁻¹. The unit N m² kg⁻² belongs to the gravitational constant G, which is a common mix-up."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-02",
+      "type": "mcq",
+      "q": "The Earth attracts the Moon with a gravitational force. Which statement about the force that the Moon exerts on the Earth is correct?",
+      "options": [
+        "It is equal in size and opposite in direction",
+        "It is smaller, because the Moon has less mass",
+        "It is larger, because the Moon is further away",
+        "It is zero, because the Earth is much more massive"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Newton's law gives F = G M m ÷ r² for both bodies, and the two forces form a Newton's third law pair. The Moon's acceleration is much greater only because its mass is smaller."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-03",
+      "type": "mcq",
+      "q": "A satellite is at a height above the Earth's surface equal to the radius of the Earth. How does the gravitational force on it compare with the force on it at the Earth's surface?",
+      "options": [
+        "One half",
+        "One quarter",
+        "One ninth",
+        "It is zero, because the satellite is weightless"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At that height the distance from the centre of the Earth is 2R, twice the distance at the surface, so the force is 1 ÷ 2² = ¼ of the surface value. One ninth would be for a height of 2R, and a satellite is not weightless: gravity is still acting."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-04",
+      "type": "mcq",
+      "q": "Planet X has twice the mass and twice the radius of the Earth. How does the gravitational field strength at its surface compare with that at the Earth's surface?",
+      "options": [
+        "It is twice as large",
+        "It is the same",
+        "It is one quarter as large",
+        "It is half as large"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "g = G M ÷ R². Doubling both M and R multiplies g by 2 ÷ 2² = ½. Choosing twice forgets that the radius is squared."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-05",
+      "type": "numeric",
+      "q": "Calculate the gravitational force between two people of mass 70 kg and 60 kg whose centres are 1.5 m apart. Treat them as point masses. (G = 6.67 × 10⁻¹¹ N m² kg⁻²) Give your answer in standard form, for example 3.2 × 10⁻⁵ or 3.2e-5.",
+      "answer": 1.2450666666666668e-07,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = G M m ÷ r²",
+        "F = 6.67 × 10⁻¹¹ × 70 × 60 ÷ (1.5)²",
+        "F = 1.25 × 10⁻⁷ N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use F = G M m ÷ r².",
+        "Square the distance before dividing."
+      ],
+      "why": "Substitute into Newton's law. The force is about a ten-millionth of a newton, which is why we do not notice the attraction between people."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-06",
+      "type": "numeric",
+      "q": "Calculate the gravitational field strength at the surface of the Moon. (mass of the Moon = 7.35 × 10²² kg; radius of the Moon = 1.74 × 10⁶ m; G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+      "answer": 1.6192528735632183,
+      "unit": "N kg⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "g = G M ÷ R²",
+        "g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.74 × 10⁶)² = 4.902 × 10¹² ÷ 3.028 × 10¹²",
+        "g = 1.62 N kg⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use g = G M ÷ R².",
+        "Square the radius, in metres."
+      ],
+      "why": "The field strength depends on the mass of the Moon and the square of its radius. The result is about one sixth of the value at the surface of the Earth."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-07",
+      "type": "numeric",
+      "q": "The gravitational field strength at the surface of Venus is 8.87 N kg⁻¹ and the radius of Venus is 6.05 × 10⁶ m. Calculate the mass of Venus. (G = 6.67 × 10⁻¹¹ N m² kg⁻²) Give your answer in standard form, for example 2.1 × 10²³ or 2.1e23.",
+      "answer": 4.867528860569716e+24,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "g = G M ÷ R², so M = g R² ÷ G",
+        "M = 8.87 × (6.05 × 10⁶)² ÷ 6.67 × 10⁻¹¹ = 3.247 × 10¹⁴ ÷ 6.67 × 10⁻¹¹",
+        "M = 4.87 × 10²⁴ kg"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange g = G M ÷ R² to make M the subject."
+      ],
+      "why": "Rearrange g = G M ÷ R² for the mass. The mass of the small object is not needed."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-08",
+      "type": "numeric",
+      "q": "At what height above the surface of the Earth is the gravitational field strength equal to 4.0 N kg⁻¹? (G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m) Give your answer in standard form, for example 8.4 × 10⁵ or 8.4e5.",
+      "answer": 3607462.1021580435,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "g = G M ÷ r², so r² = G M ÷ g",
+        "r² = 3.982 × 10¹⁴ ÷ 4.0 = 9.955 × 10¹³ m², so r = 9.977 × 10⁶ m",
+        "h = r − R = 9.977 × 10⁶ − 6.37 × 10⁶ = 3.61 × 10⁶ m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange g = G M ÷ r² for r.",
+        "This r is measured from the centre. What must you subtract?"
+      ],
+      "why": "Find the distance from the centre of the Earth and then subtract the radius, since the question asks for the height above the surface. Forgetting to subtract gives about 1.0 × 10⁷ m, nearly three times too large."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-09",
+      "type": "numeric",
+      "q": "A spacecraft travels along the line between the Earth and the Moon. The Earth has mass 5.97 × 10²⁴ kg, the Moon has mass 7.35 × 10²² kg, and their centres are 3.84 × 10⁸ m apart. Calculate the distance from the centre of the Earth at which the resultant gravitational field strength is zero. Give your answer in standard form, for example 2.9 × 10⁸ or 2.9e8.",
+      "answer": 345647798.4487009,
+      "unit": "m",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "At the neutral point G M(Earth) ÷ x² = G M(Moon) ÷ (d − x)²",
+        "x ÷ (d − x) = √(M(Earth) ÷ M(Moon)) = √81.22 = 9.012",
+        "x = d × 9.012 ÷ (1 + 9.012) = 3.46 × 10⁸ m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At the neutral point the two field strengths are equal.",
+        "Write G M ÷ x² for the Earth and G M ÷ (d − x)² for the Moon.",
+        "Take the square root of both sides."
+      ],
+      "why": "The two fields are equal and opposite there. Taking square roots of the equation avoids a quadratic. The answer is about nine tenths of the way to the Moon."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-10",
+      "type": "short",
+      "q": "Explain why the gravitational field close to the surface of the Earth can be treated as uniform, but is not uniform at distances comparable with the radius of the Earth.",
+      "points": [
+        {
+          "text": "Over small changes in height, the distance from the centre of the Earth changes by a very small fraction, so g hardly changes (the field lines are almost parallel and equally spaced).",
+          "any": [
+            "small change",
+            "small fraction",
+            "hardly change",
+            "almost constant",
+            "nearly constant",
+            "parallel",
+            "equally spaced",
+            "negligible",
+            "small compared"
+          ]
+        },
+        {
+          "text": "Over large distances the field strength falls as 1 ÷ r², and the field lines converge towards the centre of the Earth (a radial field).",
+          "any": [
+            "1/r",
+            "1 ÷ r",
+            "inverse square",
+            "inverse-square",
+            "converge",
+            "radial",
+            "falls with",
+            "decreases with",
+            "towards the centre"
+          ]
+        }
+      ],
+      "model": "Near the surface a change in height of a few kilometres is a tiny fraction of the Earth's radius, so g is almost constant and the field lines are almost parallel and equally spaced. At distances comparable with the radius, g falls as 1 ÷ r² and the field lines converge towards the centre, so the field is radial, not uniform.",
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The comparison is the change in r compared with r itself: small near the surface, so the inverse-square variation is negligible; large for a satellite."
+    },
+    {
+      "id": "phy-a2-gravitational-fields-11",
+      "type": "short",
+      "q": "State Newton's law of gravitation.",
+      "points": [
+        {
+          "text": "There is an attractive force between any two point masses (or between two masses).",
+          "any": [
+            "attract",
+            "attractive",
+            "pulls",
+            "force between"
+          ]
+        },
+        {
+          "text": "The force is proportional to the product of the two masses.",
+          "any": [
+            "product of the masses",
+            "product of masses",
+            "product of the two masses",
+            "m1m2",
+            "mm",
+            "proportional to the masses",
+            "proportional to m"
+          ]
+        },
+        {
+          "text": "The force is inversely proportional to the square of the separation of the (centres of the) masses.",
+          "any": [
+            "inversely proportional",
+            "square of the",
+            "1/r",
+            "inverse square",
+            "inverse-square",
+            "distance squared",
+            "separation squared"
+          ]
+        }
+      ],
+      "model": "Any two point masses attract each other with a force that is proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "state",
+      "why": "Three separate ideas earn the marks: the force is attractive, proportional to the product of the masses, and inversely proportional to the square of the separation. \"Proportional to the masses and the distance\" loses the marks."
+    }
+  ]
+}

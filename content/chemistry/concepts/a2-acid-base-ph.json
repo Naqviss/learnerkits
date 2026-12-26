@@ -1,0 +1,367 @@
+{
+  "id": "a2-acid-base-ph",
+  "title": "pH, Ka and Kw calculations",
+  "level": "a2",
+  "summary": "Calculate the pH of strong and weak acids and bases, use Kw, Ka and pKa, find Ka from experimental pH data, and find the pH of mixtures after neutralisation.",
+  "sections": [
+    {
+      "heading": "pH and strong acids and bases",
+      "body": "The pH scale is a logarithmic way of expressing the concentration of hydrogen ions:\n\n**pH = −log₁₀[H⁺]** and, going the other way, **[H⁺] = 10⁻pH**\n\nBecause it is logarithmic, a change of one pH unit means a tenfold change in [H⁺]. A strong acid is fully dissociated in water, so [H⁺] equals the concentration of the acid times the number of H⁺ ions released by each formula unit. For 0.0250 mol dm⁻³ nitric acid, [H⁺] = 0.0250 mol dm⁻³ and pH = −log(0.0250) = 1.60. When sulfuric acid is treated as a strong diprotic acid (as is usual at this level), [H⁺] is twice the concentration of the acid.\n\nA strong base is fully dissociated too, but it gives hydroxide ions, so the pH is found using the ionic product of water (see the next section). For 0.0150 mol dm⁻³ barium hydroxide, Ba(OH)₂ releases two OH⁻ ions per formula unit, so [OH⁻] = 0.0300 mol dm⁻³.\n\nGive a pH to the same number of decimal places as the significant figures in the concentration, so a concentration of 0.0250 mol dm⁻³ (three significant figures) gives a pH of 1.60 to two decimal places."
+    },
+    {
+      "heading": "The ionic product of water, Kw",
+      "body": "Water ionises very slightly: H₂O ⇌ H⁺ + OH⁻. Because the extent of ionisation is tiny, [H₂O] is effectively constant, and it is absorbed into a new constant, the **ionic product of water**:\n\n**Kw = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴ mol² dm⁻⁶** at 298 K\n\nTaking logarithms gives pKw = pH + pOH = 14.00 at 298 K. In pure water [H⁺] = [OH⁻] = 1.00 × 10⁻⁷ mol dm⁻³, so pH = 7.00. A solution is **neutral** when [H⁺] = [OH⁻], acidic when [H⁺] is larger and alkaline when [OH⁻] is larger.\n\nTo find the pH of a strong base, calculate [OH⁻] from the concentration, then use [H⁺] = Kw ÷ [OH⁻]. For 0.0200 mol dm⁻³ NaOH at 298 K, [H⁺] = 1.00 × 10⁻¹⁴ ÷ 0.0200 = 5.00 × 10⁻¹³ mol dm⁻³, so pH = 12.30. At 298 K, you can also find pOH = −log[OH⁻] and use pH = 14.00 − pOH, but only because pKw is 14.00 at that temperature.\n\n**Kw changes with temperature.** The ionisation of water is endothermic, so by Le Chatelier's principle, raising the temperature moves the equilibrium to the right. At 323 K (50 °C), Kw = 5.5 × 10⁻¹⁴ mol² dm⁻⁶. Pure water at this temperature has [H⁺] = √(5.5 × 10⁻¹⁴) = 2.3 × 10⁻⁷ mol dm⁻³, so its pH is 6.63. It is still neutral, because [H⁺] = [OH⁻], and the idea that neutral means pH 7 is true only at 298 K. Any calculation that uses a Kw value other than 1.00 × 10⁻¹⁴ must use the value given."
+    },
+    {
+      "heading": "Weak acids: Ka, pKa and the pH approximations",
+      "body": "A weak acid, HA, only partly dissociates: HA ⇌ H⁺ + A⁻. Its strength is measured by the **acid dissociation constant**:\n\n**Ka = [H⁺][A⁻] ÷ [HA]**, with units mol dm⁻³, and **pKa = −log Ka**\n\nA large Ka (small pKa) means a stronger acid. Ethanoic acid has Ka = 1.8 × 10⁻⁵ mol dm⁻³, so pKa = 4.74.\n\nTo find the pH of a solution of a weak acid, two assumptions are made. First, the only significant source of H⁺ is the acid, so [H⁺] = [A⁻] (the ionisation of water is negligible). Second, the acid is so slightly dissociated that the equilibrium concentration [HA] is the same as the initial concentration c. Then:\n\nKa = [H⁺]² ÷ c, so **[H⁺] = √(Ka × c)** and pH = ½(pKa − log c)\n\nFor 0.100 mol dm⁻³ ethanoic acid: [H⁺] = √(1.8 × 10⁻⁵ × 0.100) = 1.34 × 10⁻³ mol dm⁻³ and pH = 2.87. This is about 1.3% dissociated, so the second assumption is valid. The assumption is usually acceptable when less than about 5% of the acid is dissociated. It fails for a concentrated solution of a fairly strong weak acid: for 0.010 mol dm⁻³ chloroethanoic acid (Ka = 1.3 × 10⁻³ mol dm⁻³), the approximation would predict 36% dissociation, which is far too much for [HA] to be treated as constant.\n\nBecause [H⁺] depends on the square root of the concentration, diluting a weak acid 100 times increases its pH by 1, not by 2 as for a strong acid."
+    },
+    {
+      "heading": "Calculating Ka from experimental data",
+      "body": "The calculation can be reversed to find Ka from a measured pH. The steps are:\n\n- Convert the pH to [H⁺] using [H⁺] = 10⁻pH.\n- State that [A⁻] = [H⁺] (one A⁻ for each H⁺).\n- Take [HA] at equilibrium as the initial concentration, because dissociation is small.\n- Substitute: Ka = [H⁺]² ÷ [HA].\n\nFor example, a 0.100 mol dm⁻³ solution of a weak acid has pH 2.85. Then [H⁺] = 10⁻².⁸⁵ = 1.41 × 10⁻³ mol dm⁻³ and Ka = (1.41 × 10⁻³)² ÷ 0.100 = 2.0 × 10⁻⁵ mol dm⁻³, so pKa = 4.70. If more precision is wanted, [HA] can be taken as 0.100 − 0.00141, which gives 2.02 × 10⁻⁵, a difference of about 1%.\n\nYou may also be given the percentage dissociation, or the mass of acid in a known volume. In either case, find [H⁺] first. In a titration experiment, the pH of a solution that is half neutralised is equal to pKa, which gives a second way to find Ka from experimental data, covered in the lessons on buffers and titration curves."
+    },
+    {
+      "heading": "The pH of a mixture after neutralisation",
+      "body": "When a strong acid and a strong base are mixed, they react in a 1 : 1 ratio: H⁺ + OH⁻ → H₂O. The pH depends on which one is left over, so work in moles rather than concentrations:\n\n- Calculate the moles of H⁺ and of OH⁻ (concentration × volume in dm³).\n- Subtract to find the moles in excess. If they are equal, the solution is neutral (pH 7.00 at 298 K).\n- Divide the excess by the **total volume** of the mixture to give the concentration, because the volumes add.\n- If acid is in excess, pH = −log[H⁺]. If base is in excess, find [OH⁻], then use [H⁺] = Kw ÷ [OH⁻].\n\nMixing 25.0 cm³ of 0.100 mol dm⁻³ HCl (2.50 × 10⁻³ mol H⁺) with 30.0 cm³ of 0.100 mol dm⁻³ NaOH (3.00 × 10⁻³ mol OH⁻) leaves 5.0 × 10⁻⁴ mol OH⁻ in 55.0 cm³, so [OH⁻] = 9.09 × 10⁻³ mol dm⁻³, [H⁺] = 1.10 × 10⁻¹² mol dm⁻³ and pH = 11.96.\n\nIf a weak acid is only partly neutralised by a strong base, the mixture is a buffer and needs a different method, which uses Ka and the ratio of salt to acid. If a weak acid is exactly neutralised, the solution contains its conjugate base, and is alkaline, a point developed in the lessons on buffers and titration curves."
+    },
+    {
+      "heading": "Checking that a pH answer is sensible",
+      "body": "Many marks are lost on pH questions by errors that a quick check would catch. At 298 K a pH answer for a dilute solution should lie between 0 and 14, and the sign of the number tells you which side of 7 it should be on.\n\n- An acid must give a pH below 7. A base must give a pH above 7. A mixture with excess acid must be acidic.\n- At the same concentration, a weak acid always has a higher pH than a strong acid. A 0.100 mol dm⁻³ solution of ethanoic acid (pH 2.87) is much less acidic than 0.100 mol dm⁻³ hydrochloric acid (pH 1.00).\n- A tenfold dilution of a strong acid raises the pH by 1. A tenfold dilution of a weak acid raises it by only about 0.5.\n- If the answer for a weak acid has [H⁺] larger than the concentration of the acid, a mistake has been made.\n\nShow the approximations in your working, since examiners give separate marks for stating them. In a pH calculation, use the full calculator value of [H⁺] until the last step, and then round, so that rounding errors do not accumulate. When a pH is given as a data value, it is already a logarithm. Take the antilog before using it in an expression for Ka."
+    }
+  ],
+  "worked": [
+    {
+      "title": "pH of a mixture of a strong acid and a strong base",
+      "problem": "25.0 cm³ of 0.100 mol dm⁻³ hydrochloric acid is mixed with 30.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide solution at 298 K. Calculate the pH of the mixture. (Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶)",
+      "steps": [
+        "n(H⁺) = 0.100 × 0.0250 = 2.50 × 10⁻³ mol and n(OH⁻) = 0.100 × 0.0300 = 3.00 × 10⁻³ mol",
+        "The base is in excess: 3.00 × 10⁻³ − 2.50 × 10⁻³ = 5.0 × 10⁻⁴ mol OH⁻",
+        "Total volume = 55.0 cm³ = 0.0550 dm³, so [OH⁻] = 5.0 × 10⁻⁴ ÷ 0.0550 = 9.09 × 10⁻³ mol dm⁻³",
+        "[H⁺] = Kw ÷ [OH⁻] = 1.00 × 10⁻¹⁴ ÷ 9.09 × 10⁻³ = 1.10 × 10⁻¹² mol dm⁻³",
+        "pH = −log(1.10 × 10⁻¹²) = 11.96"
+      ],
+      "answer": "pH = 11.96"
+    },
+    {
+      "title": "pH of a weak acid",
+      "problem": "Calculate the pH of 0.250 mol dm⁻³ propanoic acid, for which Ka = 1.35 × 10⁻⁵ mol dm⁻³. State the assumptions that you make and check that one of them is valid.",
+      "steps": [
+        "Ka = [H⁺][A⁻] ÷ [HA]. Assume [H⁺] = [A⁻] and that [HA] at equilibrium = 0.250 mol dm⁻³",
+        "[H⁺]² = Ka × c = 1.35 × 10⁻⁵ × 0.250 = 3.375 × 10⁻⁶",
+        "[H⁺] = 1.84 × 10⁻³ mol dm⁻³, so pH = 2.74",
+        "Check: 1.84 × 10⁻³ ÷ 0.250 × 100 = 0.73% dissociated, so the assumption that [HA] is unchanged is valid"
+      ],
+      "answer": "pH = 2.74"
+    },
+    {
+      "title": "Ka from a measured pH",
+      "problem": "A 0.100 mol dm⁻³ solution of a weak monobasic acid HA has a pH of 2.85. Calculate Ka and pKa.",
+      "steps": [
+        "[H⁺] = 10⁻².⁸⁵ = 1.41 × 10⁻³ mol dm⁻³",
+        "[A⁻] = [H⁺] = 1.41 × 10⁻³ mol dm⁻³, and [HA] ≈ 0.100 mol dm⁻³",
+        "Ka = (1.41 × 10⁻³)² ÷ 0.100 = 2.0 × 10⁻⁵ mol dm⁻³",
+        "pKa = −log(2.0 × 10⁻⁵) = 4.70"
+      ],
+      "answer": "Ka = 2.0 × 10⁻⁵ mol dm⁻³; pKa = 4.70"
+    }
+  ],
+  "mistakes": [
+    "Giving [H⁺] in place of pH, or the pOH as the pH of an alkali. → pH is −log[H⁺]. For a base, find pOH first only if you then subtract from 14.00, or use [H⁺] = Kw ÷ [OH⁻] and take −log.",
+    "Forgetting that Ba(OH)₂ gives two OH⁻ and H₂SO₄ gives two H⁺. → Multiply the concentration by the number of ions released per formula unit before taking the logarithm.",
+    "Using the approximation [H⁺] = √(Ka c) for a strong acid, or for a weak acid that is more than about 5% dissociated. → Strong acids give [H⁺] = c. For a fairly concentrated or fairly strong weak acid, check the percentage dissociation before relying on the approximation.",
+    "Using the volume of one solution, not the total volume, to find the concentration of the excess in a mixture. → Volumes add when solutions are mixed. Divide the moles in excess by the total volume in dm³.",
+    "Saying that pure water at 50 °C is acidic because its pH is below 7. → It is still neutral, because [H⁺] = [OH⁻]. Kw has increased, and so [H⁺] is larger than 1.0 × 10⁻⁷ mol dm⁻³.",
+    "Using Kw = 1.00 × 10⁻¹⁴ at every temperature. → Use the value given in the question. The ionisation of water is endothermic, so Kw is larger at higher temperatures."
+  ],
+  "glossary": [
+    {
+      "term": "pH",
+      "definition": "The negative logarithm to base 10 of the hydrogen ion concentration: pH = −log₁₀[H⁺].",
+      "markScheme": "Give the equation, with concentration in mol dm⁻³. 'A measure of acidity' alone is not enough."
+    },
+    {
+      "term": "ionic product of water (Kw)",
+      "definition": "The product of the concentrations of H⁺ and OH⁻ in water or an aqueous solution: Kw = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at 298 K.",
+      "markScheme": "Write the expression with the correct units (mol² dm⁻⁶) and the temperature. State that Kw increases as the temperature rises."
+    },
+    {
+      "term": "acid dissociation constant (Ka)",
+      "definition": "The equilibrium constant for the dissociation of a weak acid: Ka = [H⁺][A⁻] ÷ [HA], in mol dm⁻³.",
+      "markScheme": "Write the expression using equilibrium concentrations, with the unit mol dm⁻³. A larger Ka means a stronger acid."
+    },
+    {
+      "term": "pKa",
+      "definition": "The negative logarithm to base 10 of the acid dissociation constant: pKa = −log₁₀ Ka.",
+      "markScheme": "Give the definition as −log Ka. A lower pKa means a stronger acid."
+    },
+    {
+      "term": "strong acid",
+      "definition": "An acid that is completely dissociated in aqueous solution.",
+      "markScheme": "Say 'completely (fully) dissociated'. Do not confuse strength, which is the extent of dissociation, with concentration."
+    },
+    {
+      "term": "weak acid",
+      "definition": "An acid that is only partially dissociated in aqueous solution, so that an equilibrium is set up.",
+      "markScheme": "Say 'partially dissociated' and mention the equilibrium. A weak acid may still be concentrated."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-acid-base-ph-01",
+      "type": "mcq",
+      "q": "What is the pH of a 0.0010 mol dm⁻³ solution of sodium hydroxide at 298 K? (Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶)",
+      "options": [
+        "3",
+        "10",
+        "11",
+        "1.0 × 10⁻¹¹"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "[OH⁻] = 1.0 × 10⁻³ mol dm⁻³, so [H⁺] = 1.0 × 10⁻¹⁴ ÷ 1.0 × 10⁻³ = 1.0 × 10⁻¹¹ and pH = 11. The answer of 3 is the pOH, and the value 1.0 × 10⁻¹¹ is the hydrogen ion concentration, not the pH."
+    },
+    {
+      "id": "a2-acid-base-ph-02",
+      "type": "numeric",
+      "q": "Calculate the pH of 0.0250 mol dm⁻³ nitric acid, a strong acid. Give your answer to two decimal places.",
+      "answer": 1.602059991,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Nitric acid is fully dissociated, so [H⁺] = 0.0250 mol dm⁻³",
+        "pH = −log₁₀(0.0250)",
+        "pH = 1.60"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "For a strong monobasic acid, [H⁺] equals the concentration of the acid. The answer is between 1 and 2 because the concentration lies between 0.1 and 0.01 mol dm⁻³.",
+      "hints": [
+        "What is [H⁺] for a strong acid?",
+        "pH = −log[H⁺]."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-03",
+      "type": "numeric",
+      "q": "Calculate the pH of 0.0150 mol dm⁻³ barium hydroxide solution at 298 K. (Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶) Give your answer to two decimal places.",
+      "answer": 12.47712125,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Ba(OH)₂ gives two OH⁻ per formula unit, so [OH⁻] = 2 × 0.0150 = 0.0300 mol dm⁻³",
+        "[H⁺] = Kw ÷ [OH⁻] = 1.00 × 10⁻¹⁴ ÷ 0.0300 = 3.33 × 10⁻¹³ mol dm⁻³",
+        "pH = −log(3.33 × 10⁻¹³) = 12.48"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The trap is the factor of 2: barium hydroxide releases two hydroxide ions. Using 0.0150 mol dm⁻³ for [OH⁻] gives a pH of 12.18, which is 0.30 too low.",
+      "hints": [
+        "How many OH⁻ ions does each Ba(OH)₂ release?",
+        "Use [H⁺] = Kw ÷ [OH⁻]."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-04",
+      "type": "mcq",
+      "q": "A solution of a weak acid has a pH of 3.0. The solution is diluted by a factor of 100 with water. What is the approximate pH after dilution?",
+      "options": [
+        "5.0",
+        "3.5",
+        "3.0",
+        "4.0"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "For a weak acid, [H⁺] = √(Ka × c), so diluting by 100 reduces [H⁺] by a factor of √100 = 10 and the pH rises by 1. A pH of 5.0 is the value for a strong acid, where [H⁺] falls by the full factor of 100."
+    },
+    {
+      "id": "a2-acid-base-ph-05",
+      "type": "numeric",
+      "q": "Calculate the pH of 0.200 mol dm⁻³ methanoic acid, HCOOH, for which Ka = 1.6 × 10⁻⁴ mol dm⁻³. State your answer to two decimal places.",
+      "answer": 2.247425011,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Assume [H⁺] = [HCOO⁻] and [HCOOH] = 0.200 mol dm⁻³",
+        "[H⁺] = √(Ka × c) = √(1.6 × 10⁻⁴ × 0.200) = √(3.2 × 10⁻⁵) = 5.66 × 10⁻³ mol dm⁻³",
+        "pH = −log(5.66 × 10⁻³) = 2.25"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Ka is multiplied by the concentration before the square root is taken. Using [H⁺] = 0.200 (strong acid) would give a pH of 0.70, which is much too low for a weak acid.",
+      "hints": [
+        "Write the expression for Ka.",
+        "Take the square root of Ka × c."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-06",
+      "type": "numeric",
+      "q": "A 0.0500 mol dm⁻³ solution of a weak monobasic acid HA has a pH of 3.10. Calculate Ka for the acid, giving your answer in standard form such as 1.3e-5.",
+      "answer": 1.261914689e-05,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "[H⁺] = 10⁻³.¹⁰ = 7.94 × 10⁻⁴ mol dm⁻³, and [A⁻] = [H⁺]",
+        "Take [HA] ≈ 0.0500 mol dm⁻³",
+        "Ka = [H⁺]² ÷ [HA] = (7.94 × 10⁻⁴)² ÷ 0.0500 = 1.26 × 10⁻⁵ mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert the pH to [H⁺] with the antilog first, and square it. Forgetting to square [H⁺] gives 0.0159, which is not a sensible Ka for a weak acid. The unit of Ka is mol dm⁻³.",
+      "hints": [
+        "[H⁺] = 10⁻pH.",
+        "Ka = [H⁺]² ÷ [HA]."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-07",
+      "type": "short",
+      "q": "State the two assumptions made when the pH of a weak acid HA is calculated using [H⁺] = √(Ka × c).",
+      "marks": 2,
+      "points": [
+        {
+          "text": "[H⁺] = [A⁻]: the hydrogen ions come only from the dissociation of the acid (the ionisation of water is negligible).",
+          "any": [
+            "[h+] = [a-]",
+            "equal",
+            "only from the acid",
+            "water",
+            "negligible"
+          ]
+        },
+        {
+          "text": "[HA] at equilibrium is equal to the initial concentration c, because the acid is only slightly dissociated.",
+          "any": [
+            "initial",
+            "undissociated",
+            "slightly dissociated",
+            "very little",
+            "hardly dissociated",
+            "unchanged"
+          ]
+        }
+      ],
+      "model": "First, [H⁺] = [A⁻], because all the hydrogen ions come from the dissociation of the acid and the ionisation of water is negligible. Second, the equilibrium concentration of HA is the same as its initial concentration, because only a very small fraction of the acid has dissociated.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The two assumptions are separate marks. A common slip is to say only that 'the acid is weak', which does not state either assumption in terms of concentrations."
+    },
+    {
+      "id": "a2-acid-base-ph-08",
+      "type": "mcq",
+      "q": "For which solution is the approximation [HA] at equilibrium ≈ initial concentration least valid?",
+      "options": [
+        "0.10 mol dm⁻³ ethanoic acid, Ka = 1.8 × 10⁻⁵ mol dm⁻³",
+        "0.010 mol dm⁻³ chloroethanoic acid, Ka = 1.3 × 10⁻³ mol dm⁻³",
+        "1.00 mol dm⁻³ ethanoic acid, Ka = 1.8 × 10⁻⁵ mol dm⁻³",
+        "0.10 mol dm⁻³ hydrocyanic acid, Ka = 4.0 × 10⁻¹⁰ mol dm⁻³"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "For chloroethanoic acid, [H⁺] = √(1.3 × 10⁻³ × 0.010) = 3.6 × 10⁻³, which is 36% of the initial concentration, so [HA] is not constant. In the other three the dissociation is about 0.4%, 1.3% and 0.006%. The 1.00 mol dm⁻³ solution looks tempting only because it is the most concentrated, but a high concentration reduces the fraction dissociated.",
+      "hints": [
+        "Work out [H⁺] as a percentage of the initial concentration."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-09",
+      "type": "numeric",
+      "q": "40.0 cm³ of 0.150 mol dm⁻³ hydrochloric acid is mixed with 25.0 cm³ of 0.200 mol dm⁻³ sodium hydroxide solution. Calculate the pH of the mixture. Give your answer to two decimal places.",
+      "answer": 1.812913357,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(H⁺) = 0.150 × 0.0400 = 6.00 × 10⁻³ mol and n(OH⁻) = 0.200 × 0.0250 = 5.00 × 10⁻³ mol",
+        "The acid is in excess by 6.00 × 10⁻³ − 5.00 × 10⁻³ = 1.00 × 10⁻³ mol",
+        "Total volume = 65.0 cm³, so [H⁺] = 1.00 × 10⁻³ ÷ 0.0650 = 0.01538 mol dm⁻³",
+        "pH = −log(0.01538) = 1.81"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The acid is in excess, so the pH is found from the leftover H⁺. The solution has to be divided by the total volume of 65.0 cm³, not by 40.0 cm³. Using the initial concentration of the acid, 0.150 mol dm⁻³, would give a pH of 0.82.",
+      "hints": [
+        "Work in moles first.",
+        "Divide the excess by the total volume."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-10",
+      "type": "numeric",
+      "q": "At 323 K the ionic product of water is Kw = 5.5 × 10⁻¹⁴ mol² dm⁻⁶. Calculate the pH of 0.0100 mol dm⁻³ sodium hydroxide solution at this temperature. Give your answer to two decimal places.",
+      "answer": 11.25963731,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "[OH⁻] = 0.0100 mol dm⁻³",
+        "[H⁺] = Kw ÷ [OH⁻] = 5.5 × 10⁻¹⁴ ÷ 0.0100 = 5.5 × 10⁻¹² mol dm⁻³",
+        "pH = −log(5.5 × 10⁻¹²) = 11.26"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The value of Kw is different from the 298 K value, so pH + pOH is no longer 14.00. Using Kw = 1.00 × 10⁻¹⁴ would give a pH of exactly 12.00, which is too high at this temperature.",
+      "hints": [
+        "Use the value of Kw that is given for 323 K.",
+        "Find [H⁺] before taking the logarithm."
+      ]
+    },
+    {
+      "id": "a2-acid-base-ph-11",
+      "type": "short",
+      "q": "Pure water at 323 K has a pH of 6.63. Explain why Kw increases when water is heated, and why the water is still neutral.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The ionisation of water, H₂O ⇌ H⁺ + OH⁻, is endothermic.",
+          "any": [
+            "endothermic",
+            "absorbs heat",
+            "takes in heat"
+          ]
+        },
+        {
+          "text": "Raising the temperature moves the equilibrium to the right (Le Chatelier's principle), so [H⁺] and [OH⁻] and therefore Kw increase.",
+          "any": [
+            "right",
+            "le chatelier",
+            "more h+",
+            "increase",
+            "kw"
+          ]
+        },
+        {
+          "text": "[H⁺] is still equal to [OH⁻], so the water is neutral even though its pH is below 7.",
+          "any": [
+            "equal",
+            "neutral"
+          ]
+        }
+      ],
+      "model": "The ionisation of water is endothermic, so heating moves the equilibrium to the right, giving higher concentrations of H⁺ and OH⁻, and so a larger Kw. Because the two ions are always produced in equal numbers, [H⁺] = [OH⁻] and the water is neutral, even though [H⁺] is greater than 1.0 × 10⁻⁷ mol dm⁻³ and the pH is below 7.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A neutral solution is defined by [H⁺] = [OH⁻] and not by pH 7. Saying that the water has become acidic is the common wrong answer."
+    }
+  ]
+}

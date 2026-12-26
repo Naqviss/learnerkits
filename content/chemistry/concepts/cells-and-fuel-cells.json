@@ -1,0 +1,317 @@
+{
+  "id": "cells-and-fuel-cells",
+  "title": "Simple cells and hydrogen fuel cells",
+  "level": "igcse",
+  "summary": "Explain how two metals and an electrolyte make a cell, predict which pair gives the bigger voltage, and describe the hydrogen-oxygen fuel cell and how it compares with petrol engines and rechargeable batteries.",
+  "sections": [
+    {
+      "heading": "How a simple chemical cell works",
+      "body": "A **simple cell** turns chemical energy directly into electrical energy. It needs two different metals as electrodes, an **electrolyte** (a solution containing ions) for them to dip into, and wires joining the metals to a voltmeter or bulb.\n\nTake zinc and copper in dilute sulfuric acid. Zinc is more reactive, so its atoms lose electrons more readily: Zn → Zn²⁺ + 2e⁻. This is oxidation, and the zinc strip is the **negative terminal** of the cell. The electrons travel through the external wire to the copper. At the copper strip, hydrogen ions from the acid pick up the electrons and form hydrogen gas: 2H⁺ + 2e⁻ → H₂. You see bubbles on the copper, which does not itself react.\n\nThe circuit is completed inside the cell by ions moving through the electrolyte. The cell goes flat when the zinc, or the acid, is used up.\n\nTake care with terms. In electrolysis the anode is positive, but in a chemical cell the more reactive metal, where oxidation happens, is the **negative** terminal."
+    },
+    {
+      "heading": "What decides the voltage",
+      "body": "The voltage depends on how far apart the two metals are in the reactivity series. The further apart they are, the larger the voltage, because the more reactive metal has a much stronger tendency to lose electrons than the less reactive one.\n\nPaired with copper, magnesium gives a larger voltage than zinc, and zinc gives a larger voltage than iron. Two pieces of the same metal give no voltage at all, because neither has a stronger tendency to lose electrons.\n\nYou can use this to put metals in order of reactivity. Connect each metal in turn to the same reference metal, such as copper, in the same electrolyte. The metal that is the negative terminal is the more reactive of the pair, and the bigger the voltage, the further apart the two are. If a metal makes the copper the negative terminal, that metal is less reactive than copper.\n\nBigger metal strips do not raise the voltage; they only let the cell supply a current for longer."
+    },
+    {
+      "heading": "Batteries, rechargeable cells and fuel cells",
+      "body": "An ordinary battery contains a fixed amount of reacting chemicals. Once these are used up the battery is flat. In a **rechargeable** battery, such as lithium-ion, the chemical reaction can be reversed by passing an electric current through the cell from an outside source, so it can be used again many times.\n\nA **fuel cell** is different. The reactants are not stored inside it. A fuel and oxygen are fed in continuously from outside, so the cell produces electricity for as long as the supply lasts and never needs recharging. Refuelling takes minutes. The cell is not a flame: the fuel reacts at the electrodes, and electrons are made to travel through an external circuit where they can do work."
+    },
+    {
+      "heading": "The hydrogen-oxygen fuel cell",
+      "body": "In a hydrogen-oxygen fuel cell, hydrogen is supplied to one electrode and oxygen (often from air) to the other, with an electrolyte between them. The two gases combine to form water, and the electrons released travel around the external circuit. The overall reaction is the same as burning hydrogen: **2H₂ + O₂ → 2H₂O**. The only chemical product is water.\n\nThe half-equations depend on the electrolyte. In an alkaline electrolyte:\n\n- Negative electrode (hydrogen, oxidation): 2H₂ + 4OH⁻ → 4H₂O + 4e⁻\n- Positive electrode (oxygen, reduction): O₂ + 2H₂O + 4e⁻ → 4OH⁻\n\nIn an acidic electrolyte:\n\n- Negative electrode: H₂ → 2H⁺ + 2e⁻\n- Positive electrode: O₂ + 4H⁺ + 4e⁻ → 2H₂O\n\nIn both versions hydrogen loses electrons, so it is oxidised, and oxygen gains electrons, so it is reduced. Check which electrolyte a question gives you before choosing the equations.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Fuel cells compared with petrol engines and rechargeable batteries",
+      "body": "**Against a petrol engine**, a hydrogen fuel cell has real advantages. The vehicle itself emits only water, with no carbon dioxide, carbon monoxide, soot or unburnt hydrocarbons. It converts a larger proportion of the fuel's chemical energy into useful energy, and it runs quietly with few moving parts. The disadvantages are practical. Hydrogen is a gas that is bulky to store and must be compressed in strong tanks, it forms explosive mixtures with air, there are few refuelling stations, and fuel cells are expensive because they use catalysts such as platinum. Most hydrogen today is made from natural gas, which releases carbon dioxide, so the benefit depends on how the hydrogen is produced.\n\n**Against a rechargeable battery**, a fuel cell is refuelled in minutes whereas a battery may take hours to recharge, and it can power heavy or long-distance vehicles without carrying a very large, heavy battery. However, a battery is simpler, can be charged at home from the mains, and needs no hydrogen supply chain. Batteries also use metals such as lithium and cobalt that have to be mined, which has its own environmental cost."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A zinc-copper cell in dilute sulfuric acid",
+      "problem": "A zinc strip and a copper strip are placed in dilute sulfuric acid and joined by a wire. Identify the negative terminal, state the direction of electron flow, and write the half-equation at each strip.",
+      "steps": [
+        "Zinc is higher in the reactivity series than copper, so zinc loses electrons more easily and is the negative terminal.",
+        "Electrons flow through the external wire from the negative terminal (zinc) to the positive terminal (copper).",
+        "Zinc strip, oxidation: Zn → Zn²⁺ + 2e⁻. The zinc slowly dissolves.",
+        "Copper strip, reduction: 2H⁺ + 2e⁻ → H₂. Bubbles of hydrogen appear on the copper, which is not used up."
+      ],
+      "answer": "Zinc is negative; electrons flow from zinc to copper; Zn → Zn²⁺ + 2e⁻ and 2H⁺ + 2e⁻ → H₂"
+    },
+    {
+      "title": "Ranking cells by voltage",
+      "problem": "Cells are made by pairing each of magnesium, zinc and iron with copper in the same electrolyte. Put the cells in order of voltage, largest first.",
+      "steps": [
+        "The reactivity order is magnesium, then zinc, then iron, then copper.",
+        "The voltage is largest when the metals are furthest apart in the series.",
+        "Magnesium is furthest from copper, then zinc, then iron, which is closest to copper."
+      ],
+      "answer": "Mg-Cu is largest, then Zn-Cu, then Fe-Cu"
+    },
+    {
+      "title": "Adding the fuel cell half-equations",
+      "problem": "Show that the alkaline half-equations 2H₂ + 4OH⁻ → 4H₂O + 4e⁻ and O₂ + 2H₂O + 4e⁻ → 4OH⁻ add up to the overall fuel cell reaction.",
+      "steps": [
+        "Both half-equations involve 4 electrons, so they can be added as they are.",
+        "Adding gives 2H₂ + 4OH⁻ + O₂ + 2H₂O + 4e⁻ → 4H₂O + 4e⁻ + 4OH⁻.",
+        "Cancel 4OH⁻ and 4e⁻, which appear on both sides.",
+        "Cancel 2H₂O from both sides as well, which leaves 4H₂O − 2H₂O = 2H₂O on the right.",
+        "What remains is 2H₂ + O₂ → 2H₂O."
+      ],
+      "answer": "2H₂ + O₂ → 2H₂O"
+    }
+  ],
+  "mistakes": [
+    "Electrons flow through the electrolyte from one metal to the other. → Electrons travel through the external wire. In the electrolyte the charge is carried by ions.",
+    "The more reactive metal is the positive terminal. → In a chemical cell the more reactive metal loses electrons most easily, so it is the negative terminal and electrons flow from it to the less reactive metal.",
+    "A fuel cell burns hydrogen in a flame. → There is no flame. Hydrogen and oxygen react at the electrodes and the electrons are made to flow round an external circuit. The overall reaction is the same as burning, but the energy is released as electricity.",
+    "A fuel cell must be recharged like a battery. → A fuel cell keeps working as long as hydrogen and oxygen are supplied. It is refuelled, not recharged.",
+    "Hydrogen fuel cell cars produce no pollution at all, so they are always carbon neutral. → The car itself emits only water, but producing the hydrogen from natural gas releases carbon dioxide. State both sides when asked to evaluate.",
+    "Larger metal strips give a larger voltage. → The voltage depends only on which two metals are used and the electrolyte. Larger strips allow a larger current or a longer lifetime."
+  ],
+  "glossary": [
+    {
+      "term": "simple cell",
+      "definition": "Two different metals dipping in an electrolyte and joined by a wire, which converts chemical energy into electrical energy.",
+      "markScheme": "Mention two different metals, an electrolyte and a complete circuit. 'Two identical metals' gives no voltage."
+    },
+    {
+      "term": "electrolyte",
+      "definition": "A solution (or molten liquid) containing ions that carry charge through the inside of a cell.",
+      "markScheme": "Say that ions carry the charge. Do not say that electrons move through the electrolyte."
+    },
+    {
+      "term": "fuel cell",
+      "definition": "A cell in which a fuel, such as hydrogen, and oxygen are supplied continuously and react to produce electricity directly.",
+      "markScheme": "Say that the fuel and oxygen are supplied continuously and react to give electrical energy, with water as the only product for hydrogen. It is not 'a battery that burns fuel'."
+    },
+    {
+      "term": "rechargeable battery",
+      "definition": "A battery in which the chemical reaction can be reversed by passing an electric current through it, so it can be used many times.",
+      "markScheme": "Say that the reaction is reversed by an external electrical supply. 'It can be filled up again' is not enough."
+    },
+    {
+      "term": "negative terminal",
+      "definition": "The electrode of a simple cell where oxidation takes place and from which electrons flow; it is the more reactive metal.",
+      "markScheme": "Name it as the more reactive metal that loses electrons. Do not call it the anode without explaining that this is a cell rather than electrolysis."
+    }
+  ],
+  "practical": {
+    "title": "Comparing metals in a simple cell",
+    "steps": [
+      {
+        "do": "Clean strips of magnesium, zinc, iron and copper with sandpaper and cut them to the same size.",
+        "why": "A clean surface removes oxide layers that would change the reading. Strips of equal size keep the test fair."
+      },
+      {
+        "do": "Half fill a beaker with the same volume of electrolyte each time, such as sodium chloride solution, and connect a copper strip and a strip of the test metal to a voltmeter with crocodile clips.",
+        "why": "Using the same electrolyte and the same copper reference strip means that only the second metal changes."
+      },
+      {
+        "do": "Dip both strips in to the same depth, the same distance apart. Record the voltage, and note which strip is connected to the negative terminal when the reading is positive.",
+        "why": "The negative terminal is the more reactive metal of the pair. If the reading is negative, the connections need swapping, which means the test metal is less reactive than copper."
+      },
+      {
+        "do": "Repeat with each metal, then rank them by voltage.",
+        "why": "The larger the voltage, the further the test metal is from copper in the reactivity series, so the ranking matches the order of reactivity."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "cells-and-fuel-cells-01",
+      "type": "mcq",
+      "q": "A zinc strip and a copper strip are placed in dilute sulfuric acid and joined by a wire. In which direction do electrons flow?",
+      "options": [
+        "From the copper to the zinc through the wire",
+        "From the zinc to the copper through the acid",
+        "From the zinc to the copper through the wire",
+        "No electrons flow, only ions move"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Zinc is more reactive and loses electrons, which pass through the external wire to the copper. Electrons never travel through the electrolyte; only ions do. The first option has the direction reversed."
+    },
+    {
+      "id": "cells-and-fuel-cells-02",
+      "type": "mcq",
+      "q": "Four simple cells are set up using the same electrolyte. Which pair of metals gives the largest voltage?",
+      "options": [
+        "Iron and copper",
+        "Zinc and copper",
+        "Zinc and iron",
+        "Magnesium and copper"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Magnesium and copper are furthest apart in the reactivity series, so they give the largest voltage. Students sometimes pick the pair containing the most reactive metal alone, without checking how far apart the pair actually is."
+    },
+    {
+      "id": "cells-and-fuel-cells-03",
+      "type": "mcq",
+      "q": "Each of four metals, W, X, Y and Z, is connected to a copper strip in the same electrolyte. W gives 1.9 V with W as the negative terminal. X gives 0.8 V with X as the negative terminal. Z gives 1.1 V with Z as the negative terminal. Y gives 0.4 V but with the copper as the negative terminal. What is the order of reactivity, from most reactive to least reactive?",
+      "options": [
+        "W, Z, X, copper, Y",
+        "Y, copper, X, Z, W",
+        "W, X, Z, copper, Y",
+        "W, Z, X, Y, copper"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A larger voltage with the metal as the negative terminal means it is further above copper: W (1.9), Z (1.1), X (0.8). Because copper is the negative terminal in the Y cell, Y is less reactive than copper. The last option ignores this and places Y above copper because it gave a voltage."
+    },
+    {
+      "id": "cells-and-fuel-cells-04",
+      "type": "mcq",
+      "q": "Which statement about the hydrogen-oxygen fuel cell is correct?",
+      "options": [
+        "It stores electricity and must be recharged when it runs flat",
+        "It produces carbon dioxide, but less than a petrol engine",
+        "Its only product is water, and it works for as long as hydrogen and oxygen are supplied",
+        "The hydrogen is burned in a flame to heat water that drives a turbine"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The reaction 2H₂ + O₂ → 2H₂O happens at the electrodes with a continuous supply of reactants, so only water is made. The first option describes a rechargeable battery, and the last option describes a power station rather than a fuel cell."
+    },
+    {
+      "id": "cells-and-fuel-cells-05",
+      "type": "mcq",
+      "q": "In a hydrogen-oxygen fuel cell with an acidic electrolyte, which half-equation shows the reaction at the electrode where hydrogen enters the cell?",
+      "options": [
+        "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+        "H₂ → 2H⁺ + 2e⁻",
+        "2H⁺ + 2e⁻ → H₂",
+        "2H₂O → 2H₂ + O₂"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "mcq",
+      "why": "Hydrogen is oxidised: it loses electrons, so the electrons are on the right-hand side. The third option is the reverse and would be reduction of H⁺ (as at the copper in a zinc-copper cell). The first option is the reaction at the oxygen electrode."
+    },
+    {
+      "id": "cells-and-fuel-cells-06",
+      "type": "numeric",
+      "q": "A hydrogen-oxygen fuel cell uses 4.0 g of hydrogen. The overall reaction is 2H₂ + O₂ → 2H₂O. Calculate the mass of water formed. (Ar: H = 1, O = 16)",
+      "answer": 36,
+      "unit": "g",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of H₂ = 2, so moles of H₂ = 4.0 ÷ 2 = 2.0 mol",
+        "2H₂ + O₂ → 2H₂O: moles of H₂O = moles of H₂ = 2.0 mol",
+        "Mr of H₂O = (2 × 1) + 16 = 18",
+        "Mass of H₂O = 2.0 × 18 = 36 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Hydrogen gas is H₂, so use Mr = 2.",
+        "The equation shows a 1 : 1 ratio of hydrogen to water."
+      ],
+      "why": "Using Ar = 1 for hydrogen instead of Mr = 2 gives 4.0 mol and a wrong answer of 72 g. The ratio of H₂ to H₂O is 1 : 1, so 2.0 mol of each is involved."
+    },
+    {
+      "id": "cells-and-fuel-cells-07",
+      "type": "numeric",
+      "q": "A fuel cell reacts 3.6 g of hydrogen with oxygen: 2H₂ + O₂ → 2H₂O. Calculate the volume of oxygen used, measured at room temperature and pressure. (Ar: H = 1. The molar gas volume is 24 dm³ at room temperature and pressure.)",
+      "answer": 21.6,
+      "unit": "dm³",
+      "units": ["dm3", "l", "litres"],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Moles of H₂ = 3.6 ÷ 2 = 1.8 mol",
+        "2H₂ + O₂ → 2H₂O: 2 mol H₂ reacts with 1 mol O₂, so moles of O₂ = 1.8 ÷ 2 = 0.90 mol",
+        "Volume of O₂ = 0.90 × 24 = 21.6 dm³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the moles of H₂ first, remembering that Mr is 2.",
+        "The equation shows 2 mol of hydrogen for each mole of oxygen."
+      ],
+      "why": "The oxygen is half the moles of hydrogen. Forgetting the 2 : 1 ratio gives 43.2 dm³, which is the volume of gas that 1.8 mol of oxygen would occupy."
+    },
+    {
+      "id": "cells-and-fuel-cells-08",
+      "type": "short",
+      "q": "A student makes one cell using zinc and copper electrodes and another using magnesium and copper electrodes, in the same electrolyte. The magnesium cell has the larger voltage. Explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Magnesium is more reactive than zinc (higher in the reactivity series).",
+          "any": ["more reactive", "higher in the reactivity", "reactivity series", "loses electrons more easily"]
+        },
+        {
+          "text": "The difference in reactivity between magnesium and copper is greater than between zinc and copper, so the voltage is larger.",
+          "any": ["difference", "further apart", "greater", "bigger", "larger"]
+        }
+      ],
+      "model": "Magnesium is higher in the reactivity series than zinc. The difference in reactivity between magnesium and copper is greater than the difference between zinc and copper, so the voltage of the magnesium-copper cell is larger.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The voltage depends on the gap in reactivity between the two metals. 'Magnesium is more reactive so it reacts faster' describes rate and does not explain voltage."
+    },
+    {
+      "id": "cells-and-fuel-cells-09",
+      "type": "short",
+      "q": "Give two advantages and one disadvantage of a car powered by a hydrogen-oxygen fuel cell compared with a car powered by a petrol engine.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Advantage 1: the only product is water, so no carbon dioxide, carbon monoxide or other pollutants come from the exhaust.",
+          "any": ["only product is water", "only water", "no carbon dioxide", "no co₂", "no pollution", "no pollutants", "less pollution", "no greenhouse", "zero emission"]
+        },
+        {
+          "text": "Advantage 2: it is more efficient or quieter, or it uses a fuel that can be made from renewable sources such as water.",
+          "any": ["more efficient", "efficient", "quiet", "renewable", "from water", "fewer moving"]
+        },
+        {
+          "text": "Disadvantage: hydrogen is difficult to store (flammable gas, high-pressure tanks), there are few refuelling stations, the cells are expensive, or hydrogen is often made using fossil fuels.",
+          "any": ["store", "storage", "flammable", "explosive", "refuelling", "refueling", "expensive", "cost", "fossil", "natural gas", "bulky"]
+        }
+      ],
+      "model": "Advantages: the car emits only water, so there is no carbon dioxide or other pollutant from the exhaust, and the fuel cell converts more of the fuel's energy into useful energy and is quiet. Disadvantage: hydrogen is a flammable gas that is hard to store and there are few places to refuel.",
+      "command": "give",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Be specific: 'better for the environment' is too vague. Name what is not emitted and give a real practical drawback such as storage or cost."
+    },
+    {
+      "id": "cells-and-fuel-cells-10",
+      "type": "short",
+      "q": "Compare how a hydrogen-oxygen fuel cell and a rechargeable battery are supplied with energy and how they are used again after the energy has been used.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A fuel cell is supplied continuously with hydrogen and oxygen from outside, so it is refuelled (and never needs recharging).",
+          "any": ["supplied", "refuel", "fed", "continuous", "external", "from a tank", "hydrogen is added"]
+        },
+        {
+          "text": "A rechargeable battery contains a fixed amount of chemicals and is recharged by passing an electric current through it to reverse the reaction.",
+          "any": ["recharged", "reverse", "reversed", "mains", "plugged in", "electrical supply", "stores"]
+        }
+      ],
+      "model": "A fuel cell is fed with hydrogen and oxygen from outside, so it keeps producing electricity as long as it is refuelled. A rechargeable battery holds a fixed amount of chemicals; when it is flat it is recharged by passing an electric current through it, which reverses the reaction.",
+      "command": "compare",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A comparison needs both sides. State where the energy comes from in each device and how each is restored: refuelling for the fuel cell, an electric current for the battery."
+    }
+  ]
+}

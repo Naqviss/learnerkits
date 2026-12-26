@@ -1,0 +1,371 @@
+{
+  "id": "phy-a2-electric-fields",
+  "title": "Electric fields and field lines",
+  "level": "a2",
+  "summary": "Define electric field strength, draw field lines, use E = V ÷ d between parallel plates, and analyse charged particles accelerated and deflected in a uniform field.",
+  "sections": [
+    {
+      "heading": "Electric field strength",
+      "body": "A charged particle placed near other charges feels a force without anything touching it. We describe this by saying that the other charges create an **electric field**, a region in which a charged particle experiences a force. The field is defined so that it does not depend on the particle you place in it.\n\nThe **electric field strength** E at a point is the force per unit positive charge placed at that point:\n\n**E = F ÷ q**\n\nIt is a vector. Its direction is the direction of the force on a positive charge. The unit is the newton per coulomb, N C⁻¹, which is the same as the volt per metre, V m⁻¹. Rearranged, **F = qE**: a charge q in a field of strength E feels a force of size qE. A positive charge is pushed along the field and a negative charge, such as an electron, is pushed in the opposite direction.\n\nThe idea is the same as the gravitational field strength g = F ÷ m, the force per unit mass. A field turns the question \"what force would this charge feel?\" into two separate steps: find the field, then multiply by the charge."
+    },
+    {
+      "heading": "Electric field lines",
+      "body": "Field lines are a way of drawing a field. They follow a set of rules that you should be able to state:\n\n- The arrow on a line shows the direction of the force on a positive charge.\n- Lines begin on positive charges (or come in from far away) and end on negative charges (or go off to far away).\n- The closer together the lines are, the stronger the field.\n- Lines never cross, because the field has only one direction at each point.\n- Lines meet the surface of a conductor at right angles.\n\nThe patterns to know are these:\n\n- **A single point charge:** straight radial lines, pointing outwards for a positive charge and inwards for a negative one. They spread out with distance, which shows that the field gets weaker.\n- **Two opposite charges:** curved lines run from the positive charge to the negative charge, and the field is strong in the gap between them.\n- **Two equal like charges:** the lines push away from each other, and midway between the charges there is a point where the field is zero.\n- **Two parallel plates with opposite charges:** equally spaced parallel lines at right angles to the plates in the middle, so the field is uniform. Near the edges the lines bulge outwards, and outside the plates the field is almost zero."
+    },
+    {
+      "heading": "The uniform field between parallel plates",
+      "body": "Two parallel metal plates connected to a power supply have a potential difference V across them. If the separation is d and the plates are close enough together for edge effects to be small, the field between them is uniform and has strength\n\n**E = V ÷ d**\n\nThis follows from the work done on a charge q as it moves across the gap. The force is qE and the distance is d, so the work is qEd, but the work done by the field on a charge moving through a p.d. V is qV (from AS level). Equating them gives E = V ÷ d.\n\nThe unit V m⁻¹ is the same as N C⁻¹. A p.d. of 500 V across plates 2.0 cm (0.020 m) apart gives E = 500 ÷ 0.020 = 2.5 × 10⁴ V m⁻¹. Convert the separation to metres before you calculate. In a uniform field the force on a charge is the same everywhere between the plates, so the acceleration of the charge is constant, which means the equations of motion from AS level apply."
+    },
+    {
+      "heading": "A charged particle accelerated along the field",
+      "body": "Suppose an electron is released from rest at the negative plate of a pair of plates and accelerates towards the positive plate through a p.d. V. The force is eE and the acceleration is a = eE ÷ m, in the direction opposite to the field. The simplest approach is energy. The electric potential energy lost equals the kinetic energy gained:\n\n**eV = ½mv²** so **v = √(2eV ÷ m)**\n\nAn electron accelerated through 1000 V gains a speed of about 1.9 × 10⁷ m s⁻¹. The equation works for any charge q, and it does not depend on the separation of the plates; only the p.d. matters. This is how electron guns in old televisions and electron microscopes work, and why the energy of a particle is often quoted in electronvolts.\n\nThe gravitational force on such a small particle is negligible. For an electron the weight is about 9 × 10⁻³⁰ N, whereas the electrical force in a field of 10⁴ V m⁻¹ is about 1.6 × 10⁻¹⁵ N, so you can ignore gravity unless the question asks for it."
+    },
+    {
+      "heading": "A charged particle deflected across the field",
+      "body": "If a charged particle enters a uniform field at right angles to the field lines, the motion is just like that of a projectile in the gravitational field of the Earth. There is no force along the original direction of travel, so that component of the velocity is constant. At right angles, the force is constant and the acceleration is a = qE ÷ m.\n\nFor plates of length L and an entry speed v, the time in the field is t = L ÷ v. The sideways displacement when it leaves is y = ½at², and the sideways velocity is at. Because y is proportional to t², the path inside the field is a **parabola**, and after leaving the plates the particle moves in a straight line, tangent to the parabola.\n\nWork in two steps: first find the acceleration from F = qE, then treat the horizontal and vertical motions separately, joined by the time in the field. A particle with a larger charge-to-mass ratio q ÷ m is deflected more, and a faster particle is deflected less because it spends less time in the field."
+    },
+    {
+      "heading": "Millikan's experiment and comparing fields",
+      "body": "In Millikan's oil-drop experiment a tiny charged oil drop is held between two horizontal plates. The p.d. is adjusted until the drop is stationary. The upward electric force balances the weight:\n\n**qE = mg**, so **q = mgd ÷ V**\n\nThe mass of the drop is found separately, from its terminal velocity when falling without a field. Measurements on many drops show that the charge is always a whole-number multiple of 1.6 × 10⁻¹⁹ C. This is the evidence that charge is **quantised**, with the elementary charge e as the smallest unit seen on isolated drops.\n\nElectric and gravitational fields are similar in structure: each is a force field defined as force per unit property (charge or mass), each has field lines, and each follows an inverse-square law for point sources. The differences matter as well. Gravity is only ever attractive, but the electric force can attract or repel. Electric fields can be screened by conductors. And the electric force between two charged particles is hugely greater than the gravitational force between them: for a proton and an electron the ratio is of the order of 10³⁹."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Force and acceleration in a uniform field",
+      "problem": "Two parallel plates 2.0 cm apart have a p.d. of 400 V across them. Calculate the electric field strength between them, the force on an electron there and its acceleration. (e = 1.60 × 10⁻¹⁹ C, mass of electron = 9.11 × 10⁻³¹ kg)",
+      "steps": [
+        "E = V ÷ d = 400 ÷ 0.020 = 2.0 × 10⁴ V m⁻¹",
+        "F = eE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.20 × 10⁻¹⁵ N",
+        "a = F ÷ m = 3.20 × 10⁻¹⁵ ÷ (9.11 × 10⁻³¹) = 3.51 × 10¹⁵ m s⁻²"
+      ],
+      "answer": "E = 2.0 × 10⁴ V m⁻¹; F = 3.20 × 10⁻¹⁵ N; a = 3.51 × 10¹⁵ m s⁻²"
+    },
+    {
+      "title": "Deflection of an electron beam",
+      "problem": "Electrons enter a uniform field of strength 1.0 × 10⁴ V m⁻¹ at right angles to the field with a speed of 2.0 × 10⁷ m s⁻¹. The plates are 5.0 cm long. Calculate the sideways displacement of an electron when it leaves the plates. (e = 1.60 × 10⁻¹⁹ C, mass of electron = 9.11 × 10⁻³¹ kg)",
+      "steps": [
+        "Sideways acceleration a = eE ÷ m = (1.60 × 10⁻¹⁹ × 1.0 × 10⁴) ÷ (9.11 × 10⁻³¹) = 1.76 × 10¹⁵ m s⁻²",
+        "Time in the field t = L ÷ v = 0.050 ÷ (2.0 × 10⁷) = 2.5 × 10⁻⁹ s",
+        "y = ½at² = 0.5 × 1.76 × 10¹⁵ × (2.5 × 10⁻⁹)² = 5.49 × 10⁻³ m",
+        "y = 5.49 mm"
+      ],
+      "answer": "5.5 mm"
+    }
+  ],
+  "mistakes": [
+    "Using the force per unit mass, or the energy per unit charge, as the definition of electric field strength. → Electric field strength is the force per unit positive charge. Energy per unit charge is the potential difference.",
+    "Taking E = V ÷ d with d in centimetres or millimetres. → Convert the separation to metres, or the unit V m⁻¹ will be wrong by a factor of 100 or 1000.",
+    "Drawing the force on an electron along the field lines. → The lines show the force on a positive charge. An electron is pushed in the opposite direction, and a negative charge accelerates against the field.",
+    "Drawing field lines that cross, or lines that end in empty space between charges. → Lines never cross, and they start and end on charges (or go to infinity). Parallel-plate lines must meet the plates at right angles.",
+    "Using the full entry speed as the speed across the plates in a deflection problem. → The component of velocity along the plates stays constant, but the sideways component starts at zero and grows with the acceleration. Treat the two directions separately and link them through the time in the field.",
+    "Saying the electron in a deflecting field follows a circular path. → The force is constant, so the path is a parabola. A circle would need a force that changes direction, which a uniform field does not provide (a magnetic field does)."
+  ],
+  "glossary": [
+    {
+      "term": "electric field",
+      "definition": "A region of space in which a charged particle experiences a force.",
+      "markScheme": "Say that a charge feels a force. \"A region around a charge\" is not enough without the force."
+    },
+    {
+      "term": "electric field strength",
+      "definition": "The force per unit positive charge acting on a small positive test charge placed at that point in the field, E = F ÷ q.",
+      "markScheme": "Give force per unit positive charge. The unit N C⁻¹ and the fact that it is a vector, with the direction of the force on a positive charge, are worth including."
+    },
+    {
+      "term": "uniform field",
+      "definition": "A field with the same strength and direction at every point, as between two parallel plates with the field lines parallel and equally spaced.",
+      "markScheme": "State same magnitude and direction at all points (parallel, equally spaced lines). Check it as \"the field is the same everywhere between the plates\"."
+    },
+    {
+      "term": "field line",
+      "definition": "A line drawn so that its tangent shows the direction of the force on a positive charge at that point.",
+      "markScheme": "Say that the line shows the direction of the force on a positive charge. The spacing of lines shows the strength."
+    },
+    {
+      "term": "quantisation of charge",
+      "definition": "The fact that the charge on any object is a whole-number multiple of the elementary charge e = 1.60 × 10⁻¹⁹ C.",
+      "markScheme": "Say that all charges are integer multiples of e. Millikan's experiment is the evidence."
+    },
+    {
+      "term": "electronvolt",
+      "definition": "The energy gained by an electron moving through a potential difference of one volt, 1.60 × 10⁻¹⁹ J.",
+      "markScheme": "Give it as the energy transferred when an electron moves through 1 V. The value 1.60 × 10⁻¹⁹ J can be added."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-electric-fields-01",
+      "type": "mcq",
+      "q": "What is the definition of the electric field strength at a point?",
+      "options": [
+        "The force per unit positive charge at that point",
+        "The energy per unit positive charge at that point",
+        "The force per unit mass at that point",
+        "The charge per unit area at that point"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Electric field strength is the force per unit positive charge, E = F ÷ q. Energy per unit charge is the electric potential, force per unit mass is the gravitational field strength, and charge per unit area is surface charge density."
+    },
+    {
+      "id": "phy-a2-electric-fields-02",
+      "type": "mcq",
+      "q": "Two equal positive point charges are held a short distance apart. What is the electric field strength at the point midway between them?",
+      "options": [
+        "Zero, because the two fields are equal in size and opposite in direction",
+        "Twice the strength of the field from one charge, directed towards one of the charges",
+        "Twice the strength of the field from one charge, directed along the line joining the charges",
+        "The same as the field from one charge, because it is the same distance from each"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Draw the direction of the field from each charge at the midpoint.",
+        "Fields are vectors, so combine them with their directions."
+      ],
+      "why": "At the midpoint each charge produces a field of the same size, directed away from itself. These point in opposite directions and cancel, so the resultant is zero. Adding the magnitudes would be correct only if the charges had opposite signs."
+    },
+    {
+      "id": "phy-a2-electric-fields-03",
+      "type": "mcq",
+      "q": "A proton and an alpha particle (two protons and two neutrons, so of charge +2e and about four times the mass of the proton) are each released from rest and accelerated through the same p.d. in a vacuum. What is the ratio of the final speed of the proton to the final speed of the alpha particle?",
+      "options": [
+        "1",
+        "√2",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Use qV = ½mv² for each particle.",
+        "Compare the values of q ÷ m."
+      ],
+      "why": "From qV = ½mv², v = √(2qV ÷ m). For the alpha particle q is doubled and m is multiplied by 4, so it has v = √(2 × 2eV ÷ 4m) = √(eV ÷ m), whereas the proton has √(2eV ÷ m). The ratio is √2. The answer 2 forgets that the alpha particle's larger charge gains more energy."
+    },
+    {
+      "id": "phy-a2-electric-fields-04",
+      "type": "numeric",
+      "q": "A potential difference of 600 V is applied across two parallel plates 4.0 cm apart. Calculate the electric field strength between the plates.",
+      "answer": 15000.0,
+      "unit": "V m⁻¹",
+      "units": [
+        "N C⁻¹"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = V ÷ d",
+        "d = 4.0 cm = 0.040 m",
+        "E = 600 ÷ 0.040 = 1.5 × 10⁴ V m⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the separation to metres.",
+        "Use E = V ÷ d."
+      ],
+      "why": "The field between parallel plates is uniform and equal to the p.d. divided by the separation. The separation must be converted to metres."
+    },
+    {
+      "id": "phy-a2-electric-fields-05",
+      "type": "numeric",
+      "q": "A proton is placed in a uniform electric field of strength 2.5 × 10⁴ N C⁻¹. Calculate the acceleration of the proton. (e = 1.60 × 10⁻¹⁹ C; mass of proton = 1.67 × 10⁻²⁷ kg)",
+      "answer": 2395209580838.3228,
+      "unit": "m s⁻²",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = eE = 1.60 × 10⁻¹⁹ × 2.5 × 10⁴ = 4.0 × 10⁻¹⁵ N",
+        "a = F ÷ m = (4.0 × 10⁻¹⁵) ÷ (1.67 × 10⁻²⁷)",
+        "a = 2.40 × 10¹² m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Start with F = qE.",
+        "Newton's second law gives the acceleration."
+      ],
+      "why": "Find the force from F = qE, then use Newton's second law. The tiny mass of a proton gives a huge acceleration, even in a modest field."
+    },
+    {
+      "id": "phy-a2-electric-fields-06",
+      "type": "numeric",
+      "q": "An electron is released from rest and accelerated through a potential difference of 1500 V in a vacuum. Calculate its final speed. (e = 1.60 × 10⁻¹⁹ C; mass of electron = 9.11 × 10⁻³¹ kg)",
+      "answer": 22954161.35694003,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Kinetic energy gained = electrical energy lost: eV = ½mv²",
+        "v = √(2eV ÷ m) = √(2 × 1.60 × 10⁻¹⁹ × 1500 ÷ 9.11 × 10⁻³¹)",
+        "v² = 5.27 × 10¹⁴ m² s⁻²",
+        "v = 2.30 × 10⁷ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much energy does the electron gain in a p.d. of 1500 V?",
+        "Equate this to the kinetic energy ½mv²."
+      ],
+      "why": "Use energy, not the separation of the plates, which is not given. The electrical energy lost, eV, becomes kinetic energy. Take the square root at the end."
+    },
+    {
+      "id": "phy-a2-electric-fields-07",
+      "type": "numeric",
+      "q": "An electron enters a uniform electric field at right angles to the field lines with a speed of 3.0 × 10⁷ m s⁻¹. The field strength is 8.0 × 10³ V m⁻¹ and the field region is 4.0 cm long. Calculate the sideways displacement of the electron as it leaves the field, in millimetres. (e = 1.60 × 10⁻¹⁹ C; mass of electron = 9.11 × 10⁻³¹ kg)",
+      "answer": 1.2489327966825219,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "a = eE ÷ m = (1.60 × 10⁻¹⁹ × 8.0 × 10³) ÷ (9.11 × 10⁻³¹) = 1.41 × 10¹⁵ m s⁻²",
+        "t = L ÷ v = 0.040 ÷ (3.0 × 10⁷) = 1.33 × 10⁻⁹ s",
+        "y = ½at² = 0.5 × 1.41 × 10¹⁵ × (1.33 × 10⁻⁹)² = 1.25 × 10⁻³ m",
+        "y = 1.25 mm"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the sideways acceleration from F = eE.",
+        "Work out the time spent in the field using the horizontal speed.",
+        "Use y = ½at²."
+      ],
+      "why": "The horizontal speed does not change, so the time in the field is the plate length divided by the entry speed. The sideways motion has constant acceleration from rest, so y = ½at²."
+    },
+    {
+      "id": "phy-a2-electric-fields-08",
+      "type": "numeric",
+      "q": "A charged oil drop of mass 8.2 × 10⁻¹⁵ kg is held stationary between two horizontal plates 8.0 mm apart, with a p.d. of 2000 V across them. Calculate the charge on the drop. (g = 9.81 m s⁻²) Give your answer in standard form, for example 4.1 × 10⁻²⁰ or 4.1e-20.",
+      "answer": 3.2176800000000006e-19,
+      "unit": "C",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The drop is stationary, so the electric force equals the weight: qE = mg",
+        "E = V ÷ d, so q = mgd ÷ V",
+        "q = (8.2 × 10⁻¹⁵ × 9.81 × 8.0 × 10⁻³) ÷ 2000",
+        "q = 3.22 × 10⁻¹⁹ C, which is about 2.0 times the electron charge"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What two forces balance when the drop is stationary?",
+        "Write the electric force as qV ÷ d."
+      ],
+      "why": "Balance the weight with the electric force and use E = V ÷ d. The result is almost exactly two elementary charges (2 × 1.60 × 10⁻¹⁹ C), which is the kind of result that showed charge to be quantised. The separation must be in metres."
+    },
+    {
+      "id": "phy-a2-electric-fields-09",
+      "type": "short",
+      "q": "In a Millikan-type experiment, charged oil drops are held stationary between two horizontal parallel plates. Explain how the results show that charge is quantised.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A drop is stationary when the upward electric force equals its weight, qE = mg, so the charge on it can be calculated (q = mgd ÷ V).",
+          "any": [
+            "qe = mg",
+            "qe equals",
+            "electric force equals weight",
+            "balance",
+            "balanced",
+            "weight",
+            "q = mgd",
+            "mg"
+          ]
+        },
+        {
+          "text": "The charge is found for many drops, and every value is a whole-number multiple of the same smallest value, 1.6 × 10⁻¹⁹ C.",
+          "any": [
+            "multiple",
+            "integer",
+            "whole number",
+            "1.6",
+            "same smallest",
+            "many drops",
+            "many oil drops"
+          ]
+        },
+        {
+          "text": "So charge comes in discrete amounts (it is quantised), and 1.6 × 10⁻¹⁹ C is the elementary charge.",
+          "any": [
+            "quantised",
+            "discrete",
+            "elementary charge",
+            "smallest",
+            "unit of charge",
+            "1.6 × 10⁻¹⁹",
+            "1.6 x 10"
+          ]
+        }
+      ],
+      "model": "For a stationary drop the upward electric force balances the weight, so q = mgd ÷ V. When this is done for many drops, every charge is a whole-number multiple of the same smallest value, 1.6 × 10⁻¹⁹ C. Charge therefore exists only in discrete amounts, which are multiples of the elementary charge.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for the force balance that gives q, the whole-number multiples across many drops, and the conclusion that charge is quantised."
+    },
+    {
+      "id": "phy-a2-electric-fields-10",
+      "type": "short",
+      "q": "Compare electric fields and gravitational fields. Give two similarities and one difference.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Similarity: each is a force field, defined as the force per unit property (force per unit positive charge, force per unit mass).",
+          "any": [
+            "force per unit",
+            "force on",
+            "force field",
+            "field strength",
+            "per unit"
+          ]
+        },
+        {
+          "text": "Similarity: both can be represented by field lines, and for point sources the force varies as the inverse square of the distance.",
+          "any": [
+            "field lines",
+            "inverse square",
+            "inverse-square",
+            "1/r²",
+            "radial",
+            "lines"
+          ]
+        },
+        {
+          "text": "Difference: gravitational force is always attractive but the electric force can be attractive or repulsive (charges have two signs, mass has one).",
+          "any": [
+            "attractive",
+            "repulsive",
+            "repel",
+            "two signs",
+            "positive and negative",
+            "only attract",
+            "always attract"
+          ]
+        }
+      ],
+      "model": "Both fields are force fields: the field strength is the force per unit charge or per unit mass, and both can be drawn with field lines. For point sources both forces follow an inverse-square law. The difference is that gravity is always attractive, whereas the electric force can attract or repel because charge can be positive or negative.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give two clear similarities and one clear difference; each needs a statement, not just a list of words. A common weak answer says only that \"one is mass and the other is charge\"."
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "id": "phy-moments-equilibrium",
+  "title": "Moments and equilibrium",
+  "level": "igcse",
+  "summary": "Calculate the moment of a force, use the principle of moments to find unknown forces and distances, explain levers and gears, and state the conditions for equilibrium.",
+  "sections": [
+    {
+      "heading": "The turning effect of a force",
+      "body": "A force can make an object turn about a point. A door swings about its hinges, a spanner turns a nut, and a seesaw tilts about its middle. The fixed point about which the object turns is the **pivot**. The turning effect of a force is called its **moment**.\n\nThe moment depends on two things: how big the force is, and how far from the pivot it acts. Pushing a door near its hinges is much harder than pushing it near the handle, even with the same force. The equation is\n\n**moment = force × perpendicular distance from the pivot**\n\nIn symbols, M = F × d. If the force is in newtons and the distance is in metres, the moment is in **newton metres (N m)**. If the distance is given in cm, convert it to metres, or work in N cm throughout and say so.\n\nThe distance must be the **perpendicular distance** from the pivot to the **line of action** of the force, which is the line along which the force acts. If you push at the end of a spanner at a right angle to it, that distance is simply the length of the spanner. If the force pulls along the spanner, towards or away from the nut, its line of action goes through the pivot, the perpendicular distance is zero and so is the moment. It will not turn the nut at all.\n\nMoments have a direction of turning: **clockwise** or **anticlockwise**. To combine moments about the same pivot, count one direction as positive and the other as negative. This is why a long spanner helps. The same force acts at a greater distance, so the moment is greater and a stiff nut is easier to turn."
+    },
+    {
+      "heading": "The principle of moments",
+      "body": "When an object is balanced, so that it is not turning, the turning effects cancel. The **principle of moments** states that, for an object in equilibrium, the **sum of the clockwise moments about any pivot equals the sum of the anticlockwise moments about the same pivot**.\n\nA seesaw is the classic example. A child of weight 300 N sits 1.5 m to the left of the pivot, giving an anticlockwise moment of 300 × 1.5 = 450 N m. To balance this, a child of weight 450 N must sit on the right at a distance d where 450 × d = 450 N m, so d = 1.0 m. The heavier child sits closer to the pivot. The balance depends on moments being equal, not on the weights being equal.\n\nTo use the principle on any problem:\n\n- Choose a pivot (it may be the real one, or any point that makes the working easier).\n- List every force that has a moment about that pivot, with its perpendicular distance.\n- Split them into clockwise and anticlockwise.\n- Set the total clockwise moment equal to the total anticlockwise moment and solve for the unknown.\n\nA force acting through the pivot has no moment about it. This is useful: if you choose the pivot at the point where an unknown force acts, that force drops out of the equation.\n\nRemember the weight of the object itself. For a **uniform** rod, plank or ruler, the weight acts as a single force at its centre. A metre rule's weight acts at the 50 cm mark, and it has a moment about any pivot that is not at that mark."
+    },
+    {
+      "heading": "An experiment with a metre rule",
+      "tier": "supplement",
+      "body": "The principle can be tested with a metre rule, a pivot and some weights. Balance the rule on a pivot at its centre, 50 cm, so that its own weight has no moment. Hang a weight on the left at a measured distance, then hang a second weight on the right and slide it along until the rule balances horizontally. Record each force and its distance from the pivot.\n\nFor each side, calculate the moment, force × distance. If you repeat with different weights and positions, you find that the clockwise and anticlockwise moments are equal, within the uncertainty of the measurements.\n\nTo reduce error, use loops of thread and measure each distance to the centre of the loop. Check that the rule balances before adding any weights, and judge when the rule is level by looking at it at eye level. If the pivot is not at the 50 cm mark, the weight of the rule, acting at 50 cm, has to be included as a moment as well, which is a good way to test your understanding."
+    },
+    {
+      "heading": "Levers and gears",
+      "body": "A **lever** is a rigid bar that turns about a pivot. You apply an **effort** force at one point and it moves or lifts a **load** at another. The principle of moments gives the relationship: at balance, effort × distance of effort from the pivot = load × distance of load from the pivot. When the effort is much further from the pivot than the load, a small effort can balance a large load. That is how a crowbar, a claw hammer, a wheelbarrow and a bottle opener make jobs easier. The price is that the effort has to move through a larger distance than the load does.\n\nSome levers do the opposite. Tweezers and a fishing rod allow fine control or a large movement of the load, but they need a larger effort than the load.\n\n**Gears** also transmit a turning effect. Two gear wheels with teeth that mesh together turn in **opposite directions**. If a small gear (for example 10 teeth) drives a larger gear (30 teeth), the larger gear turns more slowly, at a third of the rate, but its turning effect (moment) is three times bigger. A bicycle uses this idea: a low gear gives a large turning effect at the back wheel for climbing a hill, but the wheel turns slowly relative to the pedals. A larger gear driving a smaller one does the opposite, giving a fast rotation but a smaller turning effect. In an ideal case with no friction, the ratio of the turning effects equals the ratio of the numbers of teeth."
+    },
+    {
+      "heading": "Conditions for equilibrium",
+      "body": "An object is in **equilibrium** when it is neither accelerating nor starting to turn. Two conditions must both be true.\n\n- The **resultant force** on it is zero. The total of the forces in one direction equals the total in the opposite direction, so it does not accelerate.\n- The **resultant moment** about any point is zero. The total clockwise moment equals the total anticlockwise moment, so it does not start to rotate.\n\nBoth are needed. A pair of equal and opposite forces that do not act along the same line produces a turn with no net force. A bar on a pivot that is balanced in moments still needs the pivot to provide an upward force equal to the total weight."
+    },
+    {
+      "heading": "A plank on two supports",
+      "tier": "supplement",
+      "body": "A plank resting on two supports, with a person standing on it, shows both conditions at work when there is more than one force on each side of a pivot. The upward forces from the two supports must add up to the weight of the plank plus the person. To find each support force, take moments about one of the supports. The force at that support has no moment about it, so the other support force is the only unknown in the equation. Once one is found, the resultant force condition gives the other."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calculating a moment",
+      "problem": "A mechanic pushes at right angles on the end of a spanner with a force of 60 N. The distance from the end of the spanner to the centre of the nut is 25 cm. Calculate the moment of the force about the nut.",
+      "steps": [
+        "Convert the distance to metres: 25 cm = 0.25 m",
+        "moment = force × perpendicular distance",
+        "moment = 60 N × 0.25 m",
+        "moment = 15 N m"
+      ],
+      "answer": "15 N m"
+    },
+    {
+      "title": "Balancing a seesaw",
+      "problem": "A girl weighing 300 N sits 1.5 m from the pivot of a seesaw. Her brother weighs 450 N and sits on the other side. How far from the pivot must he sit for the seesaw to balance?",
+      "steps": [
+        "Anticlockwise moment of the girl = 300 N × 1.5 m = 450 N m",
+        "At balance, the clockwise moment of the boy = 450 N m",
+        "450 N × d = 450 N m, so d = 450 ÷ 450",
+        "d = 1.0 m"
+      ],
+      "answer": "1.0 m from the pivot"
+    },
+    {
+      "title": "A metre rule with its own weight",
+      "problem": "A uniform metre rule of weight 1.0 N is pivoted at the 30 cm mark. A weight of 2.0 N hangs from the 10 cm mark. At which mark must a 1.5 N weight be hung to balance the rule?",
+      "steps": [
+        "The weight of the rule acts at its centre, the 50 cm mark, which is 20 cm = 0.20 m to the right of the pivot (clockwise)",
+        "The 2.0 N weight is 20 cm = 0.20 m to the left of the pivot (anticlockwise): moment = 2.0 × 0.20 = 0.40 N m",
+        "Clockwise moments = 1.0 × 0.20 + 1.5 × d = 0.20 + 1.5d",
+        "At balance: 0.20 + 1.5d = 0.40, so d = 0.20 ÷ 1.5 = 0.133 m = 13.3 cm to the right of the pivot",
+        "The 1.5 N weight hangs at the 30 + 13.3 = 43.3 cm mark"
+      ],
+      "answer": "at the 43 cm mark (13 cm from the pivot)"
+    }
+  ],
+  "mistakes": [
+    "Moment = force × any distance. → It is the perpendicular distance from the pivot to the line of action of the force. A force that acts along a line through the pivot has no moment.",
+    "A balanced seesaw has equal weights on each side. → It balances when the clockwise and anticlockwise moments are equal. A lighter person sits further from the pivot than a heavier one.",
+    "Forgetting the weight of the rule or plank. → The weight of a uniform object acts at its centre. Include it as a force whenever the pivot is not under the centre.",
+    "Mixing cm and m, or taking moments about different points on each side. → Use one unit for all distances, and measure every distance from the same pivot.",
+    "A force that acts closer to the pivot has a larger moment. → The moment increases with distance from the pivot. That is why door handles are placed far from the hinges.",
+    "In equilibrium, there are no forces acting. → Equilibrium means that the forces and moments balance out, giving a zero resultant force and a zero resultant moment. There can be several large forces."
+  ],
+  "glossary": [
+    {
+      "term": "moment",
+      "definition": "The turning effect of a force about a pivot: moment = force × perpendicular distance from the pivot, in N m.",
+      "markScheme": "Give \"force × perpendicular distance from the pivot\" with the unit N m. \"Force × distance\" without \"perpendicular\" loses the mark."
+    },
+    {
+      "term": "pivot",
+      "definition": "The fixed point about which an object turns.",
+      "markScheme": "The point about which the object turns (rotates). A pivot is not a force."
+    },
+    {
+      "term": "principle of moments",
+      "definition": "For an object in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point.",
+      "markScheme": "Clockwise moments = anticlockwise moments, about the same pivot, for an object in equilibrium (balanced)."
+    },
+    {
+      "term": "line of action",
+      "definition": "The straight line along which a force acts, through its point of application and in the direction of the force.",
+      "markScheme": "The line along which the force acts. The perpendicular distance for a moment is measured to this line."
+    },
+    {
+      "term": "equilibrium",
+      "definition": "The state of an object when the resultant force on it is zero and the resultant moment on it is zero, so it does not accelerate or turn.",
+      "markScheme": "Both resultant force and resultant moment are zero. Mentioning only one of these earns one mark."
+    },
+    {
+      "term": "lever",
+      "definition": "A rigid bar that turns about a pivot, used so that a small effort force can balance or move a larger load.",
+      "markScheme": "A rigid bar turning about a pivot. Say that the effort has a larger distance from the pivot than the load if the question is about force multiplication."
+    }
+  ],
+  "practical": {
+    "title": "Testing the principle of moments with a metre rule",
+    "steps": [
+      {
+        "do": "Balance a uniform metre rule on a knife-edge pivot at the 50 cm mark. Check that it rests horizontally with nothing hung on it.",
+        "why": "The weight of a uniform rule acts at the 50 cm mark, so with the pivot there the rule's own weight has no moment. A rule that does not balance shows that the pivot is not at the centre of mass."
+      },
+      {
+        "do": "Hang a 1.0 N weight from a loop of thread at a position on the left side, and measure its distance from the pivot with a second ruler, to the nearest millimetre.",
+        "why": "The moment depends on distance from the pivot, so the distance must be measured accurately. A loop of thread makes the position of the weight easy to read."
+      },
+      {
+        "do": "Hang a second weight on the right side and slide it along the rule until the rule is horizontal and balanced. Record its weight and its distance from the pivot.",
+        "why": "Balance happens when the clockwise and anticlockwise moments are equal. Viewing the rule at eye level helps you judge when it is level."
+      },
+      {
+        "do": "Calculate the moment on each side as force × distance (use N and m), and compare the two values.",
+        "why": "If the principle of moments is correct, the two moments should be equal within the uncertainty of the measurements."
+      },
+      {
+        "do": "Repeat for at least five different pairs of weights and distances. Record the results in a table with columns for force, distance and moment on each side.",
+        "why": "Repeating with different values shows that the result is general, and not a coincidence for one set of readings."
+      },
+      {
+        "do": "Move the pivot to a different mark, such as 30 cm, and include the weight of the rule (1.0 N, acting at 50 cm) as another force when calculating the moments.",
+        "why": "This tests whether you can apply the principle to a situation where the weight of the rule itself has a moment."
+      },
+      {
+        "do": "Keep feet clear of the area under the rule, and stop the weights and the pivot from sliding off the bench.",
+        "why": "Masses that fall from a bench can injure feet."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-moments-equilibrium-01",
+      "type": "mcq",
+      "q": "Which of these is the correct unit for the moment of a force?",
+      "options": [
+        "N m",
+        "N",
+        "N m⁻¹",
+        "kg m"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Moment = force × distance, so its unit is the newton metre (N m). The unit N is that of force alone, and N m⁻¹ is the unit of the spring constant."
+    },
+    {
+      "id": "phy-moments-equilibrium-02",
+      "type": "mcq",
+      "q": "A light child and a heavy child sit on opposite sides of a seesaw, which balances horizontally. Which statement about their positions must be true?",
+      "options": [
+        "They sit at equal distances from the pivot",
+        "The heavy child sits further from the pivot",
+        "The light child sits further from the pivot",
+        "The two children have equal weights"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "For balance, the clockwise and anticlockwise moments are equal. The heavier child has the larger force, so a smaller distance is needed to give the same moment. The first option confuses balance with equal distances."
+    },
+    {
+      "id": "phy-moments-equilibrium-03",
+      "type": "mcq",
+      "q": "A beam rests on two supports and is in equilibrium. Which statement describes what must be true?",
+      "options": [
+        "The resultant force is zero, but the resultant moment can be any value",
+        "The resultant moment is zero, but the resultant force can be any value",
+        "The two supports must exert equal forces on the beam",
+        "Both the resultant force and the resultant moment are zero"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Equilibrium needs no acceleration (zero resultant force) and no turning (zero resultant moment). The supports do not have to exert equal forces: if a load is nearer one support, that support takes more."
+    },
+    {
+      "id": "phy-moments-equilibrium-04",
+      "type": "mcq",
+      "q": "A mechanic pulls with a force of 50 N along the length of a 0.30 m spanner, directly towards the nut. The line of action of the force passes through the centre of the nut. What is the moment of the force about the nut?",
+      "options": [
+        "15 N m",
+        "0 N m",
+        "150 N m",
+        "0.0060 N m"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The line of action goes through the pivot, so the perpendicular distance is zero and the moment is zero. Multiplying 50 N by 0.30 m to get 15 N m forgets that the distance must be measured at right angles to the force."
+    },
+    {
+      "id": "phy-moments-equilibrium-05",
+      "type": "numeric",
+      "q": "A mechanic pushes at right angles on the end of a spanner with a force of 60 N. The end of the spanner is 25 cm from the centre of the nut. Calculate the moment of the force about the nut in N m.",
+      "answer": 15,
+      "unit": "N m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Distance = 25 cm = 0.25 m",
+        "moment = force × perpendicular distance = 60 N × 0.25 m",
+        "moment = 15 N m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The answer is needed in N m, so convert the distance to metres."
+      ],
+      "why": "Convert 25 cm to 0.25 m and multiply by the force. Using 25 directly would give 1500, which is a moment in N cm, not N m."
+    },
+    {
+      "id": "phy-moments-equilibrium-06",
+      "type": "numeric",
+      "q": "A child weighing 240 N sits 1.8 m from the pivot of a seesaw. Another child, weighing 360 N, sits on the other side of the pivot. How far from the pivot must the second child sit for the seesaw to balance?",
+      "answer": 1.2,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Anticlockwise moment = 240 N × 1.8 m = 432 N m",
+        "At balance, clockwise moment = 432 N m, so 360 N × d = 432 N m",
+        "d = 432 ÷ 360 = 1.2 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At balance the clockwise and anticlockwise moments are equal.",
+        "Work out the moment of the first child, then divide by the second child's weight."
+      ],
+      "why": "The first child's moment is 432 N m, and the second child's weight must produce the same moment. Dividing gives 1.2 m, which is closer to the pivot than the lighter child, as expected."
+    },
+    {
+      "id": "phy-moments-equilibrium-07",
+      "type": "numeric",
+      "q": "A uniform metre rule of weight 1.2 N is pivoted at the 40 cm mark. A weight W hangs from the 10 cm mark and the rule balances horizontally. Calculate W.",
+      "answer": 0.4,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The weight of the rule acts at the 50 cm mark, which is 10 cm = 0.10 m to the right of the pivot: clockwise moment = 1.2 N × 0.10 m = 0.12 N m",
+        "W is 30 cm = 0.30 m to the left of the pivot: anticlockwise moment = W × 0.30 m",
+        "At balance W × 0.30 = 0.12, so W = 0.40 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The weight of a uniform rule acts at its centre.",
+        "The pivot is not at the centre, so the weight of the rule has a moment about the pivot."
+      ],
+      "why": "The rule's own weight is the second force. It acts at 50 cm and is 0.10 m from the pivot. Ignoring it would give no force at all for W, which is clearly wrong."
+    },
+    {
+      "id": "phy-moments-equilibrium-08",
+      "type": "numeric",
+      "q": "A uniform plank of length 4.0 m and weight 200 N rests horizontally on a support at each end. A person of weight 600 N stands 1.0 m from the left end. Calculate the upward force exerted by the right-hand support.",
+      "answer": 250,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Take moments about the left support, so that its force has no moment",
+        "Clockwise: weight of plank 200 N × 2.0 m + person 600 N × 1.0 m = 400 + 600 = 1000 N m",
+        "Anticlockwise: right support force R × 4.0 m, so 4.0 R = 1000 and R = 250 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Take moments about the left-hand support, because the unknown force there then has no moment.",
+        "The weight of the plank acts at its centre, 2.0 m from either end."
+      ],
+      "why": "Taking moments about the left support removes the unknown force there, so the equation has one unknown. The right support exerts 250 N. The left support exerts 800 − 250 = 550 N, so the total upward force equals the total downward force."
+    },
+    {
+      "id": "phy-moments-equilibrium-09",
+      "type": "short",
+      "q": "Explain why it is easier to loosen a tight nut with a long spanner than with a short one.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The moment (turning effect) = force × perpendicular distance from the pivot.",
+          "any": [
+            "moment",
+            "turning effect",
+            "force × distance",
+            "force x distance",
+            "force times distance"
+          ]
+        },
+        {
+          "text": "A longer spanner increases the distance from the pivot, so the same force gives a bigger moment.",
+          "any": [
+            "greater distance",
+            "larger distance",
+            "longer distance",
+            "further from the pivot",
+            "bigger moment",
+            "greater moment",
+            "larger moment",
+            "more moment",
+            "increases the distance",
+            "further away"
+          ]
+        }
+      ],
+      "model": "The moment of a force is force × perpendicular distance from the pivot. A longer spanner makes the distance from the nut greater, so the same force produces a bigger moment, which is more effective at turning the nut.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "State the moment equation, then link the longer spanner to a larger distance and so a larger moment for the same force."
+    },
+    {
+      "id": "phy-moments-equilibrium-10",
+      "type": "short",
+      "q": "Describe how to use a metre rule, a pivot and weights to show that the clockwise and anticlockwise moments are equal when the rule is balanced.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Balance the rule on a pivot at the 50 cm mark (the centre), so that its own weight has no moment.",
+          "any": [
+            "pivot",
+            "50 cm",
+            "centre",
+            "middle",
+            "balance the rule",
+            "balance the metre rule"
+          ]
+        },
+        {
+          "text": "Hang a weight on each side and adjust the position until the rule is balanced horizontally.",
+          "any": [
+            "hang a weight",
+            "hang weights",
+            "slide",
+            "move the weight",
+            "adjust",
+            "horizontal",
+            "level",
+            "balanced"
+          ]
+        },
+        {
+          "text": "Measure the weight (force) and its distance from the pivot on each side.",
+          "any": [
+            "measure the distance",
+            "distance from the pivot",
+            "measure the weight",
+            "record the weight",
+            "record the distance",
+            "force and distance"
+          ]
+        },
+        {
+          "text": "Calculate force × distance on each side; the two moments are equal (and repeat with different weights).",
+          "any": [
+            "force × distance",
+            "force x distance",
+            "calculate the moment",
+            "calculate the moments",
+            "moments are equal",
+            "equal moments",
+            "repeat",
+            "force times distance",
+            "multiply"
+          ]
+        }
+      ],
+      "model": "Balance a uniform metre rule on a pivot at its centre. Hang a weight on each side and slide one of them until the rule balances horizontally. Measure the weight and the distance from the pivot for each side. Calculate force × distance for each side. The clockwise and anticlockwise moments are equal. Repeat with different weights and positions.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "tier": "supplement",
+      "why": "The four marks are the set-up with the pivot at the centre, balancing the rule, measuring forces and distances, and calculating moments and comparing them. Repeating with different values improves the reliability."
+    },
+    {
+      "id": "phy-moments-equilibrium-11",
+      "type": "short",
+      "q": "A small gear wheel with 10 teeth drives a larger gear wheel with 30 teeth. Compare the larger gear with the smaller gear in terms of its direction of rotation, its speed of rotation and its turning effect.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The larger gear turns in the opposite direction to the smaller gear.",
+          "any": [
+            "opposite direction",
+            "opposite way",
+            "opposite",
+            "other direction",
+            "reverse"
+          ]
+        },
+        {
+          "text": "The larger gear turns more slowly (at one third of the rate).",
+          "any": [
+            "more slowly",
+            "slower",
+            "lower speed",
+            "turns slower",
+            "a third",
+            "one third",
+            "1/3",
+            "less rotation"
+          ]
+        },
+        {
+          "text": "The larger gear has a larger turning effect (moment), about three times as big.",
+          "any": [
+            "larger moment",
+            "bigger moment",
+            "greater moment",
+            "larger turning effect",
+            "bigger turning effect",
+            "greater turning effect",
+            "more turning effect",
+            "three times",
+            "3 times",
+            "more moment"
+          ]
+        }
+      ],
+      "model": "The larger gear turns in the opposite direction to the smaller gear. It turns more slowly, at one third of the rate because it has three times as many teeth. It has a larger turning effect (moment), which is three times as large as that of the smaller gear in the ideal case.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three separate marks: opposite direction, slower rotation, and a larger moment. A common slip is to say that the larger gear turns faster because it is bigger."
+    }
+  ]
+}

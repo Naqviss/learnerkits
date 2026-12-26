@@ -1,0 +1,393 @@
+{
+  "id": "as-ionisation-energy",
+  "title": "Ionisation energy",
+  "level": "as",
+  "summary": "Define and write equations for first and successive ionisation energies, explain the trends across Period 3 and down groups, and use successive values and log graphs to find the group of an element.",
+  "sections": [
+    {
+      "heading": "Defining ionisation energy",
+      "body": "The **first ionisation energy** of an element is the energy required to remove one mole of electrons from one mole of gaseous atoms to form one mole of gaseous 1+ ions. For magnesium the equation is:\n\nMg(g) → Mg⁺(g) + e⁻\n\nThe **second ionisation energy** is the energy needed to remove one mole of electrons from one mole of gaseous 1+ ions to form one mole of gaseous 2+ ions: Mg⁺(g) → Mg²⁺(g) + e⁻. The same pattern continues for the third and later ionisation energies. Each ionisation energy is measured in kJ mol⁻¹ and is always positive, because energy has to be put in to pull a negative electron away from a positive nucleus.\n\nThe state symbols are part of the definition. Ionisation is defined for gaseous atoms so that no energy is spent separating particles from one another, which would otherwise be mixed up in the measurement. When a question says \"write an equation\", copy the format exactly: the species on the left, the next ion on the right, one electron, and (g) on every particle. Note that the second ionisation energy equation starts from the 1+ ion, not from the atom."
+    },
+    {
+      "heading": "What controls the size of an ionisation energy",
+      "body": "Three factors decide how strongly the outer electron is held, and every explanation should refer to them.\n\n- **Nuclear charge:** more protons attract the outer electron more strongly.\n- **Distance:** the further the outer electron is from the nucleus (a larger atomic radius), the weaker the attraction.\n- **Shielding:** electrons in inner shells repel the outer electron and reduce the pull of the nucleus.\n\nA fourth effect matters in a few cases: the subshell the electron comes from (a 3p electron is higher in energy than a 3s electron) and whether the electron is paired with another electron in the same orbital (repulsion makes a paired electron easier to remove).\n\nWhen you explain a trend, say which factors change, which ones change most, and what the effect is on the attraction between the nucleus and the outer electron. A one-word answer such as \"shielding\" is never enough; the mark scheme wants the comparison."
+    },
+    {
+      "heading": "Down a group",
+      "body": "First ionisation energy decreases down a group. For Group 2 the values in kJ mol⁻¹ are beryllium 900, magnesium 738, calcium 590, strontium 550 and barium 503; for Group 1 they fall from lithium 520 to caesium 376.\n\nDown the group the number of protons increases, which would raise the ionisation energy, but two other changes outweigh it. Each element has an extra electron shell, so the outer electron is further from the nucleus. The extra inner shells also increase shielding. The attraction between the nucleus and the outer electron is therefore weaker, and less energy is needed to remove it.\n\nA mark-scheme answer: greater atomic radius, more shielding by the inner shells, which outweigh the increase in nuclear charge, so the outer electron is held less strongly. The same reasoning explains why reactivity increases down Group 1 and Group 2: the metals lose their outer electrons more easily."
+    },
+    {
+      "heading": "Across Period 3 and the two dips",
+      "body": "The first ionisation energies of Period 3 in kJ mol⁻¹ are: Na 496, Mg 738, Al 578, Si 789, P 1012, S 1000, Cl 1251 and Ar 1521. The general rise has two dips.\n\n**General increase.** Moving across, the nuclear charge increases by one proton for each element while the electrons are added to the same shell. Shielding by inner shells stays roughly constant, the atomic radius decreases, and the attraction on the outer electron becomes stronger.\n\n**Dip at aluminium (Mg to Al).** The outer electron of magnesium is in the 3s subshell. In aluminium the outer electron is in a 3p subshell, which is higher in energy and slightly further from the nucleus, and it is also shielded by the 3s electrons. It is easier to remove, even though aluminium has one more proton.\n\n**Dip at sulfur (P to S).** Phosphorus has three 3p electrons in separate orbitals. In sulfur the fourth 3p electron has to share an orbital with another, and the repulsion between the two paired electrons makes one of them easier to remove, even though the nuclear charge is higher.\n\nThe same pair of dips occurs in Period 2 between beryllium (900) and boron (801), and between nitrogen (1402) and oxygen (1314). They are evidence for subshells, because a smooth trend would be expected if all the electrons in a shell were identical."
+    },
+    {
+      "heading": "Successive ionisation energies and the group number",
+      "body": "Successive ionisation energies always increase, because each electron is removed from an ion that is more positive than the last, so the same nuclear charge holds fewer electrons, the remaining electrons are pulled in closer, and there is less repulsion.\n\nThe increase is not uniform. When all the outer-shell electrons have been removed, the next electron comes from the inner shell, which is closer to the nucleus and less shielded, and the ionisation energy jumps sharply. Counting the electrons removed before the big jump gives the number of outer electrons, so the group.\n\nFor an element with successive ionisation energies of 786, 1580, 3230, 4360, 16100 and 19800 kJ mol⁻¹, the big jump comes after the fourth electron. The element has four outer electrons and is in Group 14 (it is silicon). For one with 738, 1451 and 7733, the jump comes after the second, so it is Group 2 (magnesium).\n\nThe first ionisation energy values give evidence for subshells within a shell, and the successive ionisation energies give evidence for the shells themselves."
+    },
+    {
+      "heading": "Reading a graph of log ionisation energy",
+      "body": "Successive ionisation energies for one element can span a factor of several hundred, from about 500 to over 150 000 kJ mol⁻¹. On a plot of the raw values the early points would be squashed together near the axis. Plotting **log₁₀ (ionisation energy)** against the number of electrons removed compresses the scale so that every step is visible.\n\nThe points fall into groups separated by big jumps. Read the groups from the outermost electrons first: each group is a shell. The number of points in the group tells you how many electrons that shell holds. For sodium the pattern is 1, 8, 2: one electron in the third shell, eight in the second and two in the first, so there are 11 electrons in total and the element has atomic number 11. For calcium the pattern would be 2, 8, 8, 2.\n\nThe first group tells you the group number for the main-block elements, and the total number of points tells you the atomic number."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Deducing the group from successive ionisation energies",
+      "problem": "An element has successive ionisation energies (kJ mol⁻¹) of 578, 1817, 2745, 11577 and 14842. State its group and write the equation for its third ionisation energy using the symbol X.",
+      "steps": [
+        "The values rise gradually from 578 to 2745, then jump from 2745 to 11577.",
+        "The jump is after the third electron, so there are three outer electrons: Group 13.",
+        "Third ionisation energy: X²⁺(g) → X³⁺(g) + e⁻."
+      ],
+      "answer": "Group 13 (aluminium); X²⁺(g) → X³⁺(g) + e⁻"
+    },
+    {
+      "title": "Explaining a dip in the trend",
+      "problem": "The first ionisation energy of sulfur (1000 kJ mol⁻¹) is lower than that of phosphorus (1012 kJ mol⁻¹). Explain why.",
+      "steps": [
+        "Phosphorus: 3p³, each 3p electron in its own orbital. Sulfur: 3p⁴, so one 3p orbital holds two electrons.",
+        "The two electrons in the same orbital repel each other.",
+        "This repulsion outweighs the extra proton in sulfur, so the paired electron is easier to remove."
+      ],
+      "answer": "Repulsion between the paired 3p electrons in sulfur makes it easier to remove one"
+    },
+    {
+      "title": "Interpreting a log graph",
+      "problem": "A graph of log₁₀ (ionisation energy) against number of electrons removed for an element shows points in groups of 2, 8 and 2, in order. Identify the element.",
+      "steps": [
+        "Add the points: 2 + 8 + 2 = 12 electrons, so the atomic number is 12.",
+        "The first group of 2 gives 2 outer electrons, so Group 2.",
+        "The element is magnesium: electron arrangement 2,8,2."
+      ],
+      "answer": "Magnesium"
+    }
+  ],
+  "mistakes": [
+    "Writing the second ionisation energy of an element as X(g) → X²⁺(g) + 2e⁻. → The second ionisation energy starts from the 1+ ion and removes one electron: X⁺(g) → X²⁺(g) + e⁻.",
+    "Leaving out state symbols or saying \"atoms\" instead of \"gaseous atoms\" in the definition. → Every species is gaseous, and the definition refers to one mole of electrons and one mole of gaseous atoms.",
+    "Explaining the fall down a group by saying nuclear charge decreases. → The nuclear charge increases. The outer electron is further away and better shielded, and these outweigh the greater charge.",
+    "Explaining the dip at sulfur by saying phosphorus has a half-filled, extra-stable subshell and stopping there. → Give the cause: the paired electrons in a 3p orbital in sulfur repel each other, which makes one easier to remove.",
+    "Explaining the dip at aluminium by saying aluminium has a bigger atomic radius than magnesium. → Aluminium is slightly smaller. The reason is that its outer electron is in a higher-energy 3p subshell and is shielded by the 3s electrons.",
+    "Identifying the group by counting up to the biggest ionisation energy. → The group number is the number of electrons removed before the big jump."
+  ],
+  "glossary": [
+    {
+      "term": "first ionisation energy",
+      "definition": "The energy required to remove one mole of electrons from one mole of gaseous atoms to form one mole of gaseous 1+ ions.",
+      "markScheme": "Include \"one mole of gaseous atoms\", \"one mole of electrons\" (or each atom loses one electron) and \"gaseous 1+ ions\". Omitting \"gaseous\" loses the mark."
+    },
+    {
+      "term": "second ionisation energy",
+      "definition": "The energy required to remove one mole of electrons from one mole of gaseous 1+ ions to form one mole of gaseous 2+ ions.",
+      "markScheme": "The starting species is the gaseous 1+ ion, not the atom. Equation: X⁺(g) → X²⁺(g) + e⁻."
+    },
+    {
+      "term": "shielding",
+      "definition": "The reduction in the attraction between the nucleus and an outer electron caused by repulsion from electrons in inner shells.",
+      "markScheme": "Say \"inner electrons repel outer electrons\" and link it to a weaker attraction. Electrons in the same shell shield one another only slightly."
+    },
+    {
+      "term": "nuclear charge",
+      "definition": "The total positive charge of the nucleus, equal to the number of protons (the atomic number).",
+      "markScheme": "Say \"number of protons\". Nuclear charge increases down a group and across a period."
+    },
+    {
+      "term": "successive ionisation energies",
+      "definition": "The series of energies for removing electrons one at a time from the same atom: first, second, third and so on.",
+      "markScheme": "Use them to show that the electrons are in shells: a big jump marks the start of a new, inner shell."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-ionisation-energy-01",
+      "type": "mcq",
+      "q": "Which equation represents the second ionisation energy of calcium?",
+      "options": [
+        "Ca(g) → Ca²⁺(g) + 2e⁻",
+        "Ca⁺(g) → Ca²⁺(g) + e⁻",
+        "Ca(g) → Ca⁺(g) + e⁻",
+        "Ca⁺(g) + e⁻ → Ca(g)"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The second ionisation energy removes one electron from the gaseous 1+ ion. Ca(g) → Ca²⁺(g) + 2e⁻ is the sum of the first and second ionisation energies, Ca(g) → Ca⁺(g) + e⁻ is the first ionisation energy, and Ca⁺(g) + e⁻ → Ca(g) is the reverse process (electron gain)."
+    },
+    {
+      "id": "as-ionisation-energy-02",
+      "type": "mcq",
+      "q": "Which of these elements has the lowest first ionisation energy?",
+      "options": [
+        "Magnesium",
+        "Silicon",
+        "Aluminium",
+        "Phosphorus"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Aluminium's outer electron is in a 3p subshell, which is higher in energy than the 3s electrons of magnesium, so aluminium's first ionisation energy (578 kJ mol⁻¹) is lower than magnesium's (738). Choosing magnesium assumes ionisation energy increases steadily across a period."
+    },
+    {
+      "id": "as-ionisation-energy-03",
+      "type": "mcq",
+      "q": "Which statement best explains why the first ionisation energy of aluminium is lower than that of magnesium?",
+      "options": [
+        "The outer electron in aluminium is in a 3p subshell, which is higher in energy and shielded by the 3s electrons",
+        "Aluminium has a larger atomic radius than magnesium",
+        "Aluminium has fewer protons than magnesium",
+        "Two electrons share the same 3p orbital in aluminium and repel each other"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The 3p electron of aluminium is higher in energy and partly shielded by the 3s² electrons, so it is removed more easily despite the extra proton. Two electrons sharing a 3p orbital describes the sulfur dip, not aluminium. Aluminium actually has more protons and a slightly smaller radius."
+    },
+    {
+      "id": "as-ionisation-energy-04",
+      "type": "mcq",
+      "q": "Why is the first ionisation energy of sulfur lower than that of phosphorus?",
+      "options": [
+        "Sulfur has a larger atomic radius than phosphorus",
+        "Sulfur has fewer protons than phosphorus",
+        "The outer electron in sulfur is in a 3d orbital",
+        "In sulfur two electrons share a 3p orbital, and their repulsion makes one easier to remove"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Sulfur's fourth 3p electron must pair with another electron in the same orbital. The repulsion between them makes it easier to remove than phosphorus's unpaired 3p electron. Sulfur has one more proton, not fewer, and its radius is slightly smaller."
+    },
+    {
+      "id": "as-ionisation-energy-05",
+      "type": "mcq",
+      "q": "An element X has these successive ionisation energies in kJ mol⁻¹: 1000, 2250, 3360, 4560, 7010, 8500, 27100, 31700. In which group of the Periodic Table is X?",
+      "options": [
+        "Group 15",
+        "Group 16",
+        "Group 14",
+        "Group 17"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The big jump is between the sixth (8500) and seventh (27100) values, so six electrons are in the outer shell: Group 16. Choosing Group 17 counts the first value after the jump instead of the number of electrons before it."
+    },
+    {
+      "id": "as-ionisation-energy-06",
+      "type": "mcq",
+      "q": "A graph of log₁₀ (ionisation energy) against the number of electrons removed has points in four groups, containing 1, 8, 8 and 2 points in the order the electrons are removed (outermost first). Which element is it?",
+      "options": [
+        "Sodium",
+        "Calcium",
+        "Potassium",
+        "Argon"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Adding the groups gives 1 + 8 + 8 + 2 = 19 electrons, so the element is potassium (electron arrangement 2,8,8,1). Calcium would have a first group of 2, sodium would have only three groups, and argon would start with 8 outer electrons."
+    },
+    {
+      "id": "as-ionisation-energy-07",
+      "type": "numeric",
+      "q": "The first and second ionisation energies of magnesium are 738 kJ mol⁻¹ and 1451 kJ mol⁻¹. Calculate the energy needed to convert 0.50 mol of gaseous magnesium atoms into gaseous Mg²⁺ ions.",
+      "answer": 1094.5,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "working": [
+        "Energy to form 1 mol of Mg²⁺(g) = first + second ionisation energies = 738 + 1451 = 2189 kJ",
+        "Amount of magnesium = 0.50 mol",
+        "Energy = 0.50 × 2189 = 1094.5 kJ"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which two ionisation energies are needed to make Mg²⁺ from Mg?",
+        "Add them, then multiply by the amount in moles."
+      ],
+      "why": "To make a 2+ ion both electrons must be removed, so add the first and second ionisation energies, then scale to the amount of atoms. Using only the first ionisation energy would give 369 kJ, which is not enough to make Mg²⁺."
+    },
+    {
+      "id": "as-ionisation-energy-08",
+      "type": "short",
+      "q": "Define the term first ionisation energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The energy required to remove one mole of electrons (one electron from each atom).",
+          "any": [
+            "one mole of electrons",
+            "1 mole of electrons",
+            "one electron",
+            "remove an electron",
+            "removal of one electron",
+            "remove one electron"
+          ]
+        },
+        {
+          "text": "From one mole of gaseous atoms.",
+          "any": [
+            "gaseous atoms",
+            "atoms in the gaseous state",
+            "gas atoms",
+            "(g)"
+          ]
+        },
+        {
+          "text": "To form one mole of gaseous 1+ ions.",
+          "any": [
+            "1+ ions",
+            "gaseous ions",
+            "1+",
+            "one mole of ions",
+            "positive ions"
+          ]
+        }
+      ],
+      "model": "The first ionisation energy is the energy required to remove one mole of electrons from one mole of gaseous atoms to form one mole of gaseous 1+ ions.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Three separate points: the electron removal, the gaseous atoms as the starting species, and the gaseous 1+ ions formed. Leaving out \"gaseous\" is the most common reason for losing a mark."
+    },
+    {
+      "id": "as-ionisation-energy-09",
+      "type": "short",
+      "q": "Explain why the first ionisation energy decreases down Group 2 from beryllium to barium.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The atomic radius increases down the group (there are more electron shells), so the outer electrons are further from the nucleus.",
+          "any": [
+            "atomic radius",
+            "more shells",
+            "further from the nucleus",
+            "further away",
+            "more electron shells",
+            "distance"
+          ]
+        },
+        {
+          "text": "There is more shielding by the inner electron shells.",
+          "any": [
+            "shielding",
+            "shield"
+          ]
+        },
+        {
+          "text": "This outweighs the increase in nuclear charge, so the attraction on the outer electron is weaker and less energy is needed to remove it.",
+          "any": [
+            "outweigh",
+            "weaker attraction",
+            "less energy",
+            "attraction is weaker",
+            "held less strongly",
+            "easier to remove"
+          ]
+        }
+      ],
+      "model": "Down the group each element has an extra shell, so the outer electrons are further from the nucleus and are shielded by more inner electrons. These effects outweigh the increase in nuclear charge, so the attraction between the nucleus and the outer electrons is weaker and less energy is needed to remove one.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Mention distance, shielding and that they outweigh the larger nuclear charge. Saying the nuclear charge decreases, or that \"the atoms get bigger\" with no link to attraction, loses marks."
+    },
+    {
+      "id": "as-ionisation-energy-10",
+      "type": "short",
+      "q": "Explain why the first ionisation energy generally increases across Period 3 from sodium to argon.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The nuclear charge (number of protons) increases across the period.",
+          "any": [
+            "more protons",
+            "nuclear charge",
+            "proton number",
+            "protons increase",
+            "number of protons"
+          ]
+        },
+        {
+          "text": "The electrons are added to the same shell, so the shielding is about the same and the atomic radius decreases.",
+          "any": [
+            "same shell",
+            "same shielding",
+            "similar shielding",
+            "radius decreases",
+            "smaller radius",
+            "shielding is similar"
+          ]
+        },
+        {
+          "text": "The attraction between the nucleus and the outer electron is stronger, so more energy is needed to remove it.",
+          "any": [
+            "stronger attraction",
+            "more energy",
+            "attracted more strongly",
+            "held more strongly",
+            "greater attraction"
+          ]
+        }
+      ],
+      "model": "Moving across Period 3 the number of protons increases, but the extra electrons go into the same shell, so the shielding stays about the same and the atoms get smaller. The attraction between the nucleus and the outer electron is therefore stronger and more energy is needed to remove it.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The extra proton on its own is not enough: you must also say the electrons go into the same shell so the shielding does not increase."
+    },
+    {
+      "id": "as-ionisation-energy-11",
+      "type": "short",
+      "q": "The first ionisation energy of sodium is 496 kJ mol⁻¹ but its second ionisation energy is 4562 kJ mol⁻¹. Explain why the second is so much larger.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The second electron is removed from an inner shell (the second shell, n = 2), not from the outer shell.",
+          "any": [
+            "inner shell",
+            "second shell",
+            "n = 2",
+            "2p",
+            "different shell",
+            "lower shell"
+          ]
+        },
+        {
+          "text": "This electron is closer to the nucleus and is less shielded.",
+          "any": [
+            "closer to the nucleus",
+            "closer",
+            "less shielding",
+            "less shielded",
+            "nearer"
+          ]
+        },
+        {
+          "text": "So the attraction to the nucleus is much stronger and much more energy is needed to remove it.",
+          "any": [
+            "stronger attraction",
+            "much more energy",
+            "more energy",
+            "attracted more strongly",
+            "greater attraction",
+            "held more strongly"
+          ]
+        }
+      ],
+      "model": "Sodium has one electron in the third shell. After it is removed, the second electron has to come from the second shell, which is closer to the nucleus and has fewer shielding shells in between. It is attracted far more strongly, so much more energy is needed.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Say that the electron comes from a different, inner shell. \"The ion is positive so it holds electrons more tightly\" explains why the second is larger than the first, but not why it is about nine times larger."
+    }
+  ]
+}

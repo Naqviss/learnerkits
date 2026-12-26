@@ -1,0 +1,290 @@
+{
+  "id": "as-bond-enthalpies",
+  "title": "Bond enthalpies",
+  "level": "as",
+  "summary": "Explain energy changes in terms of bond breaking and bond forming, calculate ΔH from mean bond enthalpies, and say why the answer may differ from a value obtained with Hess cycles.",
+  "sections": [
+    {
+      "heading": "Breaking bonds costs energy, making bonds releases it",
+      "body": "Every chemical reaction involves breaking some bonds in the reactants and making new bonds in the products. Pulling two atoms apart against the attraction that holds them together needs energy, so **bond breaking is endothermic**. When atoms come together to form a bond, the same amount of energy is released, so **bond making is exothermic**.\n\nThe overall enthalpy change is the balance of the two. If the energy released making the new bonds is greater than the energy absorbed breaking the old ones, the reaction is exothermic and ΔH is negative. If more energy is needed to break bonds than is released when bonds form, the reaction is endothermic and ΔH is positive. Notice that bonds are broken even in exothermic reactions: a fuel does not burn until some of its bonds have been broken, which is why a flame or spark is needed to start combustion."
+    },
+    {
+      "heading": "What a bond enthalpy is, and why the word 'mean' matters",
+      "body": "The **bond enthalpy** of a particular bond is the enthalpy change when one mole of that bond is broken in gaseous molecules. All species must be gaseous, so that no energy is spent on overcoming forces between molecules in a liquid or solid, and the bond enthalpy is always positive. For a diatomic molecule such as H₂(g) → 2H(g), the value is exact: 436 kJ mol⁻¹.\n\nFor a bond in a larger molecule the strength depends slightly on its surroundings. The C–H bond in methane, in ethane and in ethanol are not exactly the same, and in methane the four C–H bonds are broken one at a time with four slightly different energies. Data books therefore quote the **mean bond enthalpy**: the average energy needed to break one mole of a given bond, averaged over a range of gaseous compounds. Using a mean value is the reason bond enthalpy calculations are only estimates.\n\nTypical values in kJ mol⁻¹: C–H 413, C–C 347, C=C 612, C–O 358, C=O (in CO₂) 805, O=O 498, O–H 464, H–H 436, Cl–Cl 242, H–Cl 431, N≡N 945, N–H 391. A double bond is stronger than a single bond between the same atoms, but not twice as strong: 612 is less than 2 × 347 because the second bond in a double bond is weaker than the first."
+    },
+    {
+      "heading": "Calculating ΔH from bond enthalpies",
+      "body": "The calculation is a Hess cycle in disguise. Imagine every bond in the reactants being broken to give separate gaseous atoms, then those atoms forming the bonds in the products. The first step absorbs energy (positive), the second releases it (negative):\n\n**ΔH = Σ(bond enthalpies of bonds broken) − Σ(bond enthalpies of bonds formed)**\n\nThe method is the same every time:\n\n- Draw the displayed formula of every molecule, so that every bond is visible. CH₃CH₂OH has five C–H bonds, one C–C, one C–O and one O–H, not just 'the OH'.\n- Multiply each bond enthalpy by how many of that bond are in the balanced equation, counting all the molecules. Two molecules of H₂O contain four O–H bonds.\n- Add up the bonds broken and the bonds formed separately, then subtract: **broken minus formed**. A common check is that the result is negative when many strong bonds, such as C=O and O–H, are formed.\n- Give the sign and the unit, kJ mol⁻¹, for the equation as written.\n\nOnly bonds that actually change need to be counted. In the reaction of ethene with hydrogen, all the C–H bonds in ethene stay in ethane, so they cancel and can be ignored. Counting every bond gives the same answer but is slower and easier to get wrong."
+    },
+    {
+      "heading": "Enthalpy profile diagrams",
+      "body": "An **enthalpy profile** shows how the enthalpy of the system changes along the reaction. The vertical axis is enthalpy and the horizontal axis is the progress of the reaction. The reactants sit at one level, the products at another, and there is a hump between them.\n\nThe hump represents the energy needed to start breaking bonds. The **activation energy**, Ea, is the minimum energy needed for a reaction to occur, and it is drawn as an arrow from the reactants **up** to the top of the hump. The enthalpy change ΔH is the difference between the final and the initial levels: an arrow from the reactants to the products. In an exothermic reaction the products are lower than the reactants, so this arrow points **down** and ΔH is negative. In an endothermic reaction the products are higher, the arrow points up and ΔH is positive.\n\nBond enthalpies explain the shape. The top of the hump is reached while old bonds are being stretched and broken; as new bonds form the enthalpy falls again. A catalyst changes the height of the hump but not the levels of reactants and products, so it does not change ΔH."
+    },
+    {
+      "heading": "Why bond enthalpy results differ from Hess cycle results",
+      "body": "If you calculate the enthalpy of combustion of methane from bond enthalpies and compare it with the value obtained from enthalpies of formation, the two do not agree exactly. For CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) the bond enthalpy calculation gives −818 kJ mol⁻¹, while a cycle using enthalpies of formation of gaseous species gives about −803 kJ mol⁻¹. There are two reasons for such a mismatch.\n\n- **Mean values.** Bond enthalpies are averages over many compounds. The C–H bond in methane, or the C=O bond in carbon dioxide, is not exactly the average value, so the sum is slightly off. Enthalpies of formation, by contrast, are measured for the actual substances.\n- **States.** The bond enthalpy method assumes every substance is a gas. Enthalpies of formation or combustion in data books are usually for the standard states, such as liquid water. The standard enthalpy of combustion of methane (−890 kJ mol⁻¹) refers to H₂O(l); the difference between that and the bond enthalpy result is largely the energy released when two moles of steam condense (about 2 × 44 kJ).\n\nWhen comparing the two methods, compare like with like: gaseous water with gaseous water. A Hess cycle with standard data is the more accurate method, and bond enthalpies give a quick estimate, especially for reactions where no formation data are available."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Combustion of methane from bond enthalpies",
+      "problem": "Calculate ΔH for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) using these mean bond enthalpies in kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464.",
+      "steps": [
+        "Draw the molecules: CH₄ has 4 C–H bonds; each O₂ has one O=O; CO₂ has 2 C=O; each H₂O has 2 O–H, so two H₂O have 4 O–H.",
+        "Bonds broken: 4 × 413 + 2 × 498 = 1652 + 996 = 2648 kJ",
+        "Bonds formed: 2 × 805 + 4 × 464 = 1610 + 1856 = 3466 kJ",
+        "ΔH = broken − formed = 2648 − 3466 = −818 kJ mol⁻¹"
+      ],
+      "answer": "−818 kJ mol⁻¹ (exothermic: more energy released forming bonds than absorbed breaking them)"
+    },
+    {
+      "title": "The Haber reaction",
+      "problem": "Calculate ΔH for N₂(g) + 3H₂(g) → 2NH₃(g). Mean bond enthalpies in kJ mol⁻¹: N≡N 945, H–H 436, N–H 391.",
+      "steps": [
+        "Bonds broken: 1 N≡N and 3 H–H: 945 + 3 × 436 = 945 + 1308 = 2253 kJ",
+        "Bonds formed: each NH₃ has 3 N–H bonds, so 2NH₃ has 6 N–H: 6 × 391 = 2346 kJ",
+        "ΔH = 2253 − 2346 = −93 kJ mol⁻¹ for the equation as written",
+        "This is −46.5 kJ per mole of NH₃."
+      ],
+      "answer": "−93 kJ mol⁻¹ (for 2 mol of NH₃)"
+    },
+    {
+      "title": "Addition of hydrogen bromide to ethene",
+      "problem": "Calculate ΔH for CH₂=CH₂(g) + HBr(g) → CH₃CH₂Br(g). Mean bond enthalpies in kJ mol⁻¹: C=C 612, H–Br 366, C–C 347, C–H 413, C–Br 290.",
+      "steps": [
+        "Only the bonds that change need counting. Broken: the C=C bond (612) and the H–Br bond (366) = 978 kJ",
+        "Formed: a new C–C single bond (347), one new C–H (413) and one new C–Br (290) = 1050 kJ",
+        "ΔH = 978 − 1050 = −72 kJ mol⁻¹"
+      ],
+      "answer": "−72 kJ mol⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Calculating bonds formed minus bonds broken. → With bond enthalpies, ΔH = Σ(broken) − Σ(formed). The energy you put in to break bonds is positive. Check the sign: a reaction forming many strong bonds should come out negative.",
+    "Counting only the bond in the functional group, for example one O–H in water. → Count every bond in the displayed formula and multiply by the number of molecules in the equation. Two water molecules have four O–H bonds.",
+    "Saying a bond enthalpy is 'the energy released when a bond forms' and giving it a negative sign. → The defined value is for breaking one mole of the bond in gaseous molecules, so it is positive. Energy released on bond formation has the same size but the opposite sign.",
+    "Saying the bond enthalpy and Hess results differ because 'the experiment was inaccurate'. → The two methods use different data. Mean bond enthalpies are averages, and the method assumes all species are gases. Name both reasons.",
+    "Thinking the activation energy is the enthalpy change of the reaction. → Ea is the climb from reactants to the top of the hump; ΔH is the difference in level between reactants and products."
+  ],
+  "glossary": [
+    {
+      "term": "bond enthalpy",
+      "definition": "The enthalpy change when one mole of a covalent bond is broken in gaseous molecules.",
+      "markScheme": "Credit \"one mole of bonds\", \"broken\" and \"gaseous\" (state). Marks are lost for \"formed\" instead of broken, or for omitting the gaseous state."
+    },
+    {
+      "term": "mean bond enthalpy",
+      "definition": "The average enthalpy change to break one mole of a given bond, averaged over a range of gaseous compounds containing that bond.",
+      "markScheme": "Must include \"average\" (or mean) and \"a range of compounds\" or \"different molecules\". \"Average of the bonds in one molecule\" alone is acceptable only if it says the value is taken from many compounds."
+    },
+    {
+      "term": "activation energy",
+      "definition": "The minimum energy that colliding particles must have for a reaction to occur.",
+      "markScheme": "Use \"minimum energy\" and \"for a reaction (or effective collision) to occur\". Do not say 'the energy of the reaction' or 'the energy released'."
+    },
+    {
+      "term": "enthalpy profile diagram",
+      "definition": "A diagram showing the enthalpy of reactants, the peak of the activation energy hump and the products, with ΔH as the difference between products and reactants.",
+      "markScheme": "Credit labelled axes (enthalpy; progress of reaction), activation energy from reactants to peak and ΔH between the two levels, with ΔH pointing down for exothermic reactions."
+    },
+    {
+      "term": "endothermic",
+      "definition": "A change in which heat energy is taken in from the surroundings, so ΔH is positive.",
+      "markScheme": "\"Takes in heat from the surroundings\" and \"ΔH is positive\". \"Absorbs energy\" is also credited."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-bond-enthalpies-01",
+      "type": "mcq",
+      "q": "Which statement defines the mean bond enthalpy of a covalent bond?",
+      "options": [
+        "The energy released when one mole of the bond forms in a liquid",
+        "The energy needed to break all the bonds in one mole of a gaseous molecule",
+        "The average energy needed to break one mole of the bond in gaseous molecules, averaged over a range of compounds",
+        "The energy needed to break one mole of the bond in a solid, at 298 K"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A bond enthalpy refers to one mole of a particular bond, broken in gaseous molecules, and 'mean' means averaged over different compounds. The second option describes atomisation of a whole molecule, which breaks all the bonds, not one type."
+    },
+    {
+      "id": "as-bond-enthalpies-02",
+      "type": "mcq",
+      "q": "A reaction is exothermic. Which statement must be true?",
+      "options": [
+        "More energy is released in forming the new bonds than is absorbed in breaking the old bonds",
+        "More energy is absorbed in forming the new bonds than is released in breaking the old bonds",
+        "The reactants have lower enthalpy than the products",
+        "No bonds need to be broken in the reaction"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Making bonds releases energy and breaking bonds absorbs it, so an exothermic reaction releases more on forming bonds than it absorbs on breaking them. The second option reverses the two processes, which is the commonest slip."
+    },
+    {
+      "id": "as-bond-enthalpies-03",
+      "type": "mcq",
+      "q": "Which description of an enthalpy profile diagram for an exothermic reaction is correct?",
+      "options": [
+        "The products are drawn higher than the reactants and ΔH is positive",
+        "The activation energy is measured from the products up to the peak",
+        "The activation energy is the difference in enthalpy between the reactants and the products",
+        "The activation energy is measured from the reactants up to the peak, and ΔH is a downward arrow from the reactants to the lower products"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Ea is the climb from the reactants to the top of the hump and ΔH is the change from reactants to products, which is downward when the reaction is exothermic. The third option confuses Ea with ΔH."
+    },
+    {
+      "id": "as-bond-enthalpies-04",
+      "type": "mcq",
+      "q": "A data book gives one value for the C–H bond enthalpy, described as a mean value. Why is a mean value used?",
+      "options": [
+        "The bond enthalpy has only been measured at one temperature",
+        "The strength of a C–H bond varies slightly between different compounds, so the value is an average over many",
+        "Only half of each C–H bond is broken in a reaction",
+        "It is the average of the C–C and H–H bond enthalpies"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The strength of a given type of bond depends a little on the rest of the molecule, so a data book quotes an average over a range of compounds. The last option confuses 'mean' with averaging two different bonds."
+    },
+    {
+      "id": "as-bond-enthalpies-05",
+      "type": "numeric",
+      "q": "Calculate ΔH, in kJ mol⁻¹, for H₂(g) + Cl₂(g) → 2HCl(g) using these mean bond enthalpies in kJ mol⁻¹: H–H 436, Cl–Cl 242, H–Cl 431. Include the sign.",
+      "answer": -184,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Bonds broken: 436 + 242 = 678 kJ",
+        "Bonds formed: 2 × 431 = 862 kJ",
+        "ΔH = 678 − 862 = −184 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["One H–H and one Cl–Cl are broken.", "Two H–Cl bonds are formed because there are two HCl molecules."],
+      "why": "Broken minus formed. Forgetting that 2HCl has two H–Cl bonds gives 678 − 431 = +247, the wrong sign and size."
+    },
+    {
+      "id": "as-bond-enthalpies-06",
+      "type": "numeric",
+      "q": "Calculate ΔH, in kJ mol⁻¹, for CH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g). Mean bond enthalpies in kJ mol⁻¹: C–H 413, Cl–Cl 242, C–Cl 346, H–Cl 431. Include the sign.",
+      "answer": -122,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken: one C–H (413) and one Cl–Cl (242) = 655 kJ",
+        "Bonds formed: one C–Cl (346) and one H–Cl (431) = 777 kJ",
+        "ΔH = 655 − 777 = −122 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Only one of the four C–H bonds is replaced, so the other three can be ignored.", "Broken minus formed."],
+      "why": "In substitution only the bonds that change matter: C–H and Cl–Cl go, C–Cl and H–Cl form. Subtracting in the other order gives +122, which would mean the reaction is endothermic."
+    },
+    {
+      "id": "as-bond-enthalpies-07",
+      "type": "numeric",
+      "q": "Calculate ΔH, in kJ mol⁻¹, for the addition of hydrogen to ethene: CH₂=CH₂(g) + H₂(g) → CH₃CH₃(g). Mean bond enthalpies in kJ mol⁻¹: C=C 612, H–H 436, C–C 347, C–H 413. Include the sign.",
+      "answer": -125,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.02,
+      "working": [
+        "Bonds broken: C=C (612) and H–H (436) = 1048 kJ",
+        "Bonds formed: C–C (347) and two new C–H (2 × 413 = 826) = 1173 kJ",
+        "ΔH = 1048 − 1173 = −125 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Ethene has a C=C double bond; in ethane it has become a single C–C bond.", "Two new C–H bonds are made, one from each hydrogen atom."],
+      "why": "The double bond is replaced by a single C–C and two new C–H bonds are made. A common slip is to break only the 'second' bond, giving a different, incorrect total."
+    },
+    {
+      "id": "as-bond-enthalpies-08",
+      "type": "numeric",
+      "q": "Use bond enthalpies to calculate ΔH, in kJ mol⁻¹, for the combustion of gaseous ethanol: CH₃CH₂OH(g) + 3O₂(g) → 2CO₂(g) + 3H₂O(g). Mean bond enthalpies in kJ mol⁻¹: C–H 413, C–C 347, C–O 358, O–H 464, O=O 498, C=O 805. Include the sign.",
+      "answer": -1276,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken: 5 C–H (2065) + 1 C–C (347) + 1 C–O (358) + 1 O–H (464) + 3 O=O (1494) = 4728 kJ",
+        "Bonds formed: 4 C=O in 2CO₂ (3220) + 6 O–H in 3H₂O (2784) = 6004 kJ",
+        "ΔH = 4728 − 6004 = −1276 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Draw the displayed formula of ethanol: how many C–H bonds does it have?", "Each CO₂ has two C=O; each H₂O has two O–H."],
+      "why": "The bond count is where marks are lost: ethanol has 5 C–H, 1 C–C, 1 C–O and 1 O–H; the products have 4 C=O and 6 O–H. Counting only 4 C–H bonds in ethanol, for instance, gives −1689."
+    },
+    {
+      "id": "as-bond-enthalpies-09",
+      "type": "numeric",
+      "q": "The enthalpy change for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) is −802 kJ mol⁻¹. Mean bond enthalpies in kJ mol⁻¹: C–H 413, O=O 498, O–H 464. Calculate the mean bond enthalpy of C=O in carbon dioxide, in kJ mol⁻¹.",
+      "answer": 797,
+      "unit": "kJ mol⁻¹",
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken: 4 × 413 + 2 × 498 = 1652 + 996 = 2648 kJ",
+        "Bonds formed: 2 × (C=O) + 4 × 464 = 2(C=O) + 1856",
+        "ΔH = broken − formed: −802 = 2648 − (2(C=O) + 1856)",
+        "2(C=O) = 2648 − 1856 + 802 = 1594, so C=O = 797 kJ mol⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Write ΔH = broken − formed and put the unknown in as x.", "There are two C=O bonds in CO₂, so the unknown appears as 2x."],
+      "why": "The unknown bond appears twice, so after rearranging you must divide by 2. Stopping at 1594 gives the energy for both bonds together."
+    },
+    {
+      "id": "as-bond-enthalpies-10",
+      "type": "short",
+      "q": "Explain, in terms of bond breaking and bond forming, why the combustion of methane is exothermic.",
+      "marks": 3,
+      "points": [
+        { "text": "Breaking bonds (C–H and O=O) in the reactants absorbs energy (is endothermic).", "any": ["breaking", "bond breaking", "absorbs", "endothermic", "energy is needed"] },
+        { "text": "Forming bonds (C=O and O–H) in the products releases energy (is exothermic).", "any": ["forming", "bond forming", "bond making", "releases", "exothermic", "energy is released"] },
+        { "text": "More energy is released making the new bonds than is absorbed breaking the old bonds, so ΔH is negative.", "any": ["more energy is released", "greater than", "more than", "released is greater", "negative"] }
+      ],
+      "model": "Energy is absorbed to break the C–H and O=O bonds in methane and oxygen. Energy is released when the C=O and O–H bonds form in carbon dioxide and water. Because more energy is released in forming the new bonds than is taken in to break the old ones, the overall enthalpy change is negative and the reaction is exothermic.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three linked points: breaking absorbs energy, forming releases energy, and the comparison of the two. Answers that only say 'combustion gives out heat' repeat the question."
+    },
+    {
+      "id": "as-bond-enthalpies-11",
+      "type": "short",
+      "q": "The enthalpy of combustion of ethanol calculated from mean bond enthalpies is −1276 kJ mol⁻¹, but the value from enthalpies of formation of liquid ethanol forming liquid water is −1367 kJ mol⁻¹. Suggest two reasons for the difference.",
+      "marks": 2,
+      "points": [
+        { "text": "Bond enthalpies are mean (average) values over different compounds, so they are not exact for the bonds in ethanol, CO₂ and water.", "any": ["mean", "average", "not exact", "different compounds"] },
+        { "text": "The bond enthalpy calculation assumes all substances are gases, but the formation data are for liquid ethanol and liquid water (so the energy of condensing/ vaporising is not included).", "any": ["gas", "gaseous", "liquid", "state", "condens", "vapor"] }
+      ],
+      "model": "Bond enthalpies are averages taken over many compounds, so they are not exactly right for ethanol, carbon dioxide and water. The bond enthalpy method also treats every species as a gas, whereas the other value is for liquid ethanol forming liquid water, so the energy released when water vapour condenses is not included.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name the two flaws in the bond enthalpy method: use of mean values, and the gaseous-state assumption. 'Human error' or 'heat loss' is not credited because neither number comes from an experiment on this reaction."
+    }
+  ]
+}

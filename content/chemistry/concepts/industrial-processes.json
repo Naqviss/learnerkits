@@ -1,0 +1,335 @@
+{
+  "id": "industrial-processes",
+  "title": "Industrial equilibria: Haber and Contact processes",
+  "level": "igcse",
+  "summary": "Describe how ammonia and sulfuric acid are made, and explain why each plant uses its particular temperature, pressure and catalyst by balancing yield, rate and cost.",
+  "sections": [
+    {
+      "heading": "The Haber process: making ammonia",
+      "body": "Ammonia, NH₃, is made from nitrogen and hydrogen in a reversible reaction:\n\n**N₂ + 3H₂ ⇌ 2NH₃**   ΔH = −92 kJ/mol (the forward reaction is exothermic)\n\nThe nitrogen comes from the air, which is separated by fractional distillation of liquid air. The hydrogen is made from natural gas (mainly methane) and steam. The gases are purified, because impurities such as sulfur compounds would poison the catalyst, mixed in the ratio 1 : 3 and compressed.\n\nThe conditions in the reactor are a temperature of about **450 °C**, a pressure of about **200 atmospheres** and a catalyst of **iron**. The gases leaving the reactor are cooled. Ammonia has a much higher boiling point than nitrogen or hydrogen, so it condenses to a liquid and is removed. Only about 15% of the nitrogen and hydrogen reacts each time they pass through the reactor, so the unreacted gases are **recycled** back into the reactor.\n\nMost ammonia is used to make fertilisers such as ammonium nitrate, ammonium sulfate and urea. It is also used to make nitric acid and explosives."
+    },
+    {
+      "heading": "Why the Haber conditions are a compromise",
+      "body": "Conditions have to give a good yield, a fast enough rate and a reasonable cost, and these three often pull in different directions.\n\n**Pressure.** There are 4 gas molecules on the left of the equation and 2 on the right, so a high pressure shifts the equilibrium to the right and increases the yield. A high pressure also increases the rate, because the molecules are closer together and collide more often. But the equipment must withstand extreme pressures. Thick-walled reactors, strong pipes and powerful compressors are expensive to build and run, and they are more dangerous. 200 atmospheres is a compromise between a higher yield and the cost.\n\n**Temperature.** The forward reaction is exothermic, so a lower temperature would shift the equilibrium to the right and increase the yield. But at a low temperature the reaction is too slow to be useful. A high temperature gives a fast rate but a low yield. 450 °C is a compromise that gives an acceptable rate and a reasonable yield.\n\n**Catalyst.** Iron speeds up the reaction so that a useful rate is possible at 450 °C. A catalyst does not change the yield at equilibrium; it only helps equilibrium to be reached faster.\n\n**Recycling** the unreacted gases means that very little is wasted, so the overall conversion is far higher than the yield from a single pass."
+    },
+    {
+      "heading": "The Contact process: making sulfuric acid",
+      "body": "Sulfuric acid is made in three stages starting from sulfur (or from the sulfur dioxide made by roasting metal sulfide ores).\n\n- **Stage 1.** Sulfur is burned in dry air to make sulfur dioxide: S + O₂ → SO₂.\n- **Stage 2.** The purified sulfur dioxide is mixed with excess air and passed over a catalyst of **vanadium(V) oxide**, V₂O₅, at about **450 °C** and about **2 atmospheres**: **2SO₂ + O₂ ⇌ 2SO₃**   ΔH = −196 kJ/mol (exothermic). Over 95% of the sulfur dioxide is converted, and the unconverted gas is passed through again.\n- **Stage 3.** The sulfur trioxide is dissolved in concentrated sulfuric acid to make oleum: SO₃ + H₂SO₄ → H₂S₂O₇. The oleum is then carefully diluted with water: H₂S₂O₇ + H₂O → 2H₂SO₄.\n\nThe sulfur trioxide is not added directly to water, because that reaction is so violent and exothermic that it produces a fine mist of acid droplets that is hard to condense and is hazardous.\n\nSulfuric acid is one of the most widely used chemicals. It is used to make fertilisers such as ammonium sulfate and superphosphate, detergents, paints and pigments, plastics and fibres, and the acid in car batteries."
+    },
+    {
+      "heading": "Why the Contact conditions are what they are",
+      "body": "The reasoning is the same as for the Haber process, but the numbers differ.\n\n**Pressure.** There are 3 gas molecules on the left (2SO₂ + O₂) and 2 on the right, so high pressure would favour SO₃. However, at only about 2 atmospheres the conversion is already over 95%, because excess air is used. Paying for strong equipment and compressors would add a lot of cost for a tiny gain, so a low pressure is used.\n\n**Temperature.** The forward reaction is exothermic, so a lower temperature would increase the equilibrium yield, but the reaction would be too slow. 450 °C gives a fast enough rate with a high yield.\n\n**Catalyst.** Vanadium(V) oxide speeds up the reaction so that 450 °C is high enough. It does not change the equilibrium yield. The gases are purified first, since dust and impurities would poison the catalyst."
+    },
+    {
+      "heading": "Thinking about conditions in any industrial process",
+      "body": "Any question on choosing conditions can be answered with the same method.\n\n- Write the equation and count the gas molecules on each side.\n- Decide whether the forward reaction is exothermic or endothermic.\n- Say what each change does to the **yield** (the position of equilibrium) and what it does to the **rate**.\n- Say what it does to the **cost** or safety.\n- State the conclusion: the conditions used are a **compromise**, and a catalyst and recycling make up for it.\n\nA short summary for an exothermic reaction that reduces the number of gas molecules: low temperature favours yield but slows the rate; high pressure favours yield and rate but costs more; a catalyst increases the rate without changing the yield and allows a lower temperature to be used.\n\nThe principle is the same for both plants, but the Haber process needs a much higher pressure than the Contact process because its yield at a low pressure is much poorer."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Explaining the Haber process conditions",
+      "problem": "Explain why a temperature of 450 °C and a pressure of 200 atmospheres are used in the Haber process.",
+      "steps": [
+        "Pressure: there are 4 molecules of gas on the left and 2 on the right. A high pressure shifts the equilibrium to the right and speeds up the reaction, giving more ammonia faster. A pressure much higher than 200 atmospheres would be too expensive and dangerous to maintain.",
+        "Temperature: the forward reaction is exothermic, so a lower temperature would give a higher yield, but the rate would be too slow.",
+        "450 °C is a compromise: it gives an acceptable rate with a reasonable yield. The iron catalyst speeds up the reaction so that this temperature is enough.",
+        "Unreacted nitrogen and hydrogen are recycled, so the low yield from one pass is not wasted."
+      ],
+      "answer": "Both conditions are compromises between yield, rate and cost"
+    },
+    {
+      "title": "Mass of ammonia from nitrogen",
+      "problem": "Calculate the maximum mass of ammonia that can be made from 14 kg of nitrogen. (N₂ + 3H₂ → 2NH₃; Ar: N = 14, H = 1)",
+      "steps": [
+        "Mr of N₂ = 28, so 14 kg = 14 000 g contains 14 000 ÷ 28 = 500 mol of N₂.",
+        "The equation shows 1 mol N₂ makes 2 mol NH₃, so moles of NH₃ = 500 × 2 = 1000 mol.",
+        "Mr of NH₃ = 14 + 3 = 17, so mass = 1000 × 17 = 17 000 g = 17 kg."
+      ],
+      "answer": "17 kg"
+    },
+    {
+      "title": "Mass of sulfuric acid from sulfur",
+      "problem": "Sulfur is converted to sulfuric acid in the Contact process. Assume that each mole of sulfur gives one mole of sulfuric acid. Calculate the maximum mass of sulfuric acid from 16 kg of sulfur. (Ar: S = 32, H = 1, O = 16)",
+      "steps": [
+        "Moles of S = 16 000 ÷ 32 = 500 mol.",
+        "S → SO₂ → SO₃ → H₂SO₄: every stage is 1 : 1, so 500 mol of H₂SO₄ forms.",
+        "Mr of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98, so mass = 500 × 98 = 49 000 g = 49 kg."
+      ],
+      "answer": "49 kg"
+    }
+  ],
+  "mistakes": [
+    "Using the conditions of one process for the other, such as an iron catalyst for the Contact process. → Haber: iron, 450 °C, 200 atm. Contact: vanadium(V) oxide, 450 °C, about 2 atm. Learn them as two separate sets.",
+    "A high temperature is used in the Haber process to give a high yield. → The reaction is exothermic, so a high temperature reduces the yield. It is used to get a fast enough rate.",
+    "The Contact process uses a very high pressure because the reaction reduces the number of gas molecules. → A high pressure would increase the yield, but the conversion is already over 95% at about 2 atmospheres, so the extra cost cannot be justified.",
+    "A catalyst increases the yield of ammonia or sulfur trioxide. → A catalyst only increases the rate. The equilibrium yield is the same.",
+    "Unreacted nitrogen and hydrogen are released into the air. → They are recycled back into the reactor, which saves raw materials and increases the overall conversion.",
+    "Sulfur trioxide is added directly to water to make sulfuric acid. → The reaction is violent and makes a mist of acid. The sulfur trioxide is dissolved in concentrated sulfuric acid to make oleum, which is then diluted with water."
+  ],
+  "glossary": [
+    {
+      "term": "yield",
+      "definition": "The amount of product obtained from a reaction, compared with the maximum amount that could be made.",
+      "markScheme": "Say 'amount of product obtained'. In equilibrium questions, say whether you mean the equilibrium yield (position) or the overall yield after recycling."
+    },
+    {
+      "term": "compromise conditions",
+      "definition": "Conditions chosen to give an acceptable balance of yield, rate and cost, instead of the best value for any one of them.",
+      "markScheme": "Say which factor is improved and which is worsened by the change, for example a lower yield at high temperature but a faster rate."
+    },
+    {
+      "term": "recycling (of unreacted gases)",
+      "definition": "Returning unreacted reactants to the reactor so that they have another chance to react.",
+      "markScheme": "Say that unreacted reactants are returned to the reactor, which saves raw materials and increases the overall conversion."
+    },
+    {
+      "term": "Haber process",
+      "definition": "The industrial manufacture of ammonia from nitrogen and hydrogen, using an iron catalyst at about 450 °C and 200 atmospheres.",
+      "markScheme": "Give the equation N₂ + 3H₂ ⇌ 2NH₃, the catalyst (iron), and the conditions (about 450 °C, 200 atm)."
+    },
+    {
+      "term": "Contact process",
+      "definition": "The industrial manufacture of sulfuric acid, in which sulfur dioxide is oxidised to sulfur trioxide over a vanadium(V) oxide catalyst at about 450 °C and 2 atmospheres.",
+      "markScheme": "Give the key equation 2SO₂ + O₂ ⇌ 2SO₃, the catalyst (V₂O₅) and the conditions (about 450 °C, 2 atm)."
+    },
+    {
+      "term": "oleum",
+      "definition": "The product formed when sulfur trioxide is dissolved in concentrated sulfuric acid, H₂S₂O₇, which is diluted with water to make sulfuric acid.",
+      "markScheme": "Say that SO₃ is absorbed in concentrated H₂SO₄ rather than water, because the reaction with water is too violent and forms a mist."
+    }
+  ],
+  "questions": [
+    {
+      "id": "industrial-processes-01",
+      "type": "mcq",
+      "q": "Which catalyst is used in the Haber process to make ammonia?",
+      "options": [
+        "Vanadium(V) oxide",
+        "Iron",
+        "Nickel",
+        "Platinum"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The Haber process uses an iron catalyst. Vanadium(V) oxide is the catalyst for the Contact process, which is the most likely mix-up."
+    },
+    {
+      "id": "industrial-processes-02",
+      "type": "mcq",
+      "q": "The Haber process is carried out at about 200 atmospheres instead of 1000 atmospheres. What is the main reason?",
+      "options": [
+        "A higher pressure would decrease the yield of ammonia",
+        "The reaction does not take place at higher pressures",
+        "Very high pressures need expensive equipment and a lot of energy, which outweighs the extra yield",
+        "The iron catalyst stops working above 200 atmospheres"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A higher pressure would actually increase both the yield and the rate, but the plant and compressors needed would be too expensive and dangerous. The first option confuses the effect of pressure with that of temperature."
+    },
+    {
+      "id": "industrial-processes-03",
+      "type": "mcq",
+      "q": "The forward reaction in the Haber process is exothermic. Why is a temperature lower than 450 °C not used?",
+      "options": [
+        "The rate would be too slow, although the equilibrium yield would be higher",
+        "The forward reaction is endothermic, so a lower temperature would reduce the yield",
+        "A lower temperature would shift the equilibrium towards nitrogen and hydrogen",
+        "The catalyst would decompose the ammonia at a lower temperature"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Lowering the temperature favours the exothermic direction and increases the yield, but the reaction becomes far too slow. The second option wrongly calls the forward reaction endothermic, and the third reverses the effect of lowering the temperature."
+    },
+    {
+      "id": "industrial-processes-04",
+      "type": "mcq",
+      "q": "In the Contact process, sulfur trioxide is dissolved in concentrated sulfuric acid rather than being added directly to water. Why?",
+      "options": [
+        "Sulfur trioxide does not dissolve in water",
+        "Water would produce sulfurous acid, H₂SO₃, instead",
+        "Concentrated sulfuric acid is a catalyst for the reaction",
+        "The reaction with water is so exothermic that it produces a mist of acid droplets"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Sulfur trioxide reacts violently with water, releasing so much energy that the acid forms a fine mist that is difficult to condense. In concentrated acid it forms oleum safely, and the oleum is then diluted."
+    },
+    {
+      "id": "industrial-processes-05",
+      "type": "numeric",
+      "q": "Calculate the maximum mass of ammonia, in kg, that can be made from 56 kg of nitrogen in the Haber process: N₂ + 3H₂ → 2NH₃. (Ar: N = 14, H = 1)",
+      "answer": 68,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of N₂ = 28, so moles of N₂ = 56 ÷ 28 = 2.0 kmol (working in kg and kmol)",
+        "1 mol N₂ makes 2 mol NH₃, so moles of NH₃ = 2.0 × 2 = 4.0 kmol",
+        "Mr of NH₃ = 17, so mass = 4.0 × 17 = 68 kg"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use Mr = 28 for nitrogen gas, N₂.",
+        "The equation shows that each mole of N₂ makes two moles of NH₃."
+      ],
+      "why": "The ratio is 1 : 2, so the moles of ammonia are double the moles of nitrogen. Forgetting this gives 34 kg."
+    },
+    {
+      "id": "industrial-processes-06",
+      "type": "numeric",
+      "q": "A mixture of 1000 mol of nitrogen and 3000 mol of hydrogen is passed once through a Haber process reactor, and 15% of the nitrogen reacts: N₂ + 3H₂ ⇌ 2NH₃. Calculate the number of moles of ammonia formed.",
+      "answer": 300,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "working": [
+        "Moles of N₂ that react = 15% of 1000 = 150 mol",
+        "1 mol N₂ makes 2 mol NH₃",
+        "Moles of NH₃ = 150 × 2 = 300 mol"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First work out how many moles of nitrogen react.",
+        "Use the 1 : 2 ratio from the equation."
+      ],
+      "why": "The ammonia formed is twice the moles of nitrogen that reacted, 2 × 150 = 300 mol. Giving 150 mol forgets the ratio. The unreacted gases would be recycled back into the reactor."
+    },
+    {
+      "id": "industrial-processes-07",
+      "type": "numeric",
+      "q": "In the Contact process, sulfur is converted to sulfuric acid in three stages: S → SO₂ → SO₃ → H₂SO₄. Assume each stage is 100% efficient and that 1 mol of sulfur gives 1 mol of sulfuric acid. Calculate the maximum mass of sulfuric acid, in kg, that can be made from 24 kg of sulfur. (Ar: S = 32, H = 1, O = 16)",
+      "answer": 73.5,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Moles of S = 24 ÷ 32 = 0.75 kmol (working in kg and kmol)",
+        "1 mol S gives 1 mol H₂SO₄, so moles of H₂SO₄ = 0.75 kmol",
+        "Mr of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98",
+        "Mass = 0.75 × 98 = 73.5 kg"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the moles of sulfur first.",
+        "Use Mr = 98 for sulfuric acid."
+      ],
+      "why": "Each sulfur atom ends up in one H₂SO₄ molecule, so the moles of acid equal the moles of sulfur. The mass is then 0.75 kmol × 98 = 73.5 kg."
+    },
+    {
+      "id": "industrial-processes-08",
+      "type": "short",
+      "q": "State two uses of ammonia.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "To make fertilisers (for example ammonium nitrate, ammonium sulfate or urea).",
+          "any": ["fertiliser", "fertilizer", "ammonium nitrate", "ammonium sulfate", "urea"]
+        },
+        {
+          "text": "A second correct use, such as making nitric acid or explosives (or other nitrogen-containing chemicals).",
+          "any": ["nitric acid", "explosive", "nylon", "cleaning", "refrigerant", "dyes", "plastics"]
+        }
+      ],
+      "model": "Ammonia is used to make fertilisers such as ammonium nitrate, and to make nitric acid.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Fertilisers are the main use. A second use such as nitric acid or explosives earns the other mark."
+    },
+    {
+      "id": "industrial-processes-09",
+      "type": "short",
+      "q": "Describe the stages in the manufacture of sulfuric acid by the Contact process, starting from sulfur.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Sulfur is burned in air to make sulfur dioxide: S + O₂ → SO₂.",
+          "any": ["burn", "burned", "burnt", "oxidised", "s + o₂", "sulfur dioxide", "s + o2"]
+        },
+        {
+          "text": "Sulfur dioxide reacts with oxygen (air) to make sulfur trioxide over a vanadium(V) oxide catalyst at about 450 °C and 2 atmospheres: 2SO₂ + O₂ ⇌ 2SO₃.",
+          "any": ["vanadium", "v₂o₅", "v2o5", "450", "2 atm", "sulfur trioxide", "2so₂"]
+        },
+        {
+          "text": "The sulfur trioxide is dissolved in concentrated sulfuric acid to make oleum (H₂S₂O₇).",
+          "any": ["oleum", "concentrated sulfuric acid", "concentrated sulphuric acid", "h₂s₂o₇", "dissolved in"]
+        },
+        {
+          "text": "The oleum is diluted with water to make sulfuric acid: H₂S₂O₇ + H₂O → 2H₂SO₄.",
+          "any": ["diluted", "add water", "added to water", "water is added", "adding water", "h₂o"]
+        }
+      ],
+      "model": "Sulfur is burned in air to make sulfur dioxide. The sulfur dioxide is reacted with oxygen over a vanadium(V) oxide catalyst at about 450 °C and 2 atmospheres to make sulfur trioxide. The sulfur trioxide is dissolved in concentrated sulfuric acid to make oleum, and the oleum is then diluted with water to give sulfuric acid.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Each stage needs its reactants, conditions and product. A common slip is to say that sulfur trioxide is added directly to water, which is not done because the reaction is too violent."
+    },
+    {
+      "id": "industrial-processes-10",
+      "type": "short",
+      "q": "The forward reaction in the Haber process is exothermic. Explain why a temperature of 450 °C is used instead of a much lower or a much higher temperature.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "The forward reaction is exothermic, so a lower temperature shifts the position of equilibrium to the right and gives a higher yield of ammonia.",
+          "any": ["exothermic", "lower temperature", "higher yield", "shifts to the right", "more ammonia"]
+        },
+        {
+          "text": "However, at a low temperature the rate of reaction is too slow.",
+          "any": ["too slow", "slow", "rate"]
+        },
+        {
+          "text": "A higher temperature gives a faster rate but a lower yield (the equilibrium shifts to the left).",
+          "any": ["higher temperature", "lower yield", "shifts to the left", "faster rate", "fast"]
+        },
+        {
+          "text": "450 °C is a compromise that gives an acceptable rate and a reasonable yield (the catalyst makes this possible).",
+          "any": ["compromise", "acceptable", "balance", "reasonable yield", "catalyst"]
+        }
+      ],
+      "model": "The forward reaction is exothermic, so a low temperature would shift the equilibrium to the right and give a high yield, but the rate would be too slow. A high temperature gives a fast rate but moves the equilibrium to the left and lowers the yield. 450 °C is a compromise that gives a reasonable yield at an acceptable rate, and the iron catalyst helps to speed up the reaction.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name both sides of the trade-off. Answers that mention only the rate or only the yield cannot score full marks because 'compromise' means two competing effects."
+    },
+    {
+      "id": "industrial-processes-11",
+      "type": "short",
+      "q": "In the Haber process, the unreacted nitrogen and hydrogen are recycled. Explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Only about 15% of the nitrogen and hydrogen reacts each time the gases pass through the reactor (the equilibrium yield is low).",
+          "any": ["15%", "only a small", "low yield", "not all", "small percentage", "small proportion", "only some", "equilibrium"]
+        },
+        {
+          "text": "Recycling gives the unreacted gases another chance to react, which saves raw materials (reduces waste and cost) and increases the overall yield.",
+          "any": ["another chance", "react again", "saves", "waste", "cost", "overall", "returned", "recycled back", "pass through again"]
+        }
+      ],
+      "model": "Only about 15% of the gases react in one pass through the reactor. The unreacted nitrogen and hydrogen are returned to the reactor so they have another chance to react, which saves raw materials and increases the overall conversion to ammonia.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Explain both the reason (low conversion per pass) and the benefit (saves raw materials, higher overall yield). 'To save energy' is not the main reason."
+    }
+  ]
+}

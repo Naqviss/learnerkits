@@ -1,0 +1,372 @@
+{
+  "id": "a2-equilibrium-calculations",
+  "title": "Equilibrium calculations at A Level",
+  "level": "a2",
+  "summary": "Calculate Kc and Kp from experimental data, use ICE tables with sensible approximations, handle heterogeneous equilibria, and explain how temperature, pressure and catalysts affect K and the position of equilibrium.",
+  "sections": [
+    {
+      "heading": "Writing Kc and Kp, and handling solids and solvents",
+      "body": "For a reversible reaction at equilibrium, aA + bB ⇌ cC + dD, the equilibrium constant is the ratio of products to reactants, each concentration raised to the power of its coefficient:\n\n**Kc = [C]c[D]d ÷ ([A]a[B]b)**\n\nThe concentrations are equilibrium values in mol dm⁻³. For gases, the **partial pressure** can be used in place of concentration to give Kp, with the pressures in the same units as the question (usually Pa, kPa or atm). The units are worked out from the expression by cancelling, and not recalled. For N₂ + 3H₂ ⇌ 2NH₃, Kc = [NH₃]² ÷ ([N₂][H₂]³), and the units are mol² dm⁻⁶ ÷ (mol dm⁻³ × mol³ dm⁻⁹) = mol⁻² dm⁶. If the number of moles of gas is the same on both sides, as in H₂ + I₂ ⇌ 2HI, the units cancel and Kc has none.\n\nA **heterogeneous equilibrium** has substances in more than one phase. Pure solids and pure liquids are left out of the expression, because their concentration is constant. For CaCO₃(s) ⇌ CaO(s) + CO₂(g), Kc = [CO₂] and Kp = p(CO₂). For C(s) + CO₂(g) ⇌ 2CO(g), Kp = p(CO)² ÷ p(CO₂). In an aqueous equilibrium, water as the solvent is left out. However, when water is a reactant or product of a reaction in a mixture of liquids, such as CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, it is included: Kc = [ester][H₂O] ÷ ([acid][alcohol]).\n\nThe value of K is constant for a given reaction at a given temperature. It does not depend on the starting amounts, so different starting mixtures give different equilibrium amounts, but the same K."
+    },
+    {
+      "heading": "Finding Kc from experimental data and using an ICE table",
+      "body": "Experimental data are usually given as amounts in moles, or as a measured amount of one substance at equilibrium. An organised approach is an **ICE table**, with rows for Initial, Change and Equilibrium amounts:\n\n- **Initial:** the amounts at the start. Products are zero unless they were added.\n- **Change:** if x mol of a reactant is used up, the changes for all the other substances are x multiplied by their coefficients in the equation, with a minus sign for reactants and a plus for products.\n- **Equilibrium:** initial + change. Use the one value you are told at equilibrium to find x.\n\nThen convert amounts to concentrations by dividing by the volume of the container, and substitute into Kc. For H₂ + I₂ ⇌ 2HI, starting with 1.00 mol each of H₂ and I₂ in a 2.00 dm³ flask and finding 1.56 mol of HI at equilibrium: HI formed is 1.56 mol, so 0.78 mol of each of H₂ and I₂ has reacted, leaving 0.22 mol of each. The concentrations are [HI] = 0.780 and [H₂] = [I₂] = 0.110 mol dm⁻³, so Kc = 0.780² ÷ 0.110² = 50.3.\n\nWhen the number of moles of gas is the same on both sides, the volume cancels and you can use moles directly, as in this example. When it is not the same, as in the ammonia equilibrium, you must convert to concentrations first, or the answer will be wrong. In esterification with equal amounts of acid and alcohol, the ratio is a perfect square, so the quadratic can be avoided by taking the square root of both sides of Kc = x² ÷ (1 − x)²."
+    },
+    {
+      "heading": "Avoiding quadratics: when the approximation is allowed",
+      "body": "If the equilibrium constant is very small, only a little of the reactant dissociates. In that case x is much less than the initial amount, so (initial − x) can be replaced by the initial amount. This removes the quadratic equation and leaves a square root. A check is needed afterwards: the approximation is acceptable if x is less than about 5% of the initial value.\n\nConsider N₂O₄(g) ⇌ 2NO₂(g), with Kc = 4.6 × 10⁻³ mol dm⁻³ at 298 K. Start with 1.00 mol dm⁻³ of N₂O₄. If x mol dm⁻³ reacts, [NO₂] = 2x and [N₂O₄] = 1.00 − x ≈ 1.00. Then Kc = (2x)² ÷ 1.00 = 4x², so x² = 1.15 × 10⁻³, x = 0.0339 and [NO₂] = 2x = 0.0678 mol dm⁻³. Only 3.4% of the N₂O₄ has dissociated, so the approximation is valid. Solving the full quadratic gives 0.0667, which is within 2%.\n\nThe common slips are forgetting the factor of 2 in [NO₂] = 2x (which must also be squared), and using the approximation when K is not small. If K is near 1 or larger, the approximation fails, and either the exact quadratic or a perfect-square trick must be used."
+    },
+    {
+      "heading": "Kp, partial pressures and mole fractions",
+      "body": "In a gas mixture, the **mole fraction** of a gas is its moles divided by the total moles of gas, and its **partial pressure** is its mole fraction multiplied by the total pressure:\n\n**p(A) = x(A) × P(total)**, where x(A) = n(A) ÷ n(total)\n\nThe partial pressures add up to the total pressure. To find Kp from experimental data, find the moles of each gas at equilibrium (using an ICE table), find the total moles of gas, calculate mole fractions, convert to partial pressures and substitute. For PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), if 1.00 mol of PCl₅ is heated and 0.60 mol has dissociated at a total pressure of 120 kPa, the equilibrium amounts are 0.40, 0.60 and 0.60 mol, totalling 1.60 mol. The mole fractions are 0.25, 0.375 and 0.375, giving partial pressures of 30.0, 45.0 and 45.0 kPa, so Kp = 45.0² ÷ 30.0 = 67.5 kPa.\n\nOnly gases appear in Kp. In a heterogeneous equilibrium, such as C(s) + CO₂(g) ⇌ 2CO(g), the solid carbon is left out, and the mole fractions are calculated using only the gaseous species. The units of Kp come from the expression: for 2SO₂ + O₂ ⇌ 2SO₃ with pressures in kPa, Kp = p(SO₃)² ÷ (p(SO₂)² × p(O₂)), and the units are kPa² ÷ kPa³ = kPa⁻¹. When the pressures are in a different unit, such as atm or Pa, the numerical value and the unit of Kp change too. Be careful to use the unit given in the question."
+    },
+    {
+      "heading": "How changes in conditions affect K and the position of equilibrium",
+      "body": "The position of equilibrium and the value of K are different things, and the difference is tested very often. K is constant at constant temperature; **only a change in temperature changes the value of K**. The position of equilibrium, the actual amounts of reactants and products present, can change in several ways while K stays the same.\n\n- **Concentration or pressure change:** the equilibrium mixture adjusts so that the ratio stays equal to K, which means that the position shifts. For example, adding more N₂ to the Haber process shifts it to the right; K is unchanged. Increasing the total pressure shifts it toward the side with fewer moles of gas, and K is unchanged.\n- **Catalyst:** speeds up the forward and reverse reactions equally. It changes neither K nor the equilibrium amounts, but equilibrium is reached sooner.\n- **Temperature:** K changes. For an exothermic forward reaction (ΔH negative), raising the temperature decreases K and moves the position to the left, so the yield falls. For an endothermic forward reaction, raising the temperature increases K and moves the position to the right.\n\nThe **reaction quotient**, Q, has the same form as K but uses the concentrations or pressures that exist at any moment. Compare Q with K. If Q is less than K, there are too many reactants, so there is a net forward reaction. If Q is greater than K, the net change is in the reverse direction. If Q = K, the mixture is at equilibrium. This reasoning predicts how the mixture responds to any disturbance."
+    },
+    {
+      "heading": "The link between equilibrium and rate",
+      "body": "At equilibrium, nothing seems to change, but the forward and reverse reactions are both still going. Equilibrium is **dynamic**, and it is reached when the rate of the forward reaction equals the rate of the reverse reaction. For a reaction that happens in a single step, this gives K = k(forward) ÷ k(reverse), where k is the rate constant of each direction. This is why a large value of K can be thought of as a forward reaction that has a rate constant much larger than that of the reverse.\n\nThe relationship also explains the effect of temperature on K. The endothermic direction has the larger activation energy, so raising the temperature increases its rate constant by a larger factor than that of the exothermic direction. The equilibrium therefore moves towards the endothermic side. A catalyst lowers the activation energy for both directions by the same amount, so the ratio k(forward) ÷ k(reverse), and so K, is unchanged.\n\nIt is important not to confuse the position of equilibrium, which is about how far a reaction goes, with the rate, which is how fast it gets there. K says nothing about rate. A reaction with a very large K may be extremely slow if its activation energy is high. For industrial processes, such as the Haber process (about 450 °C, 200 atm, iron catalyst) and the Contact process for sulfur trioxide, the conditions are a compromise. A low temperature gives a higher yield for an exothermic reaction, but too slow a rate. A higher temperature gives a faster rate but a lower equilibrium yield. A catalyst allows a useful rate at a moderate temperature."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Kc from the amounts at equilibrium",
+      "problem": "1.00 mol of H₂ and 1.00 mol of I₂ are placed in a sealed 2.00 dm³ vessel at a fixed temperature, and allowed to reach equilibrium: H₂(g) + I₂(g) ⇌ 2HI(g). The equilibrium mixture contains 1.56 mol of HI. Calculate Kc.",
+      "steps": [
+        "HI formed = 1.56 mol, so H₂ and I₂ each reacted by 1.56 ÷ 2 = 0.78 mol, leaving 1.00 − 0.78 = 0.22 mol of each",
+        "[HI] = 1.56 ÷ 2.00 = 0.780 mol dm⁻³ and [H₂] = [I₂] = 0.22 ÷ 2.00 = 0.110 mol dm⁻³",
+        "Kc = [HI]² ÷ ([H₂][I₂]) = 0.780² ÷ (0.110 × 0.110) = 50.3",
+        "There are the same number of moles of gas on each side, so Kc has no units, and the volume would have cancelled"
+      ],
+      "answer": "Kc = 50.3 (no units)"
+    },
+    {
+      "title": "Equilibrium concentration using an approximation",
+      "problem": "For N₂O₄(g) ⇌ 2NO₂(g), Kc = 4.6 × 10⁻³ mol dm⁻³ at 298 K. Calculate the equilibrium concentration of NO₂ when 1.00 mol dm⁻³ of N₂O₄ is allowed to reach equilibrium, and check the approximation.",
+      "steps": [
+        "Let x mol dm⁻³ of N₂O₄ react: [N₂O₄] = 1.00 − x and [NO₂] = 2x",
+        "Kc = (2x)² ÷ (1.00 − x) = 4.6 × 10⁻³. Assume x is small, so 1.00 − x ≈ 1.00",
+        "4x² = 4.6 × 10⁻³, so x² = 1.15 × 10⁻³ and x = 0.0339",
+        "[NO₂] = 2x = 0.0678 mol dm⁻³",
+        "Check: 0.0339 ÷ 1.00 = 3.4%, which is less than 5%, so the approximation is valid"
+      ],
+      "answer": "[NO₂] = 0.068 mol dm⁻³"
+    },
+    {
+      "title": "Kp from the amounts of gas at equilibrium",
+      "problem": "1.00 mol of PCl₅(g) is heated in a vessel so that it reaches equilibrium with PCl₃(g) and Cl₂(g) at a total pressure of 120 kPa. At equilibrium, 0.60 mol of PCl₅ has dissociated. Calculate Kp for PCl₅ ⇌ PCl₃ + Cl₂, with the unit.",
+      "steps": [
+        "Equilibrium amounts: PCl₅ 0.40 mol, PCl₃ 0.60 mol, Cl₂ 0.60 mol, giving 1.60 mol in total",
+        "Mole fractions: PCl₅ 0.40 ÷ 1.60 = 0.25; PCl₃ and Cl₂ 0.60 ÷ 1.60 = 0.375 each",
+        "Partial pressures: p(PCl₅) = 0.25 × 120 = 30.0 kPa; p(PCl₃) = p(Cl₂) = 0.375 × 120 = 45.0 kPa",
+        "Kp = p(PCl₃) × p(Cl₂) ÷ p(PCl₅) = 45.0 × 45.0 ÷ 30.0 = 67.5 kPa"
+      ],
+      "answer": "Kp = 67.5 kPa"
+    }
+  ],
+  "mistakes": [
+    "Including a pure solid or liquid in Kc or Kp, for example writing Kc = [CaO][CO₂] ÷ [CaCO₃]. → Pure solids and liquids are omitted because their concentration is constant. For this equilibrium, Kc = [CO₂].",
+    "Substituting moles instead of concentrations when the number of gas moles changes. → Divide each amount by the volume of the vessel to get mol dm⁻³, and only skip this step when the volumes cancel (same number of moles of gas on each side).",
+    "Forgetting to raise concentrations to the power of their coefficients, or forgetting the factor of 2 in [NO₂] = 2x. → Put each coefficient as a power in the expression, and when x is the amount of reactant that reacts, multiply by the coefficient for the other species.",
+    "Saying that a change in pressure, concentration or a catalyst changes the value of K. → Only temperature changes K. Pressure and concentration change the position of equilibrium, and a catalyst changes neither.",
+    "Using total pressure, instead of partial pressures, in the expression for Kp. → Calculate the mole fraction of each gas and multiply by the total pressure. Leave out solids when counting the moles of gas.",
+    "Saying that increasing the temperature increases K for every reaction, or that raising the temperature decreases the yield of any reaction. → The direction depends on the sign of ΔH. K falls for an exothermic reaction and rises for an endothermic one."
+  ],
+  "glossary": [
+    {
+      "term": "dynamic equilibrium",
+      "definition": "A state in a closed system in which the forward and reverse reactions continue at the same rate, so the concentrations of all species remain constant.",
+      "markScheme": "Say that both reactions continue at equal rates and that the concentrations are constant in a closed system. 'The reaction has stopped' loses the mark."
+    },
+    {
+      "term": "equilibrium constant (Kc)",
+      "definition": "The ratio of the equilibrium concentrations of products to reactants, each raised to the power of its coefficient in the balanced equation. It is constant at a fixed temperature.",
+      "markScheme": "Give the expression for the reaction in the question, with units, and state that it changes only with temperature."
+    },
+    {
+      "term": "partial pressure",
+      "definition": "The pressure that a gas in a mixture would exert if it alone occupied the whole volume. It equals the mole fraction multiplied by the total pressure.",
+      "markScheme": "Give p = mole fraction × total pressure. The partial pressures sum to the total pressure."
+    },
+    {
+      "term": "mole fraction",
+      "definition": "The amount of a gas in moles divided by the total amount of gas in the mixture.",
+      "markScheme": "Express it as n(gas) ÷ n(total gas). It has no units, and the mole fractions add up to 1."
+    },
+    {
+      "term": "heterogeneous equilibrium",
+      "definition": "An equilibrium in which the reactants and products are in more than one phase, such as a solid in equilibrium with a gas.",
+      "markScheme": "Give an example such as CaCO₃(s) ⇌ CaO(s) + CO₂(g), and say that pure solids are omitted from the expression for K."
+    },
+    {
+      "term": "reaction quotient (Q)",
+      "definition": "The same expression as K, calculated using the concentrations or partial pressures present at a given moment. Comparing Q with K shows in which direction a mixture will react.",
+      "markScheme": "Say that Q < K means a net forward reaction, Q > K means a net reverse reaction and Q = K means the mixture is at equilibrium."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-equilibrium-calculations-01",
+      "type": "mcq",
+      "q": "What is the expression for Kc for the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
+      "options": [
+        "Kc = [CaO][CO₂] ÷ [CaCO₃]",
+        "Kc = [CO₂]",
+        "Kc = [CO₂] ÷ [CaCO₃]",
+        "Kc = [CaO][CO₂]"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The concentrations of the pure solids CaCO₃ and CaO are constant and are absorbed into the constant, so only the gas appears. Including solids, whether as a quotient or as a product, treats them as if they were solutions."
+    },
+    {
+      "id": "a2-equilibrium-calculations-02",
+      "type": "numeric",
+      "q": "An equilibrium mixture of N₂(g), H₂(g) and NH₃(g) in a 2.00 dm³ vessel contains 0.120 mol N₂, 0.360 mol H₂ and 0.0800 mol NH₃. Calculate Kc for N₂ + 3H₂ ⇌ 2NH₃.",
+      "answer": 4.572473708,
+      "unit": "mol⁻² dm⁶",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Concentrations: [N₂] = 0.120 ÷ 2.00 = 0.0600; [H₂] = 0.360 ÷ 2.00 = 0.180; [NH₃] = 0.0800 ÷ 2.00 = 0.0400 mol dm⁻³",
+        "Kc = [NH₃]² ÷ ([N₂][H₂]³) = (0.0400)² ÷ (0.0600 × 0.180³)",
+        "Kc = 1.60 × 10⁻³ ÷ 3.50 × 10⁻⁴ = 4.57 mol⁻² dm⁶"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Three things are needed: convert moles to concentrations (the number of moles of gas is not equal on the two sides, so the volume does not cancel), cube the hydrogen concentration, and give the units mol⁻² dm⁶. Using the moles directly, (0.0800)² ÷ (0.120 × 0.360³) = 1.14, gives the wrong value and the wrong units, because the volume does not cancel in this equilibrium.",
+      "hints": [
+        "Divide each amount by 2.00 dm³.",
+        "H₂ has a coefficient of 3.",
+        "Work out the units from the expression."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-03",
+      "type": "mcq",
+      "q": "What are the units of Kp for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) when the partial pressures are measured in kPa?",
+      "options": [
+        "kPa⁻¹",
+        "kPa",
+        "kPa²",
+        "There are no units"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Kp = p(SO₃)² ÷ (p(SO₂)² × p(O₂)), so the units are kPa² ÷ kPa³ = kPa⁻¹. Kp has no units only if the number of moles of gas is the same on both sides, which is not the case here (3 on the left and 2 on the right)."
+    },
+    {
+      "id": "a2-equilibrium-calculations-04",
+      "type": "numeric",
+      "q": "At equilibrium, a mixture of sulfur dioxide, oxygen and sulfur trioxide has partial pressures of 20 kPa for SO₂, 20 kPa for O₂ and 60 kPa for SO₃. Calculate Kp for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), including the unit.",
+      "answer": 0.45,
+      "unit": "kPa⁻¹",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Kp = p(SO₃)² ÷ (p(SO₂)² × p(O₂))",
+        "Kp = 60² ÷ (20² × 20) = 3600 ÷ 8000",
+        "Kp = 0.45 kPa⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The partial pressure of SO₂ is squared in the denominator because of its coefficient of 2. Forgetting this and writing 60² ÷ (20 × 20) gives 9.0, which also has incorrect units. The unit kPa⁻¹ comes from kPa² ÷ kPa³.",
+      "hints": [
+        "Write the expression with the coefficients as powers.",
+        "Work out the units by cancelling."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-05",
+      "type": "mcq",
+      "q": "A catalyst is added to a mixture that is at equilibrium. Which statement is correct?",
+      "options": [
+        "K increases, so the equilibrium mixture contains more product",
+        "K is unchanged, but the equilibrium mixture contains more product",
+        "The rate of the forward reaction increases, but the rate of the reverse reaction is unchanged",
+        "The value of K and the equilibrium composition are both unchanged, but equilibrium is reached more quickly if the mixture is disturbed"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A catalyst provides a lower-energy route for both the forward and the reverse reactions, so both rates are increased by the same factor. It does not change K or the position of equilibrium, but it makes the equilibrium be reached sooner. Believing that it increases the yield confuses the rate with the position of equilibrium."
+    },
+    {
+      "id": "a2-equilibrium-calculations-06",
+      "type": "numeric",
+      "q": "The esterification CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O has Kc = 4.0 at a certain temperature. 1.00 mol of ethanoic acid and 1.00 mol of ethanol are mixed and left to reach equilibrium. Calculate the amount, in mol, of ethyl ethanoate at equilibrium.",
+      "answer": 0.6666666667,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Let x mol of ester form. At equilibrium: acid = 1.00 − x, alcohol = 1.00 − x, ester = x, water = x",
+        "The volume V cancels because the numbers of moles on the two sides are equal: Kc = x² ÷ (1.00 − x)² = 4.0",
+        "Taking the square root: x ÷ (1.00 − x) = 2.0, so x = 2.0 − 2.0x and 3.0x = 2.0, giving x = 0.667 mol"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Water is a product in a mixture of liquids, so it is included in the expression. Because the amounts of acid and alcohol are equal, the expression is a perfect square and no quadratic equation is needed. Using x ÷ (1.00 − x) = 4.0 (forgetting the square root) gives 0.80 mol.",
+      "hints": [
+        "Make an ICE table with x as the amount of ester.",
+        "Take the square root of both sides."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-07",
+      "type": "short",
+      "q": "The Haber process is exothermic. Explain why the equilibrium yield of ammonia falls when the temperature is raised, and why the process is nevertheless operated at about 450 °C.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The forward reaction is exothermic, so raising the temperature moves the equilibrium to the left (K decreases) and the yield falls.",
+          "any": [
+            "exothermic",
+            "left",
+            "k decreases",
+            "yield falls",
+            "decreases",
+            "lower yield",
+            "backward",
+            "reverse"
+          ]
+        },
+        {
+          "text": "At a low temperature the rate of reaction is too slow for the equilibrium to be reached in a reasonable time.",
+          "any": [
+            "too slow",
+            "rate",
+            "slow",
+            "low temperature"
+          ]
+        },
+        {
+          "text": "450 °C is a compromise that gives an acceptable rate (with an iron catalyst) and an acceptable yield.",
+          "any": [
+            "compromise",
+            "acceptable",
+            "catalyst",
+            "balance"
+          ]
+        }
+      ],
+      "model": "The forward reaction is exothermic, so increasing the temperature moves the equilibrium to the left, K falls and the equilibrium yield of ammonia is lower. At low temperatures, however, the rate would be too slow to reach equilibrium in a useful time. A temperature of about 450 °C, together with an iron catalyst, is a compromise that gives an acceptable rate and an acceptable yield.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: the effect of temperature on the position (and K) for an exothermic reaction, the problem with a low temperature, and the idea of a compromise. A common slip is to describe the effect of temperature on the rate only."
+    },
+    {
+      "id": "a2-equilibrium-calculations-08",
+      "type": "numeric",
+      "q": "1.00 mol of carbon dioxide is passed over excess hot carbon, and reaches equilibrium: C(s) + CO₂(g) ⇌ 2CO(g). At equilibrium, the gas mixture contains 0.60 mol of CO₂ and 0.80 mol of CO, at a total pressure of 200 kPa. Calculate Kp, in kPa.",
+      "answer": 152.3809524,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Only gases count: total moles of gas = 0.60 + 0.80 = 1.40 mol",
+        "p(CO) = (0.80 ÷ 1.40) × 200 = 114.3 kPa and p(CO₂) = (0.60 ÷ 1.40) × 200 = 85.7 kPa",
+        "Kp = p(CO)² ÷ p(CO₂) = 114.3² ÷ 85.7 = 152 kPa"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Carbon is a solid and is left out of both the expression and the mole fractions. The coefficient of CO is 2, so p(CO) is squared. Using 0.80² ÷ 0.60 = 1.07, the moles and not the partial pressures, would be wrong, and the units would not be kPa.",
+      "hints": [
+        "Which species count as gases?",
+        "Mole fraction × total pressure for each gas."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-09",
+      "type": "numeric",
+      "q": "A gas X dissociates according to X(g) ⇌ Y(g) + Z(g), with Kc = 2.5 × 10⁻⁵ mol dm⁻³ at a certain temperature. Starting with 0.400 mol dm⁻³ of X and no Y or Z, calculate the equilibrium concentration of Y. Use the approximation that very little X dissociates, and give your answer in standard form such as 8.1e-6.",
+      "answer": 0.00316227766,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Let [Y] = [Z] = x, so [X] = 0.400 − x ≈ 0.400 (x is very small)",
+        "Kc = x² ÷ 0.400 = 2.5 × 10⁻⁵, so x² = 1.0 × 10⁻⁵",
+        "x = 3.2 × 10⁻³ mol dm⁻³. Check: 3.2 × 10⁻³ ÷ 0.400 = 0.8%, which is less than 5%, so the approximation is valid"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Because Kc is so small, x is negligible compared with 0.400, and the quadratic is avoided. The check is an important step, and 0.8% dissociation confirms it. Forgetting the square root and giving x² = 1.0 × 10⁻⁵ as the answer for [Y] is a frequent slip.",
+      "hints": [
+        "What are [Y] and [Z] in terms of x?",
+        "Approximate [X] as 0.400 mol dm⁻³."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-10",
+      "type": "mcq",
+      "q": "For N₂O₄(g) ⇌ 2NO₂(g), Kp = 17 kPa at a certain temperature. A mixture has p(N₂O₄) = 100 kPa and p(NO₂) = 50 kPa. What can be deduced?",
+      "options": [
+        "The mixture is already at equilibrium",
+        "The net change is to the right, because Q = 25 kPa is greater than Kp",
+        "The net change is to the left, because Q = 25 kPa is greater than Kp",
+        "The net change is to the right, because Q = 25 kPa is less than Kp"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Q = p(NO₂)² ÷ p(N₂O₄) = 50² ÷ 100 = 25 kPa, which is greater than Kp = 17 kPa. There is too much product compared with the equilibrium value, so the net reaction is to the left. Reversing the inequality, and so the direction, is the tempting slip.",
+      "hints": [
+        "Calculate Q using the same expression as for Kp.",
+        "Compare Q with K."
+      ]
+    },
+    {
+      "id": "a2-equilibrium-calculations-11",
+      "type": "short",
+      "q": "A reaction has a very large equilibrium constant at 298 K, but when the reactants are mixed no change is seen. Explain how this is possible.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A large K means the position of equilibrium lies far to the right (products are strongly favoured), which is a statement about thermodynamics, not about the rate.",
+          "any": [
+            "position",
+            "far to the right",
+            "thermodynamic",
+            "favoured",
+            "products",
+            "extent"
+          ]
+        },
+        {
+          "text": "The rate depends on the activation energy; if it is very high, almost no collisions have enough energy to react, so the reaction is extremely slow.",
+          "any": [
+            "activation energy",
+            "rate",
+            "slow",
+            "kinetic",
+            "collisions"
+          ]
+        }
+      ],
+      "model": "A large K only shows that the equilibrium position lies far towards the products, so the reaction is feasible. It tells you nothing about the rate. If the activation energy is very high, so few particles have enough energy to react, the reaction can be so slow that no change is observed.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The answer needs the distinction between the position of equilibrium (K) and the rate (activation energy). Saying 'it needs a catalyst' without the idea of activation energy is not enough."
+    }
+  ]
+}

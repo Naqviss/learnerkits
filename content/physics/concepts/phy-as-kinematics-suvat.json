@@ -1,0 +1,425 @@
+{
+  "id": "phy-as-kinematics-suvat",
+  "title": "Kinematics and the equations of motion",
+  "level": "as",
+  "summary": "Describe straight-line motion with displacement, velocity and acceleration, read motion graphs, and choose the right constant-acceleration equation to solve problems on free fall and stopping distances.",
+  "sections": [
+    {
+      "heading": "Describing motion precisely",
+      "body": "Motion questions are easiest when you are strict about which quantities are scalars and which are vectors. **Distance** is the total length of the path travelled and **speed** is the rate of change of distance; both are scalars. **Displacement** is the straight-line distance from a starting point in a stated direction, and **velocity** is the rate of change of displacement; both are vectors. A runner who completes one lap of a 400 m track has travelled 400 m but has zero displacement, so her average velocity over the lap is zero even though her average speed is not.\n\n**Acceleration** is the rate of change of velocity, a = Δv ÷ Δt, and it is also a vector. Because velocity has a direction, an object can accelerate by changing speed, by changing direction, or both. In this lesson all motion is along a straight line, so direction is shown with a sign: choose one direction to be positive, then write every displacement, velocity and acceleration with its sign. A car slowing down while it travels in the positive direction has a negative acceleration. A car that is reversing and speeding up in the negative direction also has a negative acceleration, because its velocity is becoming more negative."
+    },
+    {
+      "heading": "Reading motion graphs",
+      "body": "Three graphs can describe the same motion, and each shows something different.\n\n- On a displacement–time graph the gradient is the velocity. A straight line means constant velocity, a curve that steepens means increasing velocity and a horizontal line means the object is at rest.\n- On a velocity–time graph the gradient is the acceleration and the area between the line and the time axis is the displacement. Area below the axis is displacement in the negative direction, so it is subtracted when you want the net displacement but added when you want the total distance.\n- On an acceleration–time graph the area is the change in velocity.\n\nFor a curved graph, the gradient at a point is the gradient of the tangent drawn at that point, and an area under a curve is found by counting squares and scaling. Convert the scale first: if one square is 2 s wide and 5 m s⁻¹ tall, it represents 10 m. A frequent slip is to read a velocity–time graph as a picture of the path. A line that slopes down through zero means the object slows, stops and then reverses; it does not mean the object is going downhill."
+    },
+    {
+      "heading": "The equations for constant acceleration",
+      "body": "When the acceleration is constant, the velocity–time graph is a straight line that runs from the initial velocity u to the final velocity v over a time t. Its gradient gives the first equation below and the area of the trapezium under it gives the fourth. Combining them removes one variable at a time and produces the others. With s the displacement:\n\n**v = u + at**\n\n**s = ut + ½at²**\n\n**v² = u² + 2as**\n\n**s = ½(u + v)t**\n\nEach equation leaves out exactly one of the five quantities s, u, v, a and t, and that is how you choose between them. v = u + at has no s; s = ut + ½at² has no v; v² = u² + 2as has no t; and s = ½(u + v)t has no a. Write down the three quantities you are given, the one you want, and the one that is neither. Use the equation that leaves out that last one.\n\nThese equations apply only when the acceleration is constant and the motion is along a straight line. They fail for a car whose acceleration changes as the driver works the pedals, and for a falling object when air resistance is significant. If the acceleration is not constant, go back to the graph and use gradients and areas.\n\nTaking a square root in v² = u² + 2as gives a plus and a minus answer, and the physics tells you which to keep. A ball thrown upwards passes a given height going up with a positive velocity and coming down with a negative velocity of the same size."
+    },
+    {
+      "heading": "Free fall and the acceleration of free fall",
+      "body": "An object falling freely, with only its weight acting on it, has a constant acceleration called **g**. Near the Earth's surface g is about 9.81 m s⁻², the same for every object whatever its mass, because the weight that causes the acceleration is proportional to the mass that resists it. Air resistance spoils this for light, fast or spread-out objects such as a feather, but a steel ball falling a few metres obeys the equations closely. Use the value of g that the question gives you.\n\nTake upwards as positive and the acceleration is −9.81 m s⁻² for the whole flight of anything thrown upwards: on the way up, at the top and on the way down. At the very top the velocity is momentarily zero but the acceleration is not, or the object would stay there. For a ball thrown up at speed u from the ground and returning to the same level, the time to the top is u ÷ g, the greatest height is u² ÷ 2g and the total time of flight is 2u ÷ g. The ball lands with the speed it was thrown at.\n\nFor an object dropped from rest, u = 0 and the equations simplify: s = ½gt² and v² = 2gs. The distance fallen grows with the square of the time, so in the second second a falling object covers three times the distance it covered in the first."
+    },
+    {
+      "heading": "Stopping distances",
+      "body": "The distance a vehicle needs to stop has two parts. During the driver's **reaction time** the car carries on at its original speed, so the **thinking distance** is speed × reaction time and is proportional to the speed. Then the brakes give a deceleration, and the **braking distance** follows from v² = u² + 2as with v = 0, which gives a distance of u² ÷ 2a for a deceleration of size a. The braking distance is proportional to the square of the initial speed, so doubling the speed quadruples the braking distance while only doubling the thinking distance. Wet roads, worn tyres and a heavy load reduce the greatest deceleration the brakes can achieve, and tiredness, alcohol and distraction lengthen the reaction time."
+    },
+    {
+      "heading": "Measuring g and presenting your working",
+      "body": "To measure g with a ball, release it from rest through a measured height s and time the fall t. Since s = ½gt², a graph of s against t² is a straight line through the origin with gradient ½g, so g is twice the gradient. Plotting a graph beats a single calculation because it averages several readings and shows up systematic errors: a fixed error in the measured height shifts the line so that it misses the origin, and a delay in the timing makes the graph curve instead of staying straight. A light gate can instead measure the speed v of the ball after a fall s, and a graph of v² against s has gradient 2g. Timing by hand, air resistance on a light ball and a ball that sticks to its electromagnet are the main sources of error.\n\nIn calculations, write the quantities you know with their signs and units, name the equation, substitute, and give the answer with its unit. Convert units before you start: a speed in km h⁻¹ is divided by 3.6 to give m s⁻¹, and a time in minutes is multiplied by 60. Finally, ask whether the answer is plausible: a car that takes 0.3 s to stop from 30 m s⁻¹ would need a deceleration of 100 m s⁻², which is about ten times what any road car can do."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Choosing the equation: a car accelerating over a measured distance",
+      "problem": "A car increases its speed uniformly from 8.0 m s⁻¹ to 20 m s⁻¹ while travelling 140 m along a straight road. Calculate its acceleration and the time taken.",
+      "steps": [
+        "Known: u = 8.0 m s⁻¹, v = 20 m s⁻¹, s = 140 m. Wanted: a, then t.",
+        "The time is not needed for the acceleration, so use v² = u² + 2as.",
+        "a = (v² − u²) ÷ 2s = (20² − 8.0²) ÷ (2 × 140) = (400 − 64) ÷ 280",
+        "a = 336 ÷ 280 = 1.2 m s⁻²",
+        "Now use v = u + at: t = (v − u) ÷ a = (20 − 8.0) ÷ 1.2 = 10 s",
+        "Check with s = ½(u + v)t = ½ × (8.0 + 20) × 10 = 140 m, which matches the data."
+      ],
+      "answer": "a = 1.2 m s⁻², t = 10 s"
+    },
+    {
+      "title": "A ball thrown vertically upwards",
+      "problem": "A ball is thrown vertically upwards from the ground at 14 m s⁻¹. Ignoring air resistance (g = 9.81 m s⁻²), find the time to reach its highest point, the greatest height and the total time before it returns to the ground.",
+      "steps": [
+        "Take upwards as positive: u = +14 m s⁻¹, a = −9.81 m s⁻². At the top, v = 0.",
+        "Time to the top, from v = u + at: 0 = 14 − 9.81t, so t = 14 ÷ 9.81 = 1.43 s",
+        "Greatest height, from v² = u² + 2as: 0 = 14² − 2 × 9.81 × s, so s = 196 ÷ 19.62 = 9.99 m",
+        "The path down mirrors the path up, so the total time is 2 × 1.427 s = 2.85 s",
+        "Check using s = ut + ½at² with s = 0: 0 = 14t − 4.905t², so t = 14 ÷ 4.905 = 2.85 s, the same value."
+      ],
+      "answer": "1.43 s to the top, 9.99 m high, 2.85 s in the air"
+    }
+  ],
+  "mistakes": [
+    "Using v = u + at and the other equations when the acceleration changes. → They only describe constant acceleration. A car that speeds up gently and then more strongly needs a graph, not one equation.",
+    "Saying a ball has zero acceleration at the top of its flight because its velocity is zero. → Acceleration is the rate of change of velocity. The velocity is changing from upward to downward all the time, and the acceleration stays at 9.81 m s⁻² downwards throughout.",
+    "Calling the area under a velocity–time graph the distance even when the line goes below the axis. → The area gives displacement. Area below the axis counts as negative; add the sizes of the areas if you need the total distance travelled.",
+    "Putting 90 km h⁻¹ straight into an equation. → Convert to m s⁻¹ first (divide by 3.6): 90 km h⁻¹ is 25 m s⁻¹. Mixing hours and seconds gives answers that are wrong by a large factor.",
+    "Using a positive value of g for an upward throw and a negative one for the downward fall. → Choose one positive direction at the start and keep every sign consistent. With upwards positive, a is −9.81 m s⁻² for the whole flight."
+  ],
+  "glossary": [
+    {
+      "term": "displacement",
+      "definition": "The distance from a reference point to the object, measured in a straight line in a stated direction.",
+      "markScheme": "Say 'distance in a straight line from the starting point' and give the direction. 'Distance travelled' is the definition of distance and loses the mark."
+    },
+    {
+      "term": "velocity",
+      "definition": "The rate of change of displacement.",
+      "markScheme": "'Rate of change of displacement' or 'displacement ÷ time' earns the mark. 'Speed in a given direction' is usually accepted. 'Distance ÷ time' is speed and does not."
+    },
+    {
+      "term": "acceleration",
+      "definition": "The rate of change of velocity.",
+      "markScheme": "Say 'rate of change of velocity' or 'change in velocity per unit time'. 'Rate of change of speed' is not enough, because an object moving at constant speed round a bend is accelerating."
+    },
+    {
+      "term": "acceleration of free fall (g)",
+      "definition": "The acceleration of an object moving under the force of gravity alone, about 9.81 m s⁻² downwards near the Earth's surface.",
+      "markScheme": "Say that only gravity (the weight) acts, that it is constant, and that it is the same for all masses. 'The pull of gravity' alone is too vague."
+    },
+    {
+      "term": "thinking distance",
+      "definition": "The distance a vehicle travels during the driver's reaction time, before the brakes start to act.",
+      "markScheme": "Refer to the reaction time and to the vehicle still moving at its original speed. It does not include the braking distance."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the acceleration of free fall with an electromagnet and timer",
+    "steps": [
+      {
+        "do": "Clamp a retort stand to the bench. Hold a small steel ball bearing with an electromagnet at the top and place a contact pad (trapdoor) directly below it. Connect the electromagnet switch and the pad to an electronic timer so that the clock starts when the magnet is switched off and stops when the ball hits the pad. Put a tray of sand or a cushion below.",
+        "why": "Starting and stopping the clock electrically removes the reaction time of a person with a stopwatch, which is bigger than the error you are trying to avoid. The tray catches the ball and protects the floor and feet."
+      },
+      {
+        "do": "Measure the height s from the bottom of the ball to the contact pad with a metre rule (resolution 1 mm), reading at eye level. Measure to the same point on the ball each time.",
+        "why": "s is the independent variable, and its value is needed to the nearest millimetre. Reading at eye level avoids parallax, and using the same reference point stops a constant offset from creeping in."
+      },
+      {
+        "do": "Release the ball and record the time t to the nearest 0.001 s. Repeat three times at the same height and calculate the mean time.",
+        "why": "Repeats show how much the readings scatter at random, and the mean reduces the effect of that scatter. A reading that is far from the others may point to a fault, such as the ball sticking."
+      },
+      {
+        "do": "Change the height in steps, for example from 0.20 m to 1.20 m in six steps, and repeat the timing at each. Keep the same ball and the same timer setup.",
+        "why": "A range of heights allows a graph and tests the relationship s = ½gt² over a wide span. The ball and the timer are control variables, so the only change is the height."
+      },
+      {
+        "do": "Calculate t² for each height and plot a graph of s on the vertical axis against t² on the horizontal axis. Draw a best-fit straight line and find its gradient from a large triangle that uses most of the line.",
+        "why": "Since s = ½gt² for a ball dropped from rest, the graph is a straight line through the origin with a gradient of ½g. A large triangle reduces the percentage uncertainty in the gradient."
+      },
+      {
+        "do": "Calculate g = 2 × gradient, with its unit m s⁻². Compare with 9.81 m s⁻² and work out the percentage difference. If the line misses the origin or the points curve, note it.",
+        "why": "Doubling the gradient converts it to g. A line that misses the origin suggests a constant offset in the measured height, and a curve suggests a delay in the timing, for example magnetism holding the ball for an instant. Both are systematic errors."
+      },
+      {
+        "do": "Use a small, dense ball, check that it is not magnetised, and release it without pushing. Make sure the stand cannot topple by clamping it, and keep feet clear of the landing area.",
+        "why": "A small dense ball has little air resistance relative to its weight, so the fall is close to free fall. A magnetised ball sticks to the magnet and gives a delayed release, and a falling ball or stand is a safety risk."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-kinematics-suvat-01",
+      "type": "mcq",
+      "q": "A runner completes exactly one lap of a 400 m track in 80 s. Which statement about the whole lap is correct?",
+      "options": [
+        "The average speed is zero and the average velocity is 5.0 m s⁻¹.",
+        "The average speed and the average velocity are both 5.0 m s⁻¹.",
+        "The average speed is 5.0 m s⁻¹ and the average velocity is zero.",
+        "The average speed and the average velocity are both zero."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Average speed is the distance travelled divided by the time, 400 ÷ 80 = 5.0 m s⁻¹. Average velocity is the displacement divided by the time, and the displacement after a full lap is zero. Saying both are 5.0 m s⁻¹ treats displacement as if it were distance."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-02",
+      "type": "mcq",
+      "q": "A stone is thrown vertically upwards. Take upwards as positive and g = 9.81 m s⁻². What are the velocity and acceleration of the stone at its highest point?",
+      "options": [
+        "The velocity is zero and the acceleration is zero.",
+        "The velocity is zero and the acceleration is −9.81 m s⁻².",
+        "The velocity is zero and the acceleration is +9.81 m s⁻².",
+        "The velocity is −9.81 m s⁻¹ and the acceleration is zero."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "What is the only force acting on the stone at the top?",
+        "If the acceleration were zero at the top, the velocity could not change from upward to downward."
+      ],
+      "why": "Only the weight acts on the stone all the way through its flight, so the acceleration is −9.81 m s⁻² at the top as well as on the way up and down. The most tempting wrong answer is zero acceleration: the velocity is momentarily zero, but it is still changing, so the acceleration is not zero. A positive sign would mean an upward acceleration, which contradicts the choice of upwards as positive."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-03",
+      "type": "mcq",
+      "q": "A ball is dropped from rest from a height h and takes a time t to reach the ground. A second ball is dropped from rest from a height 4h at the same place. Ignoring air resistance, how long does the second ball take?",
+      "options": [
+        "4t",
+        "t",
+        "16t",
+        "2t"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Write s = ½gt² and rearrange it to give t.",
+        "Time depends on the square root of the height, not on the height itself."
+      ],
+      "why": "For a ball dropped from rest, s = ½gt², so t = √(2s ÷ g) and t is proportional to the square root of the height. Four times the height gives twice the time. Choosing 4t treats the time as directly proportional to the height, and choosing 16t squares instead of taking the root."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-04",
+      "type": "numeric",
+      "q": "A velocity–time graph for a cyclist is a straight line that rises from 6.0 m s⁻¹ at t = 0 to 18 m s⁻¹ at t = 4.0 s. Calculate the displacement of the cyclist in these 4.0 s.",
+      "answer": 48.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Displacement = area under the velocity–time graph",
+        "s = ½(u + v)t = ½ × (6.0 + 18) × 4.0",
+        "s = 48 m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which feature of a velocity–time graph gives the displacement?",
+        "The shape under the line is a trapezium; use the average of the two velocities."
+      ],
+      "why": "The area under a velocity–time graph is the displacement. Here it is a trapezium, which is the same as the average velocity (12 m s⁻¹) multiplied by the time. Using only the final velocity (18 × 4.0 = 72 m) forgets that the cyclist was slower at the start."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-05",
+      "type": "numeric",
+      "q": "A car travelling at 90 km h⁻¹ brakes with a constant deceleration and stops in a distance of 62.5 m. Calculate the size of the deceleration.",
+      "answer": 5.0,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²",
+        "m s-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "u = 90 km h⁻¹ = 90 ÷ 3.6 = 25 m s⁻¹",
+        "v² = u² + 2as, so 0 = 25² + 2 × a × 62.5",
+        "a = −625 ÷ 125 = −5.0 m s⁻², so the deceleration is 5.0 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change 90 km h⁻¹ into m s⁻¹ before you start.",
+        "Which equation does not contain the time?",
+        "Put v = 0 and rearrange to make a the subject."
+      ],
+      "why": "Convert the speed to m s⁻¹ first (25 m s⁻¹). The time is not given, so use v² = u² + 2as with v = 0. The negative sign shows that the acceleration is opposite to the motion; the size of the deceleration is 5.0 m s⁻²."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-06",
+      "type": "numeric",
+      "q": "A stone is dropped from rest from a bridge and hits the water 2.4 s later. Calculate the height of the bridge above the water. Ignore air resistance (g = 9.81 m s⁻²).",
+      "answer": 28.2528,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "u = 0, a = 9.81 m s⁻², t = 2.4 s",
+        "s = ut + ½at² = 0 + ½ × 9.81 × 2.4²",
+        "s = 28.3 m"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the initial velocity of a dropped stone?",
+        "Which equation links s, u, a and t?"
+      ],
+      "why": "Because the stone starts from rest, the first term of s = ut + ½at² is zero and s = ½gt². Using s = gt² forgets the half, which doubles the height. A quick check is that the stone would reach about 23.5 m s⁻¹ (v = gt), which is believable for a fall of 28 m."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-07",
+      "type": "numeric",
+      "q": "A car is travelling at 18 m s⁻¹ when the driver sees a hazard. The driver's reaction time is 0.70 s, and after that the brakes give a constant deceleration of 6.0 m s⁻². Calculate the total stopping distance.",
+      "answer": 39.6,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Thinking distance = speed × reaction time = 18 × 0.70 = 12.6 m",
+        "Braking distance: v² = u² + 2as, so 0 = 18² − 2 × 6.0 × s",
+        "s = 324 ÷ 12 = 27 m",
+        "Total = 12.6 + 27 = 39.6 m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Split the motion into two stages.",
+        "During the reaction time the speed does not change.",
+        "For the braking stage, use the equation that has no time in it."
+      ],
+      "why": "The car moves at constant speed during the reaction time, then decelerates uniformly. The two distances are found with different equations and added. A common slip is to apply the deceleration from the moment the hazard is seen, which gives only the 27 m braking distance."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-08",
+      "type": "numeric",
+      "q": "A ball is thrown vertically upwards at 12 m s⁻¹ from the edge of a cliff and falls to the sea 30 m below the edge. Calculate the time from throwing to hitting the sea. Take g = 9.81 m s⁻² and ignore air resistance.",
+      "answer": 3.982322586,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Take upwards as positive: u = +12 m s⁻¹, a = −9.81 m s⁻², s = −30 m",
+        "s = ut + ½at²: −30 = 12t − 4.905t²",
+        "4.905t² − 12t − 30 = 0, so t = [12 + √(144 + 588.6)] ÷ 9.81 = (12 + 27.07) ÷ 9.81",
+        "t = 3.98 s (the negative root is rejected)"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which direction is the displacement, relative to the start, when the ball lands?",
+        "Use s = ut + ½at² and write it as a quadratic equation in t.",
+        "Use the quadratic formula and keep the positive root."
+      ],
+      "why": "The final position is below the start, so s is negative when upwards is positive. This gives a quadratic in t and only the positive root has meaning. Using s = +30 m with a = −9.81 m s⁻² is the commonest slip, and it gives an impossible answer."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-09",
+      "type": "short",
+      "q": "State how the acceleration and the displacement of an object are found from its velocity–time graph.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The acceleration is the gradient (slope) of the line.",
+          "any": [
+            "gradient",
+            "slope",
+            "steepness"
+          ]
+        },
+        {
+          "text": "The displacement is the area between the line and the time axis.",
+          "any": [
+            "area",
+            "under the",
+            "between the line"
+          ]
+        }
+      ],
+      "model": "The acceleration is given by the gradient of the velocity–time graph, and the displacement is given by the area between the graph line and the time axis.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for each quantity and its matching graph feature. Do not swap them: gradient gives acceleration and area gives displacement. For a graph that goes below the axis, area below it counts as negative displacement."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-10",
+      "type": "short",
+      "q": "A student says that a ball thrown upwards has zero acceleration at the top of its flight because it is momentarily at rest. Explain why the student is wrong.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Acceleration is the rate of change of velocity, and the velocity is still changing (from upward to downward) at the top.",
+          "any": [
+            "rate of change",
+            "changing",
+            "changes",
+            "velocity is changing",
+            "keeps changing"
+          ]
+        },
+        {
+          "text": "The weight (gravity) still acts, so the acceleration is g, about 9.81 m s⁻² downwards.",
+          "any": [
+            "weight",
+            "gravity",
+            "gravitational",
+            "9.8",
+            "downward",
+            "constant"
+          ]
+        }
+      ],
+      "model": "Acceleration is the rate of change of velocity, not the size of the velocity. At the top the velocity is changing from upward to downward, so the ball is accelerating. The only force on it is its weight, so the acceleration is constant at 9.81 m s⁻² downwards throughout the flight.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "hints": [
+        "What does acceleration measure?",
+        "Which force acts on the ball at the top?"
+      ],
+      "why": "Two ideas earn the marks: acceleration depends on how the velocity changes, not on its value at one instant, and the force of gravity acts all the time so the acceleration of free fall is constant."
+    },
+    {
+      "id": "phy-as-kinematics-suvat-11",
+      "type": "short",
+      "q": "Describe how you would find the acceleration of free fall by dropping a steel ball through several different heights, and explain how g is obtained from the results.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the height s with a ruler and the fall time t with an electronic timer (started on release and stopped on impact), at several heights, repeating each to find a mean.",
+          "any": [
+            "ruler",
+            "metre rule",
+            "timer",
+            "stopwatch",
+            "repeat",
+            "several heights",
+            "light gate"
+          ]
+        },
+        {
+          "text": "Plot a graph of s against t² (or t² against s) and draw a best-fit line.",
+          "any": [
+            "s against t",
+            "t² against",
+            "t2 against",
+            "graph",
+            "plot"
+          ]
+        },
+        {
+          "text": "From s = ½gt², the gradient of s against t² is ½g, so g = 2 × gradient.",
+          "any": [
+            "gradient",
+            "½g",
+            "g/2",
+            "half g",
+            "2 × gradient",
+            "twice the gradient"
+          ]
+        }
+      ],
+      "model": "Release the ball from rest from several measured heights. Use a ruler for the height s and an electronic timer that starts when the ball is released and stops when it lands, and repeat each height to find a mean time t. Plot s against t². Since s = ½gt², the graph is a straight line through the origin with gradient ½g, so g is twice the gradient.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "hints": [
+        "Which two quantities need to be measured?",
+        "Rearrange s = ½gt² so that it compares with y = mx + c."
+      ],
+      "why": "A complete answer includes the measurements and how they are made, the graph chosen so that it is a straight line, and the link between the gradient and g. Marks are lost for saying 'use a stopwatch' without commenting on reaction time, or for forgetting the factor of 2."
+    }
+  ]
+}

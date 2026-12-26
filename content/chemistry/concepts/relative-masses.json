@@ -1,0 +1,274 @@
+{
+  "id": "relative-masses",
+  "title": "Relative atomic, molecular and formula mass",
+  "level": "igcse",
+  "summary": "Find the relative atomic mass of an element, calculate the relative formula mass of any compound including those with brackets and water of crystallisation, and work out the percentage by mass of an element.",
+  "sections": [
+    {
+      "heading": "Relative atomic mass, Ar",
+      "body": "Atoms are far too light to weigh in grams, so chemists compare them with a standard. The standard is the carbon-12 atom, and one unit of mass is defined as one twelfth of the mass of a carbon-12 atom. The **relative atomic mass**, Ar, of an element says how many times heavier an average atom of that element is than this unit. Carbon is 12, oxygen is 16 and magnesium is 24, so a magnesium atom is twice as heavy as a carbon atom.\n\nBecause Ar is a comparison of two masses, it is a pure number with no unit. In the Periodic Table each element has two numbers. The smaller whole number is the atomic number (the number of protons) and the larger number is the relative atomic mass. In an exam the Ar values you need are printed on the paper, but you must pick the right number: for chlorine, 17 is the atomic number and 35.5 is the Ar."
+    },
+    {
+      "heading": "Relative molecular mass and relative formula mass",
+      "body": "The **relative formula mass**, Mr, of a substance is found by adding the relative atomic masses of all the atoms shown in its formula. For a simple molecule it is often called the relative molecular mass, and for an ionic or giant compound it is called the relative formula mass, but the calculation is identical and the symbol Mr is used for both.\n\nMethod: write the formula, count how many atoms of each element it contains, multiply each Ar by its count and add the results. For water, H₂O: (2 × 1) + 16 = 18. For carbon dioxide, CO₂: 12 + (2 × 16) = 44. For magnesium chloride, MgCl₂: 24 + (2 × 35.5) = 95. Mr has no unit. The mass of one mole in grams, the molar mass, has the same number but the unit g/mol."
+    },
+    {
+      "heading": "Formulae with brackets",
+      "body": "A number written after a bracket multiplies every atom inside it. In ammonium sulfate, (NH₄)₂SO₄, the 2 applies to both the N and the four H, so the formula contains 2 N atoms, 8 H atoms, 1 S atom and 4 O atoms.\n\nThe safest method is to list the atoms first, then calculate: 2 × 14 = 28 for nitrogen, 8 × 1 = 8 for hydrogen, 32 for sulfur and 4 × 16 = 64 for oxygen. The total is 28 + 8 + 32 + 64 = 132. Writing the count of each element before you start catches the two usual errors: ignoring the bracket and forgetting the small number on an atom inside it."
+    },
+    {
+      "heading": "Hydrated salts and water of crystallisation",
+      "body": "Many salts form crystals that contain water molecules as part of the crystal structure. This is called **water of crystallisation**, and the salt is **hydrated**. A salt with no water of crystallisation is **anhydrous**. In the formula CuSO₄·5H₂O, the dot means \"combined with\": each CuSO₄ has 5 water molecules with it. It does not mean multiply.\n\nTo find Mr, work out the Mr of the salt, work out the Mr of the water and multiply that by the number in front of it, then add the two. For CuSO₄·5H₂O: CuSO₄ is 64 + 32 + (4 × 16) = 160, and 5H₂O is 5 × 18 = 90, so Mr = 250. Blue hydrated copper(II) sulfate loses its water on heating to give white anhydrous copper(II) sulfate."
+    },
+    {
+      "heading": "Percentage by mass of an element in a compound",
+      "body": "The percentage of an element in a compound shows how much of the compound's mass is that element. Use:\n\n**percentage by mass = (Ar × number of atoms of the element in the formula ÷ Mr of the compound) × 100**\n\nFor iron in Fe₂O₃, the mass of iron in the formula is 2 × 56 = 112 and Mr = 160, so the iron is 112 ÷ 160 × 100 = 70%. The percentages of all the elements in a compound add up to 100%, which is a handy check.\n\nThis idea is used to compare fertilisers (how much nitrogen per 100 g?) and ores (how much metal per 100 g?). It is the ratio of mass that matters, not the number of atoms: a compound with more nitrogen atoms can have a lower percentage of nitrogen if the rest of the formula is heavy."
+    },
+    {
+      "heading": "Why some Ar values are not whole numbers",
+      "body": "Atoms of the same element can have different numbers of neutrons. These are **isotopes**, and they have different masses. The relative atomic mass is a weighted average of the masses of all the isotopes, taking account of how much of each there is.\n\nChlorine is 75% ³⁵Cl and 25% ³⁷Cl. The average is (75 × 35 + 25 × 37) ÷ 100 = 35.5. No single chlorine atom has a mass of 35.5; that value is the average for a typical mixture of atoms. This is why the Ar of chlorine is 35.5, and why you must use that value in calculations.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Relative formula mass with a bracket",
+      "problem": "Calculate the relative formula mass of aluminium sulfate, Al₂(SO₄)₃. (Ar: Al = 27, S = 32, O = 16)",
+      "steps": [
+        "Count the atoms: Al 2, S 3, O 3 × 4 = 12",
+        "Al: 2 × 27 = 54; S: 3 × 32 = 96; O: 12 × 16 = 192",
+        "Mr = 54 + 96 + 192 = 342"
+      ],
+      "answer": "342"
+    },
+    {
+      "title": "A hydrated salt",
+      "problem": "Calculate the relative formula mass of hydrated copper(II) sulfate, CuSO₄·5H₂O, and the percentage of water in it. (Ar: Cu = 64, S = 32, O = 16, H = 1)",
+      "steps": [
+        "Mr of CuSO₄ = 64 + 32 + (4 × 16) = 160",
+        "Mr of 5H₂O = 5 × [(2 × 1) + 16] = 5 × 18 = 90",
+        "Mr of CuSO₄·5H₂O = 160 + 90 = 250",
+        "Percentage of water = 90 ÷ 250 × 100 = 36%"
+      ],
+      "answer": "Mr = 250; 36% water"
+    },
+    {
+      "title": "Percentage by mass of an element",
+      "problem": "Calculate the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃. (Ar: N = 14, H = 1, O = 16)",
+      "steps": [
+        "Mr of NH₄NO₃ = 14 + (4 × 1) + 14 + (3 × 16) = 80",
+        "There are 2 nitrogen atoms in the formula (one in NH₄⁺ and one in NO₃⁻): 2 × 14 = 28",
+        "Percentage of N = 28 ÷ 80 × 100 = 35%"
+      ],
+      "answer": "35%"
+    }
+  ],
+  "mistakes": [
+    "Ignoring the number after a bracket, so that (NH₄)₂SO₄ is calculated as 14 + 4 + 32 + 64 = 114. → The 2 multiplies everything inside the bracket. List the atoms first: 2 N, 8 H, 1 S, 4 O.",
+    "Reading the dot in CuSO₄·5H₂O as a multiplication sign, giving 160 × 90. → The dot means \"combined with\". Work out the salt and the water separately and add them.",
+    "Using the atomic number (the smaller number in the Periodic Table) instead of the relative atomic mass. → The Ar is the larger number. Chlorine is 17 and 35.5, and 35.5 is the Ar.",
+    "Writing a unit such as g after a relative mass. → Ar and Mr have no unit because they are ratios. Only the molar mass has a unit, g/mol.",
+    "Using the Ar of one atom when the formula has two, for example calculating nitrogen in NH₄NO₃ as 14 ÷ 80. → Multiply the Ar by the number of atoms of that element in the whole formula."
+  ],
+  "glossary": [
+    {
+      "term": "relative atomic mass (Ar)",
+      "definition": "The average mass of an atom of an element compared with one twelfth of the mass of a carbon-12 atom.",
+      "markScheme": "Mention the average mass of the atoms compared with 1/12 of carbon-12. It has no unit. Do not give it as a mass in grams."
+    },
+    {
+      "term": "relative formula mass (Mr)",
+      "definition": "The sum of the relative atomic masses of all the atoms in the formula.",
+      "markScheme": "Use \"sum of the Ar values of all the atoms in the formula\". Mr has no unit, so adding g loses the mark."
+    },
+    {
+      "term": "water of crystallisation",
+      "definition": "Water molecules that are chemically part of the crystal structure of a hydrated salt.",
+      "markScheme": "Say the water is part of the crystal structure, in a fixed ratio. \"Water that the crystal is wet with\" is wrong."
+    },
+    {
+      "term": "anhydrous",
+      "definition": "Containing no water of crystallisation.",
+      "markScheme": "Say \"contains no water of crystallisation\". \"Dry\" alone is not enough."
+    },
+    {
+      "term": "isotopes",
+      "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "markScheme": "State the same number of protons (same element) and a different number of neutrons. Writing \"different mass\" without neutrons is incomplete."
+    }
+  ],
+  "questions": [
+    {
+      "id": "relative-masses-01",
+      "type": "mcq",
+      "q": "What is the relative formula mass of ammonium sulfate, (NH₄)₂SO₄? (Ar: N = 14, H = 1, S = 32, O = 16)",
+      "options": ["84", "114", "126", "132"],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "(NH₄)₂SO₄ contains 2 N, 8 H, 1 S and 4 O: 28 + 8 + 32 + 64 = 132. Choosing 114 ignores the 2 outside the bracket, 126 forgets the 4 on the hydrogen, and 84 forgets the 4 on the oxygen."
+    },
+    {
+      "id": "relative-masses-02",
+      "type": "mcq",
+      "q": "The Periodic Table shows chlorine with the numbers 17 and 35.5. Which number is the relative atomic mass of chlorine?",
+      "options": ["17", "35.5", "18.5", "52.5"],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The larger number, 35.5, is the relative atomic mass. The 17 is the atomic number (the number of protons). The values 18.5 and 52.5 come from subtracting or adding the two numbers, which has no meaning here."
+    },
+    {
+      "id": "relative-masses-03",
+      "type": "mcq",
+      "q": "What is the relative formula mass of hydrated copper(II) sulfate, CuSO₄·5H₂O? (Ar: Cu = 64, S = 32, O = 16, H = 1)",
+      "options": ["160", "178", "250", "800"],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "CuSO₄ is 160 and 5H₂O is 5 × 18 = 90, so Mr = 250. Choosing 160 forgets the water, 178 adds only one water molecule, and 800 multiplies the whole salt by 5 instead of adding five waters."
+    },
+    {
+      "id": "relative-masses-04",
+      "type": "mcq",
+      "q": "Which fertiliser contains the greatest percentage of nitrogen by mass? (Ar: H = 1, C = 12, N = 14, O = 16, S = 32, K = 39)",
+      "options": ["Urea, CO(NH₂)₂", "Ammonium nitrate, NH₄NO₃", "Ammonium sulfate, (NH₄)₂SO₄", "Potassium nitrate, KNO₃"],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Urea is 28 ÷ 60 = 46.7% nitrogen, ammonium nitrate is 28 ÷ 80 = 35.0%, ammonium sulfate is 28 ÷ 132 = 21.2% and potassium nitrate is 14 ÷ 101 = 13.9%. Ammonium nitrate is tempting because it is well known as a nitrogen fertiliser, but urea has the lighter formula for the same two nitrogen atoms."
+    },
+    {
+      "id": "relative-masses-05",
+      "type": "mcq",
+      "q": "The relative atomic mass of chlorine is 35.5. Which statement explains why it is not a whole number?",
+      "options": [
+        "Chlorine atoms contain half a neutron",
+        "Chlorine is a diatomic molecule, so its mass is shared between two atoms",
+        "Chlorine is a mixture of isotopes and the Ar is the average mass of its atoms",
+        "The value is rounded to the nearest half to make calculations easier"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "mcq",
+      "why": "Chlorine contains atoms with 18 and 20 neutrons (³⁵Cl and ³⁷Cl), and the Ar is the weighted average. No atom has a mass of 35.5. The molecule Cl₂ does not change the Ar of one atom."
+    },
+    {
+      "id": "relative-masses-06",
+      "type": "numeric",
+      "q": "Calculate the relative formula mass of magnesium nitrate, Mg(NO₃)₂. (Ar: Mg = 24, N = 14, O = 16)",
+      "answer": 148,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Atoms: Mg 1, N 2, O 6",
+        "Mr = 24 + (2 × 14) + (6 × 16)",
+        "Mr = 24 + 28 + 96 = 148"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["The 2 outside the bracket multiplies N and all three O atoms.", "Write the number of atoms of each element before you multiply by Ar."],
+      "why": "The bracket gives 2 nitrogen and 6 oxygen atoms. Forgetting the bracket gives 24 + 14 + 48 = 86."
+    },
+    {
+      "id": "relative-masses-07",
+      "type": "numeric",
+      "q": "Calculate the percentage by mass of iron in iron(III) oxide, Fe₂O₃. Give your answer as a percentage. (Ar: Fe = 56, O = 16)",
+      "answer": 70,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Mr of Fe₂O₃ = (2 × 56) + (3 × 16) = 160",
+        "Mass of iron in the formula = 2 × 56 = 112",
+        "Percentage of iron = 112 ÷ 160 × 100 = 70%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Work out Mr first.", "There are two iron atoms in the formula."],
+      "why": "Two iron atoms contribute 112 to the 160 total. Using one Ar of 56 gives 35%, which is the slip of not multiplying by the number of iron atoms."
+    },
+    {
+      "id": "relative-masses-08",
+      "type": "numeric",
+      "q": "Calculate the percentage by mass of water in hydrated sodium carbonate, Na₂CO₃·10H₂O. Give your answer as a percentage to 3 significant figures. (Ar: Na = 23, C = 12, O = 16, H = 1)",
+      "answer": 62.937,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of Na₂CO₃ = (2 × 23) + 12 + (3 × 16) = 106",
+        "Mr of 10H₂O = 10 × 18 = 180",
+        "Mr of Na₂CO₃·10H₂O = 106 + 180 = 286",
+        "Percentage of water = 180 ÷ 286 × 100 = 62.9%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Add the Mr of the salt and the Mr of ten water molecules to get the total.", "Divide the mass of the water by the total Mr."],
+      "why": "Most of the mass of washing soda crystals is water. The water is 180 of the 286 in the formula. Dividing 180 by 106 instead of 286 is the slip to avoid."
+    },
+    {
+      "id": "relative-masses-09",
+      "type": "numeric",
+      "q": "A sample of boron contains 20% of atoms of mass 10 and 80% of atoms of mass 11. Calculate the relative atomic mass of boron. Give your answer to 3 significant figures.",
+      "answer": 10.8,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Ar = (20 × 10 + 80 × 11) ÷ 100",
+        "Ar = (200 + 880) ÷ 100",
+        "Ar = 10.8"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Multiply each mass by its percentage, add them and divide by 100."],
+      "why": "The Ar is a weighted average, so it is closer to 11 because most atoms have mass 11. A simple average of 10 and 11 gives 10.5, which ignores the abundances."
+    },
+    {
+      "id": "relative-masses-10",
+      "type": "short",
+      "q": "Explain the difference between the relative formula mass (Mr) of carbon dioxide and the molar mass of carbon dioxide.",
+      "marks": 2,
+      "points": [
+        { "text": "Mr is found by adding the relative atomic masses of all the atoms in the formula (44), and it has no unit.", "any": ["sum", "adding", "add", "no unit", "ratio", "relative"] },
+        { "text": "Molar mass is the mass of one mole of the substance in grams, 44 g/mol (numerically equal to Mr).", "any": ["g/mol", "one mole", "1 mole", "per mole", "grams"] }
+      ],
+      "model": "The relative formula mass is the sum of the relative atomic masses of the atoms in the formula, 44, and has no unit. The molar mass is the mass of one mole of carbon dioxide, which is 44 g/mol, so the number is the same but the molar mass has a unit.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The two numbers are equal, but they mean different things: Mr is a relative ratio with no unit, and the molar mass is a real mass in grams for one mole."
+    },
+    {
+      "id": "relative-masses-11",
+      "type": "short",
+      "q": "Describe how to calculate the percentage by mass of nitrogen in a compound from its formula and the relative atomic masses.",
+      "marks": 3,
+      "points": [
+        { "text": "Work out the relative formula mass of the compound by adding the Ar of all the atoms in the formula.", "any": ["mr", "relative formula mass", "add", "sum"] },
+        { "text": "Multiply the Ar of nitrogen by the number of nitrogen atoms in the formula.", "any": ["number of", "multiply", "times", "×"] },
+        { "text": "Divide the mass of nitrogen by the Mr of the compound and multiply by 100.", "any": ["divide", "÷", "100", "/"] }
+      ],
+      "model": "Add up the relative atomic masses of every atom in the formula to get the Mr. Multiply the Ar of nitrogen by the number of nitrogen atoms in the formula. Divide this by the Mr and multiply by 100 to get the percentage.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three steps earn the three marks. The commonest slip is to use the Ar of one nitrogen atom when the formula contains more than one."
+    }
+  ]
+}

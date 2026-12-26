@@ -1,0 +1,390 @@
+{
+  "id": "a2-redox-titrations",
+  "title": "Redox titrations",
+  "level": "a2",
+  "summary": "Carry out and interpret manganate(VII), dichromate(VI) and iodine-thiosulfate titrations, and use titration data to find concentrations, percentage composition and formulae.",
+  "sections": [
+    {
+      "heading": "How a redox titration works",
+      "body": "A redox titration finds the concentration of an oxidising or reducing agent by reacting it with a standard solution of a reagent that does the opposite job. The end-point is the moment when the two have reacted in exactly the ratio of the balanced equation, and it is recognised by a colour change. The calculation is the same as for an acid-base titration, with one extra step: the mole ratio must come from a balanced redox equation, which you build from half-equations.\n\nThe half-equations you need are:\n\n- MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (purple to almost colourless)\n- Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (orange to green)\n- Fe²⁺ → Fe³⁺ + e⁻\n- C₂O₄²⁻ → 2CO₂ + 2e⁻\n- H₂O₂ → O₂ + 2H⁺ + 2e⁻\n- I₂ + 2e⁻ → 2I⁻ and 2S₂O₃²⁻ → S₄O₆²⁻ + 2e⁻\n\nCombine the equations so that the electrons cancel. The coefficients in the final equation are the mole ratio, for example 1 MnO₄⁻ to 5 Fe²⁺."
+    },
+    {
+      "heading": "Manganate(VII) titrations",
+      "body": "Potassium manganate(VII) is a strong oxidising agent (E° = +1.51 V) and is **self-indicating**. The purple MnO₄⁻ ions are reduced to Mn²⁺, which is nearly colourless, so while there is any reducing agent left the purple colour of each drop disappears. The end-point is the first **permanent faint pink** colour, which stays for about 30 seconds after the last drop. The manganate(VII) solution is put in the burette. Because it is so dark, the top of the meniscus is read.\n\nThe reaction needs plenty of H⁺, so the flask is acidified with **dilute sulfuric acid** in excess. If there is too little acid, brown solid manganese(IV) oxide forms and the end-point is hard to see. Dilute hydrochloric acid is not used because manganate(VII) oxidises chloride ions to chlorine, which uses extra MnO₄⁻ and makes the titre too large. Dilute nitric acid is not used because it is itself an oxidising agent and could oxidise the reducing agent. The three standard reactions are:\n\n- With iron(II): MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O (mole ratio 1 : 5)\n- With ethanedioate: 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O (mole ratio 2 : 5)\n- With hydrogen peroxide: 2MnO₄⁻ + 6H⁺ + 5H₂O₂ → 2Mn²⁺ + 5O₂ + 8H₂O (mole ratio 2 : 5)\n\nThe ethanedioate titration is carried out with the solution warmed to about 60 to 70 °C, because the reaction is slow at the start. After a few drops have reacted, the Mn²⁺ that forms acts as a catalyst (an example of autocatalysis) and the colour of later drops disappears quickly."
+    },
+    {
+      "heading": "Dichromate(VI) titrations",
+      "body": "Acidified potassium dichromate(VI) is a weaker oxidising agent than manganate(VII) (E° = +1.33 V), but it has some advantages. It is available in a very pure form that does not absorb water, so a standard solution can be made up exactly by weighing, and the solution is stable for a long time. It does not oxidise chloride ions under the conditions of the titration, so hydrochloric acid can be used.\n\nThe reaction with iron(II) is Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. The mole ratio is 1 : 6, not 1 : 5, and this is a very common source of errors.\n\nDichromate(VI) is not self-indicating, because the change from orange to green is hard to see precisely. A **redox indicator**, such as barium diphenylamine sulfonate, is added. It changes colour sharply at the end-point when the first trace of excess dichromate oxidises it. The titration is therefore less convenient than the manganate(VII) method, and a good answer states why an indicator is needed."
+    },
+    {
+      "heading": "Iodine-thiosulfate titrations",
+      "body": "Many oxidising agents cannot be titrated directly, because there is no sharp colour change. Instead, they are reacted with an excess of potassium iodide, which they oxidise to iodine. The iodine that is liberated is then titrated with a standard solution of sodium thiosulfate, Na₂S₂O₃. The amount of iodine formed is proportional to the amount of the oxidising agent present, so the two-stage method measures the oxidising agent indirectly.\n\nThe thiosulfate step is always I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻, a ratio of 1 mol of iodine to 2 mol of thiosulfate. The first stage depends on what is being measured, but the iodine amount follows from the equation:\n\n- Copper(II) ions: 2Cu²⁺ + 4I⁻ → 2CuI + I₂, so Cu²⁺ : S₂O₃²⁻ is 1 : 1\n- Chlorate(I) (hypochlorite) in bleach: ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O, so ClO⁻ : S₂O₃²⁻ is 1 : 2\n\nIodine in the flask is yellow-brown, which fades as thiosulfate is added. When the colour is a pale straw yellow, near the end-point, a few drops of **starch solution** are added. This gives an intense blue-black colour in the presence of iodine, and the end-point is the sharp change from blue-black to colourless. Starch is added late because, if a large amount of iodine is present, the starch-iodine complex forms in quantity and releases its iodine slowly, so the end-point becomes unclear. With copper(II), the precipitate of copper(I) iodide is cream or white, so the end-point colour change is from blue-black to a cream suspension."
+    },
+    {
+      "heading": "Calculating results from titration data",
+      "body": "Use the same sequence each time, writing each line:\n\n- Calculate the mean titre from concordant results, which agree to within 0.10 cm³. Ignore a rough or outlying titre.\n- Moles of titrant = concentration × volume in dm³ (titre ÷ 1000).\n- Moles of the substance in the flask = moles of titrant × the mole ratio from the balanced equation.\n- Scale up if only an aliquot was titrated: a 25.0 cm³ sample taken from a 250.0 cm³ solution represents one tenth, so multiply by 10.\n- Convert to concentration, mass (n × Ar or Mr) or percentage by mass.\n\n**Formula from titration data.** If a hydrated compound, such as H₂C₂O₄·xH₂O, is titrated, find the moles of the anion in a known mass, calculate the molar mass (mass ÷ moles), and subtract the mass of the anhydrous part to find the mass of water, then divide by 18.0 to find x. The result should be close to a whole number.\n\n**Uncertainty.** A burette reading has an uncertainty of ±0.05 cm³, and a titre involves two readings, so the uncertainty is ±0.10 cm³. For a titre of 20.00 cm³, this is 0.10 ÷ 20.00 × 100 = 0.5%. Reducing this uncertainty means using a larger titre, for example by using a more dilute titrant. Common practical errors include forgetting to remove the funnel from the burette, leaving an air bubble in the tip, and adding too little acid."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Percentage of iron in a tablet using manganate(VII)",
+      "problem": "A 1.20 g iron(II) tablet is crushed and dissolved in dilute sulfuric acid, and the solution is made up to 250.0 cm³. A 25.0 cm³ sample requires 14.35 cm³ of 0.0100 mol dm⁻³ potassium manganate(VII) solution. Calculate the percentage of iron by mass in the tablet. (Ar: Fe = 55.8)",
+      "steps": [
+        "n(MnO₄⁻) = 0.0100 × 14.35 ÷ 1000 = 1.435 × 10⁻⁴ mol",
+        "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, so n(Fe²⁺) in 25.0 cm³ = 5 × 1.435 × 10⁻⁴ = 7.175 × 10⁻⁴ mol",
+        "In the whole 250.0 cm³: 7.175 × 10⁻⁴ × 10 = 7.175 × 10⁻³ mol",
+        "Mass of iron = 7.175 × 10⁻³ × 55.8 = 0.4004 g",
+        "Percentage = 0.4004 ÷ 1.20 × 100 = 33.4%"
+      ],
+      "answer": "33.4% iron by mass"
+    },
+    {
+      "title": "Concentration of hydrogen peroxide",
+      "problem": "10.0 cm³ of a hydrogen peroxide solution is diluted to 250.0 cm³. A 25.0 cm³ sample of the diluted solution is acidified and titrated with 0.0200 mol dm⁻³ potassium manganate(VII), and requires 21.60 cm³. Calculate the concentration of the original solution in mol dm⁻³ and in g dm⁻³. (Ar: H = 1.0, O = 16.0)",
+      "steps": [
+        "n(MnO₄⁻) = 0.0200 × 21.60 ÷ 1000 = 4.32 × 10⁻⁴ mol",
+        "2MnO₄⁻ + 6H⁺ + 5H₂O₂ → 2Mn²⁺ + 5O₂ + 8H₂O, so n(H₂O₂) = 4.32 × 10⁻⁴ × 5 ÷ 2 = 1.08 × 10⁻³ mol",
+        "Concentration of the diluted solution = 1.08 × 10⁻³ ÷ 0.0250 = 0.0432 mol dm⁻³",
+        "The dilution was 250.0 ÷ 10.0 = 25 times, so the original concentration = 0.0432 × 25 = 1.08 mol dm⁻³",
+        "Mr(H₂O₂) = 34.0, so the concentration is 1.08 × 34.0 = 36.7 g dm⁻³"
+      ],
+      "answer": "1.08 mol dm⁻³ (36.7 g dm⁻³)"
+    },
+    {
+      "title": "Copper in brass by iodine-thiosulfate titration",
+      "problem": "A 0.850 g sample of brass is dissolved and the solution made up to 250.0 cm³. Excess potassium iodide is added to a 25.0 cm³ sample, and the iodine liberated requires 17.45 cm³ of 0.0500 mol dm⁻³ sodium thiosulfate solution. Calculate the percentage of copper in the brass. (Ar: Cu = 63.5)",
+      "steps": [
+        "n(S₂O₃²⁻) = 0.0500 × 17.45 ÷ 1000 = 8.725 × 10⁻⁴ mol",
+        "2Cu²⁺ + 4I⁻ → 2CuI + I₂ and I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻, so n(Cu²⁺) = n(S₂O₃²⁻) = 8.725 × 10⁻⁴ mol in 25.0 cm³",
+        "In 250.0 cm³: 8.725 × 10⁻⁴ × 10 = 8.725 × 10⁻³ mol",
+        "Mass of copper = 8.725 × 10⁻³ × 63.5 = 0.554 g",
+        "Percentage = 0.554 ÷ 0.850 × 100 = 65.2%"
+      ],
+      "answer": "65.2% copper"
+    }
+  ],
+  "mistakes": [
+    "Using the wrong mole ratio, such as 1 : 1 for manganate(VII) and iron(II), or 1 : 5 for dichromate(VI) and iron(II). → Write the balanced equation. MnO₄⁻ : Fe²⁺ is 1 : 5, Cr₂O₇²⁻ : Fe²⁺ is 1 : 6, MnO₄⁻ : C₂O₄²⁻ is 2 : 5 and I₂ : S₂O₃²⁻ is 1 : 2.",
+    "Forgetting to scale up from the 25.0 cm³ sample to the whole 250.0 cm³ solution. → The sample is only a fraction (one tenth) of the volume. Multiply the moles by 250.0 ÷ 25.0 before finding the mass or percentage.",
+    "Using hydrochloric acid, or too little acid, in a manganate(VII) titration. → Use an excess of dilute sulfuric acid. Hydrochloric acid is oxidised to chlorine by manganate(VII) and so gives a titre that is too large, while too little acid forms brown MnO₂.",
+    "Adding starch at the start of an iodine-thiosulfate titration. → Add it only when the iodine colour has faded to pale yellow, near the end-point. Early addition gives a complex that releases its iodine slowly, so the end-point is unclear.",
+    "Reading the bottom of the meniscus for a manganate(VII) solution, or stopping at the first transient pink. → The solution is dark, so read the top of the meniscus. The end-point is the first pink that persists for about 30 seconds.",
+    "Averaging all titres including the rough one. → Use only concordant titres, within 0.10 cm³ of each other, and calculate their mean."
+  ],
+  "glossary": [
+    {
+      "term": "self-indicating",
+      "definition": "A reagent that signals the end-point of the titration by its own colour change, so that no separate indicator is needed.",
+      "markScheme": "For manganate(VII): the purple MnO₄⁻ is decolourised as it is reduced to Mn²⁺, and the end-point is the first permanent pink colour. State the colour before and after."
+    },
+    {
+      "term": "end-point",
+      "definition": "The point in a titration at which the indicator changes colour, taken as the point where the reactants have been added in the ratio of the balanced equation.",
+      "markScheme": "Give the colour change that is observed. Do not use the end-point as a synonym for the moment 'the reaction stops'."
+    },
+    {
+      "term": "concordant titres",
+      "definition": "Titration results that agree with each other to within 0.10 cm³.",
+      "markScheme": "Say 'within 0.10 cm³'. The mean is calculated from concordant values only."
+    },
+    {
+      "term": "standard solution",
+      "definition": "A solution whose concentration is accurately known, made by dissolving a weighed mass of a pure substance and making it up to a known volume.",
+      "markScheme": "Mention a known concentration, a precisely weighed pure solid, and a volumetric flask. Potassium dichromate(VI) can be used because it is pure and stable."
+    },
+    {
+      "term": "aliquot",
+      "definition": "A measured portion of a solution, for example 25.0 cm³, taken for titration from a larger volume.",
+      "markScheme": "State the volume and use a pipette. Remember to scale the moles up by the ratio of the total volume to the aliquot volume."
+    },
+    {
+      "term": "redox indicator",
+      "definition": "A substance that changes colour when it is oxidised or reduced at a particular electrode potential, used when the titrant is not self-indicating.",
+      "markScheme": "Say that it changes colour at the end-point, when the first excess of oxidant or reductant is present. Dichromate(VI) titrations need one."
+    }
+  ],
+  "practical": {
+    "title": "Titration of an iron(II) solution against potassium manganate(VII)",
+    "steps": [
+      {
+        "do": "Dissolve the weighed iron tablet in about 100 cm³ of dilute sulfuric acid, transfer it with rinsings to a 250.0 cm³ volumetric flask, make up to the mark with distilled water and mix well.",
+        "why": "Sulfuric acid keeps the iron(II) from being oxidised by air and supplies H⁺ for the later reaction. Rinsing makes sure that all the iron is transferred."
+      },
+      {
+        "do": "Pipette 25.0 cm³ of the solution into a conical flask and add about 20 cm³ of dilute sulfuric acid.",
+        "why": "An excess of acid is needed so that MnO₄⁻ is reduced to Mn²⁺ and not to brown manganese(IV) oxide."
+      },
+      {
+        "do": "Rinse the burette with the manganate(VII) solution, fill it, and run some out to fill the tip. Record the top of the meniscus.",
+        "why": "Rinsing prevents dilution of the titrant. The solution is dark, so the bottom of the meniscus cannot be seen."
+      },
+      {
+        "do": "Titrate, swirling the flask, until one drop gives a pink colour that persists for 30 seconds. Do a rough titration first, and then add the titrant drop by drop near the end-point.",
+        "why": "The permanent pink shows the first excess of MnO₄⁻. The rough titration saves time and avoids overshooting."
+      },
+      {
+        "do": "Repeat until two titres agree to within 0.10 cm³, then calculate the mean of the concordant titres.",
+        "why": "Concordant results show that the end-point has been judged consistently and that random errors are small."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-redox-titrations-01",
+      "type": "mcq",
+      "q": "Why is dilute sulfuric acid used, instead of dilute hydrochloric acid, to acidify the flask in a titration of iron(II) ions with potassium manganate(VII)?",
+      "options": [
+        "Hydrochloric acid is too weak to supply the 8 mol of H⁺ needed",
+        "Chloride ions would precipitate Mn²⁺ as manganese(II) chloride",
+        "Chloride ions would be oxidised by manganate(VII), so extra MnO₄⁻ would be used and the titre would be too large",
+        "Hydrochloric acid would react with Fe²⁺ to form iron(II) chloride before the titration"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "E°(MnO₄⁻/Mn²⁺) = +1.51 V is greater than E°(Cl₂/Cl⁻) = +1.36 V, so manganate(VII) oxidises chloride to chlorine as well, and the titre is too large. Hydrochloric acid is a strong acid, and iron(II) chloride and manganese(II) chloride are both soluble, so none of the other explanations works."
+    },
+    {
+      "id": "a2-redox-titrations-02",
+      "type": "numeric",
+      "q": "A 25.0 cm³ sample of iron(II) sulfate solution, acidified with excess dilute sulfuric acid, requires 22.40 cm³ of 0.0200 mol dm⁻³ potassium manganate(VII) for complete reaction. Calculate the concentration of the iron(II) sulfate solution in mol dm⁻³.",
+      "answer": 0.0896,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(MnO₄⁻) = 0.0200 × 22.40 ÷ 1000 = 4.48 × 10⁻⁴ mol",
+        "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, so n(Fe²⁺) = 5 × 4.48 × 10⁻⁴ = 2.24 × 10⁻³ mol",
+        "[Fe²⁺] = 2.24 × 10⁻³ ÷ 0.0250 = 0.0896 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The ratio of 1 : 5 is the key step. Treating the reaction as 1 : 1 would give a concentration of 0.0179 mol dm⁻³, which is five times too small.",
+      "hints": [
+        "Find the moles of manganate(VII) first.",
+        "Use the 1 : 5 ratio from the equation."
+      ]
+    },
+    {
+      "id": "a2-redox-titrations-03",
+      "type": "mcq",
+      "q": "In the titration of ethanedioate ions with acidified manganate(VII) ions, what is the mole ratio n(MnO₄⁻) : n(C₂O₄²⁻)?",
+      "options": [
+        "2 : 5",
+        "1 : 5",
+        "5 : 2",
+        "1 : 2"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Each MnO₄⁻ gains 5 electrons and each C₂O₄²⁻ loses 2, so the lowest common multiple is 10 electrons: 2 MnO₄⁻ react with 5 C₂O₄²⁻. The ratio of 1 : 5 comes from the iron(II) reaction, where each Fe²⁺ loses only 1 electron, and 5 : 2 is the ratio the wrong way round."
+    },
+    {
+      "id": "a2-redox-titrations-04",
+      "type": "numeric",
+      "q": "A 25.0 cm³ sample of acidified iron(II) solution is titrated with 0.0170 mol dm⁻³ potassium dichromate(VI) solution. The mean titre is 21.50 cm³. The equation is Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. Calculate the concentration of Fe²⁺ in mol dm⁻³.",
+      "answer": 0.08772,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(Cr₂O₇²⁻) = 0.0170 × 21.50 ÷ 1000 = 3.655 × 10⁻⁴ mol",
+        "n(Fe²⁺) = 6 × 3.655 × 10⁻⁴ = 2.193 × 10⁻³ mol",
+        "[Fe²⁺] = 2.193 × 10⁻³ ÷ 0.0250 = 0.0877 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The ratio is 1 : 6, not 1 : 5. Using 5 would give 0.0731 mol dm⁻³, which comes from confusing dichromate(VI) with manganate(VII).",
+      "hints": [
+        "Use the 1 : 6 ratio from the equation given."
+      ]
+    },
+    {
+      "id": "a2-redox-titrations-05",
+      "type": "numeric",
+      "q": "A 1.50 g iron tablet is dissolved in dilute sulfuric acid and made up to 250.0 cm³. A 25.0 cm³ sample requires 19.45 cm³ of 0.0100 mol dm⁻³ potassium manganate(VII). Calculate the percentage by mass of iron in the tablet. (Ar: Fe = 55.8)",
+      "answer": 36.177,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(MnO₄⁻) = 0.0100 × 19.45 ÷ 1000 = 1.945 × 10⁻⁴ mol",
+        "n(Fe²⁺) in 25.0 cm³ = 5 × 1.945 × 10⁻⁴ = 9.725 × 10⁻⁴ mol, so in 250.0 cm³ it is 9.725 × 10⁻³ mol",
+        "Mass of Fe = 9.725 × 10⁻³ × 55.8 = 0.5427 g",
+        "Percentage = 0.5427 ÷ 1.50 × 100 = 36.2%"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Three conversions are needed: the 1 : 5 ratio, the factor of 10 from the sample to the whole solution, and the final division by the tablet mass. Omitting the factor of 10 gives 3.62%, which is far too small for an iron tablet.",
+      "hints": [
+        "Remember that only 25.0 cm³ of the 250.0 cm³ was titrated.",
+        "Percentage = mass of iron ÷ mass of tablet × 100."
+      ]
+    },
+    {
+      "id": "a2-redox-titrations-06",
+      "type": "mcq",
+      "q": "In an iodine-thiosulfate titration, at which point should the starch solution be added, and why?",
+      "options": [
+        "At the very start, so that the first trace of iodine is detected immediately",
+        "After the solution has turned colourless, to confirm that all the iodine has been used",
+        "When the solution is still dark brown, so that the starch can be reduced to give a sharper change",
+        "When the solution has faded to pale yellow, near the end-point, because too much iodine at an earlier stage forms a complex that releases iodine slowly"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Starch is added once the iodine colour is pale, so that the blue-black complex forms only when little iodine is left and then disappears sharply at the end-point. Adding it early binds a large amount of iodine, which is released only slowly and spoils the end-point. Starch is not a reducing agent and cannot confirm the end-point once the solution has gone colourless."
+    },
+    {
+      "id": "a2-redox-titrations-07",
+      "type": "mcq",
+      "q": "A student rinses the burette with distilled water, and not with the potassium manganate(VII) solution, before filling it. The titration is otherwise carried out correctly. What is the effect on the concentration of iron(II) calculated from the titre?",
+      "options": [
+        "It is too low, because the diluted titrant has fewer moles of MnO₄⁻ in each cm³",
+        "It is too high, because the diluted titrant means a larger titre is needed, and the calculation assumes the stated concentration",
+        "It is unaffected, because the end-point is still reached when MnO₄⁻ and Fe²⁺ react in a 1 : 5 ratio",
+        "It is unaffected, because the burette is not used to measure the iron(II) solution"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Residual water dilutes the permanganate, so the real concentration is lower than the stated value and more volume is needed to reach the end-point. Using the larger titre with the stated concentration overestimates the moles of MnO₄⁻, and so the Fe²⁺. The tempting 'too low' answer correctly says the titrant is weaker, but then links it to the wrong direction of the error."
+    },
+    {
+      "id": "a2-redox-titrations-08",
+      "type": "numeric",
+      "q": "2.52 g of hydrated ethanedioic acid, H₂C₂O₄·xH₂O, is dissolved in water and made up to 250.0 cm³. A 25.0 cm³ sample requires 20.00 cm³ of 0.0400 mol dm⁻³ potassium manganate(VII) solution (acidified) for complete reaction. Calculate the value of x. (Ar: H = 1.0, C = 12.0, O = 16.0)",
+      "answer": 2.0,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "n(MnO₄⁻) = 0.0400 × 20.00 ÷ 1000 = 8.00 × 10⁻⁴ mol",
+        "2MnO₄⁻ : 5C₂O₄²⁻, so n(C₂O₄²⁻) in 25.0 cm³ = 8.00 × 10⁻⁴ × 5 ÷ 2 = 2.00 × 10⁻³ mol; in 250.0 cm³ it is 0.0200 mol",
+        "Mr of the hydrate = 2.52 ÷ 0.0200 = 126.0",
+        "Mr of H₂C₂O₄ = 2.0 + 24.0 + 64.0 = 90.0, so 18x = 126.0 − 90.0 = 36.0 and x = 2"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The moles of ethanedioate give the molar mass of the hydrate, and the difference from the anhydrous Mr is the water. Using a 1 : 1 ratio instead of 2 : 5 would give n = 0.0080 mol, Mr = 315 and a meaningless x of 12.5.",
+      "hints": [
+        "Use the 2 : 5 ratio.",
+        "Mr of hydrate = mass ÷ moles in the whole 250.0 cm³."
+      ]
+    },
+    {
+      "id": "a2-redox-titrations-09",
+      "type": "numeric",
+      "q": "The concentration of sodium chlorate(I), NaClO, in a bleach is found as follows. 10.0 cm³ of the bleach is diluted to 250.0 cm³. To a 25.0 cm³ sample of the diluted solution, excess potassium iodide and dilute acid are added (ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O). The iodine formed is titrated with 0.100 mol dm⁻³ sodium thiosulfate (I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻) and requires 17.60 cm³. Calculate the concentration of NaClO in the original bleach, in mol dm⁻³.",
+      "answer": 0.88,
+      "unit": "mol dm⁻³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(S₂O₃²⁻) = 0.100 × 17.60 ÷ 1000 = 1.760 × 10⁻³ mol",
+        "n(I₂) = 1.760 × 10⁻³ ÷ 2 = 8.80 × 10⁻⁴ mol, and n(ClO⁻) = n(I₂) = 8.80 × 10⁻⁴ mol in the 25.0 cm³ sample",
+        "In the 250.0 cm³ of diluted solution: 8.80 × 10⁻⁴ × 10 = 8.80 × 10⁻³ mol, all of which came from 10.0 cm³ of bleach",
+        "[NaClO] = 8.80 × 10⁻³ ÷ 0.0100 = 0.880 mol dm⁻³"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "There are two ratios (2 mol thiosulfate to 1 mol iodine, then 1 mol iodine to 1 mol ClO⁻) and two scale-ups: multiply by 10 for the aliquot, then divide by the 0.0100 dm³ of bleach that was diluted. Forgetting the dilution and treating the 25.0 cm³ sample as if it were bleach gives 0.0352 mol dm⁻³.",
+      "hints": [
+        "Thiosulfate to iodine, and then iodine to chlorate(I).",
+        "Scale up the aliquot, then divide by the volume of bleach in dm³."
+      ]
+    },
+    {
+      "id": "a2-redox-titrations-10",
+      "type": "short",
+      "q": "Explain why no separate indicator is needed in a titration of iron(II) ions with acidified manganate(VII) ions, and state how the end-point is recognised.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Manganate(VII) is self-indicating: the purple MnO₄⁻ is reduced to almost colourless Mn²⁺ while Fe²⁺ is still present.",
+          "any": [
+            "self-indicating",
+            "own indicator",
+            "purple",
+            "colourless",
+            "decolourised"
+          ]
+        },
+        {
+          "text": "The end-point is the first permanent pale pink (the first excess of MnO₄⁻ that no longer reacts).",
+          "any": [
+            "permanent",
+            "pink",
+            "faint",
+            "first excess",
+            "persists"
+          ]
+        }
+      ],
+      "model": "Manganate(VII) acts as its own indicator. Each drop is decolourised as the purple MnO₄⁻ is reduced to almost colourless Mn²⁺ while iron(II) is still present. At the end-point, the first excess drop turns the solution a permanent pale pink.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Name the colour before and after, and say that the end-point is a permanent colour that stays for about 30 seconds. A common slip is to write 'purple to colourless' as the end-point; that is the colour change of each drop during the titration, and the end-point is when the pink persists."
+    },
+    {
+      "id": "a2-redox-titrations-11",
+      "type": "short",
+      "q": "Describe how the concentration of copper(II) ions in a solution can be found using sodium thiosulfate solution. Include equations.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Add excess potassium iodide to a measured volume of Cu²⁺(aq), which liberates iodine: 2Cu²⁺ + 4I⁻ → 2CuI + I₂.",
+          "any": [
+            "excess",
+            "potassium iodide",
+            "iodide",
+            "2cu",
+            "liberates",
+            "iodine"
+          ]
+        },
+        {
+          "text": "Titrate the iodine with standard sodium thiosulfate: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻, so n(Cu²⁺) = n(S₂O₃²⁻).",
+          "any": [
+            "thiosulfate",
+            "titrate",
+            "i2",
+            "1 : 1",
+            "1:1"
+          ]
+        },
+        {
+          "text": "Add starch when the solution is pale yellow, and the end-point is when the blue-black colour disappears.",
+          "any": [
+            "starch",
+            "pale yellow",
+            "blue-black",
+            "blue black",
+            "colourless"
+          ]
+        }
+      ],
+      "model": "Add excess potassium iodide to a measured volume of the copper(II) solution, which liberates iodine: 2Cu²⁺ + 4I⁻ → 2CuI + I₂. Titrate the iodine against standard sodium thiosulfate solution, I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. When the solution is pale yellow, add starch, and the end-point is the disappearance of the blue-black colour. The moles of Cu²⁺ equal the moles of thiosulfate used.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The method needs the excess iodide with its equation, the thiosulfate titration, and the starch with the colour change. The final point that the ratio is 1 : 1 is the link between the data and the answer."
+    }
+  ]
+}

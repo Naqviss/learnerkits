@@ -1,0 +1,386 @@
+{
+  "id": "phy-nuclear-decay-equations",
+  "title": "Radioactive decay and nuclear equations",
+  "level": "igcse",
+  "summary": "Describe radioactive decay as a random, spontaneous process and balance nuclear equations for alpha, beta and gamma emission by keeping nucleon number and proton number the same on both sides.",
+  "sections": [
+    {
+      "heading": "Unstable nuclei decay at random",
+      "body": "A nucleus with too many neutrons, too few neutrons or simply too many nucleons is unstable. It becomes more stable by **radioactive decay**: it emits alpha, beta or gamma radiation. Two ideas describe how this happens.\n\nDecay is **spontaneous**. Nothing triggers it. It is not affected by temperature, by pressure, by being in a chemical compound or by anything you do to the source, because it depends only on what is happening inside the nucleus.\n\nDecay is **random**. You cannot say when one particular nucleus will decay, or which nucleus in a sample will go next. Each nucleus has a fixed chance of decaying in any given second, and in a large sample this gives a steady, predictable average rate.\n\nThe original nucleus is called the **parent** and the nucleus left after the decay is called the **daughter**. The daughter nucleus may be of a different element, and it may itself be unstable."
+    },
+    {
+      "heading": "Writing a nuclear equation",
+      "body": "A nuclear equation shows a parent nucleus on the left and the products on the right. Each particle is written with its nucleon number A at the top left and its proton number Z at the bottom left:\n\n- alpha particle: ⁴₂He\n- beta-minus particle: ⁰₋₁e (an electron, with A = 0 and a charge of −1, written as Z = −1)\n- neutron: ¹₀n\n- gamma ray: γ, which has no mass and no charge, so A = 0 and Z = 0\n\nTwo quantities are conserved in every nuclear reaction:\n\n- the total nucleon number A is the same on both sides\n- the total proton number Z (the total charge) is the same on both sides\n\nTo balance an equation, add the top numbers on each side and make them equal, and then do the same for the bottom numbers. Once Z is known for the daughter, the symbol of the element can be found from a periodic table. The sum rule is also a quick way to check an equation you have been given.\n\nA useful habit is to write the equation with a question mark for the unknown nucleus, work out A and Z by subtraction and only then look up the symbol. If the numbers on the two sides do not add up, the equation is wrong, whatever the symbols say.\n\nBeta decay also produces a particle called an antineutrino. It has no charge and a negligible mass, so it does not alter the balance, and equations at this level normally leave it out.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Alpha decay",
+      "body": "An alpha particle is two protons and two neutrons, so when a nucleus emits one, its nucleon number falls by 4 and its proton number falls by 2. The daughter is an element two places earlier in the periodic table.\n\nUranium-238 decays by alpha emission to thorium-234:\n\n**²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**\n\nCheck: 238 = 234 + 4 and 92 = 90 + 2. Alpha decay mostly happens in heavy nuclei. The americium-241 in a smoke alarm decays in the same way: ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He.\n\nThe alpha particle takes away a lot of mass and energy from the nucleus, so alpha decay changes the nucleus a great deal: it is a different element and has a lower nucleon number.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Beta decay",
+      "body": "In beta-minus decay a neutron in the nucleus changes into a proton and an electron. The proton stays in the nucleus and the electron is emitted at high speed as the beta particle. The number of nucleons is unchanged, because a neutron has been replaced by a proton, so A stays the same. The number of protons goes up by one, so Z increases by 1. The daughter is the element one place later in the periodic table.\n\nCarbon-14 decays by beta emission to nitrogen-14:\n\n**¹⁴₆C → ¹⁴₇N + ⁰₋₁e**\n\nCheck: 14 = 14 + 0 and 6 = 7 + (−1). Strontium-90 decays in the same way: ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e.\n\nThe electron is not one that was already in the atom. It is made at the moment of decay. This is why the charge works: 0 = (+1) + (−1) for the change of a neutron into a proton and an electron.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Gamma emission and decay chains",
+      "body": "A nucleus that has just emitted an alpha or beta particle is often left with extra energy. It gets rid of it by emitting a gamma ray. Gamma emission changes neither the nucleon number nor the proton number, so the nucleus stays the same nuclide, with less energy. Cobalt-60 shows this clearly: it emits a beta particle to become nickel-60, and then gamma rays: ⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e + γ.\n\nThe daughter nucleus may itself be unstable, so a sequence of decays can follow. This is called a **decay chain**. Uranium-238 passes through a long series of alpha and beta decays and finishes as lead-206, which is stable. Each alpha emission reduces A by 4 and Z by 2, and each beta emission increases Z by 1 and leaves A unchanged.\n\nThe chain stops when a stable nucleus is reached. Lead-206, with 82 protons and 124 neutrons, is stable, so the uranium-238 chain ends there. A nucleus that has extra energy but has not yet emitted it is called excited. Technetium-99m, used in medicine, is an excited nucleus that lasts long enough to be useful, and the letter m stands for metastable.\n\nA useful way to analyse a chain is to look at the nucleon numbers first. Only alpha decay changes A, so the number of alpha particles is (change in A) ÷ 4. Then look at the proton number: alpha emissions lower Z by 2 each, and any further change in Z must come from beta emissions.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Alpha decay equation",
+      "problem": "Radium-226 (²²⁶₈₈Ra) decays by alpha emission to radon (Rn, Z = 86). Write the equation.",
+      "steps": [
+        "Alpha particle: ⁴₂He",
+        "Nucleon number of radon = 226 − 4 = 222",
+        "Proton number of radon = 88 − 2 = 86, which matches",
+        "²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He"
+      ],
+      "answer": "²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He"
+    },
+    {
+      "title": "Beta decay equation",
+      "problem": "Lead-210 (²¹⁰₈₂Pb) decays by beta-minus emission to bismuth (Bi). Find the nucleon number and proton number of bismuth and write the equation.",
+      "steps": [
+        "A beta particle has A = 0 and Z = −1",
+        "Nucleon number of bismuth = 210 − 0 = 210",
+        "Proton number: 82 = Z + (−1), so Z = 83",
+        "²¹⁰₈₂Pb → ²¹⁰₈₃Bi + ⁰₋₁e"
+      ],
+      "answer": "²¹⁰₈₂Pb → ²¹⁰₈₃Bi + ⁰₋₁e"
+    },
+    {
+      "title": "Counting emissions in a chain",
+      "problem": "A uranium-238 nucleus (²³⁸₉₂U) decays through a chain to lead-206 (²⁰⁶₈₂Pb). How many alpha and beta-minus particles are emitted in total?",
+      "steps": [
+        "Change in nucleon number = 238 − 206 = 32",
+        "Number of alpha particles = 32 ÷ 4 = 8",
+        "Eight alpha emissions reduce Z by 16: 92 − 16 = 76",
+        "Lead has Z = 82, so Z has to rise by 82 − 76 = 6, which needs 6 beta-minus emissions"
+      ],
+      "answer": "8 alpha particles and 6 beta-minus particles"
+    }
+  ],
+  "mistakes": [
+    "In beta decay the nucleon number goes down because an electron is lost. → The electron has negligible mass and a neutron has become a proton, so the nucleon number stays the same. Only Z increases, by 1.",
+    "An alpha particle reduces the nucleon number by 2. → An alpha particle is 2 protons and 2 neutrons, so A falls by 4 and Z falls by 2. A common slip is to apply the Z change to A as well.",
+    "Gamma emission changes the element. → Gamma rays carry away energy only. Neither A nor Z changes, so the nucleus remains the same nuclide.",
+    "Heating a sample will make it decay faster. → Decay is a nuclear process that is spontaneous and random. Temperature, pressure and chemical combination have no effect.",
+    "Writing the beta particle with a plus sign, or leaving out its proton number. → The beta-minus particle is an electron: A = 0 and Z = −1. Without the −1 the equation will not balance."
+  ],
+  "glossary": [
+    {
+      "term": "radioactive decay",
+      "definition": "The change of an unstable nucleus into a different nucleus (or into the same nucleus with less energy), with the emission of alpha, beta or gamma radiation.",
+      "markScheme": "Say that an unstable nucleus emits radiation. \"A substance gives out radiation\" misses that the change is in the nucleus."
+    },
+    {
+      "term": "spontaneous",
+      "definition": "Happening without any outside cause: decay is not affected by temperature, pressure or chemical state.",
+      "markScheme": "Say that it is not caused or affected by external conditions. \"Happens quickly\" is wrong."
+    },
+    {
+      "term": "random",
+      "definition": "Impossible to predict: it is not possible to say when a given nucleus will decay or which nucleus will decay next.",
+      "markScheme": "Say that the time of decay of a nucleus cannot be predicted. \"Decays at the same rate for each nucleus\" is not the idea."
+    },
+    {
+      "term": "parent and daughter nuclei",
+      "definition": "The parent is the unstable nucleus before decay and the daughter is the nucleus formed by the decay.",
+      "markScheme": "Parent = before, daughter = after the emission. Do not swap them, and do not call the emitted particle the daughter."
+    },
+    {
+      "term": "decay chain",
+      "definition": "A series of radioactive decays in which each daughter is itself unstable, ending in a stable nuclide.",
+      "markScheme": "Say a series of decays ending in a stable nucleus (for example lead-206). \"A chain of atoms\" loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-nuclear-decay-equations-01",
+      "type": "mcq",
+      "q": "Which describes gamma emission from a nucleus?",
+      "options": [
+        "neither the nucleon number nor the proton number changes",
+        "the nucleon number falls by 4 and the proton number falls by 2",
+        "the proton number rises by 1 and the nucleon number is unchanged",
+        "the nucleon number falls by 1 and the proton number is unchanged"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A gamma ray carries away energy only, so the nucleus keeps the same A and Z. The option with 4 and 2 describes alpha emission and the option with a rise of 1 describes beta emission.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-02",
+      "type": "mcq",
+      "q": "Which equation correctly shows the alpha decay of americium-241?",
+      "options": [
+        "²⁴¹₉₅Am → ²³⁷₉₄Pu + ⁴₂He",
+        "²⁴¹₉₅Am → ²³⁹₉₃Np + ⁴₂He",
+        "²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He",
+        "²⁴¹₉₅Am → ²⁴¹₉₆Cm + ⁰₋₁e"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Alpha decay lowers A by 4 and Z by 2, giving A = 237 and Z = 93. The equation giving plutonium has charges that do not balance (94 + 2 = 96, not 95), the equation giving a daughter of A = 239 has nucleon numbers that do not balance (239 + 4 = 243), and the equation giving curium balances but shows beta emission, not alpha.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-03",
+      "type": "mcq",
+      "q": "A nucleus of cobalt-60 (⁶⁰₂₇Co) decays by beta-minus emission. What is the daughter nucleus?",
+      "options": [
+        "⁶⁰₂₆Fe",
+        "⁵⁶₂₅Mn",
+        "⁵⁹₂₇Co",
+        "⁶⁰₂₈Ni"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Beta-minus emission leaves A unchanged and raises Z by 1, so the daughter has A = 60 and Z = 28. The option with Z = 26 takes the sign the wrong way and the option with A = 56 and Z = 25 describes alpha decay.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-04",
+      "type": "mcq",
+      "q": "Which statement about the decay of a radioactive nucleus is correct?",
+      "options": [
+        "it can be speeded up by heating the sample",
+        "the time at which it decays cannot be predicted and is not affected by heating the sample",
+        "it happens at regular intervals, so the next decay can be predicted",
+        "it happens only when radiation from a neighbouring nucleus strikes it"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Radioactive decay is random and spontaneous. Temperature, pressure and nearby atoms do not matter and no interval can be predicted for a single nucleus. Choosing \"regular intervals\" mixes up the steady average rate of a large sample with the timing of one nucleus."
+    },
+    {
+      "id": "phy-nuclear-decay-equations-05",
+      "type": "numeric",
+      "q": "A nucleus of uranium-238 (²³⁸₉₂U) decays by emitting an alpha particle. What is the proton number of the daughter nucleus?",
+      "answer": 90,
+      "tolerance": 0.01,
+      "working": [
+        "An alpha particle has Z = 2",
+        "Z of daughter = 92 − 2",
+        "Z of daughter = 90"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "state",
+      "hints": [
+        "How many protons does an alpha particle carry away?"
+      ],
+      "why": "An alpha particle is two protons and two neutrons, so the proton number falls by 2: 92 − 2 = 90. The daughter is thorium-234.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-06",
+      "type": "numeric",
+      "q": "Thorium-232 (²³²₉₀Th) decays by alpha emission. Calculate the number of neutrons in the daughter nucleus.",
+      "answer": 140,
+      "tolerance": 0.01,
+      "working": [
+        "Nucleon number of daughter = 232 − 4 = 228",
+        "Proton number of daughter = 90 − 2 = 88",
+        "Neutrons = 228 − 88 = 140"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find A and Z of the daughter first.",
+        "Neutron number = A − Z."
+      ],
+      "why": "The daughter has A = 228 and Z = 88, so it has 228 − 88 = 140 neutrons. Subtracting 4 neutrons from the original 142 would give 138, but an alpha particle carries away only two neutrons (together with two protons).",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-07",
+      "type": "numeric",
+      "q": "A nucleus of uranium-235 (²³⁵₉₂U) decays through a chain in which it emits 7 alpha particles and 4 beta-minus particles. What is the nucleon number of the final nucleus?",
+      "answer": 207,
+      "tolerance": 0.01,
+      "working": [
+        "Each alpha particle reduces A by 4: 7 × 4 = 28",
+        "Beta-minus emission does not change A",
+        "Final A = 235 − 28 = 207"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which type of emission changes the nucleon number?",
+        "Each alpha particle removes 4 nucleons."
+      ],
+      "why": "Only alpha emission changes the nucleon number. Seven alpha particles remove 28 nucleons, so A = 235 − 28 = 207 (the final nucleus has Z = 92 − 14 + 4 = 82, which is lead-207).",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-08",
+      "type": "numeric",
+      "q": "A thorium-232 nucleus (²³²₉₀Th) decays through a chain to lead-208 (²⁰⁸₈₂Pb). How many beta-minus particles are emitted in the chain?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "working": [
+        "Number of alpha particles = (232 − 208) ÷ 4 = 6",
+        "Z after 6 alpha emissions = 90 − 12 = 78",
+        "Z must rise from 78 to 82, so beta-minus particles = 82 − 78 = 4"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the nucleon numbers to find how many alpha particles there are.",
+        "Then see how far Z is from 82."
+      ],
+      "why": "Alpha emissions account for the whole change in A: (232 − 208) ÷ 4 = 6. They lower Z to 78. Each beta-minus emission raises Z by 1, so 4 are needed to reach 82.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-09",
+      "type": "short",
+      "q": "Explain why beta-minus decay changes the element of a nucleus but leaves its nucleon number unchanged.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A neutron in the nucleus changes into a proton and an electron (the beta particle).",
+          "any": [
+            "neutron changes",
+            "neutron turns",
+            "neutron becomes",
+            "neutron into a proton",
+            "neutron decays"
+          ]
+        },
+        {
+          "text": "The number of protons increases by 1, so it becomes a different element.",
+          "any": [
+            "proton number increases",
+            "protons increase",
+            "one more proton",
+            "extra proton",
+            "different element",
+            "proton number goes up"
+          ]
+        },
+        {
+          "text": "A neutron has been replaced by a proton, so the total number of nucleons stays the same (the electron has negligible mass).",
+          "any": [
+            "total number of nucleons",
+            "nucleon number stays",
+            "nucleon number is the same",
+            "same number of nucleons",
+            "negligible mass"
+          ]
+        }
+      ],
+      "model": "In beta-minus decay a neutron changes into a proton and an electron, and the electron is emitted. The proton number goes up by one, so the nucleus is a different element. A neutron has been replaced by a proton, so the total number of nucleons does not change.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas: neutron to proton, proton number up by one so the element changes, and nucleon number the same because one nucleon has replaced another.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-10",
+      "type": "short",
+      "q": "A nucleus emits an alpha particle and then two beta-minus particles. Explain why the final nucleus is an isotope of the original nucleus.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The alpha particle reduces the proton number by 2 and the nucleon number by 4.",
+          "any": [
+            "reduces the proton number by 2",
+            "proton number falls by 2",
+            "z falls by 2",
+            "decreases by 2",
+            "nucleon number by 4",
+            "falls by 4",
+            "by 4"
+          ]
+        },
+        {
+          "text": "Each beta-minus particle increases the proton number by 1, so two raise it by 2, back to the original proton number.",
+          "any": [
+            "increases the proton number by 1",
+            "proton number rises by 1",
+            "increases by 1",
+            "back to the original",
+            "same proton number",
+            "proton number is back",
+            "returns"
+          ]
+        },
+        {
+          "text": "Same proton number but a nucleon number 4 smaller, so it is the same element with fewer neutrons, which makes it an isotope.",
+          "any": [
+            "same element",
+            "different nucleon number",
+            "fewer neutrons",
+            "same number of protons"
+          ]
+        }
+      ],
+      "model": "The alpha particle lowers the proton number by 2 and the nucleon number by 4. Each beta-minus particle raises the proton number by 1, so two beta particles restore the original proton number. The final nucleus has the same proton number but a nucleon number 4 lower, so it is the same element with different numbers of neutrons: an isotope.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Track both numbers through the three emissions. The proton number returns to its starting value, so the element is the same, while the nucleon number is lower by 4, so it is an isotope.",
+      "hints": [
+        "What does each emission do to the proton number?",
+        "What does an isotope have the same of, and different?"
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-nuclear-decay-equations-11",
+      "type": "short",
+      "q": "A sample of a radioactive isotope is heated in a furnace. Explain why its rate of decay does not change.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Radioactive decay is a nuclear process, so it depends only on the nucleus (not on temperature or the outer electrons).",
+          "any": [
+            "nuclear process",
+            "nucleus",
+            "inside the nucleus",
+            "not affected by temperature",
+            "does not depend on temperature"
+          ]
+        },
+        {
+          "text": "Decay is spontaneous (and random), so it is not caused or affected by external conditions such as temperature, pressure or chemical changes.",
+          "any": [
+            "spontaneous",
+            "random",
+            "external",
+            "not affected",
+            "conditions"
+          ]
+        }
+      ],
+      "model": "Decay is a change inside the nucleus that is spontaneous and random. It is not triggered by outside conditions, so heating the sample does not alter its rate of decay.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the answer to the nucleus and to the spontaneous nature of decay. Heating changes the motion of atoms but does not change what is happening inside the nuclei."
+    }
+  ]
+}

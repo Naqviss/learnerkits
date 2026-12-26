@@ -1,0 +1,375 @@
+{
+  "id": "phy-a2-specific-latent-heat",
+  "title": "Specific heat capacity and specific latent heat",
+  "level": "a2",
+  "summary": "Use Q = m c Δθ and Q = m L for heating, melting and boiling, explain latent heat at the molecular level, interpret heating curves, and analyse electrical, continuous-flow and mixing experiments with heat losses.",
+  "sections": [
+    {
+      "heading": "Specific heat capacity",
+      "body": "When a substance is heated and its temperature rises, the energy it absorbs depends on its mass, on how much its temperature changes and on the material. The **specific heat capacity** c of a substance is the energy needed to raise the temperature of 1 kg of the substance by 1 K (or 1 °C), without a change of state. The equation is\n\n**Q = m c Δθ**\n\nwhere Q is the energy transferred in joules, m is the mass in kg and Δθ is the temperature change. The unit of c is J kg⁻¹ K⁻¹. For water c is about 4180 J kg⁻¹ K⁻¹, which is high compared with metals: copper is about 385 J kg⁻¹ K⁻¹, so the same energy raises a kilogram of copper by about eleven times as much as a kilogram of water.\n\nThe **heat capacity** C of a particular object is the energy needed to raise its whole temperature by 1 K, so C = m c, in J K⁻¹. It applies to an object such as a calorimeter whose mass and material are fixed, and Q = C Δθ.\n\nThe energy supplied increases the internal energy of the substance, which is the sum of the random kinetic and potential energies of its particles. During heating without a change of state, most of the increase is in the kinetic energy of the particles, which raises the temperature. The value of c depends on how many particles there are in each kilogram and how the energy is shared among the ways in which they can store it."
+    },
+    {
+      "heading": "Specific latent heat",
+      "body": "During a change of state, such as melting or boiling, energy is supplied but the temperature stays constant. The energy changes the arrangement of the particles, not their average kinetic energy. The **specific latent heat** L of a change of state is the energy needed to change the state of 1 kg of the substance without a change of temperature:\n\n**Q = m L**\n\nThe unit is J kg⁻¹. There are two kinds. The **specific latent heat of fusion** is for melting (solid to liquid) and freezing; for water it is 3.34 × 10⁵ J kg⁻¹. The **specific latent heat of vaporisation** is for boiling (liquid to gas) and condensing; for water it is 2.26 × 10⁶ J kg⁻¹, about seven times as much.\n\nThe microscopic explanation is that during a change of state, the energy supplied increases the potential energy of the particles, as they are pulled apart against the attractions between them, while the mean kinetic energy, and therefore the temperature, is unchanged. Vaporisation needs much more energy than fusion for two reasons. In melting the particles stay close together, and the bonds are loosened or broken only partly. In boiling the particles are separated completely, to a distance far greater than the size of a molecule, and all the attractive forces have to be overcome. In addition, the vapour occupies a volume more than a thousand times greater, so the substance does work pushing back the atmosphere, which also takes energy. This is also why steam at 100 °C causes a worse burn than water at 100 °C: it releases the latent heat of condensation when it condenses on the skin."
+    },
+    {
+      "heading": "Heating curves",
+      "body": "A heating curve is a graph of temperature against time for a substance heated at a constant power P. Because the energy supplied in time t is Q = P t, the shape of the graph shows the properties of the material.\n\nWhere the substance is heating in a single state, the temperature rises at a rate Δθ ÷ Δt = P ÷ (m c). The gradient is therefore inversely proportional to the specific heat capacity: a steeper line means a smaller c. Ice, water and steam have different values of c (about 2100, 4180 and 2000 J kg⁻¹ K⁻¹), so the gradients are different. Where the substance changes state, the graph is flat, since the energy goes into potential energy and the temperature stays constant. The time spent on a plateau is t = m L ÷ P, so its length is proportional to the latent heat. For water the plateau at the boiling point is about seven times as long as the plateau at the melting point, which shows that the latent heat of vaporisation is about seven times larger.\n\nTo calculate the total energy for a process, break it into stages and add the energies. To take 0.200 kg of ice from −10 °C to water at 20 °C, there are three stages: warm the ice to 0 °C (m c Δθ with the specific heat capacity of ice), melt it (m L), and warm the water from 0 °C to 20 °C (m c Δθ with that of water). Remember that no temperature change appears in the melting stage."
+    },
+    {
+      "heading": "Measuring c and L, and calorimetry",
+      "body": "In the **electrical method** for c, an immersion heater of power P = V I is placed in a block of mass m with a thermometer. For a time t the energy supplied is V I t, and if there are no losses V I t = m c Δθ, so c = V I t ÷ (m Δθ). Heat loss to the surroundings means that the true temperature rise is less than it would be, so the simple result is too large. Lagging the block reduces the loss. Another way is to start the experiment at a temperature below that of the room and finish at a temperature above it, by the same amount, so that heat gained and lost roughly cancel.\n\nIn the **continuous-flow method** a liquid flows steadily past a heater, and the input and output temperatures are measured. A mass q of liquid passes each second, so P = q c Δθ + (heat loss per second). Two runs with different powers and flow rates that give the same Δθ have the same loss, so (P₁ − P₂) = (q₁ − q₂) c Δθ and the loss disappears.\n\nFor the specific latent heat of vaporisation, a heater boils a liquid and the mass of vapour condensed and collected in a measured time is found. With the same loss in two runs of equal time t at two powers, (P₁ − P₂) t = (m₁ − m₂) L, again removing the loss.\n\nIn **calorimetry** with mixing, the energy lost by the hot body equals the energy gained by the cold bodies, including the calorimeter, if there is no heat loss to the surroundings. Write one term of the form m c Δθ for each body, with Δθ as the change in that body's temperature, and equate the loss with the gain. Convert grams to kilograms, and remember the container's heat capacity."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy to melt and warm ice",
+      "problem": "Calculate the energy needed to change 0.200 kg of ice at −10 °C into water at 20 °C. (specific heat capacity of ice = 2100 J kg⁻¹ K⁻¹; specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹; specific heat capacity of water = 4180 J kg⁻¹ K⁻¹)",
+      "steps": [
+        "Warm the ice to 0 °C: Q₁ = m c Δθ = 0.200 × 2100 × 10 = 4200 J",
+        "Melt the ice at 0 °C: Q₂ = m L = 0.200 × 3.34 × 10⁵ = 66800 J",
+        "Warm the water to 20 °C: Q₃ = m c Δθ = 0.200 × 4180 × 20 = 16720 J",
+        "Total Q = 4200 + 66800 + 16720 = 87720 J"
+      ],
+      "answer": "8.77 × 10⁴ J (the melting stage needs most of it)"
+    },
+    {
+      "title": "Specific heat capacity by the electrical method",
+      "problem": "A heater connected to a 12.0 V supply carries a current of 5.0 A. It is placed in a block of aluminium of mass 0.80 kg, and the temperature of the block rises from 18.0 °C to 38.0 °C in 4.0 minutes. Calculate the specific heat capacity of aluminium, assuming no loss of heat.",
+      "steps": [
+        "P = V I = 12.0 V × 5.0 A = 60.0 W",
+        "Energy supplied E = P t = 60.0 W × 240 s = 14400 J",
+        "E = m c Δθ, so c = E ÷ (m Δθ)",
+        "c = 14400 J ÷ (0.80 kg × 20.0 K) = 900 J kg⁻¹ K⁻¹"
+      ],
+      "answer": "900 J kg⁻¹ K⁻¹ (an upper limit, if heat was lost)"
+    }
+  ],
+  "mistakes": [
+    "Including a temperature change in the melting or boiling stage. → The temperature stays constant during a change of state. Use Q = m L with no Δθ, and add the stages with m c Δθ separately.",
+    "Using the mass in grams in Q = m c Δθ with c in J kg⁻¹ K⁻¹. → Convert to kilograms: 250 g is 0.250 kg. Otherwise Q is a thousand times too large.",
+    "Using c for water throughout when heating ice to steam. → The specific heat capacities of ice, water and steam are different. Use the right one for each stage, and the correct latent heat for each change of state.",
+    "Saying the energy supplied during boiling increases the kinetic energy of the molecules. → The temperature, and so the mean kinetic energy, is constant. The energy increases the potential energy as the molecules are pulled apart.",
+    "Forgetting the heat capacity of the calorimeter in a mixing problem. → The calorimeter also changes temperature. Add a term C Δθ (or m c Δθ for the container) to the energy gained.",
+    "Saying L(vaporisation) is larger only because the substance is hotter. → The reasons are that the molecules must be separated completely against their attractions, and that the vapour does work pushing back the atmosphere as it expands."
+  ],
+  "glossary": [
+    {
+      "term": "specific heat capacity",
+      "definition": "The energy required to raise the temperature of 1 kg of a substance by 1 K without a change of state; unit J kg⁻¹ K⁻¹.",
+      "markScheme": "Say energy per unit mass per unit temperature change, with the unit J kg⁻¹ K⁻¹. \"The energy needed to heat a substance\" is incomplete."
+    },
+    {
+      "term": "heat capacity",
+      "definition": "The energy required to raise the temperature of a whole object by 1 K; C = m c, unit J K⁻¹.",
+      "markScheme": "Say energy per unit temperature change for the object. If \"specific\" is missing, no mass is mentioned."
+    },
+    {
+      "term": "specific latent heat of fusion",
+      "definition": "The energy required to change 1 kg of a substance from solid to liquid at its melting point without a change of temperature; unit J kg⁻¹.",
+      "markScheme": "Credit energy per kg to melt at constant temperature. Both \"solid to liquid\" and \"no change of temperature\" are expected."
+    },
+    {
+      "term": "specific latent heat of vaporisation",
+      "definition": "The energy required to change 1 kg of a substance from liquid to vapour at its boiling point without a change of temperature; unit J kg⁻¹.",
+      "markScheme": "Credit energy per kg to turn liquid into gas at constant temperature. Add the unit J kg⁻¹."
+    },
+    {
+      "term": "internal energy",
+      "definition": "The sum of the random kinetic energy and potential energy of the particles of a body.",
+      "markScheme": "Say the sum of the random kinetic and potential energies of the particles. \"Heat\" and \"temperature\" are not the same thing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-specific-latent-heat-01",
+      "type": "mcq",
+      "q": "Which of these quantities has the unit J kg⁻¹?",
+      "options": [
+        "Specific heat capacity",
+        "Specific latent heat",
+        "Heat capacity",
+        "Power"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Q = m L gives L = Q ÷ m, in J kg⁻¹. Specific heat capacity has the unit J kg⁻¹ K⁻¹, which differs by the factor of K⁻¹, and heat capacity is in J K⁻¹."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-02",
+      "type": "mcq",
+      "q": "Water at 100 °C is boiling in a kettle at constant temperature. What happens to the energy that the heater supplies?",
+      "options": [
+        "It increases the potential energy of the water molecules as they are pulled apart, with some used to push back the atmosphere",
+        "It increases the mean kinetic energy of the water molecules",
+        "It is stored in the molecules as chemical energy that is released when they condense",
+        "It is transferred to the kettle and lost, because the temperature does not change"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The temperature, and therefore the mean kinetic energy of the molecules, is constant. The supplied energy does work against the attractive forces between molecules, increasing their potential energy, and a smaller part does work on the atmosphere. It is not lost, since it is given out again when the vapour condenses."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-03",
+      "type": "mcq",
+      "q": "The specific latent heat of vaporisation of water is much larger than its specific latent heat of fusion. What is the correct reason?",
+      "options": [
+        "Boiling happens at a higher temperature, so the molecules have more kinetic energy to supply",
+        "Melting needs energy only to raise the temperature of the ice",
+        "Boiling separates the molecules completely and the vapour does work against the atmosphere, but melting only loosens the arrangement of the molecules",
+        "The molecules are lighter in steam than in ice, so they take more energy to move"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In melting the particles stay close together, so only a small change in potential energy is needed. In boiling they must be moved apart against all the attractive forces, and the expansion works against the atmosphere. Neither process involves a rise in temperature."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-04",
+      "type": "mcq",
+      "q": "A solid and then its liquid are heated by a heater of constant power, and no energy is lost. The temperature of the solid rises at 4.0 K per minute and that of the liquid at 2.0 K per minute. The mass is the same. What can be deduced?",
+      "options": [
+        "The specific heat capacity of the solid is twice that of the liquid",
+        "The two have the same specific heat capacity, since the mass is the same",
+        "The specific heat capacity of the liquid is four times that of the solid",
+        "The specific heat capacity of the liquid is twice that of the solid"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Δθ ÷ Δt = P ÷ (m c), so the rate of rise is inversely proportional to c. A rate half as large means a c twice as large. The liquid has the smaller gradient, so it has the larger c."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-05",
+      "type": "numeric",
+      "q": "Calculate the energy needed to raise the temperature of 2.5 kg of water from 15 °C to 65 °C. (specific heat capacity of water = 4180 J kg⁻¹ K⁻¹) Give your answer in standard form, for example 3.1 × 10⁴ or 3.1e4.",
+      "answer": 522500.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Q = m c Δθ",
+        "Δθ = 65 − 15 = 50 K",
+        "Q = 2.5 × 4180 × 50 = 5.22 × 10⁵ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the temperature change?",
+        "Use Q = m c Δθ."
+      ],
+      "why": "Substitute into Q = m c Δθ. The temperature change is 50 K, the same as 50 °C."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-06",
+      "type": "numeric",
+      "q": "An electric heater of power 2.0 kW boils water in a kettle. How long does it take to turn 0.35 kg of water at 100 °C into steam at 100 °C? Assume that all the energy supplied goes into the water. (specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹)",
+      "answer": 395.5,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Energy needed Q = m L = 0.35 × 2.26 × 10⁶ = 7.91 × 10⁵ J",
+        "P = Q ÷ t, so t = Q ÷ P",
+        "t = 7.91 × 10⁵ ÷ 2000 = 395.5 s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy for the change of state.",
+        "Time = energy ÷ power."
+      ],
+      "why": "The water is already at 100 °C, so only the latent heat term is needed. Dividing the energy by the power gives the time in seconds. About 6.6 minutes."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-07",
+      "type": "numeric",
+      "q": "A heater connected to a 12.0 V supply, carrying 3.50 A, is placed in a copper block of mass 1.20 kg for 5.00 minutes. Assuming that there is no loss of heat, calculate the rise in temperature of the block. (specific heat capacity of copper = 385 J kg⁻¹ K⁻¹)",
+      "answer": 27.272727272727273,
+      "unit": "K",
+      "units": [
+        "°C"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = V I t = 12.0 × 3.50 × 300 = 12600 J",
+        "E = m c Δθ, so Δθ = E ÷ (m c)",
+        "Δθ = 12600 ÷ (1.20 × 385) = 27.27 K"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 5.00 minutes to seconds.",
+        "Find the energy from V I t, then use m c Δθ."
+      ],
+      "why": "Convert the time to seconds first. The electrical energy supplied is V I t, and this equals m c Δθ if there are no losses."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-08",
+      "type": "numeric",
+      "q": "A calorimeter of heat capacity 80 J K⁻¹ contains 0.300 kg of water at 20.0 °C. A block of metal of mass 0.150 kg at 100 °C is placed in the water. The final temperature of the water, the calorimeter and the block is 28.0 °C. Calculate the specific heat capacity of the metal. Assume there is no loss of energy to the surroundings. (specific heat capacity of water = 4180 J kg⁻¹ K⁻¹)",
+      "answer": 988.1481481481483,
+      "unit": "J kg⁻¹ K⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Energy gained by the water = 0.300 × 4180 × 8.0 = 10032 J",
+        "Energy gained by the calorimeter = 80 × 8.0 = 640 J; total gained = 10672 J",
+        "Energy lost by the metal = 0.150 × c × (100 − 28.0) = 10.80 c",
+        "c = 10672 ÷ 10.80 = 988 J kg⁻¹ K⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Energy lost by the metal = energy gained by the water and the calorimeter.",
+        "Each temperature change is measured for that body.",
+        "Remember the heat capacity of the calorimeter."
+      ],
+      "why": "The energy lost by the hot metal equals the energy gained by the water and the calorimeter. The calorimeter is the easy term to leave out; ignoring it would give 929 J kg⁻¹ K⁻¹ instead, less than the correct 988 J kg⁻¹ K⁻¹."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-09",
+      "type": "numeric",
+      "q": "In an experiment to find the specific latent heat of vaporisation of a liquid, the liquid is boiled by an electric heater and the mass of vapour condensed in 300 s is collected. With a heater power of 60 W the mass collected is 7.00 g, and with a power of 40 W it is 4.35 g. The rate of loss of heat to the surroundings is the same in the two runs. Calculate the specific latent heat of vaporisation of the liquid. Give your answer in standard form, for example 1.8 × 10⁵ or 1.8e5.",
+      "answer": 2264150.943396227,
+      "unit": "J kg⁻¹",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "For each run: P t = m L + (loss), and the loss is the same for both runs",
+        "Subtract: (P₁ − P₂) t = (m₁ − m₂) L",
+        "(60 − 40) × 300 = 6000 J and m₁ − m₂ = 2.65 g = 2.65 × 10⁻³ kg",
+        "L = 6000 ÷ 2.65 × 10⁻³ = 2.26 × 10⁶ J kg⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write P t = m L + loss for each run.",
+        "Subtract the two equations to remove the loss.",
+        "Convert the masses to kg."
+      ],
+      "why": "Subtracting the two energy equations removes the unknown heat loss. The masses must be converted to kilograms. The result is close to the value for water, 2.26 × 10⁶ J kg⁻¹."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-10",
+      "type": "short",
+      "q": "Explain, in terms of the behaviour of molecules, why the specific latent heat of vaporisation of water is much larger than its specific latent heat of fusion.",
+      "points": [
+        {
+          "text": "In melting the molecules remain close together and the attractive forces are only partly overcome, so the potential energy increases only a little.",
+          "any": [
+            "remain close",
+            "stay close",
+            "close together",
+            "loosen",
+            "partly",
+            "only a little",
+            "small increase in potential",
+            "slightly"
+          ]
+        },
+        {
+          "text": "In vaporisation the molecules are separated completely, against all the attractive forces, so there is a much larger increase in potential energy.",
+          "any": [
+            "separated completely",
+            "completely separated",
+            "far apart",
+            "fully separated",
+            "all the attractive",
+            "larger increase in potential",
+            "break all",
+            "overcome all",
+            "separated"
+          ]
+        },
+        {
+          "text": "The vapour also expands, doing work against the atmosphere, which needs extra energy.",
+          "any": [
+            "atmosphere",
+            "expand",
+            "work",
+            "volume",
+            "push back",
+            "atmospheric pressure"
+          ]
+        }
+      ],
+      "model": "In melting, the molecules stay close together and the attractive forces are only loosened, so there is a small increase in potential energy. In boiling the molecules are separated completely against the attractive forces, which needs far more energy. In addition, the vapour expands and does work against the atmosphere, using more energy still.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "explain",
+      "why": "Compare the two changes: little change in the separation for melting, a complete separation for boiling, plus the work done against the atmosphere."
+    },
+    {
+      "id": "phy-a2-specific-latent-heat-11",
+      "type": "short",
+      "q": "In an experiment to measure the specific latent heat of vaporisation of a liquid, the heater is used at two different powers and the mass of vapour collected in the same time is found for each. Explain why this method gives a result that does not depend on the rate of loss of heat to the surroundings.",
+      "points": [
+        {
+          "text": "The loss of heat to the surroundings is the same for both runs (the liquid is at the same temperature and the time is the same).",
+          "any": [
+            "same loss",
+            "same heat loss",
+            "loss is the same",
+            "constant",
+            "same temperature",
+            "same rate",
+            "same for both"
+          ]
+        },
+        {
+          "text": "For each run the electrical energy supplied is shared between vaporising the liquid and the loss: P t = m L + loss.",
+          "any": [
+            "p t = m l",
+            "pt = ml",
+            "p t = ml",
+            "m l + loss",
+            "ml + loss",
+            "energy supplied",
+            "electrical energy",
+            "energy balance"
+          ]
+        },
+        {
+          "text": "Subtracting the two equations cancels the loss and leaves (P₁ − P₂) t = (m₁ − m₂) L, so L is found from differences in power and in mass alone, without knowing the loss.",
+          "any": [
+            "subtract",
+            "cancel",
+            "eliminat",
+            "removes",
+            "(p₁ − p₂) t",
+            "(m₁ − m₂)",
+            "difference in mass",
+            "difference in power",
+            "δp",
+            "δm"
+          ]
+        }
+      ],
+      "model": "The liquid boils at the same temperature in both runs and the time is the same, so the heat loss is the same. For each run the electrical energy supplied is P t = m L + loss. Subtracting the two equations cancels the loss and leaves (P₁ − P₂) t = (m₁ − m₂) L, so L can be found from the differences in power and in mass alone, without knowing the loss.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The idea is a subtraction of two energy equations in which the unknown loss is identical. Describing it as \"averaging out heat loss\" does not earn the marks."
+    }
+  ]
+}

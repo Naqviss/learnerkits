@@ -1,0 +1,323 @@
+{
+  "id": "phy-energy-stores-transfers",
+  "title": "Energy stores, transfers and Sankey diagrams",
+  "level": "igcse",
+  "summary": "Describe everyday processes as transfers between named energy stores, explain what happens to wasted energy using conservation, and read and draw Sankey diagrams to scale.",
+  "sections": [
+    {
+      "heading": "Energy is kept in stores",
+      "body": "Energy is not a substance, but it is useful to think of it as being kept in different **stores**. Whenever something happens in the world, energy moves from one store to another, or from one object to another. The stores you must know are:\n\n- **Kinetic:** energy of anything that is moving.\n- **Gravitational potential:** energy of an object because of its height in a gravitational field. It increases when the object is lifted.\n- **Elastic (strain):** energy in a stretched, compressed or twisted object such as a spring, a rubber band or a bent bow.\n- **Thermal (internal):** energy of the moving and vibrating particles inside an object. The hotter the object, the more is stored.\n- **Chemical:** energy in fuels, food and batteries, which is released in chemical reactions.\n- **Nuclear:** energy in the nucleus of an atom, released in nuclear reactions in a reactor or in the Sun.\n- **Electrostatic:** energy of charges that are pushed apart or together, such as the charges on a balloon rubbed with wool.\n- **Magnetic:** energy of magnets or magnetic materials that are pushed together or pulled apart.\n\nSome specifications talk about \"forms\" of energy such as light, sound and electrical energy instead. Those are best understood as ways in which energy moves between stores, which is the next idea."
+    },
+    {
+      "heading": "Four ways of transferring energy",
+      "body": "Energy moves between stores by **energy transfer pathways**:\n\n- **Mechanically:** a force moves an object through a distance. Pushing a trolley, lifting a box or a falling ball is the work done by forces.\n- **Electrically:** charges move through a circuit and the current carries energy from the battery or supply to the components.\n- **By heating:** energy is transferred from a hotter object to a cooler one by conduction, convection or infrared radiation. The kettle element heating water is an example.\n- **By waves (radiation):** light and other electromagnetic waves, and sound waves, carry energy away from a source. Infrared radiation from a hot object is counted under heating, above.\n\nA complete description names the store that energy leaves, the store it goes to, and the pathway. A torch: chemical store of the battery → transferred electrically → light carries energy to the surroundings by radiation, and the thermal store of the lamp and wires increases. Always say what the energy was, what it becomes and how it got there."
+    },
+    {
+      "heading": "Conservation of energy and wasted energy",
+      "body": "The **principle of conservation of energy** says that energy cannot be created or destroyed, only transferred from one store to another. The total amount of energy in a closed system is the same before and after any process.\n\nThis seems to disagree with experience, because a swing eventually stops and a bouncing ball bounces lower each time. The reason is that some energy goes to places where it is no longer useful. On each bounce, a little kinetic energy goes into the thermal stores of the ball and the floor and into sound. The ball's own energy decreases, but the total, counting the surroundings, is unchanged.\n\nUseful energy is energy transferred to the store that we want. Energy that goes to other stores is **wasted energy**. Most wasted energy ends up in the thermal store of the surroundings: friction heats bearings, air resistance heats the air, and wires warm up. This process is called **dissipation**, because the energy is spread out among many particles. It cannot be gathered up and used again in practice.\n\nSo never say that energy is \"used up\" or \"lost\" in an exam. Say that it is **transferred to the surroundings** or **dissipated**, usually as thermal energy."
+    },
+    {
+      "heading": "Sankey diagrams",
+      "tier": "supplement",
+      "body": "A **Sankey diagram** shows how the energy input to a device is shared between the useful output and the wasted outputs. The **width** of each arrow is drawn in proportion to the amount of energy, using a stated scale such as 1 cm for every 200 J.\n\n- The input arrow starts at the left and is the widest.\n- The useful output continues straight on, to the right.\n- Wasted energy arrows bend away, often up or down.\n- The widths of the output arrows add up to the width of the input arrow. This is conservation of energy shown as a picture.\n\nFor a kettle that takes 2000 J from the mains and transfers 1800 J to the thermal store of the water, 200 J is wasted. On a scale of 1 cm for 200 J, the input is 10 cm wide, the useful arrow is 9 cm and the wasted arrow is 1 cm.\n\nTo read a Sankey diagram, measure the width of the arrow in the scale's units: energy = width × (energy per unit of width). To draw one, work out the energy of each output, and divide by the scale to find the width. Remember that it is the arrow's width and not its length that matters."
+    },
+    {
+      "heading": "Describing everyday energy transfers",
+      "body": "A reliable method for any system is to follow the energy from the first store to the last.\n\n- A ball thrown upwards: chemical store of the thrower → kinetic store of the ball mechanically; as it rises, kinetic → gravitational potential; on the way down the reverse. If air resistance acts, some energy goes to the thermal store of the air and the ball.\n- A stretched spring is released: elastic store → kinetic store, mechanically.\n- A car brakes to a stop: kinetic store of the car → thermal store of the brakes, tyres and road, by heating (friction does the work).\n- A cup of tea cools: thermal store of the tea → thermal store of the surroundings, by heating (conduction, convection, evaporation and infrared radiation).\n- A hydroelectric power station: gravitational potential energy of the water → kinetic → turbine, then electrical energy and the power lines.\n\nIn each case, check at the end that all the energy is accounted for, including the part that was wasted to the surroundings."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Drawing a Sankey diagram",
+      "problem": "A motor takes 800 J from the electrical supply. It transfers 560 J to the gravitational potential store of a load being lifted and 40 J as sound. The rest is wasted as thermal energy. Using a scale of 1 cm for 200 J, find the widths of the four arrows.",
+      "steps": [
+        "Total wasted = 800 − 560 = 240 J",
+        "Thermal energy wasted = 240 − 40 (sound) = 200 J",
+        "Input arrow = 800 ÷ 200 = 4.0 cm",
+        "Useful arrow (gravitational potential) = 560 ÷ 200 = 2.8 cm",
+        "Sound arrow = 40 ÷ 200 = 0.20 cm and thermal arrow = 200 ÷ 200 = 1.0 cm",
+        "Check: 2.8 + 0.20 + 1.0 = 4.0 cm, the width of the input arrow"
+      ],
+      "answer": "Widths: input 4.0 cm, useful 2.8 cm, sound 0.20 cm, thermal 1.0 cm"
+    },
+    {
+      "title": "Describing a system",
+      "problem": "A child on a swing is pulled back, released and left to swing. Describe the energy transfers, and explain why the swing eventually stops.",
+      "steps": [
+        "At the highest point the child has a large gravitational potential store and no kinetic energy",
+        "As the swing falls, the gravitational potential store decreases and the kinetic store increases (mechanically). At the bottom the kinetic energy is greatest",
+        "As the swing rises again, kinetic energy is transferred back to gravitational potential energy",
+        "At each swing, friction in the pivot and air resistance transfer a little energy to the thermal stores of the pivot and the air by heating",
+        "The total energy is conserved, but less is left in the swing's kinetic and gravitational potential stores each time, so the swings get lower and the swing stops"
+      ],
+      "answer": "The energy is dissipated to the surroundings as thermal energy, so the swing stops"
+    }
+  ],
+  "mistakes": [
+    "Energy is used up (or lost) when a device works. → Energy is never destroyed. It is transferred to other stores, and the wasted part is dissipated, mostly into the thermal store of the surroundings.",
+    "A hot object contains heat. → A hot object has energy in its thermal store. Heating is the name of a transfer pathway, not a store.",
+    "On a Sankey diagram, the longer the arrow, the more the energy. → The width of the arrow shows the amount of energy. Length does not matter.",
+    "A Sankey output arrow can be wider than the input arrow. → The output arrows must add up to the input. Energy out = energy in, so no single output (or total of outputs) can be wider.",
+    "The battery in a torch stores electrical energy. → The battery has a chemical store. Energy is transferred electrically through the circuit, and then by radiation as light.",
+    "Wasted energy means energy that has disappeared. → Wasted energy is transferred to a store you do not want, usually thermal energy of the surroundings, and it is too spread out to be useful."
+  ],
+  "glossary": [
+    {
+      "term": "energy store",
+      "definition": "A way in which energy is held in a system, such as kinetic, gravitational potential, elastic, thermal, chemical or nuclear.",
+      "markScheme": "Name the store, such as \"gravitational potential\". \"Heat energy\" and \"light energy\" are not stores: use \"thermal store\" and \"transferred by light\"."
+    },
+    {
+      "term": "conservation of energy",
+      "definition": "Energy cannot be created or destroyed, only transferred from one store to another, so the total energy of a closed system stays the same.",
+      "markScheme": "State both parts: not created or destroyed, and transferred between stores. \"Energy is never lost\" alone is incomplete."
+    },
+    {
+      "term": "dissipation",
+      "definition": "The spreading out of energy into the surroundings, usually as thermal energy, so that it is no longer useful.",
+      "markScheme": "Say \"energy is transferred to the surroundings\". Do not write \"energy is lost\" or \"energy is used up\"."
+    },
+    {
+      "term": "wasted energy",
+      "definition": "Energy that is transferred to stores that are not useful for the purpose of the device.",
+      "markScheme": "Say which store the wasted energy goes to, usually the thermal store of the surroundings."
+    },
+    {
+      "term": "Sankey diagram",
+      "definition": "A diagram in which arrows, with widths proportional to the energy, show the energy input, useful output and wasted output of a device.",
+      "markScheme": "Say that the width is proportional to energy. \"Longer arrow means more energy\" loses the mark."
+    },
+    {
+      "term": "energy transfer pathway",
+      "definition": "A process by which energy moves between stores: mechanically, electrically, by heating or by waves (radiation).",
+      "markScheme": "Name the pathway: mechanical (a force moving an object), electrical (current), heating or radiation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-energy-stores-transfers-01",
+      "type": "mcq",
+      "q": "A stretched catapult is released and a stone is fired from it. Which statement describes the main energy transfer?",
+      "options": [
+        "Energy is transferred electrically from the chemical store of the catapult to the kinetic store of the stone",
+        "Energy is transferred mechanically from the kinetic store of the catapult to the elastic store of the stone",
+        "Energy is transferred mechanically from the elastic store of the catapult to the kinetic store of the stone",
+        "Energy is transferred by heating from the thermal store of the catapult to the kinetic store of the stone"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A stretched catapult band has energy in its elastic store. When released, it pushes on the stone (a force moving the stone through a distance), which is a mechanical transfer to the stone's kinetic store. The other statements reverse the direction or name the wrong store or pathway."
+    },
+    {
+      "id": "phy-energy-stores-transfers-02",
+      "type": "mcq",
+      "q": "Which statement is the principle of conservation of energy?",
+      "options": [
+        "Energy cannot be created or destroyed, only transferred from one store to another",
+        "Energy is used up when a device does work",
+        "Energy is destroyed as it is transferred to the surroundings",
+        "A machine can create more energy than it takes in if it is efficient"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Energy is always accounted for: what leaves one store arrives in another. When some energy is described as wasted it still exists, as thermal energy in the surroundings. Saying that it is used up or destroyed is the usual wrong answer."
+    },
+    {
+      "id": "phy-energy-stores-transfers-03",
+      "type": "mcq",
+      "q": "A ball is dropped on to a hard floor and rebounds to a lower height each time. What happens to the energy that the ball seems to have lost?",
+      "options": [
+        "It is destroyed when the ball hits the floor",
+        "It stays in the ball's gravitational potential store but cannot be used",
+        "It is transferred to the ball's elastic store permanently",
+        "It is transferred to the thermal stores of the ball, floor and air, and as sound, so the total is unchanged"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The ball's kinetic and gravitational potential energy decrease each bounce, but the energy goes to the thermal stores of the ball, the floor and the air, and to sound waves. By conservation of energy the total remains constant. The idea that the energy is destroyed is the tempting slip."
+    },
+    {
+      "id": "phy-energy-stores-transfers-04",
+      "type": "mcq",
+      "q": "A cyclist rides down a long hill at a constant speed by gently pressing the brakes. Which description of the energy changes is correct?",
+      "options": [
+        "The gravitational potential store decreases and the kinetic store increases by the same amount",
+        "The gravitational potential store decreases, the kinetic store stays the same, and the thermal stores of the brakes and surroundings increase",
+        "The gravitational potential store decreases and the energy is stored in the cyclist's chemical store",
+        "The kinetic store decreases and the gravitational potential store increases"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The speed is constant, so the kinetic store is not changing. The cyclist is going lower, so the gravitational potential store decreases. The brakes do work against friction, so the energy goes to the thermal stores of the brakes, tyres and surroundings. If the cyclist did not brake, the energy would go to the kinetic store."
+    },
+    {
+      "id": "phy-energy-stores-transfers-05",
+      "type": "numeric",
+      "q": "A Sankey diagram uses a scale of 1.0 cm of arrow width for every 200 J. The input arrow is 2.5 cm wide and the useful output arrow is 1.8 cm wide. Calculate the energy wasted.",
+      "answer": 140.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Width of the wasted arrow = 2.5 − 1.8 = 0.7 cm",
+        "Energy wasted = 0.7 × 200 = 140 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The widths of the outputs add up to the width of the input, so the wasted arrow is the difference, 0.7 cm. Multiplying by the scale gives the energy.",
+      "hints": [
+        "How wide must the wasted arrow be, if the outputs add up to the input?",
+        "Multiply the width by the scale of 200 J per cm."
+      ]
+    },
+    {
+      "id": "phy-energy-stores-transfers-06",
+      "type": "numeric",
+      "q": "A motor takes 2400 J from the electrical supply. It transfers 1500 J to the gravitational potential store of a load and 200 J as sound. The rest is wasted as thermal energy. A Sankey diagram is drawn using 1.0 mm of width for every 50 J. Calculate the width, in mm, of the arrow for thermal energy.",
+      "answer": 14.0,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Thermal energy = 2400 − 1500 − 200 = 700 J",
+        "Width = 700 ÷ 50",
+        "Width = 14 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "First find the thermal energy by subtracting both of the other outputs from the input, then divide by the scale. Forgetting the sound would give 18 mm.",
+      "hints": [
+        "Subtract both of the other outputs from the input.",
+        "Divide the energy by 50 J per mm."
+      ]
+    },
+    {
+      "id": "phy-energy-stores-transfers-07",
+      "type": "short",
+      "q": "A ball is dropped from a table and hits the floor without bouncing. Describe the energy transfers that happen.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The ball's gravitational potential store decreases and its kinetic store increases as it falls.",
+          "any": [
+            "gravitational",
+            "gpe",
+            "potential"
+          ]
+        },
+        {
+          "text": "When it hits the floor, the kinetic energy is transferred to the thermal stores of the ball and floor, and as sound to the surroundings.",
+          "any": [
+            "thermal",
+            "sound",
+            "heat",
+            "dissipated",
+            "surroundings"
+          ]
+        }
+      ],
+      "model": "As the ball falls, energy is transferred mechanically from its gravitational potential store to its kinetic store. When it hits the floor, the kinetic energy is transferred to the thermal stores of the ball and floor, and some is carried away as sound.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two marks: the fall (gravitational potential to kinetic) and the impact (kinetic to thermal and sound). Do not write that the kinetic energy is \"lost\"."
+    },
+    {
+      "id": "phy-energy-stores-transfers-08",
+      "type": "short",
+      "q": "A cup of tea cools down on a table. Explain what happens to its energy.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Energy is transferred from the thermal store of the tea to the thermal store of the surroundings (by heating).",
+          "any": [
+            "thermal store",
+            "surroundings",
+            "heating",
+            "heat transferred",
+            "to the air",
+            "to the table"
+          ]
+        },
+        {
+          "text": "The total energy is conserved: the energy of the tea decreases but the energy of the surroundings increases by the same amount.",
+          "any": [
+            "conserved",
+            "same amount",
+            "total energy",
+            "energy is not lost",
+            "not lost",
+            "not destroyed",
+            "increases by the same",
+            "cannot be destroyed"
+          ]
+        }
+      ],
+      "model": "The hot tea transfers energy to the cooler surroundings by heating, so the thermal store of the tea decreases and the thermal store of the surroundings increases. Energy is conserved: the energy is not destroyed, it is spread out in the surroundings.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The mark scheme wants the direction of the transfer (from the tea to the surroundings) and a statement that the total is conserved. Saying the heat \"disappears\" scores no marks."
+    },
+    {
+      "id": "phy-energy-stores-transfers-09",
+      "type": "short",
+      "q": "A student says that a car engine wastes energy because the energy is lost. Explain what is wrong with this statement and say what happens to the energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Energy cannot be destroyed or lost, because it is conserved.",
+          "any": [
+            "conserved",
+            "cannot be destroyed",
+            "not destroyed",
+            "cannot be created",
+            "not lost",
+            "never lost",
+            "can't be destroyed"
+          ]
+        },
+        {
+          "text": "The wasted energy is transferred to other stores, such as the thermal store of the engine, exhaust gases and the air, and as sound.",
+          "any": [
+            "thermal",
+            "heat",
+            "sound",
+            "surroundings",
+            "exhaust"
+          ]
+        },
+        {
+          "text": "It becomes spread out (dissipated) so that it is not useful for moving the car.",
+          "any": [
+            "spread",
+            "dissipated",
+            "not useful",
+            "cannot be used",
+            "no longer useful",
+            "less useful"
+          ]
+        }
+      ],
+      "model": "Energy is never lost. By the conservation of energy it is only transferred. In the engine, the wasted energy is transferred to the thermal stores of the engine, the exhaust gases and the air, and to sound. It is spread out, so it cannot usefully be used to move the car.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The three marks are: energy is conserved, where the energy goes, and that it is dissipated so no longer useful. Repeating that it is \"wasted\" without saying where it goes earns at most one mark."
+    }
+  ]
+}

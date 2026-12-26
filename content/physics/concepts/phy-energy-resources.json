@@ -1,0 +1,332 @@
+{
+  "id": "phy-energy-resources",
+  "title": "Energy resources and electricity generation",
+  "level": "igcse",
+  "summary": "Classify energy resources as renewable or non-renewable, describe how power stations generate electricity, and weigh up reliability, cost and environmental impact to choose a resource for a given situation.",
+  "sections": [
+    {
+      "heading": "Renewable and non-renewable resources",
+      "body": "An **energy resource** is a source from which we can get useful energy, for example to generate electricity, to heat buildings or to power vehicles. They fall into two groups.\n\n- A **non-renewable** resource is one that is being used up much faster than it can be replaced. Once it is gone, it is gone on any human timescale. The non-renewable resources are the **fossil fuels** (coal, oil and natural gas) and the **nuclear fuels** (uranium and plutonium).\n- A **renewable** resource is one that is replaced as fast as we use it, or is not used up at all. The renewable resources are solar, wind, hydroelectric, tidal, wave, geothermal and biofuels.\n\nMost renewable resources come ultimately from the Sun. Sunlight can be used directly, and it also drives the winds, evaporates the water that falls as rain and fills the reservoirs, makes the waves that the wind raises, and grows the plants that become biofuels. Fossil fuels also store energy from the Sun, from plants and animals that lived millions of years ago. Tidal energy comes from the gravitational pull of the Moon and Sun on the oceans, geothermal energy comes from heat in the Earth, and nuclear energy comes from the nuclei of uranium or plutonium atoms."
+    },
+    {
+      "heading": "How electricity is generated",
+      "body": "Most electricity is made in a **generator**, in which a coil and a magnet move relative to each other so that a voltage is induced. Something must turn the generator, and that is a **turbine**, a set of blades turned by a moving fluid. There are two main routes.\n\n**Steam route.** A fuel is used to heat water in a boiler and turn it to high-pressure steam, which turns the turbine and so the generator. The energy chain for a coal-, oil- or gas-fired power station is:\n\nchemical store of the fuel → (burning) thermal store of the steam → kinetic energy of the turbine → electrical energy from the generator\n\nA nuclear power station follows the same path, but the thermal energy is released by nuclear fission in the reactor rather than by burning, so the chain starts with the nuclear store. Geothermal stations and biofuel stations also use steam.\n\n**Direct route.** The wind, water or waves turn the turbine directly, with no steam. In a wind turbine the chain is: kinetic energy of the wind → kinetic energy of the blades → electrical energy. In a hydroelectric station, water stored behind a dam falls through pipes: gravitational potential store of the water → kinetic energy of the water → kinetic energy of the turbine → electrical energy. Tidal barrages and wave generators work in the same way.\n\n**Solar cells** are different. They have no turbine or generator: they transfer light directly into electrical energy. Solar water-heating panels, on the other hand, use sunlight only to heat water."
+    },
+    {
+      "heading": "Fossil fuels and nuclear power",
+      "body": "**Fossil fuels** are cheap to extract and to burn, and power stations can be switched on when needed, so they are reliable and respond to demand. But they release carbon dioxide (CO₂), which is a greenhouse gas that contributes to climate change. Coal and oil also release sulfur dioxide (SO₂), which causes acid rain unless it is removed from the waste gases, and particles of soot. Supplies are limited, and extraction can damage the environment.\n\n**Nuclear power** gives a large, steady output from a small mass of fuel and releases no carbon dioxide in operation. Its disadvantages are the radioactive waste, which stays dangerous for thousands of years and must be stored safely, the risk of a serious accident, the high cost of building and decommissioning the station, and the fact that uranium is finite. A nuclear power station cannot be switched on and off quickly, so it is best used to provide a steady base supply."
+    },
+    {
+      "heading": "Renewable resources",
+      "body": "Renewable resources do not run out and do not release carbon dioxide when generating, but each has its own problems.\n\n- **Wind.** No fuel costs, low running costs. The output depends on the wind, so it is unreliable, and some people find turbines noisy or ugly. Turbines can harm birds.\n- **Solar cells.** No fuel costs and no moving parts, good for remote locations and small devices. They work only in daylight, give less in cloudy weather and are expensive to install for the amount of electricity they give.\n- **Hydroelectric.** Very reliable once the dam is built, and it can start up very quickly when demand rises. Building a dam floods a valley, destroys habitats and may move people, and it needs a suitable hilly location with plenty of rain.\n- **Tidal.** Predictable, because the tides are regular, though the output changes through the day. A barrage across an estuary changes the habitat of wading birds and costs a lot to build.\n- **Waves.** No fuel costs, but the output depends on the waves and the devices must withstand storms, so they are costly to maintain.\n- **Geothermal.** Hot rocks heat water to steam that drives turbines. Reliable and steady, but only in places with hot rocks near the surface, such as Iceland.\n- **Biofuels.** Fuels from plants or waste, such as ethanol or biogas. They release CO₂ when burnt, but the plants absorbed the same CO₂ as they grew, so they are roughly carbon neutral if new crops are grown. They need land that might be used to grow food."
+    },
+    {
+      "heading": "Choosing a resource",
+      "body": "There is no perfect resource, so a decision is based on several factors:\n\n- **Reliability.** Can it supply power at any time? Wind and solar vary with the weather, so they need back-up from other stations or storage such as batteries or pumped-storage hydroelectricity.\n- **Cost.** Compare the cost of building the station, the running cost of fuel and maintenance, and the cost of closing it down at the end of its life.\n- **Environmental impact.** Greenhouse gases, pollution, damage to habitats, visual impact and waste.\n- **Location and scale.** Geothermal needs hot rocks, hydroelectric needs a high river, tidal needs an estuary. A small remote village may use solar cells and a wind turbine because it is too far from the grid.\n- **Supply of fuel.** Will it run out?\n\nIn practice most countries use a mixture, so that when the wind drops, other stations make up the difference. In an exam answer, always give a reason with the advantage or disadvantage, and refer to the situation in the question."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Efficiency of a power station",
+      "problem": "A gas-fired power station is supplied with 750 MW of chemical energy from the fuel and delivers an electrical output of 300 MW. Calculate its efficiency and the power wasted.",
+      "steps": [
+        "Efficiency = useful power output ÷ total power input = 300 ÷ 750",
+        "Efficiency = 0.40 = 40 %",
+        "Wasted power = 750 − 300 = 450 MW (mostly as thermal energy in the cooling water and exhaust gases)"
+      ],
+      "answer": "40 %; 450 MW wasted"
+    },
+    {
+      "title": "Power from falling water",
+      "problem": "Water falls through a height of 80 m in a hydroelectric station at a rate of 2500 kg every second. The station is 90 % efficient. Calculate the electrical power output. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Gravitational potential energy lost each second = m × g × h = 2500 × 10 × 80 = 2 000 000 J",
+        "Power input = 2 000 000 J ÷ 1 s = 2.0 MW",
+        "Electrical power output = 0.90 × 2.0 = 1.8 MW"
+      ],
+      "answer": "1.8 MW"
+    }
+  ],
+  "mistakes": [
+    "Nuclear power is renewable because it does not release carbon dioxide. → Renewable means that the resource is replaced as fast as it is used. Uranium is mined and is finite, so nuclear fuel is non-renewable. Being low-carbon is a different property.",
+    "Wind turbines and solar cells have no environmental effects at all. → They release no carbon dioxide when generating, but they have other effects: visual impact, noise, bird strikes, land use and the energy and materials needed to make them.",
+    "Fossil fuel power stations burn the fuel to turn the turbine directly. → The fuel is burnt to heat water into steam, and the steam turns the turbine. The turbine turns the generator.",
+    "Solar cells and solar panels do the same thing. → Solar cells transfer light directly to electrical energy. Solar water-heating panels use sunlight to heat water. They are different devices.",
+    "Biofuels are completely carbon-free. → They release CO₂ when burned. The plants took the same carbon from the air as they grew, so they are roughly carbon neutral only if new plants are grown to replace them.",
+    "Renewable resources are always reliable. → Wind, solar and wave power depend on the weather, so the output varies. Hydroelectric, geothermal and biofuels can give a steadier supply."
+  ],
+  "glossary": [
+    {
+      "term": "renewable resource",
+      "definition": "An energy resource that is replaced as quickly as it is used, or is not used up, so it will not run out.",
+      "markScheme": "Say \"replaced as fast as it is used\" or \"will not run out\". \"It can be used again\" is not specific enough."
+    },
+    {
+      "term": "non-renewable resource",
+      "definition": "An energy resource that is used up faster than it can be replaced, so supplies are limited.",
+      "markScheme": "Say \"finite\" or \"cannot be replaced in a human lifetime\". Do not give \"it causes pollution\" as the definition."
+    },
+    {
+      "term": "fossil fuel",
+      "definition": "A fuel such as coal, oil or natural gas, formed over millions of years from the remains of dead plants and animals.",
+      "markScheme": "Mention that it formed from dead plants or animals over millions of years, and that burning it releases carbon dioxide."
+    },
+    {
+      "term": "turbine",
+      "definition": "A set of blades that is turned by a moving fluid, such as steam, wind or water, and which turns a generator.",
+      "markScheme": "Say that the moving fluid turns the blades. A turbine does not produce electricity: the generator does."
+    },
+    {
+      "term": "generator",
+      "definition": "A device that transfers kinetic energy to electrical energy, using a magnet and a coil that move relative to each other.",
+      "markScheme": "Say kinetic energy to electrical energy. Do not confuse it with the turbine, which turns the generator."
+    },
+    {
+      "term": "biofuel",
+      "definition": "A fuel made from plant material or animal waste, such as wood, ethanol or biogas.",
+      "markScheme": "Say that it comes from living (or recently living) material. It is renewable because crops can be regrown."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-energy-resources-01",
+      "type": "mcq",
+      "q": "Which pair of energy resources are both renewable?",
+      "options": [
+        "Tidal and geothermal",
+        "Coal and biofuel",
+        "Nuclear and solar",
+        "Natural gas and waves"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Tidal power and geothermal energy are both replaced naturally and will not run out. Coal, natural gas and nuclear fuel are non-renewable, so each of the other pairs contains a non-renewable resource."
+    },
+    {
+      "id": "phy-energy-resources-02",
+      "type": "mcq",
+      "q": "Which sequence shows the energy chain in a coal-fired power station?",
+      "options": [
+        "chemical store of coal → kinetic energy of turbine → thermal store of steam → electrical energy",
+        "thermal store of coal → chemical store of steam → kinetic energy of generator → electrical energy",
+        "chemical store of coal → thermal store of steam → kinetic energy of turbine → electrical energy",
+        "chemical store of coal → electrical energy → kinetic energy of turbine → thermal store of steam"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Burning coal releases its chemical energy as thermal energy. This turns water into steam, the steam turns the turbine and the turbine turns the generator, which gives electrical energy. The other sequences put the stages in the wrong order."
+    },
+    {
+      "id": "phy-energy-resources-03",
+      "type": "mcq",
+      "q": "Which statement about wind turbines is correct?",
+      "options": [
+        "They release no pollution of any kind, so they have no effect on the environment",
+        "They release no carbon dioxide while generating, but their output depends on the wind speed",
+        "They give a steady output all the time because the wind never stops",
+        "They use the thermal store of the air to make steam to turn the turbine"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A wind turbine does not burn a fuel, so there is no carbon dioxide from the generation. The output varies with the wind, and it falls to zero when there is none. The turbine is turned by the kinetic energy of the wind, not by steam. They do have other effects such as noise and the visual impact."
+    },
+    {
+      "id": "phy-energy-resources-04",
+      "type": "mcq",
+      "q": "Which energy resource does not get its energy, directly or indirectly, from the Sun?",
+      "options": [
+        "Wind",
+        "Hydroelectric",
+        "Waves",
+        "Geothermal"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Geothermal energy comes from hot rocks inside the Earth. The Sun heats the atmosphere, which gives wind and waves, and evaporates the water that fills the reservoirs of a hydroelectric power station. It is easy to forget that waves and rain-fed reservoirs are driven by the Sun as well."
+    },
+    {
+      "id": "phy-energy-resources-05",
+      "type": "numeric",
+      "q": "A coal-fired power station is supplied with chemical energy at a rate of 1200 MW and delivers an electrical output of 420 MW. Calculate the efficiency of the power station as a percentage.",
+      "answer": 35.0,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Efficiency = useful power output ÷ total power input",
+        "Efficiency = 420 ÷ 1200 = 0.35",
+        "Efficiency = 35 %"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The useful output is the electrical power and the input is the chemical energy supplied each second. Dividing 420 by 1200 gives 0.35 or 35 %.",
+      "hints": [
+        "Which is the useful output and which the total input?"
+      ]
+    },
+    {
+      "id": "phy-energy-resources-06",
+      "type": "numeric",
+      "q": "Water falls through a height of 120 m in a hydroelectric power station at a rate of 4000 kg every second. The station is 85 % efficient. Calculate the electrical power output in MW. (g = 10 N kg⁻¹)",
+      "answer": 4.08,
+      "unit": "MW",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Gravitational potential energy lost each second = m × g × h = 4000 × 10 × 120 = 4 800 000 J",
+        "Input power = 4 800 000 W = 4.8 MW",
+        "Output power = 0.85 × 4.8 = 4.08 MW"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Each second 4000 kg falls, so the power input is 4.8 MW. Only 85 % of that is converted to electrical energy, which gives 4.08 MW. Giving 4.8 MW forgets the efficiency.",
+      "hints": [
+        "How much gravitational potential energy does the water lose each second?",
+        "Multiply by the efficiency."
+      ]
+    },
+    {
+      "id": "phy-energy-resources-07",
+      "type": "short",
+      "q": "Explain what is meant by a non-renewable energy resource, and give one example.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A resource that is being used up faster than it can be replaced, so supplies are limited (finite).",
+          "any": [
+            "finite",
+            "run out",
+            "used up faster",
+            "faster than",
+            "limited",
+            "cannot be replaced",
+            "can't be replaced",
+            "not replaced",
+            "will run out",
+            "used up"
+          ]
+        },
+        {
+          "text": "For example coal, oil, natural gas or nuclear fuel (uranium).",
+          "any": [
+            "coal",
+            "oil",
+            "gas",
+            "uranium",
+            "nuclear",
+            "plutonium"
+          ]
+        }
+      ],
+      "model": "A non-renewable resource is used up faster than it can be replaced, so it will eventually run out. Coal is an example.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for the idea of a finite supply used faster than it forms, and one for a correct example. A common slip is to give a renewable example such as biofuel."
+    },
+    {
+      "id": "phy-energy-resources-08",
+      "type": "short",
+      "q": "Describe how a coal-fired power station generates electricity.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The coal is burned to heat water, turning it into steam.",
+          "any": [
+            "burn",
+            "burnt",
+            "heat water",
+            "boiler",
+            "boils",
+            "steam"
+          ]
+        },
+        {
+          "text": "The steam turns a turbine, which turns a generator that produces electricity.",
+          "any": [
+            "turbine",
+            "generator"
+          ]
+        }
+      ],
+      "model": "Coal is burned to heat water in a boiler, which makes high-pressure steam. The steam turns the blades of a turbine, and the turbine turns a generator, which produces electrical energy.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The steam, the turbine and the generator must appear in order. A mistake is to say that the burning coal turns the turbine directly."
+    },
+    {
+      "id": "phy-energy-resources-09",
+      "type": "short",
+      "q": "An island community has no mains electricity. It must choose between wind turbines and a diesel generator. Evaluate the two choices by giving one advantage and one disadvantage of the wind turbines, and one reason why the community might still need the diesel generator.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Advantage of wind: no fuel to buy or transport, no carbon dioxide released, and it is a renewable resource.",
+          "any": [
+            "no fuel",
+            "free",
+            "renewable",
+            "no carbon dioxide",
+            "no co2",
+            "cheap to run",
+            "low running cost",
+            "no pollution",
+            "no emissions",
+            "no greenhouse",
+            "lower running",
+            "no fuel costs",
+            "does not run out",
+            "doesn't run out"
+          ]
+        },
+        {
+          "text": "Disadvantage of wind: the output depends on the wind and is zero when there is no wind, so supply is unreliable.",
+          "any": [
+            "no wind",
+            "unreliable",
+            "depends on the wind",
+            "not windy",
+            "calm",
+            "varies",
+            "intermittent",
+            "wind stops",
+            "when the wind"
+          ]
+        },
+        {
+          "text": "The diesel generator could provide electricity when there is not enough wind, as back-up, so the supply is reliable.",
+          "any": [
+            "back-up",
+            "backup",
+            "back up",
+            "when there is no wind",
+            "when the wind",
+            "reliable",
+            "standby",
+            "reserve",
+            "guarantee",
+            "when it is not windy"
+          ]
+        }
+      ],
+      "model": "Wind turbines need no fuel and release no carbon dioxide while generating, so they are cheap to run and do not add to climate change. However, the output depends on the wind and falls to zero when it is calm, so supply is not guaranteed. The community might keep the diesel generator as a back-up to provide electricity when there is not enough wind.",
+      "command": "evaluate",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each mark point is a separate idea: an advantage, a disadvantage (unreliability) and the use of the generator as a back-up. A full evaluation links the disadvantage to the need for the back-up."
+    }
+  ]
+}

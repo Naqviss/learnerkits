@@ -1,0 +1,280 @@
+{
+  "id": "a2-rate-equations",
+  "title": "Rate equations and order of reaction",
+  "level": "a2",
+  "summary": "Write a rate equation, deduce the order with respect to each reactant from initial-rate data and graphs, work out the units of k, and use the equation to calculate rates and rate constants.",
+  "sections": [
+    {
+      "heading": "What a rate equation tells you",
+      "body": "The rate of a reaction is the change in concentration of a reactant or product per unit time, usually in mol dm⁻³ s⁻¹. For most reactions the rate depends on the concentrations of some of the reactants, and the way it depends on them can only be found by experiment. The result is written as a **rate equation**:\n\n**rate = k[A]ᵐ[B]ⁿ**\n\n- [A] and [B] are concentrations in mol dm⁻³.\n- m and n are the **orders** with respect to A and B. They are usually 0, 1 or 2.\n- k is the **rate constant**. It has a fixed value for a given reaction at a given temperature and changes only if the temperature changes or a catalyst is used.\n- The **overall order** is the sum of the orders, m + n.\n\nThe meaning of each order is easiest to remember as what happens when you double a concentration. If the reaction is **zero order** in A, doubling [A] changes nothing. If it is **first order**, the rate doubles. If it is **second order**, the rate becomes four times as large, and trebling [A] makes it nine times as large.\n\nThe orders are **not** the coefficients in the balanced equation. For 2NO + 2H₂ → N₂ + 2H₂O the measured rate equation is rate = k[NO]²[H₂], which is first order in hydrogen even though two molecules of hydrogen appear in the equation. A zero-order reactant is still used up; its concentration just does not affect the speed of the slow step. A catalyst can also appear in a rate equation even though it is not in the overall equation, as H⁺ does in the iodination of propanone."
+    },
+    {
+      "heading": "Finding orders from initial-rate data",
+      "body": "In an initial-rate experiment the reaction is run several times, changing the concentration of one reactant at a time and keeping the others the same. The **initial rate** is measured in each run, for example from the gradient of the first part of a concentration-time graph or from the time taken for a fixed small change. Initial rates are used because the concentrations at time zero are known exactly, and no products have built up that could slow the reaction or start the reverse reaction.\n\nTo find the order with respect to A, pick two experiments in which only [A] changes and compare. If [A] is multiplied by a factor f and the rate is multiplied by a factor r, then **r = fⁿ**, where n is the order.\n\n- Concentration doubled, rate unchanged: zero order.\n- Concentration doubled, rate doubled: first order.\n- Concentration doubled, rate × 4: second order. Concentration trebled, rate × 9: second order.\n- Concentration trebled, rate × 3: first order. Concentration trebled, rate × 27: third order, which is rare.\n\nIf two concentrations change between a pair of experiments, work out the effect of the one whose order you already know and divide it out, or compare a different pair. Once the orders are known, put the numbers from any one experiment into the rate equation to calculate k, and check that a second experiment gives the same value. Always write the orders you found before using them: that is where the method marks are."
+    },
+    {
+      "heading": "Concentration-time graphs",
+      "body": "When a reaction is followed continuously (by colorimetry, by collecting a gas, by conductivity, or by titrating samples that are quenched at timed intervals) the data are plotted as concentration against time. The **gradient at any point is minus the rate at that concentration**. To find it, draw a tangent to the curve at the chosen time, make a large triangle on the tangent and divide the change in concentration by the change in time. The rate itself is always positive.\n\nThe shape of the curve identifies the order of a single reactant.\n\n- **Zero order:** a straight line sloping downwards with a constant gradient. The rate does not change as the reactant is used up.\n- **First order:** a curve that is steep at the start and flattens, with a **constant half-life**. The time to fall from 0.80 to 0.40 mol dm⁻³ is the same as the time to fall from 0.40 to 0.20 mol dm⁻³.\n- **Second order:** a curve that is steeper at the start and flattens more slowly, with a half-life that **gets longer** each time. Each successive half-life is double the one before.\n\nTesting for a constant half-life is the quickest check from a graph or a table of results, because it needs no tangents. Reading several tangents at different concentrations gives a set of rate and concentration pairs, which can be plotted as a rate-concentration graph to confirm the order."
+    },
+    {
+      "heading": "Rate-concentration graphs",
+      "body": "A graph of rate on the y-axis against the concentration of one reactant on the x-axis has a shape that depends directly on the order.\n\n- **Zero order:** a horizontal straight line. The rate has the same value whatever the concentration, and the height of the line is k (if this is the only reactant in the rate equation).\n- **First order:** a straight line through the origin. The rate is proportional to concentration and the **gradient is k**.\n- **Second order:** a curve through the origin that gets steeper as the concentration increases. If rate is plotted against [A]² the points fall on a straight line through the origin, and the gradient of that line is k.\n\nThese three shapes are different from the concentration-time shapes in the previous section, and mixing them up is one of the most common errors in this topic. The question to ask is always what is on the y-axis. Concentration on the y-axis against time means the gradient is the rate. Rate on the y-axis against concentration means the shape shows the order directly.\n\nA rate-concentration graph can also reveal a more complicated situation. Some catalysed reactions, such as those controlled by enzymes, are first order at low concentration and zero order at high concentration, giving a line that rises and then levels off."
+    },
+    {
+      "heading": "Units of the rate constant",
+      "body": "The units of k are not fixed: they depend on the overall order. Work them out each time by rearranging the rate equation and substituting units.\n\nFor rate = k[A][B]²: k = rate ÷ ([A][B]²). The units are (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³. Three concentration terms in the bottom each contribute mol dm⁻³, so the result is mol⁻² dm⁶ s⁻¹.\n\n- Overall order 0: mol dm⁻³ s⁻¹\n- Overall order 1: s⁻¹\n- Overall order 2: mol⁻¹ dm³ s⁻¹\n- Overall order 3: mol⁻² dm⁶ s⁻¹\n\nThe pattern is that each extra order divides the units by mol dm⁻³. The reverse is useful in an exam: if you are given the units of k you can deduce the overall order, which helps when only some of the orders are known. Examiners expect units in the answer to any question that asks for k, and the units must match the order that you have found. A value of k with the wrong units usually means an order was wrong."
+    },
+    {
+      "heading": "Using the rate equation",
+      "body": "Once the orders and k are known the rate equation can be used to predict rates under new conditions. The steps are: write the rate equation with the correct orders, find k from the data (with units), then substitute the new concentrations and calculate the rate in mol dm⁻³ s⁻¹.\n\nYou can also reason without calculating k. For rate = k[A][B]², doubling [A] and trebling [B] multiplies the rate by 2 × 3² = 18. Diluting a mixture by adding water lowers every concentration, so a reaction that is second order overall slows by a factor of four when the volume is doubled.\n\nIn clock reactions such as the iodine clock, a small fixed amount of product forms in the measured time t, so the average rate over that short time is approximately proportional to 1 ÷ t. This allows initial rates to be compared even though no concentration-time curve is plotted. Because k changes with temperature, each set of rate data applies to one temperature only; the effect of temperature is dealt with using the Arrhenius equation in the next concept."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Orders and k from initial-rate data",
+      "problem": "The reaction A + B → products was studied at constant temperature.\n- Experiment 1: [A] = 0.10 mol dm⁻³, [B] = 0.10 mol dm⁻³, initial rate = 2.0 × 10⁻⁴ mol dm⁻³ s⁻¹\n- Experiment 2: [A] = 0.20 mol dm⁻³, [B] = 0.10 mol dm⁻³, initial rate = 8.0 × 10⁻⁴ mol dm⁻³ s⁻¹\n- Experiment 3: [A] = 0.10 mol dm⁻³, [B] = 0.30 mol dm⁻³, initial rate = 6.0 × 10⁻⁴ mol dm⁻³ s⁻¹\nDeduce the orders, write the rate equation and calculate k with its units.",
+      "steps": [
+        "Experiments 1 and 2: only [A] changes, doubled. The rate rises from 2.0 × 10⁻⁴ to 8.0 × 10⁻⁴, a factor of 4, so the reaction is second order in A.",
+        "Experiments 1 and 3: only [B] changes, trebled. The rate rises by a factor of 3, so the reaction is first order in B.",
+        "Rate equation: rate = k[A]²[B]. The overall order is 3.",
+        "Rearrange using experiment 1: k = rate ÷ ([A]²[B]) = 2.0 × 10⁻⁴ ÷ (0.10² × 0.10) = 2.0 × 10⁻⁴ ÷ 1.0 × 10⁻³ = 0.20.",
+        "Units: (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = mol⁻² dm⁶ s⁻¹."
+      ],
+      "answer": "rate = k[A]²[B]; k = 0.20 mol⁻² dm⁶ s⁻¹"
+    },
+    {
+      "title": "An order of zero and a species that is not a reactant",
+      "problem": "Propanone reacts with iodine in acidic solution: CH₃COCH₃ + I₂ → CH₃COCH₂I + HI. Initial rates at constant temperature, all concentrations in mol dm⁻³:\n- Experiment 1: [CH₃COCH₃] = 1.0, [I₂] = 0.010, [H⁺] = 0.50, rate = 3.0 × 10⁻⁵ mol dm⁻³ s⁻¹\n- Experiment 2: [CH₃COCH₃] = 2.0, [I₂] = 0.010, [H⁺] = 0.50, rate = 6.0 × 10⁻⁵ mol dm⁻³ s⁻¹\n- Experiment 3: [CH₃COCH₃] = 1.0, [I₂] = 0.020, [H⁺] = 0.50, rate = 3.0 × 10⁻⁵ mol dm⁻³ s⁻¹\n- Experiment 4: [CH₃COCH₃] = 1.0, [I₂] = 0.010, [H⁺] = 1.5, rate = 9.0 × 10⁻⁵ mol dm⁻³ s⁻¹\nDeduce the rate equation and calculate k.",
+      "steps": [
+        "Experiments 1 and 2: [propanone] doubles and the rate doubles, so the reaction is first order in propanone.",
+        "Experiments 1 and 3: [I₂] doubles and the rate does not change, so the reaction is zero order in iodine.",
+        "Experiments 1 and 4: [H⁺] trebles and the rate trebles, so the reaction is first order in H⁺, even though H⁺ is not in the overall equation (it is a catalyst).",
+        "Rate equation: rate = k[CH₃COCH₃][H⁺]. The iodine term is left out because its order is zero. Overall order 2.",
+        "k = rate ÷ ([CH₃COCH₃][H⁺]) = 3.0 × 10⁻⁵ ÷ (1.0 × 0.50) = 6.0 × 10⁻⁵ mol⁻¹ dm³ s⁻¹."
+      ],
+      "answer": "rate = k[CH₃COCH₃][H⁺]; k = 6.0 × 10⁻⁵ mol⁻¹ dm³ s⁻¹"
+    },
+    {
+      "title": "Order from a concentration-time table",
+      "problem": "The concentration of a reactant X falls as follows: 0.800 mol dm⁻³ at 0 s, 0.400 mol dm⁻³ at 60 s, 0.200 mol dm⁻³ at 120 s and 0.100 mol dm⁻³ at 180 s. Deduce the order with respect to X and the rate at the start.",
+      "steps": [
+        "From 0.800 to 0.400 takes 60 s. From 0.400 to 0.200 takes another 60 s. From 0.200 to 0.100 takes another 60 s.",
+        "The half-life is constant at 60 s, so the reaction is first order in X.",
+        "The curve is steeper at the start. Between 0 and 60 s the average rate is 0.400 ÷ 60 = 6.7 × 10⁻³ mol dm⁻³ s⁻¹, which underestimates the initial rate because the rate is falling during that interval.",
+        "A tangent at t = 0 would give the true initial rate. For a first-order reaction the rate-concentration graph is a straight line through the origin with gradient k."
+      ],
+      "answer": "First order in X (constant half-life of 60 s)"
+    }
+  ],
+  "mistakes": [
+    "Taking the orders from the coefficients in the balanced equation. → Orders are found only by experiment. In 2NO + 2H₂ → N₂ + 2H₂O the reaction is second order in NO but only first order in H₂, even though both have a coefficient of 2.",
+    "Calling the order 4 because the rate quadrupled when the concentration doubled. → The order is the power n in r = fⁿ: 2ⁿ = 4 gives n = 2. Compare the factor in the rate with the factor in the concentration, not the rate factor on its own.",
+    "Adding the orders wrongly: multiplying them, or counting a zero-order species as order 1. → The overall order is the sum of the individual orders. A zero-order reactant contributes nothing to the sum and is left out of the rate equation.",
+    "Saying that a zero-order reactant is not used up or does not take part. → Zero order only means the rate does not depend on that concentration. The reactant is still consumed, just after the rate-determining step.",
+    "Reading the rate from a straight line (chord) joining two points on a curved concentration-time graph. → The rate at a concentration is the gradient of the tangent to the curve at that point. A chord gives only an average rate between two times.",
+    "Writing the units of k from memory for the wrong order, or leaving them out. → Derive the units from the rate equation each time. Every extra order divides the units by mol dm⁻³."
+  ],
+  "glossary": [
+    {
+      "term": "rate of reaction",
+      "definition": "The change in concentration of a reactant or a product per unit time.",
+      "markScheme": "Say 'change in concentration per unit time' with units of mol dm⁻³ s⁻¹. 'How fast a reaction goes' is not enough, and 'amount' used on its own loses the mark because the rate is a concentration change."
+    },
+    {
+      "term": "order of reaction",
+      "definition": "The power to which the concentration of a reactant is raised in the rate equation; it shows how the rate depends on that concentration.",
+      "markScheme": "Refer to the power of the concentration term in the rate equation, found by experiment. Do not say that it is the number of molecules in the equation."
+    },
+    {
+      "term": "overall order",
+      "definition": "The sum of the orders with respect to all the species in the rate equation.",
+      "markScheme": "Say 'sum of the individual orders'. It is not the product, and it is not the total of the coefficients in the balanced equation."
+    },
+    {
+      "term": "rate constant (k)",
+      "definition": "The proportionality constant in the rate equation. It is constant at a given temperature and its units depend on the overall order.",
+      "markScheme": "State that k is constant at a fixed temperature (it changes with temperature) and give units that match the overall order."
+    },
+    {
+      "term": "initial rate",
+      "definition": "The rate of reaction at time zero, measured at known starting concentrations before the reactants are used up or products accumulate.",
+      "markScheme": "Say the rate at the start of the reaction when the concentrations are known. Initial rate from the gradient of the tangent at t = 0 is acceptable; the average rate over the whole reaction is not."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-rate-equations-01",
+      "type": "mcq",
+      "q": "In an experiment at constant temperature, doubling the concentration of reactant X makes the initial rate of reaction four times as great, while all other concentrations are unchanged. What is the order of reaction with respect to X?",
+      "options": ["Zero", "First", "Second", "Fourth"],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The factor in the rate equals the factor in concentration raised to the order: 2ⁿ = 4, so n = 2. Choosing fourth order confuses the factor by which the rate changed with the order itself; choosing first order is the case where doubling the concentration only doubles the rate."
+    },
+    {
+      "id": "a2-rate-equations-02",
+      "type": "mcq",
+      "q": "A reaction has the rate equation rate = k[A][B]². What are the units of k?",
+      "options": ["mol dm⁻³ s⁻¹", "mol⁻¹ dm³ s⁻¹", "mol⁻³ dm⁹ s⁻¹", "mol⁻² dm⁶ s⁻¹"],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "k = rate ÷ ([A][B]²) = (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = mol⁻² dm⁶ s⁻¹. The overall order is 3, not 2, because the square on [B] counts. Choosing mol⁻¹ dm³ s⁻¹ is the units for a second-order reaction, which comes from counting two species instead of three concentration terms."
+    },
+    {
+      "id": "a2-rate-equations-03",
+      "type": "mcq",
+      "q": "Which statement about rate equations is correct?",
+      "options": [
+        "The order with respect to each reactant equals its coefficient in the balanced equation",
+        "At a fixed temperature, k is unchanged when the concentration of a reactant is doubled",
+        "A reactant that is zero order is not used up in the reaction",
+        "The overall order is the product of the orders with respect to each reactant"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "k is a constant at a given temperature; it is the concentrations that change the rate. Orders come from experiment, not from coefficients; a zero-order reactant is still consumed but its concentration does not affect the rate; and the overall order is the sum of the orders, not the product."
+    },
+    {
+      "id": "a2-rate-equations-04",
+      "type": "mcq",
+      "q": "A reaction has the rate equation rate = k[A][B]². The concentration of A is doubled and the concentration of B is trebled, at constant temperature. By what factor does the rate increase?",
+      "options": ["6", "11", "18", "36"],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The factor is 2 (for A, first order) × 3² (for B, second order) = 18. Choosing 6 forgets to square the factor for B; choosing 36 squares both factors, treating the whole product as second order."
+    },
+    {
+      "id": "a2-rate-equations-05",
+      "type": "mcq",
+      "q": "A graph of rate against the concentration of X is a straight line through the origin. Which description fits the graph of concentration of X against time for the same reaction?",
+      "options": [
+        "A curve falling steeply at first, with a constant half-life",
+        "A straight line falling at a constant rate",
+        "A curve in which each successive half-life is longer than the one before",
+        "A horizontal line"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A straight rate-concentration line through the origin means rate ∝ [X], which is first order. First-order concentration-time curves have a constant half-life. A straight falling concentration-time line is zero order, whose rate-concentration graph is horizontal; a lengthening half-life is second order. The tempting 'horizontal line' mixes up the rate-concentration graph for zero order with the concentration-time graph."
+    },
+    {
+      "id": "a2-rate-equations-06",
+      "type": "numeric",
+      "q": "A reaction has the rate equation rate = k[A][B], and k = 2.5 × 10⁻² mol⁻¹ dm³ s⁻¹ at 300 K. Calculate the rate when [A] = 0.20 mol dm⁻³ and [B] = 0.50 mol dm⁻³. Give your answer to 2 significant figures.",
+      "answer": 0.0025,
+      "unit": "mol dm⁻³ s⁻¹",
+      "units": ["mol dm-3 s-1", "mol/dm3/s", "mol dm⁻³/s"],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": ["rate = k[A][B]", "rate = 2.5 × 10⁻² × 0.20 × 0.50", "rate = 2.5 × 10⁻³ mol dm⁻³ s⁻¹"],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Substitute k and both concentrations into the rate equation.", "The answer is a rate, so its units are mol dm⁻³ s⁻¹."],
+      "why": "The rate equation is used directly. Multiplying 2.5 × 10⁻² by 0.20 and then by 0.50 gives 2.5 × 10⁻³ mol dm⁻³ s⁻¹. The units of k are chosen so that the answer comes out in mol dm⁻³ s⁻¹."
+    },
+    {
+      "id": "a2-rate-equations-07",
+      "type": "numeric",
+      "q": "The concentration of a reactant is followed over time. A tangent drawn to the concentration-time curve at t = 20 s passes through the points (0 s, 0.600 mol dm⁻³) and (60 s, 0.120 mol dm⁻³). Calculate the rate of reaction at t = 20 s, as a positive value, to 2 significant figures.",
+      "answer": 0.008,
+      "unit": "mol dm⁻³ s⁻¹",
+      "units": ["mol dm-3 s-1", "mol/dm3/s", "mol dm⁻³/s"],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": ["Rate = −gradient of the tangent", "Gradient = (0.120 − 0.600) ÷ (60 − 0) = −0.480 ÷ 60 = −8.0 × 10⁻³ mol dm⁻³ s⁻¹", "Rate = 8.0 × 10⁻³ mol dm⁻³ s⁻¹"],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": ["The rate is the size of the gradient of the tangent.", "Divide the change in concentration by the change in time."],
+      "why": "The gradient of a tangent to a concentration-time curve is the rate at that moment, with a minus sign because the reactant concentration is falling. The rate itself is reported as a positive number."
+    },
+    {
+      "id": "a2-rate-equations-08",
+      "type": "numeric",
+      "q": "The initial rate of the reaction A + B → products was measured at constant temperature.\n- Experiment 1: [A] = 0.10 mol dm⁻³, [B] = 0.10 mol dm⁻³, initial rate = 3.0 × 10⁻⁵ mol dm⁻³ s⁻¹\n- Experiment 2: [A] = 0.20 mol dm⁻³, [B] = 0.10 mol dm⁻³, initial rate = 6.0 × 10⁻⁵ mol dm⁻³ s⁻¹\n- Experiment 3: [A] = 0.20 mol dm⁻³, [B] = 0.30 mol dm⁻³, initial rate = 5.4 × 10⁻⁴ mol dm⁻³ s⁻¹\nDeduce the orders and calculate the value of the rate constant k, to 2 significant figures. The units of k are mol⁻² dm⁶ s⁻¹.",
+      "answer": 0.03,
+      "unit": "mol⁻² dm⁶ s⁻¹",
+      "units": ["mol-2 dm6 s-1", "dm6 mol-2 s-1", "dm⁶ mol⁻² s⁻¹"],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Experiments 1 and 2: [A] × 2, rate × 2, so first order in A.",
+        "Experiments 2 and 3: [B] × 3, rate × 9, so second order in B. Rate = k[A][B]².",
+        "k = rate ÷ ([A][B]²) = 3.0 × 10⁻⁵ ÷ (0.10 × 0.10²) = 3.0 × 10⁻⁵ ÷ 1.0 × 10⁻³",
+        "k = 0.030 mol⁻² dm⁶ s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Look for a pair of experiments in which only one concentration changes.", "Experiments 2 and 3 differ only in [B].", "Substitute any one experiment into rate = k[A][B]² after you have found both orders."],
+      "why": "Experiments 1 and 3 change both concentrations, so use 1 and 2 for A and 2 and 3 for B. Trebling [B] raised the rate nine-fold, which makes B second order. Using experiment 1 gives k = 0.030 mol⁻² dm⁶ s⁻¹, and experiment 3 gives the same value as a check."
+    },
+    {
+      "id": "a2-rate-equations-09",
+      "type": "numeric",
+      "q": "The reaction 2NO + Cl₂ → 2NOCl was studied at constant temperature.\n- Experiment 1: [NO] = 0.020 mol dm⁻³, [Cl₂] = 0.020 mol dm⁻³, initial rate = 1.2 × 10⁻⁴ mol dm⁻³ s⁻¹\n- Experiment 2: [NO] = 0.040 mol dm⁻³, [Cl₂] = 0.020 mol dm⁻³, initial rate = 4.8 × 10⁻⁴ mol dm⁻³ s⁻¹\n- Experiment 3: [NO] = 0.020 mol dm⁻³, [Cl₂] = 0.040 mol dm⁻³, initial rate = 2.4 × 10⁻⁴ mol dm⁻³ s⁻¹\nCalculate the initial rate when [NO] = 0.030 mol dm⁻³ and [Cl₂] = 0.010 mol dm⁻³. Give your answer in standard form, for example 1.2 × 10⁻⁴ or 1.2e-4, to 3 significant figures.",
+      "answer": 0.000135,
+      "unit": "mol dm⁻³ s⁻¹",
+      "units": ["mol dm-3 s-1", "mol/dm3/s", "mol dm⁻³/s"],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Experiments 1 and 2: [NO] × 2, rate × 4, so second order in NO.",
+        "Experiments 1 and 3: [Cl₂] × 2, rate × 2, so first order in Cl₂. Rate = k[NO]²[Cl₂].",
+        "k = 1.2 × 10⁻⁴ ÷ (0.020² × 0.020) = 1.2 × 10⁻⁴ ÷ 8.0 × 10⁻⁶ = 15 mol⁻² dm⁶ s⁻¹",
+        "New rate = 15 × 0.030² × 0.010 = 15 × 9.0 × 10⁻⁴ × 0.010 = 1.35 × 10⁻⁴ mol dm⁻³ s⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Find both orders first, then k.", "Remember that the concentration of NO is squared.", "Substitute the new concentrations and the value of k."],
+      "why": "Doubling [NO] quadruples the rate (second order) and doubling [Cl₂] doubles it (first order). With k = 15 mol⁻² dm⁶ s⁻¹ the new rate is 1.35 × 10⁻⁴ mol dm⁻³ s⁻¹. Treating the reaction as first order in NO would give 9.0 × 10⁻⁵ mol dm⁻³ s⁻¹, which is wrong."
+    },
+    {
+      "id": "a2-rate-equations-10",
+      "type": "short",
+      "q": "Explain why the order of reaction with respect to a reactant cannot be deduced from the balanced equation, and why initial rates are used when finding orders by experiment.",
+      "marks": 2,
+      "points": [
+        { "text": "The order depends on the mechanism (which species are involved in the rate-determining step), so it must be found by experiment, not read from the coefficients.", "any": ["mechanism", "experiment", "rate-determining", "slow step", "slowest step"] },
+        { "text": "Initial rates are used because the concentrations at the start are known exactly, and no products have formed to slow the reaction or cause the reverse reaction.", "any": ["known", "start", "no products", "reverse", "products have not", "concentration is known"] }
+      ],
+      "model": "The balanced equation only shows the overall change. The order depends on which species take part in the rate-determining step of the mechanism, so it has to be measured by experiment. Initial rates are used because the starting concentrations are known exactly and no products have built up that could change the rate or allow the reverse reaction.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The balanced equation gives stoichiometry, not kinetics. The second mark is for explaining the advantage of the initial rate, not just saying that it is 'more accurate'."
+    },
+    {
+      "id": "a2-rate-equations-11",
+      "type": "short",
+      "q": "The concentration of reactant A was measured over time: 0.800 mol dm⁻³ at 0 s, 0.400 mol dm⁻³ at 50 s, 0.200 mol dm⁻³ at 100 s and 0.100 mol dm⁻³ at 150 s. Deduce the order with respect to A, justify your answer and state the shape of the graph of rate against [A] for this reaction.",
+      "marks": 3,
+      "points": [
+        { "text": "The half-life is constant at 50 s (each halving of concentration takes the same time).", "any": ["constant half-life", "constant half life", "same time", "half-life is 50", "half life is 50", "50 s each"] },
+        { "text": "A constant half-life means the reaction is first order in A.", "any": ["first order", "first-order", "order = 1", "order is 1"] },
+        { "text": "The graph of rate against [A] is a straight line through the origin (the gradient is k).", "any": ["straight line", "through the origin", "directly proportional", "proportional"] }
+      ],
+      "model": "Each halving of the concentration takes 50 s, so the half-life is constant. A constant half-life shows that the reaction is first order in A. The rate is proportional to [A], so a graph of rate against [A] is a straight line through the origin whose gradient is the rate constant k.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A claim of first order only earns the mark when it is supported by the constant half-life. The graph shape for first order is a straight line through the origin; a horizontal line is zero order and an upward curve is second order."
+    }
+  ]
+}

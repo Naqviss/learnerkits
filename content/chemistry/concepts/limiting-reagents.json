@@ -1,0 +1,362 @@
+{
+  "id": "limiting-reagents",
+  "title": "Limiting reagents",
+  "level": "igcse",
+  "summary": "Decide which reactant is limiting by comparing moles with the equation, calculate the amount of product from the limiting reagent, and work out how much of the excess reactant is left over.",
+  "sections": [
+    {
+      "heading": "Why one reactant runs out first",
+      "body": "In a real reaction the reactants are rarely mixed in exactly the ratio shown by the equation. One of them is used up before the others, and at that moment the reaction stops, even though some of the other reactant is still there. The reactant that is used up first is the **limiting reagent**. The reactant that is left over is **in excess**.\n\nThink of a cafe making sandwiches, each with 2 slices of bread and 1 slice of cheese. With 10 slices of bread and 8 slices of cheese, the bread runs out after 5 sandwiches, and 3 slices of cheese are left. The bread is the limiting ingredient and the cheese is in excess. Notice that counting the slices is not enough: you must compare the amounts with the recipe, because each sandwich needs two slices of bread but only one of cheese. Chemistry works the same way, and the balanced equation is the recipe."
+    },
+    {
+      "heading": "Finding the limiting reagent",
+      "body": "Never compare the masses, and do not compare raw numbers of moles without looking at the equation. Use this method:\n\n- Convert the amount of each reactant to moles, using n = m ÷ Mr for a solid, n = c × V for a solution or n = V ÷ 24 for a gas.\n- Divide the moles of each reactant by its number in the balanced equation.\n- The reactant with the smaller answer is the limiting reagent.\n\nFor Zn + 2HCl → ZnCl₂ + H₂, suppose there are 0.30 mol of zinc and 0.50 mol of hydrochloric acid. Zinc gives 0.30 ÷ 1 = 0.30, and the acid gives 0.50 ÷ 2 = 0.25. The acid is smaller, so it is the limiting reagent. This is correct even though 0.50 mol is bigger than 0.30 mol, because each mole of zinc needs two moles of acid. An alternative check: 0.30 mol of zinc would need 0.60 mol of acid, and only 0.50 mol is there, so the acid runs out."
+    },
+    {
+      "heading": "Calculating the product",
+      "body": "The amount of product is decided by the limiting reagent alone. Use its moles, together with the mole ratio from the equation, to find the moles of product, and then convert to a mass (m = n × Mr) or to a gas volume (V = n × 24). The excess reactant plays no part in this calculation, because there is more of it than can react.\n\nIf you use the excess reactant by mistake you will predict more product than can actually form. This is the most serious error in this topic, so always say clearly which reagent is limiting before you go on to find the product."
+    },
+    {
+      "heading": "How much of the excess is left",
+      "body": "To find what is left over, first work out how much of the excess reactant actually reacted. The limiting reagent has all been used, so use its moles and the mole ratio to find the moles of excess that were needed. Then subtract: moles left = moles you started with − moles that reacted. Convert to a mass with m = n × Mr if the question wants grams.\n\nFor Fe + S → FeS with 0.10 mol of iron and 0.125 mol of sulfur, the ratio is 1 : 1. Iron is limiting. It uses 0.10 mol of sulfur, so 0.125 − 0.10 = 0.025 mol of sulfur is left. As a mass this is 0.025 × 32 = 0.80 g."
+    },
+    {
+      "heading": "Reacting gases",
+      "body": "For gases at the same temperature and pressure, the ratio of volumes is the ratio of moles, so the limiting reagent can be found directly from the volumes. In 2H₂(g) + O₂(g) → 2H₂O(l), 30 cm³ of hydrogen needs only 15 cm³ of oxygen. If 20 cm³ of oxygen is supplied, hydrogen is limiting and 5 cm³ of oxygen is left over.\n\nOnly gases count when you add up the final volume. Water that has condensed to a liquid takes up very little space and is not included. Any gaseous product, such as carbon dioxide, is counted along with the leftover gaseous reactant."
+    },
+    {
+      "heading": "Using an excess on purpose",
+      "body": "Chemists often add one reactant in excess deliberately. The cheaper or more easily removed reactant is used in excess so that all of the expensive one reacts. To make a salt from an acid and an insoluble solid, such as copper(II) oxide or a metal carbonate, the solid is added in excess until no more dissolves, so you know that all the acid has been used up. The leftover solid is then removed by filtration, leaving a pure solution of the salt. When fuels burn in excess oxygen, the combustion is complete."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Limiting reagent and a gas volume",
+      "problem": "2.4 g of magnesium is added to 100 cm³ of 1.0 mol/dm³ hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂. Find the limiting reagent and calculate the volume of hydrogen at room temperature and pressure. (Ar: Mg = 24. Molar gas volume = 24 dm³)",
+      "steps": [
+        "n(Mg) = 2.4 ÷ 24 = 0.10 mol; n(HCl) = 1.0 × 0.100 = 0.10 mol",
+        "0.10 mol of Mg would need 0.20 mol of HCl, but only 0.10 mol is there, so HCl is the limiting reagent.",
+        "Ratio HCl : H₂ is 2 : 1, so n(H₂) = 0.10 ÷ 2 = 0.050 mol",
+        "V(H₂) = 0.050 × 24 = 1.2 dm³",
+        "Magnesium reacted = 0.050 mol, so 0.050 mol (1.2 g) of Mg is left over."
+      ],
+      "answer": "HCl is limiting; 1.2 dm³ of hydrogen"
+    },
+    {
+      "title": "Product mass and the excess",
+      "problem": "5.6 g of iron and 4.0 g of sulfur are heated together: Fe + S → FeS. Find the limiting reagent, the mass of iron(II) sulfide formed and the mass of the excess reactant left. (Ar: Fe = 56, S = 32)",
+      "steps": [
+        "n(Fe) = 5.6 ÷ 56 = 0.10 mol; n(S) = 4.0 ÷ 32 = 0.125 mol",
+        "The ratio is 1 : 1, so iron (the smaller amount) is the limiting reagent.",
+        "n(FeS) = 0.10 mol; Mr of FeS = 56 + 32 = 88; mass = 0.10 × 88 = 8.8 g",
+        "Sulfur used = 0.10 mol, so sulfur left = 0.125 − 0.10 = 0.025 mol, which is 0.025 × 32 = 0.80 g"
+      ],
+      "answer": "Fe limiting; 8.8 g FeS; 0.80 g sulfur left"
+    },
+    {
+      "title": "Reacting gas volumes",
+      "problem": "30 cm³ of hydrogen is sparked with 20 cm³ of oxygen: 2H₂(g) + O₂(g) → 2H₂O(l). All volumes are measured at room temperature and pressure. What gas is left, and what is its volume?",
+      "steps": [
+        "The volume ratio H₂ : O₂ is 2 : 1, so 30 cm³ of hydrogen needs 15 cm³ of oxygen.",
+        "There is 20 cm³ of oxygen, which is more than 15 cm³, so hydrogen is limiting and oxygen is in excess.",
+        "Oxygen left = 20 − 15 = 5 cm³.",
+        "The water is a liquid and is not counted."
+      ],
+      "answer": "5 cm³ of oxygen"
+    }
+  ],
+  "mistakes": [
+    "Choosing the reactant with the smaller mass, or with the smaller number of moles, as the limiting reagent. → Compare the moles with the mole ratio in the equation, for example by dividing each by its number in the balanced equation.",
+    "Calculating the product from the reactant in excess. → The limiting reagent decides how much product forms. Use its moles in the ratio.",
+    "Saying that the limiting reagent is the one with the smaller number in front of it in the equation. → The numbers in front give the ratio the reactants combine in. The limiting reagent depends on how much of each you actually have.",
+    "Forgetting that the excess reactant is left over at the end. → The excess is not used up. Work out how much reacted and subtract it from the amount you started with.",
+    "Counting the liquid water as a gas volume when finding the gas left after a combustion. → Only gases are added up. Water condensed to a liquid is ignored."
+  ],
+  "glossary": [
+    {
+      "term": "limiting reagent",
+      "definition": "The reactant that is completely used up first, so that it limits the amount of product formed.",
+      "markScheme": "Say it is used up first and so limits the amount of product. \"The one with the least moles\" or \"smallest mass\" is not enough."
+    },
+    {
+      "term": "reactant in excess",
+      "definition": "A reactant that is present in a greater amount than is needed, so some is left when the reaction stops.",
+      "markScheme": "Say there is more than is needed to react, so some is left over at the end."
+    },
+    {
+      "term": "mole ratio",
+      "definition": "The ratio of the amounts in moles in which substances react, given by the numbers in the balanced equation.",
+      "markScheme": "Mention that it comes from the balanced equation and is a ratio of moles, not of masses."
+    },
+    {
+      "term": "complete combustion",
+      "definition": "Burning a fuel in plenty of oxygen so that carbon and hydrogen are fully oxidised to carbon dioxide and water.",
+      "markScheme": "Mention a plentiful supply of oxygen and the products CO₂ and H₂O. The oxygen is in excess."
+    }
+  ],
+  "questions": [
+    {
+      "id": "limiting-reagents-01",
+      "type": "mcq",
+      "q": "In a chemical reaction, which of the following describes the limiting reagent?",
+      "options": [
+        "The reactant with the smallest mass in the mixture",
+        "The reactant that is used up first, so the reaction stops",
+        "The reactant with the largest relative formula mass",
+        "The reactant that is left over at the end"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The limiting reagent runs out first and so limits the amount of product. The reactant left over at the end is the one in excess. Mass alone does not decide which reactant runs out, because the reactants have different Mr values and react in a fixed mole ratio."
+    },
+    {
+      "id": "limiting-reagents-02",
+      "type": "mcq",
+      "q": "0.30 mol of zinc is added to 0.50 mol of hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂. Which statement is correct?",
+      "options": [
+        "Zinc is limiting, because it is a solid",
+        "Zinc is limiting, because 0.30 mol is less than 0.50 mol",
+        "Hydrochloric acid is limiting, because 0.50 mol of it is only enough for 0.25 mol of zinc",
+        "Neither is limiting, because both are used up completely"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Each mole of zinc needs 2 mol of acid. 0.30 mol of zinc would need 0.60 mol of HCl, but only 0.50 mol is available, so the acid is limiting. Comparing 0.30 with 0.50 directly ignores the 1 : 2 ratio."
+    },
+    {
+      "id": "limiting-reagents-03",
+      "type": "mcq",
+      "q": "0.40 mol of magnesium reacts with 0.30 mol of oxygen: 2Mg + O₂ → 2MgO. What is left when the reaction has finished?",
+      "options": [
+        "0.10 mol of oxygen",
+        "0.10 mol of magnesium",
+        "0.20 mol of oxygen",
+        "Nothing, because both are used up"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "0.40 mol of Mg needs only 0.20 mol of O₂, so magnesium is limiting and 0.30 − 0.20 = 0.10 mol of oxygen is left. Choosing 0.20 mol gives the amount of oxygen that reacted, not the amount remaining."
+    },
+    {
+      "id": "limiting-reagents-04",
+      "type": "mcq",
+      "q": "Marble chips are added to a fixed volume of dilute hydrochloric acid and the reaction is left until the bubbling stops. Which observation shows that the acid was the limiting reagent?",
+      "options": [
+        "The temperature of the mixture rises",
+        "The solution turns cloudy",
+        "Bubbling stops and no marble chips are left",
+        "Bubbling stops and some marble chips are still there"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "If the bubbling stops while marble remains, it is the acid that has been used up. If the chips had all gone while acid remained, the marble would have been limiting. Temperature rise and cloudiness do not show which reagent has run out."
+    },
+    {
+      "id": "limiting-reagents-05",
+      "type": "numeric",
+      "q": "8.0 g of copper is heated with 1.28 g of oxygen: 2Cu + O₂ → 2CuO. Identify the limiting reagent and calculate the mass of copper(II) oxide formed. (Ar: Cu = 64, O = 16)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n(Cu) = 8.0 ÷ 64 = 0.125 mol; n(O₂) = 1.28 ÷ 32 = 0.040 mol",
+        "0.125 mol of Cu would need 0.0625 mol of O₂, but only 0.040 mol is present, so oxygen is limiting",
+        "Ratio O₂ : CuO is 1 : 2, so n(CuO) = 2 × 0.040 = 0.080 mol",
+        "Mr of CuO = 64 + 16 = 80, so m = 0.080 × 80 = 6.4 g"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the moles of both reactants and compare them using the equation.",
+        "Oxygen gas, O₂, has Mr = 32.",
+        "Use the moles of the limiting reagent: each mole of O₂ makes 2 mol of CuO."
+      ],
+      "why": "Starting from the copper would predict 0.125 mol of CuO (10 g), which is too much because the oxygen runs out first. The limiting reagent is the one to use."
+    },
+    {
+      "id": "limiting-reagents-06",
+      "type": "numeric",
+      "q": "5.0 g of calcium carbonate is added to 25 cm³ of 1.0 mol/dm³ hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the volume of carbon dioxide formed at room temperature and pressure, in cm³. (Ar: Ca = 40, C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "answer": 300,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(CaCO₃) = 5.0 ÷ 100 = 0.050 mol",
+        "n(HCl) = 1.0 × 0.025 = 0.025 mol",
+        "0.050 mol of CaCO₃ would need 0.10 mol of HCl, so HCl is limiting.",
+        "n(CO₂) = 0.025 ÷ 2 = 0.0125 mol",
+        "V = 0.0125 × 24 = 0.30 dm³ = 300 cm³"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the moles of both reactants first.",
+        "The acid is limiting: use 2 mol of HCl for each mol of CO₂.",
+        "Multiply the moles of gas by 24 and convert to cm³."
+      ],
+      "why": "The carbonate is in excess, so the acid decides the amount of gas. Using the carbonate instead would give 1200 cm³, four times too much."
+    },
+    {
+      "id": "limiting-reagents-07",
+      "type": "numeric",
+      "q": "8.4 g of iron powder is heated with 3.2 g of sulfur: Fe + S → FeS. Calculate the mass of iron left unreacted. (Ar: Fe = 56, S = 32)",
+      "answer": 2.8,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n(Fe) = 8.4 ÷ 56 = 0.15 mol; n(S) = 3.2 ÷ 32 = 0.10 mol",
+        "The ratio is 1 : 1, so sulfur is the limiting reagent.",
+        "Iron reacted = 0.10 mol, so iron left = 0.15 − 0.10 = 0.05 mol",
+        "Mass left = 0.05 × 56 = 2.8 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which reagent has fewer moles in a 1 : 1 reaction?",
+        "Subtract the moles that reacted from the moles at the start."
+      ],
+      "why": "Sulfur is limiting, so it uses 0.10 mol of iron. The iron that is left is the difference, 0.05 mol, and its mass is 2.8 g."
+    },
+    {
+      "id": "limiting-reagents-08",
+      "type": "numeric",
+      "q": "20 cm³ of methane is mixed with 30 cm³ of oxygen and ignited: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). All volumes are measured at room temperature and pressure, and the mixture is cooled to room temperature at the end. Calculate the total volume of gas remaining.",
+      "answer": 20,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The ratio CH₄ : O₂ is 1 : 2, so 20 cm³ of CH₄ would need 40 cm³ of O₂. Only 30 cm³ is present, so oxygen is limiting.",
+        "Methane that reacts = 30 ÷ 2 = 15 cm³, so methane left = 20 − 15 = 5 cm³",
+        "Carbon dioxide formed = 15 cm³",
+        "Total gas = 5 + 15 = 20 cm³ (water is a liquid)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which gas runs out first?",
+        "Both the leftover reactant gas and the gaseous product count in the final volume."
+      ],
+      "why": "Oxygen is limiting, so some methane is left, and the carbon dioxide formed adds to it. Water is a liquid. A common slip is to forget the carbon dioxide."
+    },
+    {
+      "id": "limiting-reagents-09",
+      "type": "numeric",
+      "q": "6.50 g of zinc is added to 50.0 cm³ of 1.00 mol/dm³ sulfuric acid: Zn + H₂SO₄ → ZnSO₄ + H₂. Calculate the mass of zinc sulfate formed. (Ar: Zn = 65, S = 32, O = 16)",
+      "answer": 8.05,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(Zn) = 6.50 ÷ 65 = 0.100 mol",
+        "n(H₂SO₄) = 1.00 × 0.0500 = 0.0500 mol",
+        "The ratio is 1 : 1, so the acid is limiting.",
+        "n(ZnSO₄) = 0.0500 mol; Mr = 65 + 32 + (4 × 16) = 161",
+        "m = 0.0500 × 161 = 8.05 g"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the moles of the acid using n = c × V.",
+        "Which has fewer moles in a 1 : 1 reaction?"
+      ],
+      "why": "The acid, with only 0.0500 mol, is the limiting reagent, so half the zinc is left. Using the zinc would give 16.1 g, which is double the true answer."
+    },
+    {
+      "id": "limiting-reagents-10",
+      "type": "short",
+      "q": "Explain why the mass of product formed in a reaction depends only on the limiting reagent.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The limiting reagent is completely used up.",
+          "any": [
+            "used up",
+            "runs out",
+            "all reacted",
+            "completely"
+          ]
+        },
+        {
+          "text": "The reaction then stops, so no more product can form even though some of the other reactant is still present.",
+          "any": [
+            "stops",
+            "no more product",
+            "cannot react",
+            "can't react",
+            "nothing to react"
+          ]
+        }
+      ],
+      "model": "The limiting reagent is completely used up. When it has run out the reaction stops, so no more product can form even though some of the excess reactant remains.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas are needed: the limiting reagent is used up, and the reaction therefore stops. The excess reactant has nothing left to react with."
+    },
+    {
+      "id": "limiting-reagents-11",
+      "type": "short",
+      "q": "A student adds magnesium ribbon to a fixed volume of dilute sulfuric acid. The fizzing stops, and some magnesium is still visible. Identify the limiting reagent, state what would happen to the volume of hydrogen if more magnesium were added, and suggest how the student could make more hydrogen.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The sulfuric acid is the limiting reagent (the magnesium is in excess).",
+          "any": [
+            "acid is the limiting",
+            "acid is limiting",
+            "magnesium is in excess",
+            "sulfuric acid"
+          ]
+        },
+        {
+          "text": "Adding more magnesium would produce no extra hydrogen because the acid has all been used up.",
+          "any": [
+            "no more",
+            "no extra",
+            "no additional",
+            "used up",
+            "all reacted",
+            "stay the same"
+          ]
+        },
+        {
+          "text": "More hydrogen would need more acid (a larger volume or a higher concentration).",
+          "any": [
+            "more acid",
+            "larger volume",
+            "higher concentration",
+            "more concentrated",
+            "greater volume"
+          ]
+        }
+      ],
+      "model": "The sulfuric acid is the limiting reagent, because it ran out while magnesium was left. Adding more magnesium would not give any more hydrogen, since all the acid has already reacted. To make more hydrogen, the student would need more acid, either a larger volume or a more concentrated solution.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The magnesium left over is the evidence that it is in excess. The amount of gas depends on the reagent that ran out, which is the acid."
+    }
+  ]
+}

@@ -1,0 +1,1224 @@
+{
+ "subject": "physics",
+ "note": "One entry per concept. Concepts are board-neutral: syllabus files in syllabi/ point at these ids. Each concept is written once at one depth: igcse (Cambridge IGCSE and O Level, Edexcel GCSE and International GCSE), as (Cambridge AS, Edexcel IAS) or a2 (Cambridge A2, Edexcel IAL Units 4-6). All ids start with phy- so they never clash with Chemistry ids.",
+ "concepts": [
+  {
+   "id": "phy-measurement-si-units",
+   "level": "igcse",
+   "title": "Measurement, SI units and standard form",
+   "scope": "SI base and derived units; prefixes (k, M, G, c, m, µ, n) and unit conversions; standard form; measuring length (ruler, micrometer, vernier calipers), volume (measuring cylinder, displacement) and time (stopwatch, timing many oscillations); reading scales without parallax; repeating readings and averaging; significant figures and sensible rounding.",
+   "calc": true
+  },
+  {
+   "id": "phy-scalars-vectors",
+   "level": "igcse",
+   "title": "Scalars and vectors",
+   "scope": "Scalar and vector quantities with examples (distance/displacement, speed/velocity, mass/weight, energy/force); representing vectors by arrows; adding vectors in a line and at right angles by scale drawing and Pythagoras; resultant of two forces; resolving a force into perpendicular components (Supplement/Higher).",
+   "calc": true
+  },
+  {
+   "id": "phy-speed-distance-time-graphs",
+   "level": "igcse",
+   "title": "Speed, velocity and distance–time graphs",
+   "scope": "Distance vs displacement; speed = distance ÷ time; average speed; velocity as speed with direction; typical speeds; distance–time graphs (gradient = speed, flat = at rest, curve = changing speed); calculating speed from a graph; relative motion at constant speed.",
+   "calc": true
+  },
+  {
+   "id": "phy-acceleration-speed-time-graphs",
+   "level": "igcse",
+   "title": "Acceleration and speed–time graphs",
+   "scope": "Acceleration = change in velocity ÷ time; deceleration; speed–time graphs (gradient = acceleration, area = distance); uniform acceleration equations v = u + at and v² = u² + 2as (Supplement/Higher); interpreting graphs of journeys; calculating areas of trapeziums.",
+   "calc": true
+  },
+  {
+   "id": "phy-mass-weight-free-fall",
+   "level": "igcse",
+   "title": "Mass, weight and free fall",
+   "scope": "Mass (kg, resists acceleration) vs weight (N, W = mg); gravitational field strength g (≈10 N/kg on Earth, different on Moon and planets); comparing masses with a balance; free fall and acceleration of free fall; weightlessness idea.",
+   "calc": true
+  },
+  {
+   "id": "phy-terminal-velocity-drag",
+   "level": "igcse",
+   "title": "Drag and terminal velocity",
+   "scope": "Drag and air resistance; how drag depends on speed and shape; force diagrams for a falling object (weight vs drag); why acceleration decreases to zero and terminal velocity is reached; velocity–time graph of a skydiver before and after the parachute opens; resistive forces in liquids."
+  },
+  {
+   "id": "phy-density",
+   "level": "igcse",
+   "title": "Density",
+   "scope": "Density = mass ÷ volume; units kg/m³ and g/cm³; measuring density of regular solids, irregular solids (displacement) and liquids; floating and sinking by comparing densities; unit conversion between g/cm³ and kg/m³.",
+   "calc": true
+  },
+  {
+   "id": "phy-forces-newtons-laws",
+   "level": "igcse",
+   "title": "Forces, resultant force and Newton's laws",
+   "scope": "Forces as pushes/pulls; contact and non-contact forces; free-body diagrams; resultant force; balanced forces (rest or constant velocity), unbalanced forces (acceleration); F = ma; inertia and Newton's first law; Newton's third law action–reaction pairs (not on the same object).",
+   "lab": "force",
+   "calc": true
+  },
+  {
+   "id": "phy-friction",
+   "level": "igcse",
+   "title": "Friction",
+   "scope": "Friction between surfaces; factors affecting size of friction; useful and unwanted friction; reducing friction (lubrication, streamlining) and increasing it (treads); friction and heating; simple inclined-plane reasoning; friction vs drag.",
+   "lab": "friction"
+  },
+  {
+   "id": "phy-hookes-law-springs",
+   "level": "igcse",
+   "title": "Springs, Hooke's law and elastic energy",
+   "scope": "Load–extension experiment; extension vs length; Hooke's law F = kx; spring constant and gradient of a force–extension graph; limit of proportionality; elastic vs plastic deformation; energy stored in a spring ½kx² (Supplement/Higher); springs in series/parallel not required.",
+   "calc": true
+  },
+  {
+   "id": "phy-circular-motion-intro",
+   "level": "igcse",
+   "title": "Circular motion",
+   "scope": "An object in circular motion at constant speed changes velocity because its direction changes; centripetal (resultant inward) force; what provides it (tension, friction, gravity, normal force); qualitative effect of speed, radius and mass on the force needed; sensible everyday examples; no formulae beyond qualitative reasoning except Higher-tier use of F ∝ mv²/r in words."
+  },
+  {
+   "id": "phy-moments-equilibrium",
+   "level": "igcse",
+   "title": "Moments and equilibrium",
+   "scope": "Moment = force × perpendicular distance from the pivot; principle of moments for a balanced object; calculating an unknown force or distance; levers and everyday examples; gears and the turning effect (Edexcel); conditions for equilibrium; experiments with a metre rule.",
+   "calc": true
+  },
+  {
+   "id": "phy-centre-of-gravity-stability",
+   "level": "igcse",
+   "title": "Centre of gravity and stability",
+   "scope": "Centre of gravity (centre of mass) of regular and irregular shapes; finding it for a lamina with a plumb line; factors giving stability (low centre of gravity, wide base); toppling when the line of action of weight falls outside the base; tilting examples."
+  },
+  {
+   "id": "phy-momentum-impulse",
+   "level": "igcse",
+   "title": "Momentum and impulse",
+   "scope": "Momentum p = mv (kg m/s); conservation of momentum in collisions and explosions in one dimension; force = rate of change of momentum, F = Δp ÷ Δt; impulse = FΔt; safety features (crumple zones, airbags) explained with impulse; changes of momentum.",
+   "lab": "momentum",
+   "calc": true
+  },
+  {
+   "id": "phy-stopping-distance",
+   "level": "igcse",
+   "title": "Stopping distances",
+   "scope": "Thinking distance, braking distance and overall stopping distance; reaction time and factors affecting it (tiredness, alcohol, distractions); factors affecting braking distance (speed, mass, road and tyre condition, weather, brakes); relation of braking distance to kinetic energy and speed squared; typical values; work done by the braking force.",
+   "calc": true
+  },
+  {
+   "id": "phy-energy-stores-transfers",
+   "level": "igcse",
+   "title": "Energy stores, transfers and Sankey diagrams",
+   "scope": "Energy stores (kinetic, gravitational potential, elastic, thermal, chemical, nuclear, electrostatic, magnetic); transfer pathways (mechanical, electrical, heating, radiation); conservation of energy; energy dissipation and wasted energy; Sankey diagrams with a scale; energy-transfer descriptions for everyday systems.",
+   "lab": "energy"
+  },
+  {
+   "id": "phy-work-kinetic-gpe",
+   "level": "igcse",
+   "title": "Work, kinetic energy and gravitational potential energy",
+   "scope": "Work done = force × distance moved in the direction of the force (J); kinetic energy ½mv²; gravitational potential energy mgh; energy conservation for falling and rolling objects; links to stopping distance and efficiency; sign and unit care.",
+   "lab": "energy",
+   "calc": true
+  },
+  {
+   "id": "phy-efficiency",
+   "level": "igcse",
+   "title": "Efficiency and energy losses",
+   "scope": "Useful vs wasted energy; efficiency = useful output ÷ total input (as a fraction or percentage), for energy or power; why no device is 100% efficient; improving efficiency (lubrication, insulation); efficiency of everyday devices; comparing devices.",
+   "calc": true
+  },
+  {
+   "id": "phy-power",
+   "level": "igcse",
+   "title": "Power",
+   "scope": "Power = energy transferred ÷ time = work done ÷ time (W); unit conversions (kW, MW); power of people, motors and lifts; calculating power from work done or energy; relating power to electrical appliances qualitatively.",
+   "calc": true
+  },
+  {
+   "id": "phy-energy-resources",
+   "level": "igcse",
+   "title": "Energy resources and electricity generation",
+   "scope": "Renewable (solar, wind, hydroelectric, tidal, wave, geothermal, biofuel) and non-renewable (coal, oil, gas, nuclear) sources; how power stations generate electricity; advantages, disadvantages, reliability, cost, environmental impact; energy transfer chains; choosing a source for a given situation."
+  },
+  {
+   "id": "phy-pressure-force-area",
+   "level": "igcse",
+   "title": "Pressure, force and area",
+   "scope": "Pressure = force ÷ area (Pa, N/m²); why sharp knives and wide skis work; pressure of a solid on the ground; calculating force or area from pressure; hydraulic systems and force multipliers (Supplement/Higher); unit conversions N/cm² to Pa.",
+   "calc": true
+  },
+  {
+   "id": "phy-fluid-pressure-buoyancy",
+   "level": "igcse",
+   "title": "Pressure in fluids, atmosphere and buoyancy",
+   "scope": "Atmospheric pressure and how it changes with height; pressure in liquids p = ρgh; pressure increasing with depth and being equal in all directions at one depth; manometers and barometers; upthrust and why objects float or sink; floating and density link.",
+   "calc": true
+  },
+  {
+   "id": "phy-states-of-matter",
+   "level": "igcse",
+   "title": "States of matter and changes of state",
+   "scope": "Solids, liquids and gases: arrangement, spacing, motion and forces between particles; properties (shape, volume, compressibility, density); melting, freezing, boiling, evaporation, condensation, sublimation; heating and cooling curves and what flat sections mean; difference between boiling and evaporation.",
+   "lab": "states"
+  },
+  {
+   "id": "phy-particle-model-brownian",
+   "level": "igcse",
+   "title": "The particle model, Brownian motion and temperature",
+   "scope": "Evidence for particles: Brownian motion of smoke or pollen; explanation by random collisions with fast-moving molecules; temperature and average kinetic energy of particles; absolute zero; internal energy as kinetic + potential energy of particles; gas pressure as particle collisions with walls.",
+   "lab": "states"
+  },
+  {
+   "id": "phy-gas-pressure-temperature-volume",
+   "level": "igcse",
+   "title": "Gas pressure, temperature and volume",
+   "scope": "Kelvin temperature scale (T/K = θ/°C + 273) and absolute zero; pressure–temperature relationship at constant volume; Boyle's law pV = constant (p₁V₁ = p₂V₂) at constant temperature; explaining each in particle terms; volume–temperature relationship at constant pressure (qualitative/Supplement); work done compressing a gas (Edexcel Higher).",
+   "lab": "gas",
+   "calc": true
+  },
+  {
+   "id": "phy-thermal-expansion",
+   "level": "igcse",
+   "title": "Thermal expansion",
+   "scope": "Expansion of solids, liquids and gases on heating; particle explanation; relative sizes of expansion (gases > liquids > solids); applications and problems (bridges, railway lines, thermostats with bimetallic strips, liquid-in-glass thermometers); gaps and rollers."
+  },
+  {
+   "id": "phy-specific-heat-capacity",
+   "level": "igcse",
+   "title": "Specific heat capacity",
+   "scope": "Thermal energy change ΔE = mcΔθ; meaning of specific heat capacity (J/kg °C); worked calculations; practical to find c for a metal block or water with an electric heater, joulemeter/power supply, insulation and errors; comparing materials; link to heating curves.",
+   "calc": true
+  },
+  {
+   "id": "phy-latent-heat-state-changes",
+   "level": "igcse",
+   "title": "Latent heat, melting, boiling and evaporation",
+   "scope": "Energy needed for change of state without temperature change; specific latent heat of fusion and vaporisation; E = mL; heating/cooling graphs; evaporation vs boiling; factors affecting evaporation rate (temperature, surface area, air movement, humidity); cooling by evaporation explained with particles; internal energy.",
+   "calc": true
+  },
+  {
+   "id": "phy-conduction",
+   "level": "igcse",
+   "title": "Conduction",
+   "scope": "Thermal conduction in solids; particle (vibration) and free-electron explanation; metals as good conductors, non-metals and gases as poor ones; comparing conductors experimentally (rods with wax, ice melting); everyday applications and insulators; rate of conduction dependence qualitative."
+  },
+  {
+   "id": "phy-convection",
+   "level": "igcse",
+   "title": "Convection",
+   "scope": "Convection in liquids and gases: heated fluid expands, becomes less dense and rises; cooler denser fluid sinks; convection currents; examples (heaters, sea breezes, boiling water, refrigerators, ventilation); why convection cannot occur in solids; demonstrations."
+  },
+  {
+   "id": "phy-thermal-radiation",
+   "level": "igcse",
+   "title": "Thermal radiation",
+   "scope": "Infrared radiation emitted by all objects; absorption, reflection and emission depending on surface colour, texture and temperature; black matt surfaces best at absorbing and emitting, silvery/shiny worst; Leslie cube and thermometer experiments; radiation through a vacuum; links to the Sun and the greenhouse effect; Edexcel core practical 5.19P."
+  },
+  {
+   "id": "phy-heat-transfer-applications",
+   "level": "igcse",
+   "title": "Heat transfer in everyday life",
+   "scope": "Applying conduction, convection and radiation to insulation, cavity walls, loft insulation, double glazing, vacuum flasks, solar panels, car radiators, heating and cooling systems; reducing heat loss; evaluating designs; payback and U-value style reasoning without formulae."
+  },
+  {
+   "id": "phy-wave-properties",
+   "level": "igcse",
+   "title": "Properties of waves",
+   "scope": "Wave motion transfers energy without transferring matter; transverse and longitudinal waves with examples; amplitude, wavelength, frequency, period, wave speed v = fλ; wavefronts and rays; reflection, refraction and diffraction of waves (ripple tank), changes in speed and wavelength but not frequency; Edexcel core practical 4.17.",
+   "lab": "waves",
+   "calc": true
+  },
+  {
+   "id": "phy-doppler-effect-intro",
+   "level": "igcse",
+   "title": "The Doppler effect (introduction)",
+   "scope": "Apparent change in frequency and wavelength when a source and observer move relative to each other; ambulance siren example; qualitative explanation with wavefront diagrams; applications (speed cameras, radar, redshift link); no equations."
+  },
+  {
+   "id": "phy-reflection-plane-mirrors",
+   "level": "igcse",
+   "title": "Reflection of light and plane mirrors",
+   "scope": "Law of reflection (angle of incidence = angle of reflection, measured from the normal); ray diagrams and virtual images in plane mirrors (same size, same distance, laterally inverted); reflection experiment; periscope; diffuse vs specular reflection."
+  },
+  {
+   "id": "phy-refraction-tir",
+   "level": "igcse",
+   "title": "Refraction and total internal reflection",
+   "scope": "Refraction of light, change of speed and direction at a boundary; normal, angle of incidence and refraction; refractive index n = sin i ÷ sin r; critical angle and sin c = 1/n; total internal reflection conditions; optical fibres and prisms; glass block experiment (Edexcel core practical 5.9).",
+   "calc": true
+  },
+  {
+   "id": "phy-thin-lenses",
+   "level": "igcse",
+   "title": "Thin lenses",
+   "scope": "Converging and diverging lenses; principal axis, focal length, focal point; ray diagrams for a converging lens with an object beyond 2F, between F and 2F and inside F; real vs virtual images, magnified/diminished, upright/inverted; magnifying glass and camera uses; magnification = image height ÷ object height; vision correction."
+  },
+  {
+   "id": "phy-dispersion-colour",
+   "level": "igcse",
+   "title": "Dispersion and colour",
+   "scope": "White light splits into a spectrum by a prism due to different refraction of colours (red least, violet most); order of colours; coloured filters and objects absorb/reflect colours; primary and secondary colours of light; monochromatic light."
+  },
+  {
+   "id": "phy-electromagnetic-spectrum",
+   "level": "igcse",
+   "title": "The electromagnetic spectrum",
+   "scope": "Order of regions from radio to gamma by wavelength and frequency; common properties (transverse, travel at 3 × 10⁸ m/s in a vacuum, transfer energy); uses (radio communications, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays) and hazards (ionising effects, skin cancer, cell damage); v = fλ for EM waves.",
+   "calc": true
+  },
+  {
+   "id": "phy-sound-ultrasound",
+   "level": "igcse",
+   "title": "Sound and ultrasound",
+   "scope": "Sound as longitudinal compression and rarefaction waves needing a medium; pitch and loudness vs frequency and amplitude; audible range 20 Hz–20 kHz; speed of sound in air, liquids and solids; echoes and measuring speed with a timed echo; ultrasound and infrasound; sonar and medical/industrial uses of ultrasound.",
+   "calc": true
+  },
+  {
+   "id": "phy-seismic-waves",
+   "level": "igcse",
+   "title": "Seismic waves",
+   "scope": "P-waves (longitudinal) and S-waves (transverse) from earthquakes; how they travel through the Earth; S-waves cannot pass through liquid; refraction in the Earth and what it shows about the liquid outer core and solid inner core; detecting waves with seismometers; speeds and arrival times."
+  },
+  {
+   "id": "phy-oscilloscope-waveforms",
+   "level": "igcse",
+   "title": "Oscilloscope waveforms",
+   "scope": "Reading a cathode-ray oscilloscope trace: potential difference on the y-axis and time on the x-axis; timebase and gain/volts-per-division; peak voltage and period from the trace; frequency = 1 ÷ period; comparing sound waves by pitch and loudness; a.c. and d.c. traces.",
+   "calc": true
+  },
+  {
+   "id": "phy-magnetism-fields",
+   "level": "igcse",
+   "title": "Magnets and magnetic fields",
+   "scope": "Magnetic poles; attraction and repulsion; magnetic materials (iron, steel, nickel, cobalt); induced magnetism; permanent and temporary magnets; magnetising and demagnetising; field lines from bar magnets; plotting compasses; uniform fields; Earth's field."
+  },
+  {
+   "id": "phy-static-electricity",
+   "level": "igcse",
+   "title": "Electric charge and static electricity",
+   "scope": "Charging by friction (electron transfer); positive and negative charges; attraction and repulsion; conductors and insulators; earthing; electric fields and field lines around point charges and between plates; sparks, lightning; hazards and uses (paint spraying, photocopiers, fuelling aircraft); induction by a charged rod."
+  },
+  {
+   "id": "phy-current-charge",
+   "level": "igcse",
+   "title": "Electric current and charge",
+   "scope": "Current as flow of charge; conventional current vs electron flow; I = Q ÷ t; units A, C, mA; measuring current with an ammeter in series; current in series and parallel branches; direct and alternating current; free electrons in metals.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-emf-potential-difference",
+   "level": "igcse",
+   "title": "Potential difference and e.m.f.",
+   "scope": "Potential difference as energy transferred per unit charge, V = W ÷ Q (J/C = V); e.m.f. as energy supplied per unit charge by a source; voltmeters in parallel; cells and batteries in series; difference between e.m.f. and p.d.; energy transferred in circuits.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-resistance-ohms-law",
+   "level": "igcse",
+   "title": "Resistance and Ohm's law",
+   "scope": "Resistance R = V ÷ I; Ohm's law for ohmic conductors; I–V characteristics of a fixed resistor, filament lamp and diode and how to explain them; factors affecting the resistance of a wire (length, cross-sectional area, material, temperature); variable resistors; experiments to find resistance.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-circuit-diagrams-components",
+   "level": "igcse",
+   "title": "Circuit diagrams and components",
+   "scope": "Standard circuit symbols (cell, battery, switch, lamp, resistor, variable resistor, ammeter, voltmeter, fuse, diode, LED, thermistor, LDR, motor, relay, transformer); drawing and reading circuit diagrams; correct meter placement; open and closed circuits; power supplies a.c./d.c.; short circuits.",
+   "lab": "circuit"
+  },
+  {
+   "id": "phy-series-parallel-circuits",
+   "level": "igcse",
+   "title": "Series and parallel circuits",
+   "scope": "Current, p.d. and resistance rules for series circuits; parallel branches share current and have the same p.d.; combined resistance R = R₁ + R₂ in series and 1/R = 1/R₁ + 1/R₂ in parallel; effect of adding resistors or lamps; calculating missing values; advantages of parallel wiring; Edexcel core practical 10.17.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-sensors-potential-divider",
+   "level": "igcse",
+   "title": "Sensors, diodes and potential dividers",
+   "scope": "Behaviour of thermistors (resistance falls as temperature rises) and LDRs (resistance falls as light increases); diodes (one-way conduction) and LEDs; relay and transistor switching ideas where specified; potential divider with two resistors, Vout = V × R₂ ÷ (R₁ + R₂); sensing circuits such as a fire alarm or light-controlled switch; variable resistors.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-electrical-energy-power",
+   "level": "igcse",
+   "title": "Electrical energy and power",
+   "scope": "Power P = IV; energy transferred E = IVt = Pt; E = QV; the kilowatt-hour and cost of electricity; power ratings of appliances; heating effect of a current; calculating cost; choosing fuse ratings from P = IV; comparing appliances.",
+   "calc": true
+  },
+  {
+   "id": "phy-mains-safety",
+   "level": "igcse",
+   "title": "Mains electricity and electrical safety",
+   "scope": "Mains supply (a.c., about 230 V, 50 Hz) vs d.c. from cells; live, neutral and earth wires and plug wiring; fuses and circuit breakers; earthing and double insulation; hazards (damaged insulation, overheating, damp conditions, overloading sockets); switches in the live wire; calculating a suitable fuse.",
+   "calc": true
+  },
+  {
+   "id": "phy-electromagnetic-induction",
+   "level": "igcse",
+   "title": "Electromagnetic induction",
+   "scope": "Inducing an e.m.f. by moving a magnet in a coil or a wire across a field; Faraday's idea of cutting field lines/changing flux; factors that increase the induced e.m.f. (speed, field strength, number of turns); direction opposes the change (Lenz, qualitative); demonstrations with a galvanometer; microphone and other uses."
+  },
+  {
+   "id": "phy-ac-generator",
+   "level": "igcse",
+   "title": "The a.c. generator",
+   "scope": "A coil rotating in a magnetic field (slip rings and brushes) produces an alternating e.m.f.; output voltage vs time graph and how frequency and peak voltage change with rotation speed, field strength, turns and area; dynamo (bicycle) vs power-station generator; d.c. generator with a split-ring commutator."
+  },
+  {
+   "id": "phy-magnetic-effect-current",
+   "level": "igcse",
+   "title": "The magnetic effect of a current",
+   "scope": "Magnetic field patterns around a straight wire, flat coil and solenoid; right-hand grip rule; strength increased by current, number of turns and an iron core; electromagnets and their uses (relays, scrap-yard cranes, doorbells, circuit breakers); comparing permanent magnets and electromagnets."
+  },
+  {
+   "id": "phy-motor-effect",
+   "level": "igcse",
+   "title": "The motor effect and force on a current-carrying conductor",
+   "scope": "A current-carrying wire in a magnetic field experiences a force; Fleming's left-hand rule; factors affecting the size of the force (current, field strength, length); F = BIL (Edexcel Higher/Supplement); loudspeaker action; reversing direction.",
+   "calc": true
+  },
+  {
+   "id": "phy-dc-motor",
+   "level": "igcse",
+   "title": "The d.c. motor",
+   "scope": "Turning effect on a coil in a magnetic field; role of split-ring commutator and brushes in keeping the coil turning the same way; factors affecting speed and turning force (current, field strength, turns, coil area); motor vs generator comparison."
+  },
+  {
+   "id": "phy-transformers-grid",
+   "level": "igcse",
+   "title": "Transformers and the National Grid",
+   "scope": "Structure of a transformer (primary, secondary, iron core); action by electromagnetic induction using a.c.; Vp/Vs = Np/Ns; step-up and step-down; ideal transformer VpIp = VsIs; why electricity is transmitted at high voltage to reduce power loss I²R; the National Grid layout.",
+   "calc": true
+  },
+  {
+   "id": "phy-atomic-structure-scattering",
+   "level": "igcse",
+   "title": "Atomic structure and the nuclear model",
+   "scope": "Structure of the atom: nucleus (protons and neutrons) and orbiting electrons; relative masses and charges; plum-pudding model vs the nuclear model; alpha-particle scattering evidence (most pass through, few deflected, very few bounce back); size of nucleus vs atom; electrons and ions."
+  },
+  {
+   "id": "phy-nuclide-notation-isotopes",
+   "level": "igcse",
+   "title": "Nuclide notation and isotopes",
+   "scope": "Proton (atomic) number Z, nucleon (mass) number A; nuclide notation ᴬ_ZX; neutron number; isotopes of an element (same Z, different A); stable and unstable nuclei; calculating numbers of protons, neutrons and electrons for atoms and ions.",
+   "calc": true
+  },
+  {
+   "id": "phy-background-detection-count-rate",
+   "level": "igcse",
+   "title": "Detecting radioactivity and background radiation",
+   "scope": "Natural and artificial sources of background radiation (radon, rocks, cosmic rays, medical, nuclear industry); detecting radiation with a Geiger–Müller tube and counter, photographic film, spark counter, cloud chamber; count rate, corrected count rate (subtract background); random nature of emission.",
+   "calc": true
+  },
+  {
+   "id": "phy-alpha-beta-gamma",
+   "level": "igcse",
+   "title": "Alpha, beta and gamma radiation",
+   "scope": "Nature, relative charge and mass, ionising power, penetration (paper/aluminium/lead) and range in air of α, β⁻ and γ; deflection in electric and magnetic fields; origin of each emission in the nucleus; identifying a radiation from absorption experiments; sources for different uses."
+  },
+  {
+   "id": "phy-nuclear-decay-equations",
+   "level": "igcse",
+   "title": "Radioactive decay and nuclear equations",
+   "scope": "Random, spontaneous decay of unstable nuclei; changes in nucleon and proton numbers for α, β⁻ and γ emission; balancing nuclear equations; daughter nuclei; the idea of decay chains; writing symbols with A and Z.",
+   "calc": true
+  },
+  {
+   "id": "phy-half-life",
+   "level": "igcse",
+   "title": "Half-life",
+   "scope": "Definition of half-life (time for the activity or number of undecayed nuclei to halve); decay curves from data; reading half-life from a graph; calculating remaining activity or fraction after several half-lives; corrected count rate; uses: dating (carbon-14), medical tracers, smoke alarms; choosing a source by half-life.",
+   "calc": true
+  },
+  {
+   "id": "phy-radiation-safety-uses",
+   "level": "igcse",
+   "title": "Uses and dangers of radiation",
+   "scope": "Ionising radiation damaging cells (cancer, mutation); irradiation vs contamination; precautions: limit time, increase distance, use shielding, handle with tongs, store in lead; uses in medical tracers and treatment, sterilising, thickness gauges, smoke alarms; comparing risks and benefits."
+  },
+  {
+   "id": "phy-fission-fusion",
+   "level": "igcse",
+   "title": "Nuclear fission and fusion",
+   "scope": "Fission of uranium-235 by a neutron, chain reaction, controlled reactor (moderator, control rods, coolant, shielding), uncontrolled chain in a bomb; fusion of hydrogen nuclei in stars and its need for high temperature and pressure; energy release as mass is converted (E = mc² qualitatively); comparing fission and fusion; waste issues."
+  },
+  {
+   "id": "phy-earth-moon-orbits",
+   "level": "igcse",
+   "title": "Earth, Moon and the Sun",
+   "scope": "Rotation of Earth causing day/night; tilt and orbit around the Sun causing seasons; orbit of the Moon and phases; eclipses (basic); orbital speed v = 2πr ÷ T; orbit times (day, month, year); light travel time between Sun/Moon and Earth; apparent motion of stars.",
+   "calc": true
+  },
+  {
+   "id": "phy-solar-system-gravity",
+   "level": "igcse",
+   "title": "The Solar System and gravity",
+   "scope": "Components: Sun, planets, dwarf planets, moons, asteroids, comets; gravitational attraction providing the centripetal force for orbits; orbital speed vs radius; comets' elliptical orbits; satellites (geostationary, low polar) and their uses; models of the Solar System over time (geocentric vs heliocentric); gravitational field strength of planets.",
+   "lab": "kepler"
+  },
+  {
+   "id": "phy-sun-as-a-star",
+   "level": "igcse",
+   "title": "The Sun as a star",
+   "scope": "The Sun as a medium-sized star; source of radiation (all EM spectrum, mostly infrared/visible/UV); energy from nuclear fusion of hydrogen into helium; balance of gravity and radiation pressure (equilibrium) in a stable star; Sun's role in climate and photosynthesis."
+  },
+  {
+   "id": "phy-stars-life-cycle",
+   "level": "igcse",
+   "title": "Stars: formation and life cycle",
+   "scope": "Formation of a star from a nebula (gravity, heating); protostar; main sequence; red giant or red supergiant; white dwarf and planetary nebula or supernova, neutron star, black hole depending on mass; colours and temperatures; light-years and distances; galaxies and the Milky Way; fusion producing heavier elements."
+  },
+  {
+   "id": "phy-universe-redshift-big-bang",
+   "level": "igcse",
+   "title": "The expanding Universe and the Big Bang",
+   "scope": "Galaxies and their motion; redshift of light from distant galaxies; Hubble's observation that more distant galaxies recede faster; the Big Bang theory; cosmic microwave background radiation as evidence; observable Universe; light-years; why the Universe's expansion supports an origin; Hubble constant introduction where specified."
+  },
+  {
+   "id": "phy-practical-equipment-measurement",
+   "level": "igcse",
+   "title": "Practical skills: equipment, measurement and safety",
+   "scope": "Choosing and using apparatus (rulers, micrometer, vernier, stopwatch, thermometer, balance, measuring cylinder, ammeter/voltmeter, protractor); reading scales and zero errors; reducing random error by repeating; recording data in tables with headings and units; control of variables; risk assessment and safe working; identifying anomalous results."
+  },
+  {
+   "id": "phy-practical-graphs-analysis-evaluation",
+   "level": "igcse",
+   "title": "Practical skills: graphs, analysis and evaluation",
+   "scope": "Plotting graphs with sensible scales and axes; line of best fit; calculating gradients and intercepts; conclusions linked to data; calculating results; sources of error and uncertainty; suggesting improvements; planning an investigation (independent/dependent/control variables, method, repeats); percentage difference.",
+   "calc": true
+  },
+  {
+   "id": "phy-practical-force-mass-acceleration",
+   "level": "igcse",
+   "title": "Core practical: force, mass and acceleration",
+   "scope": "Edexcel GCSE core practical 2.19: investigating how acceleration of a trolley depends on resultant force and on mass; method with a ramp or hanging masses and light gates/ticker timer; transferring masses to keep total mass constant; graphs of a against F and a against 1/m; sources of error.",
+   "lab": "force",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-wave-speed",
+   "level": "igcse",
+   "title": "Core practical: wave speed, frequency and wavelength",
+   "scope": "Edexcel GCSE core practical 4.17: measuring the speed of waves on a rope/slinky/ripple tank/sound in air; measuring frequency and wavelength and calculating v = fλ; choosing appropriate equipment; uncertainties; repeating; comparing solids and fluids.",
+   "lab": "waves",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-refraction-glass-block",
+   "level": "igcse",
+   "title": "Core practical: refraction in a glass block",
+   "scope": "Edexcel GCSE core practical 5.9: tracing rays through a rectangular glass block; measuring angles of incidence and refraction with a protractor; plotting sin i against sin r; finding refractive index from the gradient; accuracy tips and errors.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-thermal-radiation-surfaces",
+   "level": "igcse",
+   "title": "Core practical: thermal radiation and surfaces",
+   "scope": "Edexcel GCSE core practical 5.19P: investigating how surface colour and texture affect emission or absorption of infrared (Leslie cube, hot water in painted cans, thermometers); fair test design; controlling distance and starting temperature; results analysis.",
+   "practical": true
+  },
+  {
+   "id": "phy-practical-electrical-circuits",
+   "level": "igcse",
+   "title": "Core practical: electrical circuits",
+   "scope": "Edexcel GCSE core practical 10.17: setting up series and parallel circuits, measuring current and p.d., plotting I–V graphs for a resistor, lamp and diode, calculating resistance, comparing series and parallel combinations; correct meter use; analysis.",
+   "lab": "circuit",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-density",
+   "level": "igcse",
+   "title": "Core practical: density of solids and liquids",
+   "scope": "Edexcel GCSE core practical 14.3: measuring mass with a balance and volume by ruler or displacement/measuring cylinder; calculating density of regular and irregular solids and liquids; reducing errors; comparing with accepted values; floating tests.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-heating-melting-water-ice",
+   "level": "igcse",
+   "title": "Core practical: specific heat capacity and melting ice",
+   "scope": "Edexcel GCSE core practical 14.11: finding the specific heat capacity of water with an immersion heater; plotting a temperature–time graph for melting ice and identifying the constant-temperature stage; precautions (lagging, stirring); estimating errors.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-practical-spring-extension-work",
+   "level": "igcse",
+   "title": "Core practical: extension and work done on a spring",
+   "scope": "Edexcel GCSE core practical 15.6: measuring extension against force; plotting force–extension graph; area under graph as work done/elastic energy; finding spring constant; repeating; elastic limit; sources of error.",
+   "lab": "energy",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-physical-quantities-estimation",
+   "level": "as",
+   "title": "Physical quantities and estimation",
+   "scope": "Physical quantities as numerical value × unit; magnitudes from very small to very large and their units; estimating everyday quantities to an order of magnitude (mass of a person, speed of a car, power of a kettle); standard form and prefixes; using sensible numbers in checking answers.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-si-units-homogeneity",
+   "level": "as",
+   "title": "SI units and homogeneity of equations",
+   "scope": "Seven SI base quantities and units; derived units expressed in base units (N, J, W, Pa, V, Ω, C, Hz); prefixes from pico to tera; checking equations for homogeneity by units; finding the unit of a constant; converting units.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-errors-uncertainties",
+   "level": "as",
+   "title": "Errors and uncertainties",
+   "scope": "Random and systematic errors, zero errors; precision, accuracy, repeatability; absolute, fractional and percentage uncertainty; combining uncertainties (add for sums/differences, add percentages for products/quotients, multiply by power for powers); uncertainty from repeated readings; error bars and gradient uncertainty from worst-fit lines.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-scalars-vectors",
+   "level": "as",
+   "title": "Scalars and vectors",
+   "scope": "Scalars vs vectors; vector addition and subtraction by triangle/parallelogram and by components; resolving a vector into perpendicular components; resultant forces and velocities; relative velocity in one and two dimensions; solving vector triangles with sine and cosine rules and Pythagoras.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-kinematics-suvat",
+   "level": "as",
+   "title": "Kinematics and the equations of motion",
+   "scope": "Distance, displacement, speed, velocity, acceleration; displacement–time, velocity–time and acceleration–time graphs (gradients and areas); the equations v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u + v)t for constant acceleration; free fall and g; stopping of vehicles; choosing the right equation; experiments to find g.",
+   "lab": "projectile",
+   "calc": true
+  },
+  {
+   "id": "phy-as-projectile-motion",
+   "level": "as",
+   "title": "Projectile motion",
+   "scope": "Independence of horizontal and vertical motion; projectile launched horizontally and at an angle; time of flight, maximum height, range; effects of air resistance (qualitative); resolving initial velocity; shape of the path; experiments; typical exam calculations and sketch graphs.",
+   "lab": "projectile",
+   "calc": true
+  },
+  {
+   "id": "phy-as-newtons-laws-momentum",
+   "level": "as",
+   "title": "Newton's laws of motion and linear momentum",
+   "scope": "Mass and inertia, weight W = mg; Newton's three laws; F = ma and the general form F = Δp ÷ Δt; momentum p = mv; free-body diagrams on slopes and for connected objects; action–reaction pairs; the newton as the unit; terminal velocity link.",
+   "lab": "force",
+   "calc": true
+  },
+  {
+   "id": "phy-as-drag-terminal-velocity",
+   "level": "as",
+   "title": "Non-uniform motion, drag and terminal velocity",
+   "scope": "Frictional/resistive forces; drag in fluids and how it depends on speed (viscous at low speed, ∝ v²); acceleration change as velocity grows; terminal velocity condition (resultant force zero); velocity–time graph for fall with drag; stopping, projectile with air resistance; links to Stokes' law.",
+   "lab": "friction",
+   "calc": true
+  },
+  {
+   "id": "phy-as-momentum-collisions",
+   "level": "as",
+   "title": "Conservation of momentum and collisions",
+   "scope": "Principle of conservation of linear momentum; impulse = FΔt = Δp and force–time graphs; elastic and inelastic collisions and kinetic energy; perfectly inelastic collisions; one- and two-dimensional collisions and explosions using components; relative speed of approach and separation; recoil.",
+   "lab": "momentum",
+   "calc": true
+  },
+  {
+   "id": "phy-as-moments-couples",
+   "level": "as",
+   "title": "Turning effects: moments, torque and couples",
+   "scope": "Centre of gravity; moment of a force about a point; torque of a couple as one force × perpendicular distance between forces; principle of moments; simple applications (beams, balances, levers, cranes); defining each term precisely as examiners expect.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-equilibrium",
+   "level": "as",
+   "title": "Equilibrium of forces",
+   "scope": "Conditions for equilibrium: resultant force zero and resultant moment zero; closed force triangles; three-force problems (hanging signs, ladders, hinged beams); resolving forces to find unknown tensions and reactions; stability.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-density-pressure-upthrust",
+   "level": "as",
+   "title": "Density, pressure and upthrust",
+   "scope": "Density ρ = m/V; pressure p = F/A; hydrostatic pressure p = ρgh and derivation; upthrust as the difference in pressure on top and bottom, and Archimedes' principle (weight of fluid displaced); floating conditions; calculating apparent weight; pressure in fluids in equilibrium.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-work-energy-power",
+   "level": "as",
+   "title": "Work, energy and power",
+   "scope": "Work done W = Fs cos θ; energy transfers and conservation; power P = W/t = Fv; efficiency; energy in various forms; calculating power for vehicles and lifts at constant speed; area under force–displacement graphs; thermal and electrical equivalents.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-gpe-ke-conservation",
+   "level": "as",
+   "title": "Kinetic energy, gravitational potential energy and conservation",
+   "scope": "Derivation and use of Ek = ½mv² and ΔEp = mgΔh near the Earth's surface; conservation of mechanical energy for falling, sliding and swinging objects; energy loss to resistive forces; speed from height; energy analysis of projectile and pendulum motion; dissipation.",
+   "lab": "energy",
+   "calc": true
+  },
+  {
+   "id": "phy-as-stress-strain-young-modulus",
+   "level": "as",
+   "title": "Stress, strain and the Young modulus",
+   "scope": "Tensile and compressive deformation; Hooke's law and spring constant; stress σ = F/A, strain ε = ΔL/L; Young modulus E = σ/ε as the gradient of the straight part of a stress–strain graph; comparing materials; measuring E for a wire; ductile, brittle and polymeric behaviour.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-elastic-plastic-strain-energy",
+   "level": "as",
+   "title": "Elastic and plastic behaviour and strain energy",
+   "scope": "Elastic limit and limit of proportionality; plastic deformation and permanent extension; loading–unloading curves and hysteresis for rubber; yield point, ultimate tensile stress and fracture; strain energy as the area under a force–extension graph (½Fx, ½kx²) and energy per unit volume ½σε.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-viscosity-stokes",
+   "level": "as",
+   "title": "Viscosity and Stokes' law",
+   "scope": "Viscosity as the resistance to flow of a fluid; laminar flow; Stokes' law F = 6πηrv for a small sphere in a viscous fluid; terminal velocity of a sphere falling through a liquid (balance of weight, upthrust and drag); temperature dependence of viscosity; measuring η with falling ball experiments (Edexcel IAS).",
+   "calc": true
+  },
+  {
+   "id": "phy-as-progressive-waves",
+   "level": "as",
+   "title": "Progressive waves",
+   "scope": "Displacement–distance and displacement–time graphs; amplitude, wavelength, period, frequency, phase and phase difference; wave speed v = fλ; intensity ∝ amplitude² and intensity = power/area; inverse-square law for a point source; using an oscilloscope to measure period, frequency and p.d.",
+   "lab": "waves",
+   "calc": true
+  },
+  {
+   "id": "phy-as-transverse-longitudinal-waves",
+   "level": "as",
+   "title": "Transverse and longitudinal waves",
+   "scope": "Differences in particle oscillation direction; compressions and rarefactions; examples (sound, seismic P and S waves, light, waves on a string, slinky); graphical representation of longitudinal waves; polarisation as evidence for transverse waves; reflection and refraction of wavefronts; energy transfer.",
+   "lab": "waves"
+  },
+  {
+   "id": "phy-as-doppler-effect",
+   "level": "as",
+   "title": "The Doppler effect for sound",
+   "scope": "Doppler shift for a moving source and stationary observer; fo = fs v/(v ± vs); explanation with wavefronts; applications (police radar, medical blood-flow, astronomy link); limitations; calculations of observed frequency and source speed.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-em-spectrum",
+   "level": "as",
+   "title": "The electromagnetic spectrum",
+   "scope": "Electromagnetic waves as oscillating electric and magnetic fields; speed c in a vacuum; ordering of regions and typical wavelengths from radio waves to γ-rays; sources and detectors; typical uses and hazards; calculating frequency and wavelength; photon energy link.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-polarisation",
+   "level": "as",
+   "title": "Polarisation",
+   "scope": "Plane polarised light; polarisation as a property of transverse waves only; Polaroid filters, crossed filters and Malus's law I = I₀ cos²θ; polarisation by reflection (Brewster's angle qualitatively); uses (sunglasses, LCDs, stress analysis, TV aerials).",
+   "calc": true
+  },
+  {
+   "id": "phy-as-refraction-tir",
+   "level": "as",
+   "title": "Refraction and total internal reflection",
+   "scope": "Refractive index n = c/v = sin i / sin r; Snell's law; critical angle sin C = 1/n; total internal reflection in prisms and optical fibres; modal dispersion and why cladding is used; refraction at several boundaries; apparent depth qualitative; ray calculations (Edexcel IAS Unit 2).",
+   "calc": true
+  },
+  {
+   "id": "phy-as-stationary-waves",
+   "level": "as",
+   "title": "Stationary waves",
+   "scope": "Formation by superposition of two waves travelling in opposite directions; nodes and antinodes; phase differences along the wave; stationary waves on strings, in air columns (open and closed pipes) and microwaves; harmonics, fundamental frequency, resonance frequencies; wavelength and frequency calculations; measuring the speed of sound.",
+   "lab": "waves",
+   "calc": true
+  },
+  {
+   "id": "phy-as-diffraction",
+   "level": "as",
+   "title": "Diffraction of waves",
+   "scope": "Diffraction at a gap, an edge and around obstacles; dependence of spreading on wavelength compared with gap width; single-slit diffraction pattern qualitatively (central maximum width); diffraction of water, sound, microwaves and light; Huygens wavefront construction idea; diffraction limiting resolution; effects in everyday life.",
+   "lab": "waves"
+  },
+  {
+   "id": "phy-as-interference-double-slit",
+   "level": "as",
+   "title": "Superposition, interference and Young's double-slit experiment",
+   "scope": "Principle of superposition; coherence; path difference and phase difference; conditions for constructive and destructive interference; two-source interference of water, sound, microwaves and light; Young's double-slit experiment λ = ax/D with fringe spacing x; effect of changing wavelength, slit separation and distance; white-light fringes; practical details and limitations.",
+   "lab": "waves",
+   "calc": true
+  },
+  {
+   "id": "phy-as-diffraction-grating",
+   "level": "as",
+   "title": "The diffraction grating",
+   "scope": "Grating equation d sin θ = nλ; deriving it from path differences; number of lines per metre; maximum number of orders; using a grating to measure wavelength of laser light or spectra of white light; comparison with a double slit; sharper, brighter maxima.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-electric-current-drift",
+   "level": "as",
+   "title": "Electric current and charge carriers",
+   "scope": "Charge as a multiple of e; current as rate of flow of charge I = ΔQ/Δt; conventional current; coulomb and ampere; I = nAvq for charge carriers (number density n, drift speed v); comparison of conductors, semiconductors and insulators; drift speed in wires of different area; current in series and parallel.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-pd-power-energy",
+   "level": "as",
+   "title": "Potential difference, electrical energy and power",
+   "scope": "Potential difference V = W/Q; electromotive force; definition of the volt; energy transfer E = QV = VIt; power P = IV = I²R = V²/R; the kilowatt-hour; efficiency of electrical devices; calculating energy and cost.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-resistance-resistivity-iv",
+   "level": "as",
+   "title": "Resistance, resistivity and I–V characteristics",
+   "scope": "Resistance R = V/I; Ohm's law and ohmic conductors; I–V characteristics of a metal wire, filament lamp, semiconductor diode, thermistor (NTC) and LDR and their explanations; resistivity ρ = RA/L; measuring resistivity of a wire; temperature effects on resistance; superconductor idea.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-as-emf-internal-resistance",
+   "level": "as",
+   "title": "E.m.f. and internal resistance",
+   "scope": "E = I(R + r); terminal p.d. V = E − Ir; lost volts; maximum power transfer qualitatively; measuring E and r from a V–I graph (gradient = −r, intercept = E); cells in series and parallel; effect of internal resistance on short-circuit current.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-as-kirchhoff-resistor-networks",
+   "level": "as",
+   "title": "Kirchhoff's laws and resistor networks",
+   "scope": "Kirchhoff's first law (conservation of charge) and second law (conservation of energy); effective resistance of resistors in series and parallel; solving circuits with several branches and sources; ammeter and voltmeter resistance idealisations; using the laws to find unknown currents and p.d.s.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-as-potential-dividers",
+   "level": "as",
+   "title": "Potential dividers",
+   "scope": "Potential divider equation Vout = Vin × R₂/(R₁ + R₂); using thermistors and LDRs in sensing circuits; variable resistor and potentiometer as a variable supply; loaded potential divider effects; potentiometer for comparing e.m.f.s; design questions with given ranges.",
+   "lab": "circuit",
+   "calc": true
+  },
+  {
+   "id": "phy-as-atoms-nuclei-radiation",
+   "level": "as",
+   "title": "Atoms, nuclei and radiation",
+   "scope": "Rutherford scattering evidence for a small, dense, positive nucleus; nucleon number A, proton number Z, isotopes, nuclide notation; α, β⁻, β⁺, γ radiation (nature, properties, ionisation, range, deflection); balanced nuclear equations including antineutrino and neutrino; mass–energy conservation in decay, random and spontaneous decay.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-fundamental-particles",
+   "level": "as",
+   "title": "Fundamental particles",
+   "scope": "Hadrons (baryons and mesons) and leptons; quarks and antiquarks (up, down, strange) with charges and baryon number; proton and neutron quark structure; β⁻ and β⁺ decay at quark level; neutrinos; conservation of charge, baryon number and lepton number in interactions; antiparticles."
+  },
+  {
+   "id": "phy-as-photons-photoelectric-effect",
+   "level": "as",
+   "title": "Photons and the photoelectric effect",
+   "scope": "Photon energy E = hf = hc/λ; electronvolt; photoelectric effect observations (threshold frequency, instantaneous emission, maximum kinetic energy independent of intensity) and why the wave model fails; work function Φ, Einstein's equation hf = Φ + Ekmax; stopping potential; photocurrent vs intensity; calculations and graphs.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-practical-measurement-skills",
+   "level": "as",
+   "title": "Practical skills: manipulation and measurement",
+   "scope": "Selecting suitable apparatus and ranges; using micrometer, vernier calipers, rule, balance, stopwatch, protractor, thermometer, ammeters, voltmeters, oscilloscope; reading to appropriate precision; zero errors; reducing uncertainties (measuring many oscillations, large distances); safety; qualitative observations; making and recording measurements in tables.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-practical-presenting-data",
+   "level": "as",
+   "title": "Practical skills: presenting data",
+   "scope": "Table design with units and consistent significant figures/decimal places; plotting graphs (axes, scales, points, error bars, line of best fit); gradient and y-intercept using large triangles; linearising relationships (e.g. y against x², ln y against x); reading values with correct units; significant figures in processed data.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-practical-analysis-evaluation",
+   "level": "as",
+   "title": "Practical skills: analysis, conclusions and evaluation",
+   "scope": "Relating gradient and intercept to physical quantities in an equation; calculating constants and their uncertainties (percentage uncertainty, worst-fit lines); testing whether results support a relationship; identifying sources of uncertainty/limitations; proposing improvements and further work; comparing with expected values.",
+   "calc": true
+  },
+  {
+   "id": "phy-as-practical-viscosity",
+   "level": "as",
+   "title": "Core practical: viscosity of a liquid",
+   "scope": "Edexcel IAS Unit 3: measuring terminal velocity of a ball bearing in a viscous liquid (glycerol/oil/syrup); timing between marked levels; varying radius; using Stokes' law to find viscosity; temperature effect; checking terminal speed reached; uncertainties.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-practical-young-modulus",
+   "level": "as",
+   "title": "Core practical: Young modulus of a wire",
+   "scope": "Edexcel IAS Unit 3 and Cambridge Paper 3 style: measuring extension of a long thin wire with load; measuring diameter with micrometer at several points; plotting force–extension; stress–strain; finding E; safety (goggles for breaking wire); uncertainties.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-practical-resistivity",
+   "level": "as",
+   "title": "Core practical: resistivity of a wire",
+   "scope": "Edexcel IAS Unit 3: measuring resistance of a wire for different lengths with a voltmeter–ammeter method or ohmmeter; diameter by micrometer; plotting R against L; resistivity from gradient × area; heating effects and contact resistance; uncertainties.",
+   "lab": "circuit",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-practical-emf-internal-resistance",
+   "level": "as",
+   "title": "Core practical: e.m.f. and internal resistance of a cell",
+   "scope": "Edexcel IAS Unit 3: circuit with a cell, variable resistor, ammeter and voltmeter; collecting V and I data; plotting V against I; e.m.f. as intercept and internal resistance from the gradient; keeping current small to avoid heating; uncertainties.",
+   "lab": "circuit",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-practical-vibrating-string",
+   "level": "as",
+   "title": "Core practical: vibrating strings and stationary waves",
+   "scope": "Edexcel IAS Unit 3: standing waves on a stretched string driven by a vibrator; relating frequency to length, tension and mass per unit length; measuring wavelength between nodes; f against 1/L or √T plots; accuracy in locating nodes.",
+   "lab": "waves",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-as-practical-diffraction-grating",
+   "level": "as",
+   "title": "Core practical: wavelength of light with a diffraction grating",
+   "scope": "Edexcel IAS Unit 3: laser and grating setup; measuring angle or fringe distance for several orders; d sin θ = nλ; plotting sin θ against n; laser safety; spectra from white light; uncertainties.",
+   "lab": "waves",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-circular-motion-kinematics",
+   "level": "a2",
+   "title": "Circular motion: kinematics",
+   "scope": "Radian measure; angular displacement and angular speed ω = Δθ/Δt = 2π/T = 2πf; linear speed v = rω; period and frequency; why velocity changes though speed is constant; conversions between degrees and radians; uniform circular motion graphs.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-centripetal-force",
+   "level": "a2",
+   "title": "Centripetal acceleration and force",
+   "scope": "Centripetal acceleration a = v²/r = ω²r; centripetal force F = mv²/r = mrω²; identifying the force that provides it (tension, friction, gravity, normal reaction); vertical and horizontal circles, banked tracks, conical pendulum; apparent weightlessness; calculating limits.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-gravitational-fields",
+   "level": "a2",
+   "title": "Gravitational fields and Newton's law of gravitation",
+   "scope": "Gravitational field as a force field; field strength g = F/m; Newton's law F = GMm/r²; field of a point mass g = GM/r² and radial field lines; uniform field near a surface; comparing field strengths; finding mass of a planet from g and radius; inverse-square variation.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-gravitational-potential",
+   "level": "a2",
+   "title": "Gravitational potential and potential energy",
+   "scope": "Gravitational potential φ = −GM/r as work done per unit mass bringing a unit mass from infinity; potential energy −GMm/r; changes in potential and work done; escape velocity; potential–distance graph and field strength as the gradient (g = −dφ/dr); equipotentials.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-orbits-satellites",
+   "level": "a2",
+   "title": "Orbits and satellites",
+   "scope": "Circular orbits: GMm/r² = mv²/r = mrω²; orbital speed and period; Kepler's third law T² ∝ r³ from Newton's law; geostationary orbits (period 24 h, above the equator, conditions); energy of a satellite; low-Earth and polar orbits; weightlessness in orbit; Edexcel gravitational fields and orbits.",
+   "lab": "kepler",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-temperature-thermal-equilibrium",
+   "level": "a2",
+   "title": "Temperature and thermal equilibrium",
+   "scope": "Thermal energy flows from hotter to cooler; thermal equilibrium and zeroth law idea; empirical temperature scales and thermometers (thermistor, thermocouple, liquid-in-glass); thermodynamic (Kelvin) scale, absolute zero as 0 K, conversion θ/°C = T/K − 273.15; ideal-gas thermometer concept.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-specific-latent-heat",
+   "level": "a2",
+   "title": "Specific heat capacity and specific latent heat",
+   "scope": "Thermal energy Q = mcΔθ and Q = mL; heat capacity; specific latent heats of fusion and vaporisation and why vaporisation is larger (microscopic explanation); continuous-flow and electrical methods; calorimetry with heat losses; heating curves; energy balance calculations.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-ideal-gas-equation",
+   "level": "a2",
+   "title": "The mole and the ideal gas equation",
+   "scope": "Amount of substance, mole and the Avogadro constant NA; molar mass; pV = nRT and pV = NkT; Boltzmann constant k = R/NA; gas laws (Boyle, Charles, pressure) as special cases; using the equation with changes of state; real vs ideal gases; experiments verifying Boyle's law.",
+   "lab": "gas",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-kinetic-theory",
+   "level": "a2",
+   "title": "Kinetic theory of gases",
+   "scope": "Assumptions of the ideal-gas kinetic model; derivation of pV = ⅓Nm⟨c²⟩; root-mean-square speed; mean translational kinetic energy ½m⟨c²⟩ = 3/2 kT; temperature proportional to average kinetic energy; Brownian motion as evidence; comparison of speeds of different gases.",
+   "lab": "gas",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-internal-energy-first-law",
+   "level": "a2",
+   "title": "Internal energy and the first law of thermodynamics",
+   "scope": "Internal energy as sum of random kinetic and potential energies of molecules; dependence on temperature and state; ideal gas internal energy depends on T only; first law ΔU = q + w with sign conventions; work done by a gas p ΔV; isothermal, isobaric, isochoric changes; p–V diagrams (qualitative areas).",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-shm",
+   "level": "a2",
+   "title": "Simple harmonic motion",
+   "scope": "Definition (a ∝ −x); displacement, amplitude, period, frequency, angular frequency; x = x₀ sin ωt or cos ωt, v = v₀ cos ωt, a = −ω²x, v = ±ω√(x₀² − x²); graphs and phase; mass–spring and simple pendulum (T = 2π√(m/k), T = 2π√(l/g)); small-angle approximation; experiments.",
+   "lab": "pendulum",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-shm-energy",
+   "level": "a2",
+   "title": "Energy in simple harmonic motion",
+   "scope": "Exchange between kinetic and potential energy; Ek = ½mω²(x₀² − x²), Ep = ½mω²x², total energy ½mω²x₀²; energy–displacement and energy–time graphs; speed at a given displacement; energy conservation in SHM; maximum speed.",
+   "lab": "pendulum",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-damping-resonance",
+   "level": "a2",
+   "title": "Damping, forced oscillations and resonance",
+   "scope": "Free, damped and forced oscillations; light, critical and heavy damping with displacement–time graphs; amplitude decays; driving frequency and natural frequency; amplitude–frequency resonance curves and the effect of damping; examples and uses (bridges, tuned circuits, car suspensions, MRI/microwave ovens).",
+   "lab": "pendulum"
+  },
+  {
+   "id": "phy-a2-electric-fields",
+   "level": "a2",
+   "title": "Electric fields and field lines",
+   "scope": "Electric field as force per unit positive charge E = F/q; field lines for point charges, pairs, parallel plates; uniform field between parallel plates E = V/d; motion of charged particles (accelerating and deflecting in uniform fields, parabolic path); Millikan-style reasoning; comparing with gravitational fields.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-coulombs-law-point-charge-field",
+   "level": "a2",
+   "title": "Coulomb's law and the field of a point charge",
+   "scope": "Coulomb's law F = Q₁Q₂/4πε₀r²; electric field of a point charge E = Q/4πε₀r²; superposition of fields from several charges; field direction; inverse-square variation; ε₀; charged spheres as point charges; force between charges calculations.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-electric-potential",
+   "level": "a2",
+   "title": "Electric potential",
+   "scope": "Electric potential V = Q/4πε₀r and potential energy; potential gradient E = −dV/dr; work done moving charge W = qΔV; equipotentials; potential energy of a charge in a field; electronvolt; comparison with gravitational potential; potential–distance graphs.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-capacitance-energy",
+   "level": "a2",
+   "title": "Capacitors and stored energy",
+   "scope": "Capacitance C = Q/V; farad; capacitors in series and parallel; energy stored W = ½QV = ½CV² = Q²/2C and area under Q–V graph; parallel-plate capacitor ideas; charging a capacitor with a battery and energy dissipated; uses (smoothing, timing, flash units).",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-capacitor-discharge",
+   "level": "a2",
+   "title": "Capacitor discharge",
+   "scope": "Exponential discharge through a resistor: Q = Q₀e^(−t/RC), I = I₀e^(−t/RC), V = V₀e^(−t/RC); time constant τ = RC; half-time t½ = 0.69RC; graphs and ln plots; charging curves; determining C or R from data; uses in timing circuits; discharge experiments.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-magnetic-fields-forces",
+   "level": "a2",
+   "title": "Magnetic fields, flux density and force on a conductor",
+   "scope": "Magnetic field and field lines; magnetic flux density B defined by F = BIL sin θ; the tesla; fields due to a long straight wire, flat circular coil and long solenoid (B = μ₀nI qualitatively/equation given); force between parallel current-carrying wires; Fleming's left-hand rule; current balance.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-moving-charges-magnetic-field",
+   "level": "a2",
+   "title": "Force on a moving charge in magnetic and electric fields",
+   "scope": "F = Bqv sin θ; circular motion of charged particles in a uniform magnetic field and radius r = mv/Bq; velocity selector with crossed E and B fields; Hall probe and Hall voltage; mass spectrometer and cyclotron principles; direction by left-hand rule; comparison of electric and magnetic forces.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-electromagnetic-induction-laws",
+   "level": "a2",
+   "title": "Electromagnetic induction: Faraday's and Lenz's laws",
+   "scope": "Magnetic flux Φ = BA cos θ, flux linkage NΦ; Faraday's law ε = −N dΦ/dt; Lenz's law and conservation of energy; induced e.m.f. in a moving rod, rotating coil and changing field; eddy currents; generators, transformers (Edexcel Unit 4 and Cambridge A2); graphs of flux linkage and e.m.f.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-alternating-currents",
+   "level": "a2",
+   "title": "Alternating currents",
+   "scope": "Sinusoidal a.c.: V = V₀ sin ωt, I = I₀ sin ωt; peak, peak-to-peak, period, frequency; root-mean-square values Vrms = V₀/√2, Irms = I₀/√2; mean power ½I₀V₀; reading oscilloscope traces; mains example; comparing a.c. and d.c. heating effects.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-rectification-smoothing",
+   "level": "a2",
+   "title": "Rectification and smoothing",
+   "scope": "Half-wave and full-wave (bridge) rectification with diodes; waveforms; smoothing with a reservoir capacitor: ripple, effect of capacitance and load resistance; time-constant reasoning; d.c. power supplies; why capacitor discharges between peaks.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-photon-energy-momentum",
+   "level": "a2",
+   "title": "Photon momentum and the quantum nature of radiation",
+   "scope": "Quantisation of energy; photon energy hf and momentum p = h/λ; radiation pressure; line spectra evidence; the Planck constant; energy of photons in eV; use of E = hc/λ; electron-volt conversions; limits of the wave model.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-wave-particle-duality",
+   "level": "a2",
+   "title": "Wave–particle duality and electron diffraction",
+   "scope": "De Broglie wavelength λ = h/p; electron diffraction by thin graphite as evidence for wave nature of matter; comparing wavelengths of electrons and everyday objects; accelerating electrons through p.d. V (λ = h/√(2meV)); particle and wave behaviour; electron microscopes.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-energy-levels-spectra",
+   "level": "a2",
+   "title": "Atomic energy levels and line spectra",
+   "scope": "Discrete energy levels in atoms; emission and absorption line spectra; photon energy for a transition hf = E₂ − E₁; ionisation energy; energy-level diagrams for hydrogen; continuous spectrum vs line spectra; Fraunhofer lines; calculating wavelengths of transitions.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-mass-defect-binding-energy",
+   "level": "a2",
+   "title": "Mass–energy equivalence, binding energy, fission and fusion",
+   "scope": "E = mc²; mass defect and binding energy of a nucleus; binding energy per nucleon curve (peak near iron) and its explanation of fission and fusion; energy released in nuclear reactions in J and MeV; atomic mass unit u; calculations with nuclear masses; reactor principles.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-radioactive-decay",
+   "level": "a2",
+   "title": "Radioactive decay and the decay constant",
+   "scope": "Random decay and the decay law dN/dt = −λN; N = N₀e^(−λt), A = λN, A = A₀e^(−λt); half-life t½ = ln2/λ; graphs and ln A–t straight line; activity and the becquerel; measuring half-life; carbon dating; corrected count rates; applications and safety.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-scattering-particle-accelerators",
+   "level": "a2",
+   "title": "Scattering experiments and particle accelerators",
+   "scope": "Rutherford α-scattering analysis and closest approach; electron diffraction and nuclear radius from scattering (Edexcel); particle accelerators (linear, cyclotron, synchrotron): accelerating charged particles, magnetic confinement, collisions and creation of particles; E = mc² energy requirements; detectors; quark evidence from deep inelastic scattering.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-ultrasound-imaging",
+   "level": "a2",
+   "title": "Ultrasound in medicine",
+   "scope": "Piezoelectric production and detection of ultrasound; pulse–echo; A-scans and B-scans; acoustic impedance Z = ρc; reflection coefficient at boundaries; need for coupling gel; attenuation; frequency and resolution; Doppler ultrasound; comparing ultrasound with X-rays; uses and safety.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-x-rays-ct",
+   "level": "a2",
+   "title": "X-rays and computed tomography",
+   "scope": "Production of X-rays in a tube (thermionic emission, accelerating p.d., target); intensity and quality control; attenuation I = I₀e^(−μx) and half-value thickness; contrast and contrast media; diagnostic uses; CT scanner principle and image construction; radiation dose and risk-benefit comparison.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-pet-scanning",
+   "level": "a2",
+   "title": "PET scanning",
+   "scope": "Positron-emitting radiotracers (e.g. fluorine-18 in FDG), half-life requirements; positron–electron annihilation producing two back-to-back 511 keV γ photons; detector ring and coincidence detection; locating the source; time-of-flight idea; image interpretation; benefits and limitations; energy of photons from mass.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-standard-candles-luminosity",
+   "level": "a2",
+   "title": "Luminosity, radiant flux and standard candles",
+   "scope": "Luminosity L (W), radiant flux intensity F = L/4πd²; inverse-square law; standard candles (Cepheid variables, type Ia supernovae) and finding distances; parsec, astronomical unit and light-year; parallax; limits and uncertainties of methods; the distance ladder.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-blackbody-stellar-radii",
+   "level": "a2",
+   "title": "Black-body radiation and stellar radii",
+   "scope": "Black-body spectrum; Wien's displacement law λmax T = 2.898 × 10⁻³ m K; Stefan–Boltzmann law L = 4πr²σT⁴; finding stellar radii from luminosity and temperature; comparing stars; temperature from spectra; assumptions that stars are black bodies.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-stellar-spectra-hr-diagram",
+   "level": "a2",
+   "title": "Stellar spectra, classification and the Hertzsprung–Russell diagram",
+   "scope": "Absorption spectra of stars and what they reveal (composition, temperature); spectral classes O B A F G K M; HR diagram axes and main regions (main sequence, giants, supergiants, white dwarfs); stellar evolution paths on the diagram; using the diagram to estimate luminosity, radius and temperature."
+  },
+  {
+   "id": "phy-a2-hubble-big-bang",
+   "level": "a2",
+   "title": "Redshift, Hubble's law and the Big Bang",
+   "scope": "Doppler redshift z = Δλ/λ ≈ v/c; Hubble's law v = H₀d and the Hubble constant; recession velocity; expansion of the Universe; evidence for the Big Bang (expansion, CMB, abundances of H and He); estimating the age of the Universe 1/H₀; dark matter/energy introduction; cosmological principle; uncertainties.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-practical-planning",
+   "level": "a2",
+   "title": "Practical skills: planning an investigation",
+   "scope": "Defining the problem; identifying independent, dependent and control variables; choosing apparatus and measuring techniques to achieve accurate data; describing a safe, clear method that can be followed; how to reduce uncertainties; analysing data (linearising graphs, quantities from gradient and intercept); safety risks and precautions; sufficient range and number of readings."
+  },
+  {
+   "id": "phy-a2-practical-analysis-evaluation",
+   "level": "a2",
+   "title": "Practical skills: analysis and evaluation of data",
+   "scope": "Using logs and linear forms (y = mx + c) to test relationships; determining constants from gradients/intercepts with uncertainties; percentage uncertainty and error bars; worst-acceptable lines; judging whether data support a conclusion; identifying limitations and suggesting improvements with reasons; evaluating methods; significant figures.",
+   "calc": true
+  },
+  {
+   "id": "phy-a2-practical-capacitor-discharge",
+   "level": "a2",
+   "title": "Core practical: capacitor discharge",
+   "scope": "Edexcel IAL Unit 6 and Cambridge A2 style: discharging a capacitor through a resistor with a voltmeter/data logger and stopwatch; recording V against t; plotting ln V against t to find the time constant; varying R and C; safety with large capacitors; uncertainties.",
+   "lab": "circuit",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-practical-oscillation-frequency",
+   "level": "a2",
+   "title": "Core practical: oscillation frequency",
+   "scope": "Edexcel IAL Unit 6: investigating factors affecting the period of a pendulum or mass–spring system; timing many oscillations; T² against l or m plots to find g or k; small-angle condition; reducing parallax and timing errors; uncertainties.",
+   "lab": "pendulum",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-practical-thermistor-calibration",
+   "level": "a2",
+   "title": "Core practical: calibrating a thermistor",
+   "scope": "Edexcel IAL Unit 6: measuring resistance of an NTC thermistor against temperature in a water bath; plotting R against θ and ln R against 1/T; choosing a thermometer and reading techniques; achieving thermal equilibrium; using the calibration curve; uncertainties.",
+   "lab": "circuit",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-practical-latent-heat",
+   "level": "a2",
+   "title": "Core practical: specific latent heat",
+   "scope": "Edexcel IAL Unit 6: electrical method for the specific latent heat of vaporisation or fusion; two-heater/difference method to remove losses; recording mass collected and energy supplied; accounting for heat loss; uncertainties.",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-practical-gas-pressure-volume",
+   "level": "a2",
+   "title": "Core practical: gas pressure and volume",
+   "scope": "Edexcel IAL Unit 6: investigating pV = constant with a gas syringe or Boyle's-law apparatus; allowing temperature to stay constant; plotting p against 1/V; precautions; uncertainties; absolute zero extrapolation with constant-volume gas thermometer.",
+   "lab": "gas",
+   "calc": true,
+   "practical": true
+  },
+  {
+   "id": "phy-a2-practical-gamma-absorption",
+   "level": "a2",
+   "title": "Core practical: absorption of gamma radiation",
+   "scope": "Edexcel IAL Unit 6: measuring count rate through different thicknesses of absorber with a GM tube and counter; correcting for background; plotting ln(corrected count rate) against thickness to find the absorption coefficient and half-value thickness; safety; random uncertainty in counts.",
+   "calc": true,
+   "practical": true
+  }
+ ]
+}

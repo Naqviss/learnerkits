@@ -1,0 +1,322 @@
+{
+  "id": "a2-chromatography",
+  "title": "Chromatography: TLC, GC and HPLC",
+  "level": "a2",
+  "summary": "Explain how stationary and mobile phases separate mixtures, calculate Rf values and use retention times and peak areas, and compare thin-layer, gas and high-performance liquid chromatography, including GC-MS.",
+  "sections": [
+    {
+      "heading": "Stationary and mobile phases",
+      "body": "All chromatography separates the components of a mixture by letting them travel at different speeds. There are always two phases.\n\n- The **stationary phase** does not move. It is a solid, or a liquid held on a solid support.\n- The **mobile phase** is the solvent or gas that carries the mixture through or over the stationary phase.\n\nEach component of the mixture is attracted to the stationary phase to a different extent, and is also carried along by the mobile phase to a different extent. A component that is attracted strongly to the stationary phase spends most of its time held there and moves slowly. A component that is more soluble in the mobile phase, or attracted weakly to the stationary phase, is carried along quickly. The result is that the components spread out into separate zones.\n\nTwo processes occur. In **adsorption**, molecules stick to the surface of a solid stationary phase, such as silica or alumina, through forces such as hydrogen bonding and dipole attractions. In **partition**, molecules dissolve in a liquid stationary phase and are shared between it and the mobile phase according to their relative solubility in each. In practice, separations often involve both.\n\nPolarity is the main factor. The surface of silica is polar, with many Si-OH groups. Polar compounds that can hydrogen bond to it are held strongly. Less polar compounds are held weakly, particularly when the mobile phase is also non-polar. Changing the solvent changes the separation, which is why different solvent mixtures are tried."
+    },
+    {
+      "heading": "Thin-layer chromatography and Rf values",
+      "body": "In **thin-layer chromatography (TLC)** the stationary phase is a thin layer of silica or alumina on a glass or plastic plate, and the mobile phase is a solvent that rises up the plate by capillary action. TLC is fast, needs very small samples and is used to check the progress and purity of reactions and to identify substances by comparing them with known compounds.\n\nThe key steps are as follows. Draw a baseline in pencil, since pencil marks do not dissolve or move. Apply small, concentrated spots of the samples and of reference compounds side by side on the line. Stand the plate in a covered tank with solvent that is below the baseline, so that the spots do not dissolve in the pool of solvent. The lid keeps the atmosphere saturated with solvent vapour so that the solvent does not evaporate from the plate. Remove the plate before the solvent reaches the top, mark the **solvent front** immediately, and dry it. Colourless spots are shown by a **locating agent**: ultraviolet light on a plate that contains a fluorescent indicator (the spots show as dark patches), iodine vapour (brown spots), or ninhydrin for amino acids (purple spots after warming).\n\nThe position of a spot is recorded as its **Rf value**:\n\n**Rf = distance moved by the spot ÷ distance moved by the solvent front**\n\nBoth distances are measured from the baseline, and the spot distance is measured to the centre of the spot. Rf has no units and is always between 0 and 1. A larger Rf means the substance is held less strongly by the stationary phase. Rf values depend on the solvent, the plate and the temperature, so a student should compare an unknown with reference spots on the **same plate** at the same time, and should not rely on a table of values.\n\nA pure substance should give one spot. A single spot in one solvent does not prove purity, because two different compounds may have the same Rf in that solvent. If the sample is also a single spot in a second, different solvent, the evidence for purity is much stronger. Two-dimensional TLC, in which the plate is run, turned through 90° and run again in a second solvent, separates spots that overlap in the first run."
+    },
+    {
+      "heading": "Gas chromatography",
+      "body": "In **gas chromatography (GC)** the mobile phase is an unreactive carrier gas such as helium or nitrogen. The stationary phase is a liquid with a high boiling point, coated on the inside of a long, narrow column or on a solid support inside it. The column is coiled inside an oven.\n\nA small sample is injected into a heated port, where it vaporises, and the carrier gas sweeps the vapour on to the column. Each component is distributed between the gas and the stationary liquid, and spends a different fraction of its time dissolved in the stationary phase. Components that are held more strongly (usually those with higher boiling points or stronger attractions to the liquid) travel more slowly. At the end of the column a detector produces a signal as each component emerges, and a recorder plots the **chromatogram**: signal against time.\n\nTwo pieces of information come from the chromatogram.\n\n- **Retention time** is the time from injection to the peak maximum for a component. It is characteristic of the substance under fixed conditions (column, temperature, carrier gas flow rate), so a peak can be identified by matching its retention time with a known standard run under the same conditions. Lower-boiling and less strongly retained substances have shorter retention times.\n- **Peak area** is proportional to the amount of the component that reached the detector. The relative areas of the peaks give the composition of the mixture, and a calibration with standards of known concentration gives actual concentrations. Peak height is less reliable because broader peaks hold more substance for the same height.\n\nLimitations: the sample must be volatile and must not decompose at the oven temperature, and the instrument must be calibrated to give reliable results. A retention-time match is not proof of identity, because different compounds may have the same retention time, and peaks from components with similar properties may overlap."
+    },
+    {
+      "heading": "High-performance liquid chromatography",
+      "body": "**High-performance liquid chromatography (HPLC)** uses a liquid mobile phase, pumped at high pressure through a stainless-steel column packed with very small particles (a few micrometres across) of a stationary phase. The tiny particles have a very large surface area and give a much better separation than a loosely packed column, but they resist flow, which is why high pressure is needed.\n\nIn the most common form, **reversed-phase** HPLC, the stationary phase is non-polar (typically silica with long hydrocarbon chains bonded to it) and the mobile phase is a polar mixture such as water and methanol. Polar compounds are more attracted to the mobile phase and are eluted first. Non-polar compounds are held more strongly by the stationary phase and have longer retention times. In normal-phase HPLC, a polar silica column is used with a non-polar solvent and the order is reversed. The solvent composition can be changed during a run (gradient elution) to separate mixtures containing both weakly and strongly retained components.\n\nA detector at the end of the column, most often one that measures the absorption of ultraviolet light, records a peak for each component. As in GC, the **retention time** identifies the compound by comparison with standards run under the same conditions, and the **peak area** is used for quantitative analysis, including checking the purity of a drug.\n\nHPLC is the technique of choice for substances that are not volatile or that would decompose when heated, such as amino acids, vitamins, food dyes and many pharmaceuticals, because the sample only needs to dissolve in the mobile phase. The disadvantages are the cost of the equipment and the high-purity solvents, and the need for reference samples of the compounds that are being identified."
+    },
+    {
+      "heading": "Interpreting results and GC-MS",
+      "body": "Chromatograms and plates are used in three ways: to identify compounds, to judge purity, and to measure amounts.\n\n- **Identification:** compare Rf values or retention times with standards under identical conditions.\n- **Purity:** a pure compound gives one spot or one peak. Extra peaks show impurities, and the area of an impurity peak as a percentage of the total area estimates its level, when the detector responds equally to each substance.\n- **Quantities:** use peak areas, and for accurate work a calibration graph of area against concentration for standard solutions. If the sample is diluted before it is injected, the final answer must be multiplied by the dilution factor.\n\nThe number of peaks or spots is a minimum number of components, not an exact count. Two compounds can overlap and appear as one peak, and a compound that does not respond to the detector, or that stays on the column, is not seen at all.\n\n**GC-MS** links a gas chromatograph to a mass spectrometer. The GC separates the mixture. Each component leaving the column goes directly into the mass spectrometer, which records a mass spectrum: the molecular ion peak (M⁺) gives the relative molecular mass, and the fragmentation pattern is a fingerprint. Computer comparison with a database identifies the compound with much more certainty than retention time alone. GC-MS is used to detect banned drugs in sport, to identify pollutants and pesticides in water and soil, to analyse flavour and fragrance compounds, and in forensic investigations.\n\nWhen asked to compare techniques, choose according to the sample. TLC is quick and inexpensive for checking purity or reaction progress. GC is best for volatile compounds and gives accurate quantitative results. HPLC suits non-volatile or heat-sensitive substances. GC-MS is chosen when a definite identification of unknown volatile components is needed."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calculating and using Rf values",
+      "problem": "On a TLC plate a spot of an unknown amino acid travelled 3.6 cm from the baseline. The solvent front travelled 8.0 cm. A reference sample of leucine, run on the same plate, gave a spot at 3.6 cm. Calculate the Rf value and state what can be concluded.",
+      "steps": [
+        "Rf = distance moved by spot ÷ distance moved by solvent front = 3.6 ÷ 8.0 = 0.45.",
+        "The reference leucine spot is at the same height, so it has the same Rf (0.45) under identical conditions.",
+        "This is consistent with the unknown being leucine, but it does not prove it. A second solvent should be tried, because different amino acids may share an Rf in one solvent.",
+        "Rf has no unit."
+      ],
+      "answer": "Rf = 0.45; consistent with leucine but not conclusive"
+    },
+    {
+      "title": "Composition from GC peak areas",
+      "problem": "A GC trace of a three-component mixture has peaks with areas of 14.2 (ethanol), 38.6 (propan-1-ol) and 7.2 (butan-1-ol) in arbitrary units. Assuming that the detector responds equally to each compound, calculate the percentage of each in the mixture.",
+      "steps": [
+        "Total area = 14.2 + 38.6 + 7.2 = 60.0.",
+        "Ethanol = 14.2 ÷ 60.0 × 100 = 23.7%.",
+        "Propan-1-ol = 38.6 ÷ 60.0 × 100 = 64.3%.",
+        "Butan-1-ol = 7.2 ÷ 60.0 × 100 = 12.0%. The three percentages add up to 100%."
+      ],
+      "answer": "Ethanol 23.7%, propan-1-ol 64.3%, butan-1-ol 12.0%"
+    },
+    {
+      "title": "Choosing a technique",
+      "problem": "A chemist needs to identify the components of (a) a heat-sensitive vitamin solution and (b) a mixture of volatile esters that has an unknown composition. Suggest a suitable technique for each and give a reason.",
+      "steps": [
+        "(a) HPLC. The vitamins are not volatile and may decompose on heating, but they dissolve in the liquid mobile phase and are analysed at room temperature.",
+        "(b) GC-MS. The esters are volatile, so GC separates them, and the mass spectrometer identifies each one from its molecular ion and fragmentation pattern.",
+        "TLC could be used for a quick qualitative check in both cases, but it is less suited to accurate quantitative analysis."
+      ],
+      "answer": "(a) HPLC (non-volatile, heat-sensitive); (b) GC-MS (volatile, unknown, needs identification)"
+    }
+  ],
+  "practical": {
+    "title": "Separating and identifying amino acids by thin-layer chromatography",
+    "steps": [
+      {
+        "do": "Draw a baseline in pencil about 1.5 cm from the bottom of a silica TLC plate, handling the plate only by its edges. Mark equally spaced crosses for each sample.",
+        "why": "Pencil lead does not dissolve in the solvent, so it does not move or interfere. Touching the surface would transfer oils and damage the layer."
+      },
+      {
+        "do": "Using a fine capillary tube, apply a small spot of each unknown mixture and of each reference amino acid on a cross. Let each spot dry and re-apply two or three times on the same spot.",
+        "why": "Small, concentrated spots give sharp, narrow spots that separate cleanly. Large spots spread and overlap."
+      },
+      {
+        "do": "Pour solvent into a tank to a depth of about 1 cm, so that the level is below the baseline. Put the lid on and leave for a few minutes before use.",
+        "why": "If the solvent is above the baseline the spots dissolve into the pool of solvent. The lid saturates the air with solvent vapour so that solvent does not evaporate from the plate and distort the result."
+      },
+      {
+        "do": "Stand the plate upright in the tank without letting it touch the sides, and replace the lid. Do not move the tank during the run.",
+        "why": "Contact with the sides makes the solvent front uneven, and disturbing the tank spoils the separation."
+      },
+      {
+        "do": "Remove the plate when the solvent is about 1 cm from the top and immediately mark the position of the solvent front with a pencil. Allow the plate to dry in a fume cupboard.",
+        "why": "The solvent front must be recorded before it evaporates, and the exact distance is needed in the Rf calculation. The solvent is flammable and may be harmful to breathe."
+      },
+      {
+        "do": "Spray the dried plate with ninhydrin solution in a fume cupboard and warm it gently in an oven or with a hair dryer. Circle each purple spot in pencil.",
+        "why": "Amino acids are colourless, and ninhydrin reacts with them to give coloured products so that the spots can be seen and their centres marked."
+      },
+      {
+        "do": "Measure from the baseline to the centre of each spot and from the baseline to the solvent front. Calculate Rf = spot distance ÷ solvent-front distance for each spot.",
+        "why": "Rf compensates for different run lengths, so values from different plates and runs can be compared."
+      },
+      {
+        "do": "Compare the Rf values and colours of the spots from the unknowns with the references on the same plate. Repeat in a second solvent for any unknown that matches.",
+        "why": "A match in one solvent is only suggestive, because different compounds can have similar Rf values. A match in two different solvents is much stronger evidence."
+      }
+    ]
+  },
+  "mistakes": [
+    "Measuring the Rf value from the solvent level at the bottom of the tank or from the top of the spot. → Measure both distances from the baseline, to the centre of the spot and to the solvent front. Rf cannot be greater than 1.",
+    "Drawing the baseline in ink, or putting the solvent level above the baseline. → Use pencil, which does not dissolve in the solvent, and keep the solvent below the baseline so the spots are not washed into the tank.",
+    "Confusing retention time and Rf: saying that a large retention time means the substance travelled far. → A long retention time means the substance was held strongly by the stationary phase and travelled slowly. A large Rf means it travelled far, so it was held weakly.",
+    "Concluding that two substances are the same because they have the same Rf or retention time. → It shows they are consistent with each other. Check in a second solvent, or use GC-MS or another technique, because different compounds can match.",
+    "Using peak height instead of peak area to compare amounts in GC or HPLC. → The area under the peak is proportional to the amount of the component. Broad and narrow peaks of equal height contain different amounts.",
+    "Choosing GC for a substance that decomposes when heated or has a very high boiling point. → GC needs a volatile, thermally stable sample. Use HPLC for non-volatile or heat-sensitive substances such as vitamins and many drugs."
+  ],
+  "glossary": [
+    {
+      "term": "stationary phase",
+      "definition": "The phase in a chromatography system that does not move, such as the silica on a TLC plate or the liquid coating the inside of a GC column.",
+      "markScheme": "Say that it is fixed in position and that components are held on it by adsorption or by dissolving in it to different extents."
+    },
+    {
+      "term": "mobile phase",
+      "definition": "The solvent or gas that moves through the system and carries the components of the mixture along with it.",
+      "markScheme": "Name it for each technique: solvent for TLC and HPLC, an inert carrier gas for GC."
+    },
+    {
+      "term": "Rf value",
+      "definition": "The distance moved by a spot divided by the distance moved by the solvent front, both measured from the baseline.",
+      "markScheme": "Give it as a ratio of two distances from the baseline. It has no unit and its value is between 0 and 1."
+    },
+    {
+      "term": "retention time",
+      "definition": "The time taken for a component to pass through a GC or HPLC column from injection to the detector, measured to the peak maximum.",
+      "markScheme": "Say 'time from injection to detection' and mention that it is characteristic under fixed conditions of column, temperature and flow rate."
+    },
+    {
+      "term": "locating agent",
+      "definition": "A reagent or light source used to make colourless spots on a TLC plate visible, such as ninhydrin, iodine vapour or ultraviolet light.",
+      "markScheme": "Name a locating agent and what it shows, for example 'ninhydrin turns amino acid spots purple'."
+    },
+    {
+      "term": "GC-MS",
+      "definition": "A technique that combines gas chromatography to separate the components with mass spectrometry to identify each one from its mass spectrum.",
+      "markScheme": "State that the GC separates and the MS identifies using the molecular ion and fragmentation pattern, usually by comparison with a database."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-chromatography-01",
+      "type": "mcq",
+      "q": "Which expression gives the Rf value of a substance on a TLC plate?",
+      "options": [
+        "Distance moved by the solvent front ÷ distance moved by the spot",
+        "Distance moved by the spot × distance moved by the solvent front",
+        "Distance moved by the spot ÷ distance moved by the solvent front",
+        "Time taken for the spot to move ÷ time taken for the solvent to move"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Rf = distance moved by the spot ÷ distance moved by the solvent front, with both measured from the baseline. Inverting the ratio is the usual slip, and it would give a value greater than 1, which is impossible. Times are used for retention times in GC and HPLC, not for Rf."
+    },
+    {
+      "id": "a2-chromatography-02",
+      "type": "mcq",
+      "q": "Why is the baseline on a TLC plate drawn in pencil rather than in ink?",
+      "options": [
+        "Pencil marks are easier to see under ultraviolet light",
+        "Graphite in pencil does not dissolve in the solvent, so the line does not run up the plate",
+        "Ink would react with the silica on the plate",
+        "Pencil prevents the spots from spreading sideways"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The graphite is insoluble in the solvent and stays on the baseline. Ink contains dyes that are soluble and would themselves be separated and carried up the plate, giving extra spots. Ink does not react with silica, and a pencil line has no effect on how the spots spread."
+    },
+    {
+      "id": "a2-chromatography-03",
+      "type": "mcq",
+      "q": "A mixture of propan-1-ol (boiling point 97 °C), butan-1-ol (118 °C) and pentan-1-ol (138 °C) is analysed by gas chromatography. Which statement is correct?",
+      "options": [
+        "Pentan-1-ol has the shortest retention time because its larger molecules move through the column faster",
+        "Butan-1-ol has the shortest retention time because it has an intermediate boiling point",
+        "All three have the same retention time because the carrier gas is the same",
+        "Propan-1-ol has the shortest retention time because it has the lowest boiling point and is held least strongly by the stationary phase"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The more volatile compound spends less time dissolved in the stationary liquid and so reaches the detector first. Pentan-1-ol has the strongest intermolecular attractions and the highest boiling point, so it is retained the longest. The carrier gas is the same for all three, but the retention times differ because of the interaction with the stationary phase."
+    },
+    {
+      "id": "a2-chromatography-04",
+      "type": "mcq",
+      "q": "A mixture is separated by reversed-phase HPLC, using a non-polar stationary phase and a polar mobile phase. Which component is eluted first?",
+      "options": [
+        "The most polar component, because it is most strongly attracted to the polar mobile phase",
+        "The most polar component, because it is most strongly adsorbed by the stationary phase",
+        "The least polar component, because it is most strongly attracted to the polar mobile phase",
+        "The component with the largest relative molecular mass"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "In reversed-phase HPLC the polar compounds stay in the polar mobile phase and are carried through quickly, while non-polar compounds are retained by the non-polar stationary phase. Choosing the least polar component applies the order for normal-phase chromatography on silica, where the polar compounds are held most strongly. Relative molecular mass does not decide the order."
+    },
+    {
+      "id": "a2-chromatography-05",
+      "type": "mcq",
+      "q": "In GC-MS, what is the role of the mass spectrometer?",
+      "options": [
+        "To separate the components of the mixture before they reach the detector",
+        "To vaporise the sample so that it can be carried by the carrier gas",
+        "To produce a mass spectrum for each separated component so that it can be identified",
+        "To measure the area of each peak on the chromatogram"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The gas chromatograph separates the components, and each one then enters the mass spectrometer, which records the molecular ion and fragmentation pattern that identify it. Separation and vaporisation take place in the GC part. Peak areas for quantitative work come from the chromatogram, not from the mass spectrum."
+    },
+    {
+      "id": "a2-chromatography-06",
+      "type": "numeric",
+      "q": "On a TLC plate a spot moved 3.6 cm from the baseline while the solvent front moved 8.0 cm. Calculate the Rf value of the spot, to 2 significant figures.",
+      "answer": 0.45,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": ["Rf = distance moved by spot ÷ distance moved by solvent front", "Rf = 3.6 ÷ 8.0", "Rf = 0.45"],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": ["Both distances are measured from the baseline.", "Divide the smaller distance by the larger."],
+      "why": "Rf = 3.6 ÷ 8.0 = 0.45. It is a ratio, so it has no unit, and it must be less than 1 because the spot cannot move further than the solvent."
+    },
+    {
+      "id": "a2-chromatography-07",
+      "type": "numeric",
+      "q": "A GC trace of a mixture shows three peaks with areas of 14.2, 38.6 and 7.2 (arbitrary units). Assuming the detector responds equally to all three compounds, calculate the percentage of the mixture that is the compound with the peak of area 7.2. Give your answer to 3 significant figures.",
+      "answer": 12,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": ["Total area = 14.2 + 38.6 + 7.2 = 60.0", "Percentage = 7.2 ÷ 60.0 × 100", "Percentage = 12.0%"],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Add all three peak areas to find the total.", "Divide the area of the peak you want by the total and multiply by 100."],
+      "why": "The area of each peak is proportional to the amount of the compound when the detector response is equal, so the percentage is its share of the total area, 7.2 ÷ 60.0 = 12.0%. Dividing by 14.2 or 38.6 instead of the total area is a common slip."
+    },
+    {
+      "id": "a2-chromatography-08",
+      "type": "numeric",
+      "q": "A GC calibration shows that a standard solution of 0.050 mol dm⁻³ ethyl ethanoate gives a peak of area 18.4 (arbitrary units). A 5.00 cm³ sample of a product mixture was diluted to 50.0 cm³ and injected under identical conditions; the ethyl ethanoate peak had an area of 27.6. Assuming that area is proportional to concentration, calculate the concentration of ethyl ethanoate in the original (undiluted) sample in mol dm⁻³, to 3 significant figures.",
+      "answer": 0.75,
+      "unit": "mol dm⁻³",
+      "units": ["mol dm-3", "mol/dm3", "M"],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Concentration in the diluted sample = 27.6 ÷ 18.4 × 0.050 = 0.075 mol dm⁻³",
+        "Dilution factor = 50.0 ÷ 5.00 = 10",
+        "Concentration in the original sample = 0.075 × 10 = 0.750 mol dm⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Peak area is proportional to concentration, so use a ratio of areas.", "Work out the dilution factor and multiply."],
+      "why": "The ratio of the areas, 27.6 ÷ 18.4 = 1.5, gives a concentration of 0.075 mol dm⁻³ in the diluted sample. The sample was diluted tenfold before injection, so the original concentration is 0.750 mol dm⁻³. Leaving out the dilution factor gives an answer that is ten times too small."
+    },
+    {
+      "id": "a2-chromatography-09",
+      "type": "short",
+      "q": "Describe how thin-layer chromatography could be used to find out whether a crushed analgesic tablet contains aspirin and caffeine, which are colourless.",
+      "marks": 4,
+      "points": [
+        { "text": "Dissolve the tablet in a suitable solvent and spot it on a pencil baseline next to spots of pure aspirin and pure caffeine as references.", "any": ["pencil", "baseline", "reference", "standard", "pure aspirin", "dissolve"] },
+        { "text": "Place the plate in a covered tank with solvent below the baseline and allow it to rise.", "any": ["solvent", "tank", "lid", "covered", "below the baseline", "beaker"] },
+        { "text": "Remove the plate before the solvent reaches the top, mark the solvent front and dry it.", "any": ["solvent front", "mark", "dry", "before the solvent reaches"] },
+        { "text": "Show the spots with ultraviolet light (or iodine), then compare the Rf values or positions of the tablet spots with the references.", "any": ["uv", "ultraviolet", "iodine", "locating agent", "compare rf", "rf values", "same height", "same rf"] }
+      ],
+      "model": "Dissolve the crushed tablet in a suitable solvent. Using a pencil, draw a baseline on a TLC plate and spot the tablet solution next to spots of pure aspirin and pure caffeine. Stand the plate in a covered tank with solvent below the baseline. When the solvent is nearly at the top, remove the plate, mark the solvent front and let it dry. View the plate under ultraviolet light (or use iodine) to show the colourless spots, and compare the Rf values of the tablet spots with those of the references run on the same plate.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "A complete answer includes the pencil baseline, reference spots on the same plate, the covered tank with solvent below the baseline, marking the solvent front, a locating agent and a comparison of Rf values."
+    },
+    {
+      "id": "a2-chromatography-10",
+      "type": "short",
+      "q": "On a silica TLC plate using a non-polar solvent, compound A (which contains an -OH group) has an Rf value of 0.20 and compound B (which contains no polar groups) has an Rf of 0.80. Explain the difference in Rf values.",
+      "marks": 3,
+      "points": [
+        { "text": "Silica is polar, and compound A forms strong attractions (hydrogen bonds) to it, so A is adsorbed strongly.", "any": ["hydrogen bond", "polar", "adsorbed", "stronger attraction", "strongly"] },
+        { "text": "Compound B has only weak attractions to the silica and is more soluble in the non-polar solvent.", "any": ["weak", "soluble in the solvent", "more soluble", "non-polar solvent", "less strongly"] },
+        { "text": "So B is carried further by the mobile phase, while A spends most of its time on the stationary phase and moves less far.", "any": ["further", "spends more time", "spends most", "moves less", "moves further", "carried"] }
+      ],
+      "model": "The silica stationary phase is polar. Compound A has an -OH group and forms hydrogen bonds to the silica, so it is adsorbed strongly and spends most of its time on the stationary phase. Compound B has no polar groups, is attracted only weakly to the silica and is more soluble in the non-polar solvent, so the mobile phase carries it further up the plate. B therefore has the larger Rf value.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The explanation needs the polarity of the stationary phase, the stronger attraction of A, and the link to how far each substance is carried. Saying that 'A is heavier' is not what decides the Rf here."
+    },
+    {
+      "id": "a2-chromatography-11",
+      "type": "short",
+      "q": "A forensic laboratory uses GC-MS to identify a volatile compound in a mixture. Explain how the technique works and why GC-MS identifies a compound with more certainty than gas chromatography alone.",
+      "marks": 3,
+      "points": [
+        { "text": "The gas chromatograph separates the components of the mixture, which leave the column at different retention times.", "any": ["separates", "retention time", "separated"] },
+        { "text": "Each separated component enters the mass spectrometer, which gives a mass spectrum (molecular ion and fragmentation pattern) that can be matched to a database.", "any": ["mass spectrum", "molecular ion", "fragmentation", "fragment", "database", "m⁺"] },
+        { "text": "Different compounds can have the same retention time, but they are unlikely to have the same fragmentation pattern, so the mass spectrum gives a much more definite identification.", "any": ["same retention time", "fingerprint", "unique", "different compounds", "more certain", "more reliable"] }
+      ],
+      "model": "The gas chromatograph separates the mixture into its components, which leave the column at different retention times. Each component then goes straight into the mass spectrometer, which records a mass spectrum, including the molecular ion and a fragmentation pattern that can be matched with a database. Gas chromatography alone identifies a compound only by its retention time, and different compounds can have the same retention time, but the fragmentation pattern acts as a fingerprint, so the identification is much more certain.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each technique has its own job: separation by the GC and identification by the MS. The last mark is for the limitation of retention-time matching, which is the reason for linking the two techniques."
+    }
+  ]
+}

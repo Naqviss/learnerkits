@@ -1,0 +1,335 @@
+{
+  "id": "phy-as-fundamental-particles",
+  "title": "Fundamental particles",
+  "level": "as",
+  "summary": "Classify particles as hadrons (baryons and mesons) and leptons, use the quark model with charge and baryon number, and apply conservation laws to decays and interactions.",
+  "sections": [
+    {
+      "heading": "Hadrons and leptons",
+      "body": "The atom is made of electrons and a nucleus, and the nucleus of protons and neutrons. Experiments in particle accelerators have shown that protons and neutrons are not the end of the story. A **fundamental particle** is one with no known internal structure. Matter is built from two families of fundamental particles, **quarks** and **leptons**, and every particle has a matching **antiparticle**.\n\nThe particles are sorted by whether they feel the **strong nuclear force**, the force that holds the nucleus together.\n\n- **Hadrons** feel the strong force. They are not fundamental, because each one is made of quarks. There are two kinds of hadron: **baryons**, made of three quarks, and **mesons**, made of a quark and an antiquark. Protons and neutrons are baryons. Pions and kaons are mesons.\n- **Leptons** do not feel the strong force and are fundamental. The ones you need are the **electron**, the **muon** (a heavier cousin of the electron), and the **neutrinos**, which are neutral and have almost no mass. Each has an antiparticle, such as the positron (the antielectron) and the antineutrino.\n\nFree neutrons decay and free protons do not. All other baryons decay eventually into protons, which is why the proton is the only baryon that matters in everyday matter. Mesons decay very quickly, usually in a fraction of a microsecond, and are made in collisions in accelerators and by cosmic rays striking the atmosphere."
+    },
+    {
+      "heading": "Quarks and antiquarks",
+      "body": "At this level you need three quarks. Each has a charge that is a fraction of the elementary charge e, and a **baryon number** of +1/3.\n\n- **up (u):** charge +2/3 e\n- **down (d):** charge −1/3 e\n- **strange (s):** charge −1/3 e\n\nEach quark has an **antiquark**, written with a bar: ū, d̄ and s̄. An antiquark has the opposite charge and the opposite baryon number: ū has charge −2/3 e and baryon number −1/3, and d̄ and s̄ each have charge +1/3 e and baryon number −1/3. No quark has ever been seen on its own. They are found only in combinations that have a whole-number charge.\n\nYou can build hadrons by adding up the charges and baryon numbers.\n\n- **Proton:** uud. Charge = 2/3 + 2/3 − 1/3 = +1. Baryon number = 1/3 + 1/3 + 1/3 = 1.\n- **Neutron:** udd. Charge = 2/3 − 1/3 − 1/3 = 0. Baryon number = 1.\n- **Antiproton:** ū ū d̄. Charge = −1, baryon number = −1.\n- **Pion π⁺:** u d̄. Charge = 2/3 + 1/3 = +1. Baryon number = 1/3 − 1/3 = 0, so it is a meson. The π⁻ is ū d, with charge −1.\n- **Kaon K⁺:** u s̄, charge +1. The kaon K⁻ is ū s, charge −1. Kaons contain a strange quark or antiquark.\n\nEvery baryon has baryon number +1, every antibaryon −1, and every meson 0. Leptons have baryon number 0."
+    },
+    {
+      "heading": "Leptons, antiparticles and lepton number",
+      "body": "An antiparticle has the same mass as its particle and the opposite charge (and, for baryons and leptons, opposite baryon or lepton number). A neutral particle such as a neutrino has an antiparticle too, the antineutrino, which is a different particle. The photon is its own antiparticle.\n\nLeptons carry a **lepton number**: +1 for the electron, the muon and the neutrinos, −1 for the positron and the antineutrinos, and 0 for everything else, including quarks and photons. The total lepton number in an interaction does not change.\n\nWhen a particle meets its antiparticle they can **annihilate**: their mass is transferred into energy, usually two gamma photons. An electron and a positron that are almost at rest produce two photons of the same energy, equal to the rest energy mc² of one electron, about 0.511 MeV each, moving in opposite directions. Medical PET scanners detect these back-to-back pairs. The opposite process, **pair production**, can turn a high-energy photon into a particle and an antiparticle, but only close to a nucleus or another particle, which takes up some of the momentum, and only if the photon has at least 2mc² of energy, which is about 1.02 MeV for an electron and a positron."
+    },
+    {
+      "heading": "Beta decay at the quark level",
+      "body": "Beta decay is the change of one quark into another, caused by the weak interaction. The nuclear description (neutron to proton) is now seen as a change of quark flavour inside the nucleon.\n\n**β⁻ decay:** a down quark turns into an up quark.\n\n**d → u + e⁻ + ν̄**\n\nThis changes a neutron (udd) into a proton (uud). The charge is conserved: −1/3 on the left, and +2/3 − 1 = −1/3 on the right. The lepton number is conserved: 0 on the left, and +1 (electron) − 1 (antineutrino) = 0 on the right. The baryon number is unchanged.\n\n**β⁺ decay:** an up quark turns into a down quark.\n\n**u → d + e⁺ + ν**\n\nThis changes a proton (uud) into a neutron (udd). A free proton cannot do this, because it is less massive than a neutron and energy could not be conserved. It happens inside nuclei that have too many protons, where the energy released by the rearrangement makes it possible. The lepton number is again conserved: the positron is −1 and the neutrino +1.\n\nWithout the neutrino or antineutrino, a beta decay would break the lepton number rule, and also the conservation of energy and momentum, since the beta particles were observed with a spread of energies."
+    },
+    {
+      "heading": "Conservation rules for interactions",
+      "body": "In every interaction between particles, the following are conserved: **charge**, **baryon number**, **lepton number**, energy and momentum. To test whether a reaction can happen, add up each quantity on each side.\n\n- The neutron decay n → p + e⁻ + ν̄ is allowed. Charge: 0 → +1 − 1 + 0 = 0. Baryon number: 1 → 1. Lepton number: 0 → 0 + 1 − 1 = 0.\n- The same decay with no antineutrino, n → p + e⁻, is forbidden. The lepton number goes from 0 to +1.\n- The reaction ν̄ + p → n + e⁺, in which an antineutrino strikes a proton, is allowed. Charge: +1 → 0 + 1. Baryon number: 1 → 1. Lepton number: −1 → 0 − 1. This is the type of reaction by which neutrinos were first detected.\n- The reaction p → n + e⁺ is forbidden for the lepton number, since 0 → −1.\n\nA reaction that passes the three tests may still not happen, for instance if there is not enough energy, but one that fails any of them is never seen. When you are asked to complete an equation, the missing particle is the one that makes all three quantities balance: write the totals on each side and see what is left over."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the quark composition",
+      "problem": "A positive kaon K⁺ is a meson with a charge of +1e. It contains a strange antiquark (s̄). Deduce the other quark in the kaon and show that the baryon number of the kaon is zero.",
+      "steps": [
+        "A meson is made of a quark and an antiquark, so the other particle is a quark",
+        "The strange antiquark s̄ has charge +1/3, so the other quark must have charge +1 − 1/3 = +2/3",
+        "A quark with charge +2/3 is the up quark, so K⁺ = u s̄",
+        "Baryon number = +1/3 (for u) + (−1/3) (for s̄) = 0, which is the value for a meson"
+      ],
+      "answer": "u s̄; baryon number 0"
+    },
+    {
+      "title": "Checking a quark-level decay",
+      "problem": "Show that the β⁻ decay of a down quark, d → u + e⁻ + ν̄, conserves charge, baryon number and lepton number.",
+      "steps": [
+        "Charge on the left: d = −1/3. On the right: u + e⁻ + ν̄ = +2/3 − 1 + 0 = −1/3. Charge is conserved",
+        "Baryon number on the left: +1/3. On the right: u = +1/3, and the leptons have 0, so the total is +1/3. It is conserved",
+        "Lepton number on the left: 0. On the right: e⁻ = +1 and ν̄ = −1, so the total is 0. It is conserved"
+      ],
+      "answer": "All three quantities are conserved"
+    }
+  ],
+  "mistakes": [
+    "Quarks have charges of ±1e, like the proton and electron. → Quarks have charges of +2/3 e (up) and −1/3 e (down and strange), and they add up to a whole number for any particle that can be seen on its own.",
+    "A meson is made of three quarks, like the proton. → A baryon has three quarks (baryon number 1). A meson is a quark and an antiquark, so its baryon number is 1/3 − 1/3 = 0.",
+    "The antineutrino in beta decay is only there to balance energy, and its sign does not matter. → It is needed for energy, momentum and lepton number. β⁻ decay gives an antineutrino (to cancel the electron's +1), and β⁺ decay gives a neutrino (to cancel the positron's −1).",
+    "An antiparticle is a particle with opposite mass. → An antiparticle has the same mass and opposite charge. For uncharged particles such as the neutron or neutrino, the antiparticle is still a different particle with opposite baryon or lepton number.",
+    "A reaction that conserves charge is automatically allowed. → Charge, baryon number and lepton number must all be conserved. The decay n → p + e⁻ balances charge but breaks lepton number, so it cannot happen on its own."
+  ],
+  "glossary": [
+    {
+      "term": "hadron",
+      "definition": "A particle that is made of quarks and feels the strong nuclear force. Hadrons are baryons or mesons.",
+      "markScheme": "Say it feels the strong force and is made of quarks. \"Heavy particle\" does not earn the mark."
+    },
+    {
+      "term": "baryon",
+      "definition": "A hadron made of three quarks, with baryon number +1 (the proton and the neutron are baryons).",
+      "markScheme": "Say three quarks. Saying \"a particle made of quarks\" is not specific enough."
+    },
+    {
+      "term": "meson",
+      "definition": "A hadron made of one quark and one antiquark, with baryon number 0 (for example the pion).",
+      "markScheme": "Say a quark and an antiquark. Writing \"two quarks\" loses the mark."
+    },
+    {
+      "term": "lepton",
+      "definition": "A fundamental particle that does not feel the strong force, such as the electron, the muon and the neutrinos.",
+      "markScheme": "Say it does not feel the strong force and is not made of quarks. \"A light particle\" is not a definition."
+    },
+    {
+      "term": "antiparticle",
+      "definition": "A particle with the same mass as its particle but with opposite charge and opposite baryon and lepton numbers.",
+      "markScheme": "Say same mass and opposite charge. Do not say that it has \"negative mass\"."
+    },
+    {
+      "term": "baryon number",
+      "definition": "A quantity that is +1 for a baryon (+1/3 for each quark), −1 for an antibaryon, and 0 for mesons and leptons, and which is conserved in all interactions.",
+      "markScheme": "State the value for a baryon and that it is conserved. Mentioning that each quark has +1/3 is a good addition."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-fundamental-particles-01",
+      "type": "mcq",
+      "q": "Which of the following particles is a lepton?",
+      "options": [
+        "The electron antineutrino",
+        "The proton",
+        "The positive kaon",
+        "The neutron"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Leptons are fundamental particles that do not feel the strong force, such as electrons and neutrinos and their antiparticles. The proton and the neutron are baryons and the kaon is a meson, so they are all hadrons."
+    },
+    {
+      "id": "phy-as-fundamental-particles-02",
+      "type": "mcq",
+      "q": "Which combination of quarks and antiquarks makes a particle with a charge of −1e and a baryon number of 0?",
+      "options": [
+        "d d d",
+        "ū d",
+        "u d̄",
+        "ū s̄"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Charge = −2/3 − 1/3 = −1 and baryon number = −1/3 + 1/3 = 0, so ū d is the π⁻ meson. Three down quarks have charge −1 but baryon number 1. The u d̄ combination has charge +1, and ū s̄ has charge −1/3."
+    },
+    {
+      "id": "phy-as-fundamental-particles-03",
+      "type": "mcq",
+      "q": "Which interaction conserves charge, baryon number and lepton number?",
+      "options": [
+        "n → p + e⁻ + ν",
+        "p → n + e⁺",
+        "ν̄ + p → n + e⁺",
+        "p + e⁻ → n"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "For the antineutrino reaction, the lepton number is −1 on both sides (−1 → 0 − 1), charge is +1 on both sides and baryon number is 1 on both sides. Replacing the antineutrino with a neutrino in the neutron decay gives lepton number +2, and the other two reactions have no neutrino and so lepton number changes."
+    },
+    {
+      "id": "phy-as-fundamental-particles-04",
+      "type": "mcq",
+      "q": "In β⁺ decay, which change takes place at the level of quarks?",
+      "options": [
+        "An up quark changes to a down quark, with a positron and a neutrino emitted.",
+        "A down quark changes to an up quark, with an electron and an antineutrino emitted.",
+        "An up quark changes to a down quark, with an electron and an antineutrino emitted.",
+        "A down quark changes to an up quark, with a positron and a neutrino emitted."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "β⁺ decay turns a proton (uud) into a neutron (udd), so u → d. A positron is emitted, and a neutrino balances the lepton number. The pairing with an electron and antineutrino is β⁻ decay. The remaining combinations break charge conservation."
+    },
+    {
+      "id": "phy-as-fundamental-particles-05",
+      "type": "numeric",
+      "q": "A high-energy photon can produce an electron and a positron, each with the same mass of 9.11 × 10⁻³¹ kg. Calculate the minimum energy of the photon, in MeV. (c = 3.00 × 10⁸ m s⁻¹; 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 1.024875,
+      "unit": "MeV",
+      "units": [
+        "MeV"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Minimum energy = the rest energy of the two particles = 2 m c²",
+        "2 × 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 1.64 × 10⁻¹³ J",
+        "In MeV: 1.64 × 10⁻¹³ ÷ (1.60 × 10⁻¹⁹) ÷ 10⁶ = 1.02 MeV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The photon energy must be at least the rest energy of both particles.",
+        "Use E = m c² for each particle."
+      ],
+      "why": "Both the electron and the positron need a rest energy m c², so the photon needs at least 2 m c². Using the mass of only one particle gives half the correct value, 0.51 MeV."
+    },
+    {
+      "id": "phy-as-fundamental-particles-06",
+      "type": "numeric",
+      "q": "An electron and a positron, both almost at rest, annihilate and produce two photons of equal energy. Calculate the wavelength of each photon. (Mass of an electron = 9.11 × 10⁻³¹ kg; c = 3.00 × 10⁸ m s⁻¹; h = 6.63 × 10⁻³⁴ J s.) Give your answer in standard form, for example 3.4 × 10⁻¹¹ or 3.4e-11.",
+      "answer": 2.42590559824e-12,
+      "unit": "m",
+      "units": [
+        "metre",
+        "metres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Total energy = 2 m c², shared equally, so each photon has E = m c² = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.20 × 10⁻¹⁴ J",
+        "E = h c ÷ λ, so λ = h c ÷ E",
+        "λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ 8.20 × 10⁻¹⁴ = 2.43 × 10⁻¹² m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Each photon takes half of the total rest energy of the pair.",
+        "Use E = h c ÷ λ and rearrange for λ."
+      ],
+      "why": "The two photons share the rest energy of both particles equally, so each has the rest energy of one electron, 8.20 × 10⁻¹⁴ J. The wavelength is about 2.43 pm, in the gamma-ray region."
+    },
+    {
+      "id": "phy-as-fundamental-particles-07",
+      "type": "short",
+      "q": "State the quark composition of a proton and of a neutron, and use it to show that their charges are +1e and 0.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Proton: up, up, down (uud).",
+          "any": [
+            "uud",
+            "up up down",
+            "2 up",
+            "two up"
+          ]
+        },
+        {
+          "text": "Neutron: up, down, down (udd).",
+          "any": [
+            "udd",
+            "up down down",
+            "2 down",
+            "two down"
+          ]
+        },
+        {
+          "text": "Charges: proton +2/3 + 2/3 − 1/3 = +1; neutron +2/3 − 1/3 − 1/3 = 0.",
+          "any": [
+            "2/3",
+            "+1",
+            "1/3",
+            "= 1",
+            "= 0",
+            "= +1"
+          ]
+        }
+      ],
+      "model": "A proton is uud and a neutron is udd. The charge of the proton is 2/3 + 2/3 − 1/3 = +1e, and the charge of the neutron is 2/3 − 1/3 − 1/3 = 0.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Do not mix up the proton and neutron compositions. The arithmetic of the fractions earns the third mark."
+    },
+    {
+      "id": "phy-as-fundamental-particles-08",
+      "type": "short",
+      "q": "Explain why the decay n → p + e⁻ cannot occur, and state the particle that must also be emitted in neutron decay.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Lepton number is not conserved: it is 0 before the decay and +1 after (the electron has lepton number +1).",
+          "any": [
+            "lepton number",
+            "lepton",
+            "not conserved",
+            "+1",
+            "0 to 1"
+          ]
+        },
+        {
+          "text": "An antineutrino (lepton number −1) must also be emitted, so that the total lepton number after is 0.",
+          "any": [
+            "antineutrino",
+            "anti-neutrino",
+            "electron antineutrino",
+            "ν̄",
+            "anti neutrino"
+          ]
+        }
+      ],
+      "model": "Before the decay the lepton number is 0, and after n → p + e⁻ it would be +1 because of the electron. This violates conservation of lepton number. An electron antineutrino, with lepton number −1, must also be emitted so that the total is 0.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Charge and baryon number balance in the incomplete equation, so they are not the reason. The faulty quantity is the lepton number."
+    },
+    {
+      "id": "phy-as-fundamental-particles-09",
+      "type": "short",
+      "q": "Describe β⁺ decay in terms of quarks, and explain why a free proton does not decay in this way but a proton in some nuclei does.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "An up quark changes into a down quark, so a proton (uud) becomes a neutron (udd), emitting a positron and a neutrino (u → d + e⁺ + ν).",
+          "any": [
+            "up quark",
+            "u → d",
+            "u->d",
+            "up to down",
+            "up changes",
+            "proton becomes a neutron",
+            "proton changes into a neutron",
+            "proton turns into a neutron",
+            "positron"
+          ]
+        },
+        {
+          "text": "A neutron has a greater mass than a proton, so a free proton would need energy it does not have (energy cannot be conserved).",
+          "any": [
+            "more mass",
+            "greater mass",
+            "larger mass",
+            "heavier",
+            "more massive",
+            "energy",
+            "mass of the neutron"
+          ]
+        },
+        {
+          "text": "Within a nucleus, the energy needed can be supplied by the nucleus (its binding energy, or the nucleus as a whole has a lower total mass after the decay).",
+          "any": [
+            "nucleus",
+            "binding energy",
+            "supplied",
+            "available",
+            "provided",
+            "lower energy state",
+            "more stable"
+          ]
+        }
+      ],
+      "model": "In β⁺ decay, an up quark changes into a down quark, so a proton (uud) becomes a neutron (udd) and a positron and a neutrino are emitted. A neutron is heavier than a proton, so a free proton does not have the energy to do this and energy conservation forbids it. Inside a nucleus with too many protons, the energy needed is available because the whole nucleus ends up in a more stable, lower-energy state.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The quark change is one mark. The second mark is for noting that the neutron is more massive, and the third for the role of the nucleus."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "chromatography",
+  "title": "Paper chromatography and Rf values",
+  "level": "igcse",
+  "summary": "Set up a paper chromatogram correctly, explain why the substances in a mixture separate, interpret the result, and calculate and use Rf values.",
+  "sections": [
+    {
+      "heading": "What chromatography does and why it works",
+      "body": "Chromatography separates a mixture of substances that dissolve in the same solvent, and it works on very small samples. It is used to test whether an ink, a food colouring or a drug contains one substance or several, and to find out what they are.\n\nIn paper chromatography there are two phases. The **stationary phase** is the paper, which does not move. The **mobile phase** is the **solvent**, which soaks up the paper and carries the dissolved substances with it. Each substance in the sample is pulled in two directions: the solvent carries it upwards, while the paper attracts it and holds it back. A substance that is **more soluble in the solvent** and **less strongly attracted to the paper** spends more time moving and travels further. A substance that is less soluble and more strongly held travels only a short way. Because each substance has its own balance between the two, the substances separate into different spots.\n\nThe solvent depends on what is being separated. **Water** is used for dyes that dissolve in water, such as water-soluble food colourings and felt-tip inks. **Ethanol or propanone** is used for substances that do not dissolve in water, such as the pigments in permanent markers or in leaves. A substance that does not dissolve in the solvent at all stays on the baseline."
+    },
+    {
+      "heading": "Setting up a chromatogram",
+      "body": "Each part of the method is there for a reason.\n\n- Draw a **baseline** about 1.5 to 2 cm from the bottom of the paper in **pencil**. Pencil is insoluble in the solvent, so the line stays where it is. Ink would dissolve and run up the paper with the solvent, producing spots of its own.\n- Place a **small** spot of each sample on the baseline, well apart from the others. A small, concentrated spot gives sharp, separate spots at the end.\n- Stand the paper in a container with a little solvent in the bottom. The solvent level must be **below the baseline**. If it were higher, the sample would dissolve into the pool of solvent instead of travelling up the paper.\n- Cover the container with a lid. The solvent vapour keeps the air saturated, so the solvent does not evaporate from the paper and the solvent front rises evenly.\n- Remove the paper **before the solvent reaches the top edge**, and immediately mark the position of the **solvent front** in pencil. The solvent soon dries and the front would otherwise be impossible to find.\n- Leave the paper to dry. The result is a **chromatogram**."
+    },
+    {
+      "heading": "Reading a chromatogram",
+      "body": "Each spot on the chromatogram is a different substance. The way to read it is straightforward.\n\n- A **pure substance** gives a single spot. A **mixture** gives two or more spots. The number of spots is at least the number of substances.\n- To identify substances, run known reference samples on the same paper, side by side. A spot from the sample that is the same colour and level with a reference spot is probably that substance.\n- A spot that has moved further is more soluble in the solvent, or less strongly attracted to the paper, than one that has moved less far.\n- A spot left on the baseline did not dissolve in the solvent.\n\nA single spot is good evidence that a substance is pure, but it is not proof. Two different substances can move together in one solvent and appear as one spot. To be more sure, the test is repeated with a different solvent: a pure substance still gives one spot.\n\nChromatography is used in forensic science to match inks, in food testing to detect banned dyes, and in checking drugs and water for pollutants."
+    },
+    {
+      "heading": "Rf values",
+      "body": "The position of a spot can be described by a number called the **Rf value** (retention factor):\n\n**Rf = distance moved by the spot ÷ distance moved by the solvent front**\n\nBoth distances are measured from the **baseline** (the line where the sample was placed), not from the bottom edge of the paper. The distance to a spot is measured to the centre of the spot.\n\n- Rf has **no unit**, because it is a ratio of two distances.\n- Rf is always between 0 and 1. A spot cannot move further than the solvent, so an Rf above 1 means that a measurement is wrong. A spot that stays on the baseline has Rf = 0.\n- The Rf value of a substance is the same each time, provided the same solvent, paper and temperature are used. This means an Rf value can be compared with a data table to identify a substance without running a reference sample next to it. The solvent should always be stated with the Rf value, because the same substance has different Rf values in different solvents.\n\nRearranged, **distance moved by the spot = Rf × distance moved by the solvent front**."
+    },
+    {
+      "heading": "Colourless substances and locating agents",
+      "body": "Many important mixtures are colourless, so the spots cannot be seen. Amino acids, the small molecules that proteins are made of, are an example. After the chromatogram has been run and dried, the paper is sprayed with a **locating agent**, a chemical that reacts with the colourless substances to give a coloured product. Ninhydrin is the locating agent used for amino acids: it turns them purple or brown, usually when the paper is warmed. The spots can then be marked in pencil and their Rf values measured and compared with those of known amino acids.\n\nSome colourless substances can instead be seen under ultraviolet light, where they glow (fluoresce). Spraying is done in a fume cupboard, because the sprays can be harmful."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calculating an Rf value",
+      "problem": "In a chromatography experiment the solvent front moved 8.0 cm from the baseline and the centre of a yellow spot moved 3.6 cm from the baseline. Calculate the Rf value of the yellow substance.",
+      "steps": [
+        "Rf = distance moved by the spot ÷ distance moved by the solvent front",
+        "Rf = 3.6 ÷ 8.0",
+        "Rf = 0.45 (no unit)"
+      ],
+      "answer": "0.45"
+    },
+    {
+      "title": "Measuring from the bottom of the paper",
+      "problem": "On a chromatogram the baseline is 1.5 cm above the bottom edge of the paper. The centre of a spot is 5.7 cm above the bottom edge and the solvent front is 9.5 cm above the bottom edge. Calculate the Rf value.",
+      "steps": [
+        "Rf needs distances measured from the baseline, so subtract 1.5 cm from each measurement.",
+        "Distance moved by the spot = 5.7 − 1.5 = 4.2 cm",
+        "Distance moved by the solvent front = 9.5 − 1.5 = 8.0 cm",
+        "Rf = 4.2 ÷ 8.0 = 0.525, which is 0.53 to two significant figures"
+      ],
+      "answer": "0.53"
+    },
+    {
+      "title": "Identifying a substance",
+      "problem": "A data table gives the Rf values of three dyes in one solvent: dye A 0.25, dye B 0.62, dye C 0.81. An unknown dye is run in the same solvent. The solvent front moves 9.0 cm and the unknown spot moves 5.6 cm. Which dye is it, and how far would dye C move?",
+      "steps": [
+        "Rf of the unknown = 5.6 ÷ 9.0 = 0.62, which matches dye B.",
+        "Dye C has Rf = 0.81, so distance moved by dye C = 0.81 × 9.0 = 7.3 cm."
+      ],
+      "answer": "Dye B; dye C would move 7.3 cm"
+    }
+  ],
+  "mistakes": [
+    "Drawing the baseline in ink or felt-tip. → Use pencil. The ink would dissolve in the solvent and run up the paper, so the experiment would show the ink's own dyes.",
+    "Setting the solvent level above the baseline. → The solvent must be below the baseline. Otherwise the samples dissolve into the solvent in the container.",
+    "Measuring distances from the bottom edge of the paper to calculate Rf. → Both distances are measured from the baseline, where the spots started.",
+    "Giving an Rf value with a unit, or a value greater than 1. → Rf is a ratio with no unit. It cannot be more than 1 because a spot cannot travel further than the solvent front.",
+    "Forgetting to mark the solvent front at once. → The solvent dries quickly and leaves no mark, so the distance moved by the solvent cannot be measured. Mark it in pencil straight away.",
+    "Deciding that a single spot proves a substance is pure. → Two substances can travel together in one solvent. Repeat with a second solvent, and treat one spot in both solvents as strong evidence of purity.",
+    "Saying that the spot that travels furthest has the smallest molecules. → How far a spot travels depends on its solubility in the solvent and its attraction to the paper, not just on its size."
+  ],
+  "glossary": [
+    {
+      "term": "stationary phase",
+      "definition": "The material that does not move in chromatography; in paper chromatography it is the paper.",
+      "markScheme": "Say it is the paper (or the water held in it) that stays still. Do not confuse it with the solvent, which moves."
+    },
+    {
+      "term": "mobile phase",
+      "definition": "The solvent that moves through the stationary phase, carrying the substances with it.",
+      "markScheme": "Say it is the solvent that moves up the paper and carries the substances."
+    },
+    {
+      "term": "solvent front",
+      "definition": "The furthest point that the solvent has reached on the chromatography paper.",
+      "markScheme": "Say it is the highest point the solvent reaches, marked in pencil immediately after the paper is removed."
+    },
+    {
+      "term": "Rf value",
+      "definition": "The distance moved by a spot divided by the distance moved by the solvent front, both measured from the baseline.",
+      "markScheme": "Give the ratio and say 'from the baseline'. It has no unit and must be between 0 and 1."
+    },
+    {
+      "term": "chromatogram",
+      "definition": "The paper, with its separated spots, that results from running a chromatography experiment.",
+      "markScheme": "Describe it as the paper showing the separated substances after the experiment, not the experiment itself."
+    },
+    {
+      "term": "locating agent",
+      "definition": "A chemical sprayed on a chromatogram that reacts with colourless substances to make them visible.",
+      "markScheme": "Say that it reacts with the colourless substances to give coloured spots. Ninhydrin for amino acids is an example."
+    }
+  ],
+  "practical": {
+    "title": "Paper chromatography of an ink or food colouring",
+    "steps": [
+      {
+        "do": "Draw a pencil line 1.5 cm from the bottom of a strip of chromatography paper and mark small crosses on it for each sample and known reference.",
+        "why": "Pencil is insoluble in the solvent, so the baseline does not run and the starting points are marked."
+      },
+      {
+        "do": "Use a capillary tube or a toothpick to place a small spot of each sample on its cross. Let the spots dry.",
+        "why": "Small, dry spots give small, sharp spots at the end. Large spots overlap and blur together."
+      },
+      {
+        "do": "Pour water (or another suitable solvent) into a beaker to a depth of about 0.5 cm.",
+        "why": "The solvent level must be below the baseline, otherwise the samples dissolve into the beaker."
+      },
+      {
+        "do": "Hang the paper so that the bottom edge dips into the solvent, without touching the sides, and cover the beaker.",
+        "why": "Touching the sides would make the solvent rise unevenly. The lid keeps the air saturated with solvent vapour and stops evaporation."
+      },
+      {
+        "do": "When the solvent is near the top, remove the paper and mark the solvent front in pencil at once. Leave the paper to dry.",
+        "why": "The solvent front is invisible once dry. It is needed to calculate Rf values."
+      },
+      {
+        "do": "Measure the distance from the baseline to the centre of each spot, and to the solvent front.",
+        "why": "These are the two distances needed to calculate each Rf value."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chromatography-01",
+      "type": "mcq",
+      "q": "Why is the starting line on a chromatogram drawn in pencil and not in ink?",
+      "options": [
+        "Ink would react with the paper",
+        "Pencil is easier to see than ink",
+        "Pencil is more soluble in the solvent than ink",
+        "Pencil does not dissolve in the solvent, so the line does not move up the paper"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Pencil lead is insoluble in the solvent, so the baseline stays put. Ink would dissolve and travel up the paper, producing spots that could be confused with the sample."
+    },
+    {
+      "id": "chromatography-02",
+      "type": "mcq",
+      "q": "Why must the solvent level in the container be below the baseline?",
+      "options": [
+        "So the paper does not become too wet to handle",
+        "So the samples do not dissolve into the solvent in the container",
+        "So that the solvent travels more quickly up the paper",
+        "So that the solvent does not evaporate"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "If the baseline were under the solvent, the samples would dissolve into the pool of solvent and could not travel up the paper. Evaporation is reduced by the lid, not by the solvent level."
+    },
+    {
+      "id": "chromatography-03",
+      "type": "mcq",
+      "q": "Which of these cannot be a correct Rf value?",
+      "options": [
+        "0.25",
+        "0.64",
+        "0.97",
+        "1.20"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Rf is the distance moved by the spot divided by the distance moved by the solvent front. A spot cannot move further than the solvent, so Rf cannot be greater than 1. A value above 1 usually means the two distances have been swapped."
+    },
+    {
+      "id": "chromatography-04",
+      "type": "mcq",
+      "q": "A chromatogram shows an unknown ink X and three known dyes A, B and C side by side. Ink X gives two spots: one level with A and one level with C. Which conclusion is correct?",
+      "options": [
+        "X is a mixture that contains dyes A and C",
+        "X is a pure substance",
+        "X contains dyes A, B and C",
+        "X is a single dye that is a mixture of A and C"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Two spots show a mixture, and the spots match A and C, so those dyes are present. B is not shown. Saying that X is a single dye that is a mixture is contradictory."
+    },
+    {
+      "id": "chromatography-05",
+      "type": "mcq",
+      "q": "In one solvent, dye P has an Rf value of 0.30 and dye Q has an Rf value of 0.70. Which statement is correct?",
+      "options": [
+        "P is more soluble in the solvent than Q",
+        "Q is more strongly attracted to the paper than P",
+        "Q is more soluble in the solvent, or less strongly attracted to the paper, than P",
+        "Q must have a larger relative molecular mass than P"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The higher Rf means that Q spends more of its time moving with the solvent, so it is more soluble in the solvent or less strongly held by the paper. Mass is not the deciding factor, which is why a larger relative molecular mass is not the right explanation."
+    },
+    {
+      "id": "chromatography-06",
+      "type": "mcq",
+      "q": "A mixture of colourless amino acids has been separated by paper chromatography. How can the positions of the spots be found?",
+      "options": [
+        "Run the experiment again using a smaller volume of solvent",
+        "Spray the dried paper with a locating agent such as ninhydrin",
+        "Draw the baseline in pencil",
+        "Leave the paper in the solvent for longer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A locating agent reacts with the colourless substances to give coloured spots. Changing the volume of solvent, drawing in pencil or waiting longer do not make colourless substances visible."
+    },
+    {
+      "id": "chromatography-07",
+      "type": "numeric",
+      "q": "In a chromatography experiment the solvent front moved 7.0 cm from the baseline. A spot moved 4.2 cm from the baseline. Calculate the Rf value of the substance.",
+      "answer": 0.6,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Rf = distance moved by the spot ÷ distance moved by the solvent front",
+        "Rf = 4.2 ÷ 7.0",
+        "Rf = 0.60"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rf is a ratio: spot distance divided by solvent distance.",
+        "Rf has no unit."
+      ],
+      "why": "Divide the distance moved by the spot by the distance moved by the solvent front. Dividing the other way round gives 1.7, which is impossible for an Rf value."
+    },
+    {
+      "id": "chromatography-08",
+      "type": "numeric",
+      "q": "A student measures the following from the bottom edge of a chromatogram: the baseline is 1.5 cm above the bottom edge, the centre of a spot is 5.7 cm above the bottom edge, and the solvent front is 9.5 cm above the bottom edge. Calculate the Rf value of the spot to 2 significant figures.",
+      "answer": 0.525,
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Distance moved by the spot = 5.7 − 1.5 = 4.2 cm",
+        "Distance moved by the solvent front = 9.5 − 1.5 = 8.0 cm",
+        "Rf = 4.2 ÷ 8.0 = 0.525, which is 0.53 to 2 significant figures"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Distances for Rf are measured from the baseline, not from the bottom of the paper.",
+        "Subtract the baseline height from both measurements before dividing."
+      ],
+      "why": "The distances must be measured from the baseline. Using the raw measurements gives 5.7 ÷ 9.5 = 0.60, which is the common error and does not match the true Rf of 0.525."
+    },
+    {
+      "id": "chromatography-09",
+      "type": "short",
+      "q": "Explain why the different substances in a mixture of dyes separate during paper chromatography.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The solvent moves up the paper and carries the dyes with it.",
+          "any": [
+            "solvent moves",
+            "solvent carries",
+            "carries the",
+            "moves up the paper",
+            "travels up"
+          ]
+        },
+        {
+          "text": "The dyes have different solubilities in the solvent and are attracted to the paper by different amounts.",
+          "any": [
+            "solubilit",
+            "soluble",
+            "attracted to the paper",
+            "attraction to the paper",
+            "stick to the paper",
+            "held by the paper"
+          ]
+        },
+        {
+          "text": "A dye that is more soluble (and less attracted to the paper) travels further up the paper than one that is less soluble.",
+          "any": [
+            "further",
+            "farther",
+            "more soluble",
+            "less attracted",
+            "higher up"
+          ]
+        }
+      ],
+      "model": "The solvent moves up the paper and carries the dyes with it. Each dye has a different solubility in the solvent and is attracted to the paper by a different amount. A dye that is more soluble and less strongly attracted to the paper travels further up the paper, so the dyes separate into different spots.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The explanation needs two competing effects: solubility in the solvent, and attraction to the paper. Saying only that the dyes 'travel at different speeds' does not explain why."
+    },
+    {
+      "id": "chromatography-10",
+      "type": "short",
+      "q": "Describe how to carry out paper chromatography on a sample of black ink to find out how many dyes it contains.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Draw a baseline in pencil and put a small spot of the ink on it.",
+          "any": [
+            "pencil",
+            "baseline",
+            "start line",
+            "small spot",
+            "spot of ink"
+          ]
+        },
+        {
+          "text": "Stand the paper in a container with the solvent below the level of the baseline (and cover it).",
+          "any": [
+            "below the baseline",
+            "below the line",
+            "below the spot",
+            "solvent",
+            "cover",
+            "lid"
+          ]
+        },
+        {
+          "text": "Remove the paper when the solvent is near the top, mark the solvent front, and count the spots when it is dry.",
+          "any": [
+            "solvent front",
+            "mark",
+            "near the top",
+            "before it reaches",
+            "count",
+            "number of spots",
+            "dry"
+          ]
+        }
+      ],
+      "model": "Draw a pencil baseline near the bottom of the paper and put a small spot of the black ink on it. Stand the paper in a covered container with a little solvent, making sure the solvent is below the baseline. When the solvent is near the top, remove the paper, mark the solvent front in pencil and leave it to dry. The number of spots shows the number of dyes in the ink.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Three details earn the marks: a pencil baseline with a small spot, solvent kept below the baseline, and marking the solvent front straight after the paper is removed, before the solvent dries. Leaving out 'below the baseline' is the most common lost mark."
+    },
+    {
+      "id": "chromatography-11",
+      "type": "short",
+      "q": "A chromatogram of a green food colouring, run in water, shows only one spot. A student concludes that the food colouring is a pure substance. Suggest how the student could gain more confidence in the conclusion, and state what result would support it.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Repeat the chromatography using a different solvent (for example ethanol).",
+          "any": [
+            "different solvent",
+            "another solvent",
+            "second solvent",
+            "ethanol",
+            "propanone"
+          ]
+        },
+        {
+          "text": "If the colouring is pure it will still give a single spot in the second solvent.",
+          "any": [
+            "one spot",
+            "single spot",
+            "still",
+            "only one"
+          ]
+        }
+      ],
+      "model": "Repeat the experiment with a different solvent, such as ethanol. If the food colouring is pure, it will still give only one spot in the new solvent.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Two substances can travel together in one solvent and look like one spot. A second solvent is likely to separate them, so a single spot in both is much stronger evidence of purity."
+    }
+  ]
+}

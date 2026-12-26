@@ -1,0 +1,393 @@
+{
+  "id": "phy-emf-potential-difference",
+  "title": "Potential difference and e.m.f.",
+  "level": "igcse",
+  "summary": "Define potential difference and e.m.f. as energy per unit charge, use V = W ÷ Q, connect voltmeters correctly, and apply the rules for cells and p.d.s in series and parallel circuits.",
+  "sections": [
+    {
+      "heading": "Charge carries energy round a circuit",
+      "body": "A cell or battery has chemical energy stored in it. When it is connected in a complete circuit, it does work on the charges in the circuit and transfers energy to them. The charges carry this energy round the circuit. When they pass through a lamp, a resistor or a motor, they transfer it to the component, which gives it out as heat, light or movement. The charges then return to the cell to pick up more energy.\n\nA central heating system is a helpful picture. The pump gives energy to the water, and the water carries it round the pipes to the radiators, where the energy is released as heat. The water itself is not used up, and it goes round again. In a circuit, the cell is the pump, the charges are the water and the components are the radiators.\n\nThe important point is that it is **energy**, and not charge or current, that is used up. Charge is the carrier. To describe how much energy each unit of charge picks up or gives up, we use two ideas that look similar but are not the same: **e.m.f.** and **potential difference**."
+    },
+    {
+      "heading": "Electromotive force (e.m.f.)",
+      "body": "The **electromotive force (e.m.f.)** of a source, such as a cell, a battery or a generator, is the electrical energy that the source transfers to each coulomb of charge that passes through it:\n\n**E = W ÷ Q**\n\nwhere W is the energy transferred in joules, and Q is the charge in coulombs. It is measured in **volts** (V), where **1 volt = 1 joule per coulomb** (1 V = 1 J C⁻¹). A 1.5 V cell gives 1.5 J of energy to every coulomb that passes through it. Despite its name, e.m.f. is not a force: it is energy per unit charge.\n\nA real cell has some resistance of its own, called internal resistance. When the cell is delivering a current, some of the energy is transferred as heat inside the cell, and the p.d. across its terminals is slightly lower than its e.m.f. When almost no current flows, the terminal p.d. is almost equal to the e.m.f.\n\nCells can be combined to make a battery. When cells are connected in **series**, with the positive terminal of one joined to the negative terminal of the next, their e.m.f.s **add**. Three 1.5 V cells in series give 4.5 V. If one cell is connected the wrong way round, its e.m.f. is subtracted. When identical cells are connected in **parallel**, the e.m.f. is the same as that of a single cell, but the cells last longer because each supplies only part of the current."
+    },
+    {
+      "heading": "Potential difference (p.d.)",
+      "body": "The **potential difference (p.d.)** between two points in a circuit is the energy transferred from each coulomb of charge as it moves from one point to the other. In other words, it is the electrical energy changed into other forms, such as heat and light, per coulomb:\n\n**V = W ÷ Q**\n\nThe unit is again the volt. If the p.d. across a lamp is 6.0 V, then each coulomb that passes through the lamp transfers 6.0 J of energy to it. The bigger the p.d., the more energy each coulomb gives up.\n\nTwo useful rearrangements are W = V × Q, for the energy transferred, and Q = W ÷ V, for the charge that has moved. The unit of energy is the joule, so check that your energy is in joules before you substitute (1 kJ = 1000 J).\n\nIn everyday speech p.d. is called \"voltage\". The two mean the same, but \"potential difference\" is the term to use in exam answers. Note that a p.d. exists between two points, so you always measure it across a component and never \"through\" it."
+    },
+    {
+      "heading": "The difference between e.m.f. and p.d.",
+      "body": "Both are measured in volts and both are energy per coulomb, which is why they are confused. The difference is the direction of the energy transfer:\n\n- **e.m.f.** is the energy transferred **to** each coulomb of charge by the source (from chemical or mechanical energy to electrical energy).\n- **p.d.** is the energy transferred **from** each coulomb of charge to a component (from electrical energy to heat, light or movement).\n\nThe e.m.f. describes the source, and the p.d. describes a component, or a pair of points in the circuit. In a series circuit, the energy given to the charge by the source is used up by the components, so the e.m.f. of the source equals the sum of the p.d.s across the components (when the internal resistance is negligible):\n\n**E = V₁ + V₂ + …**\n\nIf a 9.0 V battery drives a current through two lamps in series and the p.d. across the first is 4.0 V, the p.d. across the second must be 5.0 V."
+    },
+    {
+      "heading": "Voltmeters and p.d.s in circuits",
+      "body": "A **voltmeter** measures the p.d. between the two points it is connected to. It is connected in **parallel** with the component, so that its two terminals are on either side of it. The terminal marked + goes to the side nearer the positive terminal of the supply. To measure the p.d. across a lamp you leave the circuit as it is and connect the voltmeter across the lamp. This is different from an ammeter, which you must put in the circuit by breaking it.\n\nA voltmeter has a **very high resistance**. Almost no current flows through it, so it does not change the current in the circuit or the p.d. it is measuring. A voltmeter connected across a cell measures the terminal p.d., which is close to the e.m.f. if the current is small.\n\nThe rules for p.d.s in circuits are:\n\n- **Series:** the p.d. of the supply is **shared** between the components. The p.d.s add up to the supply p.d. The component with the larger resistance has a larger share.\n- **Parallel:** each branch is connected directly across the supply, so each has the **same p.d.** as the supply. The two branches are not shared, so a 12 V battery gives 12 V across each of the lamps connected in parallel to it."
+    },
+    {
+      "heading": "Energy transferred in a circuit",
+      "body": "To find how much energy is transferred, you can combine the equation for p.d. with the equation for current. From V = W ÷ Q, the energy transferred is W = V × Q. Since the charge that flows is Q = I × t, we get:\n\n**W = V × I × t**\n\nSo a 12 V lamp that has a current of 2.0 A flowing for 30 s transfers 12 × 2.0 × 30 = 720 J. In calculations, remember to convert time to seconds and current to amperes, and take care when the answer is requested in kilojoules.\n\nThe energy transferred each second is the power, which you will meet in a later topic. A quick check is useful: a 1.5 V cell can give only 1.5 J to each coulomb, so a charge of 100 C moves 150 J. A mains supply of 230 V gives 230 J to each coulomb, which is one reason why the mains is far more dangerous than a cell."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy from p.d. and charge",
+      "problem": "A lamp has a p.d. of 6.0 V across it. Calculate the energy transferred to the lamp when 20 C of charge passes through it.",
+      "steps": [
+        "V = W ÷ Q, so W = V × Q",
+        "W = 6.0 × 20",
+        "W = 120 J"
+      ],
+      "answer": "120 J"
+    },
+    {
+      "title": "Charge from energy and p.d.",
+      "problem": "A 9.0 V battery transfers 540 J of energy to a circuit. Calculate the charge that flows through the battery.",
+      "steps": [
+        "V = W ÷ Q, so Q = W ÷ V",
+        "Q = 540 ÷ 9.0",
+        "Q = 60 C"
+      ],
+      "answer": "60 C"
+    },
+    {
+      "title": "Energy from p.d., current and time",
+      "problem": "A heater is connected to a 230 V supply. The current is 4.0 A for 2.0 minutes. Calculate the energy transferred.",
+      "steps": [
+        "Q = I × t = 4.0 × (2.0 × 60) = 4.0 × 120 = 480 C",
+        "W = V × Q = 230 × 480",
+        "W = 110 400 J (110 kJ to 3 significant figures)"
+      ],
+      "answer": "110 400 J (about 110 kJ)"
+    }
+  ],
+  "mistakes": [
+    "The voltage is used up as the current goes round the circuit. → Charge is not used up. Each coulomb gives up energy to the components, and the p.d.s across the components in a series circuit add up to the e.m.f. of the source.",
+    "e.m.f. is a force measured in newtons. → The name is historical. e.m.f. is energy per unit charge, in joules per coulomb (volts).",
+    "A voltmeter is connected in series with the component. → A voltmeter is connected in parallel across the component. It has a very high resistance, so in series it would almost stop the current.",
+    "In a parallel circuit, the p.d.s across the branches add up to the supply p.d. → Each branch is connected directly across the supply, so each has the full supply p.d. It is the p.d.s in series that add up.",
+    "Two 1.5 V cells connected in parallel make 3.0 V. → Cells in parallel have the same e.m.f. as one cell, 1.5 V. Only cells in series, pointing the same way, have e.m.f.s that add.",
+    "V = W ÷ Q is joules per second. → It is joules per coulomb. Joules per second is power."
+  ],
+  "glossary": [
+    {
+      "term": "potential difference (p.d.)",
+      "definition": "The energy transferred from each coulomb of charge as it passes between two points in a circuit, V = W ÷ Q.",
+      "markScheme": "Say energy transferred per unit charge (from the charge to the component). \"Voltage\" or \"the push\" alone does not earn the mark."
+    },
+    {
+      "term": "electromotive force (e.m.f.)",
+      "definition": "The electrical energy transferred to each coulomb of charge by a source, such as a cell or a generator.",
+      "markScheme": "Say energy supplied (transferred to the charge) per unit charge by the source. The mark is lost if it is called a force."
+    },
+    {
+      "term": "volt",
+      "definition": "The unit of potential difference and e.m.f. One volt is one joule per coulomb.",
+      "markScheme": "Give 1 V = 1 J C⁻¹ (1 J per C). \"A unit of electricity\" does not earn the mark."
+    },
+    {
+      "term": "voltmeter",
+      "definition": "An instrument that measures the potential difference between two points. It is connected in parallel and has a very high resistance.",
+      "markScheme": "Say in parallel, across the component. High resistance earns a further mark."
+    },
+    {
+      "term": "battery",
+      "definition": "Two or more cells connected together, usually in series, so that their e.m.f.s add.",
+      "markScheme": "Cells connected in series have an e.m.f. equal to the sum of the cells' e.m.f.s."
+    },
+    {
+      "term": "coulomb",
+      "definition": "The unit of electric charge. A current of 1 A transfers 1 C of charge each second.",
+      "markScheme": "Link it to current: 1 C = 1 A × 1 s."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-emf-potential-difference-01",
+      "type": "mcq",
+      "q": "Which is another way of writing the unit of potential difference, the volt?",
+      "options": [
+        "Joule per coulomb",
+        "Coulomb per joule",
+        "Joule per second",
+        "Coulomb per second"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "From V = W ÷ Q, a volt is one joule of energy per coulomb of charge. Joule per second is the watt, and coulomb per second is the ampere."
+    },
+    {
+      "id": "phy-emf-potential-difference-02",
+      "type": "mcq",
+      "q": "A student wants to measure the potential difference across a lamp in a working circuit. How should the voltmeter be connected?",
+      "options": [
+        "In series with the lamp",
+        "In parallel with the lamp",
+        "In series with the battery only",
+        "Across the switch"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A voltmeter measures the p.d. between two points, so its terminals are connected on either side of the lamp, in parallel. In series it would almost stop the current, because its resistance is very high."
+    },
+    {
+      "id": "phy-emf-potential-difference-03",
+      "type": "mcq",
+      "q": "A 12 V battery is connected to two identical lamps that are connected in parallel with each other. What is the potential difference across each lamp?",
+      "options": [
+        "6.0 V",
+        "12 V",
+        "24 V",
+        "It depends on the current in each lamp"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Each parallel branch is connected directly across the supply, so each lamp has the full 12 V. The 6.0 V answer is correct for two identical lamps in series, not in parallel."
+    },
+    {
+      "id": "phy-emf-potential-difference-04",
+      "type": "mcq",
+      "q": "Three 1.5 V cells are connected in series, but one of them has been put in the wrong way round. What is the e.m.f. of the combination?",
+      "options": [
+        "4.5 V",
+        "3.0 V",
+        "1.5 V",
+        "0 V"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Two of the cells add to 3.0 V, and the reversed cell subtracts 1.5 V, giving 1.5 V. Giving 4.5 V assumes that all three add, which is true only if they point the same way."
+    },
+    {
+      "id": "phy-emf-potential-difference-05",
+      "type": "numeric",
+      "q": "A cell transfers 36 J of energy to 12 C of charge as the charge passes through it. Calculate the e.m.f. of the cell.",
+      "answer": 3,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = W ÷ Q",
+        "E = 36 ÷ 12",
+        "E = 3.0 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, charge and e.m.f.?",
+        "Divide the energy by the charge."
+      ],
+      "tier": "supplement",
+      "why": "The e.m.f. is the energy per unit charge, so divide 36 J by 12 C. The answer, 3.0 V, is the e.m.f. of two 1.5 V cells in series."
+    },
+    {
+      "id": "phy-emf-potential-difference-06",
+      "type": "numeric",
+      "q": "The p.d. across a lamp is 12 V. A charge of 150 C passes through the lamp. Calculate the energy transferred to the lamp, in kilojoules.",
+      "answer": 1.8,
+      "unit": "kJ",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "W = V × Q",
+        "W = 12 × 150 = 1800 J",
+        "1800 J = 1.8 kJ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange V = W ÷ Q to make W the subject.",
+        "Divide by 1000 to change joules into kilojoules."
+      ],
+      "tier": "supplement",
+      "why": "Multiply the p.d. by the charge to get 1800 J, then convert to kilojoules. The final conversion is where the mark is lost if the answer is left in joules."
+    },
+    {
+      "id": "phy-emf-potential-difference-07",
+      "type": "numeric",
+      "q": "A 9.0 V battery drives a current of 0.25 A through a motor for 2.0 minutes. Calculate the energy transferred by the battery to the motor.",
+      "answer": 270,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = 2.0 × 60 = 120 s",
+        "Q = I × t = 0.25 × 120 = 30 C",
+        "W = V × Q = 9.0 × 30",
+        "W = 270 J"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the charge that flows: which equation uses current and time?",
+        "Then use the p.d. and the charge to find the energy. Remember to change minutes into seconds."
+      ],
+      "why": "This needs two steps. The charge Q = I × t = 30 C, and then W = V × Q = 270 J. Using the time in minutes would give an answer 60 times too small."
+    },
+    {
+      "id": "phy-emf-potential-difference-08",
+      "type": "numeric",
+      "q": "Three lamps are connected in series to a 9.0 V battery with negligible internal resistance. The p.d. across the first lamp is 2.4 V and the p.d. across the second lamp is 3.1 V. Calculate the p.d. across the third lamp.",
+      "answer": 3.5,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "In a series circuit, the supply p.d. = the sum of the p.d.s across the lamps",
+        "9.0 = 2.4 + 3.1 + V₃",
+        "V₃ = 9.0 − 2.4 − 3.1 = 3.5 V"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How is the supply p.d. shared between the components in a series circuit?",
+        "Subtract the two known p.d.s from the supply p.d."
+      ],
+      "why": "In a series circuit the p.d.s across the components add up to the supply p.d., so the missing p.d. is the difference. In a parallel circuit each lamp would have the full 9.0 V."
+    },
+    {
+      "id": "phy-emf-potential-difference-09",
+      "type": "short",
+      "q": "State the difference between the e.m.f. of a cell and the potential difference across a lamp.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The e.m.f. is the energy supplied (transferred) to each coulomb of charge by the cell (source).",
+          "any": [
+            "supplied",
+            "transferred to",
+            "given to",
+            "gained",
+            "source",
+            "cell supplies",
+            "to the charge",
+            "to each coulomb",
+            "chemical"
+          ]
+        },
+        {
+          "text": "The p.d. is the energy transferred from each coulomb of charge to the lamp (electrical energy changed to heat and light).",
+          "any": [
+            "from each coulomb",
+            "from the charge",
+            "from the coulomb",
+            "to the lamp",
+            "to the component",
+            "heat and light",
+            "transferred by",
+            "used by",
+            "converted",
+            "changed"
+          ]
+        }
+      ],
+      "model": "The e.m.f. of the cell is the energy that the cell transfers to each coulomb of charge. The p.d. across the lamp is the energy that each coulomb transfers to the lamp, as heat and light.",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both are energy per coulomb. The difference is the direction of the transfer: energy goes into the charge from the source (e.m.f.), and out of the charge into the component (p.d.)."
+    },
+    {
+      "id": "phy-emf-potential-difference-10",
+      "type": "short",
+      "q": "Explain why a voltmeter is designed to have a very high resistance.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "It is connected in parallel across a component, so a high resistance means that very little current flows through the voltmeter.",
+          "any": [
+            "little current",
+            "very little current",
+            "small current",
+            "almost no current",
+            "no current",
+            "draws very little",
+            "draws little",
+            "hardly any current"
+          ]
+        },
+        {
+          "text": "So it does not change the current or the p.d. in the circuit, and the reading is accurate.",
+          "any": [
+            "does not change",
+            "doesn't change",
+            "not change",
+            "not affect",
+            "does not affect",
+            "doesn't affect",
+            "not alter",
+            "accurate",
+            "no effect",
+            "little effect"
+          ]
+        }
+      ],
+      "model": "A voltmeter is connected across a component. With a very high resistance, it draws almost no current from the circuit, so it does not change the current or the p.d. it is measuring, and the reading is accurate.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "If the voltmeter had a low resistance it would take a large current, which would change the circuit. Do not say that the high resistance \"protects\" the voltmeter without linking it to the current drawn."
+    },
+    {
+      "id": "phy-emf-potential-difference-11",
+      "type": "short",
+      "q": "A student says that the current is used up as the charge passes through a lamp. Explain what is wrong with this statement, using the idea of energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Current is a flow of charge, and the charge is not used up: the same amount leaves the lamp as enters it.",
+          "any": [
+            "not used up",
+            "same amount",
+            "same current",
+            "same charge",
+            "charge keeps flowing",
+            "flows on"
+          ]
+        },
+        {
+          "text": "Each coulomb of charge transfers energy to the lamp, which changes it to heat and light.",
+          "any": [
+            "energy",
+            "heat",
+            "light",
+            "transfers"
+          ]
+        },
+        {
+          "text": "The charge returns to the cell, where the cell gives it more energy (the e.m.f.), and goes round again.",
+          "any": [
+            "cell",
+            "battery",
+            "e.m.f.",
+            "returns",
+            "goes round again",
+            "back to the",
+            "again"
+          ]
+        }
+      ],
+      "model": "The charge is not used up. The same current leaves the lamp as enters it. What happens is that each coulomb transfers energy to the lamp, which turns it into heat and light. The charge returns to the cell, which gives it more energy, and then it goes round the circuit again.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Marks are for separating charge (conserved) from energy (transferred). The cell is the source that gives the energy back to the charge."
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "id": "phy-as-diffraction",
+  "title": "Diffraction of waves",
+  "level": "as",
+  "summary": "Describe diffraction at gaps and edges for all waves, explain how spreading depends on wavelength and gap width, use Huygens' wavelets, and describe the single-slit pattern and how diffraction limits resolution.",
+  "sections": [
+    {
+      "heading": "Waves spread out: diffraction",
+      "body": "When waves pass through a gap, or travel past the edge of an obstacle, they spread out into the region that a straight-line path would leave in shadow. This is **diffraction**. It happens to every kind of wave: water waves, sound, microwaves and light. In a ripple tank, straight ripples approaching a narrow gap emerge as curved ripples, spreading out in a semicircle. Ripples going past a short barrier bend round its end into the space behind.\n\nDiffraction does not change the frequency, speed or wavelength of the waves. A diffracted ripple has the same wavelength as the straight ripples that arrived. What changes is the direction in which the wave energy travels, and, as the energy is spread over a wider front, the amplitude of the wave gets smaller."
+    },
+    {
+      "heading": "How much do waves spread?",
+      "body": "The amount of spreading depends on the size of the gap compared with the wavelength.\n\n- Gap **about the same as the wavelength**: the most obvious spreading, with nearly semicircular wavefronts.\n- Gap **much wider than the wavelength**: the waves go straight through, with the wavefronts bending only at the edges. A clear shadow is cast.\n- Gap **narrower than the wavelength**: the waves still spread out widely, but little energy gets through, so the waves beyond are weak.\n\nThe rule is that the spreading increases as the wavelength divided by the gap width increases. A longer wavelength spreads more through a given gap, and a narrower gap spreads a given wavelength more.\n\nThe same rule covers obstacles: waves bend round an object that is about as large as the wavelength, but a much larger object gives a sharp shadow. This explains why you can hear someone speaking in the next room round an open door, where the wavelength of speech (roughly 0.3 m to 3 m) is similar to the width of the doorway, but you cannot see them, since the wavelength of light (about 5 × 10⁻⁷ m) is far smaller than the doorway. Long-wave radio, with wavelengths of hundreds of metres, bends round hills, while the shorter wavelengths of television and mobile phone signals are blocked by them."
+    },
+    {
+      "heading": "Huygens' idea of secondary wavelets",
+      "body": "The Dutch scientist Christiaan Huygens proposed a way to picture any wave. Every point on a wavefront acts as a source of small circular (or spherical) secondary wavelets, which spread out at the wave speed. After a short time the new position of the wavefront is the line that touches the front edge of all these wavelets.\n\nOn a wide, unobstructed wavefront the wavelets from neighbouring points combine to give a straight new wavefront. At a gap, only the points within the gap can send out wavelets, and at the edges there are no neighbouring points on one side to complete the straight front. The wavelets at each edge therefore curve into the shadow region. A gap that is only about a wavelength across lets through essentially a single point's worth of wavefront, and the waves emerge as semicircles. This is a construction to help picture it, not a derivation, but it matches what is seen in a ripple tank."
+    },
+    {
+      "heading": "The single-slit diffraction pattern for light",
+      "body": "Shine laser light through a narrow slit onto a distant screen. The result is not a single bright patch but a pattern: a very bright, wide **central maximum**, with narrower and much dimmer maxima on either side, separated by dark minima. The central maximum is about twice as wide as each of the others, and the first secondary maximum has an intensity of only about 5 per cent of the central one.\n\nThe first minimum occurs where light from the two edges of the slit differs in path length by one whole wavelength. Divide the slit into two halves: each point in the top half then has a partner in the bottom half that is half a slit width, a ÷ 2, below it, and the two waves differ in path by (a ÷ 2) sin θ. When this is λ ÷ 2 the two cancel, and so do all the other pairs. The first minimum is therefore at\n\n**a sin θ = λ**\n\nwhere a is the slit width. For small angles, θ ≈ λ ÷ a (in radians), so the central maximum on a screen at distance D has a full width of about 2 D λ ÷ a. Two results follow. A **narrower slit** gives a **wider** pattern, and a **longer wavelength** also gives a wider pattern. With white light the central maximum is white and the maxima beside it are coloured, with red on the outside because the long wavelength of red light spreads the most."
+    },
+    {
+      "heading": "Diffraction limits resolution",
+      "body": "Light from a distant point source (a star) passing through a circular aperture, such as a lens, the pupil of the eye or a telescope mirror of diameter D, spreads into a bright central disc surrounded by faint rings. Two stars close together produce two overlapping patterns. They can just be told apart, or resolved, when the centre of one pattern falls on the first minimum of the other. The smallest angle that can be resolved is about λ ÷ D (radians); for a circular aperture the more exact value is 1.22 λ ÷ D.\n\nTo see finer detail, a larger aperture and a shorter wavelength are needed. A large mirror in a telescope resolves more than a small one, a radio telescope has to be vast, and blue light gives a sharper image than red. The pupil of the eye, about 3 mm across, can resolve about 2 × 10⁻⁴ rad for green light. Electron microscopes can see detail far smaller than light microscopes, because the wavelength of the electrons used is much shorter than that of light.\n\nDiffraction also explains other everyday effects: the faintly fuzzy edge of a shadow, the bright and dark fringes seen at the edge of a razor-blade shadow, and the blurring of photographs taken through a very small aperture on a camera."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The width of a single-slit pattern",
+      "problem": "Light of wavelength 600 nm passes through a single slit of width 0.10 mm and forms a pattern on a screen 2.0 m away. Calculate the angle of the first minimum and the width of the central maximum on the screen.",
+      "steps": [
+        "λ = 600 nm = 6.0 × 10⁻⁷ m and a = 0.10 mm = 1.0 × 10⁻⁴ m",
+        "First minimum: a sin θ = λ, so sin θ = 6.0 × 10⁻⁷ ÷ 1.0 × 10⁻⁴ = 6.0 × 10⁻³",
+        "θ = 6.0 × 10⁻³ rad = 0.34°",
+        "Half-width on the screen = D θ = 2.0 × 6.0 × 10⁻³ = 1.2 × 10⁻² m",
+        "Width of the central maximum = 2 × 12 mm = 24 mm"
+      ],
+      "answer": "θ = 0.34° and a central maximum 24 mm wide"
+    }
+  ],
+  "mistakes": [
+    "Diffraction happens only if the gap is smaller than the wavelength. → Waves diffract at any gap. The spreading is most obvious when the gap is about one wavelength, and slight when it is much wider.",
+    "The wavelength becomes longer after diffraction. → Diffraction does not change the wavelength, frequency or speed. Only the direction of travel and the amplitude change.",
+    "A narrower slit gives a narrower central maximum. → A narrower slit spreads the light more, so the central maximum is wider (and dimmer).",
+    "Diffraction and refraction are the same thing. → Refraction is a change of direction caused by a change of speed at a boundary. Diffraction is spreading as waves pass a gap or an edge, with no change of speed.",
+    "Light does not diffract. → Light does diffract, but its wavelength is so small compared with everyday gaps that the effect is only seen with very narrow slits or small apertures."
+  ],
+  "glossary": [
+    {
+      "term": "diffraction",
+      "definition": "The spreading of a wave as it passes through a gap or around the edge of an obstacle.",
+      "markScheme": "Say that the waves spread out when they pass through a gap or past an edge. Add that the effect is greatest when the gap is about the same size as the wavelength."
+    },
+    {
+      "term": "wavefront",
+      "definition": "A line or surface joining points on a wave that are in phase; the wave travels at right angles to it.",
+      "markScheme": "Credit \"points in phase\" and perpendicular to the direction of travel."
+    },
+    {
+      "term": "Huygens' construction",
+      "definition": "A way of finding a new wavefront by treating every point on the old one as a source of secondary wavelets and drawing the line that touches them.",
+      "markScheme": "Say that each point on a wavefront acts as a source of secondary wavelets that spread at the wave speed, and the new wavefront is their envelope."
+    },
+    {
+      "term": "central maximum",
+      "definition": "The bright central region of a diffraction pattern, which is about twice as wide as the other maxima and much brighter.",
+      "markScheme": "Mention that it is the brightest and widest part of the pattern, centred on the straight-through direction."
+    },
+    {
+      "term": "resolution",
+      "definition": "The ability of an instrument to show two close objects as separate; it is limited by diffraction to about λ ÷ D.",
+      "markScheme": "Say that two objects can only be separated if their diffraction patterns do not overlap too much. A larger aperture or shorter wavelength improves resolution."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-diffraction-01",
+      "type": "mcq",
+      "q": "A doorway is 0.9 m wide. Which of these waves will be diffracted the most as it passes through the doorway?",
+      "options": [
+        "Microwaves with a wavelength of 3 cm",
+        "Ultrasound with a wavelength of 8 mm",
+        "Sound with a wavelength of 1.1 m",
+        "Light with a wavelength of 5 × 10⁻⁷ m"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Diffraction is greatest when the wavelength is comparable to, or larger than, the width of the gap. Sound of wavelength 1.1 m is the only one of similar size to the doorway. The others have wavelengths much smaller than 0.9 m and mostly travel straight through."
+    },
+    {
+      "id": "phy-as-diffraction-02",
+      "type": "mcq",
+      "q": "Monochromatic light passes through a single slit and forms a pattern on a distant screen. The slit is then made narrower. How does the central bright maximum change?",
+      "options": [
+        "It becomes narrower and brighter",
+        "It becomes wider and dimmer",
+        "It becomes wider and brighter",
+        "It stays the same width but becomes dimmer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A narrower slit means a larger value of λ ÷ a, so the light spreads further and the central maximum is wider. Less light passes through the narrower slit, so the pattern is dimmer. Choosing \"narrower\" assumes the pattern follows the slit, which is the common misconception."
+    },
+    {
+      "id": "phy-as-diffraction-03",
+      "type": "mcq",
+      "q": "A plane water wave passes through a narrow gap and spreads out into the region beyond. Which statement about the waves beyond the gap is correct?",
+      "options": [
+        "Their wavelength is longer than before the gap",
+        "Their frequency is lower than before the gap",
+        "Their speed is lower than before the gap",
+        "Their wavelength, frequency and speed are all the same as before the gap"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Diffraction changes the direction in which the energy travels but not the wavelength, frequency or speed, because the water depth and the source are unchanged. The amplitude is smaller, because the energy is spread over a wider front."
+    },
+    {
+      "id": "phy-as-diffraction-04",
+      "type": "mcq",
+      "q": "Light of wavelength λ passes through a single slit whose width is 3λ. What is the angle between the straight-through direction and the first minimum?",
+      "options": [
+        "19.5°",
+        "9.6°",
+        "70.5°",
+        "There is no minimum, because the slit is wider than the wavelength"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The first minimum is where a sin θ = λ, so sin θ = λ ÷ 3λ = 1 ÷ 3, and θ = 19.5°. The value of 9.6° comes from using λ ÷ 2, 70.5° is the inverse cosine of 1 ÷ 3, and the statement that there is no minimum is wrong because diffraction minima exist whenever a is larger than λ."
+    },
+    {
+      "id": "phy-as-diffraction-05",
+      "type": "numeric",
+      "q": "Light of wavelength 590 nm passes through a single slit of width 0.080 mm. The pattern is seen on a screen 1.5 m from the slit. Calculate the width of the central bright maximum on the screen, in millimetres (mm). Assume that the angles are small.",
+      "answer": 22.125,
+      "unit": "mm",
+      "units": [
+        "millimetres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "First minimum: θ ≈ λ ÷ a = 590 × 10⁻⁹ ÷ 8.0 × 10⁻⁵ = 7.375 × 10⁻³ rad",
+        "Half-width = D θ = 1.5 × 7.375 × 10⁻³ = 1.106 × 10⁻² m",
+        "Width of the central maximum = 2 × 11.06 mm = 22.1 mm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The first minimum is where a sin θ = λ. For a small angle use θ ≈ λ ÷ a.",
+        "The central maximum extends on both sides of the centre."
+      ],
+      "why": "The central maximum extends from the first minimum on one side to the first minimum on the other, so its width is 2 D λ ÷ a. Quoting the half-width instead of the full width would give 11 mm."
+    },
+    {
+      "id": "phy-as-diffraction-06",
+      "type": "numeric",
+      "q": "Laser light of wavelength 633 nm passes through a single slit onto a screen 2.4 m away. The width of the central bright maximum is 15 mm. Calculate the width of the slit, in millimetres (mm). Assume that the angles are small.",
+      "answer": 0.20256000000000002,
+      "unit": "mm",
+      "units": [
+        "millimetres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Half-width = 15 ÷ 2 = 7.5 mm, so θ = 7.5 × 10⁻³ ÷ 2.4 = 3.1 × 10⁻³ rad",
+        "a = λ ÷ θ = 633 × 10⁻⁹ ÷ 3.125 × 10⁻³",
+        "a = 2.0 × 10⁻⁴ m = 0.20 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The first minimum is at the edge of the central maximum, which is 7.5 mm from the centre.",
+        "θ = half-width ÷ D, and a = λ ÷ θ."
+      ],
+      "why": "Rearrange the first-minimum condition to a = λ ÷ θ, after finding θ from half the central width divided by the screen distance. The slit is about 0.2 mm wide, which is a sensible size for a demonstration."
+    },
+    {
+      "id": "phy-as-diffraction-07",
+      "type": "short",
+      "q": "State what is meant by diffraction, and state when the effect is most noticeable.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Diffraction is the spreading out of waves as they pass through a gap or round an obstacle.",
+          "any": [
+            "spread",
+            "spreading",
+            "bend",
+            "bending",
+            "gap",
+            "edge",
+            "obstacle",
+            "round"
+          ]
+        },
+        {
+          "text": "It is most noticeable when the size of the gap is about the same as the wavelength.",
+          "any": [
+            "same as the wavelength",
+            "comparable",
+            "similar",
+            "same order",
+            "about the same",
+            "equal to the wavelength",
+            "same size"
+          ]
+        }
+      ],
+      "model": "Diffraction is the spreading of waves as they pass through a gap or past the edge of an obstacle. It is most noticeable when the width of the gap is about the same size as the wavelength of the waves.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The definition needs spreading at a gap or edge, and the condition is a gap comparable with the wavelength. Saying that \"waves bend\" without mentioning a gap or obstacle is incomplete."
+    },
+    {
+      "id": "phy-as-diffraction-08",
+      "type": "short",
+      "q": "Explain, using the idea of secondary wavelets, why you can hear a person speaking round an open door but cannot see them.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Every point on the wavefront in the doorway acts as a source of secondary wavelets, which spread into the region beyond the door.",
+          "any": [
+            "wavelet",
+            "secondary",
+            "huygens",
+            "each point",
+            "every point",
+            "source"
+          ]
+        },
+        {
+          "text": "The wavelength of sound (about 1 m) is similar to the width of the doorway, so the sound diffracts strongly and spreads round the corner.",
+          "any": [
+            "comparable",
+            "similar",
+            "same order",
+            "about the same",
+            "diffract",
+            "spread",
+            "around the corner",
+            "round the corner"
+          ]
+        },
+        {
+          "text": "The wavelength of light (about 5 × 10⁻⁷ m) is much smaller than the doorway, so there is almost no diffraction and the light travels in straight lines.",
+          "any": [
+            "much smaller",
+            "very small",
+            "tiny",
+            "negligible",
+            "straight line",
+            "straight lines",
+            "no diffraction",
+            "little diffraction",
+            "5 × 10"
+          ]
+        }
+      ],
+      "model": "Each point on a wavefront in the doorway acts as a source of secondary wavelets, which spread into the space beyond. The wavelength of sound is about a metre, similar to the width of the doorway, so the sound is strongly diffracted and spreads round the corner. The wavelength of light is far smaller than the doorway, so it is hardly diffracted and travels in straight lines.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The three ideas are secondary wavelets at the gap, strong diffraction when the wavelength is comparable with the gap (sound), and negligible diffraction when the wavelength is much smaller (light)."
+    },
+    {
+      "id": "phy-as-diffraction-09",
+      "type": "short",
+      "q": "Red light of one wavelength passes through a single narrow slit and forms a pattern on a distant screen. Describe the pattern. Then state and explain how the pattern changes (i) when the slit is made narrower, and (ii) when the red light is replaced by blue light.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "A bright central maximum with dimmer maxima on both sides, separated by dark minima (the central maximum is about twice as wide as the others).",
+          "any": [
+            "central",
+            "bright",
+            "dark",
+            "secondary",
+            "minima",
+            "maxima",
+            "fringes",
+            "twice as wide"
+          ]
+        },
+        {
+          "text": "(i) A narrower slit gives a wider pattern (the central maximum is wider and dimmer).",
+          "any": [
+            "wider",
+            "broader",
+            "spreads more",
+            "more spread",
+            "larger pattern",
+            "greater spread",
+            "increases"
+          ]
+        },
+        {
+          "text": "(ii) Blue light has a shorter wavelength, so the pattern is narrower (the maxima are closer together).",
+          "any": [
+            "shorter wavelength",
+            "smaller wavelength",
+            "closer together",
+            "less spread",
+            "smaller pattern",
+            "compact"
+          ]
+        },
+        {
+          "text": "The width of the pattern depends on the ratio λ ÷ a (the first minimum is at a sin θ = λ), so a larger λ ÷ a spreads the light more.",
+          "any": [
+            "λ ÷ a",
+            "λ/a",
+            "wavelength compared",
+            "ratio",
+            "a sin θ",
+            "sin θ",
+            "wavelength and the slit",
+            "wavelength divided"
+          ]
+        }
+      ],
+      "model": "The pattern is a bright central maximum with dimmer maxima on both sides, separated by dark minima, the central one being about twice as wide as the others. With a narrower slit the pattern becomes wider, and the central maximum is dimmer. With blue light, which has a shorter wavelength, the pattern becomes narrower. This is because the spreading depends on the ratio λ ÷ a: the first minimum is at a sin θ = λ, so a larger λ ÷ a gives a wider pattern.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "One mark each for the pattern, the effect of the narrower slit, the effect of the shorter wavelength, and the link to λ ÷ a. Many students reverse the effect of the slit width."
+    }
+  ]
+}

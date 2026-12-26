@@ -1,0 +1,379 @@
+{
+  "id": "phy-a2-electromagnetic-induction-laws",
+  "title": "Electromagnetic induction: Faraday's and Lenz's laws",
+  "level": "a2",
+  "summary": "Calculate magnetic flux and flux linkage, use Faraday's and Lenz's laws to find the size and direction of an induced e.m.f., and apply them to moving rods, rotating coils, eddy currents and transformers.",
+  "sections": [
+    {
+      "heading": "Magnetic flux and flux linkage",
+      "body": "The magnetic flux through a surface measures how much magnetic field passes through it. For a flat area A in a uniform field of flux density B,\n\n**Φ = B A cos θ**\n\nwhere θ is the angle between the field direction and the **normal** to the surface, the line at right angles to it. When the field is perpendicular to the surface, θ = 0° and Φ = B A, the maximum. When the field is parallel to the surface, θ = 90°, no field lines pass through it and Φ = 0. Some books give the angle between the field and the surface itself, which swaps cos for sin, so always check which angle is meant. Flux is measured in webers: **one weber is the flux when a field of 1 T passes perpendicularly through 1 m²**, so 1 Wb = 1 T m².\n\nA coil of N turns has the same flux through each turn, so the quantity that matters is the **flux linkage**, N Φ = N B A cos θ. It is measured in Wb, or Wb turns if you want to remember that it includes the number of turns."
+    },
+    {
+      "heading": "Faraday's law",
+      "body": "An e.m.f. is induced in a circuit whenever the flux linkage through it changes. Pushing a magnet towards a coil, changing the current in a nearby coil, changing the area of a loop and rotating a coil in a field are all ways of changing N B A cos θ. **Faraday's law** says that the induced e.m.f. is equal to the rate of change of flux linkage:\n\n**ε = −N ΔΦ ÷ Δt**\n\nThe minus sign is Lenz's law, which you meet next. When you only need the size of the e.m.f., ignore it.\n\nThe law tells you what to look at. The e.m.f. depends on how fast the flux linkage changes, not on how big the flux linkage is. If the flux linkage changes steadily, the e.m.f. is constant. If it changes twice as fast, the e.m.f. is doubled. On a graph of flux linkage against time, the e.m.f. at any moment is the negative of the gradient, so a horizontal section means zero e.m.f. even when the flux linkage is large, and a steep section means a large e.m.f.\n\nWhen only part of the quantity changes, work with the change. If a field falls from 0.80 T to 0.20 T through a coil of fixed area, ΔΦ = A × (0.80 − 0.20) and the number of turns multiplies the result."
+    },
+    {
+      "heading": "Lenz's law and conservation of energy",
+      "body": "**Lenz's law**: the direction of the induced e.m.f., and of the current it drives in a complete circuit, is always such as to oppose the change in flux that causes it. Push the north pole of a magnet towards a coil: the flux linkage is increasing, so the induced current must produce a field that opposes the increase. The end of the coil nearest the magnet becomes a north pole and repels it. Pull the magnet away and the nearer end becomes a south pole and attracts it back.\n\nIn both cases you do work against the force that the induced current produces. Lenz's law is conservation of energy. If the induced current helped the change, a magnet pushed slightly towards the coil would be pulled in faster, inducing more current and more force, giving out more and more energy for nothing. Instead, the work you do equals the electrical energy transferred, which is then dissipated as heat in the circuit.\n\nIf the circuit is open there is still an induced e.m.f. but no current, so there is no opposing force and no energy is transferred. The magnet then moves in freely."
+    },
+    {
+      "heading": "Moving conductors and rotating coils",
+      "body": "A straight conductor of length L moves at speed v at right angles to a uniform field B. In time Δt it sweeps out an area L v Δt and cuts flux B L v Δt, so Faraday's law gives\n\n**ε = B L v**\n\nOnly the component of the velocity at right angles to the field counts, so for other angles use ε = B L v sin θ. If the rod is part of a complete circuit of resistance R, the current is I = B L v ÷ R. The magnetic force on this current, B I L, opposes the motion, so something must keep pushing the rod. The power supplied, force × speed, equals ε I: the mechanical energy put in appears as electrical energy.\n\nNow take a coil of N turns and area A turning at angular speed ω in a uniform field. The angle between the normal and the field is θ = ω t, so the flux linkage is N B A cos ω t. The e.m.f. is minus its gradient:\n\n**ε = N B A ω sin ω t**, with peak value **ε₀ = N B A ω**\n\nThis is the alternating generator. Notice the quarter-cycle shift. When the coil is face-on to the field the flux linkage is at its maximum but its gradient is zero, so the e.m.f. is zero. When the coil is edge-on to the field the flux linkage is zero but changing at its fastest rate, so the e.m.f. is at its peak. Doubling the rotation rate doubles both the frequency and the peak e.m.f., because ω appears in ε₀."
+    },
+    {
+      "heading": "Eddy currents",
+      "body": "A changing flux also induces currents in solid pieces of metal. They flow in closed loops inside the metal and are called **eddy currents**. Because of Lenz's law they oppose the change that causes them. A strong magnet dropped down a vertical copper tube falls slowly, because the eddy currents it induces in the tube produce an upward force on it. Some trains and fairground rides use the same effect for braking, and an induction hob heats a pan by driving large eddy currents through the metal.\n\nIn transformers and motors, eddy currents are a waste of energy because they heat the iron core. They are reduced by building the core from thin sheets of iron, each coated with insulating varnish. The laminations break up the loops and raise the resistance of the paths for the eddy currents, while the flux still passes along the core."
+    },
+    {
+      "heading": "Transformers",
+      "body": "A transformer has a primary and a secondary coil wound on a soft iron core. The alternating current in the primary sets up an alternating flux in the core. This flux links the secondary coil and induces an alternating e.m.f. in it. The same flux links every turn of both coils, so each turn has the same e.m.f. and\n\n**Vs ÷ Vp = Ns ÷ Np**\n\nwhere V is the voltage and N the number of turns, with s for secondary and p for primary. For an ideal transformer there is no power loss, so **Vp Ip = Vs Is**. A step-up transformer increases the voltage and reduces the current by the same factor. This is why the grid transmits power at high voltage: a smaller current means a smaller I² R loss in the cables.\n\nA transformer works only with changing current. A steady direct current produces a steady flux and no e.m.f. is induced. Real transformers lose energy through the resistance of the windings, eddy currents in the core, magnetic flux that leaks and does not link both coils, and the repeated magnetising of the core. Large power transformers still reach efficiencies above 95 %."
+    }
+  ],
+  "worked": [
+    {
+      "title": "E.m.f. induced by a falling field",
+      "problem": "A coil of 200 turns has cross-sectional area 4.0 × 10⁻⁴ m². It is in a uniform field perpendicular to its plane. The flux density falls uniformly from 0.50 T to zero in 0.020 s. Calculate the e.m.f. induced.",
+      "steps": [
+        "Initial flux linkage = N B A = 200 × 0.50 × 4.0 × 10⁻⁴ = 0.040 Wb",
+        "Final flux linkage = 0",
+        "Change in flux linkage = 0.040 Wb",
+        "ε = Δ(N Φ) ÷ Δt = 0.040 ÷ 0.020",
+        "ε = 2.0 V"
+      ],
+      "answer": "2.0 V"
+    },
+    {
+      "title": "Peak e.m.f. of a rotating coil",
+      "problem": "A rectangular coil of 80 turns measures 5.0 cm by 4.0 cm and rotates at 50 revolutions per second in a uniform field of flux density 0.15 T. Calculate the peak e.m.f.",
+      "steps": [
+        "Area A = 0.050 × 0.040 = 2.0 × 10⁻³ m²",
+        "Angular speed ω = 2π f = 2π × 50 = 314 rad s⁻¹",
+        "ε₀ = N B A ω = 80 × 0.15 × 2.0 × 10⁻³ × 314",
+        "ε₀ = 7.54 V"
+      ],
+      "answer": "7.5 V"
+    }
+  ],
+  "mistakes": [
+    "A large flux linkage means a large induced e.m.f. → The e.m.f. depends on the rate of change of flux linkage. A coil in a strong steady field has a lot of flux linkage and no e.m.f. at all.",
+    "When a coil is edge-on to the field there is no flux, so there is no e.m.f. → The flux linkage is zero at that instant but changing at its fastest rate, so the e.m.f. of a rotating coil is at its maximum there. The e.m.f. is zero when the coil is face-on, where the flux is largest.",
+    "Lenz's law says the induced field always points opposite to the applied field. → It opposes the change. If the flux is increasing, the induced field opposes the applied field. If the flux is decreasing, the induced field points the same way, trying to keep the flux up.",
+    "A transformer will step up a battery voltage. → A steady current gives a steady flux, so no e.m.f. is induced in the secondary. The primary current must change, which is why the grid uses alternating current.",
+    "Laminating the core of a transformer reduces the flux. → The layers are insulated from each other, so the eddy currents are confined to narrow paths with high resistance. The flux still passes along the core.",
+    "ε = B L v applies to any rod moving in a field. → It needs the rod to cut field lines. Use only the component of velocity at right angles to the field (and to the rod). A rod moving along the field lines, or along its own length, has no e.m.f. induced."
+  ],
+  "glossary": [
+    {
+      "term": "magnetic flux (Φ)",
+      "definition": "The product B A cos θ for a uniform field B through an area A, where θ is the angle between the field and the normal to the area. Unit: weber, Wb.",
+      "markScheme": "Give the equation with the cos θ and say what θ is. \"The number of field lines\" is accepted only as a picture, not as a definition."
+    },
+    {
+      "term": "flux linkage",
+      "definition": "The magnetic flux through one turn multiplied by the number of turns, N Φ.",
+      "markScheme": "Say \"flux multiplied by the number of turns\". Quoting Φ alone loses the mark for a coil."
+    },
+    {
+      "term": "Faraday's law",
+      "definition": "The induced e.m.f. is equal to the rate of change of flux linkage.",
+      "markScheme": "Use \"rate of change of flux linkage\". \"Proportional to the change in flux\" without the rate of change, or without the turns, does not earn the mark."
+    },
+    {
+      "term": "Lenz's law",
+      "definition": "The direction of an induced e.m.f. or current is such that it opposes the change in flux that produces it.",
+      "markScheme": "Say it opposes the change (not the flux or the field). It is a consequence of conservation of energy."
+    },
+    {
+      "term": "eddy current",
+      "definition": "A current induced in a bulk piece of conductor by a changing magnetic flux, flowing in closed loops inside the conductor.",
+      "markScheme": "Mention a changing flux and a solid conductor. The effects are heating and an opposing force, and they are reduced by lamination."
+    },
+    {
+      "term": "weber (Wb)",
+      "definition": "The unit of magnetic flux: the flux through an area of 1 m² at right angles to a uniform field of flux density 1 T.",
+      "markScheme": "Give the 1 T and the 1 m² and the right angle. 1 Wb = 1 T m²."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-01",
+      "type": "mcq",
+      "q": "The north pole of a bar magnet is pushed towards one end of a coil that is connected to a resistor. What is the effect of the induced current on the end of the coil nearest the magnet?",
+      "options": [
+        "It becomes a south pole, which pulls the magnet into the coil",
+        "It becomes a north pole, which repels the magnet",
+        "It becomes a south pole, which repels the magnet",
+        "It has no magnetic polarity, because the magnet is moving"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The flux linkage is increasing, so by Lenz's law the induced current opposes the approach: the near end becomes a north pole and repels the magnet. A south pole would attract the magnet, which would give out energy for nothing."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-02",
+      "type": "mcq",
+      "q": "A flat coil rotates at a steady rate in a uniform magnetic field. At which position of the coil is the induced e.m.f. a maximum?",
+      "options": [
+        "When the plane of the coil is perpendicular to the field, where the flux linkage is largest",
+        "When the plane of the coil is parallel to the field, where the flux linkage is zero",
+        "When the plane of the coil is at 45° to the field",
+        "The e.m.f. is the same at every position"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The e.m.f. is the gradient of the flux linkage graph. Flux linkage N B A cos θ passes through zero at its steepest, when the coil is parallel to the field. The first option confuses the size of the flux linkage with its rate of change.",
+      "hints": [
+        "Is the e.m.f. proportional to the flux linkage or to its gradient?"
+      ]
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-03",
+      "type": "mcq",
+      "q": "Why is the iron core of a power transformer built from thin insulated sheets instead of one solid block?",
+      "options": [
+        "To increase the magnetic flux linking the two coils",
+        "To reduce the resistance of the primary winding",
+        "To reduce the size of the eddy currents and so the heating of the core",
+        "To allow the transformer to work with direct current"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The laminations are insulated from each other, so the induced eddy currents are confined to thin loops with high resistance and are much smaller. The flux is not increased by this, and the windings are unaffected."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-04",
+      "type": "mcq",
+      "q": "A straight conducting rod slides at constant speed along two parallel rails joined by a resistor, in a uniform magnetic field perpendicular to the plane of the circuit. The speed is now doubled. By what factor does the rate of energy dissipation in the circuit change?",
+      "options": [
+        "It stays the same",
+        "It increases by a factor of 2",
+        "It increases by a factor of 8",
+        "It increases by a factor of 4"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The e.m.f. B L v doubles, so the current doubles. The power ε² ÷ R increases by a factor of 2² = 4. Equivalently, the force B I L doubles and so does the speed, so P = F v is four times larger. Choosing a factor of 2 forgets that the power depends on the square of the e.m.f."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-05",
+      "type": "numeric",
+      "q": "A rectangular coil measures 8.0 cm by 5.0 cm. A uniform magnetic field of flux density 0.30 T is perpendicular to the plane of the coil. Calculate the magnetic flux through the coil in Wb.",
+      "answer": 0.0012000000000000001,
+      "unit": "Wb",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "A = 0.080 × 0.050 = 4.0 × 10⁻³ m²",
+        "Φ = B A cos θ with θ = 0°, so cos θ = 1",
+        "Φ = 0.30 × 4.0 × 10⁻³ = 1.2 × 10⁻³ Wb"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert centimetres to metres and find the area.",
+        "Which angle is cos θ using: the angle to the plane or to the normal?"
+      ],
+      "why": "Convert the dimensions to metres before multiplying. The field is perpendicular to the plane, so the normal is along the field and cos θ = 1."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-06",
+      "type": "numeric",
+      "q": "A coil of 250 turns has a cross-sectional area of 3.0 × 10⁻³ m². It sits in a uniform magnetic field perpendicular to its plane. The flux density falls uniformly from 0.80 T to 0.20 T in 0.15 s. Calculate the magnitude of the e.m.f. induced in the coil.",
+      "answer": 3.000000000000001,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Change in flux density = 0.80 − 0.20 = 0.60 T",
+        "Change in flux linkage = N A ΔB = 250 × 3.0 × 10⁻³ × 0.60 = 0.45 Wb",
+        "ε = Δ(N Φ) ÷ Δt = 0.45 ÷ 0.15",
+        "ε = 3.0 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the change in flux linkage, remembering the number of turns.",
+        "Divide by the time taken."
+      ],
+      "why": "The e.m.f. is the rate of change of flux linkage, including the number of turns. Forgetting N gives 0.012 V."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-07",
+      "type": "numeric",
+      "q": "A train axle of length 1.4 m is horizontal and at right angles to the direction of travel. The train moves at 108 km h⁻¹ along a level track. The vertical component of the Earth's magnetic flux density is 4.5 × 10⁻⁵ T. Calculate the e.m.f. induced between the ends of the axle in millivolts.",
+      "answer": 1.89,
+      "unit": "mV",
+      "units": [
+        "mV"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "v = 108 km h⁻¹ = 108 ÷ 3.6 = 30 m s⁻¹",
+        "ε = B L v = 4.5 × 10⁻⁵ × 1.4 × 30",
+        "ε = 1.9 × 10⁻³ V = 1.9 mV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 108 km h⁻¹ into m s⁻¹.",
+        "Use ε = B L v and convert volts to millivolts."
+      ],
+      "why": "Convert the speed to m s⁻¹ first (divide km h⁻¹ by 3.6). The axle cuts the vertical field lines at right angles, so the full speed is used in ε = B L v."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-08",
+      "type": "numeric",
+      "q": "A generator coil has 120 turns, each of area 6.0 × 10⁻³ m². It rotates at 1500 revolutions per minute in a uniform magnetic field of flux density 0.080 T. Calculate the peak e.m.f. produced.",
+      "answer": 9.047786842338605,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "f = 1500 ÷ 60 = 25 Hz",
+        "ω = 2π f = 2π × 25 = 157.1 rad s⁻¹",
+        "ε₀ = N B A ω = 120 × 0.080 × 6.0 × 10⁻³ × ω",
+        "ε₀ = 9.05 V"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the frequency in hertz, then the angular speed.",
+        "Use ε₀ = N B A ω."
+      ],
+      "why": "Convert revolutions per minute to revolutions per second and then to ω in rad s⁻¹. Using 1500 directly gives a result 60 × 2π too large."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-09",
+      "type": "numeric",
+      "q": "An ideal transformer has 1840 turns on its primary coil, connected to a 230 V a.c. supply. The secondary coil supplies 12 V and a current of 2.5 A to a lamp. Calculate the current in the primary coil in milliamperes.",
+      "answer": 130.43478260869566,
+      "unit": "mA",
+      "units": [
+        "mA"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "For an ideal transformer, power in = power out: Vp Ip = Vs Is",
+        "Ip = Vs Is ÷ Vp = (12 × 2.5) ÷ 230",
+        "Ip = 0.130 A = 130 mA"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the power delivered to the lamp?",
+        "For an ideal transformer, the power in the primary is the same."
+      ],
+      "why": "The ideal transformer has equal input and output power, 30 W here. The primary voltage is much higher, so its current is much smaller. The number of turns is not needed for the current, because the power equation is enough."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-10",
+      "type": "short",
+      "q": "A student pushes a bar magnet into a coil that is connected to a resistor. Use Lenz's law and the principle of conservation of energy to explain why the student has to do work.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The changing flux linkage induces a current in the coil.",
+          "any": [
+            "induced",
+            "current",
+            "e.m.f.",
+            "emf"
+          ]
+        },
+        {
+          "text": "By Lenz's law the current produces a magnetic field (a force) that opposes the motion of the magnet.",
+          "any": [
+            "oppose",
+            "opposes",
+            "opposing",
+            "repel",
+            "resist"
+          ]
+        },
+        {
+          "text": "The work done against this force is transferred as electrical energy and dissipated as heat in the circuit (conservation of energy).",
+          "any": [
+            "conservation",
+            "heat",
+            "thermal",
+            "electrical energy",
+            "work done",
+            "energy"
+          ]
+        }
+      ],
+      "model": "As the magnet enters, the flux linkage through the coil changes and an e.m.f. drives a current. By Lenz's law the current's magnetic field opposes the change, so the coil repels the approaching magnet. The student does work against this force and the energy is transferred to the circuit and dissipated as heat in the resistor, so energy is conserved.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners want three links: induced current, force opposing the motion, and the energy transfer. The usual weak answer states that the coil 'resists' the magnet without saying why work is needed or where the energy goes."
+    },
+    {
+      "id": "phy-a2-electromagnetic-induction-laws-11",
+      "type": "short",
+      "q": "A strong magnet dropped down a vertical copper tube takes much longer to reach the bottom than the same magnet falling through the air outside the tube. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The moving magnet causes a changing flux through the wall of the tube, which induces an e.m.f. and eddy currents in the copper.",
+          "any": [
+            "eddy",
+            "induced",
+            "e.m.f.",
+            "emf",
+            "changing flux",
+            "current"
+          ]
+        },
+        {
+          "text": "By Lenz's law the eddy currents produce a magnetic force on the magnet that opposes its motion (acts upwards).",
+          "any": [
+            "oppose",
+            "opposes",
+            "upward",
+            "upwards",
+            "opposing",
+            "resist"
+          ]
+        },
+        {
+          "text": "The upward force reduces the acceleration (the magnet reaches a terminal speed), and the lost gravitational potential energy becomes thermal energy in the tube.",
+          "any": [
+            "terminal",
+            "slower",
+            "acceleration",
+            "thermal",
+            "heat",
+            "heating",
+            "energy"
+          ]
+        }
+      ],
+      "model": "The falling magnet changes the flux through the copper wall, inducing eddy currents. By Lenz's law these currents produce a force on the magnet that opposes its motion, acting upwards. This force reduces the acceleration and the magnet reaches a low terminal speed. The gravitational potential energy it loses is transferred as thermal energy to the tube.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: eddy currents are induced, the force opposes the motion (Lenz), and the result for the fall (slower, lost energy appears as heat). Do not say that the tube is magnetic; copper is not attracted by magnets."
+    }
+  ]
+}

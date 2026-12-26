@@ -1,0 +1,848 @@
+{
+ "subject": "chemistry",
+ "note": "One entry per concept. Concepts are board-neutral: syllabus files in syllabi/ point at these ids. Each concept is written once at one depth: igcse (Cambridge IGCSE and O Level, Edexcel GCSE and International GCSE), as (Cambridge AS, Edexcel IAS) or a2 (Cambridge A2, Edexcel IAL Units 4-6).",
+ "concepts": [
+  {
+   "id": "states-of-matter",
+   "level": "igcse",
+   "title": "States of matter and changes of state",
+   "lab": "states",
+   "scope": "Solid, liquid, gas: particle arrangement, spacing, motion and energy; melting, freezing, boiling, evaporation, condensation, sublimation; heating and cooling curves and what the flat parts mean; physical vs chemical change."
+  },
+  {
+   "id": "gas-behaviour",
+   "level": "igcse",
+   "title": "Gases: temperature, pressure and volume",
+   "lab": "gas",
+   "scope": "Kinetic particle explanation of gas pressure; effect of temperature and of volume on pressure; effect of temperature on volume at constant pressure; qualitative only plus simple proportional reasoning."
+  },
+  {
+   "id": "diffusion",
+   "level": "igcse",
+   "title": "Diffusion",
+   "lab": "states",
+   "scope": "Diffusion in gases and liquids, evidence (bromine, ammonia and hydrogen chloride in a tube), effect of temperature and of relative molecular mass on rate, why the ring forms nearer the heavier gas."
+  },
+  {
+   "id": "elements-compounds-mixtures",
+   "level": "igcse",
+   "title": "Elements, compounds and mixtures",
+   "scope": "Definitions with particle diagrams, properties of mixtures vs compounds, symbols, how mixtures are separated vs how compounds are broken down, solutions (solvent, solute, solution, saturated)."
+  },
+  {
+   "id": "separation-methods",
+   "level": "igcse",
+   "title": "Separation and purification methods",
+   "scope": "Filtration, crystallisation, evaporation, simple and fractional distillation, separating funnel; choosing a method from solubility and boiling point data; criteria of purity (sharp melting point, fixed boiling point) and why impurities lower melting point and raise boiling point."
+  },
+  {
+   "id": "chromatography",
+   "level": "igcse",
+   "title": "Paper chromatography and Rf values",
+   "scope": "Method, baseline in pencil, solvent below baseline, why spots separate, interpreting chromatograms (pure vs mixture, identifying with known samples), Rf = distance moved by spot / distance moved by solvent, locating agents for colourless substances."
+  },
+  {
+   "id": "atomic-structure",
+   "level": "igcse",
+   "title": "Atomic structure",
+   "scope": "Protons, neutrons, electrons: relative mass and charge, nuclear model and how it developed (Dalton, Thomson, Rutherford gold foil, Bohr, Chadwick), proton number, nucleon number, calculating particles in atoms and ions, nuclide notation."
+  },
+  {
+   "id": "electron-arrangement-periodic-table",
+   "level": "igcse",
+   "title": "Electron arrangement and the Periodic Table",
+   "scope": "Writing electron arrangements for the first 20 elements, outer electrons and group number, number of shells and period number, noble gas full shells, the order of the table (proton number) and Mendeleev's gaps, metals vs non-metals across a period."
+  },
+  {
+   "id": "isotopes-and-ram",
+   "level": "igcse",
+   "title": "Isotopes and relative atomic mass",
+   "scope": "Isotope definition, identical chemical properties vs different physical properties, uses (carbon-14 dating, medical tracers), relative atomic mass from isotope abundances, calculating Ar (e.g. chlorine, copper, magnesium, boron)."
+  },
+  {
+   "id": "ionic-bonding",
+   "level": "igcse",
+   "title": "Ions and ionic bonding",
+   "scope": "Electron transfer, ion charges from group number, writing formulae of ionic compounds, dot-and-cross diagrams for NaCl, MgO, MgCl2, CaF2, Na2O, giant ionic lattice, properties (high melting point, conducts molten/dissolved not solid, brittle, often soluble) explained."
+  },
+  {
+   "id": "covalent-bonding",
+   "level": "igcse",
+   "title": "Covalent bonding and simple molecules",
+   "scope": "Shared pair, dot-and-cross diagrams (H2, Cl2, H2O, NH3, CH4, HCl, CO2, N2, O2, C2H4, methanol), single/double/triple bonds, why simple molecular substances have low melting points (weak intermolecular forces, strong covalent bonds do not break), do not conduct.",
+   "lab": "molecule"
+  },
+  {
+   "id": "giant-covalent-structures",
+   "level": "igcse",
+   "title": "Giant covalent structures",
+   "scope": "Diamond, graphite, silicon(IV) oxide, graphene and fullerenes at IGCSE depth: structure, bonding, hardness, conductivity, lubricant, uses linked to structure; compare with simple molecular and ionic substances."
+  },
+  {
+   "id": "metallic-bonding",
+   "level": "igcse",
+   "title": "Metallic bonding",
+   "scope": "Lattice of positive ions in a sea of delocalised electrons, electrical and thermal conductivity, malleability and ductility, high melting points, why alloys are harder (distorted layers)."
+  },
+  {
+   "id": "formulae-and-equations",
+   "level": "igcse",
+   "title": "Chemical formulae and balanced equations",
+   "scope": "Writing formulae using valency/ion charges and common ions (including nitrate, sulfate, carbonate, hydroxide, ammonium), word equations, balancing symbol equations, state symbols, conservation of mass."
+  },
+  {
+   "id": "ionic-equations",
+   "level": "igcse",
+   "title": "Ionic equations",
+   "scope": "Spectator ions, writing ionic equations for precipitation, neutralisation, displacement and acid-carbonate reactions, balancing charge, from full equation to ionic equation."
+  },
+  {
+   "id": "relative-masses",
+   "level": "igcse",
+   "title": "Relative atomic, molecular and formula mass",
+   "scope": "Ar from the Periodic Table, Mr of molecules, Mr of ionic compounds including brackets and hydrated salts, percentage by mass of an element in a compound."
+  },
+  {
+   "id": "mole-and-mass",
+   "level": "igcse",
+   "title": "The mole and calculations with mass",
+   "scope": "Avogadro constant, n = m / Mr, number of particles, converting between mass, moles and particles, molar mass units g/mol, worked examples including ionic compounds and diatomic elements.",
+   "calc": true
+  },
+  {
+   "id": "gas-volumes",
+   "level": "igcse",
+   "title": "Molar gas volume",
+   "scope": "1 mol gas = 24 dm3 at room temperature and pressure, V = n x 24, converting between cm3 and dm3, gas volumes from masses and equations, Avogadro's law for reacting gas volumes.",
+   "calc": true
+  },
+  {
+   "id": "solution-concentration",
+   "level": "igcse",
+   "title": "Concentration of solutions",
+   "scope": "mol/dm3 and g/dm3, c = n / V, converting between the two, volumes in cm3, dilution, making a standard solution outline.",
+   "calc": true
+  },
+  {
+   "id": "reacting-masses",
+   "level": "igcse",
+   "title": "Reacting masses from equations",
+   "scope": "Mole ratios from balanced equations, calculating mass of product or reactant, conservation of mass (mass change when gas is lost or gained), scaling to kg and tonnes.",
+   "calc": true
+  },
+  {
+   "id": "limiting-reagents",
+   "level": "igcse",
+   "title": "Limiting reagents",
+   "scope": "Identifying the limiting reagent from masses or moles, the reactant in excess, calculating product from the limiting reagent, excess remaining.",
+   "calc": true
+  },
+  {
+   "id": "empirical-molecular-formulae",
+   "level": "igcse",
+   "title": "Empirical and molecular formulae",
+   "scope": "Empirical formula from masses or percentages, molecular formula from empirical formula and Mr, combustion data of hydrocarbons, formula of a hydrated salt from mass loss.",
+   "calc": true
+  },
+  {
+   "id": "yield-purity-atom-economy",
+   "level": "igcse",
+   "title": "Percentage yield, purity and atom economy",
+   "scope": "Percentage yield = actual/theoretical x 100, why yields are below 100%, percentage purity, atom economy = Mr desired / sum Mr all products x 100, why high atom economy matters (sustainability).",
+   "calc": true
+  },
+  {
+   "id": "titration-calculations",
+   "level": "igcse",
+   "title": "Titration calculations",
+   "lab": "titration",
+   "scope": "Using n = c x V in titrations of acid and alkali (1:1 and 1:2 ratios), finding the concentration of an unknown, from cm3 to dm3, average of concordant titres, answers in mol/dm3 and g/dm3.",
+   "calc": true
+  },
+  {
+   "id": "electrolysis-molten",
+   "level": "igcse",
+   "title": "Electrolysis of molten compounds",
+   "scope": "Electrolyte, electrodes (inert), anode/cathode, why ions must be free to move, products at each electrode for molten PbBr2, NaCl, Al2O3, half-equations with electrons, oxidation at anode and reduction at cathode (OIL RIG)."
+  },
+  {
+   "id": "electrolysis-aqueous",
+   "level": "igcse",
+   "title": "Electrolysis of aqueous solutions and its uses",
+   "scope": "Rules for which ion is discharged (reactivity series for cations, halide vs hydroxide for anions), electrolysis of brine, copper(II) sulfate with inert and copper electrodes, dilute sulfuric acid; electroplating, refining copper; half-equations."
+  },
+  {
+   "id": "cells-and-fuel-cells",
+   "level": "igcse",
+   "title": "Simple cells and hydrogen fuel cells",
+   "scope": "Simple chemical cell from two metals and an electrolyte, factors affecting voltage (metals further apart in reactivity series), hydrogen-oxygen fuel cell reaction and half-equations, advantages and disadvantages vs petrol engines and rechargeable batteries."
+  },
+  {
+   "id": "exothermic-endothermic",
+   "level": "igcse",
+   "title": "Exothermic and endothermic reactions",
+   "scope": "Energy transfer to/from surroundings, temperature change, examples (combustion, neutralisation, thermal decomposition, photosynthesis), reaction profile diagrams, activation energy, effect of a catalyst on the profile, simple calorimetry with Q = mc deltaT at Cambridge supplement/Edexcel higher level."
+  },
+  {
+   "id": "bond-energy-calculations",
+   "level": "igcse",
+   "title": "Bond energy calculations",
+   "scope": "Bond breaking endothermic, bond making exothermic, calculating overall energy change from bond energies (H2 + Cl2, CH4 + 2O2, N2 + 3H2), sign conventions, link to exo/endothermic."
+  },
+  {
+   "id": "physical-chemical-changes",
+   "level": "igcse",
+   "title": "Physical and chemical changes",
+   "scope": "Evidence for a chemical change (new substance, temperature change, gas, colour change, precipitate), reversible physical changes vs generally irreversible chemical changes, examples, thermal decomposition, conservation of mass in both."
+  },
+  {
+   "id": "rate-collision-theory",
+   "level": "igcse",
+   "title": "Rates of reaction and collision theory",
+   "lab": "rate",
+   "scope": "Collision theory, activation energy, effect of concentration, pressure of gases, temperature, surface area/particle size and catalysts on rate explained with collisions, catalysts lower activation energy and are not used up, explosive dust."
+  },
+  {
+   "id": "rate-experiments",
+   "level": "igcse",
+   "title": "Measuring and interpreting rates",
+   "lab": "rate",
+   "scope": "Methods: gas syringe, mass loss on a balance, disappearing cross, colour change; plotting volume vs time, reading gradient and steepness, comparing curves, rate = quantity/time, calculating a mean rate, why a curve flattens, choosing a method."
+  },
+  {
+   "id": "reversible-reactions",
+   "level": "igcse",
+   "title": "Reversible reactions and dynamic equilibrium",
+   "scope": "Reversible reactions, examples (hydrated copper sulfate, ammonium chloride, NO2/N2O4), closed system, dynamic equilibrium, rates equal, concentrations constant, effect of changing concentration, pressure and temperature (Le Chatelier) qualitatively, effect of catalyst."
+  },
+  {
+   "id": "industrial-processes",
+   "level": "igcse",
+   "title": "Industrial equilibria: Haber and Contact processes",
+   "scope": "Haber process conditions (450 C, 200 atm, iron catalyst) with compromise between yield, rate and cost, recycling unreacted gases; Contact process stages and conditions (V2O5, 450 C, 2 atm), making sulfuric acid; reasoning about conditions from equilibrium and rate."
+  },
+  {
+   "id": "redox-basics",
+   "level": "igcse",
+   "title": "Oxidation, reduction and redox",
+   "scope": "Oxidation and reduction as gain/loss of oxygen, loss/gain of electrons, oxidation numbers at IGCSE level, identifying oxidised/reduced species, oxidising and reducing agents, tests with acidified potassium manganate(VII) and potassium iodide."
+  },
+  {
+   "id": "acids-bases-ph",
+   "level": "igcse",
+   "title": "Acids, bases, pH and indicators",
+   "lab": "ph",
+   "scope": "Acid as H+ donor, base as H+ acceptor, alkali, pH scale and universal indicator colours, litmus/methyl orange/phenolphthalein, strong vs weak acids by degree of ionisation (not concentration), concentration vs strength, ethanoic vs hydrochloric acid."
+  },
+  {
+   "id": "acid-reactions",
+   "level": "igcse",
+   "title": "Reactions of acids and neutralisation",
+   "lab": "ph",
+   "scope": "Acid + metal, + base/alkali, + metal carbonate, word and symbol equations, neutralisation as H+ + OH- -> H2O, uses of neutralisation (indigestion, soil, waste), naming salts (chlorides, sulfates, nitrates)."
+  },
+  {
+   "id": "oxides",
+   "level": "igcse",
+   "title": "Acidic, basic and amphoteric oxides",
+   "scope": "Metal oxides basic, non-metal oxides acidic, amphoteric ZnO and Al2O3 reacting with both acids and alkalis, reactions of CO2, SO2, CaO, MgO with water, acid and alkali, classification from reactions."
+  },
+  {
+   "id": "salt-preparation",
+   "level": "igcse",
+   "title": "Preparing salts",
+   "scope": "Soluble salt from excess insoluble solid + acid (filter, evaporate, crystallise), from alkali by titration, insoluble salt by precipitation, choosing method from solubility rules, step-by-step method and reasons for each step."
+  },
+  {
+   "id": "solubility-hydrated-salts",
+   "level": "igcse",
+   "title": "Solubility rules and hydrated salts",
+   "scope": "Solubility rules for common salts (nitrates, Group I, chlorides, sulfates, carbonates, hydroxides), precipitation reactions, hydrated vs anhydrous (CuSO4.5H2O, CoCl2), water of crystallisation, colour changes as tests for water, calculating x in a hydrated salt."
+  },
+  {
+   "id": "periodic-trends",
+   "level": "igcse",
+   "title": "Periodic trends and group properties",
+   "scope": "Groups and periods, change from metal to non-metal across a period, group similarities due to outer electrons, trends down a group, predicting properties of unfamiliar elements in a group, how the table is arranged."
+  },
+  {
+   "id": "group-1-alkali-metals",
+   "level": "igcse",
+   "title": "Group I: the alkali metals",
+   "scope": "Lithium, sodium, potassium: properties (soft, low density, low melting point), reactions with water and oxygen/chlorine, increasing reactivity down the group and why (outer electron further, lost more easily), predicting Rb and Cs."
+  },
+  {
+   "id": "group-7-halogens",
+   "level": "igcse",
+   "title": "Group VII: the halogens",
+   "scope": "Chlorine, bromine, iodine: colours and states, diatomic molecules, trend in melting/boiling point, displacement reactions and what they show about reactivity, decreasing reactivity down the group and why, uses."
+  },
+  {
+   "id": "transition-elements",
+   "level": "igcse",
+   "title": "Transition elements",
+   "scope": "Typical properties (high density, high melting point, coloured compounds, variable oxidation states, catalysts) vs Group I metals, examples of catalytic uses (iron in Haber, MnO2, nickel), colours of Cu2+, Fe2+, Fe3+ compounds."
+  },
+  {
+   "id": "noble-gases",
+   "level": "igcse",
+   "title": "Noble gases",
+   "scope": "Full outer shells and unreactivity, monatomic, uses (helium in balloons, argon in lamps and welding, neon in signs), trends in boiling point, why they exist as single atoms."
+  },
+  {
+   "id": "metal-properties-alloys",
+   "level": "igcse",
+   "title": "Properties and uses of metals; alloys",
+   "scope": "Physical properties of metals vs non-metals, uses linked to properties (copper wiring, aluminium aircraft, steel), alloys (brass, bronze, stainless steel, mild steel) and why alloys are harder, with layer diagrams."
+  },
+  {
+   "id": "reactivity-series",
+   "level": "igcse",
+   "title": "The reactivity series and displacement",
+   "scope": "Order K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au; reactions with water, steam and dilute acid; displacement reactions of metals and thermite; metals forming positive ions; reactivity and stability of oxides, thermal decomposition of carbonates and hydroxides."
+  },
+  {
+   "id": "corrosion",
+   "level": "igcse",
+   "title": "Rusting and corrosion prevention",
+   "scope": "Rusting needs oxygen and water, experiment tubes, barrier methods (paint, oil, plastic, galvanising), sacrificial protection with zinc/magnesium, why galvanised iron is protected even when scratched, tin plating, corrosion of aluminium."
+  },
+  {
+   "id": "metal-extraction",
+   "level": "igcse",
+   "title": "Extraction of metals",
+   "scope": "Link between reactivity and extraction method, carbon reduction vs electrolysis, blast furnace for iron (reactions in order, slag), electrolysis of aluminium oxide in molten cryolite (anode burns), recycling metals."
+  },
+  {
+   "id": "water-treatment",
+   "level": "igcse",
+   "title": "Water: tests and treatment",
+   "scope": "Chemical tests for water (cobalt chloride, anhydrous copper sulfate), tests for purity, potable water treatment (screening, sedimentation, filtration, chlorination), dissolved substances, distillation of seawater."
+  },
+  {
+   "id": "fertilisers",
+   "level": "igcse",
+   "title": "Fertilisers",
+   "scope": "N, P, K needed by plants, NPK fertilisers, ammonium salts and nitrates (ammonium nitrate, ammonium sulfate, urea, potassium nitrate), making ammonium salts by neutralisation, eutrophication, calculating percentage nitrogen."
+  },
+  {
+   "id": "air-and-pollution",
+   "level": "igcse",
+   "title": "Air quality and pollutants",
+   "scope": "Composition of dry air, pollutants CO, SO2, nitrogen oxides, unburnt hydrocarbons and particulates: sources, effects, how acid rain forms, catalytic converters with equations, reducing pollutants, evolution of the atmosphere (Edexcel GCSE)."
+  },
+  {
+   "id": "greenhouse-climate",
+   "level": "igcse",
+   "title": "Greenhouse gases and climate change",
+   "scope": "Carbon dioxide and methane sources and sinks, greenhouse effect mechanism, evidence and effects of climate change, photosynthesis and the carbon cycle, ways to reduce emissions, carbon neutrality."
+  },
+  {
+   "id": "homologous-series",
+   "level": "igcse",
+   "title": "Homologous series and functional groups",
+   "scope": "Features of a homologous series (same functional group, general formula, similar chemical properties, trend in physical properties), alkanes, alkenes, alcohols, carboxylic acids, displayed/structural/molecular/general formulae, saturated vs unsaturated."
+  },
+  {
+   "id": "organic-naming-isomers",
+   "level": "igcse",
+   "title": "Naming organic compounds and structural isomers",
+   "scope": "IUPAC names up to C4 (alkanes, alkenes, alcohols, carboxylic acids, esters), drawing displayed formulae from names, structural isomers of C4H10, C4H8, C4H9OH, C5H12, recognising isomers.",
+   "lab": "molecule"
+  },
+  {
+   "id": "crude-oil-fuels",
+   "level": "igcse",
+   "title": "Crude oil, fuels and combustion",
+   "scope": "Crude oil as mixture of hydrocarbons, fractional distillation: fractions and uses, trends in chain length vs boiling point, viscosity, flammability; complete and incomplete combustion equations, products (CO, C), fuels and the problems with fossil fuels."
+  },
+  {
+   "id": "alkanes",
+   "level": "igcse",
+   "title": "Alkanes",
+   "scope": "General formula CnH2n+2, saturated, unreactive, combustion, substitution with chlorine/bromine in UV light (equations for methane), trends in boiling point, uses as fuels.",
+   "lab": "molecule"
+  },
+  {
+   "id": "alkenes-cracking",
+   "level": "igcse",
+   "title": "Alkenes and cracking",
+   "scope": "General formula CnH2n, C=C, cracking (thermal and catalytic) of larger alkanes to alkenes and shorter alkanes, why cracking is done, addition reactions with hydrogen, steam, bromine, bromine water test for unsaturation, uses of alkenes."
+  },
+  {
+   "id": "alcohols",
+   "level": "igcse",
+   "title": "Alcohols and ethanol",
+   "scope": "Alcohol functional group and naming (methanol to butanol), combustion, ethanol by fermentation (conditions, equation) and by hydration of ethene (conditions, equation), compare the two methods, uses, oxidation of ethanol to ethanoic acid."
+  },
+  {
+   "id": "carboxylic-acids-esters",
+   "level": "igcse",
+   "title": "Carboxylic acids and esters",
+   "scope": "Functional group, naming (methanoic to butanoic), weak acid reactions with metals, bases and carbonates, ethanoic acid from ethanol oxidation, esterification (acid + alcohol with acid catalyst), naming esters, ester uses."
+  },
+  {
+   "id": "polymers",
+   "level": "igcse",
+   "title": "Polymers: addition and condensation",
+   "scope": "Monomers and repeat units, addition polymerisation of alkenes (poly(ethene), poly(propene), PVC, PTFE), condensation polymers (nylon, PET, polyamides/polyesters, with small molecule lost), drawing repeat units, problems of plastic disposal, biodegradability."
+  },
+  {
+   "id": "apparatus-measurements",
+   "level": "igcse",
+   "title": "Apparatus, measurements and laboratory safety",
+   "scope": "Choosing and reading apparatus (burette, pipette, measuring cylinder, thermometer, balance, gas syringe), accuracy and precision, reading to the right number of decimal places, hazard symbols, risk assessment (Edexcel GCSE 0.x), heating safely."
+  },
+  {
+   "id": "titration-procedure",
+   "level": "igcse",
+   "title": "Acid-base titration: method",
+   "lab": "titration",
+   "scope": "Step-by-step method with burette, pipette, indicator and end point, rinsing, rough titre then accurate titres, concordant results, reading the meniscus, choosing an indicator, errors and improvements."
+  },
+  {
+   "id": "tests-for-ions-and-gases",
+   "level": "igcse",
+   "title": "Tests for ions and gases",
+   "scope": "Cations (Al3+, Ca2+, Cu2+, Fe2+, Fe3+, Zn2+, NH4+ with NaOH(aq)/ammonia, flame tests Li+ Na+ K+ Ca2+ Cu2+), anions (Cl-, Br-, I- with acidified silver nitrate, SO4 2- with barium, CO3 2- with acid, NO3- with aluminium/NaOH), gases (H2, O2, CO2, NH3, Cl2), precipitate colours and conclusions."
+  },
+  {
+   "id": "practical-skills",
+   "level": "igcse",
+   "title": "Practical skills: planning, results and evaluation",
+   "scope": "Paper 5/6 skills: identifying variables (independent, dependent, control), planning a fair test, designing results tables, plotting graphs with best fit lines, drawing conclusions, evaluating errors and suggesting improvements, safety."
+  },
+  {
+   "id": "nanoparticles",
+   "level": "igcse",
+   "title": "Nanoparticles and surface area",
+   "scope": "Surface area to volume ratio, nanoparticle sizes, properties differing from bulk, uses (sun cream, catalysts, medicine, fabrics), risks and unknowns (Edexcel GCSE 9.35-9.39C)."
+  },
+  {
+   "id": "as-atomic-structure",
+   "level": "as",
+   "title": "Atomic structure, isotopes and particles",
+   "scope": "Protons, neutrons, electrons: relative charge and mass, atomic radius, ionic radius trends, isotopes and relative isotopic mass, deflection of beams in electric fields (qualitative: e/m), nuclear symbols."
+  },
+  {
+   "id": "as-orbitals-electron-configuration",
+   "level": "as",
+   "title": "Orbitals and electron configuration",
+   "scope": "Principal quantum shells, s p d subshells and orbital shapes, orbital capacities, filling order (Aufbau, Hund, Pauli), configurations of atoms and ions up to Z=36 including Cr and Cu exceptions, electron-in-box diagrams, s/p/d-block."
+  },
+  {
+   "id": "as-ionisation-energy",
+   "level": "as",
+   "title": "Ionisation energy",
+   "scope": "Definition of first and successive ionisation energies with equations, trends across period 3 and down groups with explanations (shielding, nuclear charge, distance, sub-shell dips B/Al and O/S), using successive IEs to deduce group, graphs of log IE."
+  },
+  {
+   "id": "as-mole-formulae-equations",
+   "level": "as",
+   "title": "Formulae, equations and amount of substance",
+   "scope": "Relative masses at AS depth, mole calculations with mass, Avogadro constant, empirical and molecular formulae, combustion analysis, balancing equations including ionic equations with state symbols, reacting masses and gas volumes, hydrated salts.",
+   "calc": true
+  },
+  {
+   "id": "as-solutions-and-gases",
+   "level": "as",
+   "title": "Concentration, titration and gas calculations",
+   "scope": "Concentration in mol/dm3 and g/dm3, titration calculations including 1:2 ratios and back titrations, mole of gas at rtp (24 dm3), Avogadro's law, volume of gas from equations, serial dilution.",
+   "calc": true
+  },
+  {
+   "id": "as-yield-atom-economy",
+   "level": "as",
+   "title": "Percentage yield, purity and atom economy",
+   "scope": "Percentage yield including multi-step, percentage purity from titration, atom economy with Mr of desired/all products, link to green chemistry and waste, why actual yield is less than theoretical.",
+   "calc": true
+  },
+  {
+   "id": "as-electronegativity-polarity",
+   "level": "as",
+   "title": "Electronegativity and bond polarity",
+   "scope": "Definition, Pauling scale trends across period and down group, polar covalent bonds and dipoles, ionic-covalent continuum, polar and non-polar molecules from shape and vector sum of dipoles."
+  },
+  {
+   "id": "as-covalent-coordinate-bonding",
+   "level": "as",
+   "title": "Covalent and coordinate bonding",
+   "scope": "Sigma and pi bonds from orbital overlap, double and triple bonds, dative covalent bonds (NH4+, H3O+, Al2Cl6, BF3.NH3), bond length, bond energy and bond strength trends, dot-and-cross diagrams including expanded octets (PCl5, SF6)."
+  },
+  {
+   "id": "as-shapes-vsepr",
+   "level": "as",
+   "title": "Molecular shapes and bond angles",
+   "scope": "Electron-pair repulsion theory: lone pair vs bonding pair repulsion, shapes and bond angles for 2-6 electron pairs (linear, trigonal planar, tetrahedral, trigonal pyramidal, bent, trigonal bipyramidal, octahedral, square planar not required), predicting shapes of molecules and ions (CH4, NH3, H2O, BF3, CO2, SF6, PCl5, NH4+).",
+   "lab": "molecule"
+  },
+  {
+   "id": "as-intermolecular-forces",
+   "level": "as",
+   "title": "Intermolecular forces",
+   "scope": "Instantaneous dipole-induced dipole (London) forces, permanent dipole-dipole, hydrogen bonding (conditions, anomalous properties of water, ice less dense, HF/NH3/H2O boiling points), effect on melting/boiling points and solubility, comparing strengths with covalent bonds."
+  },
+  {
+   "id": "as-structure-properties",
+   "level": "as",
+   "title": "Structure and properties of solids",
+   "scope": "Giant ionic, giant covalent, simple molecular and giant metallic lattices (NaCl, diamond, graphite, SiO2, iodine, ice, metals): arrangement, bonding, melting point, electrical conductivity, solubility, hardness; predicting properties from structure; graphene."
+  },
+  {
+   "id": "as-ideal-gases",
+   "level": "as",
+   "title": "Ideal gases and real gas behaviour",
+   "scope": "pV = nRT with unit conversion (Pa, m3, K, R = 8.31), finding Mr from gas data, kinetic theory assumptions, why real gases deviate (intermolecular forces, finite molecule volume), conditions where gases are most ideal, pressure-volume and temperature changes.",
+   "calc": true,
+   "lab": "gas"
+  },
+  {
+   "id": "as-enthalpy-changes",
+   "level": "as",
+   "title": "Enthalpy changes and calorimetry",
+   "scope": "Exothermic/endothermic, enthalpy profile diagrams, standard conditions and definitions of standard enthalpy of reaction, formation, combustion, neutralisation, atomisation; q = mc deltaT calorimetry experiments for combustion and solution, sources of error, calculating delta H per mole.",
+   "calc": true
+  },
+  {
+   "id": "as-hess-law",
+   "level": "as",
+   "title": "Hess's law",
+   "scope": "Hess's law statement, energy cycles from enthalpies of formation and combustion, calculating enthalpies from cycles and from formation data, indirect determination (e.g. decomposition of carbonates, hydration), arrows direction and sign.",
+   "calc": true
+  },
+  {
+   "id": "as-bond-enthalpies",
+   "level": "as",
+   "title": "Bond enthalpies",
+   "scope": "Mean bond enthalpy definition, calculating enthalpy change from bond enthalpies, comparison with Hess cycles from formation data and why they differ (mean values, gaseous states), bond breaking/forming and enthalpy profile.",
+   "calc": true
+  },
+  {
+   "id": "as-redox",
+   "level": "as",
+   "title": "Redox and oxidation numbers",
+   "scope": "Oxidation number rules, assigning numbers in compounds and ions, redox as electron transfer and change in oxidation number, oxidising and reducing agents, constructing half-equations and full redox equations, disproportionation, naming with oxidation numbers (iron(III))."
+  },
+  {
+   "id": "as-equilibria",
+   "level": "as",
+   "title": "Chemical equilibrium and Le Chatelier's principle",
+   "scope": "Dynamic equilibrium conditions, Le Chatelier's principle for changes in concentration, pressure, temperature and catalyst; industrial applications (Haber, Contact), choosing compromise conditions."
+  },
+  {
+   "id": "as-equilibrium-constants",
+   "level": "as",
+   "title": "Kc and Kp",
+   "scope": "Writing Kc and Kp expressions with units, equilibrium calculations using ICE tables, partial pressures and mole fractions, effect of temperature on K (not pressure/concentration/catalyst), homogeneous equilibria.",
+   "calc": true
+  },
+  {
+   "id": "as-acids-bases-bronsted",
+   "level": "as",
+   "title": "Bronsted-Lowry acids and bases",
+   "scope": "Proton donors/acceptors, conjugate acid-base pairs, strong vs weak acids and bases, neutralisation, amphoteric species, indicators and pH introduced, reactions of acids with metals/carbonates/bases."
+  },
+  {
+   "id": "as-kinetics",
+   "level": "as",
+   "title": "Reaction kinetics: collision theory and Boltzmann distributions",
+   "scope": "Rate definition and measuring methods, collision theory (frequency and energy, orientation), Boltzmann distribution curves for temperature and catalysts, activation energy, effect of concentration/pressure/surface area, catalysts providing alternative pathway, homogeneous/heterogeneous.",
+   "lab": "rate"
+  },
+  {
+   "id": "as-period-3",
+   "level": "as",
+   "title": "Period 3 elements and their compounds",
+   "scope": "Trends in physical properties across Na-Ar (melting point, electrical conductivity, structure), reactions of Na, Mg with water, reactions of period 3 elements with oxygen, oxides (structure, bonding, reaction with water and acid/alkali: Na2O, MgO, Al2O3, SiO2, P4O10, SO2/SO3), chlorides and their reaction with water."
+  },
+  {
+   "id": "as-group-2",
+   "level": "as",
+   "title": "Group 2 elements and compounds",
+   "scope": "Reactions of Mg, Ca, Sr, Ba with oxygen, water and dilute acid, trend in reactivity down the group explained by ionisation energy, oxides and hydroxides with water and acids, solubility of hydroxides and sulfates, uses (limewater, antacids, flue gas desulfurisation)."
+  },
+  {
+   "id": "as-group-17",
+   "level": "as",
+   "title": "Group 17: the halogens and halides",
+   "scope": "Physical trends (colour, state, volatility, bond enthalpy), displacement reactions as redox, chlorine with water and sodium hydroxide (disproportionation), hydrogen halides (thermal stability, reaction with conc. H2SO4 showing reducing power of halides), tests for halide ions with silver nitrate and ammonia."
+  },
+  {
+   "id": "as-nitrogen-sulfur",
+   "level": "as",
+   "title": "Nitrogen and sulfur chemistry",
+   "scope": "Ammonia: manufacture, basicity, reactions, ammonium salts and test, nitrogen oxides in engines and catalytic converters, SO2 and acid rain, formation of NO2, atmospheric pollution and sulfur dioxide removal, fertilisers (nitrogen cycle brief)."
+  },
+  {
+   "id": "as-organic-nomenclature",
+   "level": "as",
+   "title": "Organic formulae and nomenclature",
+   "scope": "Molecular, empirical, structural, displayed, skeletal formulae; IUPAC naming of alkanes, alkenes, halogenoalkanes, alcohols, aldehydes, ketones, carboxylic acids, esters, amines, nitriles with branches and multiple functional groups; functional group recognition; homologous series.",
+   "lab": "molecule"
+  },
+  {
+   "id": "as-isomerism",
+   "level": "as",
+   "title": "Structural isomerism and cis-trans isomerism",
+   "scope": "Chain, positional and functional group isomers, drawing all isomers of given formulae, E/Z (cis-trans) isomerism requirements (restricted rotation about C=C, two different groups on each carbon), CIP rules for E/Z, physical properties of isomers.",
+   "lab": "molecule"
+  },
+  {
+   "id": "as-reaction-types-mechanisms",
+   "level": "as",
+   "title": "Reaction types, bond fission and curly arrows",
+   "scope": "Addition, substitution, elimination, hydrolysis, oxidation, reduction; homolytic and heterolytic fission, radicals, electrophiles and nucleophiles, curly-arrow conventions for movement of electron pairs and single electrons, writing mechanisms stepwise."
+  },
+  {
+   "id": "as-alkanes",
+   "level": "as",
+   "title": "Alkanes: combustion and radical substitution",
+   "scope": "Unreactivity (strong C-C, C-H, non-polar), combustion, free-radical substitution with halogens in UV (initiation, propagation, termination equations and why a mixture forms), cracking, environmental impact of fuels, CFCs and the ozone layer."
+  },
+  {
+   "id": "as-alkenes",
+   "level": "as",
+   "title": "Alkenes: electrophilic addition and oxidation",
+   "scope": "Pi bond and reactivity, electrophilic addition with HBr, Br2, H2O/steam, H2 with mechanism, carbocation stability and Markovnikov major/minor product, bromine water test, oxidation with acidified manganate(VII) (diols, cleavage) and ozonolysis as required, polymerisation link."
+  },
+  {
+   "id": "as-halogenoalkanes",
+   "level": "as",
+   "title": "Halogenoalkanes",
+   "scope": "Classification primary/secondary/tertiary, nucleophilic substitution with OH-, CN-, NH3, hydrolysis rate and bond enthalpy (C-F < C-Cl < C-Br < C-I; use of silver nitrate), elimination with ethanolic KOH, conditions, mechanism for SN2, uses and environmental effects."
+  },
+  {
+   "id": "as-alcohols",
+   "level": "as",
+   "title": "Alcohols",
+   "scope": "Classification, preparation from alkenes and halogenoalkanes and fermentation, reactions: combustion, oxidation with acidified dichromate (primary to aldehyde/acid with distillation vs reflux, secondary to ketone, tertiary resistant), dehydration to alkenes, esterification, substitution to halogenoalkane, reaction with sodium."
+  },
+  {
+   "id": "as-carbonyl-compounds",
+   "level": "as",
+   "title": "Aldehydes and ketones",
+   "scope": "Functional groups, naming, preparation by oxidation of alcohols, reduction with NaBH4/LiAlH4 back to alcohols, nucleophilic addition with HCN (mechanism), distinguishing tests: 2,4-DNPH, Tollens' reagent, Fehling's/Benedict's, iodoform where required."
+  },
+  {
+   "id": "as-carboxylic-acids-esters",
+   "level": "as",
+   "title": "Carboxylic acids and esters",
+   "scope": "Functional group, naming, preparation by oxidation of primary alcohols/aldehydes and hydrolysis of nitriles, acid reactions (metals, bases, carbonates), esterification (conditions, reversible), ester hydrolysis (acid and alkaline), uses of esters, acid strength ethanoic acid vs chlorinated acids (intro)."
+  },
+  {
+   "id": "as-nitrogen-compounds",
+   "level": "as",
+   "title": "Amines and nitriles",
+   "scope": "Primary amines and nitriles: naming, nitriles from halogenoalkane + KCN (adds a carbon), hydrolysis and reduction of nitriles, amines as bases and nucleophiles, preparation of amines from halogenoalkanes with excess ammonia, reaction with acids."
+  },
+  {
+   "id": "as-addition-polymers",
+   "level": "as",
+   "title": "Addition polymers",
+   "scope": "Monomers and repeat units, addition polymerisation of alkenes, drawing repeat units and deducing monomers, properties of poly(ethene), poly(chloroethene), poly(propene), PTFE, disposal and environmental problems (landfill, incineration, recycling), biodegradability."
+  },
+  {
+   "id": "as-organic-synthesis",
+   "level": "as",
+   "title": "Organic synthesis pathways",
+   "scope": "Linking functional groups: alkane to halogenoalkane to alcohol/nitrile/amine/alkene to carboxylic acid/ester, giving reagents and conditions and intermediate structures, multi-step routes of up to three steps, selecting reactions, stating reaction type for each step."
+  },
+  {
+   "id": "as-infrared-spectroscopy",
+   "level": "as",
+   "title": "Infrared spectroscopy",
+   "scope": "IR absorption by bonds, using a data table to identify O-H (alcohol, acid), C=O, C-H, N-H, C=C, C-O absorptions, fingerprint region, greenhouse effect link, interpreting simple IR spectra to identify functional groups."
+  },
+  {
+   "id": "as-mass-spectrometry",
+   "level": "as",
+   "title": "Mass spectrometry",
+   "scope": "Mass spectrometer stages (ionisation, acceleration, deflection, detection), relative atomic mass from isotopic abundance spectra, molecular ion peak M+ to give Mr, M+1 peak and number of carbons, fragmentation patterns to deduce structure, characteristic fragments (e.g. 15, 29, 43, 77), halogen isotope patterns (Cl 3:1, Br 1:1)."
+  },
+  {
+   "id": "as-practical-skills",
+   "level": "as",
+   "title": "AS practical skills: quantitative and qualitative analysis",
+   "scope": "Paper 3 / WCH13 skills: apparatus and measurement uncertainties, percentage error, tables and graphs, titration technique and calculations, qualitative analysis (tests for cations, anions, gases, organic functional groups), drawing conclusions, evaluating procedures, suggesting improvements."
+  },
+  {
+   "id": "a2-lattice-energy-born-haber",
+   "level": "a2",
+   "title": "Lattice energy, Born-Haber cycles and enthalpies of solution",
+   "scope": "Definitions: lattice energy, enthalpy of atomisation, electron affinity, hydration, solution; Born-Haber cycles to calculate lattice energy, trends in lattice energy with ionic charge and radius, enthalpy of solution = -lattice + hydration, factors affecting solubility, thermal stability trends in Group 2 carbonates explained with polarisation.",
+   "calc": true
+  },
+  {
+   "id": "a2-entropy-gibbs",
+   "level": "a2",
+   "title": "Entropy and Gibbs free energy",
+   "scope": "Entropy as disorder/number of energy distributions, predicting sign of delta S, calculating delta S from standard entropies, Gibbs equation delta G = delta H - T delta S, feasibility, temperature at which a reaction becomes feasible, link between delta G and K qualitative, limitations (kinetics).",
+   "calc": true
+  },
+  {
+   "id": "a2-electrode-potentials",
+   "level": "a2",
+   "title": "Electrode potentials and electrochemical cells",
+   "scope": "Standard hydrogen electrode, standard electrode potentials, cell diagrams and conventions, calculating Ecell, predicting direction and feasibility of reactions, limitations (non-standard conditions, kinetics), effect of concentration on E (qualitative), batteries and fuel cells.",
+   "calc": true
+  },
+  {
+   "id": "a2-electrolysis-faraday",
+   "level": "a2",
+   "title": "Electrolysis calculations and Faraday's laws",
+   "scope": "Q = It, Faraday constant, moles of electrons, mass or volume of products from current and time, determining the Avogadro constant from electrolysis, electrolysis of aqueous solutions at A level including effect of concentration and electrode material.",
+   "calc": true
+  },
+  {
+   "id": "a2-redox-titrations",
+   "level": "a2",
+   "title": "Redox titrations",
+   "scope": "Manganate(VII) with iron(II)/ethanedioate/hydrogen peroxide (self-indicating, acidified with dilute H2SO4), dichromate(VI), iodine-thiosulfate titrations with starch, calculations of concentration, percentage of iron in tablets, formulae from titration data.",
+   "calc": true
+  },
+  {
+   "id": "a2-acid-base-ph",
+   "level": "a2",
+   "title": "pH, Ka and Kw calculations",
+   "scope": "pH of strong acids and bases, Kw and pKw, Ka and pKa, pH of weak acids and approximations, calculating Ka from pH, pH of mixtures after neutralisation, variation of Kw with temperature.",
+   "calc": true
+  },
+  {
+   "id": "a2-buffers",
+   "level": "a2",
+   "title": "Buffer solutions",
+   "scope": "Composition (weak acid + salt, weak base + salt), how buffers resist change (equations), buffer pH calculation with Henderson-Hasselbalch-type derivation from Ka, preparing a buffer of given pH, biological and industrial buffers (blood).",
+   "calc": true
+  },
+  {
+   "id": "a2-titration-curves-indicators",
+   "level": "a2",
+   "title": "Titration curves and indicators",
+   "scope": "pH curves for strong/weak acid with strong/weak base, equivalence point, half-equivalence and pKa, buffer region, choosing an indicator (pH range vs steep portion), methyl orange, phenolphthalein, bromothymol blue."
+  },
+  {
+   "id": "a2-solubility-partition",
+   "level": "a2",
+   "title": "Solubility product and partition coefficient",
+   "scope": "Ksp expression and units, calculating Ksp from solubility and vice versa, common ion effect, predicting precipitation; partition coefficient Kpc for solute between two immiscible solvents, calculations and extraction efficiency.",
+   "calc": true
+  },
+  {
+   "id": "a2-equilibrium-calculations",
+   "level": "a2",
+   "title": "Equilibrium calculations at A Level",
+   "scope": "Kc and Kp from experimental data, ICE tables with quadratics avoided via approximations, Kp from partial pressures and mole fractions, effect of changing temperature on K and position, heterogeneous equilibria, link between rate and K qualitatively.",
+   "calc": true
+  },
+  {
+   "id": "a2-rate-equations",
+   "level": "a2",
+   "title": "Rate equations and order of reaction",
+   "scope": "Rate = k[A]^m[B]^n, orders from initial rates data, concentration-time and rate-concentration graphs, zero/first/second order shapes, units of k, calculating k and rates.",
+   "calc": true
+  },
+  {
+   "id": "a2-rate-mechanisms",
+   "level": "a2",
+   "title": "Rate constants, half-life and reaction mechanisms",
+   "scope": "Half-life of first-order reactions constant, k = ln2 / t1/2, rate-determining step, deducing mechanisms from rate equations, Arrhenius equation qualitatively and ln k vs 1/T graph for Ea, effect of temperature on k.",
+   "calc": true
+  },
+  {
+   "id": "a2-catalysis",
+   "level": "a2",
+   "title": "Catalysis",
+   "scope": "Homogeneous catalysis (e.g. Fe3+ with I-/S2O8 2-, NO2 in sulfuric acid; autocatalysis Mn2+), heterogeneous catalysis (adsorption, active sites, poisoning, Haber, catalytic converters), enzymes as biological catalysts at A level, effect on activation energy and Boltzmann distribution."
+  },
+  {
+   "id": "a2-group-2-trends",
+   "level": "a2",
+   "title": "Group 2: thermal stability and solubility",
+   "scope": "Thermal decomposition of carbonates and nitrates down group 2 explained by polarising power of the cation and polarisability of the anion, solubility of sulfates and hydroxides explained by lattice and hydration enthalpies."
+  },
+  {
+   "id": "a2-transition-elements",
+   "level": "a2",
+   "title": "Transition elements: electronic structure and oxidation states",
+   "scope": "Definition of transition element (partially filled d subshell), 3d configurations of Sc-Zn and ions, why Zn is not transition, characteristic properties, variable oxidation states and stability of Fe2+/Fe3+, Cr, Mn, V, Cu+ disproportionation."
+  },
+  {
+   "id": "a2-complex-ions",
+   "level": "a2",
+   "title": "Complex ions, ligands and colour",
+   "scope": "Ligands (monodentate, bidentate, polydentate: H2O, NH3, Cl-, CN-, EDTA4-, en, ethanedioate), coordination number, shapes (octahedral, tetrahedral, square planar, linear), ligand exchange reactions, stability constants and chelate effect, colour from d-d splitting, absorption and complementary colour, effect of ligand and oxidation state, cis-trans and optical isomerism in complexes."
+  },
+  {
+   "id": "a2-transition-reactions",
+   "level": "a2",
+   "title": "Transition metal redox, precipitation and catalysis",
+   "scope": "Redox chemistry of Cr (CrVI/CrIII/CrII), Mn (MnO4-/Mn2+), V oxidation states with zinc, Fe2+/Fe3+; reactions of aqueous ions with NaOH and NH3 (amphoteric Cr(OH)3), formation of precipitates and complexes, transition metal catalysts."
+  },
+  {
+   "id": "a2-optical-isomerism",
+   "level": "a2",
+   "title": "Stereochemistry and optical isomerism",
+   "scope": "Chiral centres, enantiomers, optical activity and rotation of plane-polarised light, racemic mixtures, drawing 3D representations, importance in pharmaceuticals, identifying chiral centres, effect on reactions producing racemates."
+  },
+  {
+   "id": "a2-advanced-mechanisms",
+   "level": "a2",
+   "title": "Nucleophilic substitution and addition mechanisms",
+   "scope": "SN1 and SN2 mechanisms for halogenoalkanes (rate equations, intermediates, chirality outcome), nucleophilic addition to aldehydes and ketones (HCN to give hydroxynitrile, formation of racemic mixture), nucleophilic acyl substitution, comparing rates and mechanism choice."
+  },
+  {
+   "id": "a2-arenes",
+   "level": "a2",
+   "title": "Benzene and electrophilic substitution",
+   "scope": "Structure of benzene (delocalised pi electrons, bond length, enthalpy of hydrogenation evidence), why substitution not addition (stability), electrophilic substitution: nitration, halogenation with halogen carrier, Friedel-Crafts alkylation and acylation with mechanisms, sulfonation."
+  },
+  {
+   "id": "a2-arene-chemistry",
+   "level": "a2",
+   "title": "Arene reactions: side chains, directing effects and phenols",
+   "scope": "Methylbenzene side-chain vs ring reactions (conditions), oxidation of side chains, 2,4-directing and 3-directing substituents, phenol reactions and acidity compared with ethanol and water, reaction with bromine water, halogenoarenes and their lack of nucleophilic substitution."
+  },
+  {
+   "id": "a2-carboxylic-derivatives",
+   "level": "a2",
+   "title": "Acyl chlorides, esters and amides",
+   "scope": "Acyl chlorides and their reactions (water, alcohols, phenols, ammonia, amines) with nucleophilic addition-elimination mechanism, comparing reactivity of acyl chlorides, acid anhydrides, esters, amides; hydrolysis of esters and amides; preparation of aspirin."
+  },
+  {
+   "id": "a2-amines-amino-acids",
+   "level": "a2",
+   "title": "Amines, amides and amino acids",
+   "scope": "Basicity of ammonia, aliphatic and aromatic amines (and amides) explained, preparation of phenylamine from nitrobenzene, azo dyes from diazonium (as required), amino acids as zwitterions, peptide bonds, hydrolysis of proteins, isoelectric point, electrophoresis."
+  },
+  {
+   "id": "a2-condensation-polymers",
+   "level": "a2",
+   "title": "Condensation polymers",
+   "scope": "Polyesters (e.g. PET) and polyamides (nylon-6,6, Kevlar): monomers, repeat units, drawing polymers, formation with small molecule lost, hydrolysis and biodegradability, proteins as polyamides, comparing addition and condensation polymerisation."
+  },
+  {
+   "id": "a2-organic-synthesis",
+   "level": "a2",
+   "title": "Multistep organic synthesis",
+   "scope": "Planning routes of 2-4 steps including aromatic chemistry, reagents, conditions, intermediates, practical techniques (reflux, distillation, recrystallisation, solvent extraction, melting point purity checks), yield calculations in multistep synthesis, identifying functional groups with tests."
+  },
+  {
+   "id": "a2-nmr-spectroscopy",
+   "level": "a2",
+   "title": "NMR spectroscopy",
+   "scope": "13C NMR: number of peaks = number of environments, chemical shift table use; 1H NMR: environments, integration ratios, splitting (n+1 rule) and chemical shifts, D2O exchange for OH/NH, TMS, deducing structures from combined data (MS, IR, NMR)."
+  },
+  {
+   "id": "a2-chromatography",
+   "level": "a2",
+   "title": "Chromatography: TLC, GC and HPLC",
+   "scope": "Principles of stationary and mobile phase, TLC Rf values, gas chromatography (retention time, peak area), HPLC, GC-MS link, using data to identify compounds and compare purity, advantages and limitations."
+  },
+  {
+   "id": "a2-practical-planning-analysis",
+   "level": "a2",
+   "title": "A Level practical: planning, analysis and evaluation",
+   "scope": "Paper 5 / WCH16 skills: planning experiments with variables and risk assessment, selecting apparatus, calculating uncertainties and percentage errors, processing data and graphs (log graphs, gradients), drawing and justifying conclusions, evaluating, identifying anomalies, improving accuracy."
+  }
+ ]
+}

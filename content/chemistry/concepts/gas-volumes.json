@@ -1,0 +1,302 @@
+{
+  "id": "gas-volumes",
+  "title": "Molar gas volume",
+  "level": "igcse",
+  "summary": "Use the molar gas volume of 24 dm³ at room temperature and pressure to convert between moles and gas volumes, work out volumes of gas from masses and equations, and apply Avogadro's law to reacting gases.",
+  "sections": [
+    {
+      "heading": "One mole of any gas takes up the same volume",
+      "body": "The particles in a gas are very far apart compared with their own size, so the volume of a gas depends almost entirely on how many particles there are and hardly at all on how big each particle is. This is why equal numbers of molecules of different gases take up the same volume under the same conditions.\n\nAt **room temperature and pressure (rtp)**, about 20 °C and 1 atmosphere, **one mole of any gas occupies 24 dm³**, which is 24 000 cm³. Hydrogen, oxygen, carbon dioxide and ammonia all follow this rule, even though a mole of carbon dioxide has 22 times the mass of a mole of hydrogen. The rule applies only to gases. A mole of liquid water is just 18 cm³.\n\nIn this course use 24 dm³ per mole unless a question tells you otherwise. Some books quote 22.4 dm³ for gases at 0 °C and 1 atmosphere, which is a different set of conditions."
+    },
+    {
+      "heading": "Converting between dm³ and cm³",
+      "body": "The molar volume is given in dm³, but volumes in the laboratory are usually measured in cm³. One dm³ is 1000 cm³, so:\n\n- cm³ to dm³: divide by 1000 (250 cm³ = 0.250 dm³)\n- dm³ to cm³: multiply by 1000 (2.4 dm³ = 2400 cm³)\n\nThe gas equations are:\n\n**volume (dm³) = amount (mol) × 24**\n\n**amount (mol) = volume (dm³) ÷ 24**\n\nWith a volume in cm³ you can instead divide by 24 000. Forgetting to convert is the most common mistake in this topic, and it gives an answer that is wrong by a factor of 1000."
+    },
+    {
+      "heading": "From mass to volume and back",
+      "body": "The mole is the bridge between mass and volume. To go from a mass of gas to a volume, convert the mass to moles with n = m ÷ Mr and then multiply the moles by 24. To go from a volume to a mass, divide the volume by 24 to get moles and then multiply by Mr.\n\nThe same bridge gives the relative formula mass of an unknown gas. If you know the mass and the volume of a sample, find the moles from the volume, then use Mr = m ÷ n. This is how Mr values were first found for gases, and it is a favourite exam question."
+    },
+    {
+      "heading": "Gas volumes from balanced equations",
+      "body": "When a gas is a product or a reactant, use the equation to link the moles of the gas to the moles of another substance. The method is the same as for any reacting mass calculation, with one extra step at the end:\n\n- write the balanced equation\n- convert the known mass to moles\n- use the mole ratio to find the moles of gas\n- multiply the moles of gas by 24 to get the volume in dm³, and then by 1000 if cm³ is wanted\n\nFor Mg + 2HCl → MgCl₂ + H₂, 0.12 g of magnesium is 0.005 mol. The ratio is 1 : 1 for Mg : H₂, so 0.005 mol of hydrogen forms, which has a volume of 0.005 × 24 = 0.12 dm³ or 120 cm³."
+    },
+    {
+      "heading": "Avogadro's law and reacting gas volumes",
+      "body": "**Avogadro's law** says that equal volumes of different gases at the same temperature and pressure contain the same number of molecules. This has a very useful consequence: for gases measured at the same temperature and pressure, the ratio of the volumes is the same as the ratio of the moles in the balanced equation. You do not need to convert to moles at all.\n\nIn 2H₂(g) + O₂(g) → 2H₂O(l), 20 cm³ of hydrogen needs 10 cm³ of oxygen. In CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), 40 cm³ of methane needs 80 cm³ of oxygen and gives 40 cm³ of carbon dioxide. Water is a liquid at room temperature, so it takes up negligible volume and is ignored when you add up gas volumes. The law applies only to gases: you cannot use it for solids or liquids."
+    },
+    {
+      "heading": "Measuring gas volumes in the laboratory",
+      "body": "A gas syringe measures the volume of gas directly and does not allow the gas to dissolve. An upturned measuring cylinder or burette filled with water can also be used, but gases that dissolve a little in water, such as carbon dioxide, are collected with a smaller volume than the equation predicts.\n\nExperimental volumes are often lower than the calculated value for these reasons: some gas escaped before the bung was replaced, the apparatus leaked, some gas dissolved in the water, or the reaction was incomplete. Comparing the measured volume with the calculated volume is a good way to judge how well the experiment worked."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Volume of gas from its mass",
+      "problem": "Calculate the volume of 11 g of carbon dioxide, CO₂, at room temperature and pressure. (Ar: C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "steps": [
+        "Mr of CO₂ = 12 + (2 × 16) = 44",
+        "n = m ÷ Mr = 11 ÷ 44 = 0.25 mol",
+        "V = n × 24 = 0.25 × 24 = 6.0 dm³"
+      ],
+      "answer": "6.0 dm³ (6000 cm³)"
+    },
+    {
+      "title": "Volume of gas produced in a reaction",
+      "problem": "2.5 g of calcium carbonate reacts with excess dilute hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the volume of carbon dioxide produced in cm³ at room temperature and pressure. (Ar: Ca = 40, C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "steps": [
+        "Mr of CaCO₃ = 40 + 12 + (3 × 16) = 100",
+        "n(CaCO₃) = 2.5 ÷ 100 = 0.025 mol",
+        "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CO₂) = 0.025 mol",
+        "V = 0.025 × 24 = 0.60 dm³ = 600 cm³"
+      ],
+      "answer": "600 cm³"
+    },
+    {
+      "title": "Reacting gas volumes with Avogadro's law",
+      "problem": "40 cm³ of methane is burned in excess oxygen: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). All volumes are measured at the same temperature and pressure. What volume of oxygen is needed and what volume of carbon dioxide is formed?",
+      "steps": [
+        "For gases at the same temperature and pressure, volume ratio = mole ratio.",
+        "CH₄ : O₂ is 1 : 2, so the oxygen needed is 2 × 40 = 80 cm³.",
+        "CH₄ : CO₂ is 1 : 1, so 40 cm³ of carbon dioxide forms.",
+        "Water is a liquid at room temperature, so it is not counted as a gas volume."
+      ],
+      "answer": "80 cm³ of oxygen and 40 cm³ of carbon dioxide"
+    }
+  ],
+  "mistakes": [
+    "Using a volume in cm³ directly in n = V ÷ 24 or V = n × 24. → The 24 is in dm³ per mole. Convert cm³ to dm³ by dividing by 1000, or use 24 000 cm³ per mole.",
+    "Thinking a mole of a heavier gas takes up more space. → One mole of every gas occupies the same volume, 24 dm³, at room temperature and pressure. A mole of carbon dioxide has more mass than a mole of hydrogen but takes up the same volume.",
+    "Using 22.4 dm³ when the question says room temperature and pressure. → 22.4 dm³ is the molar volume at 0 °C and 1 atmosphere. At rtp use 24 dm³, unless told otherwise.",
+    "Applying Avogadro's law to liquids and solids, or counting liquid water as a gas volume. → The volume ratio equals the mole ratio only for gases at the same temperature and pressure. Liquid water at room temperature is left out.",
+    "Using the coefficients as a ratio of masses when the question is about volumes. → For gases, the coefficients give the ratio of volumes directly. For masses, convert to moles first."
+  ],
+  "glossary": [
+    {
+      "term": "molar gas volume",
+      "definition": "The volume occupied by one mole of any gas: 24 dm³ at room temperature and pressure.",
+      "markScheme": "Give 24 dm³ (24 000 cm³) at room temperature and pressure, and say it applies to any gas. Leaving out the conditions loses the mark."
+    },
+    {
+      "term": "room temperature and pressure (rtp)",
+      "definition": "A temperature of about 20 °C and a pressure of 1 atmosphere.",
+      "markScheme": "State both the temperature (about 20 °C) and the pressure (1 atmosphere). Naming only one is incomplete."
+    },
+    {
+      "term": "Avogadro's law",
+      "definition": "Equal volumes of all gases at the same temperature and pressure contain the same number of molecules.",
+      "markScheme": "Include all three parts: equal volumes, the same temperature and pressure, and the same number of molecules. \"Same number of atoms\" or \"same mass\" is wrong."
+    },
+    {
+      "term": "gas syringe",
+      "definition": "A graduated glass syringe used to measure the volume of gas produced in a reaction.",
+      "markScheme": "Say it measures the volume of gas given off. A gas syringe does not allow gas to dissolve, which is its advantage over collection over water."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the volume of hydrogen from magnesium and dilute acid",
+    "steps": [
+      {
+        "do": "Weigh a short length of magnesium ribbon accurately, such as 0.12 g.",
+        "why": "The moles of magnesium must be known exactly to predict the volume of gas."
+      },
+      {
+        "do": "Measure 50 cm³ of dilute hydrochloric acid with a measuring cylinder and pour it into a conical flask.",
+        "why": "The acid must be in excess so that all the magnesium reacts and the volume depends only on the magnesium."
+      },
+      {
+        "do": "Connect the gas syringe to the flask with the bung off, then push the plunger fully in. Test the seal by pulling the plunger out slightly and checking it springs back.",
+        "why": "A leak would let gas escape and give a volume lower than expected."
+      },
+      {
+        "do": "Add the magnesium to the acid and fit the bung straight away. Swirl the flask gently.",
+        "why": "Hydrogen starts forming at once, and any that escapes before the bung is fitted is not measured."
+      },
+      {
+        "do": "Read the volume on the syringe when the plunger stops moving.",
+        "why": "The reaction is complete when no more gas is produced, so the final reading is the total volume."
+      },
+      {
+        "do": "Compare the reading with the calculated volume: 0.12 g of Mg is 0.005 mol, giving 0.12 dm³, or 120 cm³, of hydrogen.",
+        "why": "This checks the experiment against the molar gas volume of 24 dm³."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "gas-volumes-01",
+      "type": "mcq",
+      "q": "What is the volume of 0.50 mol of a gas at room temperature and pressure? (Molar gas volume = 24 dm³)",
+      "options": ["0.021 dm³", "12 cm³", "12 dm³", "48 dm³"],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "V = n × 24 = 0.50 × 24 = 12 dm³. Choosing 0.021 dm³ comes from dividing the moles by 24, 12 cm³ drops the factor of 1000 between units, and 48 dm³ divides 24 by 0.50."
+    },
+    {
+      "id": "gas-volumes-02",
+      "type": "mcq",
+      "q": "A gas has a volume of 250 cm³ at room temperature and pressure. How many moles of gas is this? (Molar gas volume = 24 dm³)",
+      "options": ["0.0104 mol", "6.0 mol", "10.4 mol", "6000 mol"],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "250 cm³ = 0.250 dm³ and n = 0.250 ÷ 24 = 0.0104 mol. The value 10.4 mol comes from forgetting to convert to dm³, 6.0 mol from multiplying 0.25 by 24 instead of dividing, and 6000 mol from multiplying 250 by 24."
+    },
+    {
+      "id": "gas-volumes-03",
+      "type": "mcq",
+      "q": "20 cm³ of hydrogen burns completely in oxygen: 2H₂(g) + O₂(g) → 2H₂O(l). All volumes are measured at the same temperature and pressure. What volume of oxygen is needed?",
+      "options": ["20 cm³", "10 cm³", "40 cm³", "5 cm³"],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "For gases, the volume ratio equals the mole ratio, so H₂ : O₂ = 2 : 1 and 20 cm³ of hydrogen needs 10 cm³ of oxygen. Choosing 20 cm³ ignores the ratio, and 40 cm³ turns the ratio upside down."
+    },
+    {
+      "id": "gas-volumes-04",
+      "type": "mcq",
+      "q": "Which sample contains the same number of molecules as 6.0 dm³ of nitrogen gas at room temperature and pressure? (Ar: H = 1, C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "options": [
+        "6.0 dm³ of liquid water",
+        "6.0 g of hydrogen gas",
+        "6.0 g of carbon dioxide",
+        "6.0 dm³ of carbon dioxide gas at the same temperature and pressure"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Avogadro's law says equal volumes of gases at the same temperature and pressure hold the same number of molecules, so 6.0 dm³ of carbon dioxide matches. It does not apply to a liquid, and equal masses of different gases contain different numbers of molecules."
+    },
+    {
+      "id": "gas-volumes-05",
+      "type": "numeric",
+      "q": "Calculate the volume, in dm³, of 0.15 mol of ammonia gas at room temperature and pressure. (Molar gas volume = 24 dm³)",
+      "answer": 3.6,
+      "unit": "dm³",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": ["V = n × 24", "V = 0.15 × 24", "V = 3.6 dm³"],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Multiply the number of moles by the volume of one mole."],
+      "why": "Each mole occupies 24 dm³, so 0.15 mol occupies 0.15 times as much. The answer is less than 24 dm³ because there is less than one mole."
+    },
+    {
+      "id": "gas-volumes-06",
+      "type": "numeric",
+      "q": "1.30 g of zinc reacts with excess dilute sulfuric acid: Zn + H₂SO₄ → ZnSO₄ + H₂. Calculate the volume of hydrogen formed at room temperature and pressure, in cm³. (Ar: Zn = 65. Molar gas volume = 24 dm³)",
+      "answer": 480,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(Zn) = 1.30 ÷ 65 = 0.020 mol",
+        "Ratio Zn : H₂ is 1 : 1, so n(H₂) = 0.020 mol",
+        "V = 0.020 × 24 = 0.48 dm³",
+        "V = 0.48 × 1000 = 480 cm³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Convert the mass of zinc to moles first.", "Use the equation to find the moles of hydrogen.", "Multiply by 24 for dm³, then by 1000 for cm³."],
+      "why": "The answer in dm³ is 0.48, and the question asks for cm³, so the last step is to multiply by 1000. Leaving the answer as 0.48 is the unit slip."
+    },
+    {
+      "id": "gas-volumes-07",
+      "type": "numeric",
+      "q": "Calculate the mass of carbon dioxide that occupies 3.6 dm³ at room temperature and pressure. (Ar: C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "answer": 6.6,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n = V ÷ 24 = 3.6 ÷ 24 = 0.15 mol",
+        "Mr of CO₂ = 12 + (2 × 16) = 44",
+        "m = n × Mr = 0.15 × 44 = 6.6 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Go from volume to moles first.", "Then convert moles to mass using the Mr."],
+      "why": "The route is volume → moles → mass. A mole of carbon dioxide has a mass of 44 g and the sample is 0.15 of a mole."
+    },
+    {
+      "id": "gas-volumes-08",
+      "type": "numeric",
+      "q": "Sodium hydrogencarbonate decomposes on heating: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Calculate the volume of carbon dioxide, in cm³, formed at room temperature and pressure when 8.4 g of sodium hydrogencarbonate decomposes completely. (Ar: Na = 23, H = 1, C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "answer": 1200,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of NaHCO₃ = 23 + 1 + 12 + (3 × 16) = 84",
+        "n(NaHCO₃) = 8.4 ÷ 84 = 0.10 mol",
+        "Ratio NaHCO₃ : CO₂ is 2 : 1, so n(CO₂) = 0.10 ÷ 2 = 0.050 mol",
+        "V = 0.050 × 24 = 1.2 dm³ = 1200 cm³"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Look at the ratio in the equation: how many moles of NaHCO₃ give one mole of CO₂?", "Halve the moles of NaHCO₃ to get the moles of CO₂."],
+      "why": "Two moles of sodium hydrogencarbonate make only one mole of carbon dioxide. Forgetting the 2 : 1 ratio gives double the answer, 2400 cm³."
+    },
+    {
+      "id": "gas-volumes-09",
+      "type": "numeric",
+      "q": "A sample of gas has a mass of 0.64 g and occupies 480 cm³ at room temperature and pressure. Calculate its relative formula mass. (Molar gas volume = 24 dm³)",
+      "answer": 32,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "V = 480 cm³ = 0.480 dm³",
+        "n = 0.480 ÷ 24 = 0.020 mol",
+        "Mr = m ÷ n = 0.64 ÷ 0.020 = 32"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": ["Change cm³ to dm³ first.", "Find the moles from the volume, then divide the mass by the moles."],
+      "why": "The volume gives the moles, and the mass divided by the moles gives the mass of one mole, which equals Mr. An Mr of 32 is the value for oxygen gas, O₂."
+    },
+    {
+      "id": "gas-volumes-10",
+      "type": "short",
+      "q": "10 cm³ of methane burns completely in oxygen, and 20 cm³ of oxygen is used: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). Use Avogadro's law to explain why the volume of oxygen is double the volume of methane.",
+      "marks": 2,
+      "points": [
+        { "text": "Equal volumes of gases at the same temperature and pressure contain the same number of molecules (so volume ratio = mole ratio).", "any": ["same number of molecules", "equal volumes", "same temperature and pressure", "volume ratio", "mole ratio"] },
+        { "text": "The equation shows 1 mole of methane reacts with 2 moles of oxygen, so the volumes are in the ratio 1 : 2.", "any": ["1 : 2", "1:2", "2 moles", "two moles", "twice", "double"] }
+      ],
+      "model": "Avogadro's law says equal volumes of gases at the same temperature and pressure contain the same number of molecules, so the volumes are in the same ratio as the moles in the equation. One mole of methane reacts with two moles of oxygen, so twice the volume of oxygen is needed.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas earn the marks: the law itself (volume proportional to number of molecules) and the 1 : 2 ratio from the balanced equation."
+    },
+    {
+      "id": "gas-volumes-11",
+      "type": "short",
+      "q": "A student reacts 0.40 g of calcium carbonate with excess dilute hydrochloric acid and collects the carbon dioxide over water in an upturned measuring cylinder. The calculated volume is 96 cm³ but the student collects only 82 cm³. Suggest two reasons why the measured volume is lower.",
+      "marks": 2,
+      "points": [
+        { "text": "Some carbon dioxide dissolved in the water.", "any": ["dissolve", "soluble"] },
+        { "text": "Some gas escaped before the bung was replaced, or the apparatus leaked.", "any": ["escape", "leak", "before the bung", "lost"] }
+      ],
+      "model": "Some of the carbon dioxide dissolved in the water it was collected over. Some gas also escaped before the bung was put in, or through a leak in the apparatus.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Carbon dioxide is slightly soluble in water, and gas that escapes is not measured. A gas syringe avoids the first problem. The acid was in excess, so \"not enough acid\" is not a valid reason here."
+    }
+  ]
+}

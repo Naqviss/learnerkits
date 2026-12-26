@@ -1,0 +1,391 @@
+{
+  "id": "phy-as-practical-presenting-data",
+  "title": "Practical skills: presenting data",
+  "level": "as",
+  "summary": "Design tables with units and consistent precision, plot graphs with suitable scales, error bars and best-fit lines, find gradients and intercepts, and linearise relationships.",
+  "sections": [
+    {
+      "heading": "Tables of results",
+      "body": "A results table should be set out before you start, so that readings are recorded straight into it. Each column has a heading in the form **quantity / unit**, written with a slash that is read as \"in\", for example I / A, d / mm or T² / s². The unit appears only in the heading, never next to each number in the table. A column of numbers with no heading is worthless.\n\nThree rules apply to the numbers.\n\n- **Raw readings** are recorded exactly as read, to the resolution of the instrument, and every entry in a column has the same number of decimal places. A micrometer reading of 0.50 mm is not written as 0.5 mm. Repeated readings are given their own columns, followed by a mean.\n- **Processed data** (a mean, a square, a ratio) should have the same number of significant figures as the raw reading with the fewest significant figures that went into it, or one more. If the lengths are measured to 3 significant figures, a calculated T² should not show 8. A calculator will show many digits, but they have no meaning.\n- **Logarithms:** a common rule is to give a logarithm the same number of decimal places as the number of significant figures in the original value, so ln 4.0 is written 1.39, not 1.3863. The heading for a logarithm is ln (y / unit), which shows that you took the log of a pure number.\n\nInclude a column for each calculated quantity, labelled with its unit. If you will plot T² against l, the table needs a column of T² / s². Take at least six sets of readings across as wide a range as you can manage, spaced evenly, so that there are enough points to see a trend and to spot an anomaly."
+    },
+    {
+      "heading": "Plotting a graph",
+      "body": "A graph is the best way to show a relationship and to find a constant, because the line of best fit averages out the scatter in all the points.\n\n- **Axes:** put the independent variable (the one you change) on the horizontal axis and the dependent variable (the one you measure) on the vertical axis. Label each axis with the quantity and its unit, such as l / m.\n- **Scales:** choose a scale that is easy to read, with 1, 2, 5 or 10 (or their multiples) units to a large square, never 3 or 7. The points should fill more than half of the grid in both directions, which may mean the scale does not begin at zero. The origin should be included only if you need it, for instance for an intercept, or if the line should pass through (0, 0).\n- **Points:** plot each point with a small neat cross or a dot in a circle, to within half a small square. Do not use blobs that hide the exact position.\n- **Error bars:** an error bar shows the uncertainty in a plotted value. If y = 4.0 N has a percentage uncertainty of 5 %, the absolute uncertainty is 0.2 N, and the bar runs from 3.8 N to 4.2 N. If the uncertainty in x is important as well, add a horizontal bar. Your best-fit line should pass through, or very near, most of the error bars.\n- **Line of best fit:** with a clear plastic ruler and a sharp pencil, draw one thin straight line that follows the trend, with roughly equal numbers of points above and below it along its whole length. Do not force it through the origin unless the physics says it must go there. If a point is clearly off the trend, circle it and say that it is anomalous, and do not use it in the fit. If the points curve, draw a smooth curve, not joined line segments."
+    },
+    {
+      "heading": "Gradient and intercept",
+      "body": "For a straight line y = m x + c, the **gradient** m is the change in y per unit change in x, and c is the **y-intercept**. They usually contain the quantity you want.\n\nTo find the gradient:\n\n- choose two points on the **line of best fit** that are far apart, using at least half of the line's length. This is a **large triangle**: the longer the sides, the smaller the percentage uncertainty in Δy and Δx, which you read from the graph with an uncertainty of about half a small square. Use points on the line itself, not data points, unless a data point happens to lie on the line.\n- draw the triangle on the graph, and mark the coordinates of the two points\n- calculate gradient = Δy ÷ Δx = (y₂ − y₁) ÷ (x₂ − x₁)\n- give the **unit**: the unit of y divided by the unit of x. A graph of T² / s² against l / m has a gradient in s² m⁻¹.\n\nTo find the y-intercept, read it from the line where it crosses x = 0, which only works if the x-axis starts at zero. If the axis does not start at zero, substitute the coordinates of one point of the line into y = m x + c, to get c = y − m x. Take care with a line that has a negative gradient: Δy is then negative, and the signs matter. For example, the line of V against I for a cell has a gradient of −r."
+    },
+    {
+      "heading": "Linearising relationships",
+      "body": "A straight line is the easiest graph to judge and to extract a constant from. Many relationships can be rearranged into the form y = m x + c, by choosing what to plot on each axis. The aim is to get the unknown constant into the gradient or the intercept, and to put the quantity you vary on the x-axis.\n\n- **T = 2π √(l ÷ g):** squaring gives T² = (4π² ÷ g) l. Plot T² against l. The gradient is 4π² ÷ g, so g = 4π² ÷ gradient.\n- **R = ρ L ÷ A:** plot R against L, a line through the origin with gradient ρ ÷ A.\n- **Ek = ½ m v²:** plot Ek against v². The gradient is ½ m, so m = 2 × gradient.\n- **s = u t + ½ a t²:** divide by t to get s ÷ t = u + ½ a t. Plot s ÷ t against t. The gradient is ½ a, and the intercept is u.\n- **Exponential, y = A exp(−k x):** take natural logs of both sides to give ln y = ln A − k x. Plot ln y against x. The gradient is −k and the intercept is ln A.\n- **Power law, y = a xⁿ:** take logs to get lg y = n lg x + lg a. Plot lg y against lg x. The gradient is n and the intercept is lg a. This also works with ln.\n\nA straight line through the data shows that the data are consistent with the relationship you tested; it does not prove it. A curve shows that the relationship does not fit, or that something such as heating is changing. In a graph of ln y against x the gradient has the unit 1 ÷ (unit of x), since the logarithm itself is a pure number. In a log–log graph the gradient n has no unit."
+    },
+    {
+      "heading": "Reading values and giving answers",
+      "body": "The last step is to turn the graph into an answer with a unit, and a sensible number of figures.\n\n- Read coordinates to half a small square, and write them with the same precision as the axis scale.\n- Give a gradient or constant to the same number of significant figures as the data, usually 2 or 3. Do not write 9.746831 m s⁻² when the data have 3 figures.\n- Include the unit, worked out from the gradient. If the gradient of T² against l is 4.05 s² m⁻¹, then g = 4π² ÷ 4.05 = 9.75 m s⁻², and the unit of g comes out from the m in the denominator.\n- If the line should pass through the origin and it does not, there is a systematic error such as a zero error, and the intercept gives its size."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Gradient and g from a pendulum graph",
+      "problem": "A student plots T² (in s²) against the length l (in m) of a simple pendulum. The line of best fit passes through (0.20 m, 0.82 s²) and (0.90 m, 3.62 s²). Use the gradient to calculate g, given that T² = (4π² ÷ g) l.",
+      "steps": [
+        "Gradient = Δ(T²) ÷ Δl = (3.62 − 0.82) ÷ (0.90 − 0.20) = 2.80 ÷ 0.70 = 4.00 s² m⁻¹",
+        "The gradient is 4π² ÷ g, so g = 4π² ÷ gradient",
+        "g = 39.48 ÷ 4.00",
+        "g = 9.87 m s⁻²"
+      ],
+      "answer": "gradient 4.00 s² m⁻¹ and g = 9.87 m s⁻²"
+    },
+    {
+      "title": "Linearising an exponential",
+      "problem": "The count rate C (in counts per minute) from a radioactive source follows C = C₀ exp(−λ t). A student plots ln C against the time t in minutes. The line of best fit passes through (0, 5.30) and (20 min, 2.90). Calculate λ and C₀.",
+      "steps": [
+        "ln C = ln C₀ − λ t, so the gradient is −λ and the intercept on the ln C axis is ln C₀",
+        "Gradient = (2.90 − 5.30) ÷ (20 − 0) = −2.40 ÷ 20 = −0.120 min⁻¹, so λ = 0.120 min⁻¹",
+        "ln C₀ = 5.30, so C₀ = exp(5.30) = 200 counts per minute",
+        "The unit of λ is the reciprocal of the unit of t, which is min⁻¹"
+      ],
+      "answer": "λ = 0.12 min⁻¹ and C₀ = 200 counts per minute"
+    }
+  ],
+  "mistakes": [
+    "Joining the dots, or forcing the line of best fit through the origin. → Draw one smooth, thin line that follows the trend, with scatter on both sides. Pass through (0, 0) only if the physics requires it.",
+    "Using two data points for the gradient, or a small triangle. → Use two points on the best-fit line, at least half of its length apart. A small triangle gives a large percentage uncertainty in Δy and Δx.",
+    "Writing units after every number in a table, and writing a heading with no unit. → The unit appears once in the heading, as quantity / unit, and the numbers in the column carry no units.",
+    "Choosing a scale of 3 units per square, or squeezing all the points into a corner of the grid. → Use scales of 1, 2 or 5 (or their multiples) per large square, so that the points fill more than half of the grid in both directions.",
+    "Quoting a gradient with every digit on the calculator, and no unit. → Give 2 or 3 significant figures, the same as the data, and state the unit: unit of y divided by unit of x."
+  ],
+  "glossary": [
+    {
+      "term": "independent variable",
+      "definition": "The quantity that the experimenter deliberately changes, which is plotted on the horizontal axis.",
+      "markScheme": "Say \"the quantity that is changed (varied) by the experimenter\". Do not confuse it with the quantity that is measured."
+    },
+    {
+      "term": "dependent variable",
+      "definition": "The quantity that is measured and that changes in response to the independent variable, which is plotted on the vertical axis.",
+      "markScheme": "Say it is the quantity measured, which depends on the one you change."
+    },
+    {
+      "term": "line of best fit",
+      "definition": "A line drawn through the plotted points that follows the trend of the data, with a similar number of points on each side of it.",
+      "markScheme": "Say \"follows the trend\" or \"balanced scatter above and below\". A line that joins the dots, or goes through the first and last points, loses the mark."
+    },
+    {
+      "term": "gradient",
+      "definition": "The change in the quantity on the vertical axis divided by the change in the quantity on the horizontal axis, Δy ÷ Δx, found with a large triangle.",
+      "markScheme": "Give Δy ÷ Δx taken from two points on the line. State the unit as unit of y per unit of x."
+    },
+    {
+      "term": "error bar",
+      "definition": "A line drawn on a graph through a plotted point to show the range of the uncertainty in that value.",
+      "markScheme": "Say that it shows the uncertainty (± range) of the measurement. A bar drawn without a link to the uncertainty earns nothing."
+    },
+    {
+      "term": "linearise",
+      "definition": "To rearrange an equation into the form y = m x + c, so that plotting y against x gives a straight line.",
+      "markScheme": "Say that it gives a straight line graph of the form y = m x + c, and state what is plotted on each axis."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-practical-presenting-data-01",
+      "type": "mcq",
+      "q": "A student plots a graph of the period of a pendulum, measured in seconds, on the vertical axis. Which is the correct label for the axis?",
+      "options": [
+        "T / s",
+        "T",
+        "Period of the pendulum",
+        "seconds"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An axis label needs both the quantity and its unit, written as quantity / unit. A label of T alone has no unit and \"seconds\" has no quantity."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-02",
+      "type": "mcq",
+      "q": "The period T of a simple pendulum is related to its length l by T = 2π √(l ÷ g). Which graph is a straight line?",
+      "options": [
+        "T against l",
+        "T² against l",
+        "T² against l²",
+        "T against l²"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Squaring gives T² = (4π² ÷ g) l, which is a straight line of T² against l through the origin. A graph of T against l is a curve, and the other two options are curves as well."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-03",
+      "type": "mcq",
+      "q": "A quantity decreases with x according to y = A exp(−k x), where A and k are constants. A student wants a straight line graph. What should be plotted, and what is the gradient?",
+      "options": [
+        "ln y against x, with gradient k",
+        "y against x, with gradient −k",
+        "ln y against x, with gradient −k",
+        "ln y against ln x, with gradient −k"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Taking natural logs gives ln y = ln A − k x, so the gradient is −k and the intercept is ln A. The sign of the gradient matters, since the line slopes downwards. Plotting y itself gives a curve."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-04",
+      "type": "mcq",
+      "q": "A plotted point has y = 4.0 N with a percentage uncertainty of 5.0 %. Which gives the ends of the error bar in the y direction?",
+      "options": [
+        "3.0 N to 5.0 N",
+        "3.9 N to 4.1 N",
+        "3.95 N to 4.05 N",
+        "3.8 N to 4.2 N"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "5.0 % of 4.0 N is 0.2 N, so the bar runs from 4.0 − 0.2 = 3.8 N to 4.0 + 0.2 = 4.2 N. A range of 3.0 N to 5.0 N is ±25 %, and 3.9 N to 4.1 N is only ±2.5 %."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-05",
+      "type": "numeric",
+      "q": "A student plots velocity (in m s⁻¹) against time (in s) for a trolley. The line of best fit passes through (1.0 s, 2.4 m s⁻¹) and (5.0 s, 12.4 m s⁻¹). Calculate the gradient of the line, which is the acceleration.",
+      "answer": 2.5,
+      "unit": "m s⁻²",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Gradient = Δv ÷ Δt = (12.4 − 2.4) ÷ (5.0 − 1.0)",
+        "= 10.0 ÷ 4.0",
+        "= 2.5 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract the y values and divide by the difference between the x values.",
+        "The unit is the unit of y divided by the unit of x."
+      ],
+      "why": "The gradient of a velocity against time graph is the acceleration, with unit m s⁻¹ ÷ s = m s⁻²."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-06",
+      "type": "numeric",
+      "q": "A student plots T² against l for a simple pendulum and finds that the best-fit line has a gradient of 4.05 s² m⁻¹. Given that T² = (4π² ÷ g) l, calculate g.",
+      "answer": 9.74775743317,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Gradient = 4π² ÷ g",
+        "g = 4π² ÷ gradient = 39.48 ÷ 4.05",
+        "g = 9.75 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of T² against l represent?",
+        "Rearrange gradient = 4π² ÷ g to make g the subject."
+      ],
+      "why": "The constant g is in the denominator of the gradient, so g = 4π² ÷ gradient. Using g = 4π² × gradient gives about 160, which is clearly too big."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-07",
+      "type": "numeric",
+      "q": "A student plots the kinetic energy Ek (in J) of a trolley against the square of its speed, v² (in m² s⁻²). The line of best fit is straight, passes through the origin and passes through the point (16 m² s⁻², 12 J). Calculate the mass of the trolley.",
+      "answer": 1.5,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Ek = ½ m v², so the gradient of Ek against v² is ½ m",
+        "Gradient = 12 ÷ 16 = 0.75 J m⁻² s²",
+        "m = 2 × gradient = 2 × 0.75 = 1.5 kg"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the gradient of a graph of Ek against v²?",
+        "The gradient is half the mass, not the mass."
+      ],
+      "why": "The gradient of the line is ½ m, so the mass is twice the gradient. The unit of the gradient, J m⁻² s², is the same as kg."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-08",
+      "type": "numeric",
+      "q": "Data are believed to follow y = A exp(−k x), where y is a pure number and x is in seconds. A student plots ln y against x. The line of best fit passes through (0 s, 4.20) and (30 s, 1.80). Calculate the value of y when x = 10 s.",
+      "answer": 29.9641000474,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (1.80 − 4.20) ÷ 30 = −0.080 s⁻¹, so k = 0.080 s⁻¹",
+        "At x = 10 s: ln y = 4.20 − 0.080 × 10 = 3.40",
+        "y = exp(3.40) = 30.0"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The line is ln y = ln A − k x. Find the gradient and the intercept from the two points.",
+        "Calculate ln y at x = 10 s, then undo the logarithm with e to the power."
+      ],
+      "why": "The graph gives ln y, not y. After finding ln y = 3.40 you must raise e to that power. Quoting 3.40 as the answer is the usual slip."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-09",
+      "type": "short",
+      "q": "A student plots a graph of resistance against length for a wire. State three features of a well-drawn graph.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The axes are labelled with the quantity and the unit (such as R / Ω and L / m).",
+          "any": [
+            "label",
+            "labelled",
+            "unit",
+            "quantity"
+          ]
+        },
+        {
+          "text": "The scale is simple and the points fill more than half of the grid in both directions.",
+          "any": [
+            "scale",
+            "more than half",
+            "half of the grid",
+            "fill",
+            "occupy",
+            "large",
+            "simple scale"
+          ]
+        },
+        {
+          "text": "The points are plotted accurately (to half a small square) and a single thin straight line of best fit is drawn with the points scattered evenly about it.",
+          "any": [
+            "best fit",
+            "best-fit",
+            "line of best fit",
+            "straight line",
+            "accurately",
+            "half a small square",
+            "plotted",
+            "scatter",
+            "evenly",
+            "thin"
+          ]
+        }
+      ],
+      "model": "The axes are labelled with the quantity and its unit. The scale is simple and the points occupy more than half of the grid in both directions. The points are plotted accurately and one thin line of best fit is drawn with a similar number of points on each side.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Three separate features, one mark each. The scale mark is lost for 3 or 7 per square or for points in a corner of the grid."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-10",
+      "type": "short",
+      "q": "The period T of a mass m on a spring is given by T = 2π √(m ÷ k), where k is the spring constant. Describe how a graph can be used to find k.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Plot T² (vertical axis) against m (horizontal axis), which gives a straight line through the origin.",
+          "any": [
+            "t²",
+            "t squared",
+            "t2",
+            "square of t",
+            "t squared "
+          ]
+        },
+        {
+          "text": "The gradient of the line is 4π² ÷ k.",
+          "any": [
+            "gradient",
+            "slope",
+            "4π²",
+            "4 pi",
+            "4π2"
+          ]
+        },
+        {
+          "text": "Therefore k = 4π² ÷ gradient.",
+          "any": [
+            "4π² ÷",
+            "4π²/",
+            "4π² divided",
+            "k = 4π²",
+            "divided by the gradient",
+            "÷ gradient",
+            "/ gradient",
+            "÷ the gradient",
+            "4 pi squared"
+          ]
+        }
+      ],
+      "model": "Squaring gives T² = (4π² ÷ k) m. Plot T² against m. The line is straight and passes through the origin, and its gradient is 4π² ÷ k, so k = 4π² ÷ gradient.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: what to plot, what the gradient is, and the rearrangement. Plotting T against m gives a curve."
+    },
+    {
+      "id": "phy-as-practical-presenting-data-11",
+      "type": "short",
+      "q": "A student believes that the relationship between two quantities is y = a xⁿ, where a and n are constants. Describe how a graph can be used to test this, and to find n and a.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Plot lg y (or ln y) against lg x (or ln x).",
+          "any": [
+            "lg y",
+            "ln y",
+            "log y",
+            "logarithm",
+            "logs",
+            "log"
+          ]
+        },
+        {
+          "text": "A straight line shows that the relationship holds.",
+          "any": [
+            "straight line",
+            "straight",
+            "linear"
+          ]
+        },
+        {
+          "text": "The gradient is n and the intercept on the vertical axis is lg a (so a is found by taking the antilog).",
+          "any": [
+            "gradient",
+            "intercept",
+            "lg a",
+            "ln a",
+            "antilog",
+            "10 to the power",
+            "e to the power"
+          ]
+        }
+      ],
+      "model": "Take logs of both sides: lg y = n lg x + lg a. Plot lg y against lg x. A straight line shows that y = a xⁿ holds. The gradient is n and the intercept is lg a, so a = 10 to the power of the intercept.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Taking logs turns a power law into a straight line, and the two constants appear as the gradient and the intercept."
+    }
+  ]
+}

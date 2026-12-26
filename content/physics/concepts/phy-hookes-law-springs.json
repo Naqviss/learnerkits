@@ -1,0 +1,437 @@
+{
+  "id": "phy-hookes-law-springs",
+  "title": "Springs, Hooke's law and elastic energy",
+  "level": "igcse",
+  "summary": "Plan and interpret a load–extension experiment, use F = k × x and the gradient of a force–extension graph, distinguish elastic from plastic deformation, and (Supplement and Higher) calculate the energy stored in a spring.",
+  "sections": [
+    {
+      "heading": "Stretching, compressing and elastic behaviour",
+      "body": "Forces can change the shape of an object. A pair of forces pulling in opposite directions can **stretch** it, and a pair pushing towards each other can **compress** it. Springs, rubber bands, wires and strips of plastic all change shape when forces act on them.\n\nWhen a force is removed, there are two possibilities. If the object returns to its original shape and size, the deformation was **elastic**. A steel spring that is not overstretched behaves in this way. If the object stays permanently deformed, the deformation was **plastic**. A paper clip that is bent open and does not spring back, or a wire stretched a long way, has been deformed plastically.\n\nThe word \"elastic\" in physics therefore does not mean \"stretchy\". It means \"goes back to its original shape\". Every material is elastic for small enough forces, but each has a limit beyond which it is permanently changed. That is the **elastic limit**."
+    },
+    {
+      "heading": "The load–extension experiment",
+      "body": "To investigate how a spring stretches, hang it from a clamp and fix a metre rule vertically alongside it, with a pointer or a marker on the bottom of the spring to make the reading easy. Then follow a standard routine.\n\n- Measure the **natural length** of the spring, which is its length with no load. This is the starting value.\n- Hang a known mass, such as 100 g, from the spring. The load is the weight of the mass (W = m × g, so a 100 g mass adds 1.0 N when g = 10 N kg⁻¹).\n- Measure the new length of the spring, with your eye level with the pointer so that there is no parallax error.\n- Calculate the **extension**, which is the new length minus the natural length.\n- Add more masses in equal steps, recording the length each time, until you have six or more readings. You can also remove the masses one by one to check that the spring returns to its original length.\n\nPlot a graph with **force** (the load) on the vertical axis and **extension** on the horizontal axis. Take care with the word extension. It is **not** the length of the spring, but how much longer it has become. Wear safety glasses, because a spring or a mass may fly off.\n\nFor a spring, the line of the graph is straight and passes through the origin for the first part. After that, the line bends over as the spring begins to be damaged."
+    },
+    {
+      "heading": "Hooke's law and the spring constant",
+      "tier": "supplement",
+      "body": "The straight line through the origin shows that the extension is **directly proportional** to the force. This is **Hooke's law**: the extension of a spring is proportional to the force applied, as long as the limit of proportionality is not exceeded. As an equation,\n\n**F = k × x**\n\nwhere F is the force in newtons, x is the extension in metres and k is the **spring constant** in newtons per metre (N m⁻¹). The spring constant is the force needed to produce 1 m of extension. A stiff spring has a large k and a soft spring has a small k. When a spring has k = 50 N m⁻¹, every newton of force stretches it by 1 ÷ 50 = 0.020 m, or 2.0 cm.\n\nOn a force–extension graph, k is the **gradient** of the straight section: k = change in force ÷ change in extension. Use two points that are far apart on the line. Always check the units: if the extension is read in cm, convert it to metres (or give k in N cm⁻¹).\n\nThe point where the line stops being straight is the **limit of proportionality**. Beyond it, each extra newton produces a larger extension than before, so Hooke's law no longer applies. If the spring is stretched beyond its elastic limit, it is permanently stretched and will not return to its original length when unloaded. For many springs the limit of proportionality and the elastic limit are very close together.\n\nHooke's law also applies to compression. Pushing a spring in by 1 cm needs the same force as stretching it by 1 cm, as long as it is not squashed solid."
+    },
+    {
+      "heading": "Using F = k × x",
+      "tier": "supplement",
+      "body": "The equation can be rearranged: x = F ÷ k and k = F ÷ x. As in all calculations, convert to SI units first: extension in metres, mass in kilograms, force in newtons.\n\nWhen the force comes from a hanging mass, the force is the weight, F = m × g. For example, a 0.30 kg mass hanging from a spring has a weight of 0.30 × 10 = 3.0 N, so if k = 40 N m⁻¹ the extension is 3.0 ÷ 40 = 0.075 m, or 7.5 cm.\n\nBe careful about the difference between **length** and **extension**. If a spring of natural length 12.0 cm is 17.0 cm long when loaded, the extension is 5.0 cm = 0.050 m. Doubling the force doubles the extension, but it does not double the length. If the data is given as a table, work out the extension for each row, and check that force ÷ extension is the same each time. That ratio is k. If it starts to fall, you are beyond the limit of proportionality."
+    },
+    {
+      "heading": "Energy stored in a stretched spring",
+      "tier": "supplement",
+      "body": "To stretch a spring, work has to be done on it, and that energy is stored as **elastic potential energy**. If the spring is released, the energy is transferred to its surroundings, for example as kinetic energy when it springs back.\n\nThe force is not constant as the spring is stretched. It rises steadily from zero to its final value F, so the work done is the average force multiplied by the extension: ½ × F × x. This is also the **area under the force–extension graph**, which is a triangle with a base x and a height F. Using F = k × x gives\n\n**energy stored E = ½ × k × x²**\n\nwith E in joules, k in N m⁻¹ and x in metres. The extension is squared, so doubling the extension (within the limit of proportionality) makes the stored energy four times as great. The equation only works for the straight, proportional part of the graph. Beyond the limit of proportionality, the energy is the area under the actual curve.\n\nIt is easy to slip with units. If x is given in cm, convert it to metres before you square it, because 8.0 cm = 0.080 m and not 0.8 m."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the spring constant",
+      "problem": "A spring has a natural length of 12.0 cm. When a load of 3.0 N is hung on it, its length becomes 17.0 cm. Calculate the spring constant in N m⁻¹.",
+      "steps": [
+        "Extension = 17.0 cm − 12.0 cm = 5.0 cm = 0.050 m",
+        "k = F ÷ x = 3.0 N ÷ 0.050 m",
+        "k = 60 N m⁻¹"
+      ],
+      "answer": "60 N m⁻¹"
+    },
+    {
+      "title": "Extension caused by a hanging mass",
+      "problem": "A spring has a spring constant of 40 N m⁻¹. A mass of 0.30 kg hangs from it. Calculate the extension in cm. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Force = weight = m × g = 0.30 kg × 10 N kg⁻¹ = 3.0 N",
+        "x = F ÷ k = 3.0 N ÷ 40 N m⁻¹ = 0.075 m",
+        "x = 0.075 × 100 = 7.5 cm"
+      ],
+      "answer": "7.5 cm"
+    },
+    {
+      "title": "Energy stored in a stretched spring",
+      "problem": "The spring in the first example (k = 60 N m⁻¹) is stretched by 0.050 m. Calculate the energy stored in the spring.",
+      "steps": [
+        "E = ½ × k × x²",
+        "E = ½ × 60 N m⁻¹ × (0.050 m)²",
+        "E = 30 × 0.0025 = 0.075 J"
+      ],
+      "answer": "0.075 J"
+    }
+  ],
+  "mistakes": [
+    "The extension is the length of the stretched spring. → The extension is the increase in length: new length − natural length. A spring of natural length 12 cm that is 17 cm long has an extension of 5 cm.",
+    "Hooke's law is true for any force on a spring. → It is only true up to the limit of proportionality. Beyond that point, the line on the graph curves and F = k × x no longer works.",
+    "The unit of the spring constant is the newton. → The spring constant is a force per unit extension, so its unit is N m⁻¹ (or N cm⁻¹ if the extension is in cm).",
+    "Using the extension in cm in F = k × x when k is in N m⁻¹. → Convert 5.0 cm to 0.050 m first. Otherwise, the answer is a hundred times too big or too small.",
+    "Elastic means stretchy. → In physics, an elastic material returns to its original shape when the force is removed. Plasticine can be stretched a long way, but it is not elastic.",
+    "Energy stored = force × extension. → The force rises from zero as the spring is stretched, so the work done is the average force times the extension, ½ × F × x, which is ½ × k × x² (Supplement and Higher)."
+  ],
+  "glossary": [
+    {
+      "term": "extension",
+      "definition": "The increase in length of a spring or wire from its natural (unloaded) length.",
+      "markScheme": "\"New length minus original length\". The length of the stretched spring is not the extension."
+    },
+    {
+      "term": "Hooke's law",
+      "definition": "The extension of a spring is directly proportional to the force applied, provided the limit of proportionality is not exceeded.",
+      "markScheme": "Both parts are needed: extension directly proportional to force, and up to the limit of proportionality. \"Force is proportional to length\" loses the mark."
+    },
+    {
+      "term": "spring constant",
+      "definition": "The force needed per unit extension of a spring, k = F ÷ x, in N m⁻¹. It is the gradient of the straight part of a force–extension graph.",
+      "markScheme": "Force per unit extension (or F ÷ x) with the unit N m⁻¹. A larger k means a stiffer spring."
+    },
+    {
+      "term": "limit of proportionality",
+      "definition": "The point beyond which the extension of a spring is no longer directly proportional to the force applied.",
+      "markScheme": "The point at which the force–extension graph stops being a straight line through the origin (Hooke's law stops working)."
+    },
+    {
+      "term": "elastic deformation",
+      "definition": "A change in shape that is completely reversed when the force is removed, so the object returns to its original size and shape.",
+      "markScheme": "Returns to its original shape (length) when the force is removed. \"Can be stretched\" does not score."
+    },
+    {
+      "term": "plastic deformation",
+      "definition": "A permanent change in shape that remains after the force has been removed.",
+      "markScheme": "The object does not return to its original shape (it is permanently deformed) when the force is removed."
+    },
+    {
+      "term": "elastic potential energy",
+      "definition": "The energy stored in a stretched or compressed elastic object, equal to ½ × k × x² for a spring within its limit of proportionality.",
+      "markScheme": "Energy stored in the deformed object. Give the equation E = ½ k x² with x in metres. This is Supplement and Higher-tier content."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-hookes-law-springs-01",
+      "type": "mcq",
+      "q": "A spring has a natural length of 10 cm. When a load is hung on it, its length becomes 14 cm. What is the extension of the spring?",
+      "options": [
+        "14 cm",
+        "24 cm",
+        "10 cm",
+        "4 cm"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The extension is the new length minus the natural length: 14 − 10 = 4 cm. Giving the length, 14 cm, confuses the length with the extension."
+    },
+    {
+      "id": "phy-hookes-law-springs-02",
+      "type": "mcq",
+      "q": "Spring A has a spring constant of 20 N m⁻¹ and spring B has a spring constant of 40 N m⁻¹. The same force is applied to each spring, and neither is stretched past its limit of proportionality. Which statement is correct?",
+      "options": [
+        "Spring A has half the extension of spring B",
+        "Spring A has twice the extension of spring B",
+        "Both springs have the same extension",
+        "Spring B has twice the extension of spring A"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "x = F ÷ k, so for the same force, the spring with the smaller k extends more. Spring A has half the stiffness, so it has twice the extension. Saying that the larger k gives the larger extension is the usual slip."
+    },
+    {
+      "id": "phy-hookes-law-springs-03",
+      "type": "mcq",
+      "q": "A spring is stretched by an extension x, within its limit of proportionality, and stores an amount of energy E. The same spring is then stretched to an extension of 2x. How much energy does it store?",
+      "options": [
+        "2E",
+        "8E",
+        "4E",
+        "E ÷ 2"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "E = ½ k x², so the energy is proportional to x². Doubling x multiplies the energy by 2² = 4. The option of 2E treats the energy as proportional to the extension."
+    },
+    {
+      "id": "phy-hookes-law-springs-04",
+      "type": "numeric",
+      "q": "A spring has a spring constant of 25 N m⁻¹. Calculate the force needed to stretch it by 0.20 m. Assume that the limit of proportionality is not exceeded.",
+      "answer": 5,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "F = k × x",
+        "F = 25 N m⁻¹ × 0.20 m",
+        "F = 5.0 N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, spring constant and extension?"
+      ],
+      "why": "Substitute into F = k × x. The extension is already in metres, so the force is 5.0 N."
+    },
+    {
+      "id": "phy-hookes-law-springs-05",
+      "type": "numeric",
+      "q": "A spring has a natural length of 20.0 cm. When a load of 4.5 N is hung on it, the spring is 29.0 cm long. Calculate the spring constant in N m⁻¹.",
+      "answer": 50,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "tier": "supplement",
+      "working": [
+        "Extension = 29.0 − 20.0 = 9.0 cm = 0.090 m",
+        "k = F ÷ x = 4.5 N ÷ 0.090 m",
+        "k = 50 N m⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the extension, not the length.",
+        "Convert the extension from cm to m."
+      ],
+      "why": "The extension is 9.0 cm, which is 0.090 m. Dividing 4.5 N by 0.090 m gives 50 N m⁻¹. Using the length, 29.0 cm, gives a spring constant of about 16 N m⁻¹."
+    },
+    {
+      "id": "phy-hookes-law-springs-06",
+      "type": "numeric",
+      "q": "A spring has a spring constant of 30 N m⁻¹. A mass of 0.36 kg hangs from it. Calculate the extension of the spring in cm. (g = 10 N kg⁻¹)",
+      "answer": 12,
+      "unit": "cm",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Force = weight = m × g = 0.36 kg × 10 N kg⁻¹ = 3.6 N",
+        "x = F ÷ k = 3.6 N ÷ 30 N m⁻¹ = 0.12 m",
+        "x = 0.12 × 100 = 12 cm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The force on the spring is the weight of the mass.",
+        "Rearrange F = k × x to find the extension, then convert metres to centimetres."
+      ],
+      "why": "Convert the mass to a weight (3.6 N) before using Hooke's law. The extension is 0.12 m, which is 12 cm. Using the mass in kg as the force gives 1.2 cm, which is a typical slip."
+    },
+    {
+      "id": "phy-hookes-law-springs-07",
+      "type": "numeric",
+      "q": "A student hangs loads on a spring whose natural length is 10.0 cm. A load of 2.0 N makes the spring 13.0 cm long, a load of 4.0 N makes it 16.0 cm long, and a load of 6.0 N makes it 19.0 cm long. All of the readings are within the limit of proportionality. Calculate the spring constant in N m⁻¹.",
+      "answer": 66.6666666667,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "tier": "supplement",
+      "working": [
+        "Extensions: 3.0 cm, 6.0 cm and 9.0 cm for 2.0 N, 4.0 N and 6.0 N",
+        "Gradient = change in force ÷ change in extension = 6.0 N ÷ 0.090 m (the extension for 6.0 N is 9.0 cm)",
+        "k = 66.7 N m⁻¹ (about 67 N m⁻¹)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the extension for each load, because the data are given as lengths.",
+        "Force ÷ extension is the same for each pair of readings. Convert to metres."
+      ],
+      "why": "Each load gives the same ratio: 2.0 ÷ 0.030 = 4.0 ÷ 0.060 = 6.0 ÷ 0.090 = 66.7 N m⁻¹. Using the lengths instead of the extensions would give a different value for each load, which shows that something is wrong."
+    },
+    {
+      "id": "phy-hookes-law-springs-08",
+      "type": "numeric",
+      "q": "A spring has a spring constant of 150 N m⁻¹. It is stretched by 8.0 cm, within the limit of proportionality. Calculate the energy stored in the spring.",
+      "answer": 0.48,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Extension = 8.0 cm = 0.080 m",
+        "E = ½ × k × x² = ½ × 150 N m⁻¹ × (0.080 m)²",
+        "E = 75 × 0.0064 = 0.48 J"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the extension into metres first.",
+        "Square the extension, not the spring constant."
+      ],
+      "why": "With x in metres, E = ½ × 150 × 0.0064 = 0.48 J. Forgetting to convert 8.0 cm to metres gives 4800 J, and forgetting the ½ doubles the answer."
+    },
+    {
+      "id": "phy-hookes-law-springs-09",
+      "type": "short",
+      "q": "Explain the difference between elastic and plastic deformation of a wire.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "In elastic deformation the wire returns to its original length (shape) when the force is removed.",
+          "any": [
+            "returns to its original",
+            "return to its original",
+            "goes back to its original",
+            "goes back to its",
+            "back to its original",
+            "original shape",
+            "original length",
+            "regains its shape",
+            "springs back"
+          ]
+        },
+        {
+          "text": "In plastic deformation the wire is permanently stretched: it does not return to its original length when the force is removed.",
+          "any": [
+            "permanent",
+            "does not return",
+            "doesn't return",
+            "stays stretched",
+            "remains stretched",
+            "not return to",
+            "stays deformed",
+            "remains deformed",
+            "stay deformed"
+          ]
+        }
+      ],
+      "model": "In elastic deformation the wire goes back to its original length when the force is removed. In plastic deformation it is permanently stretched, so it stays longer than before even after the force has been taken away.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for each type, and each must mention what happens when the force is removed. Saying that elastic things \"stretch easily\" does not score."
+    },
+    {
+      "id": "phy-hookes-law-springs-10",
+      "type": "short",
+      "q": "Describe how to find the spring constant of a spring using a clamp stand, a metre rule, a set of 100 g masses and a mass hanger.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Hang the spring from the clamp, with the metre rule vertical beside it, and measure its natural length (with the eye level with the pointer or mark to avoid parallax).",
+          "any": [
+            "natural length",
+            "original length",
+            "unloaded length",
+            "length with no load",
+            "length before",
+            "initial length",
+            "starting length"
+          ]
+        },
+        {
+          "text": "Add masses one at a time and measure the length of the spring each time (the force is the weight of the masses, W = m × g).",
+          "any": [
+            "add masses",
+            "add a mass",
+            "add weights",
+            "add a load",
+            "each mass",
+            "each time",
+            "hang masses",
+            "add one mass",
+            "loads",
+            "weight of the masses",
+            "w = m",
+            "w = mg"
+          ]
+        },
+        {
+          "text": "Calculate the extension each time (new length − natural length).",
+          "any": [
+            "extension",
+            "new length minus",
+            "new length −",
+            "length minus",
+            "subtract"
+          ]
+        },
+        {
+          "text": "Plot a graph of force against extension, and find the gradient of the straight line, which is the spring constant (or calculate F ÷ x and take the mean).",
+          "any": [
+            "gradient",
+            "slope",
+            "graph",
+            "f ÷ x",
+            "force divided by extension",
+            "force ÷ extension"
+          ]
+        }
+      ],
+      "model": "Hang the spring from the clamp with the metre rule next to it and measure its natural length. Add 100 g masses one at a time, recording the length of the spring each time. Work out the extension (new length − natural length) and the force (the weight of the masses, m × g). Plot force against extension and find the gradient of the straight part, which is the spring constant.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The four marks are the natural length, the loads and lengths, the calculation of extension, and the use of the gradient. Remember that the force is the weight in newtons, not the mass in grams."
+    },
+    {
+      "id": "phy-hookes-law-springs-11",
+      "type": "short",
+      "q": "The force–extension graph for a spring is a straight line through the origin for small forces, and then curves. Explain what the graph shows about the spring in the straight section, and what it shows beyond the point where the line begins to curve. Then state what happens to a spring that is stretched beyond its elastic limit.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "In the straight section, the extension is directly proportional to the force (Hooke's law is obeyed).",
+          "any": [
+            "proportional",
+            "hooke",
+            "obeys"
+          ]
+        },
+        {
+          "text": "At the point where the line begins to curve (the limit of proportionality), the extension is no longer proportional to the force: each extra newton gives a larger extension.",
+          "any": [
+            "limit of proportionality",
+            "no longer proportional",
+            "not proportional",
+            "stops being proportional",
+            "no longer obey",
+            "larger extension",
+            "bigger extension",
+            "extends more",
+            "hooke's law no longer",
+            "hooke's law is no longer",
+            "not obey"
+          ]
+        },
+        {
+          "text": "Beyond the elastic limit the spring would be permanently stretched (plastic deformation) and not return to its original length.",
+          "any": [
+            "permanent",
+            "does not return",
+            "doesn't return",
+            "plastic",
+            "not return"
+          ]
+        }
+      ],
+      "model": "In the straight section the extension is directly proportional to the force, so the spring obeys Hooke's law. Where the line starts to curve, the limit of proportionality has been reached: the extension is no longer proportional to the force, and each extra newton produces a larger extension. If the spring is stretched beyond its elastic limit, it is permanently stretched and will not return to its original length.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Use the shape of the graph: straight means proportional, curving means that Hooke's law has failed, and plastic deformation follows beyond the elastic limit. Candidates often write \"the spring breaks\" for the last point."
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "id": "electrolysis-molten",
+  "title": "Electrolysis of molten compounds",
+  "level": "igcse",
+  "summary": "Explain how a molten ionic compound is split by electricity, predict the product at each electrode, and write half-equations that show oxidation at the anode and reduction at the cathode.",
+  "sections": [
+    {
+      "heading": "What electrolysis is and what it needs",
+      "body": "**Electrolysis** is the breaking down of an ionic compound by passing an electric current through it. The compound being broken down is the **electrolyte**. Two **electrodes** dip into it and are connected by wires to a direct-current power supply. They are usually made of graphite or platinum because these are **inert**: they conduct but do not take part in the reaction.\n\nFor the current to flow through the electrolyte, its ions must be free to move. In a solid ionic compound the ions are locked into the lattice, so a solid cannot be electrolysed. Heating the compound until it is molten frees the ions. (Dissolving it in water also frees them, and that case is covered in the next topic.) Simple covalent compounds contain no ions, so they are not electrolytes.\n\nThe electrode joined to the positive terminal of the supply is the **anode**. The electrode joined to the negative terminal is the **cathode**. A useful memory aid is PANIC: Positive Anode, Negative Is Cathode."
+    },
+    {
+      "heading": "Where the ions go and what happens when they arrive",
+      "body": "Opposite charges attract. Positive ions (**cations**) travel to the negative cathode and negative ions (**anions**) travel to the positive anode. When an ion arrives it is **discharged**: it gains or loses electrons and becomes a neutral atom or molecule.\n\n- At the cathode, metal ions gain electrons and form the metal.\n- At the anode, non-metal ions lose electrons and form the non-metal element, usually a gas.\n\nTwo different kinds of charge carrier are involved. Inside the electrolyte the current is carried by moving ions. In the wires and the power supply the current is carried by electrons, which are pushed towards the cathode. Electrons never travel through the molten liquid.\n\nBecause a molten compound contains no water, the only ions present are the ones from the compound itself. That is why a metal appears at the cathode and no hydrogen is made."
+    },
+    {
+      "heading": "Half-equations: oxidation and reduction",
+      "body": "A half-equation shows what happens at one electrode, with the electrons written in. Electrons are on the left-hand side at the cathode and on the right-hand side at the anode.\n\n- Cathode: ions **gain** electrons. This is **reduction**. Pb²⁺ + 2e⁻ → Pb\n- Anode: ions **lose** electrons. This is **oxidation**. 2Br⁻ → Br₂ + 2e⁻\n\nThe memory aid OIL RIG says Oxidation Is Loss and Reduction Is Gain of electrons.\n\nA half-equation must balance in atoms and in charge. Halogens and oxygen exist as molecules, so two ions must be written to make one molecule: 2Cl⁻ → Cl₂ + 2e⁻, not Cl⁻ → Cl + e⁻. To combine two half-equations into the overall equation, the electrons lost at the anode must equal the electrons gained at the cathode, so multiply one or both equations first and then add them so that the electrons cancel.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Lead(II) bromide and sodium chloride",
+      "body": "Molten **lead(II) bromide**, PbBr₂, is the standard example because it melts at a temperature a Bunsen burner can reach. The ions are Pb²⁺ and Br⁻.\n\n- Cathode: silvery-grey molten lead forms. Pb²⁺ + 2e⁻ → Pb\n- Anode: brown fumes of bromine gas. 2Br⁻ → Br₂ + 2e⁻\n- Overall: PbBr₂ → Pb + Br₂\n\nMolten **sodium chloride**, NaCl, contains Na⁺ and Cl⁻ ions.\n\n- Cathode: sodium metal. Na⁺ + e⁻ → Na\n- Anode: chlorine gas, which is pale green and bleaches damp litmus paper. 2Cl⁻ → Cl₂ + 2e⁻\n- Overall: 2NaCl → 2Na + Cl₂\n\nThe same pattern works for any molten binary ionic compound: the metal forms at the cathode and the non-metal at the anode. For molten zinc chloride you would predict zinc and chlorine, and for molten potassium iodide, potassium and iodine."
+    },
+    {
+      "heading": "Extracting aluminium from aluminium oxide",
+      "body": "Aluminium is more reactive than carbon, so its oxide cannot be reduced by heating with carbon. Instead, purified aluminium oxide, Al₂O₃, is electrolysed. Pure aluminium oxide melts above 2000 °C, which would cost far too much energy, so it is dissolved in molten **cryolite**. The mixture is molten at about 950 °C.\n\n- Cathode (the carbon lining of the cell): Al³⁺ + 3e⁻ → Al. Molten aluminium collects at the bottom and is tapped off.\n- Anode (graphite blocks): 2O²⁻ → O₂ + 4e⁻\n- Overall: 2Al₂O₃ → 4Al + 3O₂\n\nThe oxygen made at the anode is very hot and reacts with the graphite, forming carbon dioxide. The anodes therefore burn away slowly and must be replaced regularly. The process needs a very large amount of electrical energy, which is why aluminium plants are often built where electricity is cheap, such as near hydroelectric power."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Predict the products for molten zinc chloride",
+      "problem": "Molten zinc chloride, ZnCl₂, is electrolysed using graphite electrodes. Name the product at each electrode and write a half-equation for each.",
+      "steps": [
+        "The ions present are Zn²⁺ and Cl⁻ only, because there is no water.",
+        "Zn²⁺ is positive, so it moves to the negative cathode and gains electrons (reduction): Zn²⁺ + 2e⁻ → Zn.",
+        "Cl⁻ is negative, so it moves to the positive anode and loses electrons (oxidation). Chlorine is a molecule, so two ions are needed: 2Cl⁻ → Cl₂ + 2e⁻.",
+        "Both half-equations involve two electrons, so they can be added directly: ZnCl₂ → Zn + Cl₂."
+      ],
+      "answer": "Zinc at the cathode and chlorine at the anode: ZnCl₂ → Zn + Cl₂"
+    },
+    {
+      "title": "Balancing electrons for aluminium oxide",
+      "problem": "Combine the half-equations Al³⁺ + 3e⁻ → Al and 2O²⁻ → O₂ + 4e⁻ to give the overall equation for the electrolysis of aluminium oxide.",
+      "steps": [
+        "The cathode reaction takes in 3 electrons and the anode reaction gives out 4. The lowest common multiple of 3 and 4 is 12.",
+        "Multiply the cathode half-equation by 4: 4Al³⁺ + 12e⁻ → 4Al.",
+        "Multiply the anode half-equation by 3: 6O²⁻ → 3O₂ + 12e⁻.",
+        "Add the two and cancel the 12 electrons: 4Al³⁺ + 6O²⁻ → 4Al + 3O₂.",
+        "4Al³⁺ and 6O²⁻ together are 2Al₂O₃, so the overall equation is 2Al₂O₃ → 4Al + 3O₂."
+      ],
+      "answer": "2Al₂O₃ → 4Al + 3O₂"
+    }
+  ],
+  "mistakes": [
+    "Electrons travel through the molten electrolyte from one electrode to the other. → Electrons flow only through the wires and power supply. Inside the electrolyte the current is carried by ions moving in opposite directions.",
+    "The anode is the negative electrode. → In electrolysis the anode is connected to the positive terminal of the supply and the cathode to the negative terminal (PANIC). Negative anions are attracted to the positive anode.",
+    "Hydrogen forms at the cathode in every electrolysis. → Hydrogen comes from water. A molten compound has no water, so the metal forms at the cathode. Hydrogen only appears when an aqueous solution is electrolysed.",
+    "A solid ionic compound conducts and is electrolysed if the voltage is high enough. → The ions in a solid are fixed in the lattice. The compound must be molten (or dissolved) so the ions are free to move.",
+    "Writing the anode half-equation for bromide as Br⁻ → Br + e⁻. → Bromine is made of Br₂ molecules, so the correct half-equation is 2Br⁻ → Br₂ + 2e⁻. Check that atoms and charge balance on both sides."
+  ],
+  "glossary": [
+    {
+      "term": "electrolysis",
+      "definition": "The decomposition of an ionic compound, when molten or in solution, by passing an electric current through it.",
+      "markScheme": "Say 'breaking down (decomposition) of an ionic compound by electricity'. Add 'molten or dissolved'. 'Using electricity to separate a mixture' loses the mark."
+    },
+    {
+      "term": "electrolyte",
+      "definition": "An ionic compound that conducts electricity when molten or dissolved because its ions are free to move, and is decomposed in the process.",
+      "markScheme": "Mention that the ions are free to move when molten or in solution. 'A liquid that conducts' is too vague, and a metal is not an electrolyte."
+    },
+    {
+      "term": "anode",
+      "definition": "The positive electrode, where negative ions lose electrons (oxidation).",
+      "markScheme": "Positive electrode and oxidation. Anions are attracted to it. Do not describe it as negative."
+    },
+    {
+      "term": "cathode",
+      "definition": "The negative electrode, where positive ions gain electrons (reduction).",
+      "markScheme": "Negative electrode and reduction. Cations are attracted to it. Metals and hydrogen form here."
+    },
+    {
+      "term": "oxidation",
+      "definition": "Loss of electrons. At the anode ions lose electrons to form atoms or molecules.",
+      "markScheme": "Say 'loss of electrons' (OIL RIG). 'Gain of oxygen' also earns credit in a reaction with oxygen, but is not the answer for an electrode reaction."
+    },
+    {
+      "term": "reduction",
+      "definition": "Gain of electrons. At the cathode ions gain electrons to form atoms.",
+      "markScheme": "Say 'gain of electrons'. Do not write 'the ion is reduced in charge' without naming the electrons."
+    },
+    {
+      "term": "cryolite",
+      "definition": "A compound (sodium aluminium fluoride) in which aluminium oxide is dissolved so that it can be electrolysed at a much lower temperature.",
+      "markScheme": "State that it lowers the melting point of the electrolyte (or the operating temperature) so less energy is needed. Do not say it is a catalyst."
+    }
+  ],
+  "practical": {
+    "title": "Electrolysis of molten lead(II) bromide (teacher demonstration)",
+    "steps": [
+      {
+        "do": "In a fume cupboard, place solid lead(II) bromide in a heat-resistant crucible. Dip two graphite rods into it and connect them through a lamp (or ammeter) to a low-voltage direct-current supply.",
+        "why": "Lead compounds are toxic and bromine vapour is harmful, so the work must be done in a fume cupboard. The lamp shows whether a current is flowing."
+      },
+      {
+        "do": "Switch on the supply while the lead(II) bromide is still solid and note whether the lamp lights.",
+        "why": "The lamp stays off because the ions in the solid are fixed in the lattice and cannot carry charge."
+      },
+      {
+        "do": "Heat the crucible strongly with a Bunsen burner until the solid melts, keeping the graphite electrodes in place.",
+        "why": "Melting frees the Pb²⁺ and Br⁻ ions to move, so the lamp now lights and electrolysis begins."
+      },
+      {
+        "do": "Watch each electrode. Look for brown fumes at the anode and a silvery bead forming at the cathode.",
+        "why": "Brown bromine vapour shows Br⁻ ions lose electrons at the positive electrode. The bead of molten lead shows Pb²⁺ ions gain electrons at the negative electrode."
+      },
+      {
+        "do": "Switch off the supply, stop heating and allow everything to cool before handling. Wear eye protection and wash your hands afterwards.",
+        "why": "Molten lead and the hot crucible cause burns, and lead compounds are poisonous."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "electrolysis-molten-01",
+      "type": "mcq",
+      "q": "What is seen at the positive electrode when molten lead(II) bromide is electrolysed using graphite electrodes?",
+      "options": [
+        "Silvery-grey molten lead collects",
+        "Brown fumes of bromine gas",
+        "Colourless bubbles of hydrogen gas",
+        "Pale green chlorine gas bubbles"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The positive electrode is the anode, which attracts the Br⁻ ions. They lose electrons and form brown bromine. Choosing molten lead swaps the electrodes, because lead forms at the negative cathode."
+    },
+    {
+      "id": "electrolysis-molten-02",
+      "type": "mcq",
+      "q": "Molten potassium iodide, KI, is electrolysed using inert electrodes. Which pair of products forms?",
+      "options": [
+        "Hydrogen at the cathode and iodine at the anode",
+        "Potassium at the cathode and oxygen at the anode",
+        "Potassium at the cathode and iodine at the anode",
+        "Iodine at the cathode and potassium at the anode"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The only ions present are K⁺ and I⁻. K⁺ is attracted to the cathode and I⁻ to the anode. Hydrogen and oxygen need water, and a molten compound has none. The last option has the electrodes the wrong way round."
+    },
+    {
+      "id": "electrolysis-molten-03",
+      "type": "mcq",
+      "q": "Which half-equation represents the reaction at the cathode during the electrolysis of molten sodium chloride?",
+      "options": [
+        "Na⁺ → Na + e⁻",
+        "2Cl⁻ → Cl₂ + 2e⁻",
+        "Cl₂ + 2e⁻ → 2Cl⁻",
+        "Na⁺ + e⁻ → Na"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "mcq",
+      "why": "At the cathode sodium ions gain one electron, so the electron is on the left-hand side: Na⁺ + e⁻ → Na. The first option puts the electron on the wrong side, which would be oxidation. The second option is the anode reaction."
+    },
+    {
+      "id": "electrolysis-molten-04",
+      "type": "mcq",
+      "q": "In the extraction of aluminium, aluminium oxide is dissolved in molten cryolite before electrolysis. What is the main reason for this?",
+      "options": [
+        "It lowers the temperature needed to keep the electrolyte molten, which saves energy",
+        "Cryolite is a catalyst that makes the ions move faster",
+        "Cryolite reacts with the oxygen so the graphite anodes do not burn away",
+        "Cryolite removes impurities so the aluminium is purer"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Pure aluminium oxide melts above 2000 °C. A solution in cryolite is molten at about 950 °C, so much less energy is needed. Cryolite is not a catalyst, and the anodes still burn away because the hot oxygen reacts with the carbon."
+    },
+    {
+      "id": "electrolysis-molten-05",
+      "type": "mcq",
+      "q": "A molten ionic compound is electrolysed with inert electrodes. Which statement about the movement of charge is correct?",
+      "options": [
+        "Electrons flow through the molten compound from the cathode to the anode",
+        "Electrons flow through the wires towards the cathode, and ions carry the charge through the molten compound",
+        "Electrons flow through the wires towards the anode, and ions carry the charge through the molten compound",
+        "Only positive ions move, carrying charge from the anode to the cathode"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Anions give up electrons at the anode, and these travel round the external circuit to the cathode, where cations pick them up. In the liquid the current is carried by both positive and negative ions moving in opposite directions. Electrons do not travel through the electrolyte."
+    },
+    {
+      "id": "electrolysis-molten-06",
+      "type": "numeric",
+      "q": "Molten lead(II) bromide, PbBr₂, is completely electrolysed to form lead and bromine. Calculate the mass of lead formed from 36.7 g of lead(II) bromide. (Ar: Pb = 207, Br = 80)",
+      "answer": 20.7,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of PbBr₂ = 207 + (2 × 80) = 367",
+        "Moles of PbBr₂ = 36.7 ÷ 367 = 0.100 mol",
+        "PbBr₂ → Pb + Br₂, so 1 mol PbBr₂ gives 1 mol Pb: 0.100 mol of Pb",
+        "Mass of Pb = 0.100 × 207 = 20.7 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the relative formula mass of PbBr₂ first.",
+        "Look at the equation: how many moles of lead come from one mole of PbBr₂?",
+        "Multiply the moles of lead by 207."
+      ],
+      "why": "The ratio is 1 : 1, so the moles of lead equal the moles of PbBr₂ (0.100 mol). Mass = moles × Ar = 0.100 × 207 = 20.7 g."
+    },
+    {
+      "id": "electrolysis-molten-07",
+      "type": "numeric",
+      "q": "Molten sodium chloride is electrolysed: 2NaCl → 2Na + Cl₂. Calculate the volume of chlorine gas, measured at room temperature and pressure, formed from 11.7 g of sodium chloride. (Ar: Na = 23, Cl = 35.5. The molar gas volume is 24 dm³ at room temperature and pressure.)",
+      "answer": 2.4,
+      "unit": "dm³",
+      "units": [
+        "dm3",
+        "l",
+        "litres"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Mr of NaCl = 23 + 35.5 = 58.5",
+        "Moles of NaCl = 11.7 ÷ 58.5 = 0.200 mol",
+        "2NaCl → 2Na + Cl₂: 2 mol NaCl gives 1 mol Cl₂, so moles of Cl₂ = 0.200 ÷ 2 = 0.100 mol",
+        "Volume of Cl₂ = 0.100 × 24 = 2.4 dm³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the mass of NaCl to moles.",
+        "The equation shows 2 mol NaCl for each 1 mol Cl₂.",
+        "Multiply the moles of Cl₂ by 24 dm³."
+      ],
+      "why": "The trap is the 2 : 1 ratio. Forgetting to halve the moles gives 4.8 dm³, which would be the volume if each NaCl made one Cl₂ molecule."
+    },
+    {
+      "id": "electrolysis-molten-08",
+      "type": "numeric",
+      "q": "Aluminium oxide is electrolysed: 2Al₂O₃ → 4Al + 3O₂. Calculate the mass of aluminium, in kg, formed when 204 kg of aluminium oxide is completely electrolysed. (Ar: Al = 27, O = 16)",
+      "answer": 108,
+      "unit": "kg",
+      "tolerance": 0.01,
+      "working": [
+        "Mr of Al₂O₃ = (2 × 27) + (3 × 16) = 102",
+        "Moles of Al₂O₃ = 204 ÷ 102 = 2.00 kmol (working in kg and kmol)",
+        "2 mol Al₂O₃ gives 4 mol Al, so moles of Al = 2.00 × 2 = 4.00 kmol",
+        "Mass of Al = 4.00 × 27 = 108 kg"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Working in kg and kmol keeps the numbers small, because the ratio is the same.",
+        "From the equation, each 2 mol of Al₂O₃ makes 4 mol of Al."
+      ],
+      "why": "Each Al₂O₃ contains two aluminium atoms, so the moles of Al are double the moles of Al₂O₃. Alternatively, aluminium makes up 54/102 of the mass of the oxide, and 204 × 54/102 = 108 kg."
+    },
+    {
+      "id": "electrolysis-molten-09",
+      "type": "short",
+      "q": "Explain why molten lead(II) bromide conducts electricity but solid lead(II) bromide does not.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "In the solid, the ions are held in fixed positions in the lattice and cannot move.",
+          "any": [
+            "fixed",
+            "cannot move",
+            "can't move",
+            "not free",
+            "held in",
+            "locked",
+            "vibrat"
+          ]
+        },
+        {
+          "text": "When molten, the ions (Pb²⁺ and Br⁻) are free to move and carry the charge.",
+          "any": [
+            "free to move",
+            "free to flow",
+            "mobile",
+            "can move",
+            "move freely",
+            "carry"
+          ]
+        }
+      ],
+      "model": "Both the solid and the liquid contain Pb²⁺ and Br⁻ ions. In the solid the ions are held in fixed positions in the lattice, so they cannot move and carry charge. When the compound is molten the ions are free to move, so they carry the current.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The answer must mention ions and their freedom to move. Saying that the molten compound has 'free electrons' or that the solid 'has no ions' loses both marks."
+    },
+    {
+      "id": "electrolysis-molten-10",
+      "type": "short",
+      "q": "Molten lead(II) bromide is electrolysed using graphite electrodes. Write the half-equation for the reaction at the cathode, write the half-equation for the reaction at the anode, and state at which electrode oxidation takes place.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Cathode: Pb²⁺ + 2e⁻ → Pb",
+          "any": [
+            "pb²⁺ + 2e⁻ → pb",
+            "pb2+ + 2e",
+            "pb²⁺ + 2e",
+            "pb²⁺ + 2e⁻"
+          ]
+        },
+        {
+          "text": "Anode: 2Br⁻ → Br₂ + 2e⁻",
+          "any": [
+            "2br⁻ → br₂ + 2e⁻",
+            "2br- → br2 + 2e",
+            "2br⁻ → br₂",
+            "br₂ + 2e"
+          ]
+        },
+        {
+          "text": "Oxidation takes place at the anode (bromide ions lose electrons).",
+          "any": [
+            "anode",
+            "loses electrons",
+            "lose electrons",
+            "loss of electrons"
+          ]
+        }
+      ],
+      "model": "Cathode: Pb²⁺ + 2e⁻ → Pb. Anode: 2Br⁻ → Br₂ + 2e⁻. Oxidation, which is loss of electrons, takes place at the anode.",
+      "command": "write",
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "structured",
+      "why": "Electrons go on the left at the cathode (gain, reduction) and on the right at the anode (loss, oxidation). Writing Br⁻ → Br + e⁻ is the common slip: bromine is Br₂, so two ions and two electrons are needed."
+    },
+    {
+      "id": "electrolysis-molten-11",
+      "type": "short",
+      "q": "Aluminium is manufactured by the electrolysis of aluminium oxide. Describe how the electrolyte is prepared, name the product at each electrode, and explain why the anodes need to be replaced regularly.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Aluminium oxide is dissolved in molten cryolite (to lower the melting point or operating temperature).",
+          "any": [
+            "cryolite",
+            "lower the melting",
+            "lower melting",
+            "lower temperature",
+            "dissolved"
+          ]
+        },
+        {
+          "text": "Aluminium forms at the cathode.",
+          "any": [
+            "aluminium at the cathode",
+            "aluminium forms at the cathode",
+            "aluminium is formed at the cathode",
+            "aluminium ions are reduced",
+            "al³⁺ gains"
+          ]
+        },
+        {
+          "text": "Oxygen forms at the anode.",
+          "any": [
+            "oxygen at the anode",
+            "oxygen forms at the anode",
+            "oxygen is formed at the anode",
+            "o²⁻ loses",
+            "o2 at the anode"
+          ]
+        },
+        {
+          "text": "The hot oxygen reacts with the carbon (graphite) anodes to form carbon dioxide, so the anodes burn away.",
+          "any": [
+            "react with the carbon",
+            "reacts with the carbon",
+            "burn",
+            "carbon dioxide",
+            "co₂",
+            "react with the anode"
+          ]
+        }
+      ],
+      "model": "Aluminium oxide is dissolved in molten cryolite, which lowers the temperature needed to keep it molten. Aluminium forms at the cathode and oxygen forms at the anode. The hot oxygen reacts with the carbon anodes, forming carbon dioxide, so the anodes burn away and have to be replaced.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Four separate points are needed: the solvent and its purpose, the cathode product, the anode product, and the reaction of oxygen with carbon. Students often write 'the anode wears away' without saying why."
+    }
+  ]
+}

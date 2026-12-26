@@ -1,0 +1,417 @@
+{
+  "id": "phy-a2-practical-thermistor-calibration",
+  "title": "Core practical: calibrating a thermistor",
+  "level": "a2",
+  "summary": "Calibrate an NTC thermistor in a water bath, plot R against θ and ln R against 1 ÷ T, use the calibration curve to find temperatures, and deal with equilibrium, self-heating and uncertainty.",
+  "sections": [
+    {
+      "heading": "The NTC thermistor",
+      "body": "A **thermistor** is a resistor made of a semiconducting material whose resistance depends strongly on temperature. In an **NTC** (negative temperature coefficient) thermistor the resistance falls as the temperature rises. The reason lies in the number of charge carriers. In a semiconductor there are few free charge carriers at low temperature, and heating gives more electrons enough energy to move into the conduction band. The number of carriers rises rapidly, and this outweighs the greater scattering from the increased vibration of the lattice, so the resistance falls. A metal wire is different: it has a huge number of free electrons at all temperatures, and the main effect of heating is more lattice vibration, so its resistance rises slightly.\n\nThe resistance–temperature graph of an NTC thermistor is a curve that falls steeply at low temperatures and flattens at high temperatures. A typical thermistor of 10 kΩ at 25 °C might have 3.6 kΩ at 50 °C and 1.3 kΩ at 80 °C. The curve is steepest at low temperature, so the thermistor is most sensitive there, and gives the largest change in resistance for each degree. Over a limited range the dependence is well described by\n\n**R = R₀ exp(B ÷ T)**\n\nwhere T is the temperature in kelvin, R₀ is a constant and B is a constant for the material, typically 3000 K to 4500 K. Because of this behaviour thermistors are used as temperature sensors in thermostats, digital thermometers and car engines."
+    },
+    {
+      "heading": "A straight-line graph from the exponential",
+      "body": "Calibrating the thermistor means measuring R at known temperatures, so that a measured R can later be converted into a temperature. A plot of R against θ in °C is a curve, and gives a calibration curve that can be read by eye, but it does not test the model, because curves are hard to judge. Taking natural logarithms of R = R₀ exp(B ÷ T) gives\n\n**ln R = ln R₀ + B ÷ T**\n\nwhich is a straight line, y = m x + c, with ln R on the vertical axis and 1 ÷ T on the horizontal axis. The gradient is **+B**, a positive number in kelvin. The sign is easy to get wrong. When the temperature rises, 1 ÷ T falls and R falls too, so both quantities decrease together, and the line slopes up from left to right. Convert Celsius to kelvin with T = θ + 273 before taking the reciprocal; values of 1 ÷ T are around 3.0 × 10⁻³ K⁻¹ to 3.5 × 10⁻³ K⁻¹. Take the natural logarithm of the number of ohms.\n\nThe intercept is a long way from the plotted points, because 1 ÷ T is never close to zero, so reading it from the graph has a large uncertainty. If R₀ is needed, calculate it from a point on the line instead. The gradient gives B, and a line that is straight over the whole range supports the model."
+    },
+    {
+      "heading": "Setting up the water bath and measuring",
+      "body": "Place the thermistor in a small test tube, or seal it in a thin plastic sleeve, so that water cannot reach its terminals. A little oil or water inside the tube improves thermal contact. Put the tube in a beaker of water, with a thermometer next to the thermistor so that their sensing parts are at the same depth. Connect the thermistor to a digital multimeter used as an ohmmeter. Heat the water on a hotplate or add hot water and take readings from room temperature to about 80 °C or 90 °C, with at least eight temperatures. Switch off the heat before each reading, stir, and wait until both the thermometer and the thermistor read steadily, because the thermistor is in a tube and lags behind the water. Record θ and R together. It is also possible to take readings as the hot water cools slowly, which keeps the temperature uniform and changes slowly.\n\nThe thermometer and ohmmeter have to be chosen sensibly. A digital thermometer reading to 0.1 °C or a good liquid-in-glass thermometer to 0.5 °C is suitable; a thermometer reading to 1 °C would give a significant uncertainty. Check the thermometer in melting ice (0 °C) and, if possible, in boiling water. The ohmmeter resolution matters when R is small, for example ±0.01 kΩ on 0.85 kΩ is 1.2%."
+    },
+    {
+      "heading": "Uncertainties and good practice",
+      "body": "The temperature recorded must be the temperature of the thermistor. If readings are taken while the bath is changing, the thermistor will lag behind and the data will be wrong, so wait and stir. Thermal contact between the water and the thermistor is improved with oil in the tube. Using the ohmmeter on a high resistance range passes only a small current, but a larger current heats the thermistor itself (self-heating, P = I² R), so the thermistor reads a higher temperature than the water and R is too low. Keep the current small and take the reading quickly. A thermometer that is read from an angle gives a parallax error, so read at eye level.\n\nThe uncertainty in T is the uncertainty in θ (a change of 1 K is the same as 1 °C). Since the plot uses 1 ÷ T, the absolute uncertainty in 1 ÷ T is ΔT ÷ T². For T = 328 K and ΔT = 0.5 K this is 4.6 × 10⁻⁶ K⁻¹, a fractional uncertainty of 0.15%, which is too small to see on an ordinary graph. The uncertainty in ln R is the fractional uncertainty in R, which is largest at high temperatures where R is small and the ohmmeter resolution is a larger fraction of the reading. The error bars on a ln R graph are therefore mostly vertical. Use the line of best fit and a worst-acceptable line to find the percentage uncertainty in B."
+    },
+    {
+      "heading": "Using the calibration, and safety",
+      "body": "Once the calibration curve (or the equation) is known, the thermistor is a thermometer. Place it where the temperature is wanted, wait until it has reached thermal equilibrium, measure R, and read the temperature from the curve at that resistance. Reading inside the range of the calibration is **interpolation**, and is reliable. Using a value outside the range, **extrapolation**, is unreliable because the curve may not follow the same law. The curve is steep at low temperature, so a small error in R produces a small error in θ, but at high temperature the curve is flat, so a small error in R corresponds to a large error in θ. The sensor has a response time too: it can follow only slow changes unless it is small.\n\nThe safety issues are the hot water and the electricity. Use a hotplate that is stable, never move a beaker of near-boiling water by hand (use tongs or a cloth), and keep the electrical connections and the multimeter away from the water, so that a spill cannot reach them. Wear eye protection when the water is near boiling."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The constant B from two readings",
+      "problem": "An NTC thermistor has a resistance of 12.5 kΩ at 20 °C and 2.48 kΩ at 60 °C. Assuming R = R₀ exp(B ÷ T), find B. (Use T = θ + 273.)",
+      "steps": [
+        "ln R = ln R₀ + B ÷ T, so B = (ln R₁ − ln R₂) ÷ (1 ÷ T₁ − 1 ÷ T₂) = ln(R₁ ÷ R₂) ÷ (1 ÷ T₁ − 1 ÷ T₂)",
+        "T₁ = 293 K and T₂ = 333 K",
+        "ln(R₁ ÷ R₂) = ln(12.5 ÷ 2.48) = 1.617",
+        "1 ÷ T₁ − 1 ÷ T₂ = 0.003413 − 0.003003 = 0.000410 K⁻¹",
+        "B = 1.617 ÷ 0.000410 = 3945 K"
+      ],
+      "answer": "B = 3945 K (about 3.9 × 10³ K)"
+    },
+    {
+      "title": "Preparing a data point for the graph",
+      "problem": "At a water temperature of 40.0 °C (±0.5 °C) the resistance of a thermistor is 5.30 kΩ. Find the values to be plotted on a graph of ln R against 1 ÷ T.",
+      "steps": [
+        "T = 40.0 + 273 = 313 K",
+        "1 ÷ T = 1 ÷ 313 = 3.195 × 10⁻³ K⁻¹",
+        "R = 5.30 kΩ = 5300 Ω",
+        "ln R = ln 5300 = 8.575",
+        "The absolute uncertainty in 1 ÷ T is ΔT ÷ T² = 0.5 ÷ 313² = 5.1 × 10⁻⁶ K⁻¹"
+      ],
+      "answer": "1 ÷ T = 3.195 × 10⁻³ K⁻¹ and ln R = 8.575"
+    }
+  ],
+  "mistakes": [
+    "Using θ in °C to find 1 ÷ T. → Use T = θ + 273 (kelvin). 1 ÷ 40 and 1 ÷ 313 are very different, and the model R = R₀ exp(B ÷ T) only works with absolute temperature.",
+    "The gradient of the ln R against 1 ÷ T graph is negative, since R falls as the temperature rises. → The graph is of ln R against 1 ÷ T, not against T. As T rises, 1 ÷ T falls and so does ln R, so the line has a positive gradient, +B.",
+    "Taking readings straight after the water has been heated and stirred, because the thermometer shows the right temperature. → The thermistor in its tube lags behind the water. Switch off the heat, stir and wait until both the thermometer and the thermistor reading have settled.",
+    "A thermistor is a metal wire, so its resistance increases when it is hotter. → An NTC thermistor is a semiconductor. Heating frees more charge carriers, and the resistance falls steeply.",
+    "Extending the calibration graph beyond the measured temperatures to read off a result. → Beyond the data the curve may not follow the same law. Only values within the calibrated range (interpolation) can be trusted."
+  ],
+  "glossary": [
+    {
+      "term": "NTC thermistor",
+      "definition": "A semiconductor resistor whose resistance decreases as its temperature rises (negative temperature coefficient).",
+      "markScheme": "State that the resistance falls with increasing temperature, and that it is a semiconductor device. \"Resistance changes with temperature\" is not specific enough."
+    },
+    {
+      "term": "calibration curve",
+      "definition": "A graph of a measured quantity (here resistance) against known values of the quantity to be found (temperature), used to convert later measurements into values.",
+      "markScheme": "Say that it is plotted from known temperatures and is then used to find an unknown one from a reading."
+    },
+    {
+      "term": "thermal equilibrium",
+      "definition": "The state in which two objects in contact are at the same temperature and there is no net transfer of thermal energy between them.",
+      "markScheme": "Same temperature and no net energy flow. Equal heat content or the same energy is wrong."
+    },
+    {
+      "term": "interpolation",
+      "definition": "Finding a value from a graph between measured points, within the range of the data; it is more reliable than extrapolation.",
+      "markScheme": "\"Reading between data points\" for contrast with extending the line beyond the range of data."
+    },
+    {
+      "term": "self-heating",
+      "definition": "The rise in temperature of a thermistor caused by the electrical power I² R dissipated in it by the measuring current.",
+      "markScheme": "Link the thermistor's own heating to the current through it, with a lower measured resistance as the result. Keep the current small."
+    }
+  ],
+  "practical": {
+    "title": "Calibrating an NTC thermistor against temperature in a water bath",
+    "steps": [
+      {
+        "do": "Put the thermistor inside a small test tube with a few drops of oil (or sealed in a thin plastic sleeve) and clamp the tube in a 500 cm³ beaker of water on a hotplate. Place a digital thermometer (resolution 0.1 °C) next to the thermistor at the same depth and connect the thermistor leads to a digital multimeter set to a resistance range.",
+        "why": "The tube keeps water away from the terminals, the oil improves thermal contact, and placing the two sensors together means that they sample the same temperature."
+      },
+      {
+        "do": "Check the thermometer in melting ice (0 °C) and record any zero error. Record the resistance of the thermistor and the temperature at room temperature, after waiting until both readings are steady.",
+        "why": "A zero error is a systematic error in every temperature, so it must be found and corrected, and the first reading sets the reference."
+      },
+      {
+        "do": "Heat the water in steps of about 10 °C. At each step switch off the hotplate, stir the water, and wait until the thermometer and the resistance readings are steady for at least 30 s. Then record θ and R.",
+        "why": "The thermistor lags behind the water if the temperature is changing, and stirring makes the temperature uniform, so thermal equilibrium is reached."
+      },
+      {
+        "do": "Continue to about 80 °C to 90 °C to give at least eight pairs of readings. Read the thermometer at eye level and the ohmmeter display to its last digit. Allow the water to cool slowly and take a second set of readings on the way down to check for lag.",
+        "why": "A wide range and several readings give a good test of the law, and agreement between heating and cooling shows that the thermistor is following the water temperature."
+      },
+      {
+        "do": "Keep the measuring current small by using the ohmmeter on a suitable range and reading the value quickly.",
+        "why": "A larger current causes self-heating (P = I² R), so the thermistor would be hotter than the water and the resistance too low."
+      },
+      {
+        "do": "Plot R (vertical) against θ and draw a smooth curve through the points. This is the calibration curve. Use it to find the temperature that corresponds to a given resistance by interpolation.",
+        "why": "The curve converts a resistance into a temperature without using any assumed equation, but only within the range of the data."
+      },
+      {
+        "do": "Calculate T = θ + 273, 1 ÷ T and ln R. Plot ln R (vertical) against 1 ÷ T (horizontal), with error bars from the ohmmeter resolution (Δ ln R = ΔR ÷ R), and draw a best-fit line and a worst-acceptable line.",
+        "why": "If R = R₀ exp(B ÷ T) the plot is a straight line, which tests the model, and the error bars are largest at high temperature where R is small."
+      },
+      {
+        "do": "Find the gradient with a large triangle. This is B, in kelvin. Use the two lines to find the percentage uncertainty in B, and calculate R₀ from one point on the line rather than from the intercept.",
+        "why": "The gradient of ln R against 1 ÷ T equals B, and the intercept lies a long way from the data and has a large uncertainty."
+      },
+      {
+        "do": "Use a stable hotplate on a heat-proof mat, handle hot beakers with tongs, keep the multimeter and the leads clear of the water so that spills cannot reach them, and wear eye protection near boiling point.",
+        "why": "Hot water can scald and water near electrical equipment is a hazard."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-thermistor-calibration-01",
+      "type": "mcq",
+      "q": "Which statement correctly describes and explains the behaviour of an NTC thermistor when it is heated?",
+      "options": [
+        "Its resistance increases because the lattice ions vibrate more",
+        "Its resistance decreases because more charge carriers are released",
+        "Its resistance decreases because the thermistor expands as it is heated",
+        "Its resistance stays the same because it is a semiconductor"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In a semiconductor, heating frees more charge carriers, and the carrier density increases greatly. The first alternative gives the explanation for a metal conductor, where the number of carriers is almost fixed."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-02",
+      "type": "mcq",
+      "q": "The resistance of an NTC thermistor follows R = R₀ exp(B ÷ T), where T is the kelvin temperature. A graph of ln R against 1 ÷ T is plotted. What does the gradient equal?",
+      "options": [
+        "+B",
+        "−B",
+        "1 ÷ B",
+        "R₀"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "ln R = ln R₀ + B ÷ T, which is a straight line with a positive gradient B. A negative gradient is the mistake of thinking that because R falls when T rises the line slopes downwards, but the horizontal axis is 1 ÷ T, which falls as T rises."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-03",
+      "type": "mcq",
+      "q": "A student stirs the water bath and records the thermometer reading and the thermistor resistance immediately after switching off the heater. Why is this likely to give a poor calibration?",
+      "options": [
+        "Stirring makes the water temperature fall below the thermometer reading, so the reading is too high",
+        "The resistance of a thermistor can only be measured while the heater is switched on and the water is warming",
+        "The thermistor, in its tube, lags behind the water, so it is not at the temperature the thermometer shows",
+        "A thermometer cannot read the temperature of water while it is being stirred, because the liquid keeps moving"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Thermal contact is not instant, and the thermistor takes time to reach the temperature of the water, so readings should be taken after waiting until both are steady. The other statements are not true: stirring helps to keep the temperature uniform."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-04",
+      "type": "numeric",
+      "q": "A potential difference of 5.0 V across a thermistor produces a current of 2.0 mA. Calculate the resistance of the thermistor in kΩ.",
+      "answer": 2.5,
+      "unit": "kΩ",
+      "units": [
+        "kohm",
+        "kΩ"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "R = V ÷ I",
+        "R = 5.0 ÷ (2.0 × 10⁻³)",
+        "R = 2500 Ω = 2.5 kΩ"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links p.d., current and resistance?",
+        "Change milliamperes into amperes."
+      ],
+      "why": "Convert the current to amperes (2.0 mA = 2.0 × 10⁻³ A) before dividing. Using 2.0 as the current gives 2.5 Ω, which is a factor of 1000 too small."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-05",
+      "type": "numeric",
+      "q": "A graph of ln R against 1 ÷ T for an NTC thermistor is a straight line through the points (3.00 × 10⁻³ K⁻¹, 7.81) and (3.40 × 10⁻³ K⁻¹, 9.39). Calculate the value of B in kelvin.",
+      "answer": 3950.000000000005,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ln R = ln R₀ + B ÷ T, so the gradient of the graph is B",
+        "Gradient = (9.39 − 7.81) ÷ (3.40 × 10⁻³ − 3.00 × 10⁻³) = 1.58 ÷ (4.0 × 10⁻⁴)",
+        "B = 3950 K"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of the graph represent?",
+        "Gradient = change in ln R ÷ change in 1 ÷ T."
+      ],
+      "why": "B is the gradient of the ln R against 1 ÷ T line, with the units of kelvin. Subtract both coordinates in the same order. Dividing in the wrong order gives 1 ÷ B instead."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-06",
+      "type": "numeric",
+      "q": "A thermistor has a resistance of 4.0 kΩ at 45 °C and a constant B = 3950 K in R = R₀ exp(B ÷ T). Calculate its resistance at 70 °C. (Use T = θ + 273.) Give your answer in kΩ.",
+      "answer": 1.6176034446178695,
+      "unit": "kΩ",
+      "units": [
+        "kohm"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "R₁ ÷ R₂ = exp(B ÷ T₁ − B ÷ T₂), so R₂ = R₁ exp(B(1 ÷ T₂ − 1 ÷ T₁))",
+        "T₁ = 318 K and T₂ = 343 K",
+        "1 ÷ T₂ − 1 ÷ T₁ = −0.000229 K⁻¹",
+        "R₂ = 4.0 × exp(3950 × (−0.000229)) = 4.0 × 0.4044",
+        "R₂ = 1.62 kΩ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the equation for each temperature and divide.",
+        "Use kelvin temperatures."
+      ],
+      "why": "Because R₀ is unknown, form the ratio of the two resistances so that it cancels. The resistance falls to about 1.6 kΩ. Using the temperatures in °C (45 and 70) gives a nonsensical result."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-07",
+      "type": "numeric",
+      "q": "An NTC thermistor has a resistance of 10.0 kΩ at 25 °C. Its constant is B = 3950 K in R = R₀ exp(B ÷ T). It is used to measure a temperature and has a resistance of 3.50 kΩ. Calculate the temperature in °C. (Use T = θ + 273.)",
+      "answer": 50.63224691596247,
+      "unit": "°C",
+      "units": [
+        "C",
+        "degrees C"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "ln(R ÷ R₁) = B(1 ÷ T − 1 ÷ T₁), with T₁ = 298 K",
+        "1 ÷ T = 1 ÷ 298 + ln(3.50 ÷ 10.0) ÷ 3950",
+        "1 ÷ T = 0.0033557 − 0.0002658 = 0.0030899 K⁻¹",
+        "T = 323.6 K, so θ = 323.6 − 273 = 50.6 °C"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the ratio R ÷ R₁ to eliminate R₀.",
+        "Find 1 ÷ T first, then T.",
+        "Convert from kelvin to °C at the end."
+      ],
+      "why": "Take natural logarithms of the ratio of the resistances, solve for 1 ÷ T, then invert and subtract 273. The most common slip is inverting too early or forgetting that the logarithm of a ratio less than 1 is negative."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-08",
+      "type": "numeric",
+      "q": "A student reads a temperature of 55.0 °C with an uncertainty of ±0.5 °C. Calculate the absolute uncertainty in 1 ÷ T, where T is the temperature in kelvin, for plotting on a graph of ln R against 1 ÷ T. (Use T = θ + 273.) Give your answer in standard form.",
+      "answer": 4.647531231409875e-06,
+      "unit": "K⁻¹",
+      "units": [
+        "K-1",
+        "per kelvin"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T = 55.0 + 273 = 328 K, and ΔT = 0.5 K",
+        "Δ(1 ÷ T) = ΔT ÷ T²",
+        "Δ(1 ÷ T) = 0.5 ÷ 328² = 4.65 × 10⁻⁶ K⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The fractional uncertainty in 1 ÷ T is the same as that in T.",
+        "Multiply by the value of 1 ÷ T."
+      ],
+      "why": "The fractional uncertainty in 1 ÷ T equals that in T (0.5 ÷ 328 = 0.15%), so the absolute uncertainty is 0.15% of 3.05 × 10⁻³ K⁻¹, which is 4.65 × 10⁻⁶ K⁻¹. It is too small to show as an error bar, so the uncertainty in ln R is the more important one."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-09",
+      "type": "short",
+      "q": "Describe how a calibration curve for an NTC thermistor can be used to find the temperature of a hot liquid.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Place the thermistor in the liquid, wait until it has reached thermal equilibrium (a steady reading), and measure its resistance with an ohmmeter.",
+          "any": [
+            "ohmmeter",
+            "multimeter",
+            "thermal equilibrium",
+            "wait until",
+            "steady reading",
+            "measure its resistance",
+            "measure the resistance"
+          ]
+        },
+        {
+          "text": "Find that resistance on the vertical axis of the R against θ curve and read across and down to the temperature.",
+          "any": [
+            "read across",
+            "read off",
+            "find that resistance",
+            "find this resistance",
+            "on the vertical axis"
+          ]
+        },
+        {
+          "text": "This is interpolation: the temperature must lie within the calibrated range of the curve, because values outside it are unreliable.",
+          "any": [
+            "interpolat",
+            "within the range",
+            "calibrated range",
+            "within the calibrat",
+            "outside the range"
+          ]
+        }
+      ],
+      "model": "Place the thermistor in the liquid and wait until its resistance reading is steady, showing that it is at the temperature of the liquid. Measure its resistance with an ohmmeter. Find this resistance on the calibration curve and read across to the temperature on the horizontal axis. The temperature must lie within the range for which the curve was drawn, because values outside it would be an extrapolation.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "Credit goes for measuring R after thermal equilibrium, reading the temperature from the curve, and staying within the calibrated range. Reading the temperature from the thermistor itself earns nothing."
+    },
+    {
+      "id": "phy-a2-practical-thermistor-calibration-10",
+      "type": "short",
+      "q": "Explain two reasons why the temperature recorded by the thermometer might differ from the true temperature of the thermistor, and describe an improvement for each.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Thermal lag: the thermistor (in its tube) has not reached the temperature of the water when the reading is taken, because the temperature is still changing.",
+          "any": [
+            "thermal lag",
+            "lag behind",
+            "not reached",
+            "still changing",
+            "still heating"
+          ]
+        },
+        {
+          "text": "Improvement: switch off the heater, stir the water and wait until the readings are steady (or put oil in the tube; or let the water cool slowly).",
+          "any": [
+            "stir",
+            "stirring",
+            "wait until",
+            "wait for",
+            "steady readings",
+            "oil in the tube",
+            "cool slowly",
+            "switch off the heater"
+          ]
+        },
+        {
+          "text": "Self-heating: the current through the thermistor makes its temperature greater than that of the water, so R is lower than for the water temperature.",
+          "any": [
+            "self-heating",
+            "self heating",
+            "current through the thermistor",
+            "heats the thermistor",
+            "i²r",
+            "i2r",
+            "heating effect of the current"
+          ]
+        },
+        {
+          "text": "Improvement: use an ohmmeter range that passes a very small current and take the reading quickly (or use a low-power measuring circuit).",
+          "any": [
+            "small current",
+            "low current",
+            "briefly",
+            "low power",
+            "quick reading",
+            "reading quickly"
+          ]
+        }
+      ],
+      "model": "Thermal lag means the thermistor has not reached the water's temperature if the water is still changing; switching off the heater, stirring and waiting until both readings are steady removes this. Self-heating means the measuring current warms the thermistor above the water temperature, so R is too low; using a small current and a quick reading reduces it.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Each reason is paired with an improvement. Statements such as \"the thermometer is not accurate\" or \"human error\" do not score."
+    }
+  ]
+}

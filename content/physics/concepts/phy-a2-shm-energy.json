@@ -1,0 +1,370 @@
+{
+  "id": "phy-a2-shm-energy",
+  "title": "Energy in simple harmonic motion",
+  "level": "a2",
+  "summary": "Describe how kinetic and potential energy are exchanged in simple harmonic motion, use Ek = ½mω²(x₀² − x²) and E = ½mω²x₀², and read the energy graphs.",
+  "sections": [
+    {
+      "heading": "Two stores, one total",
+      "body": "A swinging pendulum or a bouncing mass on a spring never stores its energy in one place for long. The energy is swapped between two stores, and in simple harmonic motion the swap is smooth and repeating.\n\nAt the equilibrium position the object is moving fastest, so its kinetic energy is at a maximum. The potential energy (elastic energy in a spring, or gravitational energy of a pendulum bob) is at its minimum there. At either extreme the object is momentarily at rest, so the kinetic energy is zero and the potential energy is at its maximum. Between the two the energy flows from one store to the other.\n\nIf no energy is transferred to the surroundings (there is no friction or air resistance), the total energy stays constant. This is the conservation of energy applied to an oscillator, and it gives a quick way to find speeds and amplitudes. In real systems damping removes energy gradually, so the amplitude of a real oscillation slowly falls."
+    },
+    {
+      "heading": "Kinetic energy at any displacement",
+      "body": "You already know that the speed in SHM at displacement x is v = ±ω√(x₀² − x²). Put this into the kinetic energy Ek = ½mv²:\n\n**Ek = ½mω²(x₀² − x²)**\n\nAt x = 0 this gives the largest kinetic energy, ½mω²x₀², and at x = ±x₀ it gives zero. The maximum kinetic energy is the same as ½mv₀², where v₀ = ωx₀ is the maximum speed. The formula depends on the amplitude, on the angular frequency and on the mass of the object.\n\nYou can use it in either direction. If you know Ek at a displacement, you can find ω or x₀; if you know the amplitude and the frequency, you can find the kinetic energy at any point. Remember to use ω = 2πf and to work in metres and kilograms so that the energy comes out in joules."
+    },
+    {
+      "heading": "Potential energy and the total energy",
+      "body": "For a mass on a spring the energy stored in the spring is ½kx². Because k = mω², this is the same as\n\n**Ep = ½mω²x²**\n\nThe potential energy is zero at the equilibrium position and rises with the square of the displacement to a maximum, ½mω²x₀², at each end. For a vertical spring the same expression covers the combined elastic and gravitational potential energy, measured from the equilibrium position. For a pendulum the potential energy is gravitational and equals ½mω²x² for small angles, where x is the distance along the arc.\n\nAdding the two energies, the x² terms cancel:\n\nE = Ek + Ep = ½mω²(x₀² − x²) + ½mω²x² = **½mω²x₀²**\n\nThe total energy is constant. It is proportional to the square of the amplitude, so doubling the amplitude of an oscillation quadruples its energy. It is also proportional to ω², so for the same amplitude and mass it increases with the square of the frequency. Since ω = 2πf, the total energy can also be written E = 2π²mf²x₀²."
+    },
+    {
+      "heading": "The energy graphs",
+      "body": "Plotted against displacement, the three energies make a simple picture:\n\n- The **kinetic energy** is a downward-opening parabola. It has its maximum, ½mω²x₀², at x = 0 and falls to zero at x = −x₀ and x = +x₀.\n- The **potential energy** is an upward-opening parabola. It is zero at x = 0 and rises to the maximum at each end.\n- The **total energy** is a horizontal line at ½mω²x₀², and it is equal to the sum of the two curves at every displacement.\n\nThe two curves cross where Ek = Ep, so each is half the total: ½mω²x² = ¼mω²x₀². That gives x = x₀ ÷ √2, about 0.71x₀.\n\nPlotted against time, with x = x₀ sin ωt, the potential energy is ½mω²x₀² sin²ωt and the kinetic energy is ½mω²x₀² cos²ωt. Both curves are always positive, they vary between zero and the total energy, and they are in antiphase. Each completes two cycles for every cycle of the oscillation, so the **energy varies at twice the frequency of the motion**. The average of each over a whole cycle is half the total energy."
+    },
+    {
+      "heading": "Using energy to solve problems",
+      "body": "Energy conservation often gives the answer faster than the SHM equations.\n\n- **Maximum speed:** all the energy is kinetic at the equilibrium position, so ½mv₀² = E and v₀ = √(2E ÷ m). This is the same as ωx₀.\n- **Speed at a displacement:** write E = ½mv² + ½mω²x² and solve for v, or use v = ±ω√(x₀² − x²).\n- **Amplitude from energy:** rearrange E = ½mω²x₀² to give x₀ = √(2E ÷ (mω²)), with ω found from the period.\n- **Pendulum released from a height:** the bob gains kinetic energy equal to the gravitational potential energy lost, so ½mv² = mgh and the speed at the lowest point is √(2gh). The mass cancels.\n\nWhen a question gives the energy in the spring, use E = ½kx₀². When it gives the frequency, convert to ω first. Always check that the answer is sensible: the speed must be a maximum at the equilibrium position and the energies at the ends must be entirely potential."
+    },
+    {
+      "heading": "Energy that does not stay constant",
+      "body": "The constant total energy applies to an ideal oscillator. In a real one, friction and air resistance transfer energy to the surroundings as thermal energy, so E decreases a little in each cycle. Since E is proportional to x₀², a falling amplitude means a falling energy: when the amplitude has dropped to half its starting value, three quarters of the energy has gone.\n\nThe energy lost per cycle can be replaced by a driver, such as a child pushing a swing at the right moments. This is how a pendulum clock keeps going: a falling weight or a spring supplies the small amounts of energy that the swing loses. Both situations are covered in the next topic, on damping and forced oscillations."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energies at a given displacement",
+      "problem": "A 0.20 kg mass oscillates on a spring with simple harmonic motion of amplitude 5.0 cm and frequency 2.0 Hz. Calculate the total energy of the oscillation and the kinetic and potential energies when the displacement is 3.0 cm.",
+      "steps": [
+        "ω = 2πf = 2π × 2.0 = 12.57 rad s⁻¹, so ω² = 157.9 rad² s⁻²",
+        "E = ½mω²x₀² = 0.5 × 0.20 × 157.9 × (0.050)² = 0.0395 J",
+        "Ep = ½mω²x² = 0.5 × 0.20 × 157.9 × (0.030)² = 0.0142 J",
+        "Ek = E − Ep = 0.0395 − 0.0142 = 0.0253 J"
+      ],
+      "answer": "E = 0.0395 J; Ep = 0.0142 J; Ek = 0.0253 J"
+    },
+    {
+      "title": "A pendulum released from rest",
+      "problem": "A pendulum bob of mass 0.20 kg is released from rest with its centre 4.0 cm above its lowest position. Calculate the total energy of the oscillation and the maximum speed of the bob. (g = 9.81 m s⁻²)",
+      "steps": [
+        "At the release point the bob is at rest, so all of the energy is gravitational potential energy",
+        "E = mgh = 0.20 × 9.81 × 0.040 = 0.0785 J",
+        "At the lowest point all the energy is kinetic: ½mv₀² = mgh",
+        "v₀ = √(2gh) = √(2 × 9.81 × 0.040) = 0.886 m s⁻¹"
+      ],
+      "answer": "E = 0.0785 J; v₀ = 0.886 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Saying that the total energy of the oscillator is zero at the equilibrium position because the potential energy is zero. → The total is constant. At equilibrium the potential energy is zero but the kinetic energy is at its maximum, and together they equal ½mω²x₀².",
+    "Using the displacement x where the amplitude x₀ should be in E = ½mω²x₀². → The total energy depends on the amplitude, which is the maximum displacement. The displacement at the moment only enters Ek and Ep.",
+    "Using x² − x₀² for the kinetic energy. → The kinetic energy is ½mω²(x₀² − x²), which is positive and falls to zero at the ends. The order matters.",
+    "Saying the kinetic energy varies at the same frequency as the oscillation. → The kinetic energy is at a maximum twice per cycle (once in each direction through the equilibrium position), so it varies at twice the frequency of the motion.",
+    "Saying that doubling the amplitude doubles the total energy. → E is proportional to x₀², so doubling the amplitude gives four times the energy.",
+    "Forgetting to convert amplitude from cm to m before calculating energy. → ½mω²x₀² is in joules only if x₀ is in metres. Leaving 5.0 cm as 5.0 gives an answer that is 10 000 times too large."
+  ],
+  "glossary": [
+    {
+      "term": "total energy of an oscillator",
+      "definition": "The sum of its kinetic and potential energies, E = ½mω²x₀², which is constant in undamped SHM.",
+      "markScheme": "Give the equation or say that it is proportional to the (amplitude)² and constant if there is no damping."
+    },
+    {
+      "term": "potential energy in SHM",
+      "definition": "The energy stored because of the displacement from the equilibrium position, Ep = ½mω²x².",
+      "markScheme": "Mention displacement from the equilibrium position; for a spring it is elastic energy ½kx². The energy is zero at equilibrium."
+    },
+    {
+      "term": "kinetic energy in SHM",
+      "definition": "The energy due to the motion of the oscillator, Ek = ½mω²(x₀² − x²), greatest at the equilibrium position.",
+      "markScheme": "State that it is a maximum at the equilibrium position and zero at the extremes."
+    },
+    {
+      "term": "conservation of energy",
+      "definition": "Energy cannot be created or destroyed, only transferred from one store to another, so the total of a closed system is constant.",
+      "markScheme": "Say that the total energy of an isolated system is constant, or that energy is transferred, not lost. Saying \"energy is used up\" is wrong."
+    },
+    {
+      "term": "maximum speed",
+      "definition": "The speed at the equilibrium position, v₀ = ωx₀ = √(2E ÷ m).",
+      "markScheme": "State v₀ = ωx₀ and that it occurs at the equilibrium position."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-shm-energy-01",
+      "type": "mcq",
+      "q": "A mass oscillates on a spring with simple harmonic motion and no damping. Which statement about its energy is correct?",
+      "options": [
+        "The kinetic energy is greatest at the equilibrium position and the potential energy is greatest at the maximum displacement",
+        "The kinetic energy is greatest at the maximum displacement and the potential energy is greatest at the equilibrium position",
+        "Both the kinetic energy and the potential energy are greatest at the equilibrium position",
+        "The total energy is greatest at the equilibrium position and least at the maximum displacement"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "At the equilibrium position the speed is a maximum, so the kinetic energy is greatest and the spring is at its natural length. At the extremes the speed is momentarily zero and the spring is most stretched or compressed. The sum of the two stays constant."
+    },
+    {
+      "id": "phy-a2-shm-energy-02",
+      "type": "mcq",
+      "q": "The amplitude of a simple harmonic oscillator is doubled and its frequency is unchanged. What happens to the total energy of the oscillation?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It increases by a factor of √2",
+        "It becomes four times larger"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Write the total energy in terms of x₀.",
+        "x₀ appears squared."
+      ],
+      "why": "The total energy E = ½mω²x₀² is proportional to the square of the amplitude, so doubling x₀ multiplies E by 4. Doubling the energy is the usual slip, and a factor of √2 comes from taking the energy to depend on the square root of the amplitude instead of its square."
+    },
+    {
+      "id": "phy-a2-shm-energy-03",
+      "type": "mcq",
+      "q": "A mass oscillates in simple harmonic motion with a frequency of 2.0 Hz. At what frequency does its kinetic energy vary?",
+      "options": [
+        "1.0 Hz",
+        "2.0 Hz",
+        "4.0 Hz",
+        "8.0 Hz"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "How many times per cycle is the speed greatest?",
+        "The kinetic energy depends on v², which is always positive."
+      ],
+      "why": "The kinetic energy is at a maximum each time the mass passes through the equilibrium position, which happens twice per oscillation (once in each direction). Its frequency is therefore twice that of the oscillation, 4.0 Hz. Giving 2.0 Hz forgets this."
+    },
+    {
+      "id": "phy-a2-shm-energy-04",
+      "type": "numeric",
+      "q": "A mass of 0.40 kg oscillates with simple harmonic motion with an amplitude of 0.10 m and an angular frequency of 5.0 rad s⁻¹. Calculate the total energy of the oscillation.",
+      "answer": 0.05000000000000001,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = ½mω²x₀²",
+        "E = 0.5 × 0.40 × 5.0² × 0.10²",
+        "E = 0.0500 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the equation for the total energy.",
+        "Square both ω and x₀."
+      ],
+      "why": "The total energy is ½mω²x₀². Square both ω and the amplitude, and use the amplitude rather than the displacement."
+    },
+    {
+      "id": "phy-a2-shm-energy-05",
+      "type": "numeric",
+      "q": "A mass of 0.25 kg oscillates on a spring of spring constant 64 N m⁻¹ with an amplitude of 6.0 cm. Calculate the maximum speed of the mass.",
+      "answer": 0.96,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Total energy E = ½kx₀² = 0.5 × 64 × 0.060² = 0.1152 J",
+        "At the equilibrium position all the energy is kinetic: ½mv₀² = E",
+        "v₀ = √(2E ÷ m) = √(2 × 0.1152 ÷ 0.25)",
+        "v₀ = 0.960 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy stored in the spring at maximum extension.",
+        "At the equilibrium position all of that energy is kinetic."
+      ],
+      "why": "The energy stored at maximum extension is ½kx₀², and all of it becomes kinetic energy at the equilibrium position. The amplitude must be converted to metres first."
+    },
+    {
+      "id": "phy-a2-shm-energy-06",
+      "type": "numeric",
+      "q": "A mass of 0.30 kg oscillates with simple harmonic motion of amplitude 8.0 cm and frequency 1.5 Hz. Calculate its kinetic energy when its displacement is 5.0 cm.",
+      "answer": 0.05196346717173547,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π × 1.5 = 9.425 rad s⁻¹, so ω² = 88.83",
+        "Ek = ½mω²(x₀² − x²)",
+        "Ek = 0.5 × 0.30 × 88.83 × (0.080² − 0.050²) = 0.5 × 0.30 × 88.83 × 0.0039",
+        "Ek = 0.0520 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the frequency to angular frequency.",
+        "Use the kinetic energy equation with x₀² − x²."
+      ],
+      "why": "Find ω from the frequency, then use Ek = ½mω²(x₀² − x²) with the lengths in metres. A common slip is to use f instead of ω."
+    },
+    {
+      "id": "phy-a2-shm-energy-07",
+      "type": "numeric",
+      "q": "A mass oscillates with simple harmonic motion with an amplitude of 8.0 cm. At what displacement from the equilibrium position is its kinetic energy equal to three times its potential energy? Give your answer in cm.",
+      "answer": 4.0,
+      "unit": "cm",
+      "units": [
+        "cm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = Ek + Ep and Ek = 3Ep, so E = 4Ep, which means Ep = E ÷ 4",
+        "½mω²x² = ¼ × ½mω²x₀², so x² = x₀² ÷ 4",
+        "x = x₀ ÷ 2 = 8.0 ÷ 2",
+        "x = 4.00 cm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What fraction of the total energy is potential if Ek = 3Ep?",
+        "Ep is proportional to x²."
+      ],
+      "why": "If Ek = 3Ep then the potential energy is a quarter of the total. Since Ep is proportional to x², the displacement is half of the amplitude. The answer is not a quarter of the amplitude."
+    },
+    {
+      "id": "phy-a2-shm-energy-08",
+      "type": "numeric",
+      "q": "A particle of mass 0.050 kg oscillates with simple harmonic motion of period 0.50 s. Its maximum kinetic energy is 0.016 J. Calculate the amplitude of the oscillation.",
+      "answer": 0.06366197723675814,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ω = 2π ÷ T = 2π ÷ 0.50 = 12.57 rad s⁻¹",
+        "The maximum kinetic energy equals the total energy: E = ½mω²x₀² = 0.016 J",
+        "x₀² = 2E ÷ (mω²) = (2 × 0.016) ÷ (0.050 × 157.9) = 0.00405 m²",
+        "x₀ = 0.0637 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The maximum kinetic energy is the same as the total energy.",
+        "Find ω from the period, then rearrange for x₀."
+      ],
+      "why": "The maximum kinetic energy is the total energy, so rearrange E = ½mω²x₀² for x₀. Remember to take the square root at the end and to find ω from the period first."
+    },
+    {
+      "id": "phy-a2-shm-energy-09",
+      "type": "short",
+      "q": "Describe how the kinetic energy and the potential energy of an undamped mass on a spring change during one complete oscillation, and state what happens to their sum.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The kinetic energy is a maximum at the equilibrium position and zero at the extremes (maximum displacement).",
+          "any": [
+            "maximum at the equilibrium",
+            "greatest at the equilibrium",
+            "maximum at equilibrium",
+            "greatest at equilibrium",
+            "zero at the extremes",
+            "zero at maximum displacement",
+            "zero at the ends"
+          ]
+        },
+        {
+          "text": "The potential energy is zero at the equilibrium position and a maximum at the extremes.",
+          "any": [
+            "potential energy is zero at",
+            "maximum at the extremes",
+            "maximum at the ends",
+            "greatest at the extremes",
+            "maximum at maximum displacement",
+            "greatest at maximum displacement",
+            "greatest at the ends"
+          ]
+        },
+        {
+          "text": "Energy is transferred between the two stores, and the total energy stays constant (no energy is lost).",
+          "any": [
+            "total",
+            "constant",
+            "conserved",
+            "same",
+            "sum"
+          ]
+        }
+      ],
+      "model": "The kinetic energy is greatest at the equilibrium position and zero at the extremes. The potential energy is zero at the equilibrium position and greatest at the extremes. Energy is continually transferred between the two stores. Their sum, the total energy, stays constant if there is no damping.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the kinetic energy pattern, the potential energy pattern, and the constant total. Say where each is a maximum; \"they swap\" alone is too vague."
+    },
+    {
+      "id": "phy-a2-shm-energy-10",
+      "type": "short",
+      "q": "Describe the graph of kinetic energy against displacement and the graph of potential energy against displacement for simple harmonic motion of amplitude x₀, and say how the two graphs are related to the total energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The kinetic energy graph is an inverted (downward-opening) parabola with its maximum ½mω²x₀² at x = 0, falling to zero at x = ±x₀.",
+          "any": [
+            "inverted",
+            "downward",
+            "maximum at x = 0",
+            "maximum at zero displacement",
+            "maximum at the centre",
+            "zero at ±x₀",
+            "arch",
+            "dome",
+            "downwards"
+          ]
+        },
+        {
+          "text": "The potential energy graph is an upright parabola, zero at x = 0 and rising to the maximum ½mω²x₀² at x = ±x₀.",
+          "any": [
+            "upright",
+            "upward",
+            "u-shaped",
+            "u shaped",
+            "minimum at x = 0",
+            "zero at x = 0",
+            "zero at zero displacement",
+            "zero at the centre",
+            "upwards",
+            "bowl"
+          ]
+        },
+        {
+          "text": "At any displacement the two energies add up to the total energy, which is a horizontal line at ½mω²x₀².",
+          "any": [
+            "horizontal",
+            "constant",
+            "add up",
+            "sum",
+            "total"
+          ]
+        }
+      ],
+      "model": "Kinetic energy against displacement is a downward-opening parabola with a maximum of ½mω²x₀² at x = 0 and zero at x = ±x₀. Potential energy against displacement is an upward-opening parabola, zero at x = 0 and ½mω²x₀² at ±x₀. At every displacement the two add up to the total energy, a horizontal line at ½mω²x₀², and the curves cross at x = ±x₀ ÷ √2, where each is half of the total.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "State the shape and the key values of each curve, then link them with the constant total energy line."
+    }
+  ]
+}

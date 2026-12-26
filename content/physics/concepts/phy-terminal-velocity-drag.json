@@ -1,0 +1,403 @@
+{
+  "id": "phy-terminal-velocity-drag",
+  "title": "Drag and terminal velocity",
+  "level": "igcse",
+  "summary": "Explain how drag depends on speed and shape, use force diagrams to describe a falling object, and explain terminal velocity and the velocity–time graph of a skydiver.",
+  "sections": [
+    {
+      "heading": "Drag: the force that opposes motion through a fluid",
+      "body": "Anything that moves through a fluid (a liquid or a gas) has to push the fluid out of the way. The fluid pushes back with a force called **drag**. Drag always acts in the **opposite direction to the motion**. In air it is called **air resistance**, and in water it is sometimes called water resistance. Drag is one example of a resistive force, and it is like friction in that it opposes motion, but it acts between an object and a fluid rather than between two solid surfaces.\n\nThe cause is the particles of the fluid. As the object moves forward, it collides with the particles in front of it and pushes them aside. By Newton's third law, the particles push back on the object, and this pushback is the drag. The faster the object moves, the more particles it hits every second and the harder it hits each of them.\n\nIf an object is not moving through the fluid, there is no drag. That fact is the key to understanding what happens to a falling object."
+    },
+    {
+      "heading": "What the size of the drag depends on",
+      "body": "Three things matter at this level.\n\n- **Speed.** Drag increases as the speed increases, and it increases rapidly. At the speed of a fast cyclist, drag is much larger than at walking pace. (For fast objects the drag is roughly proportional to the square of the speed, so doubling the speed makes it about four times as large. You do not need to use this as an equation.)\n- **Shape and size.** A large area facing the oncoming fluid gives a large drag. A **streamlined** shape (smooth and tapered) lets the fluid flow past with little disturbance, and so has a smaller drag than a blunt shape of the same size. This is why cars, aeroplanes, racing cyclists in their helmets and fast swimmers all use smooth, narrow shapes. It is also why a parachute is wide and flat: it is designed to produce a large drag.\n- **The fluid.** Drag is much greater in a dense, thick fluid such as water or oil than in air. It is far harder to run through a swimming pool than along a road.\n\nStreamlining a vehicle reduces the drag, so that a given driving force can reach a higher top speed, or the same speed can be kept using less fuel."
+    },
+    {
+      "heading": "A falling object: weight against drag",
+      "tier": "supplement",
+      "body": "Two forces act on a falling object: its **weight** W = m × g downwards, and **drag** upwards. The weight is constant, as long as the mass and g stay the same. The drag is not constant, because it depends on the speed. We can follow the story in stages.\n\n**1. At the moment of release** the object is not moving, so the drag is zero. The only force is the weight, the resultant force equals the weight, and the acceleration is g (10 m s⁻²).\n\n**2. As it speeds up,** the drag grows. The drag acts against the weight, so the resultant force (weight minus drag) gets smaller. The acceleration decreases, even though the object is still speeding up, because it speeds up by less and less each second.\n\n**3. At terminal velocity** the drag has grown until it is **equal to the weight**. The forces are balanced, the resultant force is zero, and so the acceleration is zero. The object now falls at a constant speed called the **terminal velocity**. It cannot go faster, since any extra speed would make the drag bigger than the weight and slow it down again.\n\nThe weight has not changed at any stage. Terminal velocity is reached because the drag has caught up with it, and not because gravity has stopped acting. Forces on the object are always balanced when it moves at a steady speed in a straight line."
+    },
+    {
+      "heading": "The skydiver's velocity–time graph",
+      "tier": "supplement",
+      "body": "A skydiver is the classic case. Imagine a diver of mass 80 kg leaving a plane. Her weight is 800 N (g = 10 N kg⁻¹). A velocity–time graph of the whole jump has a recognisable shape, and the gradient at any point gives the acceleration.\n\n- **Free fall, before the parachute opens.** The graph starts with a steep gradient (an acceleration of 10 m s⁻²) which then gets shallower and shallower as drag increases, and the line levels out at the terminal velocity, which for a skydiver in a stable spread-eagled position is about 55 m s⁻¹.\n- **The parachute opens.** The area facing the air suddenly becomes much larger, so the drag becomes much greater than the weight. The resultant force now points **upwards**, so the diver **decelerates**, which is a steeply downward-sloping line on the graph. She is still falling, but more slowly. She does not move upwards.\n- **Slowing down.** As the speed falls, the drag falls too. The deceleration gets smaller and the line flattens out again.\n- **The new terminal velocity.** Drag is again equal to weight, but with a much smaller speed, because the parachute has such a large area. This is typically about 5 m s⁻¹, slow enough to land safely.\n- **Landing.** The ground stops her and the speed falls to zero.\n\nA heavier skydiver in the same position needs a greater drag to balance a greater weight, and so has to fall faster before this happens. Her terminal velocity is greater."
+    },
+    {
+      "heading": "Resistive forces in liquids and other examples",
+      "body": "A liquid is much denser than air, so drag in a liquid is much larger at the same speed. A small steel ball dropped into a tall cylinder of glycerine or a similar thick liquid reaches its terminal velocity within a few centimetres, while a ball dropped through air would need a very long drop. This makes a liquid a good place to study terminal velocity in the laboratory: the ball falls at a steady speed past equally spaced marks, which you can time.\n\nTerminal velocity also explains other situations. A raindrop is very small, so its terminal velocity is only a few metres per second rather than the tens of metres per second that it would reach if there were no drag. The top speed of a car or a cyclist is also a balance of forces: it stops accelerating when the driving force from the engine or the rider has grown equal to the total resistive force, which includes the drag.\n\nIn each case the reasoning is the same. A resultant force produces an acceleration. When the resistive force has risen until it equals the driving force (or the weight), the resultant force is zero and the speed stays constant."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The forces on a skydiver at three moments",
+      "problem": "A skydiver has a mass of 80 kg. (g = 10 N kg⁻¹.) Find the resultant force and the acceleration (a) at the moment she jumps, when the drag is zero, (b) a few seconds later, when the drag is 500 N, and (c) when she reaches terminal velocity.",
+      "steps": [
+        "Weight = m × g = 80 kg × 10 N kg⁻¹ = 800 N, acting downwards, at all times",
+        "(a) Resultant force = 800 N − 0 N = 800 N, so a = F ÷ m = 800 ÷ 80 = 10 m s⁻²",
+        "(b) Resultant force = 800 N − 500 N = 300 N downwards, so a = 300 ÷ 80 = 3.75 m s⁻² (the acceleration has decreased)",
+        "(c) At terminal velocity the drag equals the weight, so the drag is 800 N, the resultant force is 0 N and a = 0 m s⁻²",
+        "The speed is then constant, and this is the terminal velocity"
+      ],
+      "answer": "800 N and 10 m s⁻², then 300 N and 3.75 m s⁻², then 0 N and 0 m s⁻²"
+    }
+  ],
+  "mistakes": [
+    "At terminal velocity there is no force on the object because gravity stops acting. → Gravity still acts, and the weight is unchanged. The drag has increased until it is equal to the weight, so the forces are balanced and the resultant force is zero.",
+    "Terminal velocity means the object has stopped moving. → The object is still falling. It is moving at a constant speed, which is the greatest speed it can reach.",
+    "Drag is a constant force on a falling object. → Drag depends on speed. It is zero at the moment of release and grows as the object speeds up, which is what reduces the resultant force and the acceleration.",
+    "When the parachute opens the skydiver shoots upwards. → The drag becomes bigger than the weight, so the resultant force is upwards and she slows down, but her velocity stays downwards. The upward resultant force produces a deceleration, not an upward movement.",
+    "A level section on the skydiver's velocity–time graph means the skydiver has stopped. → A horizontal line on a velocity–time graph means a constant velocity. The skydiver is still falling at a steady speed."
+  ],
+  "glossary": [
+    {
+      "term": "drag",
+      "definition": "The resistive force on an object moving through a fluid, which acts in the opposite direction to the motion and increases with speed.",
+      "markScheme": "Say that it is a force opposing the motion through a liquid or gas. \"Friction\" alone is not enough. Mention that it increases with speed to earn full credit."
+    },
+    {
+      "term": "air resistance",
+      "definition": "Drag on an object moving through air.",
+      "markScheme": "A force that acts against the motion of an object through air. Do not say that air resistance \"stops\" the object."
+    },
+    {
+      "term": "terminal velocity",
+      "definition": "The constant velocity reached by a falling object when the drag on it equals its weight, so that the resultant force is zero.",
+      "markScheme": "Two ideas: drag equals weight (forces are balanced, resultant force is zero) and the speed is constant. Saying only \"the maximum speed\" is incomplete."
+    },
+    {
+      "term": "streamlined",
+      "definition": "Having a smooth, tapered shape that lets a fluid flow past easily, so that the drag at a given speed is smaller.",
+      "markScheme": "Say that the shape reduces drag (air or water resistance). Do not say that it reduces the weight or the mass."
+    },
+    {
+      "term": "resultant force",
+      "definition": "The single force that has the same effect as all of the forces acting on an object. For a falling object it is the weight minus the drag.",
+      "markScheme": "Give the resultant of the forces taking direction into account, such as weight − drag. When it is zero, the object does not accelerate."
+    }
+  ],
+  "practical": {
+    "title": "Investigating terminal velocity of a ball bearing in glycerine",
+    "steps": [
+      {
+        "do": "Fill a tall measuring cylinder with glycerine (or another thick, clear liquid). Fix rubber bands round the outside to make marks 10 cm apart, starting well below the surface, and measure the spacing with a ruler.",
+        "why": "The ball needs a few centimetres to reach its terminal velocity, so the timing marks start below the point where it has stopped accelerating. A ruler gives the distance between marks to the nearest millimetre."
+      },
+      {
+        "do": "Measure the diameter of a ball bearing using a micrometer or vernier callipers, and record it.",
+        "why": "The size of the ball changes the drag, so it must be known (and kept the same) when ball bearings are compared."
+      },
+      {
+        "do": "Release the ball bearing just under the surface in the centre of the cylinder, using a tube if necessary, so that it falls without touching the sides.",
+        "why": "A ball near the wall of the cylinder is slowed by the wall. Releasing it below the surface also means there is no extra splash."
+      },
+      {
+        "do": "Start a stopwatch as the ball passes the first mark and record the time at each following mark. Repeat the run at least three times, with a fresh bearing or after retrieving the same one, and calculate a mean time for each section.",
+        "why": "Reaction-time errors are random, so repeating and averaging reduces their effect. Timing each section separately lets you check whether the speed has become constant."
+      },
+      {
+        "do": "Calculate the speed for each section using speed = distance ÷ time. When the speeds in successive sections are equal within the uncertainty, the ball is at its terminal velocity.",
+        "why": "A constant speed means zero acceleration, so the drag has become equal to the weight."
+      },
+      {
+        "do": "Repeat with ball bearings of different diameter, keeping the liquid and its temperature the same. Plot terminal velocity against diameter.",
+        "why": "Only one variable (diameter) is changed, so any change in terminal velocity is caused by it. A temperature change would alter the thickness of the glycerine and spoil the comparison."
+      },
+      {
+        "do": "Wipe up any spills at once, wear safety glasses and retrieve the ball bearings with a magnet or a strainer.",
+        "why": "Spilt glycerine makes the floor slippery and a bearing on the floor is a trip hazard."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-terminal-velocity-drag-01",
+      "type": "mcq",
+      "q": "A skydiver is falling at her terminal velocity. Which statement about the forces on her is correct?",
+      "options": [
+        "Her weight is greater than the drag on her",
+        "The drag on her is greater than her weight",
+        "Her weight is equal to the drag on her",
+        "There is no drag on her because her speed is constant"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "At terminal velocity the drag has grown until it equals the weight, so the resultant force is zero and the speed is constant. Drag is not zero at that point. It is at its largest."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-02",
+      "type": "mcq",
+      "q": "Which change would reduce the air resistance on a racing cyclist travelling at the same speed?",
+      "options": [
+        "Sitting upright on the bike",
+        "Wearing a loose, baggy jacket",
+        "Riding in a lower, crouched position",
+        "Fitting a wider, flat shield on the front"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A crouched position presents a smaller area to the air and a smoother shape, which reduces the drag. The other options increase the area facing the air or disturb the flow."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-03",
+      "type": "mcq",
+      "q": "A skydiver is falling at terminal velocity and then opens her parachute. What happens immediately after the parachute opens?",
+      "options": [
+        "She moves upwards because the drag is greater than her weight",
+        "The drag becomes greater than her weight, so she slows down",
+        "Her weight becomes smaller, so she slows down",
+        "The drag drops to zero, so she speeds up"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "The open parachute greatly increases the area facing the air, so the drag becomes bigger than the weight. The resultant force is then upwards and she decelerates, but she is still moving downwards. The first option confuses a deceleration with an upward motion."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-04",
+      "type": "mcq",
+      "q": "Two skydivers have the same shape and fall in the same position, but one has a mass of 60 kg and the other a mass of 90 kg. Which statement about their terminal velocities is correct?",
+      "options": [
+        "They are the same, because the acceleration of free fall is the same for both",
+        "The lighter skydiver has the greater terminal velocity",
+        "The heavier skydiver never reaches a terminal velocity",
+        "The heavier skydiver has the greater terminal velocity"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "A greater weight needs a greater drag to balance it, and drag only increases as speed increases, so the heavier diver must fall faster before the two are equal. The first option is true for acceleration in a vacuum, but not for terminal velocity in air."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-05",
+      "type": "numeric",
+      "q": "A skydiver has a weight of 700 N. At one moment the air resistance on her is 450 N. Calculate the resultant force on her.",
+      "answer": 250,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "The weight acts downwards and the air resistance acts upwards",
+        "Resultant force = 700 N − 450 N",
+        "Resultant force = 250 N, downwards"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The two forces act in opposite directions.",
+        "Subtract the smaller force from the larger."
+      ],
+      "why": "The forces act in opposite directions, so subtract them. The resultant is 250 N downwards, so she is still accelerating, though less than she was at the start of the fall."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-06",
+      "type": "numeric",
+      "q": "A parachutist of mass 75 kg opens her parachute while falling fast. At that moment the drag on her is 1500 N upwards. (g = 10 N kg⁻¹.) Calculate the size of her deceleration at that moment.",
+      "answer": 10,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Weight = m × g = 75 kg × 10 N kg⁻¹ = 750 N downwards",
+        "Resultant force = 1500 N − 750 N = 750 N upwards",
+        "a = F ÷ m = 750 N ÷ 75 kg = 10 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the weight first, then the resultant force.",
+        "Use acceleration = resultant force ÷ mass."
+      ],
+      "why": "The weight is only 750 N, so the upward drag of 1500 N leaves an upward resultant of 750 N. Dividing by the mass gives a deceleration of 10 m s⁻². Using 1500 N as the resultant force gives 20 m s⁻², which ignores the weight."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-07",
+      "type": "short",
+      "q": "Explain why a skydiver who jumps from an aeroplane reaches a terminal velocity.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "As the skydiver speeds up, the drag (air resistance) on her increases, while her weight stays the same.",
+          "any": [
+            "drag increases",
+            "air resistance increases",
+            "air resistance gets bigger",
+            "air resistance gets larger",
+            "drag gets bigger",
+            "drag gets larger",
+            "drag increase",
+            "more air resistance",
+            "more drag",
+            "increases as speed",
+            "resistance on her increases",
+            "drag on her increases",
+            "resistance increases"
+          ]
+        },
+        {
+          "text": "So the resultant force (and the acceleration) decreases.",
+          "any": [
+            "resultant force decreases",
+            "resultant force gets smaller",
+            "resultant force reduces",
+            "acceleration decreases",
+            "acceleration gets smaller",
+            "acceleration reduces",
+            "less acceleration",
+            "smaller resultant",
+            "acceleration get smaller",
+            "force and the acceleration get"
+          ]
+        },
+        {
+          "text": "When the drag equals the weight, the resultant force is zero, so she falls at a constant speed (the terminal velocity).",
+          "any": [
+            "drag equals weight",
+            "drag is equal to",
+            "drag = weight",
+            "balanced",
+            "resultant force is zero",
+            "zero resultant",
+            "no resultant",
+            "equal to her weight",
+            "equal to the weight",
+            "equals her weight",
+            "constant speed",
+            "constant velocity"
+          ]
+        }
+      ],
+      "model": "As the skydiver speeds up, the air resistance on her increases while her weight stays constant, so the resultant force and the acceleration get smaller. Eventually the air resistance equals her weight, so the resultant force is zero and she falls at a constant speed, which is the terminal velocity.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "The three marks follow the chain: drag grows with speed, the resultant force falls, and at balance the resultant is zero. Candidates often lose the marks by saying that \"gravity stops\" or that she \"reaches her maximum speed\" without saying why."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-08",
+      "type": "short",
+      "q": "A skydiver falling at terminal velocity opens her parachute and later lands safely. Describe, in terms of the forces acting, how her motion changes from the moment the parachute opens until she reaches a new constant speed.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Drag becomes greater than her weight when the parachute opens (larger area), so the resultant force is upwards.",
+          "any": [
+            "drag becomes greater",
+            "drag is greater",
+            "drag is bigger",
+            "drag becomes bigger",
+            "greater than her weight",
+            "greater than the weight",
+            "bigger than her weight",
+            "larger than her weight",
+            "resultant force is upward",
+            "resultant force upward",
+            "resultant upwards",
+            "larger area",
+            "increases the drag",
+            "more drag",
+            "increases the air resistance",
+            "more air resistance"
+          ]
+        },
+        {
+          "text": "She decelerates (slows down), and as her speed falls the drag decreases.",
+          "any": [
+            "decelerat",
+            "slows down",
+            "slowing down",
+            "slows",
+            "speed decreases",
+            "speed falls",
+            "drag decreases",
+            "drag falls",
+            "drag reduces"
+          ]
+        },
+        {
+          "text": "The drag decreases until it again equals her weight, and she then falls at a new, lower terminal velocity.",
+          "any": [
+            "equals her weight",
+            "equal to her weight",
+            "equal to the weight",
+            "equals the weight",
+            "drag = weight",
+            "balanced",
+            "new terminal velocity",
+            "lower terminal velocity",
+            "smaller terminal velocity",
+            "constant speed",
+            "constant velocity"
+          ]
+        }
+      ],
+      "model": "When the parachute opens, the area facing the air increases, so the drag becomes greater than her weight and the resultant force is upwards. She decelerates, and as her speed falls the drag falls too. Eventually the drag equals her weight again, the forces are balanced and she falls at a new, much lower, terminal velocity.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "A good answer has the sequence: drag greater than weight, deceleration with falling drag, then balance at a lower speed. Saying that she goes back up, or that the weight decreases, loses the marks."
+    },
+    {
+      "id": "phy-terminal-velocity-drag-09",
+      "type": "short",
+      "q": "A steel ball bearing is dropped into a tall cylinder of glycerine. Explain why it reaches its terminal velocity after falling a much shorter distance than it would in air.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Glycerine is much denser (thicker) than air, so the drag on the ball at a given speed is much greater.",
+          "any": [
+            "denser",
+            "thicker",
+            "more viscous",
+            "greater drag",
+            "larger drag",
+            "bigger drag",
+            "more resistance",
+            "more drag",
+            "greater resistance",
+            "greater force"
+          ]
+        },
+        {
+          "text": "So the drag reaches the size of the weight at a much lower speed, after a shorter distance.",
+          "any": [
+            "lower speed",
+            "slower speed",
+            "sooner",
+            "shorter distance",
+            "quickly",
+            "smaller speed",
+            "balances the weight",
+            "equals the weight",
+            "equal to the weight",
+            "equals its weight"
+          ]
+        }
+      ],
+      "model": "Glycerine is much denser and thicker than air, so the drag on the ball at any given speed is much greater. The drag therefore grows to equal the weight at a much lower speed, which the ball reaches after falling only a short distance.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for saying that the drag is greater in the liquid, and one for linking this to balancing the weight sooner, at a lower speed."
+    }
+  ]
+}

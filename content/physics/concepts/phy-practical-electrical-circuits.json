@@ -1,0 +1,445 @@
+{
+  "id": "phy-practical-electrical-circuits",
+  "title": "Core practical: electrical circuits",
+  "level": "igcse",
+  "summary": "Set up series and parallel circuits, measure current and potential difference with correctly connected meters, plot I–V graphs for a resistor, a filament lamp and a diode, and calculate resistance.",
+  "sections": [
+    {
+      "heading": "Current, potential difference and resistance",
+      "body": "**Current** I is the rate of flow of charge, measured in amperes (A) with an **ammeter**. **Potential difference** (p.d.) V is the energy transferred per unit charge as charge moves between two points, measured in volts (V) with a **voltmeter**. (Everyday language says \"voltage\" for p.d.) The **resistance** R of a component says how hard it is for current to pass through it. It is measured in ohms (Ω) and is defined by\n\n**R = V ÷ I**\n\nwhich is usually used in the form **V = I × R**. For a fixed p.d., a bigger resistance means a smaller current.\n\nThe two meters must be connected correctly. An ammeter goes **in series** with the component, so that the same current passes through both, and it should have a very small resistance. A voltmeter goes **in parallel** with the component, across its two ends, and it should have a very large resistance so that it takes almost no current. Connect both so that the current enters at the red (positive) terminal. Check that each meter reads zero when nothing is connected, and choose a range that gives a reading large enough to read to the resolution of the meter."
+    },
+    {
+      "heading": "Series and parallel circuits",
+      "body": "In a **series circuit** the components are connected one after another in a single loop. The same current passes through every component, the p.d. of the supply is shared between them, and the total resistance is the sum of the resistances:\n\n- I is the same everywhere\n- V = V₁ + V₂ + …\n- R = R₁ + R₂ + …\n\nAdding more resistors in series increases the total resistance and reduces the current.\n\nIn a **parallel circuit** the components are connected on separate branches, with their ends joined together. Each branch has the same p.d. as the supply, the currents in the branches add up to the current from the supply, and the total resistance is **smaller than the smallest** branch, because the extra branches give the charge more routes:\n\n- V is the same across each branch\n- I = I₁ + I₂ + …\n- The total resistance is less than any single branch resistance\n\nFor calculations with parallel branches, find the current in each branch from I = V ÷ R and add them. The total resistance is then V ÷ I."
+    },
+    {
+      "heading": "Parallel resistors: the formula",
+      "body": "The total resistance R of resistors R₁ and R₂ in parallel is found from\n\n**1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂**\n\nFor two resistors this is also R = (R₁ × R₂) ÷ (R₁ + R₂). For example, 6.0 Ω and 3.0 Ω in parallel give 1 ÷ R = 1 ÷ 6.0 + 1 ÷ 3.0 = 0.50 Ω⁻¹, so R = 2.0 Ω. This is smaller than 3.0 Ω, the smaller branch, as it must be. If you have worked out a parallel resistance that is larger than the smallest of the resistors, then you have forgotten to invert the sum.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Investigating the I–V characteristics of components",
+      "body": "The practical is to find how the current through a component depends on the p.d. across it. Build a circuit with a variable power supply (or a cell and a variable resistor used to change the p.d.), the component, an ammeter in series with it, and a voltmeter across it. Set the p.d. to about 0 V and increase in steps, for example 0.5 V or 1.0 V, up to the safe maximum, and record V and I each time. Switch off between readings if the component heats up. Aim for at least six readings and plot **current (vertical axis) against p.d. (horizontal axis)**.\n\nThe three components give three different shapes:\n\n- **Fixed resistor** (at constant temperature): a straight line through the origin. The current is directly proportional to the p.d., so the resistance is constant. The gradient is 1 ÷ R.\n- **Filament lamp:** a curve that gets less steep as the p.d. increases. A larger current makes the thin metal filament much hotter, and the resistance of a metal increases as its temperature rises, because the vibrating atoms collide with the electrons more often. So the current rises less than in proportion to the p.d.\n- **Diode:** current flows in one direction only. In the forward direction the current is almost zero until the p.d. reaches about 0.6 V and then it rises steeply. In the reverse direction the current is almost zero. A diode needs a protective resistor in series so that the forward current does not destroy it.\n\nFor negative values (the p.d. in the reverse direction), swap the connections to the supply and read the meters again."
+    },
+    {
+      "heading": "Calculating resistance and analysing the graph",
+      "body": "For every pair of readings, work out **R = V ÷ I**. For the fixed resistor the values should be nearly the same, and their mean is the resistance. For the lamp they increase with p.d. For a diode they fall in the forward direction as the current rises. Put R in an extra column of the results table, with the unit Ω.\n\nFrom the I–V graph of a resistor, the gradient is I ÷ V, which is 1 ÷ R, so the resistance is **1 ÷ gradient**. If the current is in milliamperes, change it to amperes first. For a curved graph, do not use the slope of the curve for R; take the resistance at a point as V ÷ I at that point, using the coordinates of the point on the curve.\n\nCompare series and parallel combinations by measuring the current and p.d. for two resistors in series and in parallel across the same supply, and check R = V ÷ I against the sum or the parallel rule."
+    },
+    {
+      "heading": "Errors, safety and evaluation",
+      "body": "The main sources of error are zero errors in the meters, the resolution of the meters (reading an analogue scale between marks), loose connections and poor contacts, and the resistance of the wires. A resistor or lamp that is left connected for a long time warms up, and its resistance changes, so readings should be taken quickly and the circuit switched off between them. Plot readings across the full range, from near zero to the maximum, to show the shape of the graph. Repeat the readings and check any point that lies off a smooth line.\n\nSafety: use low-voltage supplies and do not go beyond the current and p.d. ratings of the components. A lamp or resistor can become hot enough to burn skin, so do not touch them. Never connect an ammeter across a supply, because its tiny resistance would cause a very large current. Keep liquids away from the circuit, and switch off before changing connections."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resistance of a lamp at two points",
+      "problem": "A student measures a filament lamp. When the p.d. is 2.0 V the current is 0.20 A. When the p.d. is 6.0 V the current is 0.40 A. Calculate the resistance of the lamp at each p.d. and explain the change.",
+      "steps": [
+        "At 2.0 V: R = V ÷ I = 2.0 ÷ 0.20 = 10 Ω",
+        "At 6.0 V: R = V ÷ I = 6.0 ÷ 0.40 = 15 Ω",
+        "The resistance has increased because the larger current heats the filament, and the resistance of a metal rises with temperature."
+      ],
+      "answer": "R = 10 Ω at 2.0 V and 15 Ω at 6.0 V"
+    },
+    {
+      "title": "Two resistors in series",
+      "problem": "A 6.0 Ω resistor and a 12 Ω resistor are connected in series to a 9.0 V supply. Calculate the current and the p.d. across the 6.0 Ω resistor.",
+      "steps": [
+        "Total resistance R = 6.0 + 12 = 18 Ω",
+        "I = V ÷ R = 9.0 ÷ 18 = 0.50 A",
+        "p.d. across the 6.0 Ω resistor: V = I × R = 0.50 × 6.0 = 3.0 V"
+      ],
+      "answer": "I = 0.50 A; V = 3.0 V across the 6.0 Ω resistor"
+    }
+  ],
+  "mistakes": [
+    "The voltmeter goes in series so it can measure the current. → A voltmeter goes in parallel across the component. An ammeter goes in series; it measures the current passing through it.",
+    "Resistance is the gradient of the I–V graph. → With current on the vertical axis the gradient is 1 ÷ R. For a lamp, the resistance at a point is V ÷ I at that point, not the slope of the curve.",
+    "The filament lamp has constant resistance because it is a conductor. → Its filament gets hot, and the resistance of a metal increases with temperature, so the I–V graph curves.",
+    "In a parallel circuit the total resistance is the sum of the branch resistances. → The total resistance is less than the smallest branch, because the extra branches give more routes for the charge.",
+    "The current gets used up as it goes round a circuit. → In a series circuit the current is the same everywhere. It is the energy of each charge that is transferred to components, which is measured by p.d."
+  ],
+  "glossary": [
+    {
+      "term": "potential difference",
+      "definition": "The energy transferred per unit charge as charge passes between two points in a circuit, measured in volts (V).",
+      "markScheme": "Say \"energy transferred per unit charge\". Calling it \"the push\" or the amount of current loses the mark."
+    },
+    {
+      "term": "resistance",
+      "definition": "The ratio of the p.d. across a component to the current through it, R = V ÷ I, measured in ohms (Ω).",
+      "markScheme": "Write R = V ÷ I with the quantities named, and give the unit Ω."
+    },
+    {
+      "term": "ammeter",
+      "definition": "A meter that measures the current in a circuit, connected in series with the component.",
+      "markScheme": "In series. A voltmeter is the meter connected in parallel."
+    },
+    {
+      "term": "voltmeter",
+      "definition": "A meter that measures the potential difference across a component, connected in parallel with it.",
+      "markScheme": "In parallel (across the component). It has a very large resistance."
+    },
+    {
+      "term": "filament lamp",
+      "definition": "A lamp with a thin metal wire that glows when a current passes through it; its resistance increases as it gets hotter.",
+      "markScheme": "Mention that the resistance increases with temperature, which makes the I–V graph curve."
+    },
+    {
+      "term": "diode",
+      "definition": "A component that lets current pass in one direction only; its resistance is very large in the reverse direction.",
+      "markScheme": "Say \"one direction only\" or \"almost no current in the reverse direction\"."
+    }
+  ],
+  "practical": {
+    "title": "Investigating I–V characteristics of a resistor, a filament lamp and a diode",
+    "steps": [
+      {
+        "do": "Draw the circuit before building it: a variable power supply (or cell and variable resistor), a switch, the component, and an ammeter in series with it. Connect a voltmeter in parallel across the component only.",
+        "why": "A drawing avoids connection mistakes. The ammeter must be in series and the voltmeter across the component, or the readings are meaningless."
+      },
+      {
+        "do": "Check that each meter reads zero when disconnected, and choose ranges that give a reading of at least a third of full scale. Connect with leads from the positive terminals to the red meter terminals.",
+        "why": "Zero errors affect every reading, and a pointer near the end of its scale can be read with the smallest percentage uncertainty."
+      },
+      {
+        "do": "For the fixed resistor, close the switch, set the p.d. to about 0.5 V and read the p.d. and the current. Increase in equal steps up to about 6 V (or the limit of the resistor) and record at least six pairs of readings in a table headed V / V and I / A.",
+        "why": "A range of equally spaced values shows the pattern, and recording both units in the headings keeps the table clear."
+      },
+      {
+        "do": "Switch off between readings, or take each reading quickly.",
+        "why": "A current heats the component, and a change in temperature changes its resistance, so the reading would no longer describe the component at room temperature."
+      },
+      {
+        "do": "Repeat the procedure for the filament lamp, using p.d. steps up to the lamp's rated value (for example 6 V) and no higher. Record the current at each step.",
+        "why": "Exceeding the rating would damage the lamp and could be dangerous. The filament lamp shows how resistance changes with temperature."
+      },
+      {
+        "do": "For the diode, connect it in series with a protective resistor of about 100 Ω. Increase the p.d. slowly in the forward direction in small steps (0.1 V) near 0.5 to 0.8 V, then reverse the connections of the diode and take readings in the reverse direction.",
+        "why": "The protective resistor limits the current so the diode is not destroyed. Small steps are needed where the current changes quickly, and reversing shows the one-way behaviour."
+      },
+      {
+        "do": "Calculate R = V ÷ I for each reading and add the value to the table. Compare how R changes with p.d. for the three components.",
+        "why": "The resistance is constant for the fixed resistor but changes for the lamp and the diode, which shows the difference in their behaviour."
+      },
+      {
+        "do": "Plot current (vertical axis) against p.d. (horizontal axis) for each component. Draw a straight line of best fit for the resistor and smooth curves for the lamp and diode. Find the gradient of the resistor's line and calculate R = 1 ÷ gradient.",
+        "why": "The graph shows the shape of each characteristic and uses every reading. Resistance is the reciprocal of the gradient when current is on the vertical axis."
+      },
+      {
+        "do": "Do not touch the lamp or resistor when they are hot, never connect an ammeter directly across the supply, and switch off before changing any connection.",
+        "why": "Hot components can burn skin, and an ammeter across the supply would let a large current flow, which could damage the meter or the supply."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-electrical-circuits-01",
+      "type": "mcq",
+      "q": "A student wants to measure the current through a resistor and the p.d. across it. How should the meters be connected?",
+      "options": [
+        "The ammeter in series with the resistor and the voltmeter in parallel with it",
+        "Both meters in series with the resistor",
+        "The ammeter in parallel with the resistor and the voltmeter in series with it",
+        "Both meters in parallel with the resistor"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An ammeter measures the current passing through it, so it is in series. A voltmeter measures the p.d. between two points, so it is connected across the resistor in parallel. Swapping the meters, as in the third option, would also leave almost no current flowing."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-02",
+      "type": "mcq",
+      "q": "Which statement describes the I–V graph for a filament lamp, with current on the vertical axis?",
+      "options": [
+        "A straight line through the origin, because the lamp obeys Ohm's law",
+        "A curve that becomes less steep as the p.d. increases, because the resistance increases as the filament gets hotter",
+        "A curve that becomes steeper as the p.d. increases, because the resistance falls as the filament gets hotter",
+        "A line that is flat until a certain p.d., then rises steeply"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In the hotter filament the atoms vibrate with larger amplitude and collide with the conduction electrons more often, so its resistance rises and the current increases less than in proportion to the p.d. The gradient therefore falls. A flat line followed by a steep rise describes a diode."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-03",
+      "type": "mcq",
+      "q": "Which statement about a semiconductor diode is correct?",
+      "options": [
+        "It allows current in both directions equally",
+        "It allows current in the forward direction once the p.d. is more than a small value, and almost none in the reverse direction",
+        "It has a constant resistance in the forward direction",
+        "It allows current only in the reverse direction"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A diode conducts in one direction only. In the forward direction there is a small threshold p.d. (about 0.6 V for silicon) above which the current rises steeply; in the reverse direction almost no current passes. Its resistance is not constant."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-04",
+      "type": "mcq",
+      "q": "A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. What is the combined resistance?",
+      "options": [
+        "9.0 Ω",
+        "4.5 Ω",
+        "2.0 Ω",
+        "0.50 Ω"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "1 ÷ R = 1 ÷ 6.0 + 1 ÷ 3.0 = 0.50, so R = 2.0 Ω, smaller than either branch. Adding the resistances (9.0 Ω) is the series rule. Leaving the answer as 0.50 forgets to invert the sum.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-practical-electrical-circuits-05",
+      "type": "numeric",
+      "q": "A resistor has a p.d. of 3.0 V across it when the current through it is 250 mA. Calculate its resistance.",
+      "answer": 12.0,
+      "unit": "Ω",
+      "units": [
+        "ohm",
+        "ohms"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = 250 mA = 0.250 A",
+        "R = V ÷ I = 3.0 ÷ 0.250",
+        "R = 12 Ω"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the current from milliamperes to amperes first.",
+        "Use R = V ÷ I."
+      ],
+      "why": "Convert the current to amperes before dividing: 250 mA is 0.250 A. Without the conversion, 3.0 ÷ 250 = 0.012, which is far too small for a resistor in a school circuit."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-06",
+      "type": "numeric",
+      "q": "A 15 Ω resistor and a 25 Ω resistor are connected in series to a 6.0 V supply. Calculate the current in the circuit.",
+      "answer": 0.15,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "total resistance = 15 + 25 = 40 Ω",
+        "I = V ÷ R = 6.0 ÷ 40",
+        "I = 0.15 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the total resistance of resistors in series?",
+        "Divide the supply p.d. by the total resistance."
+      ],
+      "why": "In a series circuit the resistances add, then I = V ÷ R. Using one resistor on its own (6.0 ÷ 15 = 0.40 A) forgets that the supply drives current through both."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-07",
+      "type": "numeric",
+      "q": "The line of best fit on an I–V graph for a resistor, with current on the vertical axis, passes through the origin and through the point (5.0 V, 125 mA). Calculate the resistance of the resistor.",
+      "answer": 40.0,
+      "unit": "Ω",
+      "units": [
+        "ohm",
+        "ohms"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "gradient = I ÷ V = 0.125 ÷ 5.0 = 0.025 A V⁻¹ (after converting 125 mA to 0.125 A)",
+        "R = 1 ÷ gradient = 1 ÷ 0.025",
+        "R = 40 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 125 mA to amperes.",
+        "With current on the vertical axis, the gradient is 1 ÷ R."
+      ],
+      "why": "The gradient of an I–V graph is 1 ÷ R, and the current must be in amperes. This is the same as V ÷ I at the point: 5.0 ÷ 0.125 = 40 Ω. Quoting the gradient (0.025) as the resistance is the usual slip."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-08",
+      "type": "numeric",
+      "q": "A 12 Ω resistor and a 4.0 Ω resistor are connected in parallel across a 6.0 V supply. Calculate the total current drawn from the supply.",
+      "answer": 2.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "current in the 12 Ω resistor = V ÷ R = 6.0 ÷ 12 = 0.50 A",
+        "current in the 4.0 Ω resistor = 6.0 ÷ 4.0 = 1.5 A",
+        "total current = 0.50 + 1.5 = 2.0 A"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the p.d. across each branch in a parallel circuit?",
+        "Find the current in each branch, then add them."
+      ],
+      "why": "Each branch has the full 6.0 V across it, so each current is V ÷ R. The currents in the branches add to give the current from the supply. The combined resistance is 6.0 ÷ 2.0 = 3.0 Ω, which is smaller than 4.0 Ω."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-09",
+      "type": "short",
+      "q": "Describe how to obtain the readings for an I–V graph for a filament lamp.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Connect the lamp in series with an ammeter and a variable power supply (or a variable resistor), with a voltmeter connected in parallel across the lamp.",
+          "any": [
+            "series",
+            "ammeter",
+            "voltmeter",
+            "parallel",
+            "across the lamp",
+            "variable resistor",
+            "power supply"
+          ]
+        },
+        {
+          "text": "Increase the p.d. in steps from near 0 V up to the lamp's rated value, and read the p.d. and the current at each step (at least six readings).",
+          "any": [
+            "steps",
+            "increase the p.d",
+            "vary the p.d",
+            "change the p.d",
+            "at least six",
+            "six readings",
+            "different p.d",
+            "range of"
+          ]
+        },
+        {
+          "text": "Record the readings in a table and plot current against p.d., drawing a smooth curve.",
+          "any": [
+            "table",
+            "plot",
+            "graph",
+            "smooth curve",
+            "curve"
+          ]
+        }
+      ],
+      "model": "Connect the lamp in series with an ammeter and a variable supply, and the voltmeter in parallel with the lamp. Increase the p.d. in steps from near zero up to the rated value of the lamp, recording the current and p.d. each time (at least six readings). Plot current against p.d. and draw a smooth curve through the points.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for a correct circuit with meters in the right places, a range of p.d. values and the graph. A common slip is to put the voltmeter in series."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-10",
+      "type": "short",
+      "q": "Explain why the current–potential difference graph for a filament lamp is a curve and not a straight line.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "As the p.d. and current increase, the filament gets hotter.",
+          "any": [
+            "hotter",
+            "heats",
+            "temperature rises",
+            "temperature increases",
+            "heating"
+          ]
+        },
+        {
+          "text": "The resistance of the metal filament increases with temperature (the vibrating atoms collide with the electrons more often).",
+          "any": [
+            "resistance increases",
+            "resistance rises",
+            "resistance goes up",
+            "resistance is higher",
+            "more collisions",
+            "higher resistance",
+            "collide"
+          ]
+        },
+        {
+          "text": "So the current rises less than in proportion to the p.d., and the graph becomes less steep.",
+          "any": [
+            "less steep",
+            "gradient decreases",
+            "gradient gets smaller",
+            "less than proportional",
+            "not proportional",
+            "curves",
+            "flattens"
+          ]
+        }
+      ],
+      "model": "A larger current heats the filament, so its temperature rises. The resistance of a metal increases with temperature, because the atoms vibrate more and collide more often with the electrons. Therefore, doubling the p.d. less than doubles the current, so the graph gets less steep and curves.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Give the chain of reasoning: current heats the filament, resistance rises, current increases by less than the p.d. Saying that \"the lamp gets hot\" alone does not explain the shape."
+    },
+    {
+      "id": "phy-practical-electrical-circuits-11",
+      "type": "short",
+      "q": "A student takes readings of p.d. and current for a fixed resistor and leaves the circuit switched on throughout. The calculated resistance drifts upwards from 10.1 Ω to 10.6 Ω. Explain the drift and suggest how to avoid it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The current heats the resistor, and its temperature rises.",
+          "any": [
+            "heats",
+            "heating",
+            "hotter",
+            "warm",
+            "temperature rises",
+            "temperature increases"
+          ]
+        },
+        {
+          "text": "The resistance of a metal conductor increases as it gets hotter, so R = V ÷ I increases.",
+          "any": [
+            "resistance increases",
+            "resistance rises",
+            "resistance of a metal",
+            "resistance goes up",
+            "higher resistance",
+            "resistance of the wire"
+          ]
+        },
+        {
+          "text": "Switch the circuit off between readings (or use a smaller current and take readings quickly).",
+          "any": [
+            "switch off",
+            "turn off",
+            "off between",
+            "smaller current",
+            "lower current",
+            "quickly",
+            "briefly",
+            "short time"
+          ]
+        }
+      ],
+      "model": "The current heats the resistor, and the resistance of a metal increases with temperature, so V ÷ I rises. Keep the circuit switched off between readings, and take each reading quickly, so that the resistor stays at room temperature.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The explanation needs heating, then a rise in resistance. The remedy must stop the heating, for example by switching off between readings."
+    }
+  ]
+}

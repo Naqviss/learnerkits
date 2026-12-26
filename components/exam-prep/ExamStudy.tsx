@@ -13,10 +13,14 @@ import { getBoardSeo } from "@/lib/exam-prep/seo";
 import { readStudyTarget, studyHref, type StudyTarget } from "@/lib/exam-prep/study";
 import { useAuth } from "@/lib/auth/session";
 import { useProfile } from "@/lib/profile/client";
+import { getStudySyllabus } from "@/lib/content/syllabus";
+import { CourseScreens, NoBoardBuy, PackageScreens } from "./study/StudyShell";
+import { MyPackages } from "./study/package/MyPackages";
 import { MiniSim } from "./MiniSim";
 import { IllustrativeNotice, IndependenceNotice, Notice } from "./Notices";
 import { PracticalStation } from "./PracticalStation";
 import { PremiumGate } from "./PremiumGate";
+import { Trail } from "./Trail";
 import { TopicExam } from "./TopicExam";
 import { TopicTutor } from "./TopicTutor";
 import styles from "./examPrep.module.css";
@@ -25,31 +29,22 @@ import styles from "./examPrep.module.css";
 // papers and practical pages: one view inside /en/exam-prep, chosen by query parameters, and only
 // loaded for signed-in students (see ExamStudyLoader), so none of it is in the public HTML.
 
-type Crumb = { name: string; target?: StudyTarget };
-
-function Trail({ items }: { items: Crumb[] }) {
-  const all: Crumb[] = [{ name: "Exam boards", target: { board: "all" } }, ...items];
-  return <nav className={styles.breadcrumbs} aria-label="Exam prep steps">
-    {all.map((item, index) => index === all.length - 1
-      ? <span key={item.name} aria-current="page">{item.name}</span>
-      : <span key={item.name} style={{ display: "contents" }}><Link href={studyHref(item.target)}>{item.name}</Link><span aria-hidden="true">/</span></span>)}
-  </nav>;
-}
-
 const practicalCopy: Record<PracticalKind, { tab: string; title: string; lead: string; lab: string; labName: string }> = {
   circuit: { tab: "Resistance experiment", title: "Determine the resistance of an unknown resistor", lead: "Measure the current for several voltages, plot V against I and calculate the resistance from the gradient.", lab: "circuit-builder", labName: "Circuit Builder" },
   pendulum: { tab: "Pendulum experiment", title: "Investigate the period of a simple pendulum", lead: "Time ten oscillations at different lengths, plot T² against L and estimate gravitational acceleration.", lab: "pendulum-physics", labName: "Pendulum Physics Lab" },
 };
 
 function BoardList() {
+  const { session } = useAuth();
   return <>
+    <MyPackages userId={session?.user.id ?? null} buyHref={studyHref({ view: "buy" })} />
     <div className={styles.tiles}>{boards.map((board) => <Link key={board.id} className={styles.tile} style={{ "--tint": board.color } as CSSProperties} href={studyHref({ board: board.id })}>
       <div className={styles.tileTop}><span className={styles.glyph} aria-hidden="true">{board.icon}</span><span aria-hidden="true">↗</span></div>
       <h3>{board.name}</h3><p>{board.sub}</p><span className={styles.subline}>Choose your level →</span>
     </Link>)}
       <Link className={styles.tile} style={{ "--tint": "#5275e7" } as CSSProperties} href="/en/exam-prep/any-board"><div className={styles.tileTop}><span className={styles.glyph} aria-hidden="true">+</span><span className={styles.badge}>Universal route</span></div><h3>Another exam board</h3><p>Match any official syllabus topic to the subject resources on LearnerKits.</p><span className={styles.subline}>Open the guide →</span></Link>
     </div>
-    <div className={styles.strip} style={{ marginTop: 18 }}><div><span className="eyebrow">Practical skills</span><strong>Practise a physics practical.</strong><small>Take readings, plot the graph and get marked feedback.</small></div><div className={styles.actions}>{practicalKinds.map((kind) => <Link key={kind} className="button" href={studyHref({ practical: kind })}>{practicalCopy[kind].tab} →</Link>)}</div></div>
+    {!subjects.find((subject) => subject.id === "physics")?.soon && <div className={styles.strip} style={{ marginTop: 18 }}><div><span className="eyebrow">Practical skills</span><strong>Practise a physics practical.</strong><small>Take readings, plot the graph and get marked feedback.</small></div><div className={styles.actions}>{practicalKinds.map((kind) => <Link key={kind} className="button" href={studyHref({ practical: kind })}>{practicalCopy[kind].tab} →</Link>)}</div></div>}
   </>;
 }
 
@@ -76,7 +71,7 @@ function LevelView({ board, level }: { board: Board; level: Level }) {
     <div className={styles.tiles}>{subjects.map((subject) => {
       const course = { board: board.id, level: level.id, subject: subject.id };
       const tint = { "--tint": subject.color } as CSSProperties;
-      if (subject.soon) return <div key={subject.id} className={`${styles.tile} ${styles.soon}`} style={tint}><div className={styles.tileTop}><span className={styles.glyph} aria-hidden="true">{subject.icon}</span><span className={styles.badge}>Coming soon</span></div><h3>{subject.name}</h3><p>{subject.desc}</p></div>;
+      if (subject.soon) return <div key={subject.id} className={`${styles.tile} ${styles.soon}`} style={tint}><div className={styles.tileTop}><span className={styles.glyph} aria-hidden="true">{subject.icon}</span><span className={styles.badge}>Locked · coming soon</span></div><h3>{subject.name}</h3><p>{subject.desc}</p></div>;
       const code = subjectCode(course);
       return <Link key={subject.id} className={styles.tile} style={tint} href={studyHref(course)}>
         <div className={styles.tileTop}><span className={styles.glyph} aria-hidden="true">{subject.icon}</span><span className={`${styles.badge} ${isVerified(course) ? styles.free : ""}`}>{isVerified(course) ? "Published syllabus" : "Illustrative preview"}</span></div>
@@ -223,7 +218,10 @@ function PracticalView({ kind }: { kind: PracticalKind }) {
 
 /** Picks the deepest valid step for a study target; unknown parts fall back to the step above. */
 export function StudyView({ target: requested, preferredBoard, lockBoard = false }: { target: StudyTarget; preferredBoard?: string; lockBoard?: boolean }) {
-  if (requested.practical && isPracticalKind(requested.practical)) return <PracticalView kind={requested.practical} />;
+  // A no-board package the student made or chose has no board, level or course: it is studied on its own.
+  if (requested.package) return <PackageScreens target={requested} />;
+  // The two practicals are Physics: they stay closed while Physics is locked.
+  if (requested.practical && isPracticalKind(requested.practical) && !getSubject("physics")?.soon) return <PracticalView kind={requested.practical} />;
   const preferred = preferredBoard ? getBoard(preferredBoard) : undefined;
   // Students and parents who chose a board at registration only see that board's levels and subjects;
   // any other board in the address is replaced with theirs (they change it in Settings).
@@ -241,11 +239,14 @@ export function StudyView({ target: requested, preferredBoard, lockBoard = false
 
 function StudyStep({ target }: { target: StudyTarget }) {
   const board = target.board ? getBoard(target.board) : undefined;
-  if (!board) return <BoardList />;
+  if (!board) return target.view === "buy" ? <NoBoardBuy /> : <BoardList />;
   const level = target.level ? getLevel(board.id, target.level) : undefined;
   if (!level) return <BoardView board={board} />;
   const course = { board: board.id, level: level.id, subject: target.subject ?? "" };
   if (!target.subject || !isCourse(course)) return <LevelView board={board} level={level} />;
+  // Chemistry and Physics have their own syllabus trees, lessons and question sets (content/<subject>).
+  const syllabus = getStudySyllabus(course.subject, board.id, level.id);
+  if (syllabus) return <CourseScreens course={course} syllabus={syllabus} target={target} />;
   if (target.view === "papers") return <PapersView course={course} />;
   if (target.topic) return <TopicView course={course} slug={target.topic} />;
   return <CourseView course={course} />;

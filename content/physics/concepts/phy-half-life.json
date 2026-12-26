@@ -1,0 +1,394 @@
+{
+  "id": "phy-half-life",
+  "title": "Half-life",
+  "level": "igcse",
+  "summary": "Define half-life, read it from decay data or a graph, calculate the activity or amount remaining after a number of half-lives, and choose a source for a job from its half-life.",
+  "sections": [
+    {
+      "heading": "What half-life means",
+      "body": "Because decay is random, you can never say when a single nucleus will decay. But a large sample behaves in a very regular way. For any radioactive isotope there is a fixed time in which half of the unstable nuclei in a sample will decay. This is the **half-life**, symbol T½.\n\n**Half-life is the time taken for the number of undecayed nuclei of the isotope in a sample to halve.** Because the activity (the number of decays per second) is proportional to the number of undecayed nuclei, the same time is the time for the activity, or the corrected count rate, to halve. Activity is measured in **becquerel (Bq)**: 1 Bq is one decay per second.\n\nThe half-life is a fixed property of each isotope. It does not depend on how much of the isotope there is, on temperature or on whether the isotope is in a compound. The values are very different: about 0.3 millionths of a second for polonium-212, 6.0 hours for technetium-99m, 8.0 days for iodine-131, 5.3 years for cobalt-60, 5730 years for carbon-14 and 4.5 billion years for uranium-238.\n\nHalf-life is a statistical idea. For a billion nuclei, about half will have decayed after one half-life. For a sample of only four nuclei, there is no guarantee that exactly two will have decayed."
+    },
+    {
+      "heading": "Decay curves",
+      "body": "If you plot the activity or corrected count rate of a sample against time, you get a curve that falls steeply at first and then flattens out. In each equal interval of one half-life, the value halves. So if the count rate is 800 counts per minute at the start, it is 400 after one half-life, 200 after two, 100 after three, and so on. The curve gets closer and closer to zero but, for a sample with many nuclei, never quite reaches it.\n\nTo find the half-life from a graph or a table:\n\n- Take a starting value, for example 800 counts per minute.\n- Find the time at which it has fallen to half, 400 counts per minute, and subtract the starting time.\n- Repeat from another starting point, for example from 400 to 200, and check that you get the same answer, or take a mean.\n\nIf you are given a table, look for the time that it takes the value to halve. The same time will pass again when it halves for the second time, and so on. If the time to halve is not constant, there is a mistake in the data or the background has not been removed."
+    },
+    {
+      "heading": "Calculating with half-lives",
+      "body": "After each half-life the amount left is halved again, so after n half-lives:\n\n**fraction remaining = (½)ⁿ = 1 ÷ 2ⁿ**\n\n**remaining activity = initial activity ÷ 2ⁿ**\n\nHere n is the number of half-lives that have passed:\n\n**n = time passed ÷ half-life**\n\nThe fractions for the first few half-lives are worth knowing: after 1 half-life ½ remains, after 2 it is ¼, after 3 it is ⅛, after 4 it is 1/16 and after 5 it is 1/32. To use them:\n\n- Find n by dividing the total time by the half-life. Make sure that both are in the same unit.\n- Halve the starting value n times, or divide by 2ⁿ.\n\nThe same method also works in reverse. If the activity falls from 960 Bq to 120 Bq, find how many halvings that takes (960 → 480 → 240 → 120 is three), and divide the total time by 3 to find the half-life. The method applies to the mass of the radioactive isotope remaining, the number of undecayed nuclei and the activity, but it does not apply to the mass of the whole sample, because the decay products are still there."
+    },
+    {
+      "heading": "Allowing for background",
+      "body": "A counter measures the source and the background together. Half-life applies only to the source, so the background must be subtracted from each reading first. Suppose the background is 12 counts per minute and the counter reads 252 at the start. The corrected count rate is 240. After one half-life the corrected count rate is 120, and the counter will read 120 + 12 = 132, not 126. If you halve the raw reading you get the wrong half-life, because the background does not halve.\n\nThis is also why a count rate measured over a long time never falls below the background reading. When a decay curve is plotted from raw data, it levels off at the background instead of reaching zero. Subtract the background first, and the corrected values will keep halving.\n\nBecause decay is random, the readings of a count rate vary. For the best result, count for a long enough time at each point, or take repeats and use the mean, before plotting the graph.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Why half-life decides how a source is used",
+      "body": "The half-life of an isotope fits it for some jobs and rules it out for others.\n\n- **Carbon dating.** Living things take in carbon, including a tiny constant proportion of radioactive carbon-14, from the air and food. It is replaced as fast as it decays. When the organism dies it stops taking in carbon, and the carbon-14 decays with a half-life of 5730 years. The activity per gram of carbon in a wooden object is compared with that of living wood. If it is one quarter, two half-lives have passed and the object is about 11 500 years old. The method works for objects up to about 50 000 years old; after that there is too little carbon-14 to measure.\n- **Medical tracers.** A gamma emitter such as technetium-99m, with a half-life of 6.0 hours, is injected and followed with a gamma camera. It lasts long enough to take the images, and its activity falls quickly, so the dose to the patient is kept small.\n- **Smoke alarms.** The alpha source americium-241 has a half-life of 432 years, so its output stays almost constant for the life of the alarm.\n- **Waste.** An isotope with a long half-life remains radioactive for thousands of years, so waste needs long-term storage. An isotope with a short half-life is very active at first but becomes safe much sooner.\n\nIn general, a source needs a half-life long enough for the job but short enough not to stay dangerous when the job is finished.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Activity after several half-lives",
+      "problem": "A radioactive source has a half-life of 12 hours and a corrected count rate of 640 counts per minute. What is its corrected count rate after 2.0 days?",
+      "steps": [
+        "Time = 2.0 days = 48 hours",
+        "Number of half-lives n = 48 ÷ 12 = 4",
+        "Halving four times: 640 → 320 → 160 → 80 → 40",
+        "Check using the fraction: 640 ÷ 2⁴ = 640 ÷ 16 = 40"
+      ],
+      "answer": "40 counts per minute"
+    },
+    {
+      "title": "Finding the half-life from data",
+      "problem": "A sample has an activity of 960 Bq. After 36 minutes the activity is 120 Bq. Calculate the half-life.",
+      "steps": [
+        "Halvings: 960 → 480 → 240 → 120, so n = 3",
+        "Half-life = total time ÷ n = 36 ÷ 3",
+        "Half-life = 12 minutes"
+      ],
+      "answer": "12 minutes"
+    },
+    {
+      "title": "Allowing for background",
+      "problem": "The background count rate is 12 counts per minute. A source gives a count rate of 252 counts per minute and has a half-life of 8.0 days. What count rate would the counter read after 24 days?",
+      "steps": [
+        "Corrected count rate now = 252 − 12 = 240 counts per minute",
+        "n = 24 ÷ 8.0 = 3, so the corrected count rate = 240 ÷ 2³ = 240 ÷ 8 = 30 counts per minute",
+        "The counter reads the source and the background: 30 + 12 = 42 counts per minute"
+      ],
+      "answer": "42 counts per minute"
+    }
+  ],
+  "mistakes": [
+    "After two half-lives all of the sample has decayed. → After one half-life half is left, and after two half-lives a quarter is left. The amount keeps halving and never quite reaches zero.",
+    "Half-life is the time for the whole sample to decay, divided by two. → It is the time for the number of undecayed nuclei, or the activity, to halve once, starting from any amount.",
+    "A hotter or larger sample has a shorter half-life. → Half-life is a fixed property of the isotope. It does not change with temperature, pressure, chemical state or the amount of sample.",
+    "Using the raw count rate to find the half-life. → Subtract the background first. The background does not halve, so the raw readings will give a wrong value.",
+    "Working out n by multiplying the time by the half-life. → n = time ÷ half-life, with both in the same unit. If the numbers are odd, the units probably do not match."
+  ],
+  "glossary": [
+    {
+      "term": "half-life",
+      "definition": "The time taken for the number of undecayed nuclei of a radioactive isotope in a sample to halve (so that the activity, or corrected count rate, also halves).",
+      "markScheme": "Say \"time for the number of undecayed nuclei (or the activity) to halve\". \"Half the time for the sample to decay\" loses the mark."
+    },
+    {
+      "term": "activity",
+      "definition": "The number of nuclei in a sample that decay per second, measured in becquerel (Bq).",
+      "markScheme": "Say \"decays per second\". \"Amount of radiation\" is too vague."
+    },
+    {
+      "term": "becquerel (Bq)",
+      "definition": "The unit of activity: one decay per second.",
+      "markScheme": "One decay (or one disintegration) per second. \"One count per second\" describes a count rate, which depends on the detector."
+    },
+    {
+      "term": "radioactive isotope (radioisotope)",
+      "definition": "An isotope with an unstable nucleus, which decays by emitting radiation.",
+      "markScheme": "Isotope AND unstable nucleus. \"A radioactive element\" is not enough for full marks."
+    },
+    {
+      "term": "carbon dating",
+      "definition": "A method of finding the age of an organic object by comparing the activity of its carbon-14 with that of living material, using the half-life of 5730 years.",
+      "markScheme": "Mention carbon-14, the fall in its activity after death and comparison with living material. Do not say that carbon is \"used up\"."
+    },
+    {
+      "term": "tracer",
+      "definition": "A radioactive isotope put into a system (for example a patient or a pipe) so that its radiation shows where it goes.",
+      "markScheme": "A small amount of radioactive isotope followed by a detector. A tracer must have a suitable half-life, so \"any radioactive source\" does not earn the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-half-life-01",
+      "type": "mcq",
+      "q": "Which is the best definition of the half-life of a radioactive isotope?",
+      "options": [
+        "the time taken for the number of undecayed nuclei of the isotope in a sample to halve",
+        "half of the time taken for all the nuclei in a sample to decay",
+        "the time taken for the measured count rate, including background, to halve",
+        "the time taken for the nuclei in a sample to lose half of their energy"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Half-life is the time for the number of undecayed nuclei (and so the activity) to fall to half. A sample never fully decays in a fixed time, so the \"half of the time for all to decay\" option has no meaning. The count rate including background does not halve, because the background stays the same."
+    },
+    {
+      "id": "phy-half-life-02",
+      "type": "mcq",
+      "q": "What fraction of the original radioactive nuclei is left after three half-lives?",
+      "options": [
+        "1/6",
+        "1/8",
+        "1/4",
+        "1/16"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The amount is halved three times: ½ × ½ × ½ = ⅛. Choosing 1/6 comes from multiplying 2 by 3 instead of using 2 three times, and 1/4 or 1/16 count one half-life too few or too many."
+    },
+    {
+      "id": "phy-half-life-03",
+      "type": "mcq",
+      "q": "A hospital needs a source to follow blood flow through a patient. Which source is the most suitable?",
+      "options": [
+        "an alpha emitter with a half-life of 5 years",
+        "a gamma emitter with a half-life of 5000 years",
+        "a gamma emitter with a half-life of 6 hours",
+        "a beta emitter with a half-life of 30 seconds"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Gamma radiation can pass out of the body to a detector, and a half-life of hours lasts long enough for the scan but soon becomes harmless. Alpha cannot leave the body and would cause damage, a half-life of 5000 years would leave the patient radioactive for a very long time, and 30 seconds is too short to inject and image.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-half-life-04",
+      "type": "mcq",
+      "q": "A radioactive isotope has a half-life of 10 minutes. A sample contains exactly 4 nuclei at the start. Which statement is the most accurate?",
+      "options": [
+        "exactly 2 will remain after 10 minutes",
+        "all 4 will have decayed after 20 minutes",
+        "exactly 1 will remain after 20 minutes",
+        "it is not possible to say how many will remain after 10 minutes, but on average about 2 would"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Half-life describes the average behaviour of a very large number of nuclei. For only 4 nuclei, each decays at a random time, so there can be 0, 1, 2, 3 or 4 left. Choosing \"exactly 2\" treats half-life as a certainty."
+    },
+    {
+      "id": "phy-half-life-05",
+      "type": "numeric",
+      "q": "A radioactive isotope has a half-life of 6.0 hours. A sample has an activity of 800 Bq. Calculate its activity after 18 hours.",
+      "answer": 100.0,
+      "unit": "Bq",
+      "tolerance": 0.01,
+      "working": [
+        "Number of half-lives n = 18 ÷ 6.0 = 3",
+        "Activity = 800 ÷ 2³ = 800 ÷ 8",
+        "Activity = 100 Bq"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many half-lives are in 18 hours?",
+        "Halve the activity that many times."
+      ],
+      "why": "18 hours is three half-lives, so the activity is halved three times: 800 → 400 → 200 → 100 Bq. Dividing by 3 instead of halving three times gives 267 Bq, which confuses the number of half-lives with the divisor."
+    },
+    {
+      "id": "phy-half-life-06",
+      "type": "numeric",
+      "q": "The corrected count rate from a source falls from 1200 counts per minute to 75 counts per minute in 20 days. Calculate the half-life of the source in days.",
+      "answer": 5.0,
+      "unit": "days",
+      "units": [
+        "day",
+        "d"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Halvings: 1200 → 600 → 300 → 150 → 75, so n = 4",
+        "Half-life = 20 ÷ 4",
+        "Half-life = 5.0 days"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many times must 1200 be halved to reach 75?",
+        "Divide the total time by the number of half-lives."
+      ],
+      "why": "The count rate halves four times (1200 ÷ 75 = 16 = 2⁴), so there are 4 half-lives in 20 days. Dividing 20 by 16 gives 1.25 days, which uses the ratio of the count rates instead of the number of halvings."
+    },
+    {
+      "id": "phy-half-life-07",
+      "type": "numeric",
+      "q": "A sample contains 64 g of a radioactive isotope with a half-life of 4.0 years. Calculate the mass of the isotope that is left undecayed after 12 years.",
+      "answer": 8.0,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Number of half-lives n = 12 ÷ 4.0 = 3",
+        "Mass remaining = 64 ÷ 2³ = 64 ÷ 8",
+        "Mass remaining = 8.0 g"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the number of half-lives first."
+      ],
+      "why": "12 years is three half-lives, so the mass of the isotope is halved three times: 64 → 32 → 16 → 8.0 g."
+    },
+    {
+      "id": "phy-half-life-08",
+      "type": "numeric",
+      "q": "A GM counter records a count rate of 252 counts per minute with a source nearby. The background count rate is 12 counts per minute. The source has a half-life of 8.0 days. Calculate the count rate the counter will record after 24 days, background included.",
+      "answer": 42.0,
+      "unit": "counts per minute",
+      "units": [
+        "counts/min",
+        "counts min⁻¹",
+        "count per minute",
+        "cpm"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Corrected count rate = 252 − 12 = 240 counts per minute",
+        "n = 24 ÷ 8.0 = 3, so corrected count rate = 240 ÷ 8 = 30 counts per minute",
+        "Count rate recorded = 30 + 12 = 42 counts per minute"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Remove the background before using half-lives.",
+        "Add the background back at the end."
+      ],
+      "why": "The half-life applies to the corrected count rate only. After three half-lives it is 30 counts per minute, and the counter also records the 12 counts per minute of background, giving 42. Halving 252 three times gives 31.5, which wrongly halves the background as well.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-half-life-09",
+      "type": "numeric",
+      "q": "Living wood has a corrected count rate from carbon-14 of 15.0 counts per minute for each gram of carbon. A wooden object has a corrected count rate of 3.75 counts per minute for each gram of carbon. The half-life of carbon-14 is 5730 years. Calculate the age of the object in years.",
+      "answer": 11460,
+      "unit": "years",
+      "units": [
+        "year",
+        "yr",
+        "y"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Fraction remaining = 3.75 ÷ 15.0 = ¼",
+        "¼ = (½)², so n = 2 half-lives",
+        "Age = 2 × 5730 = 11 460 years"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What fraction of the original activity is left?",
+        "How many halvings give that fraction?"
+      ],
+      "why": "The activity has fallen to a quarter, which is two halvings, so two half-lives of 5730 years have passed: about 11 500 years. Using one half-life (5730 years) confuses ½ with ¼."
+    },
+    {
+      "id": "phy-half-life-10",
+      "type": "short",
+      "q": "Technetium-99m, a gamma emitter with a half-life of 6.0 hours, is used as a medical tracer. Explain why these properties make it suitable.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Gamma radiation is penetrating, so it can pass out of the body and be detected outside by a camera.",
+          "any": [
+            "penetrat",
+            "pass out",
+            "leave the body",
+            "detected outside",
+            "gamma camera",
+            "outside the body"
+          ]
+        },
+        {
+          "text": "The half-life is long enough for the scan to be completed.",
+          "any": [
+            "long enough",
+            "enough time",
+            "time to scan",
+            "complete the scan",
+            "for the scan"
+          ]
+        },
+        {
+          "text": "The half-life is short, so the activity falls quickly and the patient receives only a small dose (and is not radioactive for long).",
+          "any": [
+            "short",
+            "falls quickly",
+            "small dose",
+            "low dose",
+            "decays quickly",
+            "not radioactive for long",
+            "safe quickly"
+          ]
+        }
+      ],
+      "model": "Gamma rays are penetrating, so they can leave the body and be detected outside it. A half-life of 6 hours is long enough to complete the scan, but short enough that the activity soon falls to a safe level, so the dose to the patient is small.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say why gamma (detected outside the body) and why this half-life (long enough to image, short enough to limit the dose). Alpha would not leave the body and a very long half-life would leave the patient radioactive.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-half-life-11",
+      "type": "short",
+      "q": "A student measures the corrected count rate of a source every few minutes and plots a graph of count rate against time. Describe how the half-life is found from the graph.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Subtract the background from the readings before plotting (so that the corrected count rate is used).",
+          "any": [
+            "subtract the background",
+            "minus the background",
+            "subtract background",
+            "remove the background",
+            "take away the background"
+          ]
+        },
+        {
+          "text": "Read the time taken for the count rate to fall from a chosen value to half of that value.",
+          "any": [
+            "fall to half",
+            "falls to half",
+            "drops to half",
+            "drop to half",
+            "halve",
+            "halves",
+            "halved"
+          ]
+        },
+        {
+          "text": "Repeat from a different starting value and take the mean of the half-lives.",
+          "any": [
+            "repeat",
+            "mean",
+            "average",
+            "second starting",
+            "another starting"
+          ]
+        }
+      ],
+      "model": "Subtract the background from every reading so that the plotted values are corrected count rates. Choose a count rate on the curve and read the time for it to fall to half of that value. Repeat for another starting point and take the mean of the results.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for using the corrected count rate, reading the time for a halving, and repeating for reliability. Reading the time for the count rate to reach zero is wrong, as the curve never reaches zero.",
+      "hints": [
+        "Which count rate should be plotted?",
+        "Choose any value and find half of it."
+      ]
+    }
+  ]
+}

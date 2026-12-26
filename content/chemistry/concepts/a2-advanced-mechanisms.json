@@ -1,0 +1,362 @@
+{
+  "id": "a2-advanced-mechanisms",
+  "title": "Nucleophilic substitution and addition mechanisms",
+  "level": "a2",
+  "summary": "Describe and compare the SN1, SN2 and nucleophilic addition mechanisms, use rate equations and stereochemistry to decide between them, and link them to nucleophilic acyl substitution.",
+  "sections": [
+    {
+      "heading": "Polar bonds, nucleophiles and two substitution mechanisms",
+      "body": "In a halogenoalkane the C–X bond is polar because the halogen is more electronegative than carbon, so the carbon carries a partial positive charge (δ+). A **nucleophile** is a species with a lone pair of electrons that it donates to an electron-poor carbon: OH⁻, CN⁻, NH₃ and H₂O are the common ones. Curly arrows show the movement of a pair of electrons, so each arrow starts at a lone pair or at a bond and finishes where the pair ends up.\n\nHalogenoalkanes are classed by the number of carbon atoms attached to the carbon that carries the halogen. A **primary** halogenoalkane, RCH₂X, has one; a **secondary**, R₂CHX, has two; a **tertiary**, R₃CX, has three. This class decides which of two mechanisms operates.\n\nThe names are SN1 and SN2. S means substitution and N means nucleophilic. The number is the number of species taking part in the **rate-determining step** (the slowest step, which controls the rate). It is an experimental fact found from the rate equation, not the number of steps in the mechanism. The overall equation can be identical for both: RBr + OH⁻ → ROH + Br⁻. What differs is the pathway, and that shows in the rate equation, in the stereochemistry and in which halogenoalkanes react quickly."
+    },
+    {
+      "heading": "The SN2 mechanism",
+      "body": "SN2 happens in **one step**. The nucleophile attacks the δ+ carbon from the side directly opposite the leaving group (the back), while the C–X bond breaks at the same moment. Two curly arrows describe it for 1-bromopropane and hydroxide: one from a lone pair on the oxygen of OH⁻ to the carbon, and one from the C–Br bond to the bromine atom, which leaves as Br⁻.\n\nThere is no intermediate. In the **transition state**, drawn in square brackets with the overall charge outside, the carbon is partly bonded to both the incoming OH and the outgoing Br (shown as dashed bonds) while its other three groups lie in a flattened plane.\n\nBoth the halogenoalkane and the nucleophile are involved in the slowest (and only) step, so the rate equation is **rate = k[RX][Nu⁻]**: first order in each reactant and second order overall.\n\nBecause the nucleophile arrives from the back and the leaving group departs from the front, the three other groups are pushed through to the opposite side, like an umbrella blowing inside out. This is **inversion of configuration**. A single enantiomer of the halogenoalkane gives a single enantiomer of the product with the groups arranged as a mirror image of the original, so optical activity is kept. (Whether the measured sign changes from + to − depends on the compound and has to be measured.)\n\nSN2 is fastest for primary halogenoalkanes because they have few bulky groups in the way of the back-side attack. Tertiary halogenoalkanes are so crowded around the carbon that the nucleophile cannot get close enough."
+    },
+    {
+      "heading": "The SN1 mechanism",
+      "body": "SN1 happens in **two steps**. In step 1, the C–X bond breaks heterolytically: both bonding electrons go to the halogen, forming X⁻ and a **carbocation**. For 2-bromo-2-methylpropane, (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻. This step is slow and involves only the halogenoalkane, so it is the rate-determining step. In step 2, a nucleophile uses a lone pair to attack the positive carbon: (CH₃)₃C⁺ + OH⁻ → (CH₃)₃COH. This step is fast.\n\nOnly the halogenoalkane is in the slow step, so **rate = k[RX]**: first order in the halogenoalkane and **zero order** in the nucleophile. Doubling the concentration of OH⁻ makes no difference to the rate, because OH⁻ is not involved until after the rate-determining step. If water is the nucleophile, the product of step 2 is an oxonium ion, R–OH₂⁺, which then loses H⁺ to give the alcohol.\n\nA carbocation is trigonal planar around the positive carbon, so the nucleophile can attack from either face with equal chance. If the halogenoalkane starts as one pure enantiomer, the product is therefore a **racemic mixture** and optical activity is lost.\n\nTertiary halogenoalkanes react by SN1 for two reasons. Alkyl groups push electron density towards the positive carbon (the positive inductive effect), which stabilises a tertiary carbocation far more than a secondary or primary one. And the bulky alkyl groups block the SN2 back-side attack, so the one-step route is closed."
+    },
+    {
+      "heading": "Choosing the mechanism and comparing rates",
+      "body": "Use the class of the halogenoalkane as the first guide:\n\n- Primary: SN2, with a second-order rate equation and inversion.\n- Tertiary: SN1, with a first-order rate equation and a racemic product.\n- Secondary: both can occur. A strong nucleophile at high concentration favours SN2; a weak nucleophile in a polar solvent such as water or ethanol, which can stabilise the carbocation and halide ions, favours SN1.\n\nThe halogen matters too, and in both mechanisms the C–X bond breaks in or before the rate-determining step. The rate of hydrolysis follows **iodo > bromo > chloro**. This is the opposite order to bond polarity (C–Cl is the most polar), so bond polarity is not what controls the rate. Bond strength is: the average bond enthalpies fall from about 340 kJ mol⁻¹ for C–Cl to about 280 for C–Br and about 240 for C–I, so the weakest bond breaks most easily.\n\nA simple experiment shows this. Equal amounts of 1-chlorobutane, 1-bromobutane and 1-iodobutane are warmed with aqueous silver nitrate in ethanol (ethanol is the solvent because halogenoalkanes do not dissolve in water). The halide ion released forms a precipitate with Ag⁺ and the time for it to appear is measured. Yellow silver iodide appears first, then cream silver bromide, and white silver chloride last.\n\nRate data are the way to prove a mechanism. If the rate is unchanged when [OH⁻] is doubled, the nucleophile is not in the rate-determining step and the mechanism is SN1. If the rate doubles, it is first order in OH⁻ and the mechanism is SN2. Hot ethanolic hydroxide can also remove HX to form an alkene (elimination), which competes with substitution; the conditions are chosen to favour the product wanted."
+    },
+    {
+      "heading": "Nucleophilic addition to aldehydes and ketones",
+      "body": "The C=O group is polar: oxygen is more electronegative, so the carbon is δ+ and attracts nucleophiles. Unlike a C=C bond, which is attacked by electrophiles, C=O is attacked by nucleophiles and the π bond breaks to give an addition product.\n\n**Hydrogen cyanide** adds to aldehydes and ketones to give hydroxynitriles. The reagent is usually KCN with dilute acid (supplying HCN with a ready supply of CN⁻) at room temperature, in a fume cupboard because HCN and cyanides are very toxic. HCN is a weak acid, so on its own it gives very little CN⁻ and the reaction is slow. A little cyanide ion speeds it up, but too much acid removes CN⁻ by converting it back to HCN, so a slightly acidic buffered mixture works best.\n\nThe mechanism has two steps:\n\n- Step 1: the lone pair on the carbon of CN⁻ attacks the δ+ carbonyl carbon. The C=O π bond breaks and its pair moves onto oxygen, giving an anionic intermediate with O⁻.\n- Step 2: the O⁻ takes H⁺ from an HCN (or water) molecule, forming the hydroxynitrile and, when it is HCN that gave up H⁺, regenerating CN⁻.\n\nEthanal gives 2-hydroxypropanenitrile, CH₃CH(OH)CN; propanone gives 2-hydroxy-2-methylpropanenitrile. The nitrile carbon is carbon 1 in the name. The carbonyl carbon is planar, so with an aldehyde or an unsymmetrical ketone the product is a **racemic mixture**. The product is useful because the carbon chain is lengthened by one carbon: refluxing with dilute acid turns the nitrile into a carboxylic acid (2-hydroxypropanoic acid from ethanal), and LiAlH₄ in dry ether reduces it to an amine.\n\nAldehydes react faster than ketones. A ketone has two electron-donating alkyl groups, which reduce the δ+ charge on the carbonyl carbon, and they also crowd the carbon so that the nucleophile has more difficulty reaching it."
+    },
+    {
+      "heading": "Nucleophilic acyl substitution and the three mechanisms compared",
+      "body": "Acyl chlorides, acid anhydrides, esters and amides all have a carbonyl group attached to a group that can leave (Cl⁻, RCOO⁻, RO⁻ or NH₂⁻). A nucleophile first adds to the δ+ carbonyl carbon, just as in an aldehyde, giving a tetrahedral intermediate. Because this intermediate holds a good enough leaving group, the C=O is then re-formed and the leaving group is expelled. This is **addition–elimination**, and the overall change is substitution of the leaving group by the nucleophile. For ethanoyl chloride and water the nucleophile is H₂O, the leaving group is Cl⁻ and the products are ethanoic acid and HCl.\n\nAn aldehyde or ketone cannot do this. The only groups that could leave would be H⁻ or R⁻ (a hydride or carbanion), which are extremely poor leaving groups, so these reactions stop after the addition.\n\nReactivity falls in the order acyl chloride > acid anhydride > ester ≈ carboxylic acid > amide. It depends on how δ+ the carbon is and on how readily the group leaves; Cl⁻ is a very weak base and leaves very easily, whereas NH₂⁻ is a very strong base and hardly leaves at all. The detail of these reactions belongs with the carboxylic acid derivatives.\n\nSummary of the three mechanisms in this topic:\n\n- SN2: one step, a transition state, inversion, rate = k[RX][Nu⁻].\n- SN1: two steps, a planar carbocation, racemisation, rate = k[RX].\n- Addition–elimination at C=O: two steps with a tetrahedral intermediate, ends in substitution when there is a good leaving group; the nucleophile attacks a planar carbon, so it does not need a back-side approach."
+    }
+  ],
+  "worked": [
+    {
+      "title": "SN2 for 1-bromopropane and hydroxide, arrow by arrow",
+      "problem": "Describe the mechanism for the reaction of 1-bromopropane, CH₃CH₂CH₂Br, with aqueous sodium hydroxide, and state the rate equation.",
+      "steps": [
+        "1-Bromopropane is primary: the carbon with Br has only one other carbon attached, so there is little steric hindrance and SN2 is expected.",
+        "Curly arrow 1: from a lone pair on the oxygen of OH⁻ to the δ+ carbon of C–Br.",
+        "Curly arrow 2, at the same time: from the C–Br bond to the bromine atom, which leaves as Br⁻.",
+        "The transition state is [HO···CH₂(CH₂CH₃)···Br]⁻ with dashed partial bonds and the charge shown outside the brackets. There is no intermediate.",
+        "Product: propan-1-ol. Only OH⁻ and the halogenoalkane are in the single step, so rate = k[CH₃CH₂CH₂Br][OH⁻]."
+      ],
+      "answer": "CH₃CH₂CH₂OH by SN2; rate = k[CH₃CH₂CH₂Br][OH⁻]"
+    },
+    {
+      "title": "Deducing the mechanism from rate data",
+      "problem": "A halogenoalkane RBr reacts with aqueous OH⁻. Experiment 1: [RBr] = 0.010 mol dm⁻³, [OH⁻] = 0.10 mol dm⁻³, rate = 4.0 × 10⁻⁶ mol dm⁻³ s⁻¹. Experiment 2: [RBr] = 0.020, [OH⁻] = 0.10, rate = 8.0 × 10⁻⁶. Experiment 3: [RBr] = 0.020, [OH⁻] = 0.30, rate = 8.0 × 10⁻⁶. Deduce the rate equation, the value of k and the mechanism.",
+      "steps": [
+        "Experiments 1 and 2: [RBr] doubles with [OH⁻] constant and the rate doubles, so the reaction is first order in RBr.",
+        "Experiments 2 and 3: [OH⁻] is multiplied by 3 with [RBr] constant and the rate is unchanged, so it is zero order in OH⁻.",
+        "Rate = k[RBr]. Using experiment 1: k = 4.0 × 10⁻⁶ ÷ 0.010 = 4.0 × 10⁻⁴ s⁻¹.",
+        "OH⁻ is not in the rate-determining step, so the slow step is the ionisation of RBr to a carbocation: an SN1 mechanism. RBr is most likely a tertiary halogenoalkane."
+      ],
+      "answer": "Rate = k[RBr], k = 4.0 × 10⁻⁴ s⁻¹; SN1"
+    },
+    {
+      "title": "HCN and butanone",
+      "problem": "Butanone, CH₃COCH₂CH₃, reacts with KCN and dilute acid. Give the product, explain whether it is optically active, and say what happens on hydrolysis.",
+      "steps": [
+        "CN⁻ attacks the δ+ carbonyl carbon; the C=O π electrons move onto oxygen, giving CH₃C(O⁻)(CN)CH₂CH₃.",
+        "O⁻ takes H⁺ from HCN: the product is CH₃C(OH)(CN)CH₂CH₃, 2-hydroxy-2-methylbutanenitrile.",
+        "The new carbon has OH, CN, CH₃ and CH₂CH₃, all different, so it is chiral. The C=O carbon was planar, so CN⁻ attacked both faces equally: a racemic mixture forms and there is no optical activity.",
+        "Refluxing with dilute HCl hydrolyses the nitrile group to COOH, giving 2-hydroxy-2-methylbutanoic acid."
+      ],
+      "answer": "2-hydroxy-2-methylbutanenitrile, racemic, hydrolysed to 2-hydroxy-2-methylbutanoic acid"
+    }
+  ],
+  "mistakes": [
+    "Thinking SN1 has one step and SN2 has two because of the number of species in the rate equation. → SN1 has two steps (slow ionisation, then fast attack) and SN2 has one step. The number in the name is the number of species in the rate-determining step.",
+    "Saying a tertiary halogenoalkane reacts by SN2 because it is the most crowded or most polar. → Crowding blocks the back-side attack, so tertiary compounds react by SN1 through a carbocation stabilised by three electron-donating alkyl groups. Primary halogenoalkanes use SN2.",
+    "Writing that SN2 gives a racemic mixture, or that SN1 keeps optical activity. → SN2 gives inversion and a single enantiomer from a single enantiomer. SN1 passes through a planar carbocation and gives a racemic mixture.",
+    "Explaining that C–Cl hydrolyses fastest because it is the most polar bond. → Rate depends on bond strength. C–I is the weakest bond and breaks most easily, so the order is iodo > bromo > chloro.",
+    "Starting the curly arrow at the negative charge or at the carbon instead of at the nucleophile's lone pair. → The arrow must start on the lone pair (or the bond that is breaking) and end on the atom that receives the electrons. In HCN addition the first arrow goes from the carbon of CN⁻ to the carbonyl carbon.",
+    "Starting HCN addition with H⁺ attacking the carbonyl carbon. → Carbonyl carbon is δ+ and is attacked by the nucleophile CN⁻ first. The proton is added to the O⁻ in the second step."
+  ],
+  "glossary": [
+    {
+      "term": "nucleophile",
+      "definition": "A species that donates a lone pair of electrons to an electron-deficient (δ+) carbon atom to form a new covalent bond.",
+      "markScheme": "Say 'electron pair donor' or 'donates a lone pair', and mention attack on a δ+ carbon. 'Attracted to positive charge' alone is not enough."
+    },
+    {
+      "term": "SN2 mechanism",
+      "definition": "Bimolecular nucleophilic substitution: a one-step mechanism in which the nucleophile attacks the carbon from the back as the leaving group departs, through a single transition state.",
+      "markScheme": "Mention one step, no intermediate, the rate depending on both reactants and back-side attack (inversion). Do not call the transition state an intermediate."
+    },
+    {
+      "term": "SN1 mechanism",
+      "definition": "Unimolecular nucleophilic substitution: a two-step mechanism in which the halogenoalkane first ionises to a carbocation and the nucleophile then attacks it.",
+      "markScheme": "Give two steps, slow ionisation first (rate-determining), planar carbocation intermediate, rate depends on [RX] only."
+    },
+    {
+      "term": "carbocation",
+      "definition": "An organic ion with a positively charged carbon atom that has only three bonds and is trigonal planar.",
+      "markScheme": "State 'positively charged carbon with three bonds'. Tertiary carbocations are stabilised by the positive inductive effect of three alkyl groups."
+    },
+    {
+      "term": "rate-determining step",
+      "definition": "The slowest step in a reaction mechanism, which controls the overall rate of reaction.",
+      "markScheme": "Say 'slowest step' and that species in it appear in the rate equation. 'The first step' is not correct in general."
+    },
+    {
+      "term": "nucleophilic addition",
+      "definition": "A reaction in which a nucleophile adds to a polar double bond such as C=O, breaking the π bond without losing any group from the molecule.",
+      "markScheme": "Say the nucleophile attacks the δ+ carbon of C=O and the π bond breaks. In 'addition' no atom or group is lost."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-advanced-mechanisms-01",
+      "type": "mcq",
+      "q": "Which mechanism is expected when 1-bromobutane is heated under reflux with aqueous sodium hydroxide?",
+      "options": [
+        "SN1, with a carbocation intermediate",
+        "SN2, in a single step through a transition state",
+        "Electrophilic addition",
+        "Free-radical substitution"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "1-Bromobutane is a primary halogenoalkane, so the carbon is not crowded and the nucleophile can attack from behind in one step. SN1 is the tempting wrong choice, but a primary carbocation is far too unstable to form. Electrophilic addition belongs to alkenes and free-radical substitution to alkanes with UV light."
+    },
+    {
+      "id": "a2-advanced-mechanisms-02",
+      "type": "mcq",
+      "q": "In the SN1 hydrolysis of 2-bromo-2-methylpropane, which step is the rate-determining step?",
+      "options": [
+        "The breaking of the C–Br bond to give a carbocation and a bromide ion",
+        "The attack of the hydroxide ion on the carbocation",
+        "The simultaneous breaking of C–Br and formation of C–O in one transition state",
+        "The loss of a proton from an oxonium ion"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In SN1 the slow step is ionisation of the halogenoalkane. The attack of OH⁻ on the carbocation is fast. The third option describes the single concerted step of SN2, which is the slip made by students who have not separated the two mechanisms."
+    },
+    {
+      "id": "a2-advanced-mechanisms-03",
+      "type": "mcq",
+      "q": "The hydrolysis of 2-bromo-2-methylpropane in aqueous sodium hydroxide is first order overall. Which rate equation fits?",
+      "options": [
+        "rate = k[RBr][OH⁻]",
+        "rate = k[OH⁻]",
+        "rate = k[RBr]",
+        "rate = k[RBr][OH⁻]²"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The tertiary halogenoalkane reacts by SN1 and the slow step involves only the halogenoalkane, so rate = k[RBr] and OH⁻ is zero order. Including [OH⁻] is the SN2 equation, which a student may choose simply because OH⁻ appears in the overall equation."
+    },
+    {
+      "id": "a2-advanced-mechanisms-04",
+      "type": "numeric",
+      "q": "1-Bromobutane reacts with aqueous NaOH with rate = k[C₄H₉Br][OH⁻]. In one experiment [C₄H₉Br] = 0.020 mol dm⁻³ and [OH⁻] = 0.050 mol dm⁻³, and the initial rate is 3.0 × 10⁻⁵ mol dm⁻³ s⁻¹. Calculate the initial rate at the same temperature when [C₄H₉Br] = 0.040 mol dm⁻³ and [OH⁻] = 0.15 mol dm⁻³. Give your answer in standard form in mol dm⁻³ s⁻¹ (for example 3.2e-5).",
+      "answer": 0.00018,
+      "unit": "mol dm⁻³ s⁻¹",
+      "units": [
+        "mol dm-3 s-1",
+        "mol/dm3/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "k = rate ÷ ([C₄H₉Br][OH⁻]) = 3.0 × 10⁻⁵ ÷ (0.020 × 0.050) = 3.0 × 10⁻² dm³ mol⁻¹ s⁻¹",
+        "New rate = 3.0 × 10⁻² × 0.040 × 0.15",
+        "New rate = 1.8 × 10⁻⁴ mol dm⁻³ s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Both concentrations appear in the rate equation, so the rate rises by 2 × 3 = 6 times: 6 × 3.0 × 10⁻⁵ = 1.8 × 10⁻⁴. Finding k first and substituting gives the same answer and also checks the units.",
+      "hints": [
+        "Find k from the first experiment.",
+        "Both concentrations are first order, so multiply the rate by each factor."
+      ]
+    },
+    {
+      "id": "a2-advanced-mechanisms-05",
+      "type": "mcq",
+      "q": "Which statement best explains why tertiary halogenoalkanes undergo SN1 rather than SN2 reactions?",
+      "options": [
+        "The alkyl groups are electron-withdrawing, so the carbon is strongly δ+ and is attacked immediately",
+        "The C–Br bond in a tertiary halogenoalkane is non-polar, so it can only break by ionisation",
+        "The halogen in a tertiary compound is a poorer leaving group, so it must leave in a separate first step",
+        "Three bulky alkyl groups block back-side attack, and their electron-donating effect stabilises the tertiary carbocation"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Steric hindrance closes the SN2 route and the positive inductive effect of three alkyl groups stabilises the carbocation, opening the SN1 route. Calling alkyl groups electron-withdrawing is the common slip; they donate electron density, which is why the carbocation is stable."
+    },
+    {
+      "id": "a2-advanced-mechanisms-06",
+      "type": "mcq",
+      "q": "A pure enantiomer of 2-bromobutane reacts with a high concentration of aqueous sodium hydroxide by an SN2 mechanism. What is formed?",
+      "options": [
+        "A racemic mixture of the two enantiomers of butan-2-ol",
+        "A single enantiomer of butan-2-ol whose groups are arranged as the mirror image of those in the halogenoalkane (inversion)",
+        "A single enantiomer of butan-2-ol with the same arrangement of groups as the halogenoalkane (retention)",
+        "Butan-1-ol, because OH⁻ attacks the least hindered carbon"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In SN2 the nucleophile attacks from the side opposite to the leaving group, so the arrangement of the groups is inverted and one enantiomer gives one enantiomer. A racemic mixture would come from an SN1 mechanism through a planar carbocation. Nucleophilic substitution replaces Br on the same carbon, so butan-1-ol cannot form."
+    },
+    {
+      "id": "a2-advanced-mechanisms-07",
+      "type": "short",
+      "q": "Describe the mechanism for the reaction of ethanal with hydrogen cyanide (in the presence of cyanide ions), naming the product.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The lone pair on the carbon of CN⁻ attacks the δ+ carbon of the C=O group (nucleophilic attack).",
+          "any": [
+            "lone pair",
+            "attacks the carbon",
+            "attack",
+            "nucleophile",
+            "δ+ carbon",
+            "delta"
+          ]
+        },
+        {
+          "text": "The C=O π bond breaks and the electrons move onto oxygen, forming an anionic intermediate (O⁻).",
+          "any": [
+            "intermediate",
+            "π bond",
+            "pi bond",
+            "o⁻",
+            "electrons move onto oxygen",
+            "moves to oxygen"
+          ]
+        },
+        {
+          "text": "The O⁻ takes H⁺ from HCN (or water), giving 2-hydroxypropanenitrile, CH₃CH(OH)CN.",
+          "any": [
+            "h⁺",
+            "proton",
+            "hcn",
+            "2-hydroxypropanenitrile",
+            "ch₃ch(oh)cn"
+          ]
+        }
+      ],
+      "model": "The lone pair on the carbon atom of CN⁻ attacks the δ+ carbon of the C=O group of ethanal, and the C=O π bond breaks, with its electrons moving onto the oxygen to form an O⁻ intermediate. The O⁻ then takes a proton from HCN (or water) to give 2-hydroxypropanenitrile, CH₃CH(OH)CN, and regenerate CN⁻.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Credit goes to a nucleophilic first step (the lone pair on carbon, not oxygen or nitrogen), the intermediate with O⁻ and the protonation of that O⁻. The slip to avoid is starting with H⁺ adding to the oxygen first.",
+      "hints": [
+        "Which species is the nucleophile?",
+        "Where do the C=O π electrons go?"
+      ]
+    },
+    {
+      "id": "a2-advanced-mechanisms-08",
+      "type": "short",
+      "q": "Explain why aldehydes are more reactive than ketones in nucleophilic addition.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The two alkyl groups in a ketone are electron-donating, so the carbonyl carbon is less δ+ than in an aldehyde (which has only one alkyl group).",
+          "any": [
+            "electron-donating",
+            "electron donating",
+            "inductive",
+            "less δ+",
+            "less positive",
+            "alkyl groups"
+          ]
+        },
+        {
+          "text": "The two alkyl groups in a ketone also hinder (crowd) the carbonyl carbon, making it harder for the nucleophile to attack.",
+          "any": [
+            "steric",
+            "hinder",
+            "crowd",
+            "bulky",
+            "in the way"
+          ]
+        }
+      ],
+      "model": "A ketone has two electron-donating alkyl groups on the carbonyl carbon, which reduce its δ+ charge, so it is less attractive to a nucleophile than an aldehyde, which has only one alkyl group and a hydrogen atom. The two alkyl groups of a ketone also give more steric hindrance, so it is harder for the nucleophile to approach.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two separate factors, electronic and steric, each earn a mark. Writing only that 'ketones are bigger' gets the steric mark but not the electronic one.",
+      "hints": [
+        "Think about the groups attached to the carbonyl carbon.",
+        "There is an electronic effect and a space effect."
+      ]
+    },
+    {
+      "id": "a2-advanced-mechanisms-09",
+      "type": "mcq",
+      "q": "Equal amounts of 1-chlorobutane, 1-bromobutane and 1-iodobutane are warmed with aqueous ethanolic silver nitrate. Which gives the order in which precipitates appear, earliest first, and the correct reason?",
+      "options": [
+        "Iodo, then bromo, then chloro, because the C–I bond is the weakest",
+        "Chloro, then bromo, then iodo, because the C–Cl bond is the most polar",
+        "Iodo, then bromo, then chloro, because iodine is the most electronegative halogen",
+        "All three at the same time, because all three form halide ions that precipitate with silver ions"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The rate depends on how easily the carbon–halogen bond breaks. C–I has the lowest bond enthalpy, so AgI appears first. C–Cl is the most polar bond, which tempts students to pick it, but polarity does not control the rate. Iodine is the least electronegative of the three halogens, so the third option has the right order for the wrong reason."
+    },
+    {
+      "id": "a2-advanced-mechanisms-10",
+      "type": "mcq",
+      "q": "Why does ethanoyl chloride undergo nucleophilic substitution with water, whereas propanone only undergoes nucleophilic addition with HCN?",
+      "options": [
+        "Propanone has no polar C=O group, so no nucleophile can attack it",
+        "Ethanoyl chloride is attacked by electrophiles and propanone by nucleophiles",
+        "The nucleophile in ethanoyl chloride attacks the chlorine atom, not the carbon",
+        "The tetrahedral intermediate from ethanoyl chloride can lose Cl⁻, a good leaving group, but the intermediate from propanone could only lose a hydride or carbanion, which are very poor leaving groups"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Both reactions begin with the nucleophile adding to the δ+ carbon of C=O. The difference is in the second step: Cl⁻ can leave and re-form C=O, giving substitution, whereas propanone has no group that can leave. Propanone's C=O is polar, which rules out the first option, and both compounds are attacked by nucleophiles."
+    },
+    {
+      "id": "a2-advanced-mechanisms-11",
+      "type": "numeric",
+      "q": "A tertiary halogenoalkane RBr is hydrolysed by aqueous sodium hydroxide by an SN1 mechanism, with rate = k[RBr] and k = 2.5 × 10⁻³ s⁻¹. Calculate the initial rate, in mol dm⁻³ s⁻¹, when [RBr] = 0.040 mol dm⁻³ and the hydroxide concentration has been doubled from 0.10 to 0.20 mol dm⁻³. Give your answer in standard form (for example 2.5e-6).",
+      "answer": 0.0001,
+      "unit": "mol dm⁻³ s⁻¹",
+      "units": [
+        "mol dm-3 s-1",
+        "mol/dm3/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "SN1: the rate equation contains only [RBr], so [OH⁻] has no effect",
+        "rate = k[RBr] = 2.5 × 10⁻³ × 0.040",
+        "rate = 1.0 × 10⁻⁴ mol dm⁻³ s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The hydroxide ion is not in the rate-determining step, so doubling its concentration changes nothing. A student who applies an SN2 equation would double the rate to 2.0 × 10⁻⁴.",
+      "hints": [
+        "Which species appear in the rate equation for SN1?"
+      ]
+    }
+  ]
+}

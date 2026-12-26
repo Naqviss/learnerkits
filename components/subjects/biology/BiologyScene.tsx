@@ -4,6 +4,7 @@ import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { heartRoute, organelles, transport, type Values } from "@/lib/simulations/biologyLabs/model";
+import { createMembraneModel } from "./membraneModel";
 import { loadSettings, renderProfile } from "@/lib/settings/storage";
 
 // BodyParts3D component IDs grouped by circulation step.
@@ -44,23 +45,55 @@ export function BiologyScene({slug,values,time,heart,onSelect}:{slug:string;valu
   function sphere(r:number,color:number,p:THREE.Vector3,parent:THREE.Object3D=scene,opacity=1){const o=mesh(new THREE.SphereGeometry(r,32,22),material(color,opacity),parent);o.position.copy(p);return o;}
   const selectable=new Map<THREE.Object3D,number>();let update=()=>{};
   if(slug==="animal-cell-3d"){
-   const cell=mesh(new THREE.SphereGeometry(4.2,56,38),material(0x7396c7,.18));cell.scale.set(1.2,.82,1);const inner=mesh(new THREE.SphereGeometry(4.05,48,32),material(0x6b7695,.12));inner.scale.copy(cell.scale);
-   const objects:THREE.Object3D[][]=organelles.map(()=>[]);
-   const nucleus=sphere(1.28,organelles[0].color,new THREE.Vector3(-.7,.35,0));objects[0].push(nucleus);sphere(.55,0xd8c9ee,new THREE.Vector3(-.85,.45,.6));
-   for(const p of [[2,.7,.4],[1.8,-1.25,-.6],[-2,-1,.6]]){const g=new THREE.CapsuleGeometry(.34,1.05,8,18),o=mesh(g,material(organelles[1].color));o.position.set(...p as [number,number,number]);o.rotation.z=Math.PI/2;o.rotation.y=p[0];objects[1].push(o);for(let i=-1;i<=1;i++){const fold=mesh(new THREE.TorusGeometry(.24,.035,8,22,Math.PI),material(0xf2c1a4),o);fold.position.y=i*.28;fold.rotation.x=Math.PI/2;}}
-   for(let i=0;i<5;i++){const g=mesh(new THREE.TorusGeometry(.7-i*.075,.07,10,34,Math.PI*1.45),material(organelles[2].color));g.position.set(.75,-.15+i*.18,.8);g.rotation.set(Math.PI/2,0,.3);objects[2].push(g);}
-   for(let i=0;i<28;i++){const p=new THREE.Vector3(Math.sin(i*5.1)*3.2,Math.cos(i*2.7)*2.2,Math.sin(i*3.3)*2.1),o=sphere(.075,organelles[3].color,p);objects[3].push(o);}
-   for(const p of [[-2,1.45,-.5],[2.4,-.45,.7],[.3,1.8,-1.1]])objects[4].push(sphere(.33,organelles[4].color,new THREE.Vector3(...p as [number,number,number])));
-   objects[5].push(cell);const baseScales=new Map<THREE.Object3D,THREE.Vector3>();objects.forEach((group,i)=>group.forEach(o=>{selectable.set(o,i);baseScales.set(o,o.scale.clone());}));
-   update=()=>{const selected=live.current.values.organelle;objects.forEach((group,i)=>group.forEach(o=>{const pulse=i===selected?1.08+Math.sin(performance.now()*.006)*.07:1;o.scale.copy(baseScales.get(o)!).multiplyScalar(pulse);if(o instanceof THREE.Mesh){const m=o.material as THREE.MeshStandardMaterial;m.emissive.setHex(i===selected?organelles[i].color:0);m.emissiveIntensity=i===selected?.35:0;}}));inner.rotation.y+=.001;};
+   const structureGroups:Record<string,number>={
+    "nuclear-envelope":0,nucleolus:0,chromatin:0,mitochondria:1,
+    "golgi-apparatus":2,ribosomes:3,lysosomes:4,"plasma-membrane":5,microvilli:5,
+   };
+   const parts: {material:THREE.MeshStandardMaterial; index:number}[]=[];
+   const cell=new THREE.Group();
+   scene.add(cell);
+   camera.position.set(7,8,13);
+   controls.minDistance=4;
+   controls.update();
+   controls.saveState();
+   new GLTFLoader().load("/models/biology/animal-cell.glb",({scene:organism})=>{
+    const bounds=new THREE.Box3().setFromObject(organism);
+    const diameter=bounds.getSize(new THREE.Vector3()).length();
+    organism.position.sub(bounds.getCenter(new THREE.Vector3()));
+    cell.scale.setScalar(15/diameter);
+    organism.traverse(node=>{
+     if(!(node instanceof THREE.Mesh))return;
+     const material=node.material as THREE.MeshStandardMaterial;
+     if(disposed){node.geometry.dispose();material.dispose();return;}
+     geos.add(node.geometry);
+     mats.add(material);
+     const index=structureGroups[node.userData.structureId??node.name];
+     if(index===undefined)return;
+     selectable.set(node,index);
+     parts.push({material,index});
+    });
+    if(!disposed)cell.add(organism);
+   },undefined,()=>{if(!disposed)setFailed(true);});
+   update=()=>{
+    for(const {material,index} of parts){
+     const highlighted=index===live.current.values.organelle;
+     material.emissive.copy(material.color);
+     material.emissiveIntensity=highlighted?.65:0;
+    }
+   };
   }else if(slug==="cell-membrane-transport"){
-   camera.position.set(8,4,12);const membrane=new THREE.Group();scene.add(membrane);
-   for(let row=0;row<2;row++)for(let i=0;i<15;i++)for(const side of [-1,1]){const x=-5+i*.72,z=-1.4+row*2.8;sphere(.16,0x8fb8ed,new THREE.Vector3(x,side*.58,z),membrane);const tail=mesh(new THREE.CylinderGeometry(.035,.035,.5,7),material(0xb99b79),membrane);tail.position.set(x,side*.28,z);}
-   const channel=mesh(new THREE.TorusGeometry(.5,.18,12,30),material(0xc398d5));channel.rotation.x=Math.PI/2;channel.scale.y=1.8;
+   camera.position.set(3.5,6,16);
+   controls.update();
+   controls.saveState();
+   const {model,proteinModels}=createMembraneModel();
+   model.traverse(node=>{
+    if(node instanceof THREE.Mesh){geos.add(node.geometry);mats.add(node.material);}
+   });
+   scene.add(model);
    const outside=Array.from({length:24},(_,i)=>sphere(.11,0xe4bb82,new THREE.Vector3(-4.5+(i%8)*1.25,1.5+(i%3)*.45,-1.6+Math.floor(i/8)*1.6)));
    const inside=Array.from({length:24},(_,i)=>sphere(.11,0x9ac3fa,new THREE.Vector3(-4.5+(i%8)*1.25,-1.5-(i%3)*.45,-1.6+Math.floor(i/8)*1.6)));
    const movers=Array.from({length:12},()=>sphere(.14,0xf0d39e,new THREE.Vector3()));
-   update=()=>{const {values:v,time:t}=live.current,m=transport(v);channel.scale.x=channel.scale.z=v.open?1:.35;outside.forEach((o,i)=>o.visible=i<Math.round(v.outside/100*24));inside.forEach((o,i)=>o.visible=i<Math.round(v.inside/100*24));movers.forEach((o,i)=>{o.visible=t>0&&m.valid;const p=(t*.12+i/12)%1,start=m.direction==="into cell"?2.3:-2.3,end=-start;o.position.set((i%4-1.5)*.35,start+(end-start)*p,(Math.floor(i/4)-1)*.45);});};
+   update=()=>{const {values:v,time:t}=live.current,m=transport(v);const protein=v.transport===2?2:v.transport===1&&v.molecule===1?1:0;proteinModels.forEach((model,i)=>model.visible=i===protein);outside.forEach((o,i)=>o.visible=i<Math.round(v.outside/100*24));inside.forEach((o,i)=>o.visible=i<Math.round(v.inside/100*24));movers.forEach((o,i)=>{o.visible=t>0&&m.valid;const p=(t*.12+i/12)%1,start=m.direction==="into cell"?2.3:-2.3,end=-start;o.position.set((v.transport===0?3.15:0)+(i%4-1.5)*.35,start+(end-start)*p,(Math.floor(i/4)-1)*.45);});};
   }else{
    camera.position.set(6,1,14);
    renderer.localClippingEnabled=true;

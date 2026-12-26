@@ -1,0 +1,377 @@
+{
+  "id": "phy-a2-photon-energy-momentum",
+  "title": "Photon momentum and the quantum nature of radiation",
+  "level": "a2",
+  "summary": "Use E = h f = h c ÷ λ and p = h ÷ λ for photons, convert between joules and electronvolts, calculate photon rates and radiation pressure, and explain where the wave model of light fails.",
+  "sections": [
+    {
+      "heading": "Energy comes in quanta: the photon",
+      "body": "Electromagnetic radiation is emitted and absorbed in packets of energy called **photons**. The energy of one photon is proportional to the frequency of the radiation:\n\n**E = h f = h c ÷ λ**\n\nwhere h is the **Planck constant**, 6.63 × 10⁻³⁴ J s, and the second form uses c = f λ for light in a vacuum. A photon of violet light has nearly twice the energy of a photon of red light, and an X-ray photon has thousands of times more. The energy is not shared out smoothly: the radiation is **quantised**, which means that only whole numbers of photons can be exchanged. At AS you used this in hf = φ + ½ m v² for the photoelectric effect. Each photon interacts with a single electron in an all-or-nothing way, and a photon that does not have enough energy cannot release the electron, however many of them arrive.\n\nThe intensity of a beam is linked to the photon rate. If a beam has power P and each photon has energy hf, the number of photons per second is\n\n**N ÷ t = P ÷ (h f) = P λ ÷ (h c)**\n\nIncreasing the intensity of a beam of fixed wavelength means more photons per second, not more energetic photons."
+    },
+    {
+      "heading": "The electronvolt and typical photon energies",
+      "body": "Photon energies in joules are tiny numbers, so atomic and nuclear physics use the **electronvolt**. One electronvolt is the kinetic energy gained by an electron accelerated through a potential difference of one volt, so\n\n**1 eV = 1.60 × 10⁻¹⁹ J**\n\nTo convert from joules to electronvolts, divide by 1.60 × 10⁻¹⁹. To convert from electronvolts to joules, multiply. A useful combination is hc = 1.99 × 10⁻²⁵ J m, which gives the handy form E ≈ 1240 ÷ λ in eV when λ is in nm. A photon of 620 nm light therefore has 2.0 eV.\n\nHere are typical values:\n\n- Radio waves of 100 MHz: about 4 × 10⁻⁷ eV, so billions of photons arrive for any detectable signal and the radiation looks smooth and wave-like.\n- Visible light: 1.8 eV (red, 700 nm) to 3.1 eV (violet, 400 nm).\n- Medical X-rays: 10 to 100 keV, enough to ionise atoms and to knock electrons out of molecules.\n\nThe larger the photon energy, the more the radiation behaves like particles and the harder the individual photons are to see as a wave."
+    },
+    {
+      "heading": "Photon momentum",
+      "body": "A photon has no mass, but it carries momentum. For a photon of wavelength λ,\n\n**p = h ÷ λ = E ÷ c**\n\nThe two forms are the same: substituting E = h c ÷ λ gives p = E ÷ c. A shorter wavelength means a larger momentum, so an X-ray photon carries much more than a photon of visible light. The photon's momentum is in its direction of travel, so it is a vector quantity and changes of direction matter.\n\nPhoton momentum is the reason that light can exert a force. When a photon is absorbed by a surface, its momentum is transferred to the surface. When a photon is reflected straight back, its momentum changes from +p to −p, so the surface receives 2p. By Newton's second law, the force on the surface is the rate of change of momentum of the photons. This is how a beam of light pushes on an object: a tiny effect for everyday sources, but measurable with a laser."
+    },
+    {
+      "heading": "Radiation pressure and force",
+      "body": "Consider a beam of power P which strikes a surface at right angles. The photon rate is N ÷ t = P ÷ (h f) and each photon has momentum h f ÷ c, so for a perfectly **absorbing** surface the force is\n\n**F = (N ÷ t) × p = P ÷ c**\n\nIf the surface is a perfect **reflector**, each photon's momentum change is doubled, so the force is **2P ÷ c**. Dividing by the area A, the **radiation pressure** is I ÷ c for absorption and 2I ÷ c for reflection, where I is the intensity of the beam in W m⁻².\n\nThe forces are small. Sunlight near the Earth has an intensity of about 1.4 kW m⁻², so the pressure on an absorbing surface is 1400 ÷ (3.00 × 10⁸) = 4.7 × 10⁻⁶ Pa. For a large, thin, very light **solar sail** the force still builds up, because it acts continuously with nothing to oppose it in space. Radiation pressure also helps to hold up the outer layers of massive stars, and in laser tweezers it holds tiny particles in a beam.\n\nThe wavelength does not appear in F = P ÷ c. Two beams of the same power exert the same force, one with many low-energy photons and the other with fewer high-energy ones."
+    },
+    {
+      "heading": "Where the wave model fails",
+      "body": "The wave model of light explains diffraction, interference and polarisation. It cannot explain the photoelectric effect. A wave model predicts that a bright enough light of any frequency would release electrons after a short build-up time, and that the electrons' kinetic energy would increase with intensity. Experiments find a **threshold frequency** below which no electrons are emitted whatever the intensity, almost immediate emission above it, and a maximum kinetic energy that depends on the frequency and not on the intensity. Only the photon model explains this.\n\nLine spectra are further evidence. Hot gases emit light only at certain wavelengths, so the atoms must exchange energy in quanta, and the photon energies equal differences between the fixed energy levels. The next lesson develops this.\n\nThis does not mean that photons are tiny bullets. A beam of light dim enough for photons to arrive one at a time still builds up an interference pattern on a screen. Light has both wave-like and particle-like behaviour. You choose the model which fits what is being observed: waves for propagation, diffraction and interference, photons for the energy exchange when light is emitted or absorbed. The same duality turns out to apply to electrons, which is the subject of the following lesson."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Photon energy and photon rate of a laser",
+      "problem": "A laser pointer emits 5.0 mW of green light of wavelength 532 nm. Calculate the energy of one photon in joules and in electronvolts, and the number of photons emitted each second. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "steps": [
+        "E = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (532 × 10⁻⁹)",
+        "E = 3.74 × 10⁻¹⁹ J",
+        "E in eV = 3.74 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 2.34 eV",
+        "Photons per second = P ÷ E = 5.0 × 10⁻³ ÷ 3.74 × 10⁻¹⁹",
+        "N ÷ t = 1.3 × 10¹⁶ s⁻¹"
+      ],
+      "answer": "E = 3.74 × 10⁻¹⁹ J = 2.34 eV; 1.3 × 10¹⁶ photons per second"
+    },
+    {
+      "title": "Force of the laser beam on a black card",
+      "problem": "The beam of the previous example is completely absorbed by a card at right angles to it. Calculate the momentum of one photon and the force on the card.",
+      "steps": [
+        "p = h ÷ λ = 6.63 × 10⁻³⁴ ÷ (532 × 10⁻⁹) = 1.25 × 10⁻²⁷ kg m s⁻¹",
+        "Force = photons per second × momentum of each = 1.34 × 10¹⁶ × 1.25 × 10⁻²⁷",
+        "F = 1.7 × 10⁻¹¹ N",
+        "Check with F = P ÷ c = 5.0 × 10⁻³ ÷ (3.00 × 10⁸) = 1.7 × 10⁻¹¹ N"
+      ],
+      "answer": "p = 1.25 × 10⁻²⁷ kg m s⁻¹; F = 1.7 × 10⁻¹¹ N"
+    }
+  ],
+  "mistakes": [
+    "A brighter beam of the same colour has more energetic photons. → The photon energy hf depends only on the frequency. A brighter beam has more photons per second, which means a greater power and a larger number of electrons released, but each photon carries the same energy.",
+    "Photons have no mass, so they cannot have momentum or exert a force. → Momentum for a photon is p = h ÷ λ = E ÷ c, not m v. A flux of photons transfers momentum when absorbed or reflected, and the rate of change of momentum is a force.",
+    "Converting eV to J by dividing by 1.60 × 10⁻¹⁹. → Multiply an energy in eV by 1.60 × 10⁻¹⁹ to get joules, and divide to go from joules to eV. A visible photon is about 3 × 10⁻¹⁹ J but about 2 eV, so the number in joules is the tiny one.",
+    "The radiation force on a mirror is the same as on a black surface. → A reflected photon reverses its momentum, from +p to −p, so the mirror receives twice the momentum per photon and feels double the force, 2P ÷ c.",
+    "Using the wavelength in nanometres in E = h c ÷ λ without converting. → Convert to metres (1 nm = 10⁻⁹ m) or the energy is out by a factor of 10⁹.",
+    "Light is either a wave or a stream of particles. → The wave model explains propagation, diffraction and interference. The photon model explains emission and absorption. Neither is complete alone, and both are needed."
+  ],
+  "glossary": [
+    {
+      "term": "photon",
+      "definition": "A quantum (packet) of electromagnetic radiation with energy E = h f and momentum p = h ÷ λ.",
+      "markScheme": "Give the energy as hf (or hc ÷ λ). \"A particle of light\" earns the mark only with the idea of a fixed quantum of energy."
+    },
+    {
+      "term": "Planck constant (h)",
+      "definition": "The constant which relates the energy of a photon to its frequency in E = h f; h = 6.63 × 10⁻³⁴ J s.",
+      "markScheme": "State E = h f or give the value and unit J s. The unit alone is not a definition."
+    },
+    {
+      "term": "quantisation",
+      "definition": "The restriction of a quantity, such as the energy exchanged by radiation, to certain discrete values which are whole-number multiples of a basic amount.",
+      "markScheme": "Say that energy is exchanged in discrete amounts (quanta); it cannot take any value."
+    },
+    {
+      "term": "electronvolt (eV)",
+      "definition": "The kinetic energy gained by an electron accelerated through a potential difference of 1 V; 1 eV = 1.60 × 10⁻¹⁹ J.",
+      "markScheme": "Mention an electron and a p.d. of 1 V and give the value in joules. Saying \"a unit of voltage\" loses the mark."
+    },
+    {
+      "term": "radiation pressure",
+      "definition": "The force per unit area exerted on a surface by the momentum transferred from absorbed or reflected radiation: I ÷ c for absorption and 2I ÷ c for reflection.",
+      "markScheme": "Link it to the change in momentum of the photons. Remember the factor of two for reflection."
+    },
+    {
+      "term": "threshold frequency",
+      "definition": "The minimum frequency of radiation that will release electrons from a metal surface; below it no electrons are emitted however intense the beam.",
+      "markScheme": "Say \"minimum frequency\" and the fact that intensity cannot compensate. Quoting a wavelength instead of a frequency is acceptable only if the maximum wavelength is mentioned."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-photon-energy-momentum-01",
+      "type": "mcq",
+      "q": "A photon of electromagnetic radiation has wavelength λ in a vacuum. Which expression gives the momentum of the photon? (h is the Planck constant and c is the speed of light.)",
+      "options": [
+        "h λ",
+        "h ÷ λ",
+        "h c ÷ λ",
+        "λ ÷ h"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "p = h ÷ λ, which is the same as E ÷ c. The expression h c ÷ λ is the energy of the photon, not its momentum. The photon has no mass so p = m v cannot be used."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-02",
+      "type": "mcq",
+      "q": "Photon X has a wavelength of 400 nm and photon Y has a wavelength of 800 nm. What is the ratio of the momentum of X to the momentum of Y?",
+      "options": [
+        "1 : 2",
+        "4 : 1",
+        "1 : 4",
+        "2 : 1"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "p = h ÷ λ, so momentum is inversely proportional to wavelength. X has half the wavelength so twice the momentum, 2 : 1. The 1 : 2 option is the inverse, which comes from taking p proportional to λ."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-03",
+      "type": "mcq",
+      "q": "The same laser beam is directed at right angles first at a perfectly absorbing black surface and then at a perfectly reflecting mirror. How does the force on the mirror compare with the force on the black surface?",
+      "options": [
+        "The same",
+        "Half as large",
+        "Twice as large",
+        "Four times as large"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Absorbed photons transfer momentum p. Reflected photons change momentum from +p to −p, a change of 2p, so the force doubles to 2P ÷ c. Choosing the same value ignores the reversal of the photon's momentum."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-04",
+      "type": "mcq",
+      "q": "Which observation about the photoelectric effect cannot be explained by a wave model of light?",
+      "options": [
+        "Electrons are emitted immediately at very low intensity if the frequency is above a certain value, and never below it, however intense the light",
+        "Light of the same frequency shows interference when it passes through two narrow slits",
+        "The photoelectric current is larger when a lamp is moved nearer to the metal",
+        "The light is plane polarised after passing through a polarising filter"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The immediate emission at low intensity and the sharp threshold frequency cannot be explained by a wave, which would be expected to build up energy over time at any frequency. Interference and polarisation are wave properties, and the current rising with intensity is consistent with both models, because more photons arrive each second."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-05",
+      "type": "numeric",
+      "q": "Calculate the energy in joules of a photon of light of wavelength 620 nm. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form.",
+      "answer": 3.208064516129032e-19,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = h c ÷ λ",
+        "E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (620 × 10⁻⁹)",
+        "E = 3.21 × 10⁻¹⁹ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, h, c and wavelength?",
+        "1 nm = 10⁻⁹ m."
+      ],
+      "why": "Convert the wavelength to metres first. Leaving it in nanometres gives an answer 10⁹ times too large."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-06",
+      "type": "numeric",
+      "q": "Ultraviolet radiation of frequency 1.2 × 10¹⁵ Hz is incident on a metal surface. Calculate the energy of a photon of this radiation in electronvolts. (h = 6.63 × 10⁻³⁴ J s, 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "answer": 4.9725,
+      "unit": "eV",
+      "units": [
+        "electronvolts"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = h f = 6.63 × 10⁻³⁴ × 1.2 × 10¹⁵",
+        "E = 7.96 × 10⁻¹⁹ J",
+        "E in eV = E ÷ (1.60 × 10⁻¹⁹)",
+        "E = 4.97 eV"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Calculate E = h f in joules first.",
+        "Convert the joules to eV by dividing."
+      ],
+      "why": "Find the energy in joules and divide by 1.60 × 10⁻¹⁹ J per eV. An answer of 7.96 × 10⁻¹⁹ would be in the wrong unit."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-07",
+      "type": "numeric",
+      "q": "A medical X-ray photon has an energy of 12.4 keV. Calculate the momentum of the photon. (c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J.) Give your answer in standard form in kg m s⁻¹.",
+      "answer": 6.613333333333333e-24,
+      "unit": "kg m s⁻¹",
+      "units": [
+        "N s",
+        "kg m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = 12.4 × 10³ × 1.60 × 10⁻¹⁹ = 1.984 × 10⁻¹⁵ J",
+        "For a photon p = E ÷ c",
+        "p = 1.984 × 10⁻¹⁵ ÷ (3.00 × 10⁸) = 6.61 × 10⁻²⁴ kg m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the energy and the momentum of a photon?",
+        "Convert keV to joules."
+      ],
+      "why": "A photon has p = E ÷ c, so the wavelength is not needed. The keV must be converted to J (× 10³ × 1.60 × 10⁻¹⁹) before dividing by c."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-08",
+      "type": "numeric",
+      "q": "A 60 W lamp converts 8.0 % of its power into visible light of mean wavelength 550 nm. Calculate the number of visible-light photons emitted each second. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form.",
+      "answer": 1.3273001508295627e+19,
+      "unit": "s⁻¹",
+      "units": [
+        "per second",
+        "/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Power in visible light = 0.080 × 60 = 4.8 W",
+        "Energy of one photon = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (550 × 10⁻⁹) = 3.62 × 10⁻¹⁹ J",
+        "Photons per second = 4.8 ÷ 3.62 × 10⁻¹⁹ = 1.33 × 10¹⁹ s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much of the 60 W is visible light?",
+        "Divide the power by the energy of one photon."
+      ],
+      "why": "Only the visible output counts, so take 8 % of the 60 W first. Then divide that power by the energy of one photon."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-09",
+      "type": "numeric",
+      "q": "A solar sail has an area of 25 m² and is a perfect reflector facing the Sun directly. The intensity of sunlight at the sail is 1.4 kW m⁻². Calculate the force of the sunlight on the sail in newtons. (c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form.",
+      "answer": 0.00023333333333333333,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Power striking the sail P = I A = 1400 × 25 = 3.5 × 10⁴ W",
+        "For a perfect reflector F = 2P ÷ c",
+        "F = (2 × 3.5 × 10⁴) ÷ (3.00 × 10⁸) = 2.33 × 10⁻⁴ N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the total power of the sunlight falling on the sail.",
+        "Is the force P ÷ c or 2P ÷ c for a reflecting sail?"
+      ],
+      "why": "The sail reflects, so the force is 2P ÷ c. An absorbing sail would feel half as much (1.17 × 10⁻⁴ N). Convert kW m⁻² to W m⁻² before multiplying by the area."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-10",
+      "type": "short",
+      "q": "A photon has no mass. Explain how a beam of light can nevertheless exert a force on a surface that absorbs it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Each photon has momentum p = h ÷ λ (= E ÷ c).",
+          "any": [
+            "h ÷ λ",
+            "h/λ",
+            "e ÷ c",
+            "e/c",
+            "momentum"
+          ]
+        },
+        {
+          "text": "When a photon is absorbed its momentum is transferred to the surface (the momentum of the photon changes).",
+          "any": [
+            "transferred",
+            "absorbed",
+            "change in momentum",
+            "changes",
+            "change of momentum",
+            "momentum is lost"
+          ]
+        },
+        {
+          "text": "Force is the rate of change of momentum, so a large number of photons per second gives a force.",
+          "any": [
+            "rate of change",
+            "per second",
+            "second law",
+            "newton",
+            "many photons",
+            "force"
+          ]
+        }
+      ],
+      "model": "Each photon carries momentum h ÷ λ. When photons are absorbed, their momentum is transferred to the surface. The force is the rate of change of momentum, so the photons arriving each second produce a force, P ÷ c for a beam of power P.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the momentum of a photon, the transfer on absorption, and force as rate of change of momentum. Saying that photons 'hit' the surface like billiard balls with no mention of momentum scores nothing."
+    },
+    {
+      "id": "phy-a2-photon-energy-momentum-11",
+      "type": "short",
+      "q": "Give one observation that supports the wave nature of light and one that supports the particle (photon) nature. State what conclusion you can draw from the two.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Wave nature: interference or diffraction (such as double-slit fringes), or polarisation.",
+          "any": [
+            "interference",
+            "diffraction",
+            "fringes",
+            "polaris",
+            "double slit",
+            "double-slit",
+            "young"
+          ]
+        },
+        {
+          "text": "Photon nature: the photoelectric effect (threshold frequency, instant emission, photon energy hf), or line spectra, or Compton scattering.",
+          "any": [
+            "photoelectric",
+            "threshold",
+            "line spectra",
+            "spectra",
+            "compton"
+          ]
+        },
+        {
+          "text": "Light shows both wave and particle behaviour (wave-particle duality); neither model alone is enough.",
+          "any": [
+            "both",
+            "duality",
+            "wave-particle",
+            "wave–particle",
+            "dual",
+            "neither"
+          ]
+        }
+      ],
+      "model": "Interference fringes from two slits support the wave nature. The photoelectric effect, with its threshold frequency and instant emission, supports the photon nature. Light therefore shows both wave and particle behaviour, and neither model on its own explains all its behaviour.",
+      "command": "discuss",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: a wave observation, a different particle observation, and the conclusion of duality. The two observations must be different phenomena, and the conclusion must say both models are needed."
+    }
+  ]
+}

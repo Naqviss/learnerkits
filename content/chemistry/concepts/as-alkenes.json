@@ -1,0 +1,365 @@
+{
+  "id": "as-alkenes",
+  "title": "Alkenes: electrophilic addition and oxidation",
+  "level": "as",
+  "summary": "Explain why alkenes are reactive, describe the mechanism of electrophilic addition, predict major and minor products using carbocation stability, and use bromine water and manganate(VII) reactions to test for and cleave C=C bonds.",
+  "sections": [
+    {
+      "heading": "The C=C bond makes alkenes reactive",
+      "body": "Alkenes are unsaturated hydrocarbons with the general formula CₙH₂ₙ. The C=C double bond consists of a sigma bond, formed by head-on overlap of orbitals between the two carbons, and a **pi bond**, formed by sideways overlap of p orbitals above and below the plane of the molecule. Each carbon in the double bond has three sigma bonds in one plane at about 120°, so the groups around the C=C are trigonal planar.\n\nThe pi bond is the source of the reactivity. It is weaker than a sigma bond (the C=C bond enthalpy, about 614 kJ mol⁻¹, is less than twice the C–C value of 347 kJ mol⁻¹) and, because it lies above and below the molecule, its electrons are exposed to any approaching species. This region of high electron density attracts **electrophiles**, which accept a pair of electrons from the pi bond.\n\nThe characteristic reaction is therefore **electrophilic addition**: the pi bond breaks, and two new sigma bonds form, one to each carbon. The product is saturated."
+    },
+    {
+      "heading": "Electrophilic addition of hydrogen halides",
+      "body": "Alkenes react with hydrogen halides such as HBr at room temperature. For ethene, the overall reaction is CH₂=CH₂ + HBr → CH₃CH₂Br.\n\nThe mechanism has two steps.\n\n- **Step 1.** The H–Br bond is polar, with a δ+ hydrogen and a δ− bromine. A curly arrow goes from the C=C pi bond to the δ+ hydrogen atom, and a second curly arrow goes from the H–Br bond to the bromine atom. The H–Br bond breaks heterolytically, forming a bromide ion, and the carbon that did not receive the hydrogen is left with a positive charge. The intermediate is a **carbocation**, CH₃CH₂⁺. This is the slow, rate-determining step.\n- **Step 2.** A lone pair on the bromide ion forms a new bond to the positively charged carbon: a curly arrow from the lone pair on Br⁻ to the carbon of the carbocation. The product is bromoethane.\n\nThe alkene is the electron-pair donor in the first step and the hydrogen halide is the electrophile, so the mechanism is called electrophilic addition. HI reacts faster than HBr, and HBr faster than HCl, because the H–X bond gets weaker down the group and breaks more easily. The reaction with a hydrogen halide is carried out at room temperature using the gas or a concentrated solution."
+    },
+    {
+      "heading": "Bromine and the bromine water test",
+      "body": "Bromine adds across a double bond at room temperature without any ultraviolet light, which distinguishes it from the substitution reaction of alkanes. Bromine is a non-polar molecule, but as it approaches an alkene the pi electrons repel the electrons in the Br–Br bond and **induce a dipole**, so that the nearer bromine atom becomes δ+.\n\n- **Step 1.** A curly arrow goes from the C=C pi bond to the nearer, δ+ bromine atom, and a second curly arrow goes from the Br–Br bond to the further bromine atom, which leaves as Br⁻. This gives a carbocation: CH₂Br–CH₂⁺.\n- **Step 2.** A curly arrow from a lone pair on Br⁻ to the carbocation forms the second C–Br bond. The product of ethene is 1,2-dibromoethane, CH₂BrCH₂Br.\n\nThe **bromine water test** for an alkene follows from this. Shake the sample with orange-brown bromine water. An alkene turns it **colourless** because the bromine is used up in the addition. An alkane leaves the mixture orange, because without UV light it does not react. The correct observation is 'orange to colourless'; the word 'clear' does not describe a colour change and is not accepted."
+    },
+    {
+      "heading": "Markovnikov: major and minor products",
+      "body": "When HBr adds to a symmetrical alkene such as ethene or but-2-ene, only one product is possible. With an unsymmetrical alkene such as propene there are two possible products, and one is formed in a larger amount.\n\n- **Major product**: 2-bromopropane, CH₃CHBrCH₃.\n- **Minor product**: 1-bromopropane, CH₃CH₂CH₂Br.\n\nThe explanation is in the carbocation. If the hydrogen adds to the CH₂ end, the positive charge is on the middle carbon, giving the **secondary carbocation** CH₃CH⁺CH₃. If the hydrogen adds to the middle carbon, the charge is on the end carbon, giving the **primary carbocation** CH₃CH₂CH₂⁺. Alkyl groups release electrons towards a positive carbon (the positive inductive effect), which spreads the charge and stabilises the ion. A carbocation with more alkyl groups is more stable, so the order is tertiary > secondary > primary. The more stable carbocation forms faster and leads to the major product.\n\nThis rule, usually called Markovnikov's rule, can be used as a shortcut: the hydrogen adds to the carbon of the double bond that already has more hydrogen atoms. In a full answer, always state the carbocation reason. 2-Methylpropene, (CH₃)₂C=CH₂, gives mainly 2-bromo-2-methylpropane, because the tertiary carbocation (CH₃)₃C⁺ is formed. But-1-ene gives mainly 2-bromobutane. The same ideas decide the major product of the hydration of propene, which is propan-2-ol."
+    },
+    {
+      "heading": "Oxidation with manganate(VII) and ozone",
+      "body": "Potassium manganate(VII) is a strong oxidising agent whose product depends on the conditions.\n\n**Cold, dilute potassium manganate(VII)** adds two OH groups across the double bond and gives a **diol**. For ethene: CH₂=CH₂ + [O] + H₂O → HOCH₂CH₂OH, ethane-1,2-diol. Propene gives propane-1,2-diol. In acid the purple manganate(VII) is decolourised as it is reduced to the almost colourless Mn²⁺ ion, which is another test for a double bond (in alkaline solution a brown precipitate of manganese(IV) oxide forms instead).\n\n**Hot, concentrated, acidified manganate(VII)** is a harsher oxidant that **cleaves** the C=C bond completely. The groups at each end of the double bond change as follows.\n\n- =CH₂ becomes CO₂ (and H₂O).\n- =CHR becomes a carboxylic acid, RCOOH.\n- =CR₂ becomes a ketone, R₂C=O.\n\nSo but-2-ene gives two molecules of ethanoic acid; propene gives ethanoic acid and carbon dioxide; and 2-methylbut-2-ene, (CH₃)₂C=CHCH₃, gives propanone and ethanoic acid. Reading the products backwards lets you work out where the double bond was.\n\n**Ozonolysis** (if your course includes it) cleaves C=C in a similar way but more gently. Ozone is passed through a solution of the alkene at low temperature, and the product is then treated with zinc and water. The ends become aldehydes (RCHO) or ketones instead of acids, so but-2-ene gives two molecules of ethanal and 2-methylbut-2-ene gives propanone and ethanal."
+    },
+    {
+      "heading": "Other additions and conditions",
+      "body": "Each reagent below adds across the C=C bond. Learn the reagent, the condition and the product together.\n\n- **Hydrogen**, with a nickel catalyst at about 150 °C, gives the alkane: C₂H₄ + H₂ → C₂H₆. This hydrogenation is used to harden vegetable oils in making margarine.\n- **Steam**, with a concentrated phosphoric acid catalyst at about 300 °C and 60 to 70 atm, gives an alcohol: C₂H₄ + H₂O ⇌ C₂H₅OH. The reaction is reversible and exothermic, so a high pressure favours the product (two moles of gas become one), but only about 5% reacts each pass, and the unreacted gases are recycled.\n- **Hydrogen bromide** gives a bromoalkane at room temperature.\n- **Bromine**, at room temperature, gives a 1,2-dibromoalkane.\n- **Polymerisation**: many alkene molecules add to each other to form a long-chain polymer, the subject of the addition polymers concept.\n\nA bromoalkane can be converted into an alcohol using aqueous alkali, but direct hydration is quicker and does not waste atoms, so industry uses steam for making ethanol from ethene."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Mechanism for ethene and hydrogen bromide",
+      "problem": "Describe the mechanism for the reaction of ethene with hydrogen bromide.",
+      "steps": [
+        "The H–Br bond is polar: the hydrogen is δ+ and the bromine is δ−.",
+        "Curly arrow from the C=C pi bond to the hydrogen atom of H–Br; curly arrow from the H–Br bond to the bromine atom.",
+        "This forms the carbocation CH₃CH₂⁺ and a bromide ion, Br⁻.",
+        "Curly arrow from a lone pair on Br⁻ to the positively charged carbon, forming the C–Br bond in CH₃CH₂Br."
+      ],
+      "answer": "Electrophilic addition: CH₂=CH₂ + HBr → CH₃CH₂Br via the CH₃CH₂⁺ intermediate"
+    },
+    {
+      "title": "Major and minor products",
+      "problem": "But-1-ene, CH₃CH₂CH=CH₂, reacts with hydrogen bromide. Name the major and minor products and explain.",
+      "steps": [
+        "Hydrogen can add to the CH₂ end or to the CH end.",
+        "H adds to the CH₂ end: the carbocation CH₃CH₂CH⁺CH₃ is secondary and more stable. It gives CH₃CH₂CHBrCH₃, 2-bromobutane, the major product.",
+        "H adds to the CH end: the carbocation CH₃CH₂CH₂CH₂⁺ is primary and less stable. It gives CH₃CH₂CH₂CH₂Br, 1-bromobutane, the minor product."
+      ],
+      "answer": "Major: 2-bromobutane. Minor: 1-bromobutane."
+    },
+    {
+      "title": "Working out the alkene from its cleavage products",
+      "problem": "An alkene is heated with concentrated acidified potassium manganate(VII). The only organic products are propanone and carbon dioxide. Identify the alkene.",
+      "steps": [
+        "Propanone, CH₃COCH₃, comes from a carbon with two alkyl groups: =C(CH₃)₂.",
+        "Carbon dioxide comes from a terminal =CH₂ group.",
+        "Join the two ends: (CH₃)₂C=CH₂.",
+        "Check the carbons: 3 + 1 = 4, so the alkene is C₄H₈."
+      ],
+      "answer": "2-methylpropene, (CH₃)₂C=CH₂"
+    }
+  ],
+  "mistakes": [
+    "Writing that bromine water becomes 'clear' with an alkene. → The observation is 'orange (or brown) to colourless'. Clear describes transparency, not colour, and does not earn the mark.",
+    "Drawing the first curly arrow from the H–Br bond to the alkene. → Arrows follow the electrons. The first arrow starts at the pi bond (the electron source) and points to the δ+ hydrogen; a second arrow goes from the H–Br bond to bromine.",
+    "Giving 1-bromopropane as the main product of propene with HBr. → The secondary carbocation is more stable than the primary one, so 2-bromopropane is the major product and 1-bromopropane is the minor product.",
+    "Explaining the major product with 'bulky groups' or 'Markovnikov said so'. → Say that the alkyl groups donate electrons and stabilise the carbocation: tertiary is more stable than secondary, which is more stable than primary.",
+    "Forgetting that hot concentrated manganate(VII) cleaves the C=C bond. → Cold dilute reagent gives a diol, but hot concentrated acidified reagent breaks the double bond, giving carboxylic acids, ketones or carbon dioxide.",
+    "Saying that alkenes react because the double bond is 'stronger'. → The C=C bond is strong overall, but the pi bond is weaker than a sigma bond and its electron density is exposed, so it attacks electrophiles."
+  ],
+  "glossary": [
+    {
+      "term": "electrophilic addition",
+      "definition": "A reaction in which an electrophile attacks the electron-rich C=C bond of an alkene and two atoms or groups add across it to form a saturated product.",
+      "markScheme": "State that an electrophile accepts a pair of electrons from the C=C pi bond and that the product has two new sigma bonds. Naming the carbocation intermediate strengthens the answer."
+    },
+    {
+      "term": "pi bond",
+      "definition": "A covalent bond formed by sideways overlap of p orbitals above and below the plane of the bonded atoms; it is the second bond in a C=C double bond.",
+      "markScheme": "Say 'sideways overlap of p orbitals' and 'above and below the plane'. Do not say it is formed by head-on overlap."
+    },
+    {
+      "term": "carbocation",
+      "definition": "An ion in which a carbon atom carries a positive charge and has only three bonds, formed as an intermediate in electrophilic addition.",
+      "markScheme": "Mention a positively charged carbon atom. A tertiary carbocation is more stable than a secondary one, which is more stable than a primary one."
+    },
+    {
+      "term": "unsaturated",
+      "definition": "A compound that contains at least one carbon-carbon double or triple bond.",
+      "markScheme": "Say 'contains C=C (or C≡C) bonds'. Do not say 'has fewer hydrogens' alone."
+    },
+    {
+      "term": "Markovnikov's rule",
+      "definition": "When a hydrogen halide or water adds to an unsymmetrical alkene, the hydrogen attaches to the carbon of the double bond that has more hydrogen atoms, giving the major product via the more stable carbocation.",
+      "markScheme": "Give the rule and its explanation: the more stable (more highly substituted) carbocation forms, so that product is the major one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-alkenes-01",
+      "type": "mcq",
+      "q": "Ethene gas is bubbled through bromine water. What is observed?",
+      "options": [
+        "The solution stays orange",
+        "A white precipitate forms",
+        "The orange solution becomes colourless",
+        "The solution turns green"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Bromine adds across the C=C bond, so the orange colour disappears and the solution becomes colourless. Turning green is the change seen when acidified dichromate is reduced, a different test."
+    },
+    {
+      "id": "as-alkenes-02",
+      "type": "mcq",
+      "q": "Which statement best explains why alkenes undergo addition reactions readily, whereas alkanes do not?",
+      "options": [
+        "The C=C bond is non-polar and therefore very strong",
+        "The pi bond is a region of high electron density that attracts electrophiles",
+        "Alkenes have lone pairs on the carbon atoms",
+        "The C–H bonds in alkenes are more polar than those in alkanes"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The pi bond is exposed above and below the plane of the molecule and the electrons attract electrophiles. Saying the bond is simply 'very strong' is the wrong way round: the pi bond is weaker than a sigma bond."
+    },
+    {
+      "id": "as-alkenes-03",
+      "type": "mcq",
+      "q": "Propene reacts with hydrogen bromide. What is the major product?",
+      "options": [
+        "1-bromopropane",
+        "1,2-dibromopropane",
+        "propan-2-ol",
+        "2-bromopropane"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The hydrogen adds to the CH₂ end, giving the more stable secondary carbocation CH₃CH⁺CH₃, so 2-bromopropane is the major product. 1-Bromopropane comes from the less stable primary carbocation and is the minor product."
+    },
+    {
+      "id": "as-alkenes-04",
+      "type": "mcq",
+      "q": "Propene is shaken with cold, dilute, acidified potassium manganate(VII). What is the organic product?",
+      "options": [
+        "propane-1,3-diol",
+        "propan-2-ol",
+        "propane-1,2-diol",
+        "propanoic acid"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Cold dilute manganate(VII) adds an OH group to each carbon of the double bond, giving propane-1,2-diol. Propanoic acid would come from oxidising propan-1-ol, not from the alkene. Cleavage of propene (hot, concentrated manganate(VII)) would give ethanoic acid and carbon dioxide."
+    },
+    {
+      "id": "as-alkenes-05",
+      "type": "mcq",
+      "q": "An alkene is heated with concentrated acidified potassium manganate(VII). Propanone is the only organic product. What is the alkene?",
+      "options": [
+        "2,3-dimethylbut-2-ene",
+        "2-methylpropene",
+        "but-2-ene",
+        "2-methylbut-2-ene"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Each carbon of the double bond must carry two methyl groups so that each end becomes propanone: (CH₃)₂C=C(CH₃)₂. 2-Methylpropene gives propanone and CO₂, but-2-ene gives ethanoic acid only, and 2-methylbut-2-ene gives propanone and ethanoic acid."
+    },
+    {
+      "id": "as-alkenes-06",
+      "type": "mcq",
+      "q": "In the electrophilic addition of bromine to ethene, which describes the first curly arrow?",
+      "options": [
+        "From a lone pair on one bromine atom to a carbon atom",
+        "From the C=C pi bond to the nearer, δ+ bromine atom",
+        "From the Br–Br bond to a carbon atom",
+        "From a C–H bond to a bromine atom"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The pi electrons are the electron source, attacking the bromine atom that has been made δ+ by the induced dipole. An arrow starting on the Br–Br bond must end on a bromine atom (the leaving group), not on carbon; the new C–Br bond is made from the pi electrons."
+    },
+    {
+      "id": "as-alkenes-07",
+      "type": "numeric",
+      "q": "5.60 g of ethene reacts with an excess of bromine to form 1,2-dibromoethane, C₂H₄Br₂. 30.0 g of pure 1,2-dibromoethane is obtained. Calculate the percentage yield. (Ar: C = 12.0, H = 1.0, Br = 79.9.) Give your answer to 3 significant figures.",
+      "answer": 79.87,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of C₂H₄ = 28.0; n(C₂H₄) = 5.60 ÷ 28.0 = 0.200 mol",
+        "1 mol C₂H₄ gives 1 mol C₂H₄Br₂, so the theoretical amount is 0.200 mol",
+        "Mr of C₂H₄Br₂ = 24.0 + 4.0 + 159.8 = 187.8; theoretical mass = 0.200 × 187.8 = 37.56 g",
+        "percentage yield = 30.0 ÷ 37.56 × 100 = 79.9%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the theoretical mass of the product first.",
+        "Remember that there are two bromine atoms in C₂H₄Br₂."
+      ],
+      "why": "The mole ratio is 1 : 1. The key arithmetic slip is using only one Br atom in the Mr (107.9 instead of 187.8), which gives an impossible yield above 100%."
+    },
+    {
+      "id": "as-alkenes-08",
+      "type": "short",
+      "q": "Describe the mechanism for the reaction between ethene and hydrogen bromide, including curly arrows and the intermediate.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Curly arrow from the C=C pi bond to the hydrogen atom of H–Br (which is δ+).",
+          "any": [
+            "pi bond",
+            "π bond",
+            "double bond to h",
+            "c=c to h"
+          ]
+        },
+        {
+          "text": "Curly arrow from the H–Br bond to the bromine atom.",
+          "any": [
+            "h–br bond",
+            "bond to br",
+            "to the bromine"
+          ]
+        },
+        {
+          "text": "Carbocation intermediate, CH₃CH₂⁺ (with Br⁻ formed).",
+          "any": [
+            "carbocation",
+            "ch₃ch₂⁺",
+            "carbonium"
+          ]
+        },
+        {
+          "text": "Curly arrow from a lone pair on Br⁻ to the positive carbon, forming CH₃CH₂Br.",
+          "any": [
+            "lone pair",
+            "ch₃ch₂br"
+          ]
+        }
+      ],
+      "model": "The H–Br bond is polar, with δ+ on hydrogen. A curly arrow goes from the C=C pi bond to the hydrogen atom, and a second arrow goes from the H–Br bond to the bromine atom, forming the carbocation CH₃CH₂⁺ and Br⁻. A curly arrow from a lone pair on Br⁻ to the positively charged carbon forms CH₃CH₂Br.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two arrows in step 1, the carbocation, and the arrow from the bromide lone pair in step 2. The tail of the first arrow must be on the double bond, not on a carbon atom, and the head on the hydrogen."
+    },
+    {
+      "id": "as-alkenes-09",
+      "type": "short",
+      "q": "Explain why the reaction of propene with hydrogen bromide gives mainly 2-bromopropane and only a small amount of 1-bromopropane.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Two carbocations can form: the secondary CH₃CH⁺CH₃ and the primary CH₃CH₂CH₂⁺.",
+          "any": [
+            "secondary",
+            "primary",
+            "two carbocation"
+          ]
+        },
+        {
+          "text": "Alkyl groups release electron density towards the positive carbon (positive inductive effect), so the secondary carbocation, with two alkyl groups, is more stable.",
+          "any": [
+            "inductive",
+            "electron-releasing",
+            "electron donating",
+            "electron-donating",
+            "stable",
+            "stabilis"
+          ]
+        },
+        {
+          "text": "The more stable carbocation forms faster/in larger amounts, so 2-bromopropane is the major product and 1-bromopropane the minor product.",
+          "any": [
+            "major",
+            "minor",
+            "more of",
+            "greater proportion"
+          ]
+        }
+      ],
+      "model": "Hydrogen bromide can add to give a secondary carbocation, CH₃CH⁺CH₃, or a primary carbocation, CH₃CH₂CH₂⁺. The two alkyl groups on the secondary carbocation release electrons towards the positive carbon and stabilise it more than the single alkyl group on the primary one. The more stable carbocation is formed in larger amounts, so 2-bromopropane is the major product and 1-bromopropane is the minor product.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name both carbocations and say why one is more stable, then link stability to the major product. Answers that only quote Markovnikov's rule, with no mention of the carbocation, usually score one mark out of three."
+    },
+    {
+      "id": "as-alkenes-10",
+      "type": "short",
+      "q": "Describe a chemical test that distinguishes between hexane and hex-1-ene, and give the result for each.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Add bromine water (shake the sample with it) to each compound.",
+          "any": [
+            "bromine water",
+            "bromine"
+          ]
+        },
+        {
+          "text": "Hex-1-ene turns the orange bromine water colourless; hexane leaves it orange.",
+          "any": [
+            "colourless",
+            "decolourise",
+            "remains orange",
+            "stays orange"
+          ]
+        }
+      ],
+      "model": "Shake each liquid with bromine water. Hex-1-ene decolourises it, turning it from orange to colourless, while hexane leaves it orange.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "You need the reagent and both results. A statement that 'the colour changes' without saying from what to what loses a mark, and so does 'turns clear'."
+    },
+    {
+      "id": "as-alkenes-11",
+      "type": "short",
+      "q": "The alkene CH₃CH=C(CH₃)CH₂CH₃ is heated with concentrated acidified potassium manganate(VII). Name the two organic products formed.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The CH₃CH= end becomes a carboxylic acid: ethanoic acid, CH₃COOH.",
+          "any": [
+            "ethanoic acid",
+            "ch₃cooh"
+          ]
+        },
+        {
+          "text": "The =C(CH₃)CH₂CH₃ end becomes a ketone: butanone, CH₃COCH₂CH₃.",
+          "any": [
+            "butanone",
+            "ch₃coch₂ch₃"
+          ]
+        }
+      ],
+      "model": "The carbon with one hydrogen and a methyl group becomes the carboxylic acid CH₃COOH, ethanoic acid. The carbon with two alkyl groups (methyl and ethyl) becomes a ketone, butanone, CH₃COCH₂CH₃.",
+      "command": "name",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Treat each end of the double bond separately: =CHR gives RCOOH, and =CR₂ gives a ketone. A common slip is to give ethanal, which is the product of the milder ozonolysis, not of hot manganate(VII), which oxidises it onwards to the acid."
+    }
+  ]
+}

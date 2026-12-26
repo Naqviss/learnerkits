@@ -1,0 +1,404 @@
+{
+  "id": "phy-latent-heat-state-changes",
+  "title": "Latent heat, melting, boiling and evaporation",
+  "level": "igcse",
+  "summary": "Explain why temperature stays constant during a change of state, use E = m × L for melting and boiling, read heating curves, and compare boiling with evaporation.",
+  "sections": [
+    {
+      "heading": "Energy and changes of state",
+      "body": "When a solid is heated at a steady rate its temperature rises, but when it reaches its melting point the temperature stops rising even though energy is still being supplied. It stays constant until all of the solid has melted, and only then does the temperature of the liquid start to climb again. Boiling behaves in the same way. During a change of state the energy supplied does not raise the temperature. This energy is called **latent heat**.\n\nTo understand this, you need the idea of **internal energy**: the total of the kinetic energy and the potential energy of all the particles in a substance. The kinetic energy comes from the motion of the particles. The potential energy comes from the forces between them. The **temperature** depends only on the average kinetic energy of the particles.\n\nWhen a substance is warmed in one state, the extra energy increases the kinetic energy, so the temperature rises. During melting or boiling, the energy is used to pull the particles away from their neighbours against the attractive forces. It increases their potential energy but not their kinetic energy, so the temperature does not change. The internal energy still rises. For freezing and condensing everything runs in reverse: the particles pull together, potential energy falls, and the same amount of energy is released to the surroundings."
+    },
+    {
+      "heading": "Specific latent heat and E = m × L",
+      "body": "The energy needed to change the state of 1 kg of a substance, with no change of temperature, is its **specific latent heat**, L. It is measured in J kg⁻¹.\n\n**E = m × L**\n\n- E is the energy transferred in joules (J)\n- m is the mass that changes state, in kilograms (kg)\n- L is the specific latent heat in J kg⁻¹\n\nThere are two different values for each substance. The **specific latent heat of fusion** is for melting or freezing. The **specific latent heat of vaporisation** is for boiling or condensing. For water, fusion is about **3.3 × 10⁵ J kg⁻¹** and vaporisation is about **2.26 × 10⁶ J kg⁻¹**.\n\nVaporisation takes about seven times more energy than fusion. When a liquid boils, its particles have to be separated completely, so the forces are overcome entirely, whereas in melting the particles are only freed from fixed positions and are still touching. The vapour also expands to take up over a thousand times the volume of the liquid, pushing back the atmosphere, which needs energy as well.\n\nUnlike the equation for specific heat capacity, there is no temperature change in E = m × L. A question that takes a substance through several stages needs one calculation for each stage."
+    },
+    {
+      "heading": "Heating and cooling graphs",
+      "body": "A graph of temperature against time for a substance that is heated at constant power has a recognisable shape. Starting as a solid, it has five parts:\n\n- a rising line while the solid warms up\n- a flat section at the melting point, where the solid and liquid are both present\n- a rising line while the liquid warms up\n- a flat section at the boiling point, where the liquid becomes gas\n- a rising line for the gas\n\nThe flat parts are the changes of state. Because the power is constant, the length of a flat section is proportional to the energy for that change: for the same mass, a longer flat section means a larger latent heat. The slope of a rising section depends on specific heat capacity: a steeper line means a smaller c for the same mass. Cooling a gas gives the same shape the other way round, with the flat parts at the condensing and freezing points, where energy is released but the temperature stays constant.\n\nA pure substance melts and boils at fixed temperatures, which is why the flat sections are completely level. If the substance contains impurities, the temperature changes gradually over a range."
+    },
+    {
+      "heading": "Measuring latent heat, and evaporation compared with boiling",
+      "body": "To measure the specific latent heat of fusion of ice, an electric heater of known power is placed in a funnel full of crushed ice, and the melted water is collected for a measured time. A second funnel without a heater collects the water melted by the warm room. The extra water from the first funnel is the mass melted by the heater, so L = (P × t) ÷ m.\n\n**Boiling** and **evaporation** are both changes from liquid to gas, but they are not the same:\n\n- Boiling happens only at the boiling point; evaporation happens at any temperature.\n- Boiling takes place throughout the liquid, with bubbles of vapour forming inside it; evaporation takes place only at the surface.\n- Boiling is rapid and needs a continuous supply of energy; evaporation is usually slow.\n\nIn a liquid the particles move at different speeds. A particle near the surface escapes if it has enough kinetic energy to overcome the attractions of its neighbours and is moving upwards. The escaping particles are the **fastest ones**, so the average kinetic energy of those left behind falls. The remaining liquid **cools**. This is how sweating cools you, and why you feel cold when you step out of a swimming pool."
+    },
+    {
+      "heading": "What speeds up evaporation",
+      "body": "Four factors change the rate of evaporation, and each can be explained with particles.\n\n- **Higher temperature.** More particles have enough kinetic energy to escape, so more leave each second.\n- **Larger surface area.** More particles are at the surface, where they can escape.\n- **Moving air.** The wind carries away the vapour above the liquid, so fewer particles in the air return to the liquid.\n- **Lower humidity.** If the air already holds a lot of water vapour, many particles return to the liquid and the net evaporation is slow. Dry air allows a faster net loss.\n\nYou can use all four ideas to explain why wet clothes dry fastest when hung out spread flat on a warm, dry, windy day. Keep in mind that a faster rate of evaporation is a faster cooling, so a drink in a wide shallow glass cools faster than the same drink in a tall narrow one."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy to melt ice",
+      "problem": "Calculate the energy needed to melt 0.50 kg of ice at 0 °C. (Specific latent heat of fusion of ice = 3.3 × 10⁵ J kg⁻¹)",
+      "steps": [
+        "The ice is already at its melting point, so only a change of state is needed.",
+        "E = m × L = 0.50 kg × 3.3 × 10⁵ J kg⁻¹",
+        "E = 1.65 × 10⁵ J = 165 000 J"
+      ],
+      "answer": "1.65 × 10⁵ J"
+    },
+    {
+      "title": "Heating and then boiling",
+      "problem": "Calculate the total energy needed to change 0.20 kg of water at 20 °C into steam at 100 °C. (c of water = 4200 J kg⁻¹ °C⁻¹; specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹)",
+      "steps": [
+        "Stage 1, heating the water: Δθ = 100 − 20 = 80 °C",
+        "E₁ = m × c × Δθ = 0.20 × 4200 × 80 = 67 200 J",
+        "Stage 2, boiling at 100 °C: E₂ = m × L = 0.20 × 2.26 × 10⁶ = 452 000 J",
+        "Total energy E = 67 200 + 452 000 = 519 200 J ≈ 5.2 × 10⁵ J"
+      ],
+      "answer": "5.2 × 10⁵ J"
+    }
+  ],
+  "mistakes": [
+    "Using ΔE = m × c × Δθ to find the energy needed to melt or boil something. → While the state changes the temperature is constant, so Δθ = 0. Use E = m × L for the change of state, and m × c × Δθ for the stages where the temperature changes.",
+    "Saying the energy supplied during melting is lost or wasted because the temperature does not rise. → The energy is not lost. It increases the potential energy of the particles as they are pulled apart, so the internal energy increases.",
+    "Saying that evaporation happens only at 100 °C. → Evaporation happens at any temperature, from the surface only. Boiling occurs at the boiling point, throughout the liquid.",
+    "Saying that a liquid cools as it evaporates because every particle loses a little energy. → Only the fastest particles escape. They take above-average kinetic energy with them, so the average kinetic energy of the particles left behind falls.",
+    "Mixing up fusion and vaporisation. → Fusion is melting and freezing (solid and liquid). Vaporisation is boiling and condensing (liquid and gas). Check which change the question describes before choosing the value of L."
+  ],
+  "glossary": [
+    {
+      "term": "specific latent heat",
+      "definition": "The energy needed to change the state of 1 kg of a substance without changing its temperature.",
+      "markScheme": "Include 1 kg, the change of state and no change of temperature. \"The energy needed to melt something\" is not enough."
+    },
+    {
+      "term": "internal energy",
+      "definition": "The sum of the kinetic energy and the potential energy of all the particles in a substance.",
+      "markScheme": "Both kinetic and potential energies must be mentioned. Saying \"the total energy of an object\" is too vague."
+    },
+    {
+      "term": "evaporation",
+      "definition": "The change from liquid to gas at the surface of a liquid, at any temperature below the boiling point, as the fastest particles escape.",
+      "markScheme": "Say it occurs at the surface and at any temperature. Saying it needs the boiling point is wrong."
+    },
+    {
+      "term": "boiling",
+      "definition": "The change from liquid to gas throughout the liquid at the boiling point, with bubbles of vapour forming inside it.",
+      "markScheme": "Give the two features: throughout the liquid and at a fixed temperature (the boiling point)."
+    },
+    {
+      "term": "condensation",
+      "definition": "The change from gas to liquid, in which the particles come closer together and release energy to the surroundings.",
+      "markScheme": "Say that energy is released. \"The gas gets cold\" is not a definition."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-latent-heat-state-changes-01",
+      "type": "mcq",
+      "q": "A block of ice at 0 °C is heated steadily and starts to melt. The temperature stays at 0 °C until all the ice has melted. Which statement explains why?",
+      "options": [
+        "The energy supplied is lost to the surroundings, so none heats the ice",
+        "The particles stop moving while the ice is melting",
+        "The energy supplied increases the potential energy of the particles while their average kinetic energy stays the same",
+        "The energy supplied increases the average kinetic energy, which is not shown by a thermometer"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Melting pulls particles away from each other against the forces between them, which increases potential energy. Temperature depends on the average kinetic energy, which is not changing. The energy is not lost and the particles do not stop moving."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-02",
+      "type": "mcq",
+      "q": "Which statement correctly compares boiling and evaporation?",
+      "options": [
+        "Evaporation takes place at the surface of a liquid at any temperature, while boiling takes place throughout the liquid at the boiling point",
+        "Boiling takes place at the surface at any temperature, while evaporation takes place throughout the liquid",
+        "Evaporation needs energy but boiling does not",
+        "Evaporation can only happen to a liquid that is above 100 °C"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Evaporation is a surface process that can happen below the boiling point, and boiling is the change throughout the liquid, with bubbles, at one temperature. Both processes need energy. The \"above 100 °C\" idea confuses evaporation with boiling."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-03",
+      "type": "mcq",
+      "q": "Which change would reduce the rate at which a puddle of water evaporates?",
+      "options": [
+        "An increase in the temperature of the water",
+        "An increase in the humidity of the air above the puddle",
+        "A wind blowing across the puddle",
+        "Spreading the same water over a larger area"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In humid air many water particles return to the liquid, so the net evaporation falls. A higher temperature, moving air and a larger surface area all speed evaporation up."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-04",
+      "type": "mcq",
+      "q": "Equal masses of solid X and solid Y, both at their melting points, are heated by identical heaters at the same power. All the energy goes into the solids. X takes twice as long as Y to melt completely. What does this show?",
+      "options": [
+        "The melting point of X is twice that of Y",
+        "The specific heat capacity of X is twice that of Y",
+        "The specific latent heat of fusion of Y is twice that of X",
+        "The specific latent heat of fusion of X is twice that of Y"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "With the same mass and the same power, the energy needed is power × time, and E = m × L gives L ∝ time. Twice the time means twice the latent heat. The time taken to melt says nothing about the melting point or the specific heat capacity, and Y has half the latent heat, not twice."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-05",
+      "type": "numeric",
+      "q": "Calculate the energy needed to melt 1.5 kg of ice at 0 °C. (Specific latent heat of fusion of ice = 3.3 × 10⁵ J kg⁻¹)",
+      "answer": 495000.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The ice is already at 0 °C so only the change of state is needed",
+        "E = m × L = 1.5 × 3.3 × 10⁵",
+        "E = 4.95 × 10⁵ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Is there a temperature change in this question?",
+        "Use E = m × L."
+      ],
+      "why": "The ice is already at its melting point, so no temperature change is involved and E = m × L alone gives the answer."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-06",
+      "type": "numeric",
+      "q": "An immersion heater of power 120 W is placed in crushed ice at 0 °C and switched on for 165 s. During this time 0.060 kg of ice melts. Assume that all the energy from the heater is used to melt the ice. Calculate the specific latent heat of fusion of ice.",
+      "answer": 330000.0,
+      "unit": "J kg⁻¹",
+      "units": [
+        "J/kg"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = P × t = 120 × 165 = 19 800 J",
+        "L = E ÷ m = 19 800 ÷ 0.060",
+        "L = 3.3 × 10⁵ J kg⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much energy does the heater supply in 165 s?",
+        "Rearrange E = m × L to make L the subject."
+      ],
+      "why": "First find the energy transferred from power × time, then divide by the mass that melted: L = E ÷ m."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-07",
+      "type": "numeric",
+      "q": "A 2.0 kW kettle containing boiling water is left switched on for 90 s. Assume that all the energy supplied turns water at 100 °C into steam at 100 °C. Calculate the mass of water that turns into steam. (Specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹)",
+      "answer": 0.0796460176991,
+      "unit": "kg",
+      "units": [
+        "kilograms"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = P × t = 2000 × 90 = 180 000 J",
+        "m = E ÷ L = 180 000 ÷ 2.26 × 10⁶",
+        "m = 0.080 kg (80 g)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 2.0 kW to watts.",
+        "Energy = power × time, then use E = m × L."
+      ],
+      "why": "Find the energy first and then rearrange E = m × L to m = E ÷ L. The power must be in watts (2000 W), not kilowatts."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-08",
+      "type": "numeric",
+      "q": "Calculate the total energy needed to change 0.20 kg of water at 20 °C into steam at 100 °C. (Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹; specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹)",
+      "answer": 519200.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Heating the water: E₁ = m × c × Δθ = 0.20 × 4200 × 80 = 67 200 J",
+        "Boiling: E₂ = m × L = 0.20 × 2.26 × 10⁶ = 452 000 J",
+        "Total energy = 67 200 + 452 000",
+        "Total energy = 519 200 J (5.2 × 10⁵ J)"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Split the problem into two stages.",
+        "Which equation is used where the temperature changes, and which where it stays constant?",
+        "Add the energy for the two stages."
+      ],
+      "why": "There are two stages, so there are two calculations. The temperature of the water rises by 80 °C first, then the water boils at 100 °C. Adding only the latent heat leaves out 67 200 J."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-09",
+      "type": "short",
+      "q": "Explain, in terms of particles, why a liquid becomes cooler as it evaporates.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The particles with the most kinetic energy (the fastest ones) escape from the surface.",
+          "any": [
+            "fastest",
+            "most energetic",
+            "most kinetic energy",
+            "highest kinetic energy",
+            "high energy particles",
+            "high kinetic energy",
+            "faster particles",
+            "more energetic"
+          ]
+        },
+        {
+          "text": "The particles that are left have a lower average kinetic energy.",
+          "any": [
+            "average kinetic energy",
+            "average speed",
+            "lower average",
+            "less kinetic energy",
+            "remaining particles",
+            "particles left",
+            "those left"
+          ]
+        },
+        {
+          "text": "Average kinetic energy is linked to temperature, so the temperature of the liquid falls.",
+          "any": [
+            "temperature falls",
+            "temperature decreases",
+            "temperature drops",
+            "temperature goes down",
+            "lower temperature",
+            "cools",
+            "temperature of the liquid falls",
+            "temperature of the liquid decreases",
+            "temperature of the liquid drops",
+            "temperature of the liquid goes down",
+            "temperature is lower",
+            "temperature of the liquid is lower"
+          ]
+        }
+      ],
+      "model": "The fastest, most energetic particles at the surface escape from the liquid. The particles that remain have a lower average kinetic energy, so the temperature of the liquid falls.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three ideas earn the marks: only the most energetic particles escape, the average kinetic energy of the rest falls, and temperature depends on this average. Saying that heat is taken away with no mention of particles scores poorly."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-10",
+      "type": "short",
+      "q": "Wet washing dries faster on a warm, windy day than on a cold, still day. Explain why, using ideas about particles.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "In warmer conditions more particles have enough kinetic energy to escape from the water, so evaporation is faster.",
+          "any": [
+            "more particles",
+            "more energy",
+            "higher kinetic energy",
+            "more kinetic energy",
+            "higher temperature",
+            "faster particles",
+            "enough energy to escape",
+            "enough kinetic energy"
+          ]
+        },
+        {
+          "text": "The wind carries away the water vapour near the surface, so fewer particles return to the liquid.",
+          "any": [
+            "wind carries",
+            "carries away",
+            "blows away",
+            "removes the vapour",
+            "remove the vapour",
+            "fewer particles return",
+            "fewer return",
+            "less return",
+            "moves the vapour",
+            "air movement"
+          ]
+        }
+      ],
+      "model": "Higher temperature means that more of the water particles have enough kinetic energy to escape. The wind blows away the water vapour from near the clothes, so fewer particles return to the liquid and the net evaporation is faster.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for the effect of temperature on the escaping particles and one mark for the wind removing the vapour. Saying only that the clothes \"get hotter\" does not explain anything."
+    },
+    {
+      "id": "phy-latent-heat-state-changes-11",
+      "type": "short",
+      "q": "Steam at 100 °C causes a more severe scald than the same mass of boiling water at 100 °C. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "When the steam condenses on the skin it releases its latent heat (a large amount of energy).",
+          "any": [
+            "condenses",
+            "condensation",
+            "latent heat",
+            "releases energy",
+            "gives out energy",
+            "energy is released"
+          ]
+        },
+        {
+          "text": "The latent heat released is very large for each kilogram (about 2.26 × 10⁶ J kg⁻¹), much more than boiling water gives out on cooling.",
+          "any": [
+            "large amount of energy",
+            "a lot of energy",
+            "much more energy",
+            "more energy",
+            "2.26",
+            "large latent heat",
+            "greater energy",
+            "so much energy"
+          ]
+        },
+        {
+          "text": "The condensed water then cools further and releases still more energy, in addition to the energy from condensation.",
+          "any": [
+            "then cools",
+            "cools down",
+            "as it cools",
+            "further",
+            "also cools",
+            "in addition",
+            "both",
+            "as well"
+          ]
+        }
+      ],
+      "model": "Steam condenses on the skin and releases its latent heat, which is a very large amount of energy for each kilogram. The water formed then also cools from 100 °C, so the skin receives that energy as well. Boiling water supplies only the energy released as it cools, so steam transfers much more energy.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "hints": [
+        "What change of state happens to steam when it touches cool skin?",
+        "Does that change of state release or absorb energy?"
+      ],
+      "why": "Examiners want the idea of condensation releasing latent heat, a statement that this is large, and the extra energy released as the condensed water cools."
+    }
+  ]
+}

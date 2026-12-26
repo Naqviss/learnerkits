@@ -7,7 +7,7 @@ export const examPrepSeo = {
   faqs: [
     {
       q: "Do I need an account to use Exam Prep?",
-      a: "Yes, a free one. Courses, topic lessons, topic tests, practicals and mock exams open after you sign in with Google, which costs nothing and needs no card. The simulations themselves stay open to everyone without an account.",
+      a: "Yes, a free one. Courses, lessons, practice questions, topic checks and mock exams open after you sign in with Google, which costs nothing and needs no card. The simulations themselves stay open to everyone without an account.",
     },
     {
       q: "Which exam boards can I revise with on LearnerKits?",
@@ -15,11 +15,11 @@ export const examPrepSeo = {
     },
     {
       q: "Which exam-prep subjects are available?",
-      a: "Physics, Chemistry, Biology and Mathematics exam-prep lessons are available for every board. Physics and Chemistry topics link to interactive labs; Biology and Mathematics labs are in development. Each course is organised into syllabus topics so you can revise the part of the specification you need.",
+      a: "Chemistry and Physics are open now for every qualification on both boards, from Cambridge IGCSE and O Level to AS and A Level, and from Pearson Edexcel GCSE and International GCSE to International AS and A Level. Biology and Mathematics are locked until their lessons and questions are ready. Each course follows the board’s own syllabus, so you can revise the exact part of the specification you need, and lessons link to an interactive lab where one matches.",
     },
     {
       q: "How does interactive exam preparation work?",
-      a: "Choose your board, qualification and subject. Read the concise concept explanation, use the linked interactive lab where one is available, answer a check question and continue to exam-paper practice.",
+      a: "Choose your board, qualification and subject. Read the lesson and worked examples, use the linked interactive lab where one is available, work through exam-style questions with hints and full explanations, then take a scored topic check.",
     },
     {
       q: "Can LearnerKits help when I do not understand a topic?",
@@ -48,13 +48,13 @@ const boardSeo: Record<string, BoardSeo> = {
     title: "Cambridge IGCSE & A Level Science Exam Prep",
     description: "Revise Cambridge IGCSE, AS and A Level science with syllabus lessons, interactive labs, topic checks, AI help and saved activity progress.",
     lead: "Prepare for Cambridge science exams by moving from the exact qualification and subject you study to a focused syllabus topic, interactive lab and practice task.",
-    overview: "Choose IGCSE, O Level, AS Level or A Level. Verified LearnerKits pathways currently include Cambridge IGCSE Physics and Chemistry, plus AS and A Level Physics; other pathways are clearly marked as previews until their syllabus mapping is verified.",
+    overview: "Choose IGCSE, O Level, AS Level or A Level. Chemistry and Physics are open at all four levels, with each course built from the published 2026–2028 IGCSE and O Level and 2025–2027 AS and A Level syllabuses. Biology and Mathematics are locked for now.",
   },
   pearson: {
-    title: "Edexcel International A Level Physics Exam Prep",
-    description: "Prepare for Edexcel International AS and A Level Physics by unit with lessons, interactive labs, topic checks, AI help and activity progress.",
+    title: "Edexcel Physics & Chemistry Exam Prep: GCSE to International A Level",
+    description: "Prepare for Edexcel GCSE, International GCSE and International AS and A Level Physics and Chemistry by topic with lessons, practice questions and topic checks.",
     lead: "Revise Pearson Edexcel science through a clear path from qualification to unit, concept lesson, interactive experiment and practice question.",
-    overview: "Choose International GCSE, GCSE, International AS or International A Level. Verified LearnerKits coverage currently focuses on Pearson Edexcel International AS and International A Level Physics, organised around Units 1–6.",
+    overview: "Choose International GCSE, GCSE, International AS or International A Level. Chemistry and Physics are open at every level: GCSE (1CH0, 1PH0), International GCSE (4CH1, 4PH1), and International AS and A Level (WCH11 to WCH16, WPH11 to WPH16), organised by the specification’s own topics and units. Biology and Mathematics are locked for now.",
   },
   aqa: {
     title: "AQA GCSE & A Level Physics Exam Prep",

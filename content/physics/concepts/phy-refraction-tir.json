@@ -1,0 +1,444 @@
+{
+  "id": "phy-refraction-tir",
+  "title": "Refraction and total internal reflection",
+  "level": "igcse",
+  "summary": "Explain why light bends when it crosses a boundary, use n = sin i ÷ sin r to find a refractive index or an angle, and decide when light is totally internally reflected.",
+  "sections": [
+    {
+      "heading": "Why light bends at a boundary",
+      "body": "Light travels at 3 × 10⁸ m s⁻¹ in a vacuum and almost exactly that in air, but it is slower in every transparent solid or liquid: about 2 × 10⁸ m s⁻¹ in glass and 2.25 × 10⁸ m s⁻¹ in water. When a ray reaches a boundary between two transparent materials its speed changes. If the ray meets the boundary at an angle, one edge of each wavefront enters the new material, and slows down, before the other edge does. The wavefront swings round, and so the ray changes direction. This change of direction is called **refraction**.\n\nA pair of wheels rolling from a smooth road onto sand shows the idea. The wheel that reaches the sand first is slowed first, so the axle turns and the car veers towards the slower side.\n\nThree facts follow from this. The speed of the light changes. The wavelength changes by the same factor, because v = f × λ. The frequency does not change at all, because the source sets how many waves arrive each second and the same number must leave the boundary. Colour depends on frequency, so light does not change colour when it enters glass.\n\nYou see refraction every day. A straw in a drink looks broken where it meets the surface, and a swimming pool looks shallower than it really is, because light from the bottom bends away from the normal as it leaves the water and your eye traces the rays back in straight lines to a point that is higher up."
+    },
+    {
+      "heading": "The normal, the angle of incidence and the angle of refraction",
+      "body": "To describe refraction you need a reference line. The **normal** is a line drawn at 90° to the boundary at the point where the ray meets it. The **angle of incidence**, i, is the angle between the incident ray and the normal. The **angle of refraction**, r, is the angle between the refracted ray and the normal. Both angles are measured from the normal and never from the surface itself.\n\nThe direction of the bend depends on the change of speed:\n\n- Light entering a material where it travels more slowly, such as air into glass or water, bends **towards** the normal, so r is smaller than i.\n- Light entering a material where it travels faster, such as glass into air, bends **away from** the normal, so r is bigger than i.\n- Light travelling along the normal (i = 0°) is not deviated at all, although it still changes speed.\n\nThe path of light is reversible, so a ray that goes from air into glass along one path would go back along that same path if it travelled from glass into air. Some light is always reflected at the boundary as well, which is why you see your reflection faintly in a shop window.\n\nWhen light passes through a rectangular glass block, it bends towards the normal on entering and away from the normal by the same amount on leaving. The two faces are parallel, so the ray that emerges is parallel to the ray that went in, but it is shifted sideways."
+    },
+    {
+      "heading": "Refractive index",
+      "tier": "supplement",
+      "body": "Different materials slow light by different amounts, so they bend it by different amounts. The **refractive index**, n, of a material measures how strongly it refracts light entering it from air:\n\n**n = sin i ÷ sin r**\n\nHere i is the angle in the air and r is the angle in the material. The refractive index is a ratio of two sines, so it has no unit. For air it is almost exactly 1.00. Typical values are about 1.33 for water, 1.5 for glass and 2.42 for diamond. The larger n is, the more the light is bent towards the normal and the more it is slowed.\n\nRearranged, the equation gives sin r = sin i ÷ n and sin i = n × sin r. To find an angle from its sine you press the inverse sine key (sin⁻¹) on your calculator.\n\nTwo cautions. The equation uses the **sines** of the angles, so doubling i does not double r. And check that your calculator is in degree mode: a radian-mode answer looks plausible but is wrong."
+    },
+    {
+      "heading": "Total internal reflection",
+      "body": "Now send light the other way, from glass towards air. It speeds up and bends away from the normal, so r is bigger than i. As you increase i, the refracted ray bends further from the normal until it skims along the boundary, with r = 90°. The angle of incidence that produces this is the **critical angle**, c.\n\nIf the angle of incidence is bigger than the critical angle, the light cannot leave. All of it is reflected back into the glass, obeying the law of reflection (the angle of reflection equals the angle of incidence). This is **total internal reflection**, often shortened to TIR.\n\nBoth conditions must be met:\n\n- The light must be travelling in the more optically dense material (the one with the higher refractive index) towards a boundary with a less dense one, for example glass to air or water to air.\n- The angle of incidence must be greater than the critical angle.\n\nTIR can never happen when light goes from air into glass, because light entering glass always bends towards the normal and can always get in. At exactly the critical angle the refracted ray travels along the boundary; the light is not yet totally reflected. TIR is better than an ordinary mirror because nothing is absorbed, so the reflection is effectively 100 %."
+    },
+    {
+      "heading": "The critical angle and sin c = 1 ÷ n",
+      "tier": "supplement",
+      "body": "At the critical angle the light leaves the material along the boundary, so the angle of refraction in the air is 90°. Light is reversible, so this is the same as light entering the material from air at 90° and refracting at angle c. Putting this into n = sin i ÷ sin r gives n = sin 90° ÷ sin c, and because sin 90° = 1:\n\n**sin c = 1 ÷ n**\n\nFor glass with n = 1.50, sin c = 0.667, so c = 41.8°. For water, with n = 1.33, c = 48.8°. For diamond, with n = 2.42, c = 24.4°. A bigger refractive index gives a smaller critical angle. That is why diamond sparkles: light entering it hits the inside faces at angles bigger than 24.4° and is totally reflected several times before it finally escapes towards your eye.\n\nThe refractive index is also linked to the speed of light in the material:\n\n**n = c ÷ v**\n\nwhere c is the speed of light in a vacuum and v is its speed in the material. For glass with n = 1.50 this gives v = 3.00 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹, which agrees with the value quoted earlier. Do not confuse the c in n = c ÷ v (speed of light) with the c in sin c (critical angle)."
+    },
+    {
+      "heading": "Reflecting prisms",
+      "body": "A glass prism with angles of 45°, 45° and 90° also uses TIR. Light that enters the short face at right angles goes straight in and meets the long face at 45°. This is greater than the critical angle of glass (about 42°), so it is totally reflected and turned through 90°. Periscopes, binoculars and bicycle reflectors use prisms like this. A prism is often better than a silvered mirror because it reflects virtually all the light and its surface does not tarnish."
+    },
+    {
+      "heading": "Optical fibres",
+      "tier": "supplement",
+      "body": "An **optical fibre** is a thin strand of glass or plastic. Its centre, the core, is surrounded by a layer of cladding with a lower refractive index. Light entering the end of the core strikes the wall at an angle bigger than the critical angle, so it is totally internally reflected, and it zig-zags along the fibre. It follows gentle bends, and it loses very little energy because TIR absorbs almost nothing. The cladding protects the surface of the core from scratches, which would spoil the reflection, and stops light leaking from one fibre to the next.\n\nFibres carry telephone, television and broadband signals as pulses of light or infrared. Compared with copper cables they carry far more information, lose less signal over long distances, and are not affected by electrical interference. In medicine, a bundle of fibres in an endoscope lets a doctor look inside the body through a small cut or the mouth."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the refractive index",
+      "problem": "A ray of light in air strikes a glass block with an angle of incidence of 40°. The angle of refraction in the glass is 25°. Calculate the refractive index of the glass.",
+      "steps": [
+        "n = sin i ÷ sin r",
+        "n = sin 40° ÷ sin 25°",
+        "n = 0.6428 ÷ 0.4226",
+        "n = 1.52"
+      ],
+      "answer": "n = 1.52 (no unit)"
+    },
+    {
+      "title": "Finding an angle of refraction",
+      "problem": "Light in air meets the surface of still water with an angle of incidence of 50°. The refractive index of water is 1.33. Calculate the angle of refraction.",
+      "steps": [
+        "Rearrange n = sin i ÷ sin r to give sin r = sin i ÷ n",
+        "sin r = sin 50° ÷ 1.33 = 0.7660 ÷ 1.33 = 0.5760",
+        "r = sin⁻¹ (0.5760)",
+        "r = 35°",
+        "Check: the light enters a slower medium, so it bends towards the normal and r is smaller than i (35° < 50°)."
+      ],
+      "answer": "35°"
+    }
+  ],
+  "mistakes": [
+    "Measuring the angles from the surface of the block. → Both i and r are measured from the normal, the line at 90° to the surface. An angle measured from the surface is 90° minus the angle you want.",
+    "Light always bends towards the normal. → It bends towards the normal only when it slows down, for example air to glass. When it speeds up, for example glass to air, it bends away from the normal.",
+    "Doubling the angle of incidence doubles the angle of refraction. → The sines are linked by n, not the angles. If i goes from 20° to 40°, r does not double. Always take the sine first.",
+    "Total internal reflection can happen when light goes from air into glass. → It needs light inside the denser material, meeting a boundary with a less dense one, at an angle bigger than the critical angle.",
+    "At the critical angle the light is totally reflected. → At the critical angle the refracted ray runs along the boundary at 90°. Total internal reflection needs an angle of incidence bigger than c.",
+    "Working with the calculator in radian mode. → The answers look sensible but are wrong. Check for the D or DEG on the screen, and test it: sin 30° must give 0.5."
+  ],
+  "glossary": [
+    {
+      "term": "refraction",
+      "definition": "The change in direction of a wave when it crosses a boundary between two materials, caused by a change in its speed.",
+      "markScheme": "Link the bending to a change of speed. \"Light bends\" alone does not earn the mark, and neither does \"light changes direction because the material is denser\" with no mention of speed."
+    },
+    {
+      "term": "normal",
+      "definition": "A line drawn at 90° to a boundary (or surface) at the point where a ray meets it.",
+      "markScheme": "Say \"at right angles to the surface\". Angles of incidence and refraction are always measured from it, not from the surface."
+    },
+    {
+      "term": "refractive index",
+      "definition": "A measure of how much a material refracts light, found from n = sin i ÷ sin r for light entering the material from air.",
+      "markScheme": "Give the equation with i the angle in air and r the angle in the material. The refractive index has no unit."
+    },
+    {
+      "term": "critical angle",
+      "definition": "The angle of incidence in the denser material for which the angle of refraction is 90°.",
+      "markScheme": "Say the angle of incidence is in the denser material and that the refracted ray travels along the boundary (90°). \"The angle at which light is totally reflected\" loses the mark, because TIR needs a larger angle."
+    },
+    {
+      "term": "total internal reflection",
+      "definition": "The complete reflection of light at a boundary when the light is in the denser material and the angle of incidence is greater than the critical angle.",
+      "markScheme": "State both conditions: travelling from a more dense to a less dense material, and angle of incidence greater than the critical angle."
+    },
+    {
+      "term": "optical fibre",
+      "definition": "A thin strand of glass or plastic that carries light along its length by repeated total internal reflection.",
+      "markScheme": "Mention total internal reflection. Mentioning only that the light \"bounces\" along the fibre is not enough."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the refractive index of a glass block",
+    "steps": [
+      {
+        "do": "Place a rectangular glass block on a sheet of plain paper and draw round it with a sharp pencil. Then remove the block and draw a normal at 90° to one long side, at about the middle of the side. Use a protractor to draw a line from that point at an angle of 20° to the normal: this is the incident ray.",
+        "why": "The outline lets you replace the block in exactly the same place and find the faces again afterwards. Angles must be measured from the normal, so it has to be drawn first."
+      },
+      {
+        "do": "Put the block back on its outline. Shine a narrow beam from a ray box along the incident line, or look through the block and push two pins into the paper so they line up with the incident line. On the far side of the block, mark the emerging ray with two crosses (or two more pins that line up with the images of the first two), at least 5 cm apart.",
+        "why": "A narrow beam gives a thin ray whose position can be marked precisely. Marks that are far apart give a more accurate line when they are joined."
+      },
+      {
+        "do": "Remove the block and draw the emergent ray by joining the two crosses with a ruler and extending the line to the outline. Join the point where the incident ray enters the block to the point where the emergent ray leaves it. This line is the refracted ray inside the block. Measure the angle of refraction r between it and the normal, to the nearest degree.",
+        "why": "The ray inside the glass cannot be seen directly, so it is found from the points where the ray enters and leaves."
+      },
+      {
+        "do": "Repeat for angles of incidence of 10°, 20°, 30°, 40°, 50° and 60°. Avoid 0° and angles close to 90°. Repeat each measurement and calculate the mean value of r.",
+        "why": "Six or more values let you draw a graph and spot a result that does not fit. At 0° there is no bending to measure, and at near 90° the ray is very hard to mark. Repeating reduces the effect of random errors."
+      },
+      {
+        "do": "Use a calculator in degree mode to find sin i and sin r for each pair of angles. Plot a graph of sin i (on the y-axis) against sin r (on the x-axis) and draw a line of best fit through the origin. Use a large triangle to find the gradient.",
+        "why": "Because n = sin i ÷ sin r, sin i is directly proportional to sin r and the gradient of the straight line is the refractive index. A graph uses all the readings, so it is more reliable than a single calculation."
+      },
+      {
+        "do": "Identify the sources of error and say how to reduce them. Pencil lines that are too thick, and a ray box beam that is wide and fuzzy, make the angles uncertain, so use a sharp pencil and a narrow slit. A protractor has a resolution of 1°, so use bigger angles and long lines. Pins must be viewed from directly above and at the base, to avoid parallax.",
+        "why": "Evaluating a method means finding where the uncertainty is greatest and describing a specific improvement, not just writing \"be more careful\"."
+      },
+      {
+        "do": "State the variables. The independent variable is the angle of incidence, i. The dependent variable is the angle of refraction, r. The control variables are the same glass block, the same colour of light and the same point of incidence.",
+        "why": "A fair test changes one thing at a time. Different colours are refracted by slightly different amounts, so the colour of the light must be kept the same."
+      },
+      {
+        "do": "Take care with the equipment. A ray box lamp becomes hot, so do not touch the casing. Handle the block by its edges and keep it away from the edge of the bench. Never look directly into the beam of a laser if one is used.",
+        "why": "Safe working is part of the method. Hot lamps cause burns, and dropped glass can break and cut."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-refraction-tir-01",
+      "type": "mcq",
+      "q": "A ray of light travelling in air meets a flat glass surface at an angle of incidence of 30°. Which statement describes what happens to the ray that enters the glass?",
+      "options": [
+        "It slows down and bends towards the normal",
+        "It speeds up and bends away from the normal",
+        "It slows down and bends away from the normal",
+        "It keeps the same speed and bends towards the normal"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Light travels more slowly in glass than in air, so the ray slows down and bends towards the normal. The second option describes glass to air. The third option has the speed right but the direction of the bend wrong, which is the common slip."
+    },
+    {
+      "id": "phy-refraction-tir-02",
+      "type": "mcq",
+      "q": "Light of one colour passes from air into water at an angle of incidence of 40°. Which property of the light does not change?",
+      "options": [
+        "Its speed",
+        "Its wavelength",
+        "Its frequency",
+        "Its direction of travel"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The frequency is set by the source and cannot change at a boundary. The speed falls, the wavelength falls in the same proportion (v = f × λ), and the direction changes because the angle of incidence is not 0°."
+    },
+    {
+      "id": "phy-refraction-tir-03",
+      "type": "mcq",
+      "q": "Two different transparent plastics, X and Y, have refractive indices of 1.33 and 1.52 respectively. A ray in air meets each plastic at the same angle of incidence. Which statement is correct?",
+      "options": [
+        "The ray bends more in X, because light is slower in X",
+        "The ray bends more in Y, because light is slower in Y",
+        "The ray bends more in Y, because light is faster in Y",
+        "The ray bends by the same amount in both, because the angle of incidence is the same"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "A higher refractive index means the light is slowed more and bent more towards the normal, so the ray bends more in Y. The third option has the bending right but the speed wrong. The last option ignores the fact that the refractive index controls the bend."
+    },
+    {
+      "id": "phy-refraction-tir-04",
+      "type": "mcq",
+      "q": "A student says that total internal reflection happens when light goes from a more dense material to a less dense one. Which statement adds the other condition that must be met?",
+      "options": [
+        "The angle of incidence must be greater than the critical angle",
+        "The angle of incidence must be less than the critical angle",
+        "The angle of incidence must be exactly 0°",
+        "The light must change colour at the boundary"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "TIR needs two conditions: light travelling from the more dense to the less dense material, and an angle of incidence greater than the critical angle. If the angle is smaller than the critical angle, some light is refracted out as well as reflected. At exactly the critical angle the refracted ray travels along the boundary."
+    },
+    {
+      "id": "phy-refraction-tir-05",
+      "type": "numeric",
+      "q": "A ray of light in air strikes a glass block at an angle of incidence of 45°. The angle of refraction in the glass is 28°. Calculate the refractive index of the glass.",
+      "answer": 1.5061759587535093,
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n = sin i ÷ sin r",
+        "n = sin 45° ÷ sin 28° = 0.7071 ÷ 0.4695",
+        "n = 1.506 = 1.5 (2 s.f.)"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the angles and the refractive index?",
+        "Take the sine of each angle, in degree mode, then divide."
+      ],
+      "tier": "supplement",
+      "why": "Divide sin i by sin r. The refractive index is a ratio of two sines, so it has no unit. The answer of about 1.5 is typical for glass, which is a useful check."
+    },
+    {
+      "id": "phy-refraction-tir-06",
+      "type": "numeric",
+      "q": "Light in air strikes the surface of a transparent plastic with an angle of incidence of 55°. The refractive index of the plastic is 1.46. Calculate the angle of refraction in the plastic.",
+      "answer": 34.12934624257329,
+      "unit": "°",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "sin r = sin i ÷ n",
+        "sin r = sin 55° ÷ 1.46 = 0.8192 ÷ 1.46 = 0.5611",
+        "r = sin⁻¹ (0.5611) = 34.1°"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange n = sin i ÷ sin r to make sin r the subject.",
+        "After dividing, use the inverse sine key to turn the sine back into an angle."
+      ],
+      "tier": "supplement",
+      "why": "The refractive index divides into sin i to give sin r, and then you must take the inverse sine. Answering 0.56 gives the sine and not the angle. The angle of refraction (34°) is smaller than 55°, as it must be when light slows down."
+    },
+    {
+      "id": "phy-refraction-tir-07",
+      "type": "numeric",
+      "q": "The core of an optical fibre is made from glass with a refractive index of 1.48. Calculate the critical angle for light going from this glass into air.",
+      "answer": 42.50664230270634,
+      "unit": "°",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "sin c = 1 ÷ n",
+        "sin c = 1 ÷ 1.48 = 0.6757",
+        "c = sin⁻¹ (0.6757) = 42.5°"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "At the critical angle the angle of refraction in the air is 90°. What is sin 90°?",
+        "Use sin c = 1 ÷ n and then the inverse sine."
+      ],
+      "tier": "supplement",
+      "why": "Use sin c = 1 ÷ n and then find the inverse sine. Light in the core hitting the wall at more than 42.5° is totally reflected."
+    },
+    {
+      "id": "phy-refraction-tir-08",
+      "type": "numeric",
+      "q": "The refractive index of diamond is 2.42. The speed of light in a vacuum is 3.00 × 10⁸ m s⁻¹. Calculate the speed of light in diamond. Give your answer in standard form, for example 2.5 × 10⁸ or 2.5e8.",
+      "answer": 123966942.14876033,
+      "unit": "m s⁻¹",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "n = c ÷ v, so v = c ÷ n",
+        "v = 3.00 × 10⁸ ÷ 2.42",
+        "v = 1.24 × 10⁸ m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the refractive index to the speed of light in the material?",
+        "Rearrange n = c ÷ v to make v the subject."
+      ],
+      "tier": "supplement",
+      "why": "Light is slowed by a factor of 2.42 in diamond, so its speed is 3.00 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹. Multiplying instead of dividing gives a speed faster than the speed of light in a vacuum, which is impossible."
+    },
+    {
+      "id": "phy-refraction-tir-09",
+      "type": "short",
+      "q": "Explain why a ray of light bends towards the normal when it passes from air into glass at an angle.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Light travels more slowly in glass than in air (its speed decreases).",
+          "any": [
+            "slows",
+            "slower",
+            "decrease in speed",
+            "speed decreases",
+            "lower speed",
+            "reduces speed",
+            "less speed",
+            "speed is less",
+            "speed falls"
+          ]
+        },
+        {
+          "text": "One side (edge) of the wavefront enters the glass and slows down first, so the wavefront turns and the ray changes direction.",
+          "any": [
+            "wavefront",
+            "wave front",
+            "one side",
+            "one edge",
+            "edge of the",
+            "part of the wave",
+            "side of the wave",
+            "enters first",
+            "reaches the glass first",
+            "hits the glass first"
+          ]
+        }
+      ],
+      "model": "Light travels more slowly in glass than in air. When the ray meets the surface at an angle, one side of each wavefront enters the glass and slows down before the other side does, so the wavefront turns and the ray bends towards the normal.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both parts are needed: the change of speed is the cause, and the uneven slowing of the wavefront is why a change of speed makes the direction change. Saying only \"glass is denser\" earns no marks."
+    },
+    {
+      "id": "phy-refraction-tir-10",
+      "type": "short",
+      "q": "Describe how total internal reflection allows light to travel along an optical fibre.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Light enters the end of the core and meets the boundary between the core and the cladding.",
+          "any": [
+            "core",
+            "cladding",
+            "wall",
+            "side of the fibre",
+            "edge of the fibre",
+            "boundary",
+            "surface of the fibre"
+          ]
+        },
+        {
+          "text": "The angle of incidence at the boundary is greater than the critical angle.",
+          "any": [
+            "greater than the critical",
+            "bigger than the critical",
+            "larger than the critical",
+            "above the critical",
+            "more than the critical",
+            "exceeds the critical"
+          ]
+        },
+        {
+          "text": "The light is totally internally reflected each time, so it zig-zags along the fibre with almost no loss of energy.",
+          "any": [
+            "totally reflected",
+            "total internal reflection",
+            "totally internally",
+            "reflected each time",
+            "zig-zag",
+            "zigzag",
+            "no loss",
+            "very little loss",
+            "all of the light is reflected",
+            "all the light is reflected",
+            "100%"
+          ]
+        }
+      ],
+      "model": "Light enters the end of the core and travels towards the boundary with the cladding, which has a lower refractive index. It meets this boundary at an angle of incidence greater than the critical angle, so it is totally internally reflected. This happens repeatedly, so the light zig-zags along the fibre and little energy is lost.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "A good answer names the two conditions (denser core, angle greater than the critical angle) and the result. \"The light bounces along the fibre\" without mentioning total internal reflection or the critical angle earns only the last mark."
+    },
+    {
+      "id": "phy-refraction-tir-11",
+      "type": "short",
+      "q": "A student plots a graph of sin i against sin r for light passing through a glass block. Describe how the refractive index is found from the graph, and suggest one way of reducing the uncertainty in the angles measured with a ray box and protractor.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The graph is a straight line through the origin (sin i is proportional to sin r).",
+          "any": [
+            "straight line",
+            "through the origin",
+            "proportional"
+          ]
+        },
+        {
+          "text": "The refractive index is the gradient of the line.",
+          "any": [
+            "gradient",
+            "slope",
+            "steepness"
+          ]
+        },
+        {
+          "text": "Reduce uncertainty by, for example, using a narrower beam or a sharp pencil, marking the ray at points far apart, or repeating the readings and averaging.",
+          "any": [
+            "narrow",
+            "thinner",
+            "thin ray",
+            "sharp pencil",
+            "far apart",
+            "further apart",
+            "repeat",
+            "average",
+            "mean",
+            "parallax",
+            "longer line"
+          ]
+        }
+      ],
+      "model": "The graph should be a straight line through the origin, because sin i is proportional to sin r. The refractive index is the gradient of the line, found with a large triangle. Uncertainty can be reduced by using a narrower beam of light, drawing sharper and longer lines, marking the ray at points far apart, or repeating each reading and taking the mean.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "practical",
+      "tier": "supplement",
+      "why": "Since n = sin i ÷ sin r, the gradient of sin i against sin r is n. The improvement must be specific: a vague answer such as \"be more careful\" does not earn the mark."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "id": "phy-a2-rectification-smoothing",
+  "title": "Rectification and smoothing",
+  "level": "a2",
+  "summary": "Explain half-wave and full-wave rectification with diodes, describe how a reservoir capacitor smooths the output, and calculate ripple, time constants and capacitance for a d.c. power supply.",
+  "sections": [
+    {
+      "heading": "Diodes and half-wave rectification",
+      "body": "A **diode** conducts in one direction only. When it is forward biased, with the anode more positive than the cathode, it has a very small resistance, and a silicon diode needs about 0.6 V across it before it conducts. When it is reverse biased it has a very large resistance, so almost no current passes. In calculations an **ideal diode** is taken to have zero resistance in the forward direction and infinite resistance in the reverse direction.\n\nThese properties turn alternating current into current that flows one way only, a process called **rectification**. In **half-wave rectification** a single diode is placed in series with the load resistor. During the half-cycles in which the supply makes the anode positive, the diode conducts and the load sees the supply voltage. During the other half-cycles the diode blocks and the voltage across the load is zero. The output is a series of positive humps separated by gaps. It is unidirectional but far from steady, it has the same frequency as the supply, and half of the supply is wasted. The mean value of the output is only about 0.32 of the peak."
+    },
+    {
+      "heading": "Full-wave rectification with a bridge",
+      "body": "A **bridge rectifier** uses four diodes arranged in a diamond, with the supply across one pair of corners and the load across the other. In one half-cycle, two diodes at opposite sides of the bridge are forward biased and the other two are reverse biased. Current flows from the supply through one conducting diode, through the load, then back through the other conducting diode. In the next half-cycle the supply polarity is reversed, the other pair of diodes conducts, and the current passes through the load in the **same direction** as before.\n\nBoth half-cycles of the supply are therefore used. The load voltage is a train of positive humps with no gaps, at **twice** the supply frequency: 100 Hz from the 50 Hz mains. The mean output is about 0.64 of the peak, twice that of the half-wave circuit.\n\nThe current always passes through two diodes in series, so a silicon bridge loses about 1.2 V from the peak. A 9.0 V rms supply has a peak of 9.0 × √2 = 12.7 V, so the load sees a peak of about 11.5 V. An ideal-diode calculation ignores this loss; say which one you use."
+    },
+    {
+      "heading": "The reservoir capacitor",
+      "body": "A rectified output is not smooth enough for most electronics. A large capacitor, the **reservoir** or **smoothing capacitor**, connected in parallel with the load, stores charge near each peak and supplies the load when the rectified voltage drops. The action has two phases in each cycle:\n\n- **Charging.** While the rectified voltage rises above the voltage on the capacitor, the diodes conduct and the capacitor charges rapidly to close to the peak. The charging time constant is small because the resistance of the supply and diodes is small.\n- **Discharging.** When the rectified voltage falls below the capacitor voltage, the diodes become reverse biased and block the path back to the supply. The only path left for the capacitor is through the load resistor R, which it discharges slowly with time constant RC. The load is powered by the capacitor until the next peak of the supply recharges it.\n\nThe result is a **sawtooth ripple**: the voltage falls a little between peaks and is topped up again. The smoothed voltage varies between the peak value and a slightly lower value. The ripple is the difference between them."
+    },
+    {
+      "heading": "How big is the ripple?",
+      "body": "The discharge follows V = V₀ exp(−t ÷ RC), so what matters is how the time constant RC compares with the time Δt between recharges. For half-wave rectification Δt is the period T of the supply, and for full-wave it is T ÷ 2, since the capacitor is recharged twice per cycle. If RC is much greater than Δt, the voltage drops only a little and the fall is almost a straight line. The load then draws an almost constant current I, and the charge lost is\n\nΔQ = I Δt, so the ripple is **ΔV = I Δt ÷ C**\n\nwhich also equals V₀ Δt ÷ (R C). From this you can read how each change affects the ripple:\n\n- A larger capacitance C gives a smaller ripple, because the same lost charge makes a smaller change in voltage.\n- A larger load resistance means a smaller current and a smaller ripple. A load that draws more current gives a bigger ripple, and the average output voltage falls.\n- A shorter interval Δt gives a smaller ripple. Full-wave rectification halves the ripple compared with half-wave, for the same C and R. A higher supply frequency does the same.\n\nWhen RC is not much greater than Δt, use the exponential. For example, with RC = 0.22 s and Δt = 0.010 s the voltage falls to exp(−0.010 ÷ 0.22) = 0.955 of its peak value, a 4.4 % drop."
+    },
+    {
+      "heading": "A d.c. power supply and its trade-offs",
+      "body": "A mains d.c. power supply, such as a phone charger, is a chain of stages: a transformer steps down the mains voltage, a bridge rectifier makes the output unidirectional, a reservoir capacitor smooths it, and often a voltage regulator then holds the output at a fixed value so that the remaining ripple and the changes with load do not reach the circuit.\n\nThere are trade-offs. A bigger capacitor reduces the ripple, but it costs more, takes up more space and has to charge in shorter, larger bursts. Because the diodes conduct only near the peaks, they carry brief pulses of current much larger than the mean load current. Electrolytic capacitors are polarised and must be connected with the positive terminal towards the more positive side, or they can fail.\n\nIn an exam answer about smoothing, always mention the capacitor discharging slowly through the load, the diodes blocking the reverse path, and the recharging at the next peak. These three points explain the shape of the output."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Ripple on a smoothed supply",
+      "problem": "A full-wave rectified 50 Hz supply is smoothed by a 4700 µF capacitor across a load drawing 0.20 A. Estimate the ripple voltage.",
+      "steps": [
+        "Time between recharges: Δt = 1 ÷ (2 × 50) = 0.010 s (full-wave)",
+        "C = 4700 µF = 4.7 × 10⁻³ F",
+        "ΔV = I Δt ÷ C = (0.20 × 0.010) ÷ (4.7 × 10⁻³)",
+        "ΔV = 0.43 V"
+      ],
+      "answer": "0.43 V (about 0.43 V)"
+    },
+    {
+      "title": "Choosing a smoothing capacitor",
+      "problem": "A load draws 0.50 A from a rectified 50 Hz supply. The ripple must not exceed 0.20 V. Calculate the minimum capacitance needed with half-wave rectification and with full-wave rectification.",
+      "steps": [
+        "Rearrange ΔV = I Δt ÷ C to give C = I Δt ÷ ΔV",
+        "Half-wave: Δt = 1 ÷ 50 = 0.020 s, so C = (0.50 × 0.020) ÷ 0.20 = 0.050 F = 50 000 µF",
+        "Full-wave: Δt = 0.010 s, so C = (0.50 × 0.010) ÷ 0.20 = 0.025 F = 25 000 µF",
+        "Full-wave rectification needs half the capacitance"
+      ],
+      "answer": "50 000 µF (half-wave) and 25 000 µF (full-wave)"
+    }
+  ],
+  "mistakes": [
+    "A diode only lets the current flow, so a rectified output is smooth d.c. → Rectification only makes the current flow one way. The output still rises and falls as a series of pulses between zero and the peak, so a reservoir capacitor is needed for smoothing.",
+    "A bridge rectifier turns the negative half-cycles into zero. → That is half-wave rectification. In a bridge the other pair of diodes conducts in the negative half-cycle and reverses the connection to the load, so the current is in the same direction at all times.",
+    "The ripple frequency of a full-wave rectifier is the same as the supply, 50 Hz. → There are two humps per cycle, so the ripple frequency is 2f = 100 Hz. Half-wave rectification has a ripple frequency equal to f.",
+    "A bigger load resistance makes the ripple bigger because there is more voltage across it. → A bigger resistance draws less current, so the capacitor loses less charge between peaks (ΔV = I Δt ÷ C), and the ripple is smaller.",
+    "The capacitor discharges back through the diodes into the supply. → The diodes are reverse biased once the rectified voltage falls below the capacitor voltage, so they block the reverse current. The only path for the capacitor to discharge is through the load.",
+    "Peak output of a rectifier equals the rms value of the supply. → The capacitor charges to the peak value, V₀ = Vrms × √2, less the diode drop(s). A 12 V rms supply gives about 17 V peak."
+  ],
+  "glossary": [
+    {
+      "term": "rectification",
+      "definition": "The conversion of an alternating current into a current that flows in one direction only, using diodes.",
+      "markScheme": "Say \"a.c. to current in one direction\" and name the diode. \"Making it d.c.\" without saying that the output is still varying is incomplete."
+    },
+    {
+      "term": "half-wave rectification",
+      "definition": "Rectification using a single diode, which passes one half of each cycle and blocks the other.",
+      "markScheme": "State that only one half-cycle is used and the output is zero for the other half. The output frequency equals the supply frequency."
+    },
+    {
+      "term": "full-wave rectification",
+      "definition": "Rectification which makes use of both half-cycles, for example with a bridge of four diodes, so the output has twice the supply frequency.",
+      "markScheme": "Say both half-cycles produce current in the same direction through the load. Mention the doubled frequency."
+    },
+    {
+      "term": "reservoir (smoothing) capacitor",
+      "definition": "A capacitor in parallel with the load which charges at the peaks and discharges through the load between the peaks.",
+      "markScheme": "Describe it charging near the peak and discharging slowly through the load. The diodes prevent discharge back through the supply."
+    },
+    {
+      "term": "ripple",
+      "definition": "The small variation in the output voltage of a smoothed supply as the capacitor discharges between peaks.",
+      "markScheme": "Say the voltage drop between recharges (peak to lowest value). Ripple is reduced by a larger capacitance or a larger load resistance."
+    },
+    {
+      "term": "time constant",
+      "definition": "For a capacitor discharging through a resistor, RC: the time for the voltage to fall to 1 ÷ e (37 %) of its starting value.",
+      "markScheme": "Give RC and the fall to 1 ÷ e or 37 %. For smoothing, RC must be much greater than the time between peaks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-rectification-smoothing-01",
+      "type": "mcq",
+      "q": "A single ideal diode is connected in series with a resistor and a sinusoidal alternating supply. Which statement describes the potential difference across the resistor?",
+      "options": [
+        "It is positive during every half-cycle of the supply",
+        "It is a steady value equal to the peak voltage",
+        "It is zero during the half-cycles in which the diode is reverse biased",
+        "It is negative during the half-cycles in which the diode is reverse biased"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The diode conducts in the forward half-cycles and blocks in the others, so the load voltage is zero for the blocked half-cycles. A positive voltage in every half-cycle describes a bridge rectifier, which needs four diodes."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-02",
+      "type": "mcq",
+      "q": "A half-wave rectifier with a reservoir capacitor across the load is replaced by a bridge rectifier, with the same supply, the same capacitor and the same load resistor. What is the main effect on the output?",
+      "options": [
+        "The ripple is halved, because the capacitor is recharged twice as often",
+        "The ripple is doubled, because the load receives twice as much current",
+        "The ripple is unchanged, because C and R have not changed",
+        "The ripple is removed completely"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "With a bridge the capacitor is recharged twice per cycle, so the interval Δt over which it discharges is halved, and the ripple ΔV = I Δt ÷ C halves. The option saying it is unchanged ignores that the time between recharges has also changed."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-03",
+      "type": "mcq",
+      "q": "The reservoir capacitor in a bridge rectifier circuit is connected across the load. Between the peaks of the rectified voltage it supplies current to the load. Why does it not discharge back through the diodes and the supply?",
+      "options": [
+        "The diodes have a very small resistance in the forward direction",
+        "The diodes are reverse biased when the rectified voltage is lower than the capacitor voltage",
+        "The load resistance is much smaller than the resistance of the supply",
+        "The transformer prevents current flowing back into the supply"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Once the rectified voltage drops below the voltage across the capacitor, the diodes are reverse biased and block current. The capacitor can therefore discharge only through the load. The forward resistance of a diode is irrelevant in the reverse direction."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-04",
+      "type": "mcq",
+      "q": "A smoothed d.c. supply has ripple ΔV when it supplies a load of resistance R. The load is replaced by a resistor of resistance R ÷ 2, which draws twice as much current, and nothing else changes. Assuming RC is still much longer than the time between peaks, what is the approximate new ripple?",
+      "options": [
+        "Halved",
+        "Unchanged",
+        "Four times as large",
+        "Doubled"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "ΔV = I Δt ÷ C, so the ripple is proportional to the load current. Halving the resistance doubles the current and so doubles the ripple. The first option gets the inverse, which is the effect of doubling the resistance.",
+      "hints": [
+        "Which quantity does the ripple depend on directly: the resistance or the current?"
+      ]
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-05",
+      "type": "numeric",
+      "q": "A bridge rectifier is made from four silicon diodes. Each diode drops 0.60 V while it conducts. It is connected to a transformer secondary of 9.0 V rms. Calculate the peak potential difference across the load in volts.",
+      "answer": 11.527922061357858,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Peak supply voltage V₀ = 9.0 × √2 = 12.73 V",
+        "Two diodes conduct at any moment, so the total drop is 2 × 0.60 = 1.2 V",
+        "Peak load voltage = 12.73 − 1.2 = 11.5 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the peak supply voltage.",
+        "How many diodes carry the current at any moment?"
+      ],
+      "why": "Convert from rms to peak before subtracting the diode drops. In a bridge the current passes through two diodes in series, so the loss is 1.2 V, not 0.6 V."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-06",
+      "type": "numeric",
+      "q": "A reservoir capacitor of capacitance 2200 µF is connected in parallel with a load resistor of 100 Ω. Calculate the time constant of the discharge, in seconds.",
+      "answer": 0.22,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Convert: C = 2200 µF = 2.2 × 10⁻³ F",
+        "Time constant = R C = 100 × 2.2 × 10⁻³",
+        "RC = 0.22 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the time constant of a capacitor discharging through a resistor?",
+        "Convert microfarads to farads."
+      ],
+      "why": "The time constant is the product of R and C with C in farads. Leaving C in microfarads would give a result a million times too large."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-07",
+      "type": "numeric",
+      "q": "A full-wave rectified supply is derived from 50 Hz mains and smoothed by a 4700 µF capacitor. The load draws a steady current of 0.25 A. Estimate the ripple voltage in volts, assuming the capacitor discharges at a constant current for the whole time between recharges.",
+      "answer": 0.5319148936170213,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Full-wave: the capacitor is recharged every Δt = 1 ÷ (2 × 50) = 0.010 s",
+        "Charge lost ΔQ = I Δt = 0.25 × 0.010 = 2.5 × 10⁻³ C",
+        "ΔV = ΔQ ÷ C = 2.5 × 10⁻³ ÷ 4.7 × 10⁻³ = 0.532 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How long is it between successive peaks of the rectified voltage?",
+        "Use ΔV = I Δt ÷ C."
+      ],
+      "why": "The charge lost between recharges is I Δt and the capacitor voltage falls by that charge divided by C. Using the full period of 0.020 s here would give double the correct ripple."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-08",
+      "type": "numeric",
+      "q": "A 2200 µF smoothing capacitor is charged to 15.0 V at a peak of a full-wave rectified 50 Hz supply and then discharges through a 100 Ω load until the next peak. Use V = V₀ exp(−t ÷ RC) to calculate the ripple voltage, the difference between the peak voltage and the voltage just before the next peak, in volts.",
+      "answer": 0.6665544559757368,
+      "unit": "V",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Time between peaks t = 1 ÷ 100 = 0.010 s",
+        "RC = 100 × 2.2 × 10⁻³ = 0.22 s",
+        "V = 15.0 × exp(−0.010 ÷ 0.22) = 15.0 × 0.9556 = 14.33 V",
+        "Ripple = 15.0 − 14.33 = 0.667 V"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out RC, then the voltage after 0.010 s from the exponential.",
+        "The ripple is the peak minus that voltage."
+      ],
+      "why": "Find the capacitor voltage at the end of the discharge, then subtract it from the peak. The constant-current formula gives about 0.68 V here, close but not exact because the discharge is slightly curved."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-09",
+      "type": "numeric",
+      "q": "A half-wave rectified 50 Hz supply is smoothed by a reservoir capacitor. The load draws 0.40 A and the ripple must not exceed 0.50 V. Calculate the minimum capacitance in microfarads.",
+      "answer": 16000.0,
+      "unit": "µF",
+      "units": [
+        "uF",
+        "microfarad",
+        "microfarads"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Half-wave: the capacitor is recharged once per cycle, Δt = 1 ÷ 50 = 0.020 s",
+        "C = I Δt ÷ ΔV = (0.40 × 0.020) ÷ 0.50",
+        "C = 1.6 × 10⁻² F = 16000 µF"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange ΔV = I Δt ÷ C for C.",
+        "How often is the capacitor recharged in half-wave rectification?"
+      ],
+      "why": "Rearrange ΔV = I Δt ÷ C to make C the subject. With half-wave rectification the time between recharges is the full period, 20 ms. With a bridge, half this capacitance would do."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-10",
+      "type": "short",
+      "q": "Describe how a bridge rectifier makes the current through the load flow in the same direction during both half-cycles of an alternating supply.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "In one half-cycle a pair of diodes (at opposite corners of the bridge) is forward biased and conducts, while the other pair is reverse biased and blocks.",
+          "any": [
+            "pair",
+            "two diodes",
+            "forward biased",
+            "conduct",
+            "opposite"
+          ]
+        },
+        {
+          "text": "In the next half-cycle the supply polarity reverses so the other pair of diodes conducts and the first pair blocks.",
+          "any": [
+            "other pair",
+            "next half",
+            "reverses",
+            "reversed",
+            "other two",
+            "alternate"
+          ]
+        },
+        {
+          "text": "In both cases the current passes through the load in the same direction, so both half-cycles are used (full-wave rectification).",
+          "any": [
+            "same direction",
+            "one direction",
+            "both half",
+            "full-wave",
+            "full wave",
+            "both halves"
+          ]
+        }
+      ],
+      "model": "In one half-cycle two diodes at opposite corners of the bridge are forward biased and conduct, so current passes through the load in one direction. In the next half-cycle the polarity of the supply is reversed and the other two diodes conduct. The connections to the load are reversed by the bridge, so the current through the load is in the same direction in both half-cycles.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the pairs of diodes conducting in turn, the change over when the supply reverses, and the unchanged load current direction. Sketching a waveform is not enough without the diode action."
+    },
+    {
+      "id": "phy-a2-rectification-smoothing-11",
+      "type": "short",
+      "q": "Explain how a reservoir capacitor smooths the output of a rectifier, and why the output still has a small ripple.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The capacitor charges to about the peak voltage while the rectified voltage is above the capacitor voltage (the diodes conduct).",
+          "any": [
+            "charges",
+            "charged",
+            "peak",
+            "conduct"
+          ]
+        },
+        {
+          "text": "When the rectified voltage falls below the capacitor voltage, the diodes stop conducting and the capacitor discharges slowly through the load (long time constant RC), keeping the voltage up.",
+          "any": [
+            "discharge",
+            "load",
+            "time constant",
+            "rc",
+            "slowly",
+            "blocks",
+            "reverse biased"
+          ]
+        },
+        {
+          "text": "The capacitor voltage falls a little before the next peak recharges it, so the output has a ripple.",
+          "any": [
+            "falls",
+            "recharge",
+            "next peak",
+            "ripple",
+            "drops",
+            "topped up"
+          ]
+        }
+      ],
+      "model": "The capacitor charges to near the peak voltage while the diodes conduct. When the rectified voltage falls below the capacitor voltage the diodes are reverse biased, and the capacitor discharges slowly through the load, supplying the current. Because RC is long compared with the time between peaks the voltage falls only a little, until the next peak recharges the capacitor. This small fall and rise each cycle is the ripple.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three points: charging at the peak, slow discharge through the load with the diodes blocking, and the recharge that leaves the ripple. A common weak answer says only that the capacitor 'stores charge' without the discharge and the time constant."
+    }
+  ]
+}

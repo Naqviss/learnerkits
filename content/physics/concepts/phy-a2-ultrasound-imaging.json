@@ -1,0 +1,378 @@
+{
+  "id": "phy-a2-ultrasound-imaging",
+  "title": "Ultrasound in medicine",
+  "level": "a2",
+  "summary": "Explain how piezoelectric probes produce and detect ultrasound, use pulse-echo timing, acoustic impedance and attenuation to interpret A-scans and B-scans, and compare ultrasound with X-rays, including Doppler measurements and safety.",
+  "sections": [
+    {
+      "heading": "Producing and detecting ultrasound",
+      "body": "**Ultrasound** is sound with a frequency above the upper limit of human hearing, 20 kHz. Medical scanners use frequencies of about 1 to 15 MHz. The wavelength follows from λ = c ÷ f. In soft tissue, where the speed of ultrasound is about 1500 m s⁻¹, a 3 MHz beam has a wavelength of 0.5 mm. That short wavelength is what allows small structures to be resolved.\n\nBoth the production and the detection rely on the **piezoelectric effect**. A piezoelectric crystal, such as quartz or lead zirconate titanate, changes thickness when a potential difference is applied across it, and it produces a potential difference when it is squeezed. In a probe an alternating p.d. at the frequency of the crystal's resonance makes it vibrate with a large amplitude, and the vibrations travel into the body as ultrasound. When the echoes return, they compress the crystal and make a tiny alternating p.d. across it, which is amplified and processed. One crystal is used for both jobs: it emits a very short pulse, a few microseconds long, then listens for the echoes. A damping block behind the crystal stops it ringing, so that the pulses are short."
+    },
+    {
+      "heading": "Pulse-echo and the A-scan and B-scan",
+      "body": "In the **pulse-echo** method, a short pulse travels into the body. At each boundary between materials, part of the pulse is reflected and returns as an echo. The time t between emission and the arrival of an echo is the time for the round trip, so the depth of the boundary is\n\n**d = c t ÷ 2**\n\nA factor of 2 is needed because the pulse travels to the boundary and back. The speed in soft tissue, about 1500 m s⁻¹, is used for every depth, since the speeds in different soft tissues vary by only a few percent.\n\nIn an **A-scan** (amplitude scan) the probe is held at a fixed position and the display shows the amplitude of the echoes against time, which is equivalent to depth. It measures distances along a single line, for example the length of the eye or the depth of an organ. In a **B-scan** (brightness scan) the probe is moved across the surface, or an array of many small crystals is used. Each line of echoes is shown as a row of dots whose brightness is proportional to the echo amplitude. The rows are put together to build a two-dimensional cross-section, such as a scan of a fetus. Echoes from deeper structures are weaker, so the receiver amplifies them more, a process called time-gain compensation."
+    },
+    {
+      "heading": "Acoustic impedance and reflection",
+      "body": "How much of a pulse is reflected at a boundary depends on the **acoustic impedance** Z of the two materials, defined by\n\n**Z = ρ c**\n\nwhere ρ is the density and c is the speed of ultrasound in the material, giving the unit kg m⁻² s⁻¹. The fraction of the intensity that is reflected at a boundary between materials of impedances Z₁ and Z₂ is the **intensity reflection coefficient**\n\n**I(reflected) ÷ I(incident) = (Z₂ − Z₁)² ÷ (Z₂ + Z₁)²**\n\nThe rest of the intensity is transmitted. If the impedances are very different, almost everything is reflected and almost nothing passes through. If they are about the same, little is reflected and nearly all is transmitted. Typical values are about 4 × 10² kg m⁻² s⁻¹ for air, 1.4 × 10⁶ for fat, 1.7 × 10⁶ for muscle and 4 to 7 × 10⁶ for bone. The boundaries between different soft tissues reflect only about 1 % or less, which is just right: enough echo to see, and enough transmitted to image deeper layers. Bone reflects strongly, so structures behind it are hard to see, and air reflects almost completely, so lungs and gas in the bowel cannot be scanned well.\n\nWithout a coupling medium, a thin layer of air would be left between the probe and the skin. The boundary between the probe and air and between air and skin would reflect more than 99.9 % of the intensity. The **coupling gel** has an impedance similar to that of skin and the probe, removes the air and lets nearly all of the ultrasound enter the body. It is an example of impedance matching."
+    },
+    {
+      "heading": "Attenuation, frequency and resolution",
+      "body": "As the ultrasound travels through tissue it loses intensity through absorption, which turns energy into thermal energy, and through scattering by small structures. The intensity falls exponentially with distance:\n\n**I = I₀ exp(−μ x)**\n\nwhere μ is the attenuation coefficient and x is the distance travelled. For ultrasound that has been reflected from a boundary at depth d, the path is 2d, so the echo has been attenuated over a distance 2d. The coefficient μ increases with frequency, roughly in proportion to it in soft tissue.\n\nThis leads to a compromise in the choice of frequency:\n\n- A **higher frequency** has a shorter wavelength, so smaller details are resolved, and the pulse is shorter, so boundaries close together in depth can be separated. However, the attenuation is greater, so the echoes from deep structures are too weak.\n- A **lower frequency** penetrates more deeply but gives a poorer resolution.\n\nFor deep structures such as the abdomen or a fetus, about 2 to 5 MHz is used. For structures near the surface, such as the thyroid, skin or the eye, 7 to 15 MHz is used to get good detail. The pulse must also be short. Two boundaries at a separation Δd along the beam give echoes separated by 2Δd ÷ c in time, and the echoes can be told apart only if the pulse is shorter than that."
+    },
+    {
+      "heading": "Doppler ultrasound",
+      "body": "Moving reflectors change the frequency of the echo. Red blood cells moving in an artery reflect ultrasound, and the frequency of the echo is shifted by the Doppler effect. The frequency of an echo reflected from a moving target is shifted by\n\n**Δf = 2 f v cos θ ÷ c**\n\nwhere f is the emitted frequency, v is the speed of the blood (much smaller than c), c is the speed of ultrasound and θ is the angle between the beam and the direction of the blood flow. The factor of 2 arises because the moving cells act first as a moving receiver and then as a moving source. The shift is zero at θ = 90°, so the probe is held at an angle, often about 60°, to the vessel. A shift to a higher frequency means that the blood is moving towards the probe and a lower one away from it. The speed is calculated from the shift, and the method is used to find narrowed or blocked arteries and to monitor a fetal heartbeat. The shifts are a few kilohertz, which is within the audible range, and the signal can be played through a loudspeaker."
+    },
+    {
+      "heading": "Ultrasound compared with X-rays; safety",
+      "body": "Ultrasound and X-rays give complementary information:\n\n- Ultrasound is **non-ionising**. At diagnostic intensities there is no known harmful effect, so it is used for the examination of a fetus and can be repeated. X-rays are ionising and carry a small risk of causing cancer, so each exposure has to be justified.\n- Ultrasound shows soft tissue boundaries well, in real time, with cheap and portable equipment. X-rays show bone and dense structures with high contrast, and CT gives detailed three-dimensional images, but contrast between soft tissues is poor in a normal X-ray.\n- Ultrasound cannot pass through bone or air, and its depth is limited. The quality of the image also depends on the skill of the operator. X-rays pass through the whole body.\n\nHigh-intensity ultrasound can heat tissue and cause tiny bubbles to form and collapse (cavitation), so the intensity and the scan time are kept as low as reasonably practicable. Diagnostic B-scans and Doppler scans are considered safe at the levels normally used."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Depth of a boundary from the echo time",
+      "problem": "A pulse of ultrasound is sent into tissue, and the echo from a boundary returns 78 µs later. The speed of ultrasound in the tissue is 1500 m s⁻¹. Calculate the depth of the boundary.",
+      "steps": [
+        "The pulse travels to the boundary and back, so total path = c t",
+        "c t = 1500 × 78 × 10⁻⁶ = 0.117 m",
+        "Depth d = c t ÷ 2 = 0.117 ÷ 2",
+        "d = 0.0585 m = 5.85 cm"
+      ],
+      "answer": "0.0585 m (5.85 cm)"
+    },
+    {
+      "title": "Reflection at a fat-muscle boundary",
+      "problem": "The acoustic impedance of fat is 1.38 × 10⁶ kg m⁻² s⁻¹ and that of muscle is 1.70 × 10⁶ kg m⁻² s⁻¹. Calculate the fraction of the ultrasound intensity reflected at a boundary between them, and the fraction transmitted.",
+      "steps": [
+        "Reflected fraction = (Z₂ − Z₁)² ÷ (Z₂ + Z₁)²",
+        "= (1.70 × 10⁶ − 1.38 × 10⁶)² ÷ (1.70 × 10⁶ + 1.38 × 10⁶)²",
+        "= (0.32 ÷ 3.08)²",
+        "= 0.0108, which is about 1.1 %",
+        "Transmitted fraction = 1 − 0.0108 = 0.989"
+      ],
+      "answer": "Reflected 0.011 (1.1 %), transmitted 0.989 (98.9 %)"
+    }
+  ],
+  "mistakes": [
+    "The depth of a boundary is c × t, where t is the time between the pulse and the echo. → The echo has made a round trip, so the distance to the boundary is c t ÷ 2. Forgetting the 2 doubles every depth.",
+    "Gel is put on the skin to lubricate the probe, so that it moves easily. → The main purpose of the gel is to match the impedance of the probe to the skin and exclude air. Without it, over 99.9 % of the ultrasound is reflected at the air gap and almost none enters the body.",
+    "The greater the difference in impedance between two materials, the more ultrasound is transmitted. → A large difference gives strong reflection and little transmission. A small difference means that most of the energy passes through.",
+    "Higher-frequency ultrasound is always better, because it gives better detail. → The attenuation also increases with frequency, so the penetration falls. The frequency chosen is a compromise between detail and depth.",
+    "Ultrasound is a transverse wave like X-rays. → Ultrasound is a longitudinal pressure wave in a material medium and cannot travel in a vacuum, whereas X-rays are transverse electromagnetic waves. They are not the same kind of wave.",
+    "In Doppler measurements the frequency shift is greatest when the beam is at 90° to the blood flow. → The shift is proportional to cos θ, so it is zero at 90° and greatest when the beam is along the flow (θ = 0°). Probes are therefore angled at about 60° or less."
+  ],
+  "glossary": [
+    {
+      "term": "ultrasound",
+      "definition": "Sound waves with a frequency greater than 20 kHz, the upper limit of human hearing. Medical scanners use about 1 to 15 MHz.",
+      "markScheme": "Say 'sound of frequency above 20 kHz'. It is a longitudinal wave: 'high-energy sound' is not accepted."
+    },
+    {
+      "term": "piezoelectric effect",
+      "definition": "The production of a potential difference across a crystal when it is squeezed, and the change in thickness of the crystal when a p.d. is applied across it.",
+      "markScheme": "Mention both directions: p.d. causes the crystal to vibrate (producing ultrasound), and the crystal produces a p.d. when ultrasound arrives (detection)."
+    },
+    {
+      "term": "acoustic impedance (Z)",
+      "definition": "The product of the density of a material and the speed of sound in it, Z = ρ c, with unit kg m⁻² s⁻¹. It determines how much ultrasound is reflected at a boundary.",
+      "markScheme": "Give Z = ρ c. Say that the reflection at a boundary depends on the difference between the impedances."
+    },
+    {
+      "term": "intensity reflection coefficient",
+      "definition": "The fraction of the incident intensity that is reflected at a boundary: (Z₂ − Z₁)² ÷ (Z₂ + Z₁)².",
+      "markScheme": "State the equation with the squares. The fraction transmitted is 1 minus this value."
+    },
+    {
+      "term": "A-scan",
+      "definition": "A display of the amplitude of echoes against time (depth) for a probe at a fixed position; it measures distances along one line.",
+      "markScheme": "Say amplitude against time or depth from a fixed probe position. A B-scan gives a two-dimensional image with brightness showing amplitude."
+    },
+    {
+      "term": "B-scan",
+      "definition": "A two-dimensional image built from many lines of echoes, with the brightness of each dot proportional to the amplitude of the echo.",
+      "markScheme": "Mention brightness proportional to echo strength and the combination of many lines (from a moving probe or an array of crystals)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-ultrasound-imaging-01",
+      "type": "mcq",
+      "q": "Which effect is used to produce ultrasound in the probe of a medical scanner?",
+      "options": [
+        "The photoelectric effect",
+        "The Doppler effect",
+        "Thermionic emission",
+        "The piezoelectric effect"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A piezoelectric crystal changes thickness when an alternating p.d. is applied across it, so it vibrates and emits ultrasound. The same crystal produces a p.d. when echoes squeeze it. The Doppler effect is used for measuring moving blood, not for producing the ultrasound."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-02",
+      "type": "mcq",
+      "q": "A coupling gel is spread between an ultrasound probe and the skin. What is the main reason for using it?",
+      "options": [
+        "It removes the air layer, which would reflect almost all the ultrasound because of its impedance mismatch with skin",
+        "It lubricates the probe so that it can slide smoothly over the skin without discomfort to the patient",
+        "It absorbs the heat made by the vibrating crystal so that the probe does not burn the skin",
+        "It increases the frequency of the ultrasound entering the body, which improves the resolution of the image"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Air has an impedance a few thousand times smaller than that of tissue, so a boundary with air reflects more than 99.9 % of the intensity. The gel has an impedance close to that of skin and removes the air layer. The lubrication is a side benefit, not the physics reason."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-03",
+      "type": "mcq",
+      "q": "Approximate acoustic impedances, in units of 10⁶ kg m⁻² s⁻¹, are: soft tissue 1.6, muscle 1.7, bone 6.0 and air 0.0004. Which boundary reflects the largest fraction of ultrasound intensity incident on it?",
+      "options": [
+        "Soft tissue to muscle",
+        "Soft tissue to air",
+        "Soft tissue to bone",
+        "Muscle to bone"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The reflected fraction depends on the size of the difference between the impedances relative to their sum. For tissue to air it is more than 99.9 %. For tissue to bone it is (4.4 ÷ 7.6)² = 0.34, which is large but much smaller. The muscle to bone boundary gives (4.3 ÷ 7.7)² = 0.31, and the soft tissue to muscle boundary reflects less than 1 %. The tempting option is bone, which people link with strong reflection."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-04",
+      "type": "mcq",
+      "q": "A short pulse of ultrasound, rather than a long one, is used in pulse-echo imaging. What is the reason for this?",
+      "options": [
+        "Echoes from boundaries close together in depth overlap if the pulse is long, so they cannot be told apart",
+        "A short pulse delivers a higher average intensity to the tissue, so the echoes are stronger",
+        "A short pulse has a higher frequency, which increases its penetration into the tissue",
+        "A long pulse would be completely reflected at the first boundary, so no echoes would come from deeper tissue"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Boundaries at a separation Δd give echoes separated in time by 2Δd ÷ c. If the pulse lasts longer than this the echoes merge, and the depth resolution is poor. A short pulse does not increase the penetration, which falls with frequency."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-05",
+      "type": "numeric",
+      "q": "Ultrasound of frequency 3.5 MHz travels through soft tissue, in which its speed is 1500 m s⁻¹. Calculate the wavelength of the ultrasound in millimetres.",
+      "answer": 0.42857142857142855,
+      "unit": "mm",
+      "units": [
+        "mm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = c ÷ f",
+        "λ = 1500 ÷ (3.5 × 10⁶)",
+        "λ = 4.29 × 10⁻⁴ m = 0.429 mm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, frequency and wavelength?",
+        "1 MHz = 10⁶ Hz."
+      ],
+      "why": "Convert the frequency from MHz to Hz first. The wavelength of about 0.43 mm sets the smallest detail that the scan can resolve."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-06",
+      "type": "numeric",
+      "q": "A pulse of ultrasound is sent from the surface of the body towards a fetus, and the echo from the fetal skull arrives 130 µs after the pulse was emitted. The speed of ultrasound in the tissue is 1540 m s⁻¹. Calculate the depth of the skull below the surface, in centimetres.",
+      "answer": 10.01,
+      "unit": "cm",
+      "units": [
+        "cm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Total path = c t = 1540 × 130 × 10⁻⁶ = 0.2002 m",
+        "The pulse goes to the skull and back, so depth = 0.2002 ÷ 2",
+        "Depth = 0.1001 m = 10.0 cm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the pulse travel in total?",
+        "The pulse travels to the skull and back."
+      ],
+      "why": "The time is for the round trip, so the depth is c t ÷ 2. Convert µs to s before multiplying, and metres to centimetres at the end."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-07",
+      "type": "numeric",
+      "q": "The acoustic impedance of muscle is 1.70 × 10⁶ kg m⁻² s⁻¹ and that of bone is 6.40 × 10⁶ kg m⁻² s⁻¹. Calculate the fraction of the incident ultrasound intensity that is reflected at a muscle-bone boundary.",
+      "answer": 0.33668648071940255,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Reflected fraction = (Z₂ − Z₁)² ÷ (Z₂ + Z₁)²",
+        "= (6.40 × 10⁶ − 1.70 × 10⁶)² ÷ (6.40 × 10⁶ + 1.70 × 10⁶)²",
+        "= (4.70 ÷ 8.10)²",
+        "= 0.337"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use (Z₂ − Z₁)² ÷ (Z₂ + Z₁)².",
+        "Remember to square the whole ratio."
+      ],
+      "why": "Square the ratio of the difference to the sum. Forgetting the square gives 0.58. About one third of the intensity is reflected here, so bone casts an 'acoustic shadow'."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-08",
+      "type": "numeric",
+      "q": "Doppler ultrasound of frequency 5.0 MHz is used to measure blood flow. The beam makes an angle of 60° with the direction of flow. Red blood cells move at 0.40 m s⁻¹, and the speed of ultrasound in blood is 1540 m s⁻¹. Use Δf = 2 f v cos θ ÷ c to calculate the Doppler frequency shift of the reflected ultrasound, in hertz.",
+      "answer": 1298.701298701299,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Δf = 2 f v cos θ ÷ c",
+        "Δf = (2 × 5.0 × 10⁶ × 0.40 × cos 60°) ÷ 1540",
+        "cos 60° = 0.500, so the numerator = 2.0 × 10⁶",
+        "Δf = 1300 Hz"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 5.0 MHz to hertz.",
+        "Check that the calculator is in degree mode for cos 60°."
+      ],
+      "why": "The shift is proportional to cos θ, and the factor of 2 is included in the equation. The shift of about 1.3 kHz is audible, which is why Doppler scanners can play the signal through a loudspeaker."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-09",
+      "type": "numeric",
+      "q": "The intensity of ultrasound in soft tissue falls according to I = I₀ exp(−μ x), where μ = 35 m⁻¹. An echo from a boundary at a depth of 6.0 cm has travelled to the boundary and back. Ignoring the loss at the boundary itself, calculate the fraction of the original intensity that returns to the probe.",
+      "answer": 0.014995576820477703,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Total distance travelled x = 2 × 6.0 cm = 12 cm = 0.12 m",
+        "μ x = 35 × 0.12 = 4.2",
+        "I ÷ I₀ = exp(−4.2) = 0.0150"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the total path length of the echo?",
+        "Convert the distance to metres so that μ x has no unit."
+      ],
+      "why": "The echo passes through the tissue twice, so use the round-trip distance, in metres to match the unit of μ. Using only 6.0 cm gives an intensity fraction of 0.12, which is much too high. The deep echo has only 1.5 % of the original intensity."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-10",
+      "type": "short",
+      "q": "Describe how a piezoelectric crystal in an ultrasound probe is used both to produce ultrasound pulses and to detect the echoes.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "An alternating p.d. at ultrasonic frequency is applied across the crystal, which makes it vibrate (change thickness) and emit ultrasound.",
+          "any": [
+            "alternating p.d.",
+            "alternating voltage",
+            "alternating potential",
+            "vibrate",
+            "oscillat",
+            "change thickness",
+            "expands and contracts"
+          ]
+        },
+        {
+          "text": "The returning echoes compress the crystal, which produces a small alternating p.d. across it, which is amplified and detected.",
+          "any": [
+            "compress",
+            "squeez",
+            "deform",
+            "generates a p.d.",
+            "produces a p.d.",
+            "generate a p.d.",
+            "voltage across",
+            "induced p.d."
+          ]
+        },
+        {
+          "text": "The same crystal works as a transmitter of short pulses and, in the gaps between pulses, as a receiver.",
+          "any": [
+            "short pulse",
+            "between pulses",
+            "same crystal",
+            "receiver",
+            "transmitter",
+            "in the intervals",
+            "in the gaps"
+          ]
+        }
+      ],
+      "model": "An alternating p.d. at a frequency of a few MHz is applied across the crystal, so it vibrates and produces ultrasound. When the echoes return they squeeze the crystal and generate a small alternating p.d. across it, which is amplified and processed. The same crystal is used as a transmitter of very short pulses and as a receiver in the intervals between them.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the p.d. causing vibration, the echo producing a p.d. (the reverse effect), and the same crystal being used for both in turns. Do not say that the crystal 'creates sound from electricity' without mentioning the vibration."
+    },
+    {
+      "id": "phy-a2-ultrasound-imaging-11",
+      "type": "short",
+      "q": "Explain why ultrasound of a higher frequency gives images with more detail but cannot be used to examine deep structures in the body.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A higher frequency means a shorter wavelength (λ = c ÷ f) and a shorter pulse, so smaller details and boundaries closer together can be resolved.",
+          "any": [
+            "shorter wavelength",
+            "smaller wavelength",
+            "smaller detail",
+            "resolve",
+            "resolution",
+            "shorter pulse"
+          ]
+        },
+        {
+          "text": "The attenuation (absorption and scattering) increases with frequency.",
+          "any": [
+            "attenuation",
+            "absorb",
+            "absorption",
+            "scatter"
+          ]
+        },
+        {
+          "text": "The echoes from deep structures are therefore too weak to detect, so a lower frequency has to be used for deep structures (a compromise).",
+          "any": [
+            "too weak",
+            "penetrat",
+            "lower frequency",
+            "compromise",
+            "cannot be detected",
+            "not detected"
+          ]
+        }
+      ],
+      "model": "A higher frequency has a shorter wavelength, and the pulse is shorter, so smaller details and boundaries close together can be resolved. However, the attenuation by absorption and scattering also increases with frequency. The echoes from deep structures are therefore too weak to detect, so for deep structures a lower frequency has to be used, which gives a compromise between detail and penetration.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: the shorter wavelength gives resolution, the attenuation increases with frequency, and deep echoes are too weak. The usual error is to say that high-frequency ultrasound 'cannot travel as far' without mentioning attenuation."
+    }
+  ]
+}

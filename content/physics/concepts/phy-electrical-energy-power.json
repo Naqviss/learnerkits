@@ -1,0 +1,404 @@
+{
+  "id": "phy-electrical-energy-power",
+  "title": "Electrical energy and power",
+  "level": "igcse",
+  "summary": "Calculate the energy transferred and the power of an electrical appliance, convert between joules and kilowatt-hours, find the cost of electricity and choose a suitable fuse.",
+  "sections": [
+    {
+      "heading": "Energy, charge and potential difference",
+      "body": "Charge carries energy round a circuit. The **potential difference** (p.d.) between two points is the energy transferred for each coulomb of charge that moves between them: V = E ÷ Q. Rearranged, the energy transferred is\n\n**E = Q × V**\n\nwith E in joules (J), Q in coulombs (C) and V in volts (V). A p.d. of 1 V means 1 J of energy is transferred for each coulomb of charge.\n\nCurrent is the rate of flow of charge, I = Q ÷ t, so the charge that passes in a time t is Q = I × t. Putting this into E = Q × V gives\n\n**E = I × V × t**\n\nwith I in amperes (A) and t in seconds (s). This is the energy transferred from the supply to a component, or from a component to its surroundings. A lamp, a heater and a motor all use this equation: they differ only in where the energy goes (light and heat, heat, or movement and heat)."
+    },
+    {
+      "heading": "Power: how fast energy is transferred",
+      "body": "**Power** is the rate at which energy is transferred: P = E ÷ t, measured in watts (W). One watt is one joule per second. Rearranged, the energy transferred is **E = P × t**. Divide E = I × V × t by t and the time cancels:\n\n**P = I × V**\n\nSo the power of an electrical appliance is the current through it multiplied by the p.d. across it. A kettle of 2300 W on the 230 V mains draws I = P ÷ V = 2300 ÷ 230 = 10 A.\n\nThe rating on an appliance, such as \"230 V, 2300 W\", tells you the power it transfers when it is connected to that p.d. A 100 W lamp transfers 100 J every second; it does not mean the lamp transfers 100 J in total. Power ratings of common appliances range from a few watts (an LED lamp) to about 2 or 3 kW (a kettle or a heater), and electric showers are larger still. Remember that 1 kW = 1000 W.\n\nIt is easy to mix up energy and power. Power is how quickly the energy moves; energy is the total amount moved. A high-power appliance used for a few seconds can transfer less energy than a low-power one left on for hours."
+    },
+    {
+      "heading": "The heating effect of a current",
+      "body": "When a current flows in a wire, the moving charge carriers (electrons) collide with the vibrating ions of the metal. Each collision passes energy to the ions, so they vibrate more and the wire gets hotter. Electrical energy has been transferred to thermal energy. This is the **heating effect**, and it happens in every conductor that has resistance.\n\nIt is useful in kettles, toasters, heaters and filament lamps, where a long thin wire of high resistance is made hot on purpose. It is also how a fuse works: a thin wire that melts when the current is too large. It is a nuisance when it wastes energy in cables, in the wires of a motor or in the filament of a lamp that was meant to give light. The larger the current, the more heating, and a thin wire gets hotter than a thick one carrying the same current."
+    },
+    {
+      "heading": "More forms of the power equation",
+      "body": "For a component that obeys V = I × R you can replace V in P = I × V, or replace I. The results are\n\n**P = I² × R** and **P = V² ÷ R**\n\nUse P = I² × R when the current is known, for example to find the power wasted as heat in a cable of known resistance. Use P = V² ÷ R when the p.d. is known and the same for each appliance, such as two heaters on the mains. Because the current is squared, doubling the current in a wire makes it transfer four times as much energy every second as heat. This is why the heating effect becomes dangerous so quickly when a circuit is overloaded.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "The kilowatt-hour and the cost of electricity",
+      "body": "The joule is tiny compared with the energy a house uses, so electricity companies use a bigger unit, the **kilowatt-hour** (kW h). One kilowatt-hour is the energy transferred by a 1 kW appliance in 1 hour:\n\n**energy in kW h = power in kW × time in hours**\n\nTo change to joules, remember that 1 kW = 1000 W and 1 hour = 3600 s, so 1 kW h = 1000 × 3600 = 3.6 × 10⁶ J. The kilowatt-hour is a unit of energy, not of power. The meter in a house counts these \"units\" of energy.\n\n**cost = number of kW h × price per kW h**\n\nWhen you use this form, the power must be in kW and the time in hours. Convert watts to kilowatts by dividing by 1000, and minutes to hours by dividing by 60. When you use E = I × V × t instead, the energy is in joules, so the time must be in seconds."
+    },
+    {
+      "heading": "Comparing appliances and choosing fuses",
+      "body": "To compare the running cost of appliances, compare the energy each uses, power × time, and not the power alone. A 3 kW kettle used for 5 minutes uses about 0.25 kW h, while a 60 W lamp left on for 24 hours uses 1.44 kW h. Another factor is efficiency: an LED lamp that gives the same light as a 60 W filament lamp may need only 8 W, because the filament lamp changes most of its input energy to thermal energy. Over a year, the LED lamp transfers far less energy and so costs far less, even if it is more expensive to buy.\n\nThe power rating also decides the **fuse**. The current drawn is I = P ÷ V, and the fuse in the plug should be rated a little above this normal current so that it does not melt in ordinary use but does melt if a fault makes the current larger. Plugs are commonly fitted with 3 A, 5 A or 13 A fuses. A 920 W appliance on 230 V draws 4.0 A, so a 5 A fuse is suitable."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Energy from current, p.d. and time",
+      "problem": "A kettle element connected to the 230 V mains carries a current of 10 A for 3.0 minutes. Calculate the energy transferred and the power.",
+      "steps": [
+        "Time t = 3.0 minutes = 3.0 × 60 = 180 s",
+        "E = I × V × t = 10 × 230 × 180",
+        "E = 414 000 J (414 kJ)",
+        "P = I × V = 10 × 230 = 2300 W, and check: E ÷ t = 414 000 ÷ 180 = 2300 W"
+      ],
+      "answer": "E = 414 kJ (414 000 J); P = 2300 W"
+    },
+    {
+      "title": "Energy from charge and p.d.",
+      "problem": "A charge of 360 C passes through a lamp in 2.0 minutes. The p.d. across the lamp is 6.0 V. Calculate the current in the lamp, the energy transferred and the power of the lamp.",
+      "steps": [
+        "t = 2.0 × 60 = 120 s",
+        "I = Q ÷ t = 360 ÷ 120 = 3.0 A",
+        "E = Q × V = 360 × 6.0 = 2160 J",
+        "P = E ÷ t = 2160 ÷ 120 = 18 W, and check: I × V = 3.0 × 6.0 = 18 W"
+      ],
+      "answer": "I = 3.0 A; E = 2160 J; P = 18 W"
+    },
+    {
+      "title": "Cost of using an appliance",
+      "problem": "A 3.0 kW electric heater is switched on for 2.5 hours. Electricity costs 30 p per kW h. Calculate the energy used in kW h, the energy in joules and the cost.",
+      "steps": [
+        "Energy = power × time = 3.0 kW × 2.5 h = 7.5 kW h",
+        "In joules: 7.5 × 3.6 × 10⁶ = 2.7 × 10⁷ J",
+        "Cost = 7.5 × 30 p = 225 p = £2.25"
+      ],
+      "answer": "7.5 kW h (2.7 × 10⁷ J); cost £2.25"
+    }
+  ],
+  "mistakes": [
+    "Power and energy are the same thing. → Power is the rate of transferring energy (J s⁻¹, or W). Energy is the total amount (J or kW h). A kilowatt-hour is a unit of energy, not power.",
+    "Using minutes in E = I × V × t. → The time must be in seconds when the answer is in joules: multiply the minutes by 60. In kW h the time is in hours.",
+    "Multiplying watts by hours to get kW h. → Divide the power in watts by 1000 to get kW first. A 60 W lamp for 10 h is 0.060 kW × 10 h = 0.60 kW h, not 600 kW h.",
+    "A fuse should have the lowest rating that is available. → The fuse must be rated above the normal current. If it is lower, it melts in normal use. If it is much higher, it will not protect the appliance when there is a fault.",
+    "An appliance with a high power rating always costs more to run. → Cost depends on the energy, which is power × time. A 3 kW kettle used for 5 minutes uses less energy than a 60 W lamp left on all day.",
+    "Doubling the current doubles the heat produced each second in a wire. → The power transferred as heat is I² × R, so doubling the current gives four times the heating, if the resistance stays the same."
+  ],
+  "glossary": [
+    {
+      "term": "power",
+      "definition": "The rate at which energy is transferred, in watts. One watt is one joule per second.",
+      "markScheme": "Say energy transferred per unit time (or per second). \"The energy an appliance uses\" with no mention of time loses the mark."
+    },
+    {
+      "term": "watt (W)",
+      "definition": "The unit of power: the transfer of one joule of energy each second.",
+      "markScheme": "Give joule per second. Do not confuse it with the joule, the unit of energy."
+    },
+    {
+      "term": "kilowatt-hour (kW h)",
+      "definition": "The energy transferred by an appliance of power 1 kW in 1 hour, equal to 3.6 × 10⁶ J.",
+      "markScheme": "Say it is a unit of energy. Giving the value 3.6 × 10⁶ J earns the mark; calling it a unit of power loses it."
+    },
+    {
+      "term": "potential difference (p.d.)",
+      "definition": "The energy transferred per unit charge between two points, in volts: V = E ÷ Q.",
+      "markScheme": "Say energy per unit charge (or per coulomb). Do not say the \"force\" or \"push\" on the charge."
+    },
+    {
+      "term": "heating effect of a current",
+      "definition": "The transfer of electrical energy to thermal energy when charge carriers collide with the ions of a conductor.",
+      "markScheme": "Mention collisions with ions (or atoms) and energy passing to them. \"The current gets hot\" is not enough."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-electrical-energy-power-01",
+      "type": "mcq",
+      "q": "The kilowatt-hour is a unit of which quantity?",
+      "options": [
+        "Energy",
+        "Power",
+        "Charge",
+        "Potential difference"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A kilowatt-hour is power in kilowatts multiplied by time in hours, which gives energy. The tempting slip is to read the 'kilowatt' as the quantity and think it is a unit of power."
+    },
+    {
+      "id": "phy-electrical-energy-power-02",
+      "type": "mcq",
+      "q": "Which use of an appliance transfers the greatest amount of energy?",
+      "options": [
+        "A 3.0 kW kettle used for 6.0 minutes",
+        "A 2.0 kW heater used for 30 minutes",
+        "A 150 W television used for 6.0 hours",
+        "A 60 W lamp used for 24 hours"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The energies are 1.44 kW h for the lamp, 0.30 kW h for the kettle, 1.0 kW h for the heater and 0.90 kW h for the television. The kettle has the highest power, but it is on for such a short time that it transfers the least energy."
+    },
+    {
+      "id": "phy-electrical-energy-power-03",
+      "type": "mcq",
+      "q": "A hairdryer is rated 1.2 kW and is used on the 230 V mains. Which fuse rating is the most suitable for its plug?",
+      "options": [
+        "1 A",
+        "13 A",
+        "3 A",
+        "5 A"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The current is I = P ÷ V = 1200 ÷ 230 = 5.2 A. This is above 5 A, so a 5 A fuse would melt in normal use, and the next rating up, 13 A, is needed. Choosing 5 A by rounding the current to the nearest fuse is the tempting slip."
+    },
+    {
+      "id": "phy-electrical-energy-power-04",
+      "type": "numeric",
+      "q": "A charge of 450 C passes through a motor. The p.d. across the motor is 12 V. Calculate the electrical energy transferred.",
+      "answer": 5400.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "E = Q × V",
+        "E = 450 × 12",
+        "E = 5400 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, charge and p.d.?",
+        "Multiply the charge by the p.d."
+      ],
+      "why": "The p.d. is the energy per coulomb, so multiplying by the charge gives the energy: 5400 J. No time is needed because the charge is given directly."
+    },
+    {
+      "id": "phy-electrical-energy-power-05",
+      "type": "numeric",
+      "q": "A 12 V supply drives a current of 2.5 A through a heater for 4.0 minutes. Calculate the energy transferred.",
+      "answer": 7200.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = 4.0 minutes = 240 s",
+        "E = I × V × t = 2.5 × 12 × 240",
+        "E = 7200 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 4.0 minutes to seconds.",
+        "Multiply current, p.d. and time."
+      ],
+      "why": "Change the time to seconds before using E = I × V × t. Using 4.0 as the time would give 120 J, which is the slip made by forgetting the units."
+    },
+    {
+      "id": "phy-electrical-energy-power-06",
+      "type": "numeric",
+      "q": "A 1.5 kW electric heater is switched on for 40 minutes. One kilowatt-hour of electricity costs 28 p. Calculate the cost of running the heater. Give your answer in pence.",
+      "answer": 28.0,
+      "unit": "p",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Energy = power × time = 1.5 kW × (40 ÷ 60) h = 1.0 kW h",
+        "Cost = 1.0 × 28",
+        "Cost = 28 p"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change 40 minutes into hours.",
+        "Multiply kW by hours to get kW h, then by the price."
+      ],
+      "why": "The power is already in kW, so only the time must be converted, from minutes to hours: 40 ÷ 60 = 0.667 h. The energy is 1.0 kW h, which costs 28 p."
+    },
+    {
+      "id": "phy-electrical-energy-power-07",
+      "type": "numeric",
+      "q": "A 2.0 kW electric shower runs for 6.0 minutes. Calculate the energy transferred in kW h.",
+      "answer": 0.2,
+      "unit": "kW h",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Time = 6.0 minutes = 6.0 ÷ 60 = 0.10 h",
+        "Energy = power × time = 2.0 × 0.10",
+        "Energy = 0.20 kW h"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change 6.0 minutes to hours.",
+        "The power is already in kW."
+      ],
+      "why": "Power in kW times time in hours gives kW h. The time is a tenth of an hour, so the energy is 0.20 kW h. Multiplying by 6.0 instead of dividing by 60 is the usual slip."
+    },
+    {
+      "id": "phy-electrical-energy-power-08",
+      "type": "numeric",
+      "q": "A hairdryer connected to the 230 V mains transfers 4.14 × 10⁵ J of energy in 3.0 minutes. Calculate the current in the hairdryer.",
+      "answer": 10.0,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = 3.0 minutes = 180 s",
+        "P = E ÷ t = 4.14 × 10⁵ ÷ 180 = 2300 W",
+        "I = P ÷ V = 2300 ÷ 230 = 10 A"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the power first: energy divided by time in seconds.",
+        "Then use P = I × V to find the current."
+      ],
+      "why": "First find the power from the energy and the time in seconds, then use P = I × V. Combining the steps, I = E ÷ (V × t). The current is 10 A."
+    },
+    {
+      "id": "phy-electrical-energy-power-09",
+      "type": "short",
+      "q": "Explain, in terms of the particles in the wire, why a wire becomes hot when it carries a current.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The moving electrons (charge carriers) collide with the ions (atoms) in the wire.",
+          "any": [
+            "collide",
+            "collision",
+            "bump",
+            "hit"
+          ]
+        },
+        {
+          "text": "The ions gain energy and vibrate more, so the internal (thermal) energy and temperature of the wire increase.",
+          "any": [
+            "vibrate",
+            "vibration",
+            "gain energy",
+            "thermal energy",
+            "internal energy",
+            "kinetic energy",
+            "temperature"
+          ]
+        }
+      ],
+      "model": "The electrons moving through the wire collide with the ions of the metal. Each collision transfers energy to the ions, so they vibrate more and the wire gets hotter.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for the collisions between electrons and ions, and one for the energy passing to the ions so they vibrate more. Saying that 'the electrons get hot' misses the link to the ions.",
+      "hints": [
+        "What do the moving electrons run into in a metal?"
+      ]
+    },
+    {
+      "id": "phy-electrical-energy-power-10",
+      "type": "short",
+      "q": "A filament lamp rated 60 W and an LED lamp rated 8 W give out the same amount of light. Compare the two lamps and explain why the LED lamp is cheaper to run.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The LED lamp has a lower power rating, so it transfers less energy each second.",
+          "any": [
+            "lower power",
+            "less power",
+            "8 w",
+            "less energy per second",
+            "uses less energy",
+            "uses less electricity",
+            "fewer watts"
+          ]
+        },
+        {
+          "text": "The filament lamp wastes more of its input energy as thermal energy (it is less efficient).",
+          "any": [
+            "wastes",
+            "wasted",
+            "thermal",
+            "heat",
+            "less efficient",
+            "more efficient",
+            "efficiency"
+          ]
+        },
+        {
+          "text": "For the same time the LED lamp uses fewer kW h, so the electricity bill is lower.",
+          "any": [
+            "kw h",
+            "kwh",
+            "fewer units",
+            "cost less",
+            "cheaper",
+            "lower bill",
+            "less money"
+          ]
+        }
+      ],
+      "model": "The LED lamp has a power of 8 W against 60 W, so it transfers less energy every second for the same light. The filament lamp wastes much more of its input energy as thermal energy. Over the same time the LED lamp therefore uses fewer kW h and costs less.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The comparison must be about energy per second, not only about the bill. Efficiency means the useful output is the same but the energy wasted is different.",
+      "hints": [
+        "Compare the power ratings.",
+        "Where does the extra energy of the filament lamp go?"
+      ]
+    },
+    {
+      "id": "phy-electrical-energy-power-11",
+      "type": "short",
+      "q": "A 2.0 kW heater is connected to the 230 V mains. Show that the current is about 8.7 A and decide which fuse of 3 A, 5 A or 13 A should be fitted. Give a reason.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "I = P ÷ V = 2000 ÷ 230 = 8.7 A.",
+          "any": [
+            "2000 ÷ 230",
+            "2000/230",
+            "p ÷ v",
+            "p/v",
+            "8.7",
+            "i = p"
+          ]
+        },
+        {
+          "text": "A 13 A fuse should be fitted.",
+          "any": [
+            "13"
+          ]
+        },
+        {
+          "text": "The fuse rating must be higher than the normal current, so 3 A and 5 A would melt in normal use (and no higher fuse is needed).",
+          "any": [
+            "higher than",
+            "above",
+            "greater than",
+            "melt",
+            "blow",
+            "less than the current",
+            "normal current",
+            "too low"
+          ]
+        }
+      ],
+      "model": "I = P ÷ V = 2000 ÷ 230 = 8.7 A. A 13 A fuse should be fitted. The fuse must be rated just above the normal current, so that a 3 A or 5 A fuse would melt in normal use and there is no larger fuse in this set.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: the calculation with P and V, the choice of 13 A, and the reason. The fuse must be above the normal current but not far above it.",
+      "hints": [
+        "Use I = P ÷ V with the power in watts.",
+        "A fuse should be rated just above the normal current."
+      ]
+    }
+  ]
+}

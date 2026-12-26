@@ -1,0 +1,420 @@
+{
+  "id": "phy-specific-heat-capacity",
+  "title": "Specific heat capacity",
+  "level": "igcse",
+  "summary": "Use ΔE = m × c × Δθ to find energy, mass, temperature change or specific heat capacity, and explain how c is measured and what the heating-curve slope tells you.",
+  "sections": [
+    {
+      "heading": "Why different materials heat up differently",
+      "body": "Put the same amount of energy into a kilogram of water and a kilogram of copper and the copper gets much hotter. Different materials need different amounts of energy to change temperature, even when their masses are equal. This is why a metal spoon in a hot drink becomes too hot to hold in seconds, while the drink itself warms and cools slowly.\n\nThe quantity that describes this is the **specific heat capacity**, c. It is the energy needed to raise the temperature of **1 kg** of a substance by **1 °C**. Its unit is the joule per kilogram per degree Celsius, written J kg⁻¹ °C⁻¹. A temperature change of 1 °C is the same size as a change of 1 K, so you may also see J kg⁻¹ K⁻¹; the number is identical.\n\nA high specific heat capacity means a lot of energy is needed for each degree. Water is exceptional: **4200 J kg⁻¹ °C⁻¹**, which means 4200 J must be supplied to warm 1 kg of water by 1 °C. Copper is about 390 J kg⁻¹ °C⁻¹, so the same energy warms 1 kg of copper by roughly ten times as much. Aluminium is about 900 J kg⁻¹ °C⁻¹."
+    },
+    {
+      "heading": "The equation: ΔE = m × c × Δθ",
+      "body": "The energy change is found from three things: the mass, the specific heat capacity and the temperature change.\n\n**ΔE = m × c × Δθ**\n\n- ΔE is the change in thermal energy, in joules (J)\n- m is the mass, in kilograms (kg). Convert grams first: 250 g = 0.250 kg\n- c is the specific heat capacity, in J kg⁻¹ °C⁻¹\n- Δθ is the change in temperature, in °C. It is the final temperature minus the initial temperature, not either temperature on its own.\n\nRearranged: **c = ΔE ÷ (m × Δθ)** and **Δθ = ΔE ÷ (m × c)**. A good habit is to check the equation by thinking about the units: kg × J kg⁻¹ °C⁻¹ × °C leaves joules.\n\nThe equation also works in reverse. When a hot object cools, it gives out energy, and the same calculation tells you how much. The equation applies as long as the substance does not change state. During melting or boiling, energy goes in without any temperature change at all, which is the subject of a later topic."
+    },
+    {
+      "heading": "Using the equation with power and time",
+      "body": "Most real heating problems start from an electric heater. The energy it transfers is **E = P × t**, where P is the power in watts and t is the time in seconds. Convert kilowatts to watts and minutes to seconds before you substitute.\n\nA 3.0 kW kettle that runs for 105 s transfers 3000 W × 105 s = 315 000 J. If every joule went into the water, this energy would equal m × c × Δθ, and you could find the temperature rise. In real life some energy always warms the kettle itself and escapes to the room, so the useful energy is less than the energy supplied. If a question gives an efficiency of 80 %, multiply the supplied energy by 0.80 first.\n\nSpecific heat capacity also explains familiar facts. Water is used in central heating and hot-water bottles because each kilogram carries a large amount of energy for a small temperature drop. Land warms and cools more quickly than the sea, because the sea needs more energy per degree, which is why coastal places tend to have milder weather."
+    },
+    {
+      "heading": "Measuring c with an electric heater",
+      "body": "To find c for a metal block, supply a measured amount of energy and measure the temperature rise. The block is heated by an electric immersion heater, connected to a joulemeter or to a power supply with an ammeter and a voltmeter, so that E = V × I × t. A thermometer in a second hole, with a drop of oil to improve contact, measures the temperature. The block is wrapped in insulation. After heating for a few minutes, c = E ÷ (m × Δθ).\n\nA better method is to record the temperature at regular energy intervals and draw a graph of temperature against energy supplied. The gradient is Δθ ÷ ΔE = 1 ÷ (m × c), so c = 1 ÷ (m × gradient). A line of best fit uses all the readings, so it is more reliable than a single measurement.\n\nThe main source of error is **energy lost to the surroundings**. The metal block warms the air around it, so the block gains less energy than the heater supplies. The measured temperature rise is then smaller than it should be, which makes the calculated value of c **too large**. The error is reduced by lagging the block, putting an insulating lid on top and heating for a short time. Another source of error is that the hot heater element keeps passing energy to the block after the power is off, so the temperature may continue to rise for a short while; record the highest reading."
+    },
+    {
+      "heading": "Heating curves and comparing materials",
+      "body": "If a substance is heated by a heater of constant power, a graph of temperature against time rises steadily while it stays in one state. The steepness of the line depends on the specific heat capacity: for the same mass and the same power, a material with a smaller c warms up faster and has a steeper line. A material with a large c, like water, gives a shallow line. The flat parts of a full heating curve are changes of state, where the energy supplied does not change the temperature.\n\nWhen you compare two materials be careful about the word \"better\". A material with a high c is good at storing energy and bad at changing temperature quickly. A frying pan is made from a metal with low c, so that it heats quickly, while the thing that must stay warm, such as a radiator system, is filled with water."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the energy needed",
+      "problem": "How much energy is needed to heat 1.5 kg of water from 20 °C to 100 °C? (c of water = 4200 J kg⁻¹ °C⁻¹)",
+      "steps": [
+        "Δθ = 100 − 20 = 80 °C",
+        "ΔE = m × c × Δθ = 1.5 kg × 4200 J kg⁻¹ °C⁻¹ × 80 °C",
+        "ΔE = 504 000 J = 5.0 × 10⁵ J (2 s.f.)"
+      ],
+      "answer": "504 000 J"
+    },
+    {
+      "title": "Finding the specific heat capacity",
+      "problem": "An electric heater supplies 9000 J to a 0.40 kg block of metal. The temperature of the block rises by 50 °C. Calculate the specific heat capacity of the metal.",
+      "steps": [
+        "c = ΔE ÷ (m × Δθ)",
+        "c = 9000 J ÷ (0.40 kg × 50 °C)",
+        "c = 9000 ÷ 20 = 450 J kg⁻¹ °C⁻¹",
+        "Check: a value of a few hundred J kg⁻¹ °C⁻¹ is typical for a metal such as iron."
+      ],
+      "answer": "450 J kg⁻¹ °C⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Using a temperature instead of a temperature change. → Δθ is the final temperature minus the starting temperature. Heating water from 20 °C to 50 °C gives Δθ = 30 °C, not 50 °C.",
+    "Leaving the mass in grams. → The unit of c contains kilograms, so convert the mass to kg first: 250 g is 0.250 kg. Forgetting this gives an answer 1000 times too big.",
+    "Thinking that a material that heats up faster has the greater specific heat capacity. → The opposite is true. A low specific heat capacity means a small amount of energy gives a big temperature rise.",
+    "Saying that the measured value of c is too low because energy is lost. → Heat loss makes the temperature rise smaller than expected, so ΔE ÷ (m × Δθ) is too large. The calculated c is too high.",
+    "Using ΔE = m × c × Δθ during melting or boiling. → While a substance is changing state the temperature stays the same, so Δθ is zero. A different quantity (latent heat) is needed for that part."
+  ],
+  "glossary": [
+    {
+      "term": "specific heat capacity",
+      "definition": "The energy needed to raise the temperature of 1 kg of a substance by 1 °C.",
+      "markScheme": "Include all three ideas: energy, 1 kg and 1 °C (or 1 K). \"The energy needed to heat a substance\" with no mass or temperature change loses the mark."
+    },
+    {
+      "term": "thermal energy",
+      "definition": "The energy stored by the particles of a substance because of their motion; it increases when the substance is heated.",
+      "markScheme": "Link thermal energy to the kinetic energy of the particles. Do not say that \"heat\" is stored in an object."
+    },
+    {
+      "term": "temperature change",
+      "definition": "The final temperature minus the initial temperature of an object, shown by Δθ and measured in °C or K.",
+      "markScheme": "Say final minus initial. Using the final temperature on its own is wrong."
+    },
+    {
+      "term": "joule",
+      "definition": "The unit of energy; the energy transferred when a force of 1 N moves an object 1 m in the direction of the force, or by a 1 W device in 1 s.",
+      "markScheme": "Say that 1 J is 1 W for 1 s or 1 N through 1 m in the direction of the force. A description of what the joule is used for is not a definition."
+    },
+    {
+      "term": "insulation (lagging)",
+      "definition": "A material with low thermal conductivity wrapped around an object to reduce the rate at which energy escapes from it.",
+      "markScheme": "Say that it reduces the energy lost or the rate of heat transfer. \"It keeps the heat in\" with no explanation is too vague."
+    }
+  ],
+  "practical": {
+    "title": "Finding the specific heat capacity of a metal block with an electric heater",
+    "steps": [
+      {
+        "do": "Measure the mass of the metal block on a balance and record it in kg. Use a block with a hole for a heater and a second hole for a thermometer.",
+        "why": "The mass m is needed in c = ΔE ÷ (m × Δθ). Use a balance that reads to 1 g or better to keep the percentage uncertainty small."
+      },
+      {
+        "do": "Put a few drops of oil in the thermometer hole and fit the thermometer, then fit the heater in its hole. Wrap the block in thick insulation, leaving the top of the thermometer and the heater leads clear.",
+        "why": "Oil improves contact so that the thermometer reads the temperature of the block. Insulation reduces energy lost to the surroundings, which is the main source of error."
+      },
+      {
+        "do": "Record the starting temperature of the block. Connect the heater to a low-voltage power supply through a joulemeter (or through an ammeter and voltmeter), switch on and start the stopwatch together.",
+        "why": "The starting temperature is needed to find Δθ. Starting the stopwatch and the heater together makes the time and the energy match."
+      },
+      {
+        "do": "Every minute, read the temperature and the energy on the joulemeter (or the current and voltage). Continue for about ten minutes.",
+        "why": "Several readings allow a graph to be drawn, and a line of best fit averages out random errors in individual readings."
+      },
+      {
+        "do": "Switch off the heater and keep watching the thermometer. Record the highest temperature it reaches.",
+        "why": "The heater is hot when it is switched off and continues to pass energy to the block, so the temperature may rise further. The true rise includes this."
+      },
+      {
+        "do": "If a joulemeter was not used, work out the energy for each reading using E = V × I × t, with time in seconds. Plot a graph of temperature (y-axis) against energy (x-axis) and draw a line of best fit.",
+        "why": "The gradient is Δθ ÷ ΔE, which equals 1 ÷ (m × c). A graph uses all the readings and shows up any anomalous point."
+      },
+      {
+        "do": "Calculate c = 1 ÷ (m × gradient). Compare the value with the data-book value for the metal and repeat the experiment to check that the results agree.",
+        "why": "The comparison shows how large the systematic error is. If the measured value is higher than the data-book value, energy has been lost to the surroundings."
+      },
+      {
+        "do": "Keep the heater inside the block when it is switched on, keep electrical leads away from hot surfaces, and allow the block to cool before handling it.",
+        "why": "The heater element and block become hot enough to burn skin, and an exposed heater could cause a fire or damage the apparatus."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-specific-heat-capacity-01",
+      "type": "mcq",
+      "q": "Which statement correctly defines the specific heat capacity of a substance?",
+      "options": [
+        "The energy needed to raise the temperature of 1 kg of the substance by 1 °C",
+        "The total thermal energy stored in 1 kg of the substance at its present temperature",
+        "The energy needed to change 1 kg of the substance from a solid to a liquid",
+        "The temperature rise produced when 1 J of energy is supplied to the substance"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Specific heat capacity needs three things: an amount of energy, a mass of 1 kg and a temperature rise of 1 °C. The tempting melting statement describes latent heat, which involves a change of state and no temperature change."
+    },
+    {
+      "id": "phy-specific-heat-capacity-02",
+      "type": "mcq",
+      "q": "A 1.0 kg block of copper and a 1.0 kg block of aluminium are each supplied with the same amount of energy. The specific heat capacity of copper is 390 J kg⁻¹ °C⁻¹ and that of aluminium is 900 J kg⁻¹ °C⁻¹. Which statement is correct?",
+      "options": [
+        "The aluminium block has the larger temperature rise because its specific heat capacity is larger",
+        "The copper block has the larger temperature rise because its specific heat capacity is smaller",
+        "The two blocks have the same temperature rise because they have the same mass",
+        "The copper block has the larger temperature rise because it is denser"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Δθ = ΔE ÷ (m × c). With the same energy and the same mass, the smaller c gives the larger temperature rise. A large specific heat capacity means more energy is needed per degree, so aluminium warms less."
+    },
+    {
+      "id": "phy-specific-heat-capacity-03",
+      "type": "mcq",
+      "q": "Water is used in a central heating system to carry energy from the boiler to the radiators. Which property of water makes it good for this?",
+      "options": [
+        "It has a low specific heat capacity, so it heats up very quickly",
+        "Its temperature does not change when it is heated",
+        "It has a high specific heat capacity, so each kilogram carries a lot of energy for a small drop in temperature",
+        "It has a higher density than any other liquid, so it flows faster"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Water's specific heat capacity of 4200 J kg⁻¹ °C⁻¹ means that every kilogram releases a large amount of energy in the radiators as it cools. A low specific heat capacity would mean it carried far less energy per kilogram."
+    },
+    {
+      "id": "phy-specific-heat-capacity-04",
+      "type": "mcq",
+      "q": "Equal masses of liquid X and liquid Y are heated by two identical heaters for the same time and no energy is lost. The temperature of X rises by 12 °C and the temperature of Y rises by 18 °C. Which statement is correct?",
+      "options": [
+        "The specific heat capacity of Y is 1.5 times that of X",
+        "The specific heat capacity of Y is greater because it heats up faster",
+        "X and Y have the same specific heat capacity because the heaters are identical",
+        "The specific heat capacity of X is 1.5 times that of Y"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The energy and the mass are equal, so c ∝ 1 ÷ Δθ. Then c of X ÷ c of Y = 18 ÷ 12 = 1.5. The liquid that warms more for the same energy has the smaller specific heat capacity; saying that the faster-heating liquid has the greater c reverses the idea."
+    },
+    {
+      "id": "phy-specific-heat-capacity-05",
+      "type": "numeric",
+      "q": "Calculate the energy needed to raise the temperature of 2.0 kg of water from 20 °C to 50 °C. (Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹)",
+      "answer": 252000.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Δθ = 50 − 20 = 30 °C",
+        "ΔE = m × c × Δθ = 2.0 × 4200 × 30",
+        "ΔE = 252 000 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, mass, specific heat capacity and temperature change?",
+        "Work out the temperature change first."
+      ],
+      "why": "Use ΔE = m × c × Δθ with the temperature change of 30 °C, not the final temperature of 50 °C."
+    },
+    {
+      "id": "phy-specific-heat-capacity-06",
+      "type": "numeric",
+      "q": "A heater supplies 18 000 J of energy to a 0.50 kg block of metal. The temperature of the block rises from 20 °C to 60 °C. Calculate the specific heat capacity of the metal.",
+      "answer": 900.0,
+      "unit": "J kg⁻¹ °C⁻¹",
+      "units": [
+        "J/kg °C",
+        "J/kg°C",
+        "J kg⁻¹ K⁻¹",
+        "J/kg K"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Δθ = 60 − 20 = 40 °C",
+        "c = ΔE ÷ (m × Δθ) = 18 000 ÷ (0.50 × 40)",
+        "c = 900 J kg⁻¹ °C⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the temperature change first.",
+        "Rearrange the equation to make c the subject.",
+        "Divide the energy by (mass × temperature change)."
+      ],
+      "why": "Rearrange ΔE = m × c × Δθ to c = ΔE ÷ (m × Δθ). The result of 900 J kg⁻¹ °C⁻¹ matches aluminium."
+    },
+    {
+      "id": "phy-specific-heat-capacity-07",
+      "type": "numeric",
+      "q": "A copper block has a mass of 250 g. Its temperature rises from 25 °C to 85 °C. Calculate the thermal energy it gains. (Specific heat capacity of copper = 390 J kg⁻¹ °C⁻¹)",
+      "answer": 5850.0,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "m = 250 g = 0.250 kg",
+        "Δθ = 85 − 25 = 60 °C",
+        "ΔE = m × c × Δθ = 0.250 × 390 × 60 = 5850 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the mass in kilograms?",
+        "Δθ is the final temperature minus the initial temperature."
+      ],
+      "why": "The mass must be changed to kilograms (0.250 kg). Using 250 would give an answer 1000 times too large."
+    },
+    {
+      "id": "phy-specific-heat-capacity-08",
+      "type": "numeric",
+      "q": "A 50 W immersion heater is placed in a 1.0 kg block of aluminium and switched on for 5.0 minutes. Assume all of the energy supplied goes into the block. The specific heat capacity of aluminium is 900 J kg⁻¹ °C⁻¹. Calculate the temperature rise of the block.",
+      "answer": 16.6666666667,
+      "unit": "°C",
+      "units": [
+        "K"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "t = 5.0 × 60 = 300 s",
+        "E = P × t = 50 × 300 = 15 000 J",
+        "Δθ = E ÷ (m × c) = 15 000 ÷ (1.0 × 900) = 16.7 °C"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy supplied from power and time.",
+        "Convert the time to seconds.",
+        "Rearrange ΔE = m × c × Δθ to make Δθ the subject."
+      ],
+      "why": "Two steps: first find the energy from power and time (using seconds), then use it to find the temperature change. Leaving the time in minutes would give an answer 60 times too small."
+    },
+    {
+      "id": "phy-specific-heat-capacity-09",
+      "type": "numeric",
+      "q": "A 3.0 kW kettle contains 1.0 kg of water at 20 °C. The kettle is switched on for 105 s and is 80 % efficient, so 80 % of the electrical energy goes into the water. Calculate the final temperature of the water. (Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹)",
+      "answer": 80.0,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Electrical energy = P × t = 3000 × 105 = 315 000 J",
+        "Energy transferred to the water = 0.80 × 315 000 = 252 000 J",
+        "Δθ = E ÷ (m × c) = 252 000 ÷ (1.0 × 4200) = 60 °C",
+        "Final temperature = 20 + 60 = 80 °C"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the power to watts and find the electrical energy.",
+        "Only 80 % of that energy heats the water.",
+        "Work out the temperature rise, then add it to the starting temperature."
+      ],
+      "why": "Four steps: energy from the power, the useful 80 %, the temperature rise, then the final temperature. A common slip is to give the temperature rise of 60 °C as the final temperature."
+    },
+    {
+      "id": "phy-specific-heat-capacity-10",
+      "type": "short",
+      "q": "In an experiment to find the specific heat capacity of a metal block, a student uses an electric heater and calculates c from the electrical energy supplied. The result is higher than the value in a data book. Explain why, and suggest one improvement.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Some of the energy supplied to the heater is lost to the surroundings (not all of it goes into the block).",
+          "any": [
+            "lost to the surroundings",
+            "energy is lost",
+            "heat loss",
+            "loses energy",
+            "lost to the air",
+            "escapes",
+            "transferred to the surroundings",
+            "heat is lost",
+            "lost to surroundings"
+          ]
+        },
+        {
+          "text": "The temperature rise measured is therefore smaller than it should be, so c = E ÷ (m × Δθ) comes out too large.",
+          "any": [
+            "temperature rise is smaller",
+            "smaller temperature rise",
+            "temperature rise is less",
+            "less temperature rise",
+            "smaller rise",
+            "lower temperature rise",
+            "smaller δθ",
+            "smaller change in temperature",
+            "temperature change is smaller",
+            "too large",
+            "too high"
+          ]
+        },
+        {
+          "text": "Wrap the block in insulation (lagging) or add an insulating lid.",
+          "any": [
+            "insulat",
+            "lagging",
+            "lag the",
+            "lid",
+            "wrap",
+            "cover"
+          ]
+        }
+      ],
+      "model": "Some of the electrical energy escapes to the surroundings, so the block gains less energy than the heater supplies. The temperature rise is smaller than it should be, so c = E ÷ (m × Δθ) is too large. Wrapping the block in insulation reduces the energy loss.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "hints": [
+        "What happens to some of the energy from the heater?",
+        "What does that do to the temperature rise you measure?"
+      ],
+      "why": "Marks go for energy lost, the smaller temperature rise leading to a larger c, and a sensible improvement. A common slip is to say that the result is too low."
+    },
+    {
+      "id": "phy-specific-heat-capacity-11",
+      "type": "short",
+      "q": "During a summer day the land warms up much more than the sea, even though equal masses of land and sea receive the same energy from the Sun. Use the idea of specific heat capacity to explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Water has a higher specific heat capacity than land (rock or soil), so more energy is needed for each degree of temperature rise.",
+          "any": [
+            "higher specific heat capacity",
+            "greater specific heat capacity",
+            "larger specific heat capacity",
+            "high specific heat capacity",
+            "water needs more energy",
+            "more energy to heat",
+            "more energy per degree",
+            "more energy to raise"
+          ]
+        },
+        {
+          "text": "The same energy therefore produces a smaller temperature rise in the sea than on land.",
+          "any": [
+            "smaller temperature rise",
+            "smaller rise",
+            "less temperature rise",
+            "land heats up faster",
+            "land warms faster",
+            "land warms up faster",
+            "sea warms more slowly",
+            "sea heats up more slowly",
+            "warms more slowly"
+          ]
+        }
+      ],
+      "model": "For equal masses, water has a higher specific heat capacity than land, so it needs more energy for each degree it warms. The same amount of energy from the Sun therefore gives the sea a smaller temperature rise than the land.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for comparing specific heat capacities, one for the link to the smaller temperature rise. Stating only that the sea is cooler earns nothing."
+    }
+  ]
+}

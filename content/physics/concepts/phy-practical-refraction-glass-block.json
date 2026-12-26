@@ -1,0 +1,458 @@
+{
+  "id": "phy-practical-refraction-glass-block",
+  "title": "Core practical: refraction in a glass block",
+  "level": "igcse",
+  "summary": "Trace a ray through a rectangular glass block, measure angles of incidence and refraction from the normal and, at Supplement level, find the refractive index from the gradient of a graph of sin i against sin r.",
+  "sections": [
+    {
+      "heading": "Refraction by a rectangular glass block",
+      "body": "**Refraction** is the change in direction of a light ray when it passes from one transparent material into another. It happens because the speed of light changes at the boundary. Light travels at 3.00 × 10⁸ m s⁻¹ in air (almost the same as in a vacuum) and more slowly in glass, about 2 × 10⁸ m s⁻¹, so a ray that arrives at a slant is turned.\n\nAll angles are measured from the **normal**, a line drawn at 90° to the surface at the point where the ray meets it. The **angle of incidence** i is between the incident ray and the normal; the **angle of refraction** r is between the refracted ray and the normal. Never measure from the surface itself.\n\nWhen light goes from air into glass it slows down and bends **towards** the normal, so r is smaller than i. When it leaves a rectangular block through the opposite face, it speeds up and bends **away** from the normal. The two faces are parallel, so the emergent ray is **parallel** to the incident ray but shifted sideways. A ray that meets the surface along the normal (i = 0°) does not bend. At each boundary a little of the light is also reflected, which is why you can see your face faintly in a window.\n\nThe frequency of the light does not change when it enters glass. Its speed falls, so its wavelength gets shorter, in line with v = f × λ."
+    },
+    {
+      "heading": "The method: tracing rays with pins",
+      "body": "The standard method uses a glass block, a sheet of paper on a drawing board, four pins, a protractor and a sharp pencil. A ray box with a narrow slit can be used in place of the pins, with pencil dots marked along the beam.\n\n1. Place the block on the paper and draw round it. Remove the block.\n2. Draw a normal at the middle of one long side, then draw a line that makes an angle i with the normal and meets the outline at the normal. This is the **incident ray**. Mark it with a label.\n3. Replace the block in its outline and push two pins, P₁ and P₂, upright along the incident line, well apart.\n4. Look through the opposite face of the block and push in two more pins, P₃ and P₄, so that they appear to be in a straight line with the images of P₁ and P₂.\n5. Remove the block and the pins. Draw a straight line through the holes of P₃ and P₄ up to the outline: this is the **emergent ray**. Join the point where the incident ray entered the block to the point where the emergent ray left it: this is the **refracted ray** inside the block.\n6. Measure r, the angle between the refracted ray and the normal at the entry point.\n\nRepeat for at least six angles of incidence, such as 10°, 20°, 30°, 40°, 50°, 60° and 70°. Avoid 0° (nothing bends) and angles near 90° (hard to see and measure)."
+    },
+    {
+      "heading": "Measuring angles accurately",
+      "body": "A protractor has a resolution of 1° (sometimes 0.5°), so a reading is uncertain by about half a degree, and the pin positions add to this. To keep errors small:\n\n- Use a sharp pencil and thin lines. A thick line makes it hard to know where its centre lies.\n- Put the pins **upright** and at least 5 cm apart. If P₁ and P₂ are close together, a small error in positioning one pin gives a large error in the direction of the ray.\n- Line the pins up by looking at their **bases**, with your eye close to the paper, because looking at the tops would pick up parallax and a slanted pin.\n- Make long lines and place the protractor's centre exactly on the point where the ray meets the normal.\n- Avoid very small angles. An error of 1° is 14 % of a 7° angle but only 2 % of 50°.\n- Do not let the block shift while the pins are placed; check it against its outline.\n\nSafety: pins are sharp, so handle them by the head, keep them in a cork when they are not in use and never point them at faces. Ray boxes have hot lamps, and a laser pointer, if one is used, must never be shone at anyone's eyes."
+    },
+    {
+      "heading": "Processing the data: refractive index from sin i and sin r",
+      "body": "For light going from air into a material, the **refractive index** n is given by\n\n**n = sin i ÷ sin r**\n\nThe higher the index, the more the light bends. For common glass n is about 1.5, and for water about 1.33. The refractive index is also the ratio of the speed of light in a vacuum to the speed in the material, **n = c ÷ v**, so in glass of index 1.5 the light travels at 3.00 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m s⁻¹. It has no unit, because it is a ratio.\n\nThe angles i and r are **not** proportional to each other, so i ÷ r is not constant. It is the sines that are linked. Because sin i = n × sin r, a graph of **sin i** (vertical axis) against **sin r** (horizontal axis) is a straight line through the origin, and its **gradient is n**. Calculate sin i and sin r with the calculator in degree mode, plot all the points, draw a line of best fit and find the gradient using a large triangle. This method uses all the results, shows up an anomalous point at once, and gives a better value than any single pair of angles. If you plot sin r against sin i, the gradient is 1 ÷ n.\n\nAs a check on your results, sin i ÷ sin r should be nearly constant for every pair of angles, and a value of n between 1.4 and 1.6 is reasonable for glass or acrylic. If your gradient is far away from this, check that the calculator was in degree mode.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Interpreting results and evaluating the experiment",
+      "body": "Your results should show that r is always smaller than i for light entering glass and that both increase together. They are not in proportion: r ÷ i is not constant (for glass it falls from about 0.67 at 10° to about 0.55 at 70°), so a graph of r against i is a curve that gets less steep, not a straight line. If your results look wrong, check that the angles were measured from the normal and not the surface, and whether the lines were drawn through the pins' bases.\n\nThe main sources of error are the thickness of pencil lines, pins that are not upright or are too close together, parallax when lining them up, the resolution of the protractor, and movement of the block. Specific improvements include thinner lines, pins at least 5 cm apart, using a ray box with a narrow slit so the path of the beam is visible, photographing the ray from above, and repeating the measurements with the block turned round.\n\nWhen you write a conclusion, tie it to your data: \"As the angle of incidence increased from 10° to 70°, the angle of refraction increased from about 7° to about 39°, always smaller than i, so the light bends towards the normal in glass.\""
+    }
+  ],
+  "worked": [
+    {
+      "title": "Supplement: refractive index from one pair of angles",
+      "problem": "A ray in air meets a glass block with an angle of incidence of 50°. The angle of refraction is 31°. Calculate the refractive index of the glass.",
+      "steps": [
+        "n = sin i ÷ sin r",
+        "n = sin 50° ÷ sin 31° = 0.7660 ÷ 0.5150",
+        "n = 1.49"
+      ],
+      "answer": "n = 1.5"
+    },
+    {
+      "title": "Supplement: finding the angle of refraction",
+      "problem": "Light in air hits a block of glass of refractive index 1.52 at an angle of incidence of 40°. Calculate the angle of refraction.",
+      "steps": [
+        "sin r = sin i ÷ n = sin 40° ÷ 1.52",
+        "sin r = 0.6428 ÷ 1.52 = 0.4229",
+        "r = sin⁻¹(0.4229) = 25.0°"
+      ],
+      "answer": "r = 25.0°"
+    }
+  ],
+  "mistakes": [
+    "The angle of incidence is the angle between the ray and the surface of the block. → Angles are always measured from the normal, which is at 90° to the surface. A ray at 35° to the surface has an angle of incidence of 55°.",
+    "Light bends away from the normal when it enters glass. → It slows down in glass and bends towards the normal, so r is smaller than i. It bends away from the normal when it leaves.",
+    "The angle of refraction r is always the same fraction of the angle of incidence i. → It is not: r ÷ i changes as the angle changes (for glass it falls from about 0.67 at 10° to about 0.55 at 70°), so the angles are not proportional. At Supplement level it is the sines that are linked: n = sin i ÷ sin r is constant.",
+    "Close-together pins are fine as long as they are upright. → Pins that are only 1 or 2 cm apart give a poorly defined direction. Put them at least 5 cm apart and sight along their bases.",
+    "The emergent ray should be along the same line as the incident ray. → It is parallel to the incident ray but displaced sideways, because the light bends towards the normal on entering and away from it on leaving."
+  ],
+  "glossary": [
+    {
+      "term": "refraction",
+      "definition": "The change in direction of a light ray when it passes from one transparent material to another, caused by a change in the speed of the light.",
+      "markScheme": "Mention a change of direction and the change of speed at the boundary. Do not describe it as the \"bouncing\" of light, which is reflection."
+    },
+    {
+      "term": "normal",
+      "definition": "A line drawn at 90° to a surface at the point where a ray meets it, from which angles of incidence and refraction are measured.",
+      "markScheme": "Say \"at right angles to the surface\". Angles from the surface lose the mark."
+    },
+    {
+      "term": "angle of incidence",
+      "definition": "The angle between the incident ray and the normal at the point where the ray meets the surface.",
+      "markScheme": "Both the ray and the normal must be named. \"Angle with the surface\" is wrong."
+    },
+    {
+      "term": "angle of refraction",
+      "definition": "The angle between the refracted ray and the normal.",
+      "markScheme": "Measured from the normal, on the far side of the boundary, not from the surface."
+    },
+    {
+      "term": "refractive index",
+      "definition": "Supplement: for light entering a material from air, n = sin i ÷ sin r, which equals the speed of light in a vacuum divided by its speed in the material.",
+      "markScheme": "Give n = sin i ÷ sin r or c ÷ v. It has no unit. i ÷ r is wrong."
+    },
+    {
+      "term": "emergent ray",
+      "definition": "The ray that leaves the block after passing through it.",
+      "markScheme": "For a rectangular block, say that it is parallel to the incident ray but shifted sideways."
+    }
+  ],
+  "practical": {
+    "title": "Tracing rays through a rectangular glass block",
+    "steps": [
+      {
+        "do": "Put a sheet of paper on a drawing board and place the rectangular glass block in the middle of it. Draw round the block with a sharp pencil and then remove the block.",
+        "why": "The outline lets you replace the block in exactly the same position and draw the ray inside it afterwards."
+      },
+      {
+        "do": "Draw a normal at 90° to a long side of the outline at its middle. Use a protractor to draw a line from the entry point that makes an angle i of 20° with the normal, and make this incident line at least 8 cm long.",
+        "why": "Angles must be measured from the normal. A long line defines the direction of the ray precisely."
+      },
+      {
+        "do": "Replace the block. Push two pins, P₁ and P₂, upright into the paper on the incident line, at least 5 cm apart.",
+        "why": "Pins that are far apart define the direction of the ray better, and upright pins mark the position at the paper surface."
+      },
+      {
+        "do": "Look through the opposite face of the block with your eye close to the paper. Push in P₃ and P₄ so that, looking along the bases of the pins, they appear in one straight line with the images of P₁ and P₂.",
+        "why": "Lining up the bases avoids parallax and shows where the ray leaves the block."
+      },
+      {
+        "do": "Remove the block and the pins. Draw a straight line through the holes of P₃ and P₄ to the block outline, then join the entry point to the exit point for the ray inside the block.",
+        "why": "The first line is the emergent ray and the second is the refracted ray, which is the one needed to measure r."
+      },
+      {
+        "do": "Measure the angle of refraction r between the refracted ray and the normal at the entry point. Record i and r in a table with headings i / ° and r / °. If you are studying the Supplement, add columns for sin i and sin r.",
+        "why": "The angle must be measured from the normal and recorded to the resolution of the protractor, 1°."
+      },
+      {
+        "do": "Repeat for at least six angles of incidence, for example 10°, 20°, 30°, 40°, 50° and 60°, using a fresh part of the paper each time.",
+        "why": "A range of angles shows the pattern. The angles 0° and near 90° are avoided because nothing bends at 0° and angles near 90° are hard to measure."
+      },
+      {
+        "do": "Plot r (vertical axis) against i (horizontal axis) and draw a smooth curve through the points; it is not a straight line, because r is not proportional to i. If you are studying the Supplement, also calculate sin i and sin r with the calculator in degree mode, plot sin i (vertical axis) against sin r (horizontal axis), draw a line of best fit through the origin and find the gradient using a large triangle.",
+        "why": "A graph uses all the readings and shows up anomalous points. For the Supplement, the gradient of the sin i against sin r graph is the refractive index n."
+      },
+      {
+        "do": "Handle the pins by their heads, return them to a cork and never point them at anyone. If a ray box or laser is used instead, do not look into the beam or touch the hot lamp.",
+        "why": "Pins can pierce skin, ray-box lamps get hot, and a laser beam can damage the eye."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-refraction-glass-block-01",
+      "type": "mcq",
+      "q": "When a ray of light meets a glass block, which angle is the angle of incidence?",
+      "options": [
+        "The angle between the incident ray and the normal",
+        "The angle between the incident ray and the surface of the block",
+        "The angle between the refracted ray and the normal",
+        "The angle between the incident ray and the emergent ray"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The angle of incidence is measured between the incident ray and the normal, the line at 90° to the surface. The second option is the angle with the surface, which is 90° − i and is the most common slip."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-02",
+      "type": "mcq",
+      "q": "A ray of light travels from air into a rectangular glass block at an angle of incidence of 40°. What happens to the ray as it enters the glass?",
+      "options": [
+        "It bends away from the normal because it speeds up",
+        "It carries straight on because glass is transparent",
+        "It bends towards the normal because it slows down",
+        "It reflects back into the air without entering the glass"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Light slows down in glass, so it bends towards the normal and the angle of refraction is smaller than 40°. Bending away from the normal happens when light speeds up, for example as it leaves the glass."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-03",
+      "type": "mcq",
+      "q": "In the pin method for tracing a ray through a glass block, which action makes the measured angle least reliable?",
+      "options": [
+        "Pushing the first two pins into the incident line only 1 cm apart",
+        "Sighting along the bases of the pins",
+        "Using a sharp pencil to draw the lines",
+        "Pushing the pins in upright"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Two pins that are close together define the direction of the ray poorly, because a small error in the position of one pin makes a large error in direction. Sighting at the bases, thin lines and upright pins all reduce errors."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-04",
+      "type": "mcq",
+      "q": "A student plots sin i (vertical axis) against sin r (horizontal axis) for light entering a glass block from air and draws a straight line of best fit through the origin. What does the gradient represent?",
+      "options": [
+        "The critical angle of the glass",
+        "The refractive index of the glass",
+        "The reciprocal of the refractive index of the glass",
+        "The speed of light in the glass"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "From sin i = n × sin r, the gradient of sin i against sin r is the refractive index n. If the axes were swapped, the gradient would be 1 ÷ n, which is the third option and the usual slip.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-05",
+      "type": "numeric",
+      "q": "A ray of light meets the surface of a glass block so that it makes an angle of 35° with the surface. Calculate the angle of incidence.",
+      "answer": 55.0,
+      "unit": "°",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The angle of incidence is measured from the normal, which is at 90° to the surface",
+        "i = 90° − 35°",
+        "i = 55°"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "From which line are angles of incidence measured?",
+        "The normal makes 90° with the surface."
+      ],
+      "why": "The normal is perpendicular to the surface, so the angle between the ray and the normal is 90° − 35° = 55°. Answering 35° is the mistake of measuring from the surface."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-06",
+      "type": "numeric",
+      "q": "In an experiment with a glass block, the angle of incidence is 45° and the angle of refraction is 28°. Calculate the refractive index of the glass. Give your answer to 3 significant figures.",
+      "answer": 1.50617595875,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = sin i ÷ sin r",
+        "n = sin 45° ÷ sin 28° = 0.7071 ÷ 0.4695",
+        "n = 1.51"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "tier": "supplement",
+      "hints": [
+        "Find the sine of each angle with the calculator in degree mode.",
+        "Divide sin i by sin r."
+      ],
+      "why": "Use sin i ÷ sin r with the calculator in degree mode. Dividing the angles (45 ÷ 28 = 1.61) is the common error."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-07",
+      "type": "numeric",
+      "q": "A ray of light in air meets a glass block of refractive index 1.50 at an angle of incidence of 60°. Calculate the angle of refraction in degrees. Give your answer to 3 significant figures.",
+      "answer": 35.2643896828,
+      "unit": "°",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = sin i ÷ sin r, so sin r = sin i ÷ n",
+        "sin r = sin 60° ÷ 1.50 = 0.8660 ÷ 1.50 = 0.5774",
+        "r = sin⁻¹(0.5774) = 35.3°"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "tier": "supplement",
+      "hints": [
+        "Rearrange n = sin i ÷ sin r to make sin r the subject.",
+        "Use the inverse sine (sin⁻¹) key to find the angle."
+      ],
+      "why": "Rearrange to sin r = sin i ÷ n and then take the inverse sine. The answer must be smaller than 60°, because the ray bends towards the normal in glass."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-08",
+      "type": "numeric",
+      "q": "The line of best fit on a graph of sin i (vertical axis) against sin r (horizontal axis) for a glass block is straight and passes through the origin and the point (0.40, 0.61). Calculate the speed of light in the glass. (Speed of light in a vacuum = 3.00 × 10⁸ m s⁻¹; n = c ÷ v.) Give your answer in standard form, for example 2.5 × 10⁸ or 2.5e8.",
+      "answer": 196721311.475,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "gradient = n = 0.61 ÷ 0.40 = 1.525",
+        "n = c ÷ v, so v = c ÷ n",
+        "v = 3.00 × 10⁸ ÷ 1.525 = 1.97 × 10⁸ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "tier": "supplement",
+      "hints": [
+        "The gradient of a line through the origin is y ÷ x for any point on it.",
+        "The gradient is the refractive index n."
+      ],
+      "why": "For a line through the origin the gradient is y ÷ x at any point, and the gradient is the refractive index, 1.525. The speed in the glass is c ÷ n, about 1.97 × 10⁸ m s⁻¹, which is less than c as it must be."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-09",
+      "type": "short",
+      "q": "Describe how to trace the path of a ray of light through a rectangular glass block using pins, and how to obtain the angles of incidence and refraction.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Draw round the block on paper, remove it and draw a normal and an incident line at a chosen angle to the normal.",
+          "any": [
+            "draw round",
+            "outline",
+            "normal",
+            "incident line"
+          ]
+        },
+        {
+          "text": "Replace the block and put two pins, well apart, upright on the incident line.",
+          "any": [
+            "two pins",
+            "pins on the incident",
+            "pins along",
+            "pins in the incident",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "text": "Look through the opposite face and put two more pins in line with the images of the first two.",
+          "any": [
+            "in line with the images",
+            "in line with the first",
+            "in a straight line",
+            "line up",
+            "lined up",
+            "align",
+            "appear in line",
+            "images"
+          ]
+        },
+        {
+          "text": "Remove the block and pins, draw the emergent ray through the second pair of pins and the refracted ray inside the block, and measure i and r with a protractor from the normal.",
+          "any": [
+            "remove",
+            "join",
+            "emergent",
+            "refracted ray",
+            "protractor",
+            "measure"
+          ]
+        }
+      ],
+      "model": "Draw round the block, remove it, and draw a normal and an incident line at a known angle. Replace the block and put two pins on the incident line. Looking through the opposite side, place two more pins so that they line up with the images of the first two. Remove the block and pins, draw the emergent ray through the second pair of holes, join the entry and exit points for the refracted ray, and use a protractor to measure the angles i and r from the normal.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Look for the sequence: outline and normal, two pins on the incident ray, two pins lined up with their images, then removal, joining of points and measurement from the normal. The fourth mark needs the angles to be measured from the normal."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-10",
+      "type": "short",
+      "q": "Suggest two different ways to make the measurements of the angles in this experiment more accurate.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One improvement that removes a named error, for example pins further apart (at least 5 cm), upright, and sighted along their bases; a sharp pencil and thin lines; a narrow ray-box beam; avoiding very small angles; or repeating the readings and taking a mean.",
+          "any": [
+            "further apart",
+            "far apart",
+            "5 cm",
+            "wider apart",
+            "upright",
+            "vertical",
+            "bases",
+            "base of the pins",
+            "sharp pencil",
+            "thin line",
+            "thinner",
+            "ray box",
+            "narrow",
+            "avoid small angles",
+            "repeat",
+            "larger angles",
+            "mean",
+            "average"
+          ]
+        },
+        {
+          "text": "A second, different improvement that removes a named error (any one from the same range of ideas, but not the first idea again).",
+          "any": [
+            "further apart",
+            "far apart",
+            "5 cm",
+            "wider apart",
+            "upright",
+            "vertical",
+            "bases",
+            "base of the pins",
+            "sharp pencil",
+            "thin line",
+            "thinner",
+            "ray box",
+            "narrow",
+            "avoid small angles",
+            "repeat",
+            "larger angles",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Place the pins at least 5 cm apart, upright, and line them up by their bases so that the ray direction is well defined. Draw thin lines with a sharp pencil and repeat the readings for each angle to find an average.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what is changed and why it helps. \"Be more careful\" is not a method. Pins further apart, thinner lines and repeats are all credited."
+    },
+    {
+      "id": "phy-practical-refraction-glass-block-11",
+      "type": "short",
+      "q": "Explain why the ray that leaves a rectangular glass block is parallel to the ray that entered it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At the first surface the ray bends towards the normal, so inside the glass the angle with the normal is r (smaller than i).",
+          "any": [
+            "towards the normal",
+            "bends toward",
+            "slows down",
+            "angle r",
+            "refracted towards"
+          ]
+        },
+        {
+          "text": "The opposite face of the block is parallel to the first, so the angle of incidence there is also r.",
+          "any": [
+            "parallel",
+            "same angle",
+            "opposite face",
+            "parallel faces",
+            "parallel sides",
+            "equal to r"
+          ]
+        },
+        {
+          "text": "At the second surface the ray bends away from the normal by the same amount, so it leaves at angle i, parallel to the original ray but displaced sideways.",
+          "any": [
+            "away from the normal",
+            "speeds up",
+            "leaves at",
+            "angle i",
+            "same angle as",
+            "displaced",
+            "shifted sideways",
+            "lateral"
+          ]
+        }
+      ],
+      "model": "On entering the glass the ray bends towards the normal and travels at angle r to it. The opposite face is parallel to the first, so the ray meets it at the same angle r. As the light leaves the glass it bends away from the normal by the same amount, so it emerges at angle i, parallel to the incident ray but shifted sideways.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the two surfaces with the fact that the faces are parallel. The ray bends by equal and opposite amounts, so the direction is restored while the position is displaced."
+    }
+  ]
+}

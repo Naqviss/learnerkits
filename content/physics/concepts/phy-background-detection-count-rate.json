@@ -1,0 +1,395 @@
+{
+  "id": "phy-background-detection-count-rate",
+  "title": "Detecting radioactivity and background radiation",
+  "level": "igcse",
+  "summary": "Name the sources of background radiation, describe how radiation is detected, and calculate count rate and corrected count rate while allowing for the random nature of decay.",
+  "sections": [
+    {
+      "heading": "Background radiation is always there",
+      "body": "Even when no radioactive source is in the room, a detector for ionising radiation keeps clicking. This low level of radiation, always present around us, is called **background radiation**. Any experiment with a radioactive source has to allow for it.\n\nMost of it is natural:\n\n- **Radon gas.** Rocks and soil contain tiny amounts of uranium, which decays through a series of nuclei, one of which is radon, a radioactive gas. Radon seeps out of the ground and can collect inside buildings, especially in areas with granite. It is often the largest single contribution to background radiation.\n- **Rocks, soil and building materials**, which contain radioactive isotopes of uranium, thorium and potassium.\n- **Cosmic rays**, very energetic particles that arrive from space. The atmosphere absorbs many of them, so the level is higher on mountains and in aircraft.\n- **Food, drink and our own bodies.** Plants and animals take in radioactive potassium-40 and carbon-14, which is why every human body is slightly radioactive.\n\nSome is artificial: medical X-rays and scans, fallout from past nuclear weapons tests, and a very small contribution from the nuclear power industry. For most people the artificial part is smaller than the natural part, and medical exposure makes up most of it. The level varies with where you live and what you do."
+    },
+    {
+      "heading": "How radiation is detected",
+      "body": "Ionising radiation cannot be seen, heard or felt, so it is detected through its effects.\n\n- **Geiger–Müller (GM) tube and counter.** A GM tube is a sealed tube containing a low-pressure gas, with a thin window at one end so that alpha and beta particles can get in. A high voltage is applied between the wall of the tube and a wire along its centre. A particle that enters ionises some of the gas. The charged particles are accelerated by the voltage, cause further ionisation and produce a short pulse of current. A counter registers each pulse, often with a click, so the tube gives a count of the particles that enter. It detects alpha, beta and gamma, although gamma rays often pass straight through the gas, so fewer of them are counted. It does not tell you which type of radiation was detected.\n- **Photographic film.** Radiation darkens film in the same way as light. Workers who handle radioactive materials wear film badges, and the darkening of the film, when developed, shows how much radiation has been received.\n- **Spark counter.** A metal gauze is held a short distance above a metal plate with a high voltage between them. Alpha particles ionise the air in the gap, and sparks jump where they pass through. It is used mainly for alpha particles.\n- **Cloud chamber.** A chamber filled with cooled, supersaturated vapour. Ionising particles leave a trail of ions, and the vapour condenses on them to form a visible track, like the vapour trail behind an aircraft. Alpha particles leave short, thick, straight tracks. Beta particles leave longer, thinner tracks that may be bent. Gamma rays leave very faint, scattered tracks."
+    },
+    {
+      "heading": "Count rate",
+      "body": "A counter records the number of counts, and the useful measurement is how fast they arrive.\n\n**count rate = number of counts ÷ time**\n\nThe unit is counts per second or counts per minute, depending on the time used. Rearranging the equation gives **counts = count rate × time**, which you can use to predict how many counts will be recorded in a given time. Every reading from a detector includes background radiation as well as any source, and a typical background count rate in a school laboratory is of the order of 20 to 30 counts per minute."
+    },
+    {
+      "heading": "Corrected count rate",
+      "body": "The count rate measured with a source nearby is the total of two things: radiation from the source and background radiation. To find the effect of the source alone, subtract the background count rate:\n\n**corrected count rate = measured count rate − background count rate**\n\nThe background count rate is found first, with all sources removed or far away.\n\nThe subtraction must be done with rates, not with the raw totals. If the source was counted for 2 minutes and the background for 10 minutes, change both to counts per minute before subtracting. The total number of counts recorded with the source present includes background, so predicted counts = (corrected count rate + background count rate) × time.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Emission is random",
+      "body": "A radioactive nucleus decays at a random time. It is impossible to say when a particular nucleus will decay, and nothing you do to the source, such as heating it, will make it decay sooner. When there are a very large number of nuclei, the average rate of decay is steady, but the number of counts recorded in each short interval varies. If a counter records 41, 38, 46 and 39 counts in four successive minutes with nothing changed, that is not an error: it is the randomness of decay.\n\nBackground radiation is random in the same way. A useful rule of thumb is that the scatter in a count is about the square root of the count. A count of 100 is uncertain by about ±10, which is 10 %, while a count of 10 000 is uncertain by about ±100, which is 1 %. So to get a reliable count rate, count for a longer time, or repeat the measurement several times and take the mean. This matters most for the background, where the numbers are small."
+    },
+    {
+      "heading": "Making a good measurement",
+      "body": "A reliable experiment with a radioactive source follows a few simple rules.\n\n- Measure the background count rate first, with the sources locked away or far from the counter, for a long time such as 10 minutes.\n- Keep the distance between source and tube the same for every reading, and keep it fixed while counting.\n- Count for a reasonable time, repeat and use the mean, because the counts are random.\n- Convert counts to rates before subtracting the background.\n- Handle sources only with the tools your teacher provides, and put them away when you are finished.\n\nA good account of the method names the equipment (source, GM tube and counter, timer), what is measured (counts in a fixed time), what is repeated and how the background is allowed for."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Corrected count rate",
+      "problem": "A GM counter records 468 counts in 2.0 minutes when a source is near the tube. With all sources removed, it records 75 counts in 3.0 minutes. Calculate the corrected count rate in counts per minute.",
+      "steps": [
+        "Count rate with the source = 468 ÷ 2.0 = 234 counts per minute",
+        "Background count rate = 75 ÷ 3.0 = 25 counts per minute",
+        "Corrected count rate = 234 − 25 = 209 counts per minute"
+      ],
+      "answer": "209 counts per minute"
+    },
+    {
+      "title": "Predicting the number of counts",
+      "problem": "A source gives a corrected count rate of 4.0 counts per second. The background count rate is 0.40 counts per second. How many counts would the counter record in 5.0 minutes?",
+      "steps": [
+        "Time in seconds = 5.0 × 60 = 300 s",
+        "Measured count rate = corrected count rate + background = 4.0 + 0.40 = 4.4 counts per second",
+        "Counts = count rate × time = 4.4 × 300",
+        "Counts = 1320"
+      ],
+      "answer": "1320 counts, which is about 1.3 × 10³"
+    }
+  ],
+  "mistakes": [
+    "Background radiation comes from nuclear power stations. → Most background radiation is natural: radon, rocks, cosmic rays, food. The nuclear industry adds only a tiny amount.",
+    "If the source is taken away the counter should read zero. → It will still record background radiation, typically a few tens of counts per minute, so a reading of zero would suggest a fault.",
+    "Subtract the background count from the source count. → The two counts were probably taken over different times. Convert both to counts per second or per minute first, then subtract the rates.",
+    "A GM counter tells you which type of radiation it has detected. → It only counts particles or photons. To find the type, you need absorbers, as in the next lesson.",
+    "The counts are random, so the measurement is useless. → The average rate is steady and can be found. Count for longer or repeat and take the mean to make it more reliable."
+  ],
+  "glossary": [
+    {
+      "term": "background radiation",
+      "definition": "Low-level ionising radiation that is always present in the environment, from natural sources such as rocks, radon gas, cosmic rays and food, and from artificial sources such as medical X-rays.",
+      "markScheme": "Say that it is present all the time and give a source. \"Radiation from the Sun only\" or \"radiation from nuclear power stations only\" loses the mark."
+    },
+    {
+      "term": "count rate",
+      "definition": "The number of counts detected per unit time.",
+      "markScheme": "Say counts divided by time, with a unit such as counts per second. \"The number of counts\" without a time does not earn the mark."
+    },
+    {
+      "term": "corrected count rate",
+      "definition": "The count rate with the source present minus the background count rate.",
+      "markScheme": "Say \"subtract the background count rate\". Subtracting the background total, rather than the rate, is a common slip."
+    },
+    {
+      "term": "Geiger–Müller tube",
+      "definition": "A detector in which ionising radiation entering a gas-filled tube makes a pulse of current, which a counter records as one count.",
+      "markScheme": "Say that radiation ionises the gas and produces a pulse that is counted. It counts radiation, but does not identify the type."
+    },
+    {
+      "term": "random decay",
+      "definition": "Decay in which it is impossible to predict when any one nucleus will decay, so the number of counts in a fixed time varies.",
+      "markScheme": "Say that the time at which a nucleus decays cannot be predicted. \"Decays at irregular intervals\" alone is acceptable, but \"decays when heated\" is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-background-detection-count-rate-01",
+      "type": "mcq",
+      "q": "Which is a source of natural background radiation?",
+      "options": [
+        "radon gas released from rocks",
+        "X-rays used in hospitals",
+        "fallout from nuclear weapons tests",
+        "waste from nuclear power stations"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Radon is a natural radioactive gas given off by rocks and soil. Hospital X-rays, weapons test fallout and nuclear waste are artificial sources."
+    },
+    {
+      "id": "phy-background-detection-count-rate-02",
+      "type": "mcq",
+      "q": "Which detector, worn by a hospital worker, gives a permanent record of the total radiation received over a month?",
+      "options": [
+        "a GM tube and counter",
+        "a cloud chamber",
+        "a photographic film badge",
+        "a spark counter"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Film is darkened by radiation and the darkening is kept, so it records the total exposure. A GM tube gives counts only while it is switched on, and a cloud chamber and a spark counter are laboratory devices that show tracks or sparks only while running."
+    },
+    {
+      "id": "phy-background-detection-count-rate-03",
+      "type": "mcq",
+      "q": "A cloud chamber shows short, thick, straight tracks. Which radiation produced them?",
+      "options": [
+        "beta particles",
+        "alpha particles",
+        "gamma rays",
+        "neutrons"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Alpha particles are heavy and strongly ionising, so they leave dense, short, straight tracks. Beta particles leave thinner, longer and often bent tracks, and gamma rays leave very few faint tracks. Choosing beta mixes up thick and thin."
+    },
+    {
+      "id": "phy-background-detection-count-rate-04",
+      "type": "mcq",
+      "q": "A student wants the corrected count rate. The source counts were taken for 2.0 minutes and the background was counted for 10 minutes. Which method is correct?",
+      "options": [
+        "subtract the background total from the source total",
+        "add the background rate to the source rate",
+        "divide the source count by the background count",
+        "change both counts to counts per minute, then subtract the background rate from the source rate"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Rates can be subtracted only when they are for the same unit of time. Subtracting totals taken over different times, the most tempting option, would take away far too much background and give a corrected count that is too low.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-background-detection-count-rate-05",
+      "type": "numeric",
+      "q": "A GM counter with no source nearby records 75 counts in 3.0 minutes. Calculate the background count rate in counts per minute.",
+      "answer": 25,
+      "unit": "counts per minute",
+      "units": [
+        "counts/min",
+        "counts min⁻¹",
+        "count per minute",
+        "cpm"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Count rate = number of counts ÷ time",
+        "Count rate = 75 ÷ 3.0",
+        "Count rate = 25 counts per minute"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links counts, time and count rate?",
+        "Divide the counts by the time in minutes."
+      ],
+      "why": "The count rate is the number of counts divided by the time in minutes: 75 ÷ 3.0 = 25 counts per minute."
+    },
+    {
+      "id": "phy-background-detection-count-rate-06",
+      "type": "numeric",
+      "q": "A radioactive source near a GM tube gives 468 counts in 2.0 minutes. The background count rate is 25 counts per minute. Calculate the corrected count rate in counts per minute.",
+      "answer": 209,
+      "unit": "counts per minute",
+      "units": [
+        "counts/min",
+        "counts min⁻¹",
+        "count per minute",
+        "cpm"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Measured count rate = 468 ÷ 2.0 = 234 counts per minute",
+        "Corrected count rate = 234 − 25",
+        "Corrected count rate = 209 counts per minute"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the count to a rate first.",
+        "Then subtract the background count rate."
+      ],
+      "why": "Convert the count to a rate, then subtract the background rate. Subtracting 25 from 468 directly gives 443, which mixes a total with a rate.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-background-detection-count-rate-07",
+      "type": "numeric",
+      "q": "A source is placed near a GM tube and the counter records 1260 counts in 3.0 minutes. The background count rate is 0.50 counts per second. Calculate the corrected count rate in counts per second.",
+      "answer": 6.5,
+      "unit": "counts per second",
+      "units": [
+        "counts/s",
+        "counts s⁻¹",
+        "count per second",
+        "cps"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Time = 3.0 × 60 = 180 s",
+        "Measured count rate = 1260 ÷ 180 = 7.0 counts per second",
+        "Corrected count rate = 7.0 − 0.50 = 6.5 counts per second"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Both rates must use the same unit of time.",
+        "Convert 3.0 minutes to seconds before dividing."
+      ],
+      "why": "The time must be converted to seconds so that the units match the background rate. 1260 ÷ 180 = 7.0 counts per second, and subtracting 0.50 gives 6.5. Dividing by 3.0 would give 420, a rate in counts per minute that cannot be combined with 0.50 counts per second.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-background-detection-count-rate-08",
+      "type": "numeric",
+      "q": "A source gives a corrected count rate of 4.0 counts per second. The background count rate is 0.40 counts per second. How many counts would be recorded in 5.0 minutes?",
+      "answer": 1320,
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Measured count rate = 4.0 + 0.40 = 4.4 counts per second",
+        "Time = 5.0 × 60 = 300 s",
+        "Counts = count rate × time = 4.4 × 300 = 1320"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The counter records the background as well as the source.",
+        "Convert the time to seconds."
+      ],
+      "why": "The counter records source and background together, so add them: 4.4 counts per second. Multiply by 300 s to give 1320. Using only 4.0 gives 1200, which leaves out the background counts.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-background-detection-count-rate-09",
+      "type": "short",
+      "q": "A GM counter, with no radioactive source nearby, still records about 25 counts every minute. Explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Background radiation is always present.",
+          "any": [
+            "background",
+            "always present",
+            "all around",
+            "environment"
+          ]
+        },
+        {
+          "text": "It comes from natural sources such as radon gas, rocks and soil, cosmic rays or food (or from artificial sources such as medical X-rays).",
+          "any": [
+            "radon",
+            "rocks",
+            "rock",
+            "soil",
+            "cosmic",
+            "food",
+            "natural",
+            "x-ray",
+            "granite"
+          ]
+        }
+      ],
+      "model": "The counter is detecting background radiation, which is always present in the environment from sources such as radon gas, rocks, cosmic rays and food.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Name background radiation and give at least one source. Saying that the counter \"is faulty\" or that \"some radiation leaks from the source\" is wrong, since no source is nearby."
+    },
+    {
+      "id": "phy-background-detection-count-rate-10",
+      "type": "short",
+      "q": "Describe how a student should measure the background count rate accurately.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Remove all radioactive sources from the area, or keep them far from the counter.",
+          "any": [
+            "remove",
+            "far",
+            "away",
+            "put away",
+            "locked",
+            "no source",
+            "without the source"
+          ]
+        },
+        {
+          "text": "Count for a long time (for example 10 minutes), or repeat the count several times.",
+          "any": [
+            "long time",
+            "10 minutes",
+            "ten minutes",
+            "longer",
+            "repeat",
+            "several times",
+            "5 minutes"
+          ]
+        },
+        {
+          "text": "Divide the number of counts by the time (and take the mean if repeated) to give the count rate.",
+          "any": [
+            "divide",
+            "÷",
+            "per minute",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Put all radioactive sources far away or locked up. Count the radiation for a long time, such as 10 minutes, or repeat the count several times. Divide the total counts by the total time to give the background count rate in counts per minute, using the mean if repeats were taken.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Remove the sources, count for long enough because the counts are random, and convert to a rate. Counting for only a few seconds is a common weakness, since the result will be unreliable.",
+      "hints": [
+        "What must be absent for a measurement of background alone?",
+        "Because the counts are random, how long should the student count?"
+      ]
+    },
+    {
+      "id": "phy-background-detection-count-rate-11",
+      "type": "short",
+      "q": "A student places a source at a fixed distance from a GM tube and records 41, 38, 46 and 39 counts in four successive one-minute periods. Explain why the readings are not the same and suggest how to obtain a more reliable count rate.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The emission of radiation is random, so the number of counts in each minute varies (even when nothing changes).",
+          "any": [
+            "random",
+            "randomly",
+            "unpredictable",
+            "chance"
+          ]
+        },
+        {
+          "text": "Count for a longer time (more counts give a smaller percentage variation).",
+          "any": [
+            "longer time",
+            "count for longer",
+            "longer period",
+            "more counts",
+            "10 minutes",
+            "longer"
+          ]
+        },
+        {
+          "text": "Repeat the measurement and calculate a mean count rate.",
+          "any": [
+            "repeat",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Radioactive decay is random, so the number of counts in each minute varies even though nothing was changed. A more reliable count rate comes from counting for a longer time, and from repeating the measurement and taking the mean.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the differences to the random nature of decay, not to a faulty counter or an error by the student. Then give two ways to improve reliability: longer counting and repeats with a mean."
+    }
+  ]
+}

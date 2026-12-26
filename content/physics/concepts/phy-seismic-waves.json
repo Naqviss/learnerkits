@@ -1,0 +1,372 @@
+{
+  "id": "phy-seismic-waves",
+  "title": "Seismic waves",
+  "level": "igcse",
+  "summary": "Describe P-waves and S-waves, explain how their paths through the Earth show that the outer core is liquid and the inner core solid, and use arrival times to find distances.",
+  "sections": [
+    {
+      "heading": "Earthquakes and seismic waves",
+      "body": "Rocks in the Earth's crust are under enormous stress, because the tectonic plates are slowly pushing past or beneath one another. When the stress becomes too great, the rock suddenly slips along a crack called a fault. The stored energy is released in a fraction of a minute and travels outwards as vibrations. These waves are called **seismic waves**.\n\nThe point underground where the rock slips is the **focus** of the earthquake. The point on the Earth's surface directly above it is the **epicentre**. The damage is usually worst near the epicentre, and the waves get weaker with distance as their energy spreads out and some of it is absorbed.\n\nAn earthquake produces several kinds of wave. Two of them, the **P-waves** and the **S-waves**, travel through the body of the Earth. A third kind, surface waves, travels along the ground and does most of the damage to buildings. The body waves are the ones that tell us about the inside of the planet. Nobody has drilled further than about 12 km into a planet whose radius is more than 6000 km, so seismic waves are our main source of evidence for its structure."
+    },
+    {
+      "heading": "P-waves and S-waves",
+      "body": "**P-waves** (primary waves) are **longitudinal** waves. The rock vibrates backwards and forwards along the direction in which the wave travels, producing compressions and rarefactions, just as in sound. They can travel through both solids and liquids.\n\n**S-waves** (secondary waves) are **transverse** waves. The rock vibrates at right angles to the direction of travel, so it is sheared sideways. A liquid cannot support this sideways motion, so S-waves can travel through solids **only**. They cannot travel through a liquid.\n\nThe two types also travel at different speeds. In the crust, P-waves travel at around 6 km s⁻¹ and S-waves at about 3.5 km s⁻¹. The P-waves are always faster, so they arrive at a detector **first**, and the S-waves arrive later. That is how they got their names, primary and secondary.\n\nThe facts are worth learning as a pair:\n\n- P-waves: longitudinal, faster, pass through solids and liquids, arrive first.\n- S-waves: transverse, slower, pass through solids only, arrive second.\n\nBoth kinds can be reflected and refracted, like any other waves, whenever they reach a boundary between different materials."
+    },
+    {
+      "heading": "How the waves travel through the Earth",
+      "body": "The Earth is made of layers. At the surface is the thin **crust**, a few tens of kilometres thick at most. Below it is the **mantle**, a very thick layer of hot rock about 2900 km deep. Although the mantle flows very slowly over millions of years, it acts as a solid for the fast vibrations of seismic waves, so both P-waves and S-waves pass through it. At the centre is the **core**, made mostly of iron and nickel, which is divided into a liquid **outer core** and a solid **inner core**.\n\nSeismic waves do not travel in straight lines through the Earth. The density and rigidity of the rock increase steadily with depth, so the speed of the waves increases with depth too. A wave front is therefore refracted continuously, and the wave follows a smooth **curved path** that bends back up towards the surface. This is like light bending in air of changing temperature, which makes a mirage.\n\nAt a boundary where the material changes suddenly, such as the boundary between the mantle and the core, the speed changes abruptly. The waves are then refracted sharply, and some of the wave energy is reflected. Seismologists studied where waves arrived at stations all around the world and how long they took, and they used these data to work out where the boundaries are."
+    },
+    {
+      "heading": "What the waves tell us about the core",
+      "body": "When a large earthquake happens, stations all over the world record it. A pattern emerged in the records:\n\n- **S-waves are not detected** at any station on the opposite side of the Earth from the epicentre, beyond about 104° round the surface from it. Because S-waves cannot pass through a liquid, something in the middle of the Earth must be liquid. The shadow of the S-waves shows that the **outer core is liquid**, and its size was calculated from the angle of the shadow.\n- **P-waves are detected** on the far side, but a ring-shaped region between about 104° and 140° from the epicentre receives none. P-waves slow down suddenly and refract sharply, bending towards the normal, when they pass from the mantle into the liquid core, because the liquid core transmits them at a lower speed. The bending sends the waves that enter the core to the far side and leaves a **shadow zone** for P-waves. The shape of this shadow fits a core of the right size.\n- In 1936 the Danish seismologist Inge Lehmann found weak P-waves arriving inside the P-wave shadow zone. They could only be explained if there was another boundary inside the core, which reflected or refracted the P-waves. This showed that there is a separate **inner core**, in which the P-waves travel faster again. Later evidence showed that this inner core is solid.\n\nThe key logic to remember is that anything which stops S-waves must be liquid. It is a stronger argument than any based on the P-waves alone."
+    },
+    {
+      "heading": "Detecting earthquakes and locating the epicentre",
+      "body": "A **seismometer** detects ground vibrations. A heavy mass is suspended from a frame fixed to the ground, with a spring or hinge. When the ground shakes, the frame moves with it but the mass, because of its inertia, stays almost still. The movement of the frame relative to the mass is recorded as a trace, called a **seismogram**, on paper or in a computer. A seismogram shows the small P-wave arriving first, then the larger S-wave, then the largest surface waves.\n\nA single seismometer tells you how far away the earthquake was but not in which direction. Since the P-waves are faster than the S-waves, the time gap between their arrival gets larger with distance. A large gap means a distant earthquake and a small gap means a nearby one. The distance is found from the gap, using the known speeds. If three or more stations each find their distance from the epicentre, a circle of that radius is drawn on a map around each station. The epicentre is the point where the circles cross. This method is called **triangulation**.\n\nBecause P-waves are faster than the damaging S-waves and surface waves, early warning systems can detect the first P-waves near the epicentre and send an alert to cities further away, which gives from a few seconds to tens of seconds of warning. Earthquakes cannot yet be predicted in advance."
+    },
+    {
+      "heading": "Speeds and arrival times",
+      "body": "Seismic waves obey speed = distance ÷ time, so the equation can be rearranged as time = distance ÷ speed. In seismology it is common to use kilometres and seconds, so the speeds are in km s⁻¹. If you need minutes, divide the seconds by 60.\n\nTo find the time gap, calculate the arrival time of each wave separately from the same distance, then subtract the P-wave time from the S-wave time. For a station at distance d, the gap is d ÷ (S-wave speed) − d ÷ (P-wave speed).\n\nTo work backwards from a measured gap to a distance, write the gap in terms of d and solve for d. For example, with speeds of 6.0 km s⁻¹ and 3.0 km s⁻¹: gap = d ÷ 3.0 − d ÷ 6.0 = d ÷ 6.0, so d = 6.0 × gap. Always check that your answer is sensible, because the distance from an earthquake to a station is at most about 20 000 km, which is half the circumference of the Earth."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Arrival time of a P-wave",
+      "problem": "A seismometer is 1800 km from the epicentre of an earthquake. P-waves travel at 6.0 km s⁻¹. Calculate how long the P-waves take to reach the seismometer.",
+      "steps": [
+        "time = distance ÷ speed",
+        "time = 1800 km ÷ 6.0 km s⁻¹",
+        "time = 300 s (5.0 minutes)"
+      ],
+      "answer": "300 s"
+    },
+    {
+      "title": "The gap between P-waves and S-waves",
+      "problem": "S-waves from the same earthquake travel at 3.6 km s⁻¹. How long after the P-waves do the S-waves arrive at the seismometer 1800 km away?",
+      "steps": [
+        "time for the S-waves = 1800 ÷ 3.6 = 500 s",
+        "time for the P-waves = 300 s (from the first example)",
+        "gap = 500 s − 300 s",
+        "gap = 200 s (3 minutes 20 seconds)"
+      ],
+      "answer": "200 s"
+    }
+  ],
+  "mistakes": [
+    "S-waves cannot travel through the Earth at all. → S-waves travel through the solid crust and mantle. They are stopped only by the liquid outer core, which is what gives the S-wave shadow.",
+    "P-waves cannot travel through liquids. → P-waves are longitudinal, and they can travel through liquids as well as solids. They are refracted sharply, and slowed, at the boundary of the liquid outer core.",
+    "Seismic waves travel in straight lines through the Earth. → The wave speed changes gradually with depth, so waves follow curved paths. There are also sudden changes of direction at boundaries between layers.",
+    "The epicentre is the point underground where the earthquake starts. → The underground point is the focus. The epicentre is the point on the surface directly above it.",
+    "The S-wave shadow shows that the Earth's core is solid. → The S-wave shadow shows that part of the core is liquid, because S-waves cannot pass through a liquid.",
+    "A seismometer works because its heavy mass moves with the ground. → The mass stays almost still because of its inertia. It is the frame fixed to the ground that moves, and the relative movement is recorded."
+  ],
+  "glossary": [
+    {
+      "term": "seismic waves",
+      "definition": "Waves of energy produced by an earthquake, which travel through the Earth.",
+      "markScheme": "Say that they are produced by an earthquake (or a sudden release of energy in rock) and carry energy through the Earth."
+    },
+    {
+      "term": "focus",
+      "definition": "The point underground where an earthquake begins.",
+      "markScheme": "Say it is underground. The point on the surface above it is the epicentre."
+    },
+    {
+      "term": "epicentre",
+      "definition": "The point on the Earth's surface directly above the focus of an earthquake.",
+      "markScheme": "Say on the surface and directly above the focus."
+    },
+    {
+      "term": "P-wave",
+      "definition": "A longitudinal seismic wave that travels through solids and liquids, and is faster than an S-wave.",
+      "markScheme": "Say longitudinal. A full answer adds that it is faster, arrives first and passes through liquids."
+    },
+    {
+      "term": "S-wave",
+      "definition": "A transverse seismic wave that travels more slowly than a P-wave and cannot pass through a liquid.",
+      "markScheme": "Say transverse and that it cannot travel through liquids. \"Secondary\" alone does not earn the mark."
+    },
+    {
+      "term": "seismometer",
+      "definition": "An instrument that detects and records the vibrations of the ground caused by seismic waves.",
+      "markScheme": "Say that it detects ground vibrations. The mark scheme for a description also expects the idea that a heavy mass stays still while the frame moves."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-seismic-waves-01",
+      "type": "mcq",
+      "q": "Which statement about P-waves and S-waves from an earthquake is correct?",
+      "options": [
+        "P-waves are transverse and travel faster than S-waves",
+        "P-waves are longitudinal and travel faster than S-waves",
+        "P-waves are longitudinal and travel slower than S-waves",
+        "P-waves are transverse and travel slower than S-waves"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "P-waves are longitudinal and are the faster pair, so they arrive first. S-waves are transverse and slower. The fourth option reverses both properties."
+    },
+    {
+      "id": "phy-seismic-waves-02",
+      "type": "mcq",
+      "q": "A seismologist finds that S-waves from an earthquake are not detected by any station on the opposite side of the Earth. What does this show?",
+      "options": [
+        "Part of the Earth's core is liquid",
+        "The whole of the Earth's core is solid",
+        "The mantle is liquid",
+        "The crust absorbs all S-waves"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "S-waves cannot pass through a liquid, so the absence of S-waves on the far side shows that there is a liquid region in the core. The mantle clearly transmits S-waves, because they are detected at stations part of the way round the Earth."
+    },
+    {
+      "id": "phy-seismic-waves-03",
+      "type": "mcq",
+      "q": "Why do seismic waves follow curved paths through the Earth's mantle?",
+      "options": [
+        "The speed of the waves changes gradually with depth, so they are refracted continuously",
+        "The waves are reflected by the Earth's core",
+        "Gravity pulls the waves towards the centre",
+        "P-waves and S-waves are attracted to each other"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The rock gets denser and stiffer with depth, so the waves speed up and refract gradually, giving a curved path. Reflection from the core is a separate effect. Waves are not pulled by gravity."
+    },
+    {
+      "id": "phy-seismic-waves-04",
+      "type": "mcq",
+      "q": "Station A records P-waves 3 min and S-waves 5 min after an earthquake. Station B records P-waves 8 min and S-waves 14 min after the same earthquake. Which statement is correct?",
+      "options": [
+        "Station A is further from the epicentre, because its waves arrived sooner",
+        "The two stations are the same distance away, because both recorded a P-wave and an S-wave",
+        "Station A is further from the epicentre, because the gap between its two waves is smaller",
+        "Station B is further from the epicentre, because the gap between its two waves is larger"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The gap between P-waves and S-waves increases with distance. Station B has a gap of 6 minutes, and Station A has a gap of only 2 minutes, so B is further away. Early arrival means a short distance, not a long one, which is the slip in the first option."
+    },
+    {
+      "id": "phy-seismic-waves-05",
+      "type": "numeric",
+      "q": "P-waves travel at 6.0 km s⁻¹. A seismometer is 2400 km from the epicentre of an earthquake. Calculate the time, in seconds, for the P-waves to reach the seismometer.",
+      "answer": 400,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "time = distance ÷ speed",
+        "time = 2400 ÷ 6.0",
+        "time = 400 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange speed = distance ÷ time to find the time.",
+        "The distance is in km and the speed is in km s⁻¹, so the units already match."
+      ],
+      "why": "Divide the distance by the speed. Both are in kilometres, so you do not need to convert, and the answer is in seconds. Multiplying them would give 14 400, which is not a time of any sensible length."
+    },
+    {
+      "id": "phy-seismic-waves-06",
+      "type": "numeric",
+      "q": "S-waves from an earthquake reach a seismometer 1260 km away after 6.0 minutes. Calculate the speed of the S-waves in km s⁻¹.",
+      "answer": 3.5,
+      "unit": "km s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "time = 6.0 minutes = 6.0 × 60 = 360 s",
+        "speed = distance ÷ time",
+        "speed = 1260 ÷ 360 = 3.5 km s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The unit you want has seconds in it. Convert the time to seconds first.",
+        "Divide the distance by the time."
+      ],
+      "why": "Convert minutes to seconds (360 s), then divide the distance by the time. If you leave the time in minutes you get 210, which has the unit km per minute, and not km s⁻¹."
+    },
+    {
+      "id": "phy-seismic-waves-07",
+      "type": "numeric",
+      "q": "In one region of the Earth, P-waves travel at 8.0 km s⁻¹ and S-waves travel at 4.5 km s⁻¹. A seismometer records the S-waves 42 s after the P-waves. Calculate the distance from the seismometer to the epicentre.",
+      "answer": 432,
+      "unit": "km",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "time for P-waves = d ÷ 8.0; time for S-waves = d ÷ 4.5",
+        "gap = d ÷ 4.5 − d ÷ 8.0 = d × (8.0 − 4.5) ÷ (4.5 × 8.0) = d × 3.5 ÷ 36 = 42 s",
+        "d = 42 × 36 ÷ 3.5 = 432 km"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the travel time of each wave in terms of the distance d.",
+        "The gap is the S-wave time minus the P-wave time. Set it equal to 42 s and solve for d."
+      ],
+      "why": "Both waves cover the same distance d, so the gap is d ÷ 4.5 − d ÷ 8.0, which simplifies to d × 3.5 ÷ 36. Multiplying the gap by just one of the wave speeds is the usual slip: it gives 336 km (P-wave speed) or 189 km (S-wave speed)."
+    },
+    {
+      "id": "phy-seismic-waves-08",
+      "type": "short",
+      "q": "Describe how seismic waves provide evidence that the Earth's outer core is liquid.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "S-waves are not detected on the far side of the Earth (they are stopped by the core).",
+          "any": [
+            "not detected",
+            "not received",
+            "no s-waves",
+            "do not arrive",
+            "don't arrive",
+            "stopped",
+            "shadow",
+            "absorbed",
+            "do not pass",
+            "do not travel",
+            "cannot pass",
+            "cannot travel",
+            "can't pass"
+          ]
+        },
+        {
+          "text": "S-waves are transverse and cannot travel through a liquid.",
+          "any": [
+            "transverse",
+            "cannot travel through a liquid",
+            "cannot pass through a liquid",
+            "can't travel through a liquid",
+            "not travel through liquid",
+            "only through solids",
+            "only travel through solids"
+          ]
+        },
+        {
+          "text": "P-waves are refracted (change speed and direction) at the boundary of the core, leaving a shadow zone.",
+          "any": [
+            "refract",
+            "change direction",
+            "change speed",
+            "slow down",
+            "slows down",
+            "shadow zone",
+            "bend"
+          ]
+        }
+      ],
+      "model": "S-waves from an earthquake are not detected on the opposite side of the Earth. S-waves are transverse waves, which cannot travel through a liquid, so part of the core must be liquid. P-waves can pass through liquids, but they are refracted at the boundary of the core and slow down, which leaves a shadow zone where no P-waves arrive.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The strongest evidence is the S-wave shadow, and the reason is that S-waves cannot pass through a liquid. The P-wave refraction supports it. Do not say that S-waves are \"blocked by something solid\" because the S-waves travel well through solids."
+    },
+    {
+      "id": "phy-seismic-waves-09",
+      "type": "short",
+      "q": "State two differences between P-waves and S-waves.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One valid difference, for example: P-waves are longitudinal and S-waves are transverse; P-waves are faster and arrive first; or P-waves can pass through liquids and S-waves cannot.",
+          "any": [
+            "longitudinal",
+            "transverse",
+            "faster",
+            "slower",
+            "arrive first",
+            "arrive second",
+            "arrive later",
+            "liquid",
+            "solid"
+          ]
+        },
+        {
+          "text": "A second, different valid difference from that list (speed and order of arrival count as one difference).",
+          "any": [
+            "longitudinal",
+            "transverse",
+            "faster",
+            "slower",
+            "arrive first",
+            "arrive second",
+            "arrive later",
+            "liquid",
+            "solid"
+          ]
+        }
+      ],
+      "model": "P-waves are longitudinal but S-waves are transverse. P-waves travel faster than S-waves, so they arrive first. P-waves can pass through liquids whereas S-waves cannot. Any two of these differences earn the two marks.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Choose two distinct differences from type of wave, speed, and the materials they pass through. Speed and order of arrival are the same difference, so they earn one mark between them. Writing that one is \"primary\" and the other \"secondary\" does not earn a mark."
+    },
+    {
+      "id": "phy-seismic-waves-10",
+      "type": "short",
+      "q": "Explain how readings from seismometers at three different stations can be used to find the position of the epicentre of an earthquake.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "P-waves travel faster than S-waves, so they arrive first, and the time gap between them increases with distance.",
+          "any": [
+            "gap",
+            "difference in time",
+            "time between",
+            "faster",
+            "arrive first"
+          ]
+        },
+        {
+          "text": "The time gap at each station is used to calculate the distance of the epicentre from that station.",
+          "any": [
+            "distance from each station",
+            "distance from that station",
+            "distance from the station",
+            "distance to the epicentre",
+            "how far",
+            "distance of the epicentre",
+            "distance of the earthquake"
+          ]
+        },
+        {
+          "text": "A circle with that radius is drawn around each station, and the epicentre is where the three circles meet.",
+          "any": [
+            "circle",
+            "meet",
+            "cross",
+            "intersect",
+            "overlap",
+            "triangulat"
+          ]
+        }
+      ],
+      "model": "P-waves are faster than S-waves, so the time gap between their arrival gets bigger the further the earthquake is. The gap at each station gives the distance of the epicentre from that station. A circle of that radius is drawn on a map around each station, and the epicentre is the point where the three circles cross.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "One station gives only a distance, so the epicentre could be anywhere on a circle. Two circles meet at two points, so a third station is needed to decide which."
+    }
+  ]
+}

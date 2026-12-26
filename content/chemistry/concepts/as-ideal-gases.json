@@ -1,0 +1,385 @@
+{
+  "id": "as-ideal-gases",
+  "title": "Ideal gases and real gas behaviour",
+  "level": "as",
+  "summary": "Use pV = nRT with correct unit conversions to find volume, pressure, amount, Mr and density; explain the assumptions of kinetic theory; and say when and why real gases deviate from ideal behaviour.",
+  "sections": [
+    {
+      "heading": "The ideal gas equation and its units",
+      "body": "An **ideal gas** obeys the equation\n\n**pV = nRT**\n\nwhere p is the pressure, V the volume, n the amount in moles, R the molar gas constant (8.31 J K⁻¹ mol⁻¹) and T the temperature in kelvin. The equation works correctly only if everything is in SI units, because R already contains them.\n\n- pressure in **pascals, Pa**: 1 kPa = 1000 Pa and 1 atm = 101 kPa = 101 000 Pa\n- volume in **cubic metres, m³**: 1 dm³ = 1 × 10⁻³ m³ and 1 cm³ = 1 × 10⁻⁶ m³\n- temperature in **kelvin, K**: T = θ in °C + 273\n- amount in **moles**\n\nMost errors in these questions come from the unit conversions. 250 cm³ is 250 × 10⁻⁶ = 2.50 × 10⁻⁴ m³, not 0.250 m³. A pressure of 150 kPa is 1.50 × 10⁵ Pa. A temperature of 25 °C is 298 K. Convert at the start and write the converted values with units in the equation.\n\nA useful check is the molar volume. For one mole at 293 K and 101 000 Pa, V = nRT ÷ p = 8.31 × 293 ÷ 101 000 = 0.0241 m³ = 24.1 dm³, which is the 24 dm³ used for rtp."
+    },
+    {
+      "heading": "Rearranging and using the equation",
+      "body": "Make the unknown the subject before substituting numbers.\n\n- volume: V = nRT ÷ p\n- pressure: p = nRT ÷ V\n- amount: n = pV ÷ RT\n- temperature: T = pV ÷ nR\n\nThe equation also lets you find the relative molecular mass of a gas or volatile liquid from experimental data. Since n = m ÷ Mr, substituting gives pV = (m ÷ Mr) × RT, so\n\n**Mr = mRT ÷ pV**\n\nwhere m is in grams (so the Mr comes out in g mol⁻¹). Similarly, the density of a gas is its mass divided by its volume, and since m = n × Mr, the density is **ρ = p × Mr ÷ RT**, which is in g m⁻³ if Mr is in g mol⁻¹ and p, T are in Pa and K. Divide by 1000 to get g dm⁻³.\n\nFor reactions that produce a gas, combine the equation with reacting-mole calculations: find the amount of gas from the chemical equation, then use V = nRT ÷ p for the actual conditions. That is more accurate than assuming 24 dm³ mol⁻¹ when the temperature or pressure differs from rtp."
+    },
+    {
+      "heading": "Changing conditions: pressure, volume and temperature",
+      "body": "For a fixed amount of gas, n and R are constant, so pV ÷ T is constant. Comparing two states of the same sample:\n\n**p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂**\n\nThe special cases follow.\n\n- **Constant temperature (Boyle's law):** p₁V₁ = p₂V₂, so pressure is inversely proportional to volume. Halving the volume doubles the pressure.\n- **Constant pressure (Charles' law):** V ∝ T, so doubling the **kelvin** temperature doubles the volume.\n- **Constant volume:** p ∝ T. Heating a gas in a sealed rigid container raises its pressure.\n\nThe temperature must always be in kelvin. Doubling the temperature from 20 °C to 40 °C does not double the volume, since 293 K goes to 313 K, an increase of only 7%. Pressures and volumes may stay in any consistent units in this ratio form (kPa, dm³), because the units cancel, but not the temperature. If gas escapes or is added, n changes and you must go back to pV = nRT."
+    },
+    {
+      "heading": "The kinetic theory model of an ideal gas",
+      "body": "The equation pV = nRT is derived from a model in which a gas consists of particles with these properties.\n\n- The molecules move randomly and continuously in straight lines, and collisions with the walls of the container cause the pressure.\n- Collisions between molecules and with the walls are **perfectly elastic**: no kinetic energy is lost.\n- The volume of the molecules themselves is **negligible** compared with the volume of the container.\n- There are **no forces of attraction** (or repulsion) between the molecules, except during collisions.\n- The average kinetic energy of the molecules is proportional to the absolute temperature (in kelvin).\n\nThe model explains the behaviour. Raising the temperature increases the speed of the molecules, so they hit the walls harder and more often, which raises the pressure at constant volume. Reducing the volume makes the molecules hit the walls more frequently, which raises the pressure at constant temperature. At the lowest temperatures the model would imply zero volume and zero kinetic energy at 0 K, which is why it is only a model."
+    },
+    {
+      "heading": "Why real gases deviate from ideal behaviour",
+      "body": "No real gas is ideal, because two of the assumptions of the model are not exactly true.\n\n- **Molecules attract each other** (intermolecular forces). At low temperatures the molecules move slowly and the attractions become significant, so molecules are pulled away from the walls before they hit them. The pressure is then lower than the equation predicts, and the gas can condense into a liquid.\n- **Molecules have a finite volume.** At high pressures the molecules are close together, and the volume of the molecules is a significant part of the volume of the container. The space for the molecules to move in is less than V, so the measured volume is larger than the ideal one.\n\nA gas behaves most like an ideal gas at **high temperature and low pressure**: the molecules are far apart and have high kinetic energy, so the attractions are negligible, and the volume of the molecules is a tiny fraction of the container. The gases with the weakest intermolecular forces and smallest molecules are the most ideal: helium and hydrogen are close to ideal over a wide range, nitrogen is a little less so, carbon dioxide and chlorine (more electrons, stronger London forces) deviate more, and ammonia and hydrogen chloride (hydrogen bonding or strong dipole–dipole forces) deviate most.\n\nWhen you explain a deviation, state which conditions (low temperature or high pressure), which assumption fails (forces or volume) and the effect on the pressure or volume."
+    },
+    {
+      "heading": "Finding the Mr of a volatile liquid",
+      "body": "The ideal gas equation gives a way to find the relative molecular mass of a liquid that evaporates easily, such as propanone or a halogenoalkane. A known small mass of the liquid is vaporised and the volume of the vapour is measured at a known temperature and pressure. Then n = pV ÷ RT and Mr = m ÷ n.\n\nThe usual method uses a gas syringe in a heated oven or jacket. The temperature must be above the boiling point of the liquid, so that all of it is a gas. The main sources of error are loss of vapour at the needle and the septum, incomplete vaporisation, a stiff or leaking syringe plunger, an unknown pressure inside the syringe, and the fact that the vapour is not an ideal gas near its boiling point, because intermolecular forces are significant. The last effect usually makes the measured Mr slightly different from the true value. Working with a vapour close to the temperature at which it condenses is a reason for caution when using the equation."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Volume from pV = nRT",
+      "problem": "Calculate the volume of 0.250 mol of a gas at 350 K and 120 kPa. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "Convert the pressure: 120 kPa = 1.20 × 10⁵ Pa.",
+        "V = nRT ÷ p = (0.250 × 8.31 × 350) ÷ 1.20 × 10⁵",
+        "V = 727.1 ÷ 1.20 × 10⁵ = 6.06 × 10⁻³ m³ = 6.06 dm³"
+      ],
+      "answer": "6.06 dm³"
+    },
+    {
+      "title": "Relative molecular mass from gas data",
+      "problem": "0.250 g of a volatile liquid is vaporised and occupies 98.0 cm³ at 373 K and 101 kPa. Calculate its relative molecular mass. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "Convert the units: p = 1.01 × 10⁵ Pa; V = 98.0 × 10⁻⁶ m³ = 9.80 × 10⁻⁵ m³.",
+        "n = pV ÷ RT = (1.01 × 10⁵ × 9.80 × 10⁻⁵) ÷ (8.31 × 373) = 9.898 ÷ 3099.6 = 3.19 × 10⁻³ mol",
+        "Mr = m ÷ n = 0.250 ÷ 3.19 × 10⁻³ = 78.3"
+      ],
+      "answer": "Mr = 78.3 (consistent with benzene, C₆H₆, 78.0)"
+    },
+    {
+      "title": "A change of conditions",
+      "problem": "A sample of gas has a volume of 4.00 dm³ at 100 kPa and 300 K. It is compressed to 1.00 dm³ and heated to 400 K. Calculate the final pressure.",
+      "steps": [
+        "Use p₁V₁ ÷ T₁ = p₂V₂ ÷ T₂ with the temperatures already in kelvin.",
+        "p₂ = p₁V₁T₂ ÷ (V₂T₁) = (100 × 4.00 × 400) ÷ (1.00 × 300)",
+        "p₂ = 160 000 ÷ 300 = 533 kPa"
+      ],
+      "answer": "533 kPa"
+    }
+  ],
+  "mistakes": [
+    "Using °C in the equation, or adding 273 to a temperature difference. → Convert every temperature to kelvin first: T = θ + 273. Never put °C into pV = nRT or into a gas-law ratio.",
+    "Leaving volumes in cm³ or dm³ and pressures in kPa when R = 8.31 is used. → Use m³ and Pa with R = 8.31 J K⁻¹ mol⁻¹. 1 dm³ = 10⁻³ m³, 1 cm³ = 10⁻⁶ m³, 1 kPa = 10³ Pa.",
+    "Converting 1 dm³ to 10⁻² m³ or 10⁻⁶ m³. → 1 m³ = 1000 dm³, so 1 dm³ = 10⁻³ m³. 1 m³ = 10⁶ cm³, so 1 cm³ = 10⁻⁶ m³.",
+    "Saying real gases deviate because molecules \"are not moving\" or \"collide inelastically\". → The two failures are intermolecular forces (important at low temperature) and the finite volume of the molecules (important at high pressure).",
+    "Stating that gases are most ideal at low temperature and high pressure. → Gases are most ideal at high temperature and low pressure, when molecules are far apart and fast-moving.",
+    "Using Mr = nRT ÷ pV or forgetting the mass in the formula. → Use n = pV ÷ RT first to get the moles, then Mr = m ÷ n, which gives Mr = mRT ÷ pV."
+  ],
+  "glossary": [
+    {
+      "term": "ideal gas",
+      "definition": "A gas that obeys pV = nRT exactly under all conditions, because its molecules have negligible volume and no intermolecular forces.",
+      "markScheme": "Mention the equation and the two assumptions: no intermolecular forces and negligible volume of the molecules."
+    },
+    {
+      "term": "molar gas constant (R)",
+      "definition": "The constant in the ideal gas equation, R = 8.31 J K⁻¹ mol⁻¹.",
+      "markScheme": "Give the value and the unit. It is used with pressures in Pa, volumes in m³ and temperatures in K."
+    },
+    {
+      "term": "kinetic theory",
+      "definition": "The model that explains gas behaviour in terms of the random motion of particles and their elastic collisions with the walls of a container.",
+      "markScheme": "Link pressure to collisions with the walls, and temperature to the average kinetic energy of the particles."
+    },
+    {
+      "term": "elastic collision",
+      "definition": "A collision in which no kinetic energy is lost.",
+      "markScheme": "Say that the total kinetic energy of the particles is unchanged by the collision."
+    },
+    {
+      "term": "real gas",
+      "definition": "A gas whose behaviour differs from the ideal gas equation because its molecules have volume and attract one another.",
+      "markScheme": "Give both causes: finite molecular volume (high pressure) and intermolecular forces (low temperature)."
+    },
+    {
+      "term": "standard temperature scale (kelvin)",
+      "definition": "The absolute scale of temperature, in which T/K = θ/°C + 273.",
+      "markScheme": "Always use kelvin in the gas equation. A change of 1 K equals a change of 1 °C."
+    }
+  ],
+  "practical": {
+    "title": "Finding the relative molecular mass of a volatile liquid",
+    "steps": [
+      {
+        "do": "Place a gas syringe in an oven (or heated jacket) at a temperature above the boiling point of the liquid, for example about 100 °C for propanone, and record the temperature.",
+        "why": "The liquid must be completely vaporised and stay a gas while the volume is measured, and the temperature in kelvin is needed in the equation."
+      },
+      {
+        "do": "Draw about 0.2 cm³ of liquid into a small hypodermic syringe and weigh it accurately on a balance reading to 0.001 g.",
+        "why": "The mass of the liquid injected will be found by difference."
+      },
+      {
+        "do": "Inject the liquid through the septum into the hot gas syringe, then reweigh the hypodermic syringe straight away.",
+        "why": "The decrease in mass is the mass of liquid injected. Reweighing at once limits the loss by evaporation of liquid left in the needle."
+      },
+      {
+        "do": "Wait until the volume reading stops increasing, then record the volume and the atmospheric pressure from a barometer.",
+        "why": "The volume of vapour and the pressure at which it was measured are needed to calculate the number of moles."
+      },
+      {
+        "do": "Convert to SI units, calculate n = pV ÷ RT and then Mr = m ÷ n.",
+        "why": "The calculation needs Pa, m³ and K for R = 8.31. Keep the flames away from the flammable liquid throughout."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "as-ideal-gases-01",
+      "type": "mcq",
+      "q": "A gas has a volume of 250 cm³. What is this volume in m³?",
+      "options": [
+        "2.50 × 10⁻⁴ m³",
+        "2.50 × 10⁻³ m³",
+        "0.250 m³",
+        "2.50 × 10⁻⁵ m³"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "1 cm³ = 10⁻⁶ m³, so 250 cm³ = 250 × 10⁻⁶ = 2.50 × 10⁻⁴ m³. The value 2.50 × 10⁻³ m³ comes from using 1 dm³ = 10⁻³ m³ on 250 cm³, and 0.250 m³ is 250 dm³."
+    },
+    {
+      "id": "as-ideal-gases-02",
+      "type": "mcq",
+      "q": "Which of the following is an assumption of the kinetic theory model of an ideal gas?",
+      "options": [
+        "Molecules attract each other weakly at all times",
+        "The volume of the molecules is a significant fraction of the container volume",
+        "All the molecules move at the same speed",
+        "Collisions between molecules are perfectly elastic"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In the ideal model collisions are elastic, so no kinetic energy is lost. The model assumes no intermolecular forces and negligible molecular volume, and the molecules have a range of speeds, which is why only the average kinetic energy depends on temperature."
+    },
+    {
+      "id": "as-ideal-gases-03",
+      "type": "mcq",
+      "q": "Under which conditions is a sample of ammonia gas closest to ideal behaviour?",
+      "options": [
+        "High pressure and low temperature",
+        "Low pressure and high temperature",
+        "High pressure and high temperature",
+        "Low pressure and low temperature"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At low pressure the molecules are far apart, so the volume of the molecules is negligible, and at high temperature they move so fast that intermolecular attractions are insignificant. High pressure and low temperature produce the biggest deviations: ammonia can even condense."
+    },
+    {
+      "id": "as-ideal-gases-04",
+      "type": "mcq",
+      "q": "At 200 atm and 300 K the molar volume of a real gas is larger than the value given by pV = nRT. Which is the best explanation?",
+      "options": [
+        "The molecules attract each other more strongly at high pressure",
+        "The molecules have kinetic energy that increases as the pressure rises",
+        "The volume of the molecules is a significant part of the total volume, so the space in which they move is smaller than the container",
+        "The collisions between the molecules are not elastic at high pressure"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "At high pressure the molecules are packed closely and their own volume cannot be ignored, so the measured volume is bigger than the ideal one. Intermolecular attractions have the opposite effect, making the volume smaller, and the kinetic energy depends on temperature, not pressure."
+    },
+    {
+      "id": "as-ideal-gases-05",
+      "type": "numeric",
+      "q": "Calculate the volume, in dm³, occupied by 0.500 mol of an ideal gas at 300 K and 150 kPa. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 8.31,
+      "unit": "dm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "p = 150 kPa = 1.50 × 10⁵ Pa",
+        "V = nRT ÷ p = (0.500 × 8.31 × 300) ÷ 1.50 × 10⁵",
+        "V = 1246.5 ÷ 1.50 × 10⁵ = 8.31 × 10⁻³ m³ = 8.31 dm³"
+      ],
+      "marks": 3,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 150 kPa to Pa.",
+        "V comes out in m³; multiply by 1000 for dm³."
+      ],
+      "why": "Convert the pressure to pascals and use V = nRT ÷ p to get a volume in m³. Multiply by 1000 to convert m³ to dm³. 0.500 mol would occupy 12 dm³ at rtp, so the volume here is smaller because the pressure is higher (150 kPa against 101 kPa), even though the temperature is also higher."
+    },
+    {
+      "id": "as-ideal-gases-06",
+      "type": "numeric",
+      "q": "A rigid sealed flask of volume 2.00 dm³ contains air at 20 °C and 101 kPa. The flask is heated to 100 °C. Calculate the pressure of the air at 100 °C, in kPa, assuming that it behaves as an ideal gas.",
+      "answer": 128.577,
+      "unit": "kPa",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The volume and the amount of gas are constant, so p₁ ÷ T₁ = p₂ ÷ T₂",
+        "T₁ = 20 + 273 = 293 K; T₂ = 100 + 273 = 373 K",
+        "p₂ = 101 × 373 ÷ 293 = 128.6 kPa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert both temperatures to kelvin.",
+        "At constant volume, p ∝ T."
+      ],
+      "why": "At constant volume pressure is proportional to the kelvin temperature. Using °C instead of K would give 505 kPa, almost four times too large. The flask volume is not needed."
+    },
+    {
+      "id": "as-ideal-gases-07",
+      "type": "numeric",
+      "q": "0.227 g of a volatile liquid is vaporised in a gas syringe and occupies 120 cm³ at 100 °C and 101 kPa. Calculate the relative molecular mass of the liquid. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 58.054,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T = 100 + 273 = 373 K; p = 1.01 × 10⁵ Pa; V = 120 × 10⁻⁶ = 1.20 × 10⁻⁴ m³",
+        "n = pV ÷ RT = (1.01 × 10⁵ × 1.20 × 10⁻⁴) ÷ (8.31 × 373) = 12.12 ÷ 3099.6 = 3.91 × 10⁻³ mol",
+        "Mr = m ÷ n = 0.227 ÷ 3.91 × 10⁻³ = 58.1"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 120 cm³ to m³ by multiplying by 10⁻⁶.",
+        "Mr = m ÷ n, with n = pV ÷ RT."
+      ],
+      "why": "Find the amount in moles from pV = nRT, then divide the mass by it. The answer is about 58, consistent with propanone, CH₃COCH₃."
+    },
+    {
+      "id": "as-ideal-gases-08",
+      "type": "numeric",
+      "q": "Calculate the density of chlorine gas, Cl₂, in g dm⁻³ at 298 K and 101 kPa. (Ar: Cl = 35.5. R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 2.8958,
+      "unit": "g dm⁻³",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mr of Cl₂ = 71.0, so the molar mass is 71.0 g mol⁻¹",
+        "For 1 mol: V = nRT ÷ p = (1 × 8.31 × 298) ÷ 1.01 × 10⁵ = 0.02452 m³ = 24.52 dm³",
+        "Density = mass ÷ volume = 71.0 ÷ 24.52 = 2.90 g dm⁻³"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the volume of one mole under these conditions.",
+        "Density = mass of one mole ÷ volume of one mole."
+      ],
+      "why": "The density of a gas is the molar mass divided by the molar volume under the stated conditions. Using 24 dm³ instead of 24.5 dm³ would give 2.96 g dm⁻³, so the actual temperature and pressure matter. Using the Ar of chlorine (35.5) instead of the Mr (71.0) would halve the answer."
+    },
+    {
+      "id": "as-ideal-gases-09",
+      "type": "numeric",
+      "q": "A 10.0 dm³ cylinder contains carbon dioxide at 6.00 × 10² kPa and 300 K. Some gas is released until the pressure falls to 200 kPa, with the temperature still 300 K. Calculate the amount, in moles, of carbon dioxide that escapes. Assume ideal behaviour. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 1.6045,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "V = 10.0 dm³ = 1.00 × 10⁻² m³; T = 300 K",
+        "Initial: n₁ = pV ÷ RT = (6.00 × 10⁵ × 1.00 × 10⁻²) ÷ (8.31 × 300) = 2.407 mol",
+        "Final: n₂ = (2.00 × 10⁵ × 1.00 × 10⁻²) ÷ (8.31 × 300) = 0.8022 mol",
+        "Escaped = 2.407 − 0.8022 = 1.60 mol"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Calculate n at both pressures with the same V and T.",
+        "The amount that escapes is the difference."
+      ],
+      "why": "The volume and temperature are fixed, so the amount of gas is proportional to the pressure. The pressure falls by two-thirds (600 to 200 kPa), so two-thirds of the 2.407 mol escapes: 1.60 mol."
+    },
+    {
+      "id": "as-ideal-gases-10",
+      "type": "short",
+      "q": "Explain why the pressure of a real gas at low temperature is lower than the pressure predicted by the ideal gas equation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At low temperature the molecules move more slowly (have less kinetic energy).",
+          "any": [
+            "slower",
+            "less kinetic energy",
+            "lower kinetic energy",
+            "move more slowly",
+            "less energy"
+          ]
+        },
+        {
+          "text": "So intermolecular attractions become significant (the ideal gas has none).",
+          "any": [
+            "intermolecular",
+            "attraction",
+            "attract",
+            "forces between"
+          ]
+        },
+        {
+          "text": "The molecules are pulled back from the walls, so the collisions with the walls are weaker and less frequent and the pressure is lower.",
+          "any": [
+            "pulled",
+            "walls",
+            "weaker collisions",
+            "less force",
+            "lower pressure",
+            "fewer collisions"
+          ]
+        }
+      ],
+      "model": "At low temperature the molecules move more slowly, so the attractive forces between them have more effect. Molecules approaching the wall are pulled back by their neighbours, so they hit the wall with less force and less often, and the pressure is lower than the ideal gas equation predicts.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what changes at low temperature (slower molecules), what that makes significant (attractions) and how that reduces the pressure (weaker collisions with the walls)."
+    },
+    {
+      "id": "as-ideal-gases-11",
+      "type": "short",
+      "q": "Ammonia deviates more from ideal behaviour than methane at the same temperature and pressure. Suggest why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Ammonia molecules form hydrogen bonds (and have permanent dipole–dipole forces) between them, but methane has only weak London forces.",
+          "any": [
+            "hydrogen bond",
+            "hydrogen bonding",
+            "dipole",
+            "london"
+          ]
+        },
+        {
+          "text": "The attractions between the molecules are stronger in ammonia, so the assumption of no intermolecular forces is less valid and the deviation is larger.",
+          "any": [
+            "stronger",
+            "greater",
+            "more significant",
+            "larger attraction",
+            "assumption"
+          ]
+        }
+      ],
+      "model": "Ammonia molecules form hydrogen bonds with each other, whereas methane molecules have only weak London forces. The intermolecular attractions in ammonia are therefore much stronger, so the assumption that a gas has no intermolecular forces is less true for ammonia and its behaviour is further from ideal.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name the forces in each gas and link stronger forces to a bigger deviation. Mentioning that ammonia molecules are polar is helpful, but the hydrogen bonds are the decisive point."
+    }
+  ]
+}

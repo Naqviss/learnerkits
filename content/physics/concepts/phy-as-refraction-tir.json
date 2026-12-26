@@ -1,0 +1,389 @@
+{
+  "id": "phy-as-refraction-tir",
+  "title": "Refraction and total internal reflection",
+  "level": "as",
+  "summary": "Use n = c ÷ v and Snell's law for refraction at one or several boundaries, find critical angles from sin C = n₂ ÷ n₁, and explain total internal reflection in prisms and optical fibres including modal dispersion.",
+  "sections": [
+    {
+      "heading": "Refractive index and the speed of light",
+      "body": "At IGCSE you used n = sin i ÷ sin r for light entering glass. At AS the refractive index is tied to the speed of light. The **refractive index** n of a material is the speed of light in a vacuum divided by the speed of light in the material:\n\n**n = c ÷ v**\n\nBecause light is always slower in a material than in a vacuum, n is greater than 1. Typical values are 1.33 for water, about 1.5 for glass and 2.42 for diamond. Air has n = 1.0003, which is taken as 1 in calculations. A material with a larger n is called optically denser.\n\nWhen light crosses a boundary its frequency does not change, because the source fixes the frequency. Since v = f λ, the slower speed means a shorter wavelength: λ in the material = λ in a vacuum ÷ n. Light going into a slower medium bends towards the normal, and light going into a faster medium bends away from it."
+    },
+    {
+      "heading": "Snell's law",
+      "body": "For light passing from a medium of refractive index n₁ into one of refractive index n₂, with angles θ₁ and θ₂ measured from the normal,\n\n**n₁ sin θ₁ = n₂ sin θ₂**\n\nWhen light enters a material from air (n₁ = 1) this becomes sin i ÷ sin r = n, the form you know. In general, sin θ₁ ÷ sin θ₂ = v₁ ÷ v₂ = λ₁ ÷ λ₂ = n₂ ÷ n₁, so you can go from angles to speeds or wavelengths in a single step. Always measure angles from the normal, the line at right angles to the surface, and not from the surface itself. A ray that arrives along the normal (θ₁ = 0) passes straight on with no change of direction, although its speed and wavelength still change."
+    },
+    {
+      "heading": "Refraction at several boundaries",
+      "body": "For a block with parallel faces, the ray that leaves is parallel to the ray that entered, but shifted sideways, provided the medium on each side is the same. The angle inside the block, found by Snell's law at the first face, is the angle of incidence at the second face, and Snell's law at the second face turns it back to the original angle.\n\nFor several parallel layers, such as air, glass, water in turn, apply n sin θ at each boundary and notice that **n sin θ has the same value in every layer**: n₁ sin θ₁ = n₂ sin θ₂ = n₃ sin θ₃. The middle layer therefore drops out, and the angle in the last medium depends only on the first angle and the first and last refractive indices. This is a quick check for any answer. It works only when the boundaries are parallel."
+    },
+    {
+      "heading": "Total internal reflection and the critical angle",
+      "body": "When light travels from a medium of higher refractive index n₁ towards one of lower refractive index n₂, it bends away from the normal. As the angle of incidence increases, the refracted ray moves closer to the surface. At the **critical angle** C the refracted ray travels along the boundary, at 90° to the normal. For any larger angle of incidence there is no refracted ray and all the light is reflected: **total internal reflection** (TIR).\n\nSetting θ₂ = 90° in Snell's law gives n₁ sin C = n₂, so\n\n**sin C = n₂ ÷ n₁**, which is sin C = 1 ÷ n for a boundary with air\n\nTIR needs both conditions: the light must be travelling towards a medium of lower refractive index, and the angle of incidence must be greater than C. Below C a ray is partly refracted and partly reflected. For glass with n = 1.5, C = 42°. For water, with n = 1.33, C = 49°. For diamond, with n = 2.42, C = 24°, which is why a cut diamond sparkles: light is trapped and reflected many times before it escapes.\n\nA glass prism with angles 45°, 45° and 90° uses TIR, because 45° is greater than the critical angle for glass. It can turn a ray through 90° or reflect it back along its path, with very little loss in brightness, which is why prisms are used in periscopes and binoculars, and in cycle reflectors."
+    },
+    {
+      "heading": "Optical fibres and modal dispersion",
+      "body": "An **optical fibre** is a thin glass or plastic strand with a **core** surrounded by a **cladding** of lower refractive index. Light entering the core at a small enough angle to the axis strikes the core–cladding boundary at more than the critical angle and is totally internally reflected, again and again, along the fibre. Fibres carry telephone, internet and television signals as pulses of light, with little energy lost, and they are used in endoscopes to look inside the body.\n\nThe cladding does three jobs. It provides the lower refractive index needed for TIR. It protects the surface of the core, since scratches or dirt on a bare core would let light escape. And it stops light leaking between neighbouring fibres, which would mix up their signals.\n\nRays that enter at different angles take different paths. A ray along the axis goes straight, while a ray that zig-zags at the critical angle travels a longer path, L ÷ sin C for a fibre of length L, and so arrives later. The pulse is therefore spread out in time, an effect called **modal dispersion**. If pulses spread so much that they overlap, the receiver cannot tell them apart, which limits the data rate and the length of a fibre. A narrow core, which allows essentially only one path, and a graded-index core both reduce modal dispersion. Different wavelengths also travel at slightly different speeds, so a light source with a single wavelength is used to reduce this separate material dispersion."
+    },
+    {
+      "heading": "Apparent depth",
+      "body": "An object under water looks shallower than it really is. Light from the object leaves the water and bends away from the normal, since it is going into the faster medium. The eye traces the rays straight back, so they appear to come from a point nearer the surface than the object. This is why a swimming pool looks shallower than it is, and a straw in a glass of water seems to bend at the surface. For rays close to the normal, apparent depth is approximately real depth ÷ n, though at this level the explanation is what matters rather than the formula."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Refraction into glass",
+      "problem": "A ray of light in air strikes a glass block of refractive index 1.52 at 35° to the normal. Calculate the angle of refraction and the speed of light in the glass. (c = 3.00 × 10⁸ m s⁻¹.)",
+      "steps": [
+        "n₁ sin θ₁ = n₂ sin θ₂, so 1 × sin 35° = 1.52 × sin θ₂",
+        "sin θ₂ = 0.5736 ÷ 1.52 = 0.3774",
+        "θ₂ = 22.2°",
+        "v = c ÷ n = 3.00 × 10⁸ ÷ 1.52 = 1.97 × 10⁸ m s⁻¹"
+      ],
+      "answer": "22.2° and 1.97 × 10⁸ m s⁻¹"
+    },
+    {
+      "title": "Critical angle at a glass–water boundary",
+      "problem": "Light travels in glass of refractive index 1.52 towards a boundary with water of refractive index 1.33. Calculate the critical angle, and state what happens to a ray that meets the boundary at (i) 55° and (ii) 65° to the normal.",
+      "steps": [
+        "sin C = n₂ ÷ n₁ = 1.33 ÷ 1.52 = 0.875",
+        "C = 61.0°",
+        "(i) 55° is less than C, so the ray is partly refracted into the water and partly reflected",
+        "(ii) 65° is greater than C, so the ray is totally internally reflected"
+      ],
+      "answer": "C = 61.0°; refraction at 55° and total internal reflection at 65°"
+    }
+  ],
+  "mistakes": [
+    "Measuring angles from the surface of the block. → Snell's law uses angles from the normal. If a diagram gives the angle between the ray and the surface, subtract it from 90° first.",
+    "Light always bends towards the normal when it refracts. → It bends towards the normal only when it enters a slower (higher n) medium. Going into a faster medium it bends away.",
+    "Total internal reflection can happen when light goes from air into glass. → It needs light to travel from a higher n to a lower n. There is no critical angle for light entering glass from air.",
+    "Using sin C = n for the critical angle. → sin C = n₂ ÷ n₁, which is 1 ÷ n for a boundary with air. Using n would give a sine greater than 1, which is impossible.",
+    "The frequency of light changes when it enters glass. → The frequency is fixed by the source. The speed and the wavelength change, in the same ratio.",
+    "The cladding of an optical fibre has a higher refractive index than the core. → The cladding must have a lower refractive index than the core, otherwise there would be no total internal reflection at the boundary between them."
+  ],
+  "glossary": [
+    {
+      "term": "refractive index",
+      "definition": "The ratio of the speed of light in a vacuum to the speed of light in the material, n = c ÷ v.",
+      "markScheme": "Give n = c ÷ v with c defined as the speed in a vacuum. n has no unit."
+    },
+    {
+      "term": "critical angle",
+      "definition": "The angle of incidence in the denser medium for which the angle of refraction is 90°.",
+      "markScheme": "Say \"the angle of incidence, in the medium of higher refractive index, at which the refracted ray travels along the boundary (90° to the normal)\"."
+    },
+    {
+      "term": "total internal reflection",
+      "definition": "The complete reflection of light at a boundary when it travels from a higher to a lower refractive index and the angle of incidence exceeds the critical angle.",
+      "markScheme": "State both conditions: from higher n to lower n, and angle of incidence greater than the critical angle."
+    },
+    {
+      "term": "cladding",
+      "definition": "The layer of lower refractive index around the core of an optical fibre.",
+      "markScheme": "Credit \"lower refractive index than the core, so that total internal reflection occurs\". Protection from scratches is a further point."
+    },
+    {
+      "term": "modal dispersion",
+      "definition": "The spreading of a light pulse along an optical fibre because rays following different paths take different times to travel the length of the fibre.",
+      "markScheme": "Say that different paths (modes) take different times, so the pulse broadens. \"The signal gets weaker\" describes absorption, not dispersion."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-refraction-tir-01",
+      "type": "mcq",
+      "q": "Light passes from air into glass. Which row describes what happens to its speed, wavelength and frequency?",
+      "options": [
+        "The speed decreases; the wavelength and frequency are unchanged",
+        "The speed and frequency decrease; the wavelength is unchanged",
+        "The speed and wavelength decrease; the frequency is unchanged",
+        "The speed and wavelength increase; the frequency is unchanged"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The frequency is set by the source and does not change at a boundary. The speed is lower in glass, and since v = f λ with the same frequency, the wavelength is shorter in the same ratio. The row with the wavelength unchanged cannot be right, because v and λ must change together."
+    },
+    {
+      "id": "phy-as-refraction-tir-02",
+      "type": "mcq",
+      "q": "Which set of conditions must be met for total internal reflection to occur at a boundary?",
+      "options": [
+        "The light travels towards a medium of higher refractive index and the angle of incidence is greater than the critical angle",
+        "The light travels towards a medium of lower refractive index and the angle of incidence is less than the critical angle",
+        "The light travels towards a medium of lower refractive index and meets the boundary along the normal",
+        "The light travels towards a medium of lower refractive index and the angle of incidence is greater than the critical angle"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Both conditions are needed: the light must be going from a higher to a lower refractive index, and the angle of incidence must exceed the critical angle. There is no critical angle when the light is entering a medium of higher refractive index, so the option about light going towards a medium of higher refractive index cannot give total internal reflection."
+    },
+    {
+      "id": "phy-as-refraction-tir-03",
+      "type": "mcq",
+      "q": "A coin lies at the bottom of a swimming pool. Why does it look nearer to the surface than it really is when viewed from above?",
+      "options": [
+        "Rays from the coin bend towards the normal as they leave the water, so they appear to come from a deeper point",
+        "Rays from the coin bend away from the normal as they leave the water, so they appear to come from a shallower point",
+        "Rays from the coin travel in straight lines, so the apparent depth equals the real depth",
+        "The water absorbs the light from the coin, making it look closer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Leaving the water the light enters a faster medium and bends away from the normal. The eye extends the rays back in straight lines and sees the coin at the point where those lines meet, nearer the surface. Absorption would make the coin dim, not shallower."
+    },
+    {
+      "id": "phy-as-refraction-tir-04",
+      "type": "mcq",
+      "q": "Medium X has a refractive index of 1.60 and medium Y has a refractive index of 1.20. Which statement is correct?",
+      "options": [
+        "Total internal reflection can occur for light travelling in X towards Y, with a critical angle of 48.6°",
+        "Total internal reflection can occur for light travelling in X towards Y, with a critical angle of 38.7°",
+        "Total internal reflection can occur for light travelling in Y towards X, with a critical angle of 48.6°",
+        "Total internal reflection cannot occur in either direction because both refractive indices are greater than 1"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "TIR needs light going from the higher index (X) to the lower (Y), and sin C = 1.20 ÷ 1.60 = 0.75, so C = 48.6°. The value 38.7° comes from using 1 ÷ 1.60 as if Y were air. Light going from Y to X has no critical angle."
+    },
+    {
+      "id": "phy-as-refraction-tir-05",
+      "type": "numeric",
+      "q": "The refractive index of a type of glass is 1.50. Calculate the speed of light in the glass. (c = 3.00 × 10⁸ m s⁻¹.)",
+      "answer": 200000000.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = c ÷ v, so v = c ÷ n",
+        "v = 3.00 × 10⁸ ÷ 1.50",
+        "v = 2.00 × 10⁸ m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write down the equation linking refractive index with the two speeds.",
+        "The speed in the material is smaller than c."
+      ],
+      "why": "Rearrange n = c ÷ v. The speed in the glass is two thirds of the speed in a vacuum, and it must be lower than c."
+    },
+    {
+      "id": "phy-as-refraction-tir-06",
+      "type": "numeric",
+      "q": "A ray of light in air strikes the surface of water (refractive index 1.33) at an angle of incidence of 50°. Calculate the angle of refraction.",
+      "answer": 35.16781910065805,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n₁ sin θ₁ = n₂ sin θ₂, so sin 50° = 1.33 × sin θ₂",
+        "sin θ₂ = 0.7660 ÷ 1.33 = 0.5760",
+        "θ₂ = 35.2°"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use n₁ sin θ₁ = n₂ sin θ₂ with n₁ = 1.",
+        "Take the inverse sine at the end."
+      ],
+      "why": "Apply Snell's law with air as medium 1. The ray bends towards the normal, so the angle of refraction must be smaller than 50°, which 35.2° is."
+    },
+    {
+      "id": "phy-as-refraction-tir-07",
+      "type": "numeric",
+      "q": "The refractive index of diamond is 2.42. Calculate the critical angle for light travelling in diamond towards a boundary with air.",
+      "answer": 24.407468917986588,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "sin C = 1 ÷ n = 1 ÷ 2.42 = 0.4132",
+        "C = sin⁻¹ (0.4132)",
+        "C = 24.4°"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For a boundary with air, sin C = 1 ÷ n."
+      ],
+      "why": "For a boundary with air, sin C = 1 ÷ n. The large refractive index gives a small critical angle, which is why light is so easily trapped inside diamond."
+    },
+    {
+      "id": "phy-as-refraction-tir-08",
+      "type": "numeric",
+      "q": "A step-index optical fibre of length 1.00 km has a core of refractive index 1.48 and a cladding of refractive index 1.46. A ray along the axis of the core takes a certain time to travel the length of the fibre. A ray that reflects at the critical angle at the core–cladding boundary travels a path of length L ÷ sin C, where L is the length of the fibre. Calculate the difference between the times taken by the two rays. (c = 3.00 × 10⁸ m s⁻¹.) Give your answer in nanoseconds (ns). The two times are very close, so keep at least five significant figures in intermediate values.",
+      "answer": 67.57990867579936,
+      "unit": "ns",
+      "units": [
+        "nanoseconds"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Speed in the core v = c ÷ n = 3.00 × 10⁸ ÷ 1.48 = 2.02703 × 10⁸ m s⁻¹; axial time = 1000 ÷ v = 4.9333 × 10⁻⁶ s",
+        "sin C = 1.46 ÷ 1.48 = 0.98649, so the path length is 1000 ÷ 0.98649 = 1013.70 m and the time is 1013.70 ÷ v = 5.0009 × 10⁻⁶ s",
+        "Difference = 5.0009 × 10⁻⁶ − 4.9333 × 10⁻⁶ = 6.76 × 10⁻⁸ s = 67.6 ns"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the speed of light in the core first.",
+        "The extra path length is L ÷ sin C − L, and sin C = n(cladding) ÷ n(core)."
+      ],
+      "why": "Both rays travel at the same speed in the core, so the time difference comes only from the extra path. The two times are close, so keep several digits before subtracting. The spread of about 68 ns limits the rate at which pulses can be sent along 1 km of this fibre."
+    },
+    {
+      "id": "phy-as-refraction-tir-09",
+      "type": "numeric",
+      "q": "A ray of light in air strikes a flat glass plate (refractive index 1.52) at an angle of incidence of 60°. The plate lies flat on the surface of still water (refractive index 1.33) and the faces are parallel. Calculate the angle between the ray and the normal after it enters the water.",
+      "answer": 40.62813065148206,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "For parallel boundaries n sin θ is constant: 1 × sin 60° = 1.33 × sin θ",
+        "sin θ = 0.8660 ÷ 1.33 = 0.6511",
+        "θ = 40.6°"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For parallel layers, n sin θ is the same in every layer.",
+        "You do not need the glass at all."
+      ],
+      "why": "The glass plate makes no difference to the final angle, because n sin θ is the same in every layer. Only the first and the last refractive indices matter."
+    },
+    {
+      "id": "phy-as-refraction-tir-10",
+      "type": "short",
+      "q": "Explain why an optical fibre has a cladding around its core.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The cladding has a lower refractive index than the core, so that light is totally internally reflected at the boundary between them.",
+          "any": [
+            "lower refractive index",
+            "lower index",
+            "less refractive",
+            "total internal reflection",
+            "tir",
+            "lower n"
+          ]
+        },
+        {
+          "text": "It protects the surface of the core from scratches and dirt, which would let light escape.",
+          "any": [
+            "scratch",
+            "protect",
+            "damage",
+            "dirt",
+            "surface"
+          ]
+        },
+        {
+          "text": "It stops light leaking from one fibre to another, so signals do not get mixed up (cross-talk).",
+          "any": [
+            "leak",
+            "neighbouring",
+            "adjacent",
+            "crosstalk",
+            "cross-talk",
+            "another fibre",
+            "other fibres",
+            "mixed",
+            "interference"
+          ]
+        }
+      ],
+      "model": "The cladding has a lower refractive index than the core, so light travelling in the core is totally internally reflected at the boundary. The cladding also protects the surface of the core from scratches that would let light escape, and it stops light leaking between neighbouring fibres, so the signals do not become mixed.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The key mark is the lower refractive index leading to total internal reflection. The others are protection of the core surface and the prevention of cross-talk. \"To protect the fibre\" alone is incomplete."
+    },
+    {
+      "id": "phy-as-refraction-tir-11",
+      "type": "short",
+      "q": "Explain what is meant by modal dispersion in an optical fibre and describe its effect on a digital signal.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Rays enter the fibre at different angles and follow different paths, some zig-zagging along a longer path than others.",
+          "any": [
+            "different paths",
+            "different angles",
+            "longer path",
+            "zig-zag",
+            "zigzag",
+            "different distance",
+            "different routes",
+            "modes"
+          ]
+        },
+        {
+          "text": "The rays that take longer paths arrive later, so a short pulse is spread out (broadened) in time.",
+          "any": [
+            "arrive later",
+            "different times",
+            "spread",
+            "broaden",
+            "wider",
+            "longer pulse",
+            "stretched"
+          ]
+        },
+        {
+          "text": "Neighbouring pulses may overlap, so the receiver cannot tell them apart, which limits the data rate or the length of the fibre.",
+          "any": [
+            "overlap",
+            "merge",
+            "blur",
+            "cannot distinguish",
+            "can't distinguish",
+            "cannot tell",
+            "data rate",
+            "bit rate",
+            "errors",
+            "limits",
+            "limit"
+          ]
+        }
+      ],
+      "model": "Light rays entering the core at different angles follow different paths, and those that zig-zag at steeper angles travel further and arrive later than a ray along the axis. A short pulse therefore spreads out in time. If the pulses are sent too close together, they overlap and the receiver cannot tell them apart, which limits the data rate or the length of fibre that can be used.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The three marks are the different paths, the different arrival times that broaden the pulse, and the overlap that limits the signal. \"The signal gets weaker\" is absorption, not dispersion."
+    }
+  ]
+}

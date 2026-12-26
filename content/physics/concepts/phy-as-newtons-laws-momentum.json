@@ -1,0 +1,409 @@
+{
+  "id": "phy-as-newtons-laws-momentum",
+  "title": "Newton's laws of motion and linear momentum",
+  "level": "as",
+  "summary": "State and apply Newton's three laws, use F = Δp ÷ Δt as the general form of the second law, and analyse forces on slopes, connected objects and colliding bodies with free-body diagrams.",
+  "sections": [
+    {
+      "heading": "Mass, inertia and weight",
+      "body": "The **mass** of an object measures its inertia, which is its resistance to a change in motion. Mass is a scalar, measured in kilograms, and it is the same wherever the object is. **Weight** is a different quantity: it is the gravitational force acting on the object, a vector that points towards the centre of the Earth and is measured in newtons. Near the Earth's surface W = mg, where g is the gravitational field strength, 9.81 N kg⁻¹, which is numerically equal to the acceleration of free fall in m s⁻². An astronaut keeps the same mass on the Moon, where g is about 1.6 N kg⁻¹, but her weight falls to roughly a sixth of its value on Earth.\n\nThe unit of force, the **newton**, is defined through the second law: one newton is the resultant force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force. So 1 N = 1 kg m s⁻². You measure weight with a newton meter, or calculate it from mg."
+    },
+    {
+      "heading": "Newton's first law",
+      "body": "**Newton's first law**: an object stays at rest, or keeps moving at constant velocity, unless a resultant force acts on it. The key phrase is 'resultant force'. Many forces can act on an object while their resultant is zero, and then its velocity does not change. A force is not needed to keep something moving at constant velocity. A spacecraft coasts for years with its engines off, and a car on a road needs a driving force only to balance friction and air resistance. If the resultant force is not zero, the velocity changes in size, in direction or in both.\n\nThis law explains terminal velocity. A skydiver who falls at a steady speed has the downward weight exactly balanced by the upward air resistance, so the resultant force is zero and the velocity is constant. The forces have not disappeared; they are balanced."
+    },
+    {
+      "heading": "The second law and linear momentum",
+      "body": "The **linear momentum** of an object is the product of its mass and its velocity, p = mv. It is a vector, in the direction of the velocity, and its unit is kg m s⁻¹ (the same as N s). **Newton's second law** states that the resultant force on an object is proportional to the rate of change of its momentum, and acts in the direction of that change. With the units chosen so that the constant of proportionality is one, this is:\n\n**F = Δp ÷ Δt**\n\nWhen the mass is constant, Δp = mΔv, so F = mΔv ÷ Δt = ma. The two forms are not separate laws: F = ma is the special case of a fixed mass, while F = Δp ÷ Δt also works when the mass changes (rain falling into a moving truck, a jet of water hitting a wall) and when you need an average force from a collision. In both forms F is the resultant force, the vector sum of all the forces on the object, and a frequent mistake is to use only the driving force and ignore friction or weight.\n\nBecause momentum is a vector, the sign matters. A ball that arrives at 20 m s⁻¹ and bounces back at 30 m s⁻¹ has its velocity change by 50 m s⁻¹, not 10 m s⁻¹, because the final velocity is opposite to the initial one: taking the arrival direction as positive, Δv = −30 − 20 = −50 m s⁻¹."
+    },
+    {
+      "heading": "The third law and action–reaction pairs",
+      "body": "**Newton's third law**: if object A exerts a force on object B, then B exerts a force on A that is equal in size, opposite in direction and of the same type. The two forces of such a pair act on different objects, so they can never cancel each other. They exist at the same instant, and they are always the same kind of force: both gravitational, both contact forces, both electrostatic.\n\nA book at rest on a table has two forces acting on it: its weight (the pull of the Earth on the book) and the upward contact force from the table. They are equal and opposite, but they are not a third-law pair, because both act on the book and one is gravitational while the other is a contact force. They are equal because the book is in equilibrium, which is the first law at work. The partner of the weight is the gravitational pull of the book on the Earth, and the partner of the table's push on the book is the book's push on the table.\n\nThe third law explains why you move forward when your foot pushes the ground backwards, and why a rocket moves forward as it pushes exhaust gas backwards. The two forces in a pair are equal, but the accelerations are not, because the masses differ."
+    },
+    {
+      "heading": "Free-body diagrams and slopes",
+      "body": "A **free-body diagram** shows one object on its own, with an arrow for every force acting on that object: weight, normal contact force, friction, tension, driving force, drag. Draw only the forces that act on it, never the forces it exerts on something else. Then choose axes that suit the problem, resolve the forces along them and apply F = ma along each axis.\n\nFor motion on a slope, the sensible axes are parallel and perpendicular to the slope. If the slope makes an angle θ with the horizontal, the weight mg has a component mg sin θ down the slope and a component mg cos θ into the slope. The normal contact force is perpendicular to the slope and, when there is no acceleration in that direction, equals mg cos θ. Along the slope:\n\nresultant force down the slope = mg sin θ − friction\n\nso a = (mg sin θ − friction) ÷ m. On a smooth slope, with no friction, the acceleration is g sin θ whatever the mass."
+    },
+    {
+      "heading": "Connected objects and lifts",
+      "body": "When two objects are joined by a taut string that does not stretch, they move with accelerations of the same size. You can treat the whole system as one object to find the acceleration, and then look at one object alone to find the tension. Take a trolley of mass M on a smooth horizontal bench, pulled by a string that runs over a pulley to a hanging mass m. The driving force on the system is the weight mg of the hanging mass and the total mass being accelerated is M + m, so a = mg ÷ (M + m). For the trolley alone, the tension is T = Ma. For the hanging mass alone, mg − T = ma, so T = m(g − a), which is less than mg. A common wrong answer is that the tension equals the weight of the hanging mass. That is true only if the hanging mass is at rest or moves at constant velocity.\n\nLifts use the same method. When a lift of mass m accelerates upwards with acceleration a, the resultant force upwards is T − mg = ma, so the cable tension is T = m(g + a). When it accelerates downwards the tension is m(g − a). This is why you feel heavier as a lift starts to move upwards: the floor must push on you with more than your weight in order to accelerate you."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Acceleration down a rough slope",
+      "problem": "A trolley of mass 4.0 kg is released on a slope that is inclined at 25° to the horizontal. A constant friction force of 5.0 N acts up the slope. Calculate the acceleration of the trolley (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Weight = mg = 4.0 × 9.81 = 39.24 N",
+        "Component of the weight down the slope = mg sin 25° = 39.24 × 0.4226 = 16.58 N",
+        "Resultant force down the slope = 16.58 − 5.0 = 11.58 N",
+        "F = ma, so a = 11.58 ÷ 4.0 = 2.9 m s⁻² down the slope",
+        "The normal force (39.24 cos 25° = 35.6 N) acts perpendicular to the slope and does not affect the acceleration along it."
+      ],
+      "answer": "2.9 m s⁻² down the slope"
+    },
+    {
+      "title": "Force on a ball from the change of momentum",
+      "problem": "A tennis ball of mass 0.058 kg arrives at a racket at 20 m s⁻¹ and leaves in the opposite direction at 30 m s⁻¹. The contact lasts 5.0 ms. Calculate the average force of the racket on the ball.",
+      "steps": [
+        "Take the arrival direction as positive: initial velocity = +20 m s⁻¹, final velocity = −30 m s⁻¹",
+        "Change in momentum = m(v − u) = 0.058 × (−30 − 20) = −2.9 kg m s⁻¹",
+        "Time of contact = 5.0 ms = 5.0 × 10⁻³ s",
+        "F = Δp ÷ Δt = −2.9 ÷ (5.0 × 10⁻³) = −580 N",
+        "The force is 580 N in the direction opposite to the arrival direction."
+      ],
+      "answer": "580 N, opposite to the direction of arrival"
+    }
+  ],
+  "mistakes": [
+    "Saying the weight of a book and the contact force from the table are a third-law pair because they are equal and opposite. → Both act on the same object, and they are different types of force. The partner of the weight is the book's gravitational pull on the Earth. The two forces on the book are equal because the book is in equilibrium.",
+    "Believing the bigger object exerts a bigger force in a collision. → The third law says the forces are always equal in size. The smaller object has the larger acceleration because its mass is smaller.",
+    "Thinking a force is needed to keep an object moving at constant velocity. → Constant velocity means the resultant force is zero. Forces such as friction and drag have to be balanced by a driving force, but no resultant force is needed.",
+    "Using F = ma with just one of the forces. → F is the resultant (net) force. Subtract friction or drag from the driving force, or add the components along the direction of motion, before dividing by the mass.",
+    "Using the weight of the hanging mass as the tension when it is accelerating. → The hanging mass accelerates downwards, so its weight exceeds the tension: mg − T = ma. The tension equals mg only when the acceleration is zero.",
+    "Writing the unit of weight as kg. → Weight is a force and is measured in newtons. Mass is measured in kilograms, and W = mg connects them."
+  ],
+  "glossary": [
+    {
+      "term": "weight",
+      "definition": "The gravitational force acting on an object because of its mass, W = mg, measured in newtons.",
+      "markScheme": "Say 'force' and mention gravity (or the gravitational field). 'The mass of an object' or 'how heavy it is' loses the mark."
+    },
+    {
+      "term": "linear momentum",
+      "definition": "The product of an object's mass and its velocity, p = mv; a vector quantity with unit kg m s⁻¹.",
+      "markScheme": "Say 'mass × velocity' (not speed). Mention that it is a vector when asked about its nature."
+    },
+    {
+      "term": "newton",
+      "definition": "The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force.",
+      "markScheme": "The definition needs the resultant force, 1 kg and 1 m s⁻². Saying 'the unit of force' repeats the question."
+    },
+    {
+      "term": "Newton's third law",
+      "definition": "When object A exerts a force on object B, B exerts an equal and opposite force of the same type on A.",
+      "markScheme": "Credit needs 'equal and opposite', 'same type' and that the two forces act on different objects. Equal and opposite forces on one object are not an example of this law."
+    },
+    {
+      "term": "inertia",
+      "definition": "The property of an object that makes it resist a change in its velocity; its measure is its mass.",
+      "markScheme": "Say 'resistance to change in motion (velocity)'. 'The tendency to stay still' is incomplete, because inertia also resists a change of a moving object."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-newtons-laws-momentum-01",
+      "type": "mcq",
+      "q": "An astronaut has a mass of 80 kg on Earth. On the Moon, where the gravitational field strength is 1.6 N kg⁻¹, what are her mass and her weight? (On Earth g = 9.81 N kg⁻¹.)",
+      "options": [
+        "Mass 13 kg and weight 128 N",
+        "Mass 80 kg and weight 128 N",
+        "Mass 80 kg and weight 785 N",
+        "Mass 80 kg and weight 50 N"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Mass does not change with place, so it is still 80 kg. Weight is W = mg = 80 × 1.6 = 128 N. Giving 785 N uses the Earth's value of g. Dividing by 1.6 (50 N) turns the equation upside down, and 13 kg wrongly assumes that mass scales with g."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-02",
+      "type": "mcq",
+      "q": "A book rests on a horizontal table. Which force is the Newton's third-law partner of the weight of the book (the gravitational pull of the Earth on the book)?",
+      "options": [
+        "The upward contact force of the table on the book",
+        "The downward push of the book on the table",
+        "The upward contact force of the table on the floor",
+        "The gravitational pull of the book on the Earth"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "The partner force acts on the other object in the interaction: if the force is on the book from the Earth, where does the partner act?"
+      ],
+      "why": "A third-law pair acts on two different objects and is the same type of force. The partner of the Earth's pull on the book is the book's pull on the Earth. The upward force from the table on the book is the tempting wrong answer: it is equal and opposite to the weight, but only because the book is in equilibrium, and it acts on the same object and is a contact force."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-03",
+      "type": "mcq",
+      "q": "A trolley on a smooth horizontal bench is pulled by a string that passes over a pulley and is attached to a hanging mass, which accelerates downwards. How does the tension in the string compare with the weight of the hanging mass?",
+      "options": [
+        "The tension is less than the weight.",
+        "The tension is equal to the weight.",
+        "The tension is greater than the weight.",
+        "The tension is zero, because the hanging mass is in free fall."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Apply F = ma to the hanging mass alone.",
+        "If the tension equalled the weight, what would the acceleration of the hanging mass be?"
+      ],
+      "why": "The hanging mass accelerates downwards, so the resultant force on it is downward: mg − T = ma, which means T is less than mg. Saying the tension equals the weight is the common slip, and it is true only when the hanging mass is not accelerating. The tension is not zero, since it is the force that accelerates the trolley."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-04",
+      "type": "numeric",
+      "q": "A resultant force of 36 N acts on a trolley of mass 4.5 kg. Calculate the acceleration of the trolley.",
+      "answer": 8.0,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²",
+        "m s-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = ma",
+        "a = F ÷ m = 36 ÷ 4.5",
+        "a = 8.0 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, mass and acceleration?",
+        "Make a the subject."
+      ],
+      "why": "Rearrange F = ma to a = F ÷ m. A mass of 4.5 kg needs 4.5 N for each 1 m s⁻² of acceleration, and 36 N is eight times that. Multiplying the force by the mass gives 162, which has no sense as an acceleration here."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-05",
+      "type": "numeric",
+      "q": "A goalkeeper stops a ball of mass 0.16 kg that is travelling at 25 m s⁻¹ in 0.040 s. Calculate the average force that the ball exerts on the goalkeeper's glove.",
+      "answer": 100.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Change in momentum = 0.16 × 25 − 0 = 4.0 kg m s⁻¹",
+        "F = Δp ÷ Δt = 4.0 ÷ 0.040",
+        "F = 100 N"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the momentum of the ball before and after?",
+        "Divide the change in momentum by the time."
+      ],
+      "why": "Use F = Δp ÷ Δt: the ball's momentum falls from 4.0 kg m s⁻¹ to zero in 0.040 s. By the third law, the force of the ball on the glove has the same size as the force of the glove on the ball. Using the time in milliseconds without converting gives an answer 1000 times too small."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-06",
+      "type": "numeric",
+      "q": "A trolley of mass 2.0 kg rests on a smooth horizontal bench. A string attached to it passes over a pulley and carries a hanging mass of 0.50 kg. The hanging mass is released. Calculate the acceleration of the trolley. Take g = 9.81 N kg⁻¹.",
+      "answer": 1.962,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²",
+        "m s-2"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Resultant force on the whole system = weight of hanging mass = 0.50 × 9.81 = 4.905 N",
+        "Total mass accelerated = 2.0 + 0.50 = 2.5 kg",
+        "a = F ÷ m = 4.905 ÷ 2.5",
+        "a = 1.96 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which force makes the system accelerate?",
+        "Which masses are being accelerated by that force?"
+      ],
+      "why": "The weight of the hanging mass drives both masses, so the mass in F = ma is the total of 2.5 kg. Using only the trolley's 2.0 kg gives 2.45 m s⁻², which is too large because the hanging mass has been forgotten as something that must also be accelerated."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-07",
+      "type": "numeric",
+      "q": "A car of mass 1500 kg is driven up a straight hill inclined at 10° to the horizontal. The engine provides a driving force of 4000 N up the slope and the resistive forces total 800 N. Calculate the acceleration of the car up the slope. Take g = 9.81 N kg⁻¹.",
+      "answer": 0.4298447104,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²",
+        "m s-2"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Component of the weight down the slope = 1500 × 9.81 × sin 10° = 2555 N",
+        "Resultant force up the slope = 4000 − 800 − 2555 = 645 N",
+        "a = F ÷ m = 645 ÷ 1500",
+        "a = 0.43 m s⁻²"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Draw a free-body diagram showing three forces along the slope.",
+        "What is the component of the weight along the slope?",
+        "Find the resultant force, then use F = ma."
+      ],
+      "why": "Three forces act along the slope: the driving force up it, and the resistive force and the weight component down it. Leaving out the weight component gives 2.13 m s⁻², which is much too big. Draw the free-body diagram first so that no force is missed."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-08",
+      "type": "numeric",
+      "q": "A hose directs a jet of water horizontally at a vertical wall. 0.80 kg of water hits the wall every second at 15 m s⁻¹, and it rebounds along the same line at 3.0 m s⁻¹. Calculate the average force that the water exerts on the wall.",
+      "answer": 14.4,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Change in velocity of the water = 15 − (−3.0) = 18 m s⁻¹ (the direction reverses)",
+        "Rate of change of momentum = (mass per second) × Δv = 0.80 × 18",
+        "F = 14.4 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Take the arrival direction as positive. What is the final velocity?",
+        "How much momentum is changed each second?"
+      ],
+      "why": "Use F = Δp ÷ Δt with the mass arriving each second. Because the water bounces back, the velocity change is 15 + 3.0 = 18 m s⁻¹, not 12 m s⁻¹. If the water simply stopped, the force would be 0.80 × 15 = 12 N, which is smaller."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-09",
+      "type": "short",
+      "q": "State Newton's second law of motion in terms of momentum.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The resultant force is proportional to (equal to) the rate of change of momentum.",
+          "any": [
+            "rate of change of momentum",
+            "change of momentum per",
+            "change in momentum per",
+            "momentum change per",
+            "δp",
+            "dp/dt",
+            "rate of change of its momentum",
+            "rate of change of the momentum",
+            "rate of change of linear momentum"
+          ]
+        },
+        {
+          "text": "The force acts in the same direction as the change in momentum.",
+          "any": [
+            "same direction",
+            "direction of the force",
+            "direction of the change",
+            "in the direction"
+          ]
+        }
+      ],
+      "model": "The resultant force acting on an object is proportional to the rate of change of its momentum, and the change takes place in the direction of the force.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Credit is given for 'resultant force' and 'rate of change of momentum', plus the direction. A statement such as 'force equals mass times acceleration' is a consequence for constant mass, not the law in terms of momentum."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-10",
+      "type": "short",
+      "q": "A student bends their knees when landing after a jump from a wall. Use the equation F = Δp ÷ Δt to explain why this reduces the force on the legs.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The change in momentum of the student on landing is the same (from the landing velocity to zero), whichever way they land.",
+          "any": [
+            "same change in momentum",
+            "same momentum",
+            "same change of momentum",
+            "momentum is the same",
+            "momentum change is the same",
+            "is fixed",
+            "δp is the same"
+          ]
+        },
+        {
+          "text": "Bending the knees increases the time over which the momentum changes, so the average force is smaller.",
+          "any": [
+            "longer time",
+            "more time",
+            "time is increased",
+            "increases the time",
+            "increased time",
+            "greater time",
+            "smaller force",
+            "less force",
+            "take longer",
+            "takes longer",
+            "longer to stop",
+            "force is smaller",
+            "force is less"
+          ]
+        }
+      ],
+      "model": "The student's momentum changes from mv to zero whatever they do, so Δp is fixed. Bending the knees makes the stopping take longer, and since F = Δp ÷ Δt the average force is smaller.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "hints": [
+        "Is the momentum change the same or different with straight legs?"
+      ],
+      "why": "The two ideas are that the momentum change is the same and that a longer time gives a smaller force. Saying only 'it cushions the landing' earns nothing."
+    },
+    {
+      "id": "phy-as-newtons-laws-momentum-11",
+      "type": "short",
+      "q": "A student says: 'The weight of a book resting on a table and the upward force of the table on the book are equal and opposite, so they are a Newton's third-law pair.' Explain why the student is wrong.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Both forces act on the same object (the book); the two forces of a third-law pair act on different objects.",
+          "any": [
+            "same object",
+            "same body",
+            "both act on the book",
+            "different objects",
+            "different bodies",
+            "act on the book"
+          ]
+        },
+        {
+          "text": "The weight is a gravitational force and the table's force is a contact force; a third-law pair must be the same type of force.",
+          "any": [
+            "different type",
+            "different kind",
+            "gravitational",
+            "contact force",
+            "same type",
+            "same kind"
+          ]
+        },
+        {
+          "text": "They are equal because the resultant force on the book is zero (the book is in equilibrium, Newton's first law).",
+          "any": [
+            "first law",
+            "equilibrium",
+            "resultant force is zero",
+            "resultant is zero",
+            "no resultant",
+            "no acceleration",
+            "not accelerating"
+          ]
+        }
+      ],
+      "model": "The two forces act on the same object, the book, whereas the forces in a third-law pair act on different objects. They are also different types of force: one is gravitational and the other is a contact force. The two forces are equal and opposite because the book is in equilibrium, so the resultant force on it is zero by the first law.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners look for the key test: a third-law pair acts on different bodies and is of the same type. The forces here are equal because of the first law, not the third."
+    }
+  ]
+}

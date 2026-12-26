@@ -1,6 +1,8 @@
 import { isEntitled } from "./entitlement";
 import { resolvePaddle, type PaddleEnv, type PaddleSettings } from "./paddle-config";
 import { isSameOrigin, json, readJsonBody, readSubscriptions, rpc, supabaseAdmin, userFromRequest, type Admin, type SupabaseEnv } from "../server/supabase";
+import { catalogReady } from "./study-catalog";
+import { portalTargets, readStudyRows, recognisedItems, studyCheckout, studyWebhook } from "./study";
 
 /** Paddle settings come in sandbox and live sets; PADDLE_TEST_MODE picks one (lib/billing/paddle-config.ts). */
 export type BillingEnv = SupabaseEnv & PaddleEnv & { PREMIUM_ENABLED?: string };
@@ -38,6 +40,8 @@ export function billingConfig(request: Request, env: BillingEnv): Response {
     mode: settings.mode,
     clientToken: env.PREMIUM_ENABLED === "true" ? settings.clientToken ?? null : null,
     ready: env.PREMIUM_ENABLED === "true" && Boolean(settings.apiKey && settings.priceId && settings.clientToken),
+    // Exam Prep subject passes and packages: billing is on, Paddle is configured, and this environment has the whole catalog.
+    study: env.PREMIUM_ENABLED === "true" && Boolean(settings.apiKey && settings.clientToken) && catalogReady(settings.mode),
   });
 }
 const unavailable = () => json(503, { error: "Subscriptions are not available yet. Please try again later." });
@@ -55,10 +59,15 @@ export async function createCheckout(request: Request, env: BillingEnv): Promise
   const admin = supabaseAdmin(env);
   const settings = settingsFor(env);
   const { priceId, clientToken } = settings;
-  if (!admin || !hasApiKey(settings) || !priceId || !clientToken) return unavailable();
+  // A body with an `order` buys Exam Prep subject passes or a package (lib/billing/study.ts); any other body is the Premium subscription.
+  const body = await readJsonBody(request, 30_000);
+  const study = Boolean(body && "order" in body);
+  if (!admin || !hasApiKey(settings) || !clientToken || (!study && !priceId)) return unavailable();
   const user = await userFromRequest(request, admin);
-  if (!user) return json(401, { error: "Please sign in again, then subscribe." });
-  const body = await readJsonBody(request, 2_000);
+  if (!user) return json(401, { error: study ? "Please sign in again, then buy." : "Please sign in again, then subscribe." });
+  if (study && body) {
+    return studyCheckout({ body, user, admin, settings: { ...settings, clientToken }, origin: new URL(request.url).origin, paddle: (path, init) => paddle(settings, path, init) });
+  }
   const requested = typeof body?.returnPath === "string" ? body.returnPath : "/";
   // Same-site paths only: no "//host", backslashes, or schemes.
   const returnPath = /^\/(?!\/)[A-Za-z0-9\-_/]{0,200}$/.test(requested) ? requested : "/";
@@ -87,7 +96,10 @@ export async function createCheckout(request: Request, env: BillingEnv): Promise
   } catch { return checkoutFailed(); }
 }
 
-/** POST /api/billing/portal — a fresh Paddle customer-portal link (never cached; links are temporary). */
+/**
+ * POST /api/billing/portal — a fresh Paddle customer-portal link (never cached; links are temporary). It opens the customer behind
+ * the student's Premium subscription or, with { scope: "study" } or when they have no Premium, behind their Exam Prep purchases.
+ */
 export async function customerPortal(request: Request, env: BillingEnv): Promise<Response> {
   if (request.method !== "POST") return new Response(null, { status: 405, headers: { Allow: "POST" } });
   if (!isSameOrigin(request)) return json(403, { error: "Please open this from the LearnerKits website." });
@@ -97,11 +109,16 @@ export async function customerPortal(request: Request, env: BillingEnv): Promise
   const user = await userFromRequest(request, admin);
   if (!user) return json(401, { error: "Please sign in again." });
   const failed = () => json(502, { error: "The subscription page is unavailable. Please try again later." });
+  const preferStudy = (await readJsonBody(request, 200))?.scope === "study";
   try {
     const [latest] = await readSubscriptions(admin, user.id, settings.mode);
-    if (!latest?.provider_customer_id) return json(404, { error: "No subscription was found for this account." });
-    const response = await paddle(settings, `/customers/${encodeURIComponent(latest.provider_customer_id)}/portal-sessions`, {
-      method: "POST", body: JSON.stringify({ subscription_ids: [latest.provider_subscription_id] }),
+    const study = portalTargets(await readStudyRows(admin, user.id, settings.mode).catch(() => []));
+    const useStudy = Boolean(study.customerId) && (preferStudy || !latest?.provider_customer_id);
+    const customerId = useStudy ? study.customerId : latest?.provider_customer_id;
+    if (!customerId) return json(404, { error: "No purchase was found for this account." });
+    const subscriptionIds = useStudy ? study.subscriptionIds : [latest!.provider_subscription_id, ...(study.customerId === customerId ? study.subscriptionIds : [])];
+    const response = await paddle(settings, `/customers/${encodeURIComponent(customerId)}/portal-sessions`, {
+      method: "POST", body: JSON.stringify(subscriptionIds.length ? { subscription_ids: subscriptionIds } : {}),
     });
     const url = response.ok ? ((await response.json()) as { data?: { urls?: { general?: { overview?: unknown } } } }).data?.urls?.general?.overview : undefined;
     return typeof url === "string" && url.startsWith("https://") ? json(200, { url }) : failed();
@@ -128,6 +145,28 @@ export async function paddleWebhook(request: Request, env: BillingEnv): Promise<
   const data = payload.data ?? {};
   const admin = supabaseAdmin(env);
   if (typeof type !== "string") return json(200, { ignored: true });
+
+  // Exam Prep subject passes and packages have their own table. Their prices are routed here first, so they can never
+  // reach the Premium handling below (which would switch on Premium for the whole site).
+  if (type.startsWith("adjustment.") || recognisedItems(settings.mode, data.items).length) {
+    if (!admin || !hasApiKey(settings)) return json(503, { error: "Not configured" }); // Paddle retries failed deliveries.
+    const handled = await studyWebhook({
+      admin, mode: settings.mode, secret: settings.apiKey,
+      fetchSubscription: async (id) => {
+        if (!hasApiKey(settings)) return null;
+        const response = await paddle(settings, `/subscriptions/${encodeURIComponent(id)}`).catch(() => null);
+        return response?.ok ? ((await response.json()) as { data?: Record<string, unknown> }).data ?? null : null;
+      },
+    }, type, data);
+    if (handled) return handled;
+  }
+
+  // Our Exam Prep checkout marks every transaction with custom_data.kind. One that reaches this point has a price that is not in
+  // study-catalog.ts (a re-created or new price): never treat it as Premium, which would unlock the whole site.
+  if ((data.custom_data as Record<string, unknown> | null | undefined)?.kind !== undefined) {
+    console.error("Exam Prep purchase with a price that is not in lib/billing/study-catalog.ts was ignored:", type);
+    return json(200, { ignored: true });
+  }
 
   if (type.startsWith("subscription.")) {
     if (!admin) return json(503, { error: "Database not configured" }); // Paddle retries failed deliveries.

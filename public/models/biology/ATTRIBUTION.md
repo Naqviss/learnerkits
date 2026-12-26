@@ -14,3 +14,12 @@ The browser-ready `bodyparts-heart.glb` is an adapted package of the heart compo
 ## Visible Human anatomical view
 
 `visible-human-heart.glb` — Browne, Kristen, and Heidi Schlehlein (2024). [3D Reference Organ for Heart, Male v1.3](https://doi.org/10.48539/HBM564.WKNG.249), HuBMAP, derived from the National Library of Medicine Visible Human Male. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The viewer recolors and animates the organ and approximately aligns vessels from BodyParts3D. These are different reference subjects.
+
+## Human body explorer
+
+`body-atlas.glb` uses the same BodyParts3D archive and credit above. Selected surfaces were grouped, simplified and reoriented using `scripts/build-body-atlas.mjs`. The model includes the diaphragm (FJ3131), gallbladder (FJ2817) and pancreatic parenchyma (FJ2629). The viewer applies instructional colors and varies opacity to expose internal organs.
+
+## Animal cell and membrane transport
+
+- `animal-cell.glb` is the [OrganUI animal cell cutaway](https://github.com/organui/organui/blob/master/apps/web/public/models/cell.ATTRIBUTION.md), released under CC0 1.0. The viewer fits the model and highlights selected structures.
+- The membrane uses phospholipid residue 3PE A1321 from [6QEX](https://doi.org/10.2210/pdb6QEX/pdb) (Alam et al.) and protein backbone coordinates from [1J4N](https://doi.org/10.2210/pdb1J4N/pdb) (Sui et al.), [4PYP](https://doi.org/10.2210/pdb4PYP/pdb) (Deng et al.) and [3WGV](https://doi.org/10.2210/pdb3WGV/pdb) (Kanai et al.). The protein coordinates are oriented using the [OPM database](https://opm.phar.umich.edu/). PDB archive coordinates are available under [CC0 1.0](https://www.wwpdb.org/about/usage-policies). The displayed bilayer is an illustrative arrangement of repeated copies of the lipid. Protein backbones are static, and the movement of solute markers represents the activity's simplified transport rules.

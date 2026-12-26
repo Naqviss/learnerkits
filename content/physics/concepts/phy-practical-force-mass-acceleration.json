@@ -1,0 +1,443 @@
+{
+  "id": "phy-practical-force-mass-acceleration",
+  "title": "Core practical: force, mass and acceleration",
+  "level": "igcse",
+  "summary": "Investigate how the acceleration of a trolley depends on the resultant force and on the total mass, process the data with graphs of a against F and a against 1 ÷ m, and evaluate the method.",
+  "sections": [
+    {
+      "heading": "The physics behind the experiment",
+      "body": "This core practical tests Newton's second law of motion. The law says that the acceleration of an object depends on the resultant force acting on it and on its mass:\n\n**F = m × a**\n\nwhere F is the resultant force in newtons (N), m is the mass in kilograms (kg) and a is the acceleration in metres per second squared (m s⁻²). It gives two predictions that you can test:\n\n- If the mass stays constant, the acceleration is **directly proportional** to the resultant force.\n- If the force stays constant, the acceleration is **inversely proportional** to the mass.\n\nIn the experiment a trolley is pulled along a runway by a string that passes over a pulley and carries a hanger with slotted masses. The pulling force is the weight of the hanging masses, W = m × g, with g = 10 N kg⁻¹ in these notes. (Many courses use 9.8 or 9.81 N kg⁻¹; the question will say which.) The investigation has two parts: first change the force while the mass is held constant, then change the mass while the force is held constant. In each part you measure the acceleration for every setting."
+    },
+    {
+      "heading": "Apparatus and how to set it up",
+      "body": "You need a runway or flat board, a trolley with low-friction wheels, a pulley clamped at one end, string, a hanger with slotted masses (for example 10 g each), a top-pan balance and something to measure the motion. This is usually a pair of **light gates** connected to a timer or data logger, with an interrupt card fixed to the trolley, or a **ticker timer** that makes 50 dots per second (one dot every 0.02 s) on a paper tape attached to the trolley. Place a stop or a cushion at the end of the runway and a tray under the hanging masses so that nothing falls on feet or bounces on the floor.\n\nThe runway must first be made **friction-compensated**. Raise the end of the runway that is away from the pulley by a small amount, and give the trolley (with no string attached) a gentle push. If it keeps moving at a constant speed, the component of its weight down the slope just balances friction. After this, the pull of the string is the only unbalanced force along the track, so it is the resultant force. Without this step, some of the pull is wasted overcoming friction and the results are shifted."
+    },
+    {
+      "heading": "Changing the force while the total mass stays constant",
+      "body": "The whole system accelerates together: the trolley, the string, the hanger and every slotted mass on the trolley or the hanger. Its total mass M is therefore fixed, and the force that accelerates it is the weight of the masses that hang from the string.\n\nTo change the force without changing M, **transfer** slotted masses one at a time from the trolley to the hanger. Suppose the trolley has a mass of 0.50 kg and ten slotted masses of 10 g (0.10 kg altogether) are shared between the trolley and the hanger, whose own mass is ignored here to keep the numbers simple. Then M = 0.60 kg. With one mass on the hanger, F = 0.010 kg × 10 N kg⁻¹ = 0.10 N. With two, F = 0.20 N, and so on up to 1.0 N. M is 0.60 kg every time, so the predicted accelerations are F ÷ 0.60.\n\nPutting extra masses on the hanger without taking any off the trolley would raise the force but also raise the mass being accelerated, and you could not separate the two effects. Transferring masses keeps the mass a **control variable** so the test is fair."
+    },
+    {
+      "heading": "Changing the mass while the force stays constant",
+      "body": "Now hang a fixed mass, for example 50 g, so that the force is constant (0.50 N with g = 10 N kg⁻¹). Add slotted masses to the trolley in equal steps, such as 250 g at a time. The total mass M is the mass of the trolley, **plus** the added masses, **plus** the hanging mass. A common error is to forget that the hanging mass is also accelerated.\n\nWork out M for each run, measure the acceleration, and compare a with F ÷ M. Larger M should give a smaller acceleration in inverse proportion."
+    },
+    {
+      "heading": "Measuring the acceleration",
+      "body": "With a pair of light gates, the card of length w cuts the beam at each gate. The speed at a gate is w ÷ t, where t is the time for the card to pass, so you find the initial speed u at the first gate and the final speed v at the second. The timer also records the time t between the gates, and\n\n**a = (v − u) ÷ t**\n\nFor example, a 0.050 m card passes the first gate in 0.100 s (u = 0.50 m s⁻¹) and the second in 0.050 s (v = 1.0 m s⁻¹). If the time between the gates is 1.25 s, a = (1.0 − 0.50) ÷ 1.25 = 0.40 m s⁻².\n\nWith a ticker timer, cut the tape into strips of five spaces; each strip is 0.10 s. The length of a strip divided by 0.10 s is the average speed during that strip. Find the speed for an early strip and for a later strip, then divide the change in speed by the time between the middles of those strips. A data logger with a speed sensor or a video of the motion with a scale can do the same job. Repeat each setting at least three times and use the mean acceleration."
+    },
+    {
+      "heading": "Graphs, conclusions and sources of error",
+      "body": "Plot **a against F** for the first part, with force on the horizontal axis. A straight line of best fit through the origin shows that a is directly proportional to F, and the gradient is 1 ÷ M. If the line cuts the horizontal axis at a positive force, friction has not been fully compensated. If it cuts the vertical axis above zero, the runway has been tilted too much.\n\nFor the second part, a graph of a against M is a curve, which is awkward to judge. Plot **a against 1 ÷ M**. A straight line through the origin shows that a is inversely proportional to M, and the gradient is the constant force F.\n\nMain sources of error and their remedies: remaining friction (compensate again and check with a gentle push; oil the wheels), a string that is not parallel to the track (adjust the pulley height), timing or reading errors (light gates or a data logger instead of a hand stopwatch), the trolley not starting from rest (release it with a card), and the hanger reaching the floor before the measurement is made (use a long enough string). Safety: place a sand tray or box below the hanger, stop the trolley with a bumper and keep the clamp stable."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Acceleration from light-gate data",
+      "problem": "A card of width 0.050 m is fixed to a trolley. It takes 0.100 s to pass the first light gate and 0.040 s to pass the second. The timer shows 0.80 s between the two gates. Calculate the acceleration of the trolley.",
+      "steps": [
+        "Speed at the first gate: u = 0.050 ÷ 0.100 = 0.50 m s⁻¹",
+        "Speed at the second gate: v = 0.050 ÷ 0.040 = 1.25 m s⁻¹",
+        "a = (v − u) ÷ t = (1.25 − 0.50) ÷ 0.80",
+        "a = 0.94 m s⁻²"
+      ],
+      "answer": "a = 0.94 m s⁻²"
+    },
+    {
+      "title": "Predicting the acceleration from the hanging mass",
+      "problem": "A trolley has a mass of 0.50 kg. The hanger and its slotted masses have a mass of 0.10 kg. Calculate the expected acceleration of the system when the hanger is released. (g = 10 N kg⁻¹; ignore friction.)",
+      "steps": [
+        "Force pulling the system = weight of the hanging mass = 0.10 × 10 = 1.0 N",
+        "Total mass accelerated = 0.50 + 0.10 = 0.60 kg",
+        "a = F ÷ m = 1.0 ÷ 0.60",
+        "a = 1.7 m s⁻²"
+      ],
+      "answer": "a = 1.7 m s⁻²"
+    }
+  ],
+  "mistakes": [
+    "Add more mass to the hanger to increase the force. → That also increases the mass being accelerated. Move masses from the trolley to the hanger so that the total mass stays the same and only the force changes.",
+    "The mass being accelerated is just the trolley. → The hanger, slotted masses and string are all pulled along with it. Count the trolley, every mass on it and every mass on the hanger.",
+    "The runway is tilted to make the trolley go faster. → It is tilted slightly to cancel friction, so that the trolley moves at constant speed when pushed. The pull of the string is then the resultant force.",
+    "A graph of a against m shows direct proportion. → Acceleration decreases as mass increases, so the graph is a curve. Plot a against 1 ÷ m to get a straight line through the origin.",
+    "Reaction time does not matter because the stopwatch shows hundredths of a second. → Starting and stopping by hand adds about 0.2 s of error. Light gates or a data logger remove it."
+  ],
+  "glossary": [
+    {
+      "term": "resultant force",
+      "definition": "The single force that has the same effect as all the forces acting on an object; the net force.",
+      "markScheme": "Say \"overall\" or \"net\" force, the single force equal to the sum of all forces. Naming only one of the forces on the object loses the mark."
+    },
+    {
+      "term": "Newton's second law",
+      "definition": "The acceleration of an object is proportional to the resultant force on it and inversely proportional to its mass, F = m × a.",
+      "markScheme": "State both proportionalities (force and mass) or write F = m × a with the quantities identified."
+    },
+    {
+      "term": "friction compensation",
+      "definition": "Raising one end of the runway slightly so that the component of the trolley's weight down the slope balances friction, so the trolley moves at constant speed when pushed.",
+      "markScheme": "Mention the slight tilt and a trolley that keeps constant speed once pushed. \"The trolley rolls down by itself\" would mean the runway is over-tilted."
+    },
+    {
+      "term": "control variable",
+      "definition": "A quantity that is deliberately kept the same so that only the independent variable affects the dependent variable.",
+      "markScheme": "Say it is kept constant. In this experiment the total mass is controlled when the force is varied."
+    },
+    {
+      "term": "acceleration",
+      "definition": "The rate of change of velocity: the change in speed divided by the time taken, a = (v − u) ÷ t.",
+      "markScheme": "Write change in velocity ÷ time. The unit is m s⁻². Calling it \"how fast something is going\" is speed, not acceleration."
+    }
+  ],
+  "practical": {
+    "title": "Investigating force, mass and acceleration with a trolley",
+    "steps": [
+      {
+        "do": "Set up a runway with a pulley at one end. Fix an interrupt card to the trolley and place two light gates connected to a timer or data logger along the runway. Place a sand tray below the hanger and a bumper at the end of the runway.",
+        "why": "The gates measure the speed of the card at two points and the time between them. The tray and bumper protect feet and equipment."
+      },
+      {
+        "do": "Raise the far end of the runway slightly and give the trolley, with no string attached, a gentle push. Adjust the slope until the trolley moves at a constant speed.",
+        "why": "This compensates for friction so that the pull of the string is the only unbalanced force along the track."
+      },
+      {
+        "do": "Measure the mass of the trolley and of each slotted mass on a balance. Put all the slotted masses on the trolley to begin with, and attach the hanger by a string that passes over the pulley and is parallel to the track.",
+        "why": "The total mass is needed in every calculation, and a string parallel to the track means that the whole pull is along the direction of motion."
+      },
+      {
+        "do": "Hold the trolley still at the same start position each time, release it, and record the speeds at both gates and the time between them. Repeat three times and take a mean acceleration from a = (v − u) ÷ t.",
+        "why": "Releasing from rest at the same place keeps the initial conditions the same, and repeats reduce the effect of random errors."
+      },
+      {
+        "do": "Move one slotted mass from the trolley to the hanger and repeat the measurement. Do this for at least five force values, up to about 1.0 N, recording the weight of the hanging masses each time as F = m × g.",
+        "why": "Transferring masses keeps the total mass constant so that the force is the only variable."
+      },
+      {
+        "do": "Plot a graph of acceleration (vertical axis) against force (horizontal axis) and draw a line of best fit. Find the gradient and compare it with 1 ÷ the total mass.",
+        "why": "A straight line through the origin shows that a is directly proportional to F, and the gradient is 1 ÷ M."
+      },
+      {
+        "do": "For the second part, keep a fixed mass on the hanger and add masses of 0.25 kg in steps to the trolley. Include the hanging mass in the total mass M for each run, and measure a each time.",
+        "why": "Now the force is the control variable and the mass is the independent variable. The hanging mass is accelerated too."
+      },
+      {
+        "do": "Plot a against 1 ÷ M and check that the points lie on a straight line through the origin with a gradient equal to the force. Comment on any intercepts and on any anomalous points.",
+        "why": "Plotting 1 ÷ M changes an inverse relationship into a straight line, which is easy to judge, and intercepts show whether friction was compensated."
+      },
+      {
+        "do": "Throughout, keep feet clear of the sand tray, stop the trolley before it hits the pulley and clamp the pulley firmly to the bench.",
+        "why": "A falling mass or a runaway trolley can injure a foot or hand or damage equipment."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-force-mass-acceleration-01",
+      "type": "mcq",
+      "q": "Before the force is varied, the runway is raised slightly at one end. What is the purpose of this?",
+      "options": [
+        "To make the trolley accelerate faster",
+        "To compensate for friction so that the pull of the string is the resultant force",
+        "To increase the weight of the trolley",
+        "To reduce air resistance acting on the card"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A small tilt means that part of the trolley's weight acts down the slope, which cancels friction. The trolley then moves at constant speed when pushed, and the string's pull is the only unbalanced force. Making the trolley go faster would be an effect of over-tilting, not the aim."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-02",
+      "type": "mcq",
+      "q": "A student moves slotted masses from the trolley to the hanger, one at a time, and measures the acceleration after each transfer. Why are the masses moved rather than added to the hanger?",
+      "options": [
+        "To keep the total mass of the system constant while the force changes",
+        "To keep the force constant while the mass changes",
+        "To reduce the friction between the wheels and the runway",
+        "To make the string longer so that the trolley travels further"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Moving a mass changes the force on the system (the weight of the hanging masses) but not the total mass. The second option describes the other part of the investigation, where the force is constant and the mass is changed."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-03",
+      "type": "mcq",
+      "q": "A student plots acceleration against resultant force and obtains a straight line that cuts the force axis at +0.10 N, so a = 0 when F = 0.10 N. Which explanation is best?",
+      "options": [
+        "Friction was not fully compensated, so the first 0.10 N of the pull was used to overcome friction",
+        "The runway was tilted too much, so the trolley accelerated without any pull",
+        "The total mass of the system changed during the experiment",
+        "The timing errors were all random"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A positive intercept on the force axis means that the string must pull with 0.10 N before there is any acceleration, so some force was cancelling friction. Too much tilt gives the opposite effect: the line would cut the acceleration axis above zero."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-04",
+      "type": "numeric",
+      "q": "A trolley and its attached masses have a total mass of 0.40 kg. The resultant force on the trolley is 0.80 N. Calculate its acceleration.",
+      "answer": 2.0,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "a = F ÷ m",
+        "a = 0.80 ÷ 0.40",
+        "a = 2.0 m s⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, mass and acceleration?",
+        "Rearrange F = m × a to make a the subject."
+      ],
+      "why": "Rearrange F = m × a to a = F ÷ m. A force of 0.80 N on 0.40 kg gives 2.0 m s⁻²."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-05",
+      "type": "numeric",
+      "q": "A card of width 0.050 m is fixed to a trolley. It takes 0.100 s to pass the first light gate and 0.040 s to pass the second. The time between the two gates is 0.80 s. Calculate the acceleration of the trolley.",
+      "answer": 0.9375,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "u = 0.050 ÷ 0.100 = 0.50 m s⁻¹",
+        "v = 0.050 ÷ 0.040 = 1.25 m s⁻¹",
+        "a = (v − u) ÷ t = (1.25 − 0.50) ÷ 0.80 = 0.94 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the speed at each gate using speed = distance ÷ time with the width of the card.",
+        "Use a = (v − u) ÷ t with t the time between the gates."
+      ],
+      "why": "The speed at each gate is the width of the card divided by the time it takes to pass. The acceleration is the change in speed divided by the time between the gates. The answer is 0.94 m s⁻²."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-06",
+      "type": "numeric",
+      "q": "Slotted masses with a total mass of 0.060 kg hang from the string. The trolley, the hanger and all the masses together have a mass of 0.50 kg. Calculate the expected acceleration of the system. (g = 10 N kg⁻¹; ignore friction.)",
+      "answer": 1.2,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "F = weight of the hanging masses = m × g = 0.060 × 10 = 0.60 N",
+        "total mass accelerated = 0.50 kg",
+        "a = F ÷ m = 0.60 ÷ 0.50 = 1.2 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The force pulling the system is the weight of the hanging masses.",
+        "The mass that accelerates is the total mass of everything that moves."
+      ],
+      "why": "The force is the weight of the hanging masses only, but the mass accelerated is the whole system of 0.50 kg. Using 0.060 kg as the mass would give 10 m s⁻², which is far too large."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-07",
+      "type": "numeric",
+      "q": "A ticker timer makes 50 dots every second. A tape is cut into strips of five spaces. The first strip is 2.0 cm long and the fifth strip is 6.0 cm long. The middle of the fifth strip is 0.40 s after the middle of the first. Calculate the acceleration of the trolley in m s⁻².",
+      "answer": 1.0,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Time for five spaces = 5 × 0.020 = 0.10 s",
+        "speed in the first strip = 0.020 ÷ 0.10 = 0.20 m s⁻¹; speed in the fifth strip = 0.060 ÷ 0.10 = 0.60 m s⁻¹",
+        "a = (0.60 − 0.20) ÷ 0.40 = 1.0 m s⁻²"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Each dot is 0.020 s after the last, so five spaces take 0.10 s.",
+        "Convert 2.0 cm and 6.0 cm to metres before dividing by 0.10 s.",
+        "Use a = (v − u) ÷ t with t = 0.40 s."
+      ],
+      "why": "Five spaces at 0.020 s each take 0.10 s. Converting centimetres to metres and dividing gives the two speeds. The change in speed, 0.40 m s⁻¹, took 0.40 s, so the acceleration is 1.0 m s⁻²."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-08",
+      "type": "numeric",
+      "q": "A student keeps the force constant and plots acceleration a (in m s⁻²) against 1 ÷ M (in kg⁻¹), where M is the total mass. The line of best fit is straight, passes through the origin, and includes the point (2.0 kg⁻¹, 1.1 m s⁻²). The gradient equals the constant force. Calculate the mass hanging from the string, in grams. (g = 10 N kg⁻¹)",
+      "answer": 55.0,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "gradient = F = 1.1 ÷ 2.0 = 0.55 N",
+        "F = m × g, so m = 0.55 ÷ 10 = 0.055 kg",
+        "m = 0.055 × 1000 = 55 g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For a line through the origin, the gradient is y ÷ x for any point on the line.",
+        "The gradient is a force in newtons; use F = m × g to find the mass.",
+        "Multiply kilograms by 1000 to get grams."
+      ],
+      "why": "From a = F × (1 ÷ M), the gradient of the graph is F. The hanging mass is F ÷ g, converted from kilograms to grams. The unit of the gradient is m s⁻² kg, which is the newton."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-09",
+      "type": "short",
+      "q": "In an investigation of how acceleration depends on force, masses are moved one at a time from the trolley to the hanger. Explain why this is done and what quantity it keeps constant.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Moving a mass from the trolley to the hanger increases the force pulling the system (the weight of the hanging masses).",
+          "any": [
+            "force",
+            "weight of the hanging",
+            "pull",
+            "weight on the hanger"
+          ]
+        },
+        {
+          "text": "The total mass of the trolley, hanger and slotted masses stays the same, so the mass is a control variable and only the force changes.",
+          "any": [
+            "total mass",
+            "same mass",
+            "mass constant",
+            "mass stays",
+            "mass is kept",
+            "control variable",
+            "mass does not change",
+            "mass remains"
+          ]
+        }
+      ],
+      "model": "Taking a mass off the trolley and putting it on the hanger increases the pulling force, which is the weight of the hanging masses. The total mass being accelerated is unchanged, so the mass is controlled and any change in acceleration is due to the change in force alone.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas score: the force goes up and the total mass stays the same. Saying only that \"it makes it a fair test\" does not say what is kept the same."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-10",
+      "type": "short",
+      "q": "Describe how a student can check that friction on the runway has been compensated.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Raise one end of the runway slightly (a small slope) with no string or hanger attached.",
+          "any": [
+            "raise",
+            "tilt",
+            "slope",
+            "incline",
+            "lift",
+            "prop"
+          ]
+        },
+        {
+          "text": "Give the trolley a gentle push: friction is compensated if it moves at a constant speed (equal dot spacing, or equal times through the gates).",
+          "any": [
+            "constant speed",
+            "constant velocity",
+            "steady speed",
+            "equal spacing",
+            "evenly spaced",
+            "same speed",
+            "does not speed up",
+            "not accelerate"
+          ]
+        }
+      ],
+      "model": "Tilt the runway slightly and, with no string attached, give the trolley a gentle push. If the trolley then moves at a steady speed (the ticker-tape dots are equally spaced), the downhill component of its weight balances friction and the runway is compensated.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Look for the tilt and the test of constant speed after a push. If the trolley speeds up, the slope is too steep; if it slows down, it is too shallow."
+    },
+    {
+      "id": "phy-practical-force-mass-acceleration-11",
+      "type": "short",
+      "q": "Suggest two sources of error in the investigation of force, mass and acceleration and say how each could be reduced.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Source of error: friction not fully compensated, or friction in the pulley.",
+          "any": [
+            "friction",
+            "pulley",
+            "resistance"
+          ]
+        },
+        {
+          "text": "Reduction: check the compensation again with a gentle push, adjust the slope, or oil the pulley and wheels.",
+          "any": [
+            "adjust the slope",
+            "tilt",
+            "oil",
+            "lubric",
+            "gentle push",
+            "compensat",
+            "check the compensation",
+            "check the slope",
+            "tilting",
+            "oiling"
+          ]
+        },
+        {
+          "text": "Source of error: timing error such as reaction time with a stopwatch, or the card not being flat or not starting from rest.",
+          "any": [
+            "reaction",
+            "timing",
+            "stopwatch",
+            "card",
+            "start from rest",
+            "string not parallel",
+            "not parallel"
+          ]
+        },
+        {
+          "text": "Reduction: use light gates or a data logger, release the trolley from rest in the same way, or align the string parallel to the track.",
+          "any": [
+            "light gate",
+            "data logger",
+            "datalogger",
+            "sensor",
+            "release",
+            "parallel",
+            "same position",
+            "same way"
+          ]
+        }
+      ],
+      "model": "Friction in the wheels and pulley can affect the results, which is reduced by tilting the runway slightly until the trolley moves at a constant speed and oiling the pulley. Timing by hand is affected by reaction time, which is reduced by using light gates connected to a timer.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each error needs its own remedy that is specific. \"Human error\" and \"be more careful\" are too vague to score; \"reaction time\" with \"light gates\" does."
+    }
+  ]
+}

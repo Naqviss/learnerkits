@@ -1,0 +1,407 @@
+{
+  "id": "solution-concentration",
+  "title": "Concentration of solutions",
+  "level": "igcse",
+  "summary": "Calculate the concentration of a solution in mol/dm³ and g/dm³, convert between the two units, deal with volumes in cm³, work out dilutions and describe how to make a standard solution.",
+  "sections": [
+    {
+      "heading": "Solute, solvent and concentration",
+      "body": "When a substance dissolves, the substance that dissolves is the **solute**, the liquid it dissolves in is the **solvent** (usually water) and the mixture is the **solution**. The **concentration** of a solution tells you how much solute is dissolved in a given volume of the whole solution. A concentrated solution has a lot of solute in each unit of volume and a dilute solution has only a little.\n\nTwo units are used. **g/dm³** says how many grams of solute are in 1 dm³ of solution, and **mol/dm³** says how many moles of solute are in 1 dm³ of solution. A dm³ is a cubic decimetre, the same as one litre, and it equals 1000 cm³. Concentration is about the volume of the finished solution, not the volume of solvent you started with."
+    },
+    {
+      "heading": "Concentration in mol/dm³: c = n ÷ V",
+      "body": "The amount of solute, the volume and the concentration are linked by one equation:\n\n**concentration (mol/dm³) = amount (mol) ÷ volume (dm³)**, or c = n ÷ V\n\nRearranged: n = c × V and V = n ÷ c. The volume must be in dm³. Many laboratory volumes are in cm³, so convert first by dividing by 1000: 250 cm³ = 0.250 dm³ and 25.0 cm³ = 0.0250 dm³.\n\nFor example, 0.050 mol of solute in 250 cm³ of solution has a concentration of 0.050 ÷ 0.250 = 0.20 mol/dm³. The same equation in the form n = c × V is the one you use all the time in titrations: 25.0 cm³ of a 0.10 mol/dm³ solution contains 0.10 × 0.0250 = 0.0025 mol."
+    },
+    {
+      "heading": "Converting between g/dm³ and mol/dm³",
+      "body": "A concentration in g/dm³ and one in mol/dm³ describe the same solution in two ways, and the molar mass links them because mass = moles × Mr.\n\n- **g/dm³ ÷ Mr = mol/dm³**\n- **mol/dm³ × Mr = g/dm³**\n\nIf a solution of sodium hydroxide contains 20 g/dm³, then because Mr(NaOH) = 40 its concentration is 20 ÷ 40 = 0.50 mol/dm³. If you cannot remember which way round it goes, use common sense: a mole of anything with an Mr above 1 weighs more than 1 g, so the number in g/dm³ is always larger than the number in mol/dm³.\n\nThe concentration in g/dm³ can also be worked out directly as mass of solute ÷ volume of solution in dm³. For example, 4.0 g in 500 cm³ is 4.0 ÷ 0.500 = 8.0 g/dm³."
+    },
+    {
+      "heading": "Dilution",
+      "body": "When water is added to a solution the volume gets larger, but the amount of solute does not change. The same number of moles is simply spread through a bigger volume, so the concentration falls. Because the moles stay the same:\n\n**c₁ × V₁ = c₂ × V₂**\n\nwhere 1 refers to the original solution and 2 to the diluted solution. The two volumes can be in cm³ as long as both are in the same unit, because the conversion factor cancels. If 25.0 cm³ of 2.0 mol/dm³ solution is diluted to a final volume of 250 cm³, then c₂ = (2.0 × 25.0) ÷ 250 = 0.20 mol/dm³: the volume increased tenfold, so the concentration fell to one tenth.\n\nBe careful with the wording. \"Diluted to 250 cm³\" means the final volume is 250 cm³, so 225 cm³ of water was added. \"250 cm³ of water was added\" would make a final volume of 275 cm³."
+    },
+    {
+      "heading": "Making a standard solution",
+      "body": "A **standard solution** is a solution whose concentration is known accurately. It is made by dissolving an accurately weighed mass of solute and making the solution up to an exact volume in a **volumetric flask**, a flask with a single calibration mark on its neck.\n\nThe key steps are: calculate the mass needed (m = c × V × Mr); weigh that mass of solid accurately; dissolve it in a beaker in less distilled water than the final volume, stirring until it has all dissolved; pour the solution into the volumetric flask through a funnel; rinse the beaker, stirring rod and funnel with distilled water and add the rinsings to the flask so that no solute is left behind; add distilled water until the bottom of the meniscus is exactly on the mark, using a dropper for the last few drops; then stopper the flask and invert it several times to mix thoroughly. If the water goes past the mark, the concentration will be lower than intended and the solution has to be made again."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Concentration in mol/dm³ from a mass",
+      "problem": "5.3 g of sodium carbonate, Na₂CO₃, is dissolved in water and made up to 250 cm³. Calculate the concentration in mol/dm³. (Ar: Na = 23, C = 12, O = 16)",
+      "steps": [
+        "Mr of Na₂CO₃ = (2 × 23) + 12 + (3 × 16) = 106",
+        "n = m ÷ Mr = 5.3 ÷ 106 = 0.050 mol",
+        "V = 250 cm³ = 0.250 dm³",
+        "c = n ÷ V = 0.050 ÷ 0.250 = 0.20 mol/dm³"
+      ],
+      "answer": "0.20 mol/dm³"
+    },
+    {
+      "title": "Converting mol/dm³ to g/dm³",
+      "problem": "A solution of sulfuric acid, H₂SO₄, has a concentration of 0.50 mol/dm³. Calculate its concentration in g/dm³. (Ar: H = 1, S = 32, O = 16)",
+      "steps": [
+        "Mr of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98",
+        "g/dm³ = mol/dm³ × Mr = 0.50 × 98",
+        "Concentration = 49 g/dm³"
+      ],
+      "answer": "49 g/dm³"
+    },
+    {
+      "title": "A dilution",
+      "problem": "20.0 cm³ of 1.5 mol/dm³ hydrochloric acid is diluted with water to a final volume of 100 cm³. What is the concentration of the diluted acid?",
+      "steps": [
+        "Moles of HCl = 1.5 × 0.0200 = 0.030 mol, and this does not change on dilution.",
+        "The final volume is 100 cm³ = 0.100 dm³.",
+        "c = 0.030 ÷ 0.100 = 0.30 mol/dm³",
+        "Check: the volume is five times larger, so the concentration is one fifth: 1.5 ÷ 5 = 0.30."
+      ],
+      "answer": "0.30 mol/dm³"
+    }
+  ],
+  "mistakes": [
+    "Using the volume in cm³ in c = n ÷ V. → The volume must be in dm³. Divide cm³ by 1000, or the concentration will be 1000 times too small.",
+    "Mixing up the conversion: multiplying g/dm³ by Mr to get mol/dm³. → mol/dm³ = g/dm³ ÷ Mr. The number of grams per dm³ should be bigger than the number of moles per dm³ when Mr is above 1.",
+    "Saying that adding water to a solution reduces the amount of solute. → The amount (moles) of solute stays the same. It is the concentration that falls, because the same solute is spread through a larger volume.",
+    "Using the volume of water added, rather than the final volume of solution, in a dilution calculation. → The concentration depends on the total volume of the solution after dilution.",
+    "Using \"concentrated\" and \"strong\" as if they meant the same thing. → Concentration is how much solute is dissolved per dm³. A strong acid is one that is fully ionised in water. A solution of a strong acid can be dilute."
+  ],
+  "glossary": [
+    {
+      "term": "concentration",
+      "definition": "The amount of solute dissolved in a given volume of solution, measured in mol/dm³ or g/dm³.",
+      "markScheme": "Say amount (or mass) of solute per unit volume of solution, with the unit. Writing \"how strong it is\" is not credited."
+    },
+    {
+      "term": "solute",
+      "definition": "The substance that is dissolved in a solvent to make a solution.",
+      "markScheme": "Say \"the substance that dissolves\". Do not confuse it with the solvent or the solution."
+    },
+    {
+      "term": "standard solution",
+      "definition": "A solution of accurately known concentration.",
+      "markScheme": "Say \"accurately known concentration\". \"A solution of known strength\" is too vague."
+    },
+    {
+      "term": "dilution",
+      "definition": "Adding solvent to a solution to lower its concentration without changing the amount of solute.",
+      "markScheme": "State that the amount (moles) of solute is unchanged and the volume increases, so the concentration decreases."
+    },
+    {
+      "term": "volumetric flask",
+      "definition": "A flask with one calibration mark that holds an exact volume, used to make standard solutions.",
+      "markScheme": "Mention that it holds an accurate fixed volume when filled to the mark. A beaker or measuring cylinder is not accurate enough for this."
+    }
+  ],
+  "practical": {
+    "title": "Making 250 cm³ of 0.100 mol/dm³ sodium carbonate solution",
+    "steps": [
+      {
+        "do": "Calculate the mass of sodium carbonate needed: 0.100 × 0.250 × 106 = 2.65 g.",
+        "why": "The mass of solute must match the exact concentration and volume that you want."
+      },
+      {
+        "do": "Weigh about 2.65 g of the solid in a weighing bottle, record the mass exactly, tip it into a beaker, then reweigh the empty bottle and find the mass transferred.",
+        "why": "Weighing by difference gives the true mass added, even if a few grains stay in the bottle."
+      },
+      {
+        "do": "Add about 100 cm³ of distilled water to the beaker and stir until all the solid has dissolved.",
+        "why": "The solute must be completely dissolved, and using less than the final volume leaves room to rinse and to add the last drops."
+      },
+      {
+        "do": "Pour the solution through a funnel into a 250 cm³ volumetric flask. Rinse the beaker, stirring rod and funnel with distilled water into the flask.",
+        "why": "Any solution left behind on the glassware would lower the amount of solute in the flask."
+      },
+      {
+        "do": "Add distilled water until it is just below the mark, then add drops until the bottom of the meniscus rests on the mark, viewed at eye level.",
+        "why": "The volume is exact only when the meniscus is on the mark. Going past it would make the solution more dilute than calculated."
+      },
+      {
+        "do": "Fit the stopper and invert the flask several times.",
+        "why": "This mixes the solution so that the concentration is the same all the way through."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "solution-concentration-01",
+      "type": "mcq",
+      "q": "Which solution is the most concentrated?",
+      "options": [
+        "0.50 mol of solute in 2.0 dm³ of solution",
+        "0.20 mol of solute in 500 cm³ of solution",
+        "0.30 mol of solute in 250 cm³ of solution",
+        "0.050 mol of solute in 25.0 cm³ of solution"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Concentration is moles per dm³: 0.25, 0.40, 1.2 and 2.0 mol/dm³ respectively, so the smallest sample, 0.050 mol in 25.0 cm³, is the most concentrated. The 0.50 mol sample holds the most moles but in a large volume, so it is the least concentrated."
+    },
+    {
+      "id": "solution-concentration-02",
+      "type": "mcq",
+      "q": "A solution of sodium hydroxide contains 20 g/dm³. What is its concentration in mol/dm³? (Ar: Na = 23, O = 16, H = 1)",
+      "options": [
+        "800 mol/dm³",
+        "2.0 mol/dm³",
+        "0.50 mol/dm³",
+        "20 mol/dm³"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Mr of NaOH is 40, so mol/dm³ = 20 ÷ 40 = 0.50. Choosing 800 multiplies by Mr, 2.0 divides Mr by the mass, and 20 forgets to convert at all."
+    },
+    {
+      "id": "solution-concentration-03",
+      "type": "mcq",
+      "q": "25.0 cm³ of 0.80 mol/dm³ hydrochloric acid is diluted with water to a final volume of 100 cm³. What is the concentration of the diluted solution?",
+      "options": [
+        "0.16 mol/dm³",
+        "0.20 mol/dm³",
+        "0.80 mol/dm³",
+        "3.2 mol/dm³"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "c₂ = (0.80 × 25.0) ÷ 100 = 0.20 mol/dm³. Choosing 0.16 comes from treating the 100 cm³ as water added to the original 25 cm³, giving 125 cm³. Choosing 3.2 multiplies by 4 instead of dividing."
+    },
+    {
+      "id": "solution-concentration-04",
+      "type": "mcq",
+      "q": "A student makes a standard solution in a 250 cm³ volumetric flask but accidentally adds water until the meniscus is above the mark. How does the concentration compare with the value calculated for the solution?",
+      "options": [
+        "Lower, because the same amount of solute is in a larger volume",
+        "Unchanged, because the amount of solute has not changed",
+        "Higher, because more water has been added",
+        "Lower, because some of the solute has been used up"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The moles of solute are fixed but the volume is greater than 250 cm³, so c = n ÷ V is smaller. Saying it is unchanged forgets that concentration depends on volume as well as on the amount of solute."
+    },
+    {
+      "id": "solution-concentration-05",
+      "type": "numeric",
+      "q": "A solution contains 0.050 mol of solute in 250 cm³ of solution. Calculate its concentration in mol/dm³.",
+      "answer": 0.2,
+      "unit": "mol/dm³",
+      "units": [
+        "mol dm⁻³",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "V = 250 cm³ = 0.250 dm³",
+        "c = n ÷ V = 0.050 ÷ 0.250",
+        "c = 0.20 mol/dm³"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the volume to dm³ first.",
+        "Divide the moles by the volume in dm³."
+      ],
+      "why": "Dividing 0.050 by 250 without converting the volume gives 0.0002, which is 1000 times too small."
+    },
+    {
+      "id": "solution-concentration-06",
+      "type": "numeric",
+      "q": "4.0 g of sodium hydroxide, NaOH, is dissolved in water and made up to 500 cm³. Calculate the concentration of the solution in mol/dm³. (Ar: Na = 23, O = 16, H = 1)",
+      "answer": 0.2,
+      "unit": "mol/dm³",
+      "units": [
+        "mol dm⁻³",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Mr of NaOH = 23 + 16 + 1 = 40",
+        "n = 4.0 ÷ 40 = 0.10 mol",
+        "V = 500 cm³ = 0.500 dm³",
+        "c = 0.10 ÷ 0.500 = 0.20 mol/dm³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the moles of NaOH first.",
+        "Change the volume to dm³ before dividing."
+      ],
+      "why": "First convert the mass to moles, then divide by the volume in dm³. The concentration in g/dm³ would be 8.0, which is 40 times the value in mol/dm³."
+    },
+    {
+      "id": "solution-concentration-07",
+      "type": "numeric",
+      "q": "Calculate the mass of sodium carbonate, Na₂CO₃, needed to make 250 cm³ of a solution of concentration 0.100 mol/dm³. (Ar: Na = 23, C = 12, O = 16)",
+      "answer": 2.65,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = c × V = 0.100 × 0.250 = 0.0250 mol",
+        "Mr of Na₂CO₃ = (2 × 23) + 12 + (3 × 16) = 106",
+        "m = n × Mr = 0.0250 × 106 = 2.65 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use n = c × V with V in dm³.",
+        "Convert the moles to a mass using the Mr."
+      ],
+      "why": "The route is concentration and volume → moles → mass. This is the calculation done before weighing out a solid to make a standard solution."
+    },
+    {
+      "id": "solution-concentration-08",
+      "type": "numeric",
+      "q": "25.0 cm³ of 1.60 mol/dm³ potassium hydroxide, KOH, is diluted with water to a final volume of 200 cm³. Calculate the concentration of the diluted solution in g/dm³. (Ar: K = 39, O = 16, H = 1)",
+      "answer": 11.2,
+      "unit": "g/dm³",
+      "units": [
+        "g dm⁻³",
+        "g/dm3"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "c₂ = (1.60 × 25.0) ÷ 200 = 0.200 mol/dm³",
+        "Mr of KOH = 39 + 16 + 1 = 56",
+        "g/dm³ = 0.200 × 56 = 11.2 g/dm³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the new concentration in mol/dm³ using c₁V₁ = c₂V₂.",
+        "Then multiply by the Mr to convert to g/dm³."
+      ],
+      "why": "Two steps are needed: dilute (the volume increases eightfold, so the concentration falls to one eighth, 0.200 mol/dm³) and then convert to g/dm³ using the Mr of 56."
+    },
+    {
+      "id": "solution-concentration-09",
+      "type": "numeric",
+      "q": "What volume of water must be added to 50 cm³ of 2.0 mol/dm³ hydrochloric acid to make a solution of concentration 0.50 mol/dm³? Give your answer in cm³.",
+      "answer": 150,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "c₁V₁ = c₂V₂, so V₂ = (2.0 × 50) ÷ 0.50 = 200 cm³",
+        "This is the final volume.",
+        "Water added = 200 − 50 = 150 cm³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the final volume of the diluted solution.",
+        "The volume of water added is the final volume minus the starting volume."
+      ],
+      "why": "The calculation gives the final volume, 200 cm³, not the volume of water. Subtracting the 50 cm³ of acid you started with gives the water to add. Answering 200 cm³ is the common slip."
+    },
+    {
+      "id": "solution-concentration-10",
+      "type": "short",
+      "q": "Outline how to make exactly 250 cm³ of a standard solution of sodium carbonate from the solid, once the mass needed has been calculated.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Weigh the calculated mass of solid accurately (using a balance, for example by difference with a weighing bottle).",
+          "any": [
+            "weigh",
+            "balance",
+            "accurately"
+          ]
+        },
+        {
+          "text": "Dissolve it in distilled water in a beaker, using less than 250 cm³ of water and stirring.",
+          "any": [
+            "dissolve",
+            "beaker",
+            "stir"
+          ]
+        },
+        {
+          "text": "Transfer to a 250 cm³ volumetric flask and rinse the beaker and funnel into the flask.",
+          "any": [
+            "volumetric flask",
+            "rinse",
+            "transfer",
+            "funnel"
+          ]
+        },
+        {
+          "text": "Fill with distilled water to the mark (bottom of meniscus on the line), then stopper and invert to mix.",
+          "any": [
+            "mark",
+            "meniscus",
+            "invert",
+            "stopper",
+            "mix"
+          ]
+        }
+      ],
+      "model": "Weigh the calculated mass of sodium carbonate accurately and dissolve it in less than 250 cm³ of distilled water in a beaker. Pour the solution into a 250 cm³ volumetric flask through a funnel and rinse the beaker and funnel into the flask. Add distilled water until the bottom of the meniscus is on the mark, then stopper the flask and invert it several times to mix.",
+      "command": "outline",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Each stage protects the accuracy: accurate weighing, complete dissolving, no loss of solute by rinsing, and an exact final volume. Making up to the mark in a beaker or measuring cylinder would not be accurate enough."
+    },
+    {
+      "id": "solution-concentration-11",
+      "type": "short",
+      "q": "A student says that adding water to a solution of sodium chloride removes some of the sodium chloride from it. Explain why the student is wrong and state what does change.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The amount (moles or mass) of sodium chloride stays the same, because water does not remove solute.",
+          "any": [
+            "same amount",
+            "unchanged",
+            "stays the same",
+            "same number of moles",
+            "same mass",
+            "does not change",
+            "doesn't change"
+          ]
+        },
+        {
+          "text": "The volume of the solution increases, so the concentration decreases.",
+          "any": [
+            "volume increases",
+            "larger volume",
+            "more volume",
+            "concentration decreases",
+            "concentration falls",
+            "less concentrated",
+            "more dilute",
+            "diluted"
+          ]
+        }
+      ],
+      "model": "The amount of sodium chloride in the solution stays the same because water does not remove any solute. The same amount is now spread through a larger volume, so the solution is more dilute and its concentration is lower.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Dilution changes the volume and the concentration but not the number of moles of solute. This is why c₁V₁ = c₂V₂ works."
+    }
+  ]
+}

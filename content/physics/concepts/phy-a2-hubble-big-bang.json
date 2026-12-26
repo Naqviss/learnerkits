@@ -1,0 +1,354 @@
+{
+  "id": "phy-a2-hubble-big-bang",
+  "title": "Redshift, Hubble's law and the Big Bang",
+  "level": "a2",
+  "summary": "Use Doppler redshift and Hubble's law to find recession speeds, distances and an estimate of the age of the Universe, and describe the evidence for the Big Bang, the cosmological principle and the existence of dark matter and dark energy.",
+  "sections": [
+    {
+      "heading": "Redshift",
+      "body": "When a source of waves moves away from an observer, the wavelengths that arrive are stretched. For light this is called **redshift**, because the visible lines shift towards the red end of the spectrum. Astronomers recognise the pattern of lines of hydrogen, calcium and other elements in the light of a distant galaxy, and measure how far each line has moved from the wavelength measured in the laboratory.\n\nThe redshift z is the fractional change in wavelength:\n\n**z = Δλ ÷ λ = (λ observed − λ emitted) ÷ λ emitted**\n\nFor speeds much less than the speed of light, the Doppler effect gives\n\n**z ≈ v ÷ c**\n\nso the recession speed is v = z c. A line emitted at 500.0 nm and received at 503.5 nm has z = 3.5 ÷ 500.0 = 0.0070 and the source recedes at 0.0070 × 3.00 × 10⁸ = 2.1 × 10⁶ m s⁻¹. The approximation breaks down when the speed is a large fraction of c (when z is no longer small, say above about 0.1), and for very distant galaxies the redshift is better understood as the stretching of the space the light has crossed than as a speed through space, but for the calculations here v = z c is the working rule."
+    },
+    {
+      "heading": "Hubble's law",
+      "body": "In the 1920s, Edwin Hubble found that almost every galaxy outside our own local group has a redshift, and that the more distant the galaxy, the greater its redshift. The relationship, **Hubble's law**, is\n\n**v = H₀ d**\n\nwhere v is the recession speed, d is the distance to the galaxy and H₀ is the **Hubble constant**. A graph of v against d is a straight line through the origin whose gradient is H₀. The commonly used value is about 70 km s⁻¹ Mpc⁻¹, meaning that a galaxy 1 Mpc away recedes at 70 km s⁻¹ and one 100 Mpc away recedes at 7000 km s⁻¹. Different methods give values between roughly 67 and 74 km s⁻¹ Mpc⁻¹.\n\nThe law has a practical use. For galaxies too distant to contain any observable standard candle, the redshift can be measured easily from the spectrum, and the distance follows from d = v ÷ H₀ = z c ÷ H₀. This gives the final rung of the distance ladder. The units need care: 1 Mpc = 3.09 × 10²² m = 3.09 × 10¹⁹ km, so H₀ = 70 km s⁻¹ Mpc⁻¹ is 70 ÷ (3.09 × 10¹⁹) = 2.3 × 10⁻¹⁸ s⁻¹ when the distance units are cancelled."
+    },
+    {
+      "heading": "An expanding Universe and the Big Bang",
+      "body": "Hubble's law does not mean that the Earth is at the centre. It shows that space itself is expanding. Think of dots drawn on a balloon that is being blown up: from any one dot every other dot moves away, and the dots twice as far away recede twice as fast, because there is twice as much stretching space between them. Galaxies, solar systems and atoms are held together by forces and do not themselves grow; it is the space between the clusters of galaxies that stretches.\n\nIf the Universe is expanding now, it was smaller in the past. Running the expansion backwards, all of the matter and energy was once in a tiny, extremely hot and dense state. The **Big Bang** is the name for the rapid expansion from that state. It was not an explosion into empty space, because space itself came into being and expanded with it.\n\nAn estimate of the time since then comes from Hubble's law. If a galaxy has always moved at its present speed v, the time taken to reach its present distance d is t = d ÷ v = 1 ÷ H₀. For H₀ = 70 km s⁻¹ Mpc⁻¹ that is 4.4 × 10¹⁷ s, or 1.4 × 10¹⁰ years, about 14 billion years. The measured age is 13.8 billion years. The close match is partly luck, because the expansion has not been at a constant speed, so 1 ÷ H₀ is only an estimate."
+    },
+    {
+      "heading": "Evidence for the Big Bang",
+      "body": "Three observations support the Big Bang model.\n\n- **The expansion itself.** The redshift of distant galaxies and Hubble's law show the Universe is expanding, which is what the Big Bang predicts.\n- **The cosmic microwave background (CMB).** Radiation reaches the Earth from every direction with the spectrum of a black body at 2.7 K, peaking at a wavelength of about 1 mm in the microwave region. In the model, the early Universe was filled with hot radiation. About 380 000 years after the Big Bang, the Universe cooled enough for atoms to form and the radiation was released at a temperature of about 3000 K. Since then the expansion has stretched its wavelengths by a factor of about 1100, so it is now seen as microwaves. The CMB is almost uniform, with tiny variations of about one part in 100 000.\n- **The abundance of hydrogen and helium.** In the first few minutes the Universe was hot enough for nuclear fusion. The model predicts that this produced about three-quarters hydrogen and one-quarter helium by mass, with traces of other light nuclei. That is what is observed in the oldest gas clouds. Stars could not have made so much helium in the time available.\n\nAn older rival, the steady-state model, had no way of explaining the CMB or the helium abundance, which is why it was abandoned."
+    },
+    {
+      "heading": "The cosmological principle, dark matter and uncertainty",
+      "body": "The **cosmological principle** states that, on a large enough scale (over hundreds of megaparsecs), the Universe is homogeneous, meaning it has the same average density everywhere, and isotropic, meaning it looks the same in every direction. It means that no galaxy is special. An observer in any galaxy sees the same Hubble law, and the Earth is not at the centre of the expansion.\n\nTwo discoveries show that ordinary matter is a small part of what exists. Stars at the outer edges of spiral galaxies orbit faster than the gravity of the visible matter allows, and light from distant objects is bent by more mass than can be seen. Both indicate **dark matter**, which exerts gravity but does not emit or absorb light. In addition, distant type Ia supernovae are fainter than expected, showing that the expansion is speeding up. The cause is called **dark energy**. Current estimates give about 5% ordinary matter, 27% dark matter and 68% dark energy, and what dark matter and dark energy are remains unknown.\n\nThe numbers in this concept have uncertainties. Distances to galaxies rely on the standard-candle ladder, so any error in the calibration carries into H₀. Nearby galaxies also have their own random motions that can hide the expansion; Andromeda is moving towards us. Redshifts are measured much more accurately than distances, so almost all the uncertainty in H₀ comes from the distances. The age 1 ÷ H₀ inherits the uncertainty in H₀ and also ignores the changing rate of expansion."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Distance from a redshift",
+      "problem": "The hydrogen line that has a wavelength of 656.3 nm in the laboratory is observed at 666.8 nm in the light from a galaxy. Calculate the recession speed of the galaxy and its distance. (c = 3.00 × 10⁸ m s⁻¹; H₀ = 70 km s⁻¹ Mpc⁻¹)",
+      "steps": [
+        "Δλ = 666.8 − 656.3 = 10.5 nm",
+        "z = Δλ ÷ λ = 10.5 ÷ 656.3 = 0.0160",
+        "v = z c = 0.0160 × 3.00 × 10⁸ = 4.8 × 10⁶ m s⁻¹ = 4800 km s⁻¹",
+        "d = v ÷ H₀ = 4800 ÷ 70 = 69 Mpc"
+      ],
+      "answer": "v = 4800 km s⁻¹ and d = 69 Mpc"
+    },
+    {
+      "title": "The age of the Universe from the Hubble constant",
+      "problem": "Use H₀ = 70 km s⁻¹ Mpc⁻¹ to estimate the age of the Universe in years. (1 Mpc = 3.09 × 10¹⁹ km; 1 year = 3.16 × 10⁷ s)",
+      "steps": [
+        "Age ≈ 1 ÷ H₀",
+        "Cancel the distance units: H₀ = 70 ÷ (3.09 × 10¹⁹) s⁻¹ = 2.27 × 10⁻¹⁸ s⁻¹",
+        "1 ÷ H₀ = 3.09 × 10¹⁹ ÷ 70 = 4.41 × 10¹⁷ s",
+        "In years: 4.41 × 10¹⁷ ÷ 3.16 × 10⁷ = 1.40 × 10¹⁰ years"
+      ],
+      "answer": "About 1.4 × 10¹⁰ years, 14 billion years"
+    }
+  ],
+  "mistakes": [
+    "Using the observed wavelength as the divisor, or leaving out the subtraction, in z = Δλ ÷ λ. → z is the shift (observed minus emitted) divided by the emitted (laboratory) wavelength. Check that z is small, such as 0.01, for a galaxy a few tens of megaparsecs away.",
+    "All galaxies move away from us, so the Earth must be at the centre of the Universe. → Space is expanding everywhere. An observer in any other galaxy would also see all the other galaxies receding with speeds proportional to their distances.",
+    "Mixing up the units of H₀. → H₀ is in km s⁻¹ Mpc⁻¹. Multiply by a distance in Mpc to get a speed in km s⁻¹. To find the age as 1 ÷ H₀, convert the Mpc to km first so that the distance units cancel and you get seconds.",
+    "The Big Bang was an explosion at a point in space and the galaxies are flying out from the centre. → There is no centre. Space itself expanded, and the Big Bang was the beginning of that expansion everywhere at once.",
+    "The CMB is leftover heat from the Big Bang, so it is hotter in the direction where the Big Bang happened. → The CMB reaches us from all directions at almost the same temperature, 2.7 K. It shows that the early Universe was hot and uniform, not that it has a special direction."
+  ],
+  "glossary": [
+    {
+      "term": "redshift (z)",
+      "definition": "The fractional increase in the wavelength of light from a receding source: z = Δλ ÷ λ, which is approximately v ÷ c for speeds much less than c.",
+      "markScheme": "Give z = Δλ ÷ λ with the change in wavelength relative to the emitted wavelength. Say that the source is moving away (or space is expanding)."
+    },
+    {
+      "term": "Hubble constant (H₀)",
+      "definition": "The constant of proportionality in Hubble's law, v = H₀ d, about 70 km s⁻¹ Mpc⁻¹: the speed of recession of a galaxy per megaparsec of distance.",
+      "markScheme": "State the speed per unit distance with its unit, km s⁻¹ Mpc⁻¹. The gradient of the graph of v against d is also accepted."
+    },
+    {
+      "term": "Hubble's law",
+      "definition": "The recession speed of a distant galaxy is directly proportional to its distance from the observer.",
+      "markScheme": "Use \"directly proportional\" and state that it is the speed of recession (not just speed). v = H₀ d alone earns the mark if the symbols are defined."
+    },
+    {
+      "term": "cosmic microwave background",
+      "definition": "Radiation reaching the Earth from all directions with a black-body spectrum at about 2.7 K: the cooled remains of the radiation released when the Universe became transparent, about 380 000 years after the Big Bang.",
+      "markScheme": "Say microwave radiation from all directions and link it to the early hot Universe. \"Radiation from the Big Bang\" with no mention of its cooling or its uniformity is only part of the mark."
+    },
+    {
+      "term": "cosmological principle",
+      "definition": "On a large scale the Universe is homogeneous and isotropic: it has the same average properties at every place and in every direction, so no place is special.",
+      "markScheme": "Give both homogeneous (same everywhere) and isotropic (same in all directions) in your own words."
+    },
+    {
+      "term": "dark matter",
+      "definition": "Matter that exerts gravitational forces but does not emit or absorb electromagnetic radiation, inferred from the rotation of galaxies and the bending of light.",
+      "markScheme": "Mention gravitational effects and no (detectable) light emission. State the evidence, such as galaxy rotation curves, if asked."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-hubble-big-bang-01",
+      "type": "mcq",
+      "q": "The spectral lines in the light from distant galaxies are shifted towards longer wavelengths. What does this show?",
+      "options": [
+        "The galaxies are moving away from us, as expected in an expanding Universe",
+        "The galaxies are moving towards us",
+        "The galaxies contain a higher proportion of hydrogen than the Sun",
+        "The Earth is at the centre of the Universe because every galaxy moves away from it"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A shift to longer wavelengths (redshift) means the source is receding. The last option is the tempting error: in an expanding Universe every observer sees the same recession, so the Earth has no special position."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-02",
+      "type": "mcq",
+      "q": "What is the origin of the cosmic microwave background radiation?",
+      "options": [
+        "Radiation emitted by the first stars, shifted into the microwave region by absorption in dust",
+        "Radiation coming from the centre of the Universe, the point where the Big Bang took place",
+        "Radiation released when atoms formed and the Universe became transparent, since stretched into the microwave region",
+        "Heat radiated by all the galaxies we can see today, added together and spread across the sky"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The CMB is the cooled afterglow of the hot early Universe, about 380 000 years after the Big Bang, and it comes from all directions. There is no centre of the Universe that radiation could come from, and the galaxies are not hot enough to produce a 2.7 K black-body spectrum."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-03",
+      "type": "mcq",
+      "q": "Why is 1 ÷ H₀ only an estimate of the age of the Universe?",
+      "options": [
+        "1 ÷ H₀ has the units of distance, so it cannot be a time and only gives a size for the Universe",
+        "It assumes the galaxies have always moved apart at their present speeds, but the expansion rate has changed",
+        "Redshifts cannot be measured, so the speeds of the galaxies are not known and no age can be found",
+        "The Universe has no beginning in the Big Bang model, so it has no age that could be estimated at all"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The estimate t = d ÷ v = 1 ÷ H₀ is exact only for a constant speed. In reality gravity slowed the expansion and later dark energy sped it up, so the true age differs. Redshifts are in fact measured very accurately, and 1 ÷ H₀ becomes a time once the distance units cancel; the real problem is the assumption of constant speed."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-04",
+      "type": "numeric",
+      "q": "A spectral line of wavelength 500.0 nm in the laboratory is observed at 503.5 nm in the light from a galaxy. Calculate the speed at which the galaxy is receding. (c = 3.00 × 10⁸ m s⁻¹) Give your answer in standard form.",
+      "answer": 2100000.0,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "z = Δλ ÷ λ = (503.5 − 500.0) ÷ 500.0 = 0.0070",
+        "v = z c = 0.0070 × 3.00 × 10⁸",
+        "v = 2.1 × 10⁶ m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the change in wavelength first.",
+        "For small speeds, z = v ÷ c."
+      ],
+      "why": "z = 3.5 ÷ 500.0 = 0.0070. The speed is z c. Dividing by the observed wavelength instead of the emitted one makes only a small difference here, but it is not the definition."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-05",
+      "type": "numeric",
+      "q": "A galaxy is 120 Mpc from the Earth. Use H₀ = 70 km s⁻¹ Mpc⁻¹ to calculate its recession speed in km s⁻¹.",
+      "answer": 8400,
+      "unit": "km s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "v = H₀ d",
+        "v = 70 × 120",
+        "v = 8400 km s⁻¹"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use Hubble's law, v = H₀ d."
+      ],
+      "why": "Hubble's law multiplies the distance in megaparsecs by the Hubble constant. No unit conversion is needed because the units of H₀ already contain Mpc."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-06",
+      "type": "numeric",
+      "q": "The Hubble constant is 72 km s⁻¹ Mpc⁻¹. Estimate the age of the Universe in years as 1 ÷ H₀. (1 Mpc = 3.09 × 10¹⁹ km; 1 year = 3.16 × 10⁷ s) Give your answer in standard form.",
+      "answer": 13581223628.691984,
+      "unit": "years",
+      "units": [
+        "yr",
+        "a"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Age ≈ 1 ÷ H₀ with the distance units cancelled",
+        "1 ÷ H₀ = 3.09 × 10¹⁹ ÷ 72 = 4.29 × 10¹⁷ s",
+        "Age = 4.29 × 10¹⁷ ÷ 3.16 × 10⁷ = 1.36 × 10¹⁰ years"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert Mpc to km so that km cancels in H₀.",
+        "1 ÷ H₀ is then in seconds.",
+        "Divide by the number of seconds in a year."
+      ],
+      "why": "Expressing 1 Mpc in kilometres lets the units of H₀ cancel leaving seconds, which are then converted to years. The answer is about 13.6 billion years. Dividing 72 by 3.09 × 10¹⁹ gives H₀ in s⁻¹, which must then be inverted."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-07",
+      "type": "numeric",
+      "q": "The hydrogen line of wavelength 434.0 nm in the laboratory is observed at 441.8 nm in the light from a galaxy. Use H₀ = 70 km s⁻¹ Mpc⁻¹ and c = 3.00 × 10⁸ m s⁻¹ to calculate the distance to the galaxy in megaparsecs.",
+      "answer": 77.02435813034901,
+      "unit": "Mpc",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Δλ = 441.8 − 434.0 = 7.8 nm",
+        "z = 7.8 ÷ 434.0 = 0.01797",
+        "v = z c = 0.01797 × 3.00 × 10⁸ = 5.39 × 10⁶ m s⁻¹ = 5392 km s⁻¹",
+        "d = v ÷ H₀ = 5392 ÷ 70 = 77 Mpc"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find z from the two wavelengths.",
+        "Convert z into a speed.",
+        "The speed has to be in km s⁻¹ before using H₀ in km s⁻¹ Mpc⁻¹."
+      ],
+      "why": "Three steps link the spectrum to a distance: the redshift, the speed, then Hubble's law. The speed must be in km s⁻¹ to match the units of H₀; leaving it in m s⁻¹ gives a distance 1000 times too large."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-08",
+      "type": "numeric",
+      "q": "The cosmic microwave background has a black-body spectrum that peaks at a wavelength of 1.06 mm. Use Wien's law to calculate its temperature. (Wien constant = 2.90 × 10⁻³ m K)",
+      "answer": 2.7358490566037736,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λmax T = 2.90 × 10⁻³ m K",
+        "T = 2.90 × 10⁻³ ÷ (1.06 × 10⁻³)",
+        "T = 2.74 K"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the wavelength to metres.",
+        "Use λmax T = constant."
+      ],
+      "why": "Convert 1.06 mm to 1.06 × 10⁻³ m, then divide. The result, about 2.7 K, is the temperature of the CMB today, far below the 3000 K at which the radiation was released."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-09",
+      "type": "short",
+      "q": "Give three pieces of evidence that support the Big Bang model of the Universe.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The redshift of distant galaxies, increasing with distance (Hubble's law), shows the Universe is expanding.",
+          "any": [
+            "redshift",
+            "hubble",
+            "universe is expanding",
+            "expanding universe",
+            "galaxies moving away",
+            "receding"
+          ]
+        },
+        {
+          "text": "The cosmic microwave background: black-body radiation at 2.7 K from all directions, the cooled radiation of the hot early Universe.",
+          "any": [
+            "microwave",
+            "cmb",
+            "2.7",
+            "background radiation",
+            "black-body",
+            "black body"
+          ]
+        },
+        {
+          "text": "The observed proportions of hydrogen and helium (about 75% and 25% by mass) agree with fusion in the first minutes.",
+          "any": [
+            "helium",
+            "abundance",
+            "75%",
+            "25%",
+            "nucleosynthesis",
+            "proportions of hydrogen"
+          ]
+        }
+      ],
+      "model": "The redshift of distant galaxies, increasing in proportion to distance, shows that the Universe is expanding. The cosmic microwave background is the cooled radiation from the hot early Universe, seen from every direction as a 2.7 K black body spectrum. The observed abundance of about 75% hydrogen and 25% helium by mass agrees with the prediction for fusion in the first few minutes.",
+      "command": "give",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark each for three different pieces of evidence. Repeating the expansion in different words (for example \"galaxies are moving apart\" and \"Hubble's law\") counts once."
+    },
+    {
+      "id": "phy-a2-hubble-big-bang-10",
+      "type": "short",
+      "q": "Explain why observers in every galaxy would find that the other galaxies recede from them with speeds proportional to distance, so the Earth is not at the centre of the Universe.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Space itself is expanding uniformly (stretching everywhere), so the distance between any two galaxies grows.",
+          "any": [
+            "space itself",
+            "space is expanding",
+            "stretch",
+            "balloon",
+            "expanding uniformly",
+            "expands everywhere"
+          ]
+        },
+        {
+          "text": "More distant galaxies have more space between them and the observer to stretch, so they recede faster: speed is proportional to distance for every observer.",
+          "any": [
+            "more space",
+            "twice as far",
+            "twice as much space",
+            "twice as fast",
+            "recede faster"
+          ]
+        },
+        {
+          "text": "On a large scale the Universe looks the same from everywhere (homogeneous and isotropic: the cosmological principle), so there is no centre or special place.",
+          "any": [
+            "cosmological principle",
+            "homogeneous",
+            "isotropic",
+            "no centre",
+            "no center",
+            "same from every",
+            "no special"
+          ]
+        }
+      ],
+      "model": "The expansion is that of space itself, which stretches uniformly everywhere, so every pair of galaxies moves apart. A galaxy twice as far away has twice as much space between it and the observer to stretch, so it recedes twice as fast, and this is true from the viewpoint of every galaxy. This is the cosmological principle: the Universe is the same everywhere on a large scale, so the Earth has no special position and there is no centre.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The key is that the expansion is of space and looks the same from anywhere. Answers that say the galaxies are \"flying out of a central explosion\" lose the marks."
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "id": "phy-as-electric-current-drift",
+  "title": "Electric current and charge carriers",
+  "level": "as",
+  "summary": "Describe current as the flow of charge, use I = ΔQ ÷ Δt and I = nAvq, and compare conductors, semiconductors and insulators through the number of charge carriers.",
+  "sections": [
+    {
+      "heading": "Charge and current",
+      "body": "Electric charge comes in lumps. The smallest charge you can isolate is the charge on one proton or one electron, the **elementary charge** e = 1.60 × 10⁻¹⁹ C. Every charge you can build up on an object is a whole-number multiple of e: a rod that has lost 3 electrons carries +3e. Quarks carry fractions of e, but they are never found alone. Because e is so small, even a tiny everyday current involves a huge number of carriers.\n\nThe unit of charge is the **coulomb (C)**. Current is the rate of flow of charge past a point:\n\n**I = ΔQ ÷ Δt**, which for a steady current is **Q = I × t**\n\nThe **ampere (A)** is the SI base unit, and the coulomb is built from it: one coulomb is the charge that passes a point in one second when the current is one ampere, so 1 C = 1 A s. A current of 1 A is large in particle terms. It is 1 ÷ (1.60 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons passing every second.\n\nBefore the electron was discovered, current was defined as the direction in which positive charge would move: out of the positive terminal of a cell, round the circuit and back into the negative terminal. This is **conventional current**, and every circuit rule and diagram uses it. In a metal the carriers are electrons, which drift the opposite way, from negative to positive. Both pictures describe the same effect, so you keep conventional current for the direction of I and remember that for electrons the carriers move against it. An ammeter must be placed in series so that the whole current passes through it."
+    },
+    {
+      "heading": "Charge carriers and I = nAvq",
+      "body": "A current needs charge carriers that are free to move. In a metal these are the conduction electrons, which have been released from the metal atoms and wander through the lattice of positive ions. Without a p.d. they move randomly at around 10⁶ m s⁻¹, so there is no net flow. When a p.d. is applied, an electric field acts along the wire and gives every electron a small extra push along the wire. Between collisions with the vibrating ions each electron is accelerated, and the result is a very slow net movement superimposed on the random motion: the **drift speed v**.\n\nYou can link the drift speed to the current. Take a conductor of cross-sectional area A that has n free carriers in every cubic metre, each with charge q. Now consider time Δt:\n\n- carriers move a distance v × Δt along the wire\n- the carriers that pass a given cross-section in that time are those in a length v × Δt, a volume A × v × Δt\n- the number of carriers in that volume is n × A × v × Δt\n- the charge on them is ΔQ = n A v Δt × q\n\nDividing by Δt gives the key result:\n\n**I = n A v q**\n\nHere n is the **number density** of charge carriers (carriers per m³, unit m⁻³), A is the cross-sectional area in m², v is the mean drift speed in m s⁻¹ and q is the charge on each carrier in C (for electrons, q = e). A unit check helps: m⁻³ × m² × m s⁻¹ × C = C s⁻¹, which is an ampere. You can rearrange it for any quantity, for example v = I ÷ (n A q) or n = I ÷ (A v q).\n\nCopper has about one free electron per atom, which gives n ≈ 8.5 × 10²⁸ m⁻³. Put that into the equation for a 1 mm² wire carrying 2 A and v comes out at about 0.15 mm s⁻¹. That is slower than a snail. It surprises people, because a lamp lights the instant you close the switch. The reason is that the wire is already full of free electrons. Closing the switch sets up the electric field along the whole circuit at close to the speed of light, so every electron starts drifting at once. The lamp does not wait for electrons to arrive from the cell."
+    },
+    {
+      "heading": "Conductors, semiconductors and insulators",
+      "body": "The equation I = nAvq explains the differences between materials. For the same wire dimensions and the same p.d., the current depends mainly on how many free carriers there are.\n\n- **Metals** (conductors) have a very large number density, of order 10²⁸ to 10²⁹ m⁻³. They conduct well, and their carriers need only a tiny drift speed to carry a large current.\n- **Semiconductors** such as silicon and germanium have far fewer free carriers: pure silicon at room temperature has about 10¹⁶ m⁻³, many orders of magnitude fewer than a metal. Their number density rises sharply with temperature, because heating releases more carriers, so their resistance falls as they warm. Adding small amounts of impurity (doping) raises n too. This is why thermistors and light-dependent resistors are made from semiconductors.\n- **Insulators** have almost no free carriers, so the current is negligible even with a large p.d.\n\nBecause the equation links the quantities, you can compare situations quickly. If the same current passes through the same material in two wires, then n and q are the same and v is inversely proportional to A: halve the area and the drift speed doubles. The thin filament of a lamp has a faster drift speed than the thick supply wires in series with it, even though the current is identical. In the same way, a semiconductor with a much smaller n than a metal needs a much greater drift speed to carry the same current, which is one reason semiconductor currents are usually small.\n\nThe same material at different temperatures also tells a story. In a metal n barely changes when it is heated, but the ions vibrate more and the drift speed for a given p.d. falls. In a semiconductor, n grows so quickly that the extra carriers outweigh everything else."
+    },
+    {
+      "heading": "Current in series and parallel circuits",
+      "body": "Charge is never created or destroyed in a circuit, and it does not pile up at any point when the current is steady. Two practical rules follow.\n\n- In a **series** circuit, the current is the same at every point. A lamp does not use up current: the same number of electrons leave it each second as enter it. What the lamp transfers is energy, not charge.\n- At a **junction**, the total current entering equals the total current leaving. In parallel branches, the current from the source splits and the branch currents add up to the total. If 3.0 A reaches a junction and 1.2 A goes down one branch, then 1.8 A must go down the other.\n\nThese are two statements of conservation of charge. You will meet the formal version, Kirchhoff's first law, when you solve circuits with several branches."
+    },
+    {
+      "heading": "Working with the equations",
+      "body": "Most mistakes in this topic come from units. Before you substitute, convert everything to SI base units.\n\n- milliamperes and microamperes: 1 mA = 10⁻³ A and 1 µA = 10⁻⁶ A\n- time in minutes or hours: multiply by 60 or 3600 to get seconds\n- area in mm²: multiply by 10⁻⁶ to get m², because 1 mm = 10⁻³ m so 1 mm² = 10⁻⁶ m²\n- a wire gives you a diameter, not a radius: the area is A = π d² ÷ 4 = π r²\n\nTo find how many electrons pass in a time, find the charge first and then divide by e: N = Q ÷ e = I t ÷ e. For the number passing per second, N ÷ t = I ÷ e.\n\nCheck that the answer makes sense. For an ordinary metal wire, a drift speed anywhere near 1 m s⁻¹ would mean an arithmetic slip: it is usually between 10⁻⁵ and 10⁻³ m s⁻¹. Give answers to the same number of significant figures as the least precise data in the question, and always include the unit."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Charge and number of electrons",
+      "problem": "A phone charger passes a steady current of 0.80 A for 25 minutes. Calculate the charge that flows and the number of electrons that pass through the cable in this time. (e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "t = 25 × 60 = 1500 s",
+        "Q = I × t = 0.80 × 1500 = 1200 C",
+        "N = Q ÷ e = 1200 ÷ (1.60 × 10⁻¹⁹)",
+        "N = 7.5 × 10²¹"
+      ],
+      "answer": "Q = 1200 C (1.2 × 10³ C) and N = 7.5 × 10²¹ electrons"
+    },
+    {
+      "title": "Drift speed in a copper wire",
+      "problem": "A copper wire of diameter 1.0 mm carries a current of 2.0 A. Copper has 8.5 × 10²⁸ free electrons per m³. Calculate the drift speed of the electrons. (e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "Radius = 0.50 × 10⁻³ m, so A = π r² = π × (0.50 × 10⁻³)² = 7.85 × 10⁻⁷ m²",
+        "Rearrange I = n A v e to give v = I ÷ (n A e)",
+        "v = 2.0 ÷ (8.5 × 10²⁸ × 7.85 × 10⁻⁷ × 1.60 × 10⁻¹⁹)",
+        "v = 1.9 × 10⁻⁴ m s⁻¹, which is about 0.19 mm s⁻¹"
+      ],
+      "answer": "1.9 × 10⁻⁴ m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "The lamp uses up some of the current, so the current leaving it is smaller than the current entering it. → Charge is conserved, so the same current leaves a component as enters it. The lamp transfers energy, not charge.",
+    "The lamp lights at once because the electrons travel very fast from the cell to the lamp. → The drift speed is of the order of 0.1 mm s⁻¹. The lamp lights at once because the electric field spreads through the whole circuit at close to the speed of light and every free electron already in the wire starts to move together.",
+    "Using the diameter as if it were the radius, or leaving the area in mm², in I = nAvq. → Use A = π d² ÷ 4 and convert to m² (1 mm² = 10⁻⁶ m²). Using d instead of r makes the area four times too big, and the answer for v four times too small.",
+    "Conventional current is the flow of electrons. → Conventional current is the direction positive charge would flow, from the positive terminal round the circuit to the negative one. In a metal the electrons drift the opposite way.",
+    "A thicker wire carrying the same current must have a faster drift speed because it has more charge. → For the same current, v = I ÷ (n A q) is smaller when A is larger, because more carriers share the job. Thin wires have the greater drift speed."
+  ],
+  "glossary": [
+    {
+      "term": "current",
+      "definition": "The rate of flow of charge: I = ΔQ ÷ Δt.",
+      "markScheme": "Say \"rate of flow of charge\". \"Flow of electrons\" or \"flow of charge\" without \"rate\" loses the mark, and so does saying current is a flow of energy."
+    },
+    {
+      "term": "coulomb",
+      "definition": "The charge that passes a point in one second when the current is one ampere.",
+      "markScheme": "Link it to the ampere and to one second: \"charge passing a point per second when current is 1 A\". \"The unit of charge\" alone is not a definition."
+    },
+    {
+      "term": "elementary charge (e)",
+      "definition": "The size of the charge on a proton or electron, 1.60 × 10⁻¹⁹ C. All free charges are whole-number multiples of it.",
+      "markScheme": "Give the value with its unit (1.60 × 10⁻¹⁹ C) and say that charge is quantised. Writing it without the unit, or as 1.6 × 10⁻¹⁹ with no C, may lose the mark."
+    },
+    {
+      "term": "drift speed",
+      "definition": "The average speed at which the free charge carriers move along a conductor in the direction of the electric field.",
+      "markScheme": "Say it is the average (mean) speed along the wire, due to the field. Do not describe it as the speed of the random thermal motion, which is far greater."
+    },
+    {
+      "term": "number density of carriers (n)",
+      "definition": "The number of free charge carriers in each unit volume of a material, measured in m⁻³.",
+      "markScheme": "State \"free charge carriers per unit volume\". \"Number of electrons\" alone does not say per unit volume and loses the mark."
+    },
+    {
+      "term": "conventional current",
+      "definition": "Current taken to flow from the positive terminal of the source to the negative terminal, the direction in which positive charge would move.",
+      "markScheme": "Give the direction as positive to negative round the external circuit. Writing that electrons flow this way is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-electric-current-drift-01",
+      "type": "mcq",
+      "q": "A student charges small oil drops and measures the charge on each one. The elementary charge is e = 1.60 × 10⁻¹⁹ C. Which of these values cannot be the charge on an isolated oil drop?",
+      "options": [
+        "3.20 × 10⁻¹⁹ C",
+        "4.80 × 10⁻¹⁹ C",
+        "2.40 × 10⁻¹⁹ C",
+        "8.00 × 10⁻¹⁹ C"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Free charge is quantised in whole-number multiples of e. 2.40 × 10⁻¹⁹ C is 1.5e, which is not a whole number of electrons. The other values are 2e, 3e and 5e."
+    },
+    {
+      "id": "phy-as-electric-current-drift-02",
+      "type": "mcq",
+      "q": "Which statement about current in a metal wire connected to a cell is correct?",
+      "options": [
+        "Conventional current is in the opposite direction to the drift of the electrons.",
+        "Conventional current is in the same direction as the drift of the electrons.",
+        "The current is smaller at the end of the wire nearer the positive terminal.",
+        "The electrons drift from the positive terminal towards the negative terminal."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Electrons are negative, so they drift from the negative terminal towards the positive one, opposite to conventional current. The current is the same all the way round a series circuit."
+    },
+    {
+      "id": "phy-as-electric-current-drift-03",
+      "type": "mcq",
+      "q": "Two copper wires are joined in series. The second wire has three times the cross-sectional area of the first. The current is steady. How does the drift speed in the second wire compare with that in the first?",
+      "options": [
+        "Three times as great",
+        "The same, because the current is the same",
+        "One ninth of it",
+        "One third of it"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In both wires n, q and I are the same, so from I = nAvq the drift speed v is inversely proportional to A. Three times the area gives one third of the drift speed. Choosing \"three times\" inverts the ratio, and choosing \"the same\" forgets that the area changes even though the current does not."
+    },
+    {
+      "id": "phy-as-electric-current-drift-04",
+      "type": "mcq",
+      "q": "A strip of semiconductor and a strip of copper have the same cross-sectional area and carry the same current. The charge carriers in each have the same magnitude of charge. The semiconductor has far fewer free carriers per unit volume. Which statement is correct?",
+      "options": [
+        "The carriers in the copper have the greater drift speed because copper is a better conductor.",
+        "The carriers in the semiconductor have the greater drift speed.",
+        "The drift speeds are equal because the current is the same.",
+        "The carriers in the semiconductor have the smaller drift speed because there are fewer of them."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "I = nAvq with I, A and q fixed gives v ∝ 1 ÷ n, so fewer carriers per unit volume need a greater drift speed. The tempting answer that copper has the greater drift speed confuses conductivity with drift speed: a good conductor has many carriers, so it needs a smaller drift speed."
+    },
+    {
+      "id": "phy-as-electric-current-drift-05",
+      "type": "numeric",
+      "q": "A torch battery drives a steady current of 0.25 A through a lamp for 3.0 minutes. Calculate the charge that passes through the lamp.",
+      "answer": 45.0,
+      "unit": "C",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Convert the time: t = 3.0 × 60 = 180 s",
+        "Q = I × t = 0.25 × 180",
+        "Q = 45 C"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links charge, current and time?",
+        "Time must be in seconds."
+      ],
+      "why": "Q = I t with t in seconds. Forgetting to change minutes to seconds gives 0.75 C, which is a factor of 60 too small."
+    },
+    {
+      "id": "phy-as-electric-current-drift-06",
+      "type": "numeric",
+      "q": "A current of 3.2 mA flows in a wire. Calculate the number of electrons that pass a point in the wire each second. (e = 1.60 × 10⁻¹⁹ C.) Give your answer in standard form, for example 8.8 × 10¹⁷ or 8.8e17.",
+      "answer": 2e+16,
+      "unit": "s⁻¹",
+      "units": [
+        "per second",
+        "/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = 3.2 mA = 3.2 × 10⁻³ A",
+        "Charge per second = 3.2 × 10⁻³ C",
+        "N per second = I ÷ e = (3.2 × 10⁻³) ÷ (1.60 × 10⁻¹⁹)",
+        "N per second = 2.0 × 10¹⁶ s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the current to amperes first.",
+        "One second of current is I coulombs of charge. How many electrons make up that charge?"
+      ],
+      "why": "Each second I coulombs pass, and each electron carries e, so N = I ÷ e. If 3.2 is used instead of 3.2 × 10⁻³ the answer is 1000 times too big."
+    },
+    {
+      "id": "phy-as-electric-current-drift-07",
+      "type": "numeric",
+      "q": "A copper wire of diameter 1.2 mm carries a steady current of 5.0 A. Copper has 8.5 × 10²⁸ free electrons per m³. Calculate the drift speed of the electrons in mm s⁻¹. (e = 1.60 × 10⁻¹⁹ C)",
+      "answer": 0.325071370694,
+      "unit": "mm s⁻¹",
+      "units": [
+        "mm/s"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Radius = 0.60 mm = 0.60 × 10⁻³ m, so A = π r² = π × (0.60 × 10⁻³)² = 1.13 × 10⁻⁶ m²",
+        "v = I ÷ (n A e) = 5.0 ÷ (8.5 × 10²⁸ × 1.13 × 10⁻⁶ × 1.60 × 10⁻¹⁹)",
+        "v = 3.25 × 10⁻⁴ m s⁻¹",
+        "v = 0.33 mm s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use I = n A v e and make v the subject.",
+        "The wire gives a diameter. Find the radius, then the area in m².",
+        "Convert your answer from m s⁻¹ to mm s⁻¹ by multiplying by 1000."
+      ],
+      "why": "The area comes from the radius, 0.60 mm, not the diameter. Using d in place of r quadruples the area and divides the speed by 4. Drift speeds in metals are a fraction of a millimetre per second."
+    },
+    {
+      "id": "phy-as-electric-current-drift-08",
+      "type": "numeric",
+      "q": "A wire of cross-sectional area 2.5 mm² carries a current of 4.0 A. The charge carriers are electrons with a mean drift speed of 1.2 × 10⁻⁴ m s⁻¹. Calculate the number density of the free electrons in the wire. (e = 1.60 × 10⁻¹⁹ C.) Give your answer in standard form, for example 3.4 × 10²⁷ or 3.4e27.",
+      "answer": 8.33333333333e+28,
+      "unit": "m⁻³",
+      "units": [
+        "per m³",
+        "m-3"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "A = 2.5 mm² = 2.5 × 10⁻⁶ m²",
+        "Rearrange I = n A v e to n = I ÷ (A v e)",
+        "n = 4.0 ÷ (2.5 × 10⁻⁶ × 1.2 × 10⁻⁴ × 1.60 × 10⁻¹⁹)",
+        "n = 8.3 × 10²⁸ m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange I = nAve to make n the subject.",
+        "Convert mm² to m² by multiplying by 10⁻⁶."
+      ],
+      "why": "The conversion of mm² to m² is the step that goes wrong most often. Using 2.5 in place of 2.5 × 10⁻⁶ makes n a million times too small. The result is close to the value for a typical metal."
+    },
+    {
+      "id": "phy-as-electric-current-drift-09",
+      "type": "short",
+      "q": "State what is meant by the coulomb, and write down the equation that links charge, current and time.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One coulomb is the charge that passes a point in one second when the current is one ampere (the charge transferred by a current of 1 A in 1 s).",
+          "any": [
+            "one second",
+            "1 s",
+            "per second",
+            "in a second",
+            "each second",
+            "1 ampere",
+            "one ampere",
+            "1 a"
+          ]
+        },
+        {
+          "text": "Q = I t (or I = ΔQ ÷ Δt).",
+          "any": [
+            "q = i t",
+            "q = it",
+            "i = q",
+            "δq",
+            "q = i × t",
+            "i × t",
+            "q = i",
+            "charge = current"
+          ]
+        }
+      ],
+      "model": "One coulomb is the charge that flows past a point in one second when the current is one ampere. For a steady current, Q = I × t.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two separate ideas: the definition, which needs the ampere and the second, and the equation. \"The unit of charge\" does not define it."
+    },
+    {
+      "id": "phy-as-electric-current-drift-10",
+      "type": "short",
+      "q": "A lamp lights almost at the instant a switch is closed, even though the drift speed of the electrons in the copper wires is only a fraction of a millimetre per second. Explain why.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The wire already contains free electrons all along its length (the carriers do not have to travel from the cell).",
+          "any": [
+            "already",
+            "all along",
+            "throughout",
+            "everywhere",
+            "whole length",
+            "present in the wire",
+            "free electrons in"
+          ]
+        },
+        {
+          "text": "Closing the switch sets up an electric field through the circuit at close to the speed of light, so all the electrons start to drift at the same time.",
+          "any": [
+            "electric field",
+            "field",
+            "speed of light",
+            "same time",
+            "together",
+            "simultaneous",
+            "instant"
+          ]
+        }
+      ],
+      "model": "Free electrons are already present throughout the wires and the lamp filament. When the switch closes, an electric field is set up along the circuit at close to the speed of light, so all of the electrons begin drifting together and the lamp responds at once.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners look for the idea that the carriers are already in the circuit and that the field, not the electrons, travels quickly. The slip is to say the electrons themselves travel quickly."
+    },
+    {
+      "id": "phy-as-electric-current-drift-11",
+      "type": "short",
+      "q": "Two wires of the same metal carry the same current. Wire X has half the diameter of wire Y. Compare the drift speeds of the electrons in the two wires, explaining your answer.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "From I = nAvq, with n, q and I the same, the drift speed is inversely proportional to the cross-sectional area.",
+          "any": [
+            "inversely proportional",
+            "i = navq",
+            "navq",
+            "v ∝ 1/a",
+            "1/a",
+            "area"
+          ]
+        },
+        {
+          "text": "The area is proportional to the diameter squared, so the area of X is one quarter of the area of Y.",
+          "any": [
+            "quarter",
+            "1/4",
+            "0.25",
+            "d²",
+            "diameter squared",
+            "square",
+            "d2"
+          ]
+        },
+        {
+          "text": "Therefore the drift speed in X is four times that in Y.",
+          "any": [
+            "four times",
+            "4 times",
+            "×4",
+            "x4",
+            "4×",
+            "factor of 4",
+            "factor of four",
+            "quadruple"
+          ]
+        }
+      ],
+      "model": "I = nAvq, with n, q and I the same, so v ∝ 1 ÷ A. Since A ∝ d², the area of X is a quarter of that of Y. Therefore the drift speed in X is four times the drift speed in Y.",
+      "command": "compare",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three links in the chain: v ∝ 1 ÷ A, A ∝ d², and the numerical result. Saying \"twice as fast\" comes from forgetting that area depends on diameter squared."
+    }
+  ]
+}

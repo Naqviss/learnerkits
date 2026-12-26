@@ -1,0 +1,356 @@
+{
+  "id": "electron-arrangement-periodic-table",
+  "title": "Electron arrangement and the Periodic Table",
+  "level": "igcse",
+  "summary": "Write the electron arrangement of the first 20 elements and use it to find an element's group and period, explain why noble gases are unreactive, and describe how the table was organised.",
+  "sections": [
+    {
+      "heading": "Electron shells and how to write an arrangement",
+      "body": "The electrons in an atom move around the nucleus in **shells**, also called energy levels. The shell closest to the nucleus has the lowest energy, and electrons always fill the lowest available shell first. Each shell can hold a limited number of electrons:\n\n- the first shell holds up to **2** electrons\n- the second shell holds up to **8** electrons\n- the third shell holds up to **8** electrons, for the first 20 elements (it can hold more later on, but this is not needed at this level)\n\nThe **electron arrangement** is written as the number of electrons in each shell, starting with the first shell and separated by commas. Sodium has 11 electrons, so the first shell takes 2, the second takes 8 and the last one goes in the third shell: **2,8,1**.\n\nTo write the arrangement, start from the proton number, which equals the number of electrons in a neutral atom. Fill each shell in order, remembering that a shell must be full before the next one starts. The electrons in the last shell, the outer shell, are the ones involved in chemical reactions."
+    },
+    {
+      "heading": "The first 20 elements",
+      "body": "These arrangements can be worked out from the rules above, and are worth practising until they are automatic.\n\n- Period 1: hydrogen 1, helium 2\n- Period 2: lithium 2,1; beryllium 2,2; boron 2,3; carbon 2,4; nitrogen 2,5; oxygen 2,6; fluorine 2,7; neon 2,8\n- Period 3: sodium 2,8,1; magnesium 2,8,2; aluminium 2,8,3; silicon 2,8,4; phosphorus 2,8,5; sulfur 2,8,6; chlorine 2,8,7; argon 2,8,8\n- Period 4: potassium 2,8,8,1; calcium 2,8,8,2\n\nNotice that after argon (2,8,8) the next electron has to start a fourth shell, which is why potassium is 2,8,8,1 and not 2,8,9. Notice also that the second and third shells are complete at 8 electrons."
+    },
+    {
+      "heading": "Reading the Periodic Table from the electron arrangement",
+      "body": "The Periodic Table is laid out so that the electron arrangement can be read from the position of the element.\n\n- A vertical column is a **group**. The group number equals the number of **outer shell electrons**. Sodium (2,8,1) has one outer electron, so it is in Group I. Chlorine (2,8,7) has seven, so it is in Group VII.\n- A horizontal row is a **period**. The period number equals the **number of occupied shells**. Sodium has three shells, so it is in Period 3.\n- Group 0 (also called Group VIII) contains the noble gases. Helium, with 2 electrons, is in this group because its only shell is full, even though it has just 2 outer electrons.\n\nSo for phosphorus, 2,8,5: three shells means Period 3, five outer electrons means Group V. Elements in the same group have the same number of outer electrons, so they have **similar chemical properties**. Lithium (2,1), sodium (2,8,1) and potassium (2,8,8,1) are all soft metals that react vigorously with water, because all of them have a single outer electron to lose.\n\nElements in the same period do not have similar properties. They have the same number of shells but different numbers of outer electrons."
+    },
+    {
+      "heading": "Noble gases and full outer shells",
+      "body": "The noble gases (helium, neon, argon and others) are in Group 0. Each has a **full outer shell**: helium has 2, and the others have 8. This is a very stable arrangement. Noble gas atoms do not need to lose, gain or share electrons, so they are almost completely unreactive and exist as single atoms (they are monatomic). They do not form compounds under ordinary conditions.\n\nThis explains the behaviour of other elements. Atoms of other elements react in order to reach a full outer shell like that of a noble gas: metals lose electrons, non-metals gain or share electrons. This idea is the basis of ionic and covalent bonding."
+    },
+    {
+      "heading": "How the table is ordered: Mendeleev and proton number",
+      "body": "In 1869 Dmitri Mendeleev arranged the known elements in order of increasing **atomic mass** and put elements with similar chemical properties in the same column. He did two clever things that made his table succeed.\n\n- He **left gaps** for elements that had not yet been discovered, rather than forcing the known elements to fit. He also predicted the properties of the missing elements. When germanium was discovered in 1886 its properties matched what Mendeleev had predicted for the gap below silicon, and this convinced scientists that his table was right.\n- He sometimes **reversed the order** of two elements when atomic mass put them in the wrong group. Tellurium, for example, has a slightly greater atomic mass than iodine, but he placed it before iodine so that iodine sat with the other halogens.\n\nThe modern table is arranged in order of increasing **proton number**, not atomic mass. This removes the need for such swaps, and explains why Mendeleev's reversals were correct. It also gives the reason for the layout: as the proton number increases by one, one more electron is added, and the pattern of outer electrons repeats."
+    },
+    {
+      "heading": "Metals and non-metals across a period",
+      "body": "The metals are on the left of the table and the non-metals on the right, separated by a stepped line. Going across a period from left to right, the number of outer electrons increases and the elements change from metals to non-metals.\n\nIn Period 3, sodium, magnesium and aluminium are metals. Silicon in the middle is a metalloid, between the two with some properties of each. Phosphorus, sulfur, chlorine and argon are non-metals.\n\n- **Metals**: shiny, good conductors of heat and electricity, malleable, and atoms lose electrons to form positive ions. Their oxides are basic.\n- **Non-metals**: usually dull and brittle as solids, poor conductors (graphite is an exception), often low melting points, and atoms gain or share electrons. Their oxides are acidic.\n\nMetals lose outer electrons easily when they have 1, 2 or 3 outer electrons. Non-metals have 4 to 7 outer electrons and gain or share electrons to complete the shell."
+    }
+  ],
+  "worked": [
+    {
+      "title": "From element to electron arrangement, group and period",
+      "problem": "Phosphorus has a proton number of 15. Write its electron arrangement and state its group and period.",
+      "steps": [
+        "A neutral atom has as many electrons as protons, so phosphorus has 15 electrons.",
+        "Fill the shells in order: first shell 2, second shell 8, leaving 15 − 2 − 8 = 5 for the third shell. The arrangement is 2,8,5.",
+        "There are three occupied shells, so it is in Period 3. There are five outer electrons, so it is in Group V."
+      ],
+      "answer": "2,8,5; Group V; Period 3"
+    },
+    {
+      "title": "From electron arrangement to element",
+      "problem": "An element has the electron arrangement 2,8,8,2. Find its proton number, its group and its period, and name the element.",
+      "steps": [
+        "Proton number = total electrons = 2 + 8 + 8 + 2 = 20.",
+        "Four shells means Period 4. Two outer electrons means Group II.",
+        "The element with proton number 20 is calcium."
+      ],
+      "answer": "Proton number 20; Group II; Period 4; calcium"
+    },
+    {
+      "title": "Electron arrangement of an ion",
+      "problem": "Write the electron arrangements of the chloride ion, Cl⁻, and the magnesium ion, Mg²⁺. (Proton numbers: Cl = 17, Mg = 12)",
+      "steps": [
+        "Chloride has gained one electron: 17 + 1 = 18 electrons, arranged 2,8,8. This is the same arrangement as argon.",
+        "Magnesium has lost two electrons: 12 − 2 = 10 electrons, arranged 2,8. This is the same arrangement as neon.",
+        "Both ions have a full outer shell."
+      ],
+      "answer": "Cl⁻ is 2,8,8; Mg²⁺ is 2,8"
+    }
+  ],
+  "mistakes": [
+    "Mixing up group and period: saying that the group number is the number of shells. → The group number is the number of outer electrons, and the period number is the number of shells.",
+    "Writing potassium as 2,8,9, or putting more than 8 electrons in the second shell. → The second shell holds 8 and the third shell holds 8 in the first 20 elements, so potassium is 2,8,8,1.",
+    "Saying helium is in Group II because it has two outer electrons. → Helium is in Group 0 because its first shell is full, like the other noble gases.",
+    "Thinking that elements in the same period have similar chemical properties. → Similar properties come from the same number of outer electrons, which means the same group.",
+    "Saying that the modern table is arranged by atomic mass. → It is arranged by increasing proton number. Mendeleev's table used atomic mass.",
+    "Saying the noble gases are unreactive because they have 8 outer electrons in all cases. → The reason is a full outer shell. Helium has only 2 electrons in its outer shell, and that shell is full."
+  ],
+  "glossary": [
+    {
+      "term": "electron arrangement",
+      "definition": "The number of electrons in each shell of an atom, written in order from the shell closest to the nucleus, for example 2,8,1.",
+      "markScheme": "Write the numbers in order from the first shell, separated by commas, for example 2,8,1. The total must equal the proton number of the neutral atom."
+    },
+    {
+      "term": "group",
+      "definition": "A vertical column of the Periodic Table; elements in a group have the same number of outer electrons.",
+      "markScheme": "Say that the elements in a group have the same number of outer shell electrons and so similar chemical properties."
+    },
+    {
+      "term": "period",
+      "definition": "A horizontal row of the Periodic Table; elements in a period have the same number of occupied electron shells.",
+      "markScheme": "Say 'the same number of shells'. Do not say 'the same number of outer electrons', which describes a group."
+    },
+    {
+      "term": "outer shell electrons",
+      "definition": "The electrons in the highest energy shell that is occupied; they determine the chemical properties of the element.",
+      "markScheme": "Say that these are the electrons involved in chemical reactions and bonding. Their number is the group number."
+    },
+    {
+      "term": "noble gases",
+      "definition": "The elements of Group 0, which have full outer shells and so are almost completely unreactive.",
+      "markScheme": "Link unreactivity to a full outer shell (a stable electron arrangement), not to 'having 8 electrons' alone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "electron-arrangement-periodic-table-01",
+      "type": "mcq",
+      "q": "Sodium has 11 electrons. What is its electron arrangement?",
+      "options": [
+        "2,9",
+        "2,1,8",
+        "2,8,1",
+        "1,8,2"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Electrons fill the first shell (2), then the second shell (8), and the last electron goes in the third shell: 2,8,1. The second shell cannot hold 9, and the numbers must be written from the innermost shell outwards."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-02",
+      "type": "mcq",
+      "q": "An element has the electron arrangement 2,8,5. In which group and period of the Periodic Table is it found?",
+      "options": [
+        "Group III, Period 5",
+        "Group V, Period 3",
+        "Group V, Period 5",
+        "Group III, Period 3"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Five outer electrons gives Group V, and three occupied shells gives Period 3. Group III, Period 5 swaps the two numbers around. Choosing Group V, Period 5 takes the number of outer electrons for both."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-03",
+      "type": "mcq",
+      "q": "Which pair of elements is most likely to have similar chemical properties?",
+      "options": [
+        "Lithium (2,1) and sodium (2,8,1)",
+        "Magnesium (2,8,2) and aluminium (2,8,3)",
+        "Sodium (2,8,1) and magnesium (2,8,2)",
+        "Carbon (2,4) and nitrogen (2,5)"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Lithium and sodium both have one outer electron, so they are in the same group and react in similar ways. The other pairs are neighbours in the same period, with different numbers of outer electrons, which is the common misconception."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-04",
+      "type": "mcq",
+      "q": "In what order are the elements arranged in the modern Periodic Table?",
+      "options": [
+        "Increasing atomic mass",
+        "Increasing number of neutrons",
+        "Increasing number of electron shells",
+        "Increasing proton number"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The modern table follows increasing proton number. Atomic mass was the order used by Mendeleev, and it is the most common wrong answer. The number of shells only changes from one period to the next, not from element to element."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-05",
+      "type": "mcq",
+      "q": "Mendeleev left gaps in his Periodic Table. Why did this help to convince other scientists that his table was correct?",
+      "options": [
+        "The gaps showed that all of the elements had already been discovered",
+        "The gaps were filled by the noble gases, which he had discovered",
+        "He predicted the properties of the missing elements, and later discoveries matched his predictions",
+        "He used the gaps to arrange the elements by proton number"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Mendeleev used the pattern of properties in each group to predict what the missing elements would be like, and when germanium and others were discovered they matched. The table was based on atomic mass, not proton number, and the gaps showed that elements were still to be found."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-06",
+      "type": "mcq",
+      "q": "Which statement correctly describes the elements across Period 3, from sodium to argon?",
+      "options": [
+        "The number of electron shells increases from one to eight",
+        "The elements change from non-metals to metals",
+        "The number of outer electrons stays the same",
+        "The number of outer electrons increases and the elements change from metals to non-metals"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Going across Period 3 each atom has one more outer electron than the last, and the elements change from metals on the left to non-metals on the right. The number of shells stays at three, because it is the number of the period."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-07",
+      "type": "numeric",
+      "q": "An atom has the electron arrangement 2,8,8,2. How many protons does the atom have?",
+      "answer": 20,
+      "tolerance": 0.001,
+      "working": [
+        "A neutral atom has equal numbers of electrons and protons",
+        "Number of electrons = 2 + 8 + 8 + 2 = 20",
+        "Number of protons = 20"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "deduce",
+      "hints": [
+        "Add up the electrons in all of the shells.",
+        "A neutral atom has the same number of protons as electrons."
+      ],
+      "why": "The arrangement shows the number of electrons in each shell, so the total is the number of electrons, and equals the number of protons in a neutral atom. The element is calcium."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-08",
+      "type": "numeric",
+      "q": "An element is in Group IV and Period 3 of the Periodic Table. Deduce its proton number.",
+      "answer": 14,
+      "tolerance": 0.001,
+      "working": [
+        "Period 3 means three occupied shells; Group IV means four outer electrons",
+        "The arrangement is 2,8,4",
+        "Number of electrons = 2 + 8 + 4 = 14, so the proton number is 14 (silicon)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "deduce",
+      "hints": [
+        "Write the electron arrangement first.",
+        "The inner shells of a Period 3 element are full: 2 and 8."
+      ],
+      "why": "Period 3 means the first two shells are full (2 and 8), and Group IV puts four electrons in the third shell. Adding gives 14 electrons and so 14 protons. The element is silicon."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-09",
+      "type": "short",
+      "q": "Sodium and potassium have similar chemical properties. Explain why, in terms of their electron arrangements.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Sodium (2,8,1) and potassium (2,8,8,1) each have one electron in their outer shell.",
+          "any": [
+            "one electron",
+            "1 electron",
+            "one outer",
+            "1 outer",
+            "same number of outer",
+            "same number of electrons in their outer"
+          ]
+        },
+        {
+          "text": "Chemical properties depend on the number of outer shell electrons, and each atom reacts by losing that one electron.",
+          "any": [
+            "lose",
+            "outer electrons",
+            "outer shell",
+            "outer-shell",
+            "chemical properties depend"
+          ]
+        }
+      ],
+      "model": "Sodium (2,8,1) and potassium (2,8,8,1) both have one electron in their outer shell. The chemical properties of an element depend on its number of outer shell electrons, so both react by losing this one electron to form a 1+ ion.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The key phrase is 'same number of outer shell electrons'. Saying that they are in the same period, or that they 'both have the same number of shells', is wrong: they have different numbers of shells."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-10",
+      "type": "short",
+      "q": "Explain why helium, neon and argon are very unreactive.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Their atoms have a full outer shell of electrons (a stable electron arrangement).",
+          "any": [
+            "full outer shell",
+            "full shell",
+            "complete outer shell",
+            "stable electron arrangement",
+            "stable arrangement",
+            "outer shell is full"
+          ]
+        },
+        {
+          "text": "So they do not need to lose, gain or share electrons, and do not form bonds or compounds.",
+          "any": [
+            "do not need to",
+            "don't need to",
+            "no need to",
+            "do not lose",
+            "do not gain",
+            "do not form",
+            "not share",
+            "not bond"
+          ]
+        }
+      ],
+      "model": "The atoms of helium, neon and argon have a full outer shell of electrons, which is a stable arrangement. They do not need to lose, gain or share electrons, so they do not form bonds with other atoms.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The first mark is for 'full outer shell'. The second is for what that means for reactions. Answers that say only that they 'have eight electrons' lose the first mark because helium has only two."
+    },
+    {
+      "id": "electron-arrangement-periodic-table-11",
+      "type": "short",
+      "q": "Describe three features of Mendeleev's Periodic Table that made it more successful than earlier attempts.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "He arranged the elements in order of atomic mass, with elements of similar properties in the same column (group).",
+          "any": [
+            "atomic mass",
+            "similar properties",
+            "same properties",
+            "same group",
+            "same column",
+            "in groups"
+          ]
+        },
+        {
+          "text": "He left gaps for elements that had not yet been discovered and predicted their properties (which were later found to be correct).",
+          "any": [
+            "gaps",
+            "undiscovered",
+            "not yet discovered",
+            "predicted",
+            "predict"
+          ]
+        },
+        {
+          "text": "He swapped the order of some elements where atomic mass would have put them in the wrong group, so that elements with similar properties stayed together.",
+          "any": [
+            "swapped",
+            "reversed",
+            "changed the order",
+            "out of order",
+            "wrong group",
+            "switched",
+            "order of some"
+          ]
+        }
+      ],
+      "model": "Mendeleev arranged the elements in order of atomic mass and put elements with similar properties in the same group. He left gaps for undiscovered elements and predicted their properties, which later proved to be correct. He also changed the order of a few elements, such as tellurium and iodine, so that they fitted the group with similar properties.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three separate ideas earn the marks: grouping by properties, the gaps and predictions, and the reversed pairs. A common slip is to say that Mendeleev ordered the elements by proton number, which was not known."
+    }
+  ]
+}

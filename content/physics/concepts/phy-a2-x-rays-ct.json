@@ -1,0 +1,386 @@
+{
+  "id": "phy-a2-x-rays-ct",
+  "title": "X-rays and computed tomography",
+  "level": "a2",
+  "summary": "Explain how an X-ray tube works and how intensity and quality are controlled, use I = I₀ exp(−μ x) and half-value thickness, explain contrast and CT image construction, and weigh radiation risk against diagnostic benefit.",
+  "sections": [
+    {
+      "heading": "Producing X-rays",
+      "body": "X-rays are produced in an evacuated glass tube. A current heats a filament, the cathode, which releases electrons by **thermionic emission**. A large potential difference V, typically 30 to 150 kV, between the cathode and a metal anode accelerates the electrons to a high speed. They strike the **target** on the anode and are stopped within a fraction of a millimetre, and X-ray photons are emitted. The target is usually tungsten: it has a high atomic number, so it makes X-rays efficiently, and it has a very high melting point, because about 99 % of the electron energy is converted to thermal energy. The anode is rotated and cooled so that it is not damaged.\n\nThe X-rays have two parts. Slowing the electrons produces a continuous range of wavelengths, called bremsstrahlung or braking radiation. Sharp lines are superimposed on this, the characteristic X-rays of the target element, which come from electrons dropping into vacancies in the inner shells of the tungsten atoms. The most energetic photon appears when an electron gives all its kinetic energy e V to one photon:\n\n**h f(max) = e V**, so the shortest wavelength is **λ(min) = h c ÷ (e V)**\n\nThe cut-off wavelength depends only on the accelerating p.d. and not on the target material."
+    },
+    {
+      "heading": "Controlling the beam: intensity and quality",
+      "body": "An X-ray tube has two independent controls.\n\n- The **intensity** is controlled by the current through the filament. A hotter filament releases more electrons per second. More electrons strike the target each second, so more photons are produced each second, and the intensity of the beam increases. The maximum photon energy does not change.\n- The **quality** or penetrating power is controlled by the accelerating p.d. A higher p.d. gives each electron more kinetic energy, so the photons have higher energies (a larger h f(max), a shorter λ(min)). Such a beam is called **harder** and is more penetrating. A lower p.d. gives a **softer**, less penetrating beam.\n\nBefore leaving the tube, the beam is passed through a thin sheet of aluminium. The soft, low-energy photons would be absorbed in the first few centimetres of the patient's body and add to the dose without helping to make an image. Filtering them out hardens the beam. A lead collimator restricts the beam to the area of interest, which also lowers the dose."
+    },
+    {
+      "heading": "Attenuation and half-value thickness",
+      "body": "As a beam of X-rays passes through matter, photons are removed from it by absorption and scattering (by photoelectric absorption and Compton scattering at diagnostic energies). The photons that are not removed continue with their original energy, so the intensity falls exponentially with thickness x:\n\n**I = I₀ exp(−μ x)**\n\nwhere μ is the **linear attenuation coefficient** of the material, in m⁻¹ or cm⁻¹. Its value is larger for denser materials and for materials with a greater atomic number, and it decreases as the photon energy increases. Bone, rich in calcium (Z = 20), attenuates the beam much more than soft tissue, which is mostly hydrogen, carbon and oxygen, and lead (Z = 82) attenuates the beam far more still.\n\nThe **half-value thickness** x½ is the thickness of material that reduces the intensity to half its value. Putting I = I₀ ÷ 2 in the equation gives\n\n**x½ = ln 2 ÷ μ = 0.693 ÷ μ**\n\nAfter n half-value thicknesses the intensity is I₀ × (½)ⁿ, where n = x ÷ x½. For a beam passing through several materials in turn, add the values of μ x for the layers before taking the exponential: I = I₀ exp(−(μ₁x₁ + μ₂x₂ + …)). A thicker layer or a higher μ both reduce the transmitted intensity. Because x and μ can be given in different length units, convert one of them before multiplying."
+    },
+    {
+      "heading": "Contrast and contrast media",
+      "body": "A conventional X-ray image is a shadow picture. **Contrast** is the difference in intensity between neighbouring regions of the image, and it arises from differences in the attenuation of the beam. Bone against soft tissue has a large difference in μ and gives high contrast, and so do lungs (filled with air) against the chest wall. Different soft tissues, such as muscle, fat and organs, have similar attenuation coefficients, so they show poorly against one another.\n\nA **contrast medium** is a substance with a high atomic number, which attenuates X-rays much more strongly than soft tissue, introduced to show up a hollow organ. A patient who drinks a barium meal (barium sulphate, Z = 56 for barium) allows the stomach and intestines to be seen. Iodine compounds (Z = 53) are injected into the blood to show arteries. The contrast is better with a lower-energy beam, because the difference between tissues is greater, but the dose is greater too, so the choice is a compromise.\n\nOther sources of poor quality are scattered photons, which blur the image and are reduced by an anti-scatter grid, and a long exposure which makes the picture blurred by movement of the patient. An X-ray image is also a projection, and structures at different depths overlap, so depth cannot be determined."
+    },
+    {
+      "heading": "The CT scanner",
+      "body": "A **computed tomography (CT) scanner** overcomes the overlap by imaging thin slices. An X-ray tube producing a narrow fan beam rotates around the patient, and a ring or arc of detectors on the opposite side measures the intensity transmitted along many paths. In each position the intensity along a path gives\n\nln(I₀ ÷ I) = μ₁x₁ + μ₂x₂ + … + μₙxₙ\n\nfor the voxels along the path. A single measurement cannot say which voxel is responsible for the attenuation, but when the measurements are taken from hundreds of different angles the computer has enough equations to calculate μ for every **voxel** (a small volume element, a tiny cube in the slice) in the grid. The values of μ are converted into CT numbers and displayed as a grey-scale image. The patient is then moved through the ring to scan the next slice, and the slices can be stacked to give a three-dimensional image.\n\nCT produces cross-sectional images without any overlap of structures, and it can distinguish soft tissues whose attenuation differs by about 1 %, so it can show tumours, bleeding and organ damage that a conventional X-ray cannot. The price is a much higher radiation dose, a high cost and the time and computing needed."
+    },
+    {
+      "heading": "Radiation dose and risk against benefit",
+      "body": "X-rays are ionising and can damage DNA in cells. At the doses used in imaging, the effect is a small increase in the probability of a cancer arising years later. The size of the effect increases with dose, but any individual's chance remains small. The **absorbed dose** is the energy absorbed per unit mass of tissue, measured in gray (1 Gy = 1 J kg⁻¹). The **effective dose** in sievert takes into account the type of radiation and the sensitivity of the organs, so that doses to different parts of the body can be compared. For X-rays the type of radiation does not change the numbers: 1 Gy of X-rays gives an equivalent dose of 1 Sv. A typical chest X-ray gives an effective dose of about 0.02 mSv, an abdominal CT scan about 10 mSv, and natural background radiation in the UK averages about 2.7 mSv per year.\n\nA scan is justified when the benefit outweighs the risk. A CT scan after a serious head injury, with a high chance of a life-threatening bleed, is easily justified. A CT scan for a minor problem that a simpler test could answer is not. The dose is then kept as low as is reasonably practicable by using the lowest tube current and the shortest exposure that gives a diagnostic image, filtering and collimating the beam, using sensitive detectors, shielding sensitive organs and taking extra care for pregnant women and children. Radiographers stand behind a lead screen to limit their own exposure to scattered radiation."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Minimum wavelength from an X-ray tube",
+      "problem": "An X-ray tube operates at an accelerating potential difference of 80 kV. Calculate the maximum photon energy and the minimum wavelength of the X-rays produced. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "The most energetic photon has all the electron's kinetic energy: h f(max) = e V",
+        "E(max) = 1.60 × 10⁻¹⁹ × 80 × 10³ = 1.28 × 10⁻¹⁴ J (80 keV)",
+        "λ(min) = h c ÷ E(max) = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.28 × 10⁻¹⁴)",
+        "λ(min) = 1.55 × 10⁻¹¹ m"
+      ],
+      "answer": "E(max) = 1.28 × 10⁻¹⁴ J (80 keV); λ(min) = 1.55 × 10⁻¹¹ m"
+    },
+    {
+      "title": "Attenuation and half-value thickness in soft tissue",
+      "problem": "A beam of X-rays passes through 4.0 cm of soft tissue with a linear attenuation coefficient of 0.20 cm⁻¹. Calculate the fraction of the intensity transmitted and the half-value thickness of the tissue.",
+      "steps": [
+        "I ÷ I₀ = exp(−μ x) = exp(−0.20 × 4.0) = exp(−0.80)",
+        "I ÷ I₀ = 0.449, so about 45 % is transmitted",
+        "x½ = ln 2 ÷ μ = 0.693 ÷ 0.20",
+        "x½ = 3.47 cm"
+      ],
+      "answer": "Transmitted fraction 0.449; half-value thickness 3.47 cm"
+    }
+  ],
+  "mistakes": [
+    "Increasing the filament current makes the X-rays more penetrating. → The filament current changes the number of electrons per second and so the intensity. Penetrating power depends on the photon energies, which are set by the accelerating p.d.",
+    "The maximum energy of the X-ray photons depends on the target metal. → It depends only on the accelerating p.d.: h f(max) = e V. The target metal determines the characteristic lines, not the cut-off.",
+    "A bone shows up white because it emits X-rays. → Bone attenuates the beam more than soft tissue, so less intensity reaches the detector at that point, and that appears light on a normal film. Nothing is emitted.",
+    "A thickness equal to two half-value thicknesses stops all the beam. → Each half-value thickness halves the intensity: after two, a quarter is left, and the exponential never reaches zero.",
+    "A CT scan is just an X-ray photograph taken from the side. → A CT scan combines hundreds of transmission measurements from different angles. The computer works out the attenuation of each voxel to make a cross-sectional image with no overlap.",
+    "Any X-ray exposure carries the same risk, so scans should never be done if there is any risk. → Risk increases with dose, and it must be weighed against the benefit of the diagnosis. A high-dose CT scan can be right for a life-threatening injury and wrong for a minor problem."
+  ],
+  "glossary": [
+    {
+      "term": "thermionic emission",
+      "definition": "The release of electrons from the surface of a heated metal filament, which provides the electron beam in an X-ray tube.",
+      "markScheme": "Say that heating gives electrons enough energy to leave the metal. The number of electrons per second controls the X-ray intensity."
+    },
+    {
+      "term": "linear attenuation coefficient (μ)",
+      "definition": "The constant in I = I₀ exp(−μ x) which describes how rapidly the intensity of X-rays falls with distance in a material; unit m⁻¹.",
+      "markScheme": "Give it by the equation and note that it depends on the material and the photon energy. It is not the same as 'absorption' alone because scattering also removes photons."
+    },
+    {
+      "term": "half-value thickness",
+      "definition": "The thickness of material that reduces the intensity of the X-ray beam to half its initial value; x½ = ln 2 ÷ μ.",
+      "markScheme": "State 'thickness that reduces the intensity to half'. A phrase such as 'the thickness that absorbs half the X-rays' is accepted."
+    },
+    {
+      "term": "contrast medium",
+      "definition": "A substance of high atomic number, such as barium sulphate or an iodine compound, which absorbs X-rays strongly and is used to make a soft-tissue structure visible.",
+      "markScheme": "Say that it has a high attenuation coefficient compared with the tissue, because of its high atomic number."
+    },
+    {
+      "term": "voxel",
+      "definition": "A small volume element (a tiny cube) of a slice in a CT scan, to which the computer assigns a value of the attenuation coefficient.",
+      "markScheme": "Mention that each voxel has its own μ value and that together they make the image of the slice."
+    },
+    {
+      "term": "effective dose",
+      "definition": "A measure of the risk from ionising radiation, which takes into account the absorbed dose, the type of radiation and the sensitivity of each tissue; unit sievert (Sv).",
+      "markScheme": "Mention that it allows for the type of radiation and the sensitivity of the organs. Absorbed dose, in gray, is energy per unit mass."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-x-rays-ct-01",
+      "type": "mcq",
+      "q": "The current through the filament of an X-ray tube is increased, with the accelerating potential difference between the cathode and the anode kept constant. What is the effect on the X-ray beam?",
+      "options": [
+        "The intensity of the beam increases and the maximum photon energy is unchanged",
+        "The maximum photon energy increases and the intensity is unchanged",
+        "Both the intensity and the maximum photon energy increase",
+        "The intensity and the maximum photon energy are both unchanged"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A hotter filament releases more electrons per second, so more photons are produced per second and the intensity increases. The maximum photon energy is set by the accelerating p.d., e V, which has not changed."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-02",
+      "type": "mcq",
+      "q": "Barium sulphate is swallowed by a patient before an X-ray of the digestive system. Why does this make the organs visible?",
+      "options": [
+        "Barium has a high atomic number, so it attenuates X-rays much more strongly than the soft tissue around it",
+        "Barium emits X-rays that are detected by the film",
+        "Barium has a lower attenuation coefficient than tissue, so more X-rays reach the film",
+        "Barium makes the X-rays more penetrating"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A contrast medium has a high atomic number and a high attenuation coefficient, which gives a large difference in transmitted intensity between the filled organ and its surroundings. Without it, the soft tissues all attenuate X-rays by similar amounts."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-03",
+      "type": "mcq",
+      "q": "The intensity of an X-ray beam falls to one eighth of its original value after passing through 9.0 cm of a material. What is the half-value thickness of the material for this beam?",
+      "options": [
+        "1.1 cm",
+        "4.5 cm",
+        "3.0 cm",
+        "2.3 cm"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "One eighth is three halvings (½ × ½ × ½), so 9.0 cm is three half-value thicknesses and x½ = 3.0 cm. The 1.1 cm answer divides by 8, the intensity ratio, instead of by the number of halvings, 3.",
+      "hints": [
+        "How many times is the intensity halved to go to one eighth?"
+      ]
+    },
+    {
+      "id": "phy-a2-x-rays-ct-04",
+      "type": "mcq",
+      "q": "A doctor is deciding whether to order a CT scan, which gives an effective dose of about 10 mSv, for a patient who has been in a serious road accident and may have internal bleeding. Which reasoning is the most appropriate?",
+      "options": [
+        "The scan should not be done, because any exposure to X-rays is unacceptable whatever the benefit",
+        "The scan is justified, because the small extra risk of cancer is outweighed by the benefit of a rapid diagnosis",
+        "The scan carries no risk, because X-rays are used for only a few seconds and the dose is then negligible",
+        "The scan is justified only if the dose can be made zero by covering the patient in lead shielding"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A dose of this size slightly increases the long-term chance of cancer, but the risk is small compared with the benefit in a life-threatening situation. The principle is that each exposure must be justified by the benefit, and the dose then kept as low as reasonably practicable. A risk of zero is not possible with ionising radiation."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-05",
+      "type": "numeric",
+      "q": "The accelerating potential difference in an X-ray tube is 60 kV. Calculate the maximum energy in joules of a photon produced. (e = 1.60 × 10⁻¹⁹ C.) Give your answer in standard form.",
+      "answer": 9.6e-15,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The most energetic photon takes all the kinetic energy of an electron: E(max) = e V",
+        "E(max) = 1.60 × 10⁻¹⁹ × 60 × 10³",
+        "E(max) = 9.6 × 10⁻¹⁵ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Where does the energy of the most energetic photon come from?",
+        "Convert kV to V."
+      ],
+      "why": "Work in volts, not kilovolts: 60 kV = 6.0 × 10⁴ V. The energy of the photon in electronvolts is 60 keV, which is the same value as the potential difference in kilovolts."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-06",
+      "type": "numeric",
+      "q": "Calculate the minimum wavelength of the X-rays from a tube operating at 120 kV. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.) Give your answer in metres in standard form.",
+      "answer": 1.0359375e-11,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E(max) = e V = 1.60 × 10⁻¹⁹ × 120 × 10³ = 1.92 × 10⁻¹⁴ J",
+        "λ(min) = h c ÷ E(max)",
+        "λ(min) = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (1.92 × 10⁻¹⁴) = 1.04 × 10⁻¹¹ m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the maximum energy of a photon first.",
+        "Use λ = h c ÷ E."
+      ],
+      "why": "The shortest wavelength corresponds to the greatest photon energy, e V. Use volts, not kilovolts, in e V."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-07",
+      "type": "numeric",
+      "q": "A beam of X-rays is passed through a 12 cm thickness of muscle with a linear attenuation coefficient of 22 m⁻¹ for this beam. Calculate the fraction of the incident intensity that is transmitted.",
+      "answer": 0.07136126955638608,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "x = 12 cm = 0.12 m",
+        "μ x = 22 × 0.12 = 2.64",
+        "I ÷ I₀ = exp(−μ x) = exp(−2.64)",
+        "I ÷ I₀ = 0.0714"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the thickness into metres.",
+        "Use I ÷ I₀ = exp(−μ x)."
+      ],
+      "why": "The units of μ x must cancel, so convert 12 cm into metres when μ is in m⁻¹. Using x = 12 would make μ x = 264 and the fraction effectively zero."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-08",
+      "type": "numeric",
+      "q": "A lead apron has a half-value thickness of 0.25 mm for the X-ray beam used. Calculate the thickness of lead needed to reduce the intensity of the beam to 5.0 % of its incident value. Give your answer in millimetres.",
+      "answer": 1.0804820237218407,
+      "unit": "mm",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Fraction transmitted = 0.050 = (½)ⁿ, where n is the number of half-value thicknesses",
+        "n = ln(1 ÷ 0.050) ÷ ln 2 = ln 20 ÷ ln 2 = 4.32",
+        "Thickness = n × x½ = 4.32 × 0.25",
+        "Thickness = 1.08 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the fraction transmitted as (½) raised to the power n.",
+        "Use logarithms to find n."
+      ],
+      "why": "5 % lies between 4 half-value thicknesses (6.25 %) and 5 (3.1 %), so the number of half-value thicknesses must be a little over 4. Use logarithms to find the exact value."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-09",
+      "type": "numeric",
+      "q": "An X-ray beam passes in turn through 3.0 cm of soft tissue, 2.0 cm of bone and 4.0 cm of soft tissue. For this beam the linear attenuation coefficient of soft tissue is 0.20 cm⁻¹ and that of bone is 0.60 cm⁻¹. Calculate the fraction of the incident intensity that is transmitted.",
+      "answer": 0.07427357821433388,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Soft tissue in total: 3.0 + 4.0 = 7.0 cm, so μ x = 0.20 × 7.0 = 1.40",
+        "Bone: μ x = 0.60 × 2.0 = 1.20",
+        "Total μ x = 1.40 + 1.20 = 2.60",
+        "I ÷ I₀ = exp(−2.60) = 0.0743"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out μ x for each layer.",
+        "Add the values and then use the exponential."
+      ],
+      "why": "For layers in series, add the values of μ x for each layer and take the exponential once. Multiplying the individual fractions gives the same result."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-10",
+      "type": "short",
+      "q": "Explain how the intensity and the penetrating power of the beam from an X-ray tube are controlled, and why a thin aluminium filter is used.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Intensity: increasing the filament current makes the filament hotter, so more electrons per second are emitted (thermionic emission) and more X-ray photons per second are produced.",
+          "any": [
+            "filament current",
+            "heats the filament",
+            "hotter",
+            "more electrons",
+            "thermionic",
+            "per second"
+          ]
+        },
+        {
+          "text": "Penetrating power: increasing the accelerating p.d. gives the electrons more energy, so the X-ray photons have higher maximum energy (e V) and are more penetrating.",
+          "any": [
+            "accelerating",
+            "tube voltage",
+            "maximum photon energy",
+            "higher maximum energy",
+            "more penetrating"
+          ]
+        },
+        {
+          "text": "The aluminium filter absorbs the low-energy (soft) photons, which would be absorbed in the patient and add to the dose without contributing to the image.",
+          "any": [
+            "low energy",
+            "low-energy",
+            "soft x",
+            "soft photons",
+            "soft, low",
+            "absorbed by the patient",
+            "absorbed in the patient",
+            "increase the dose",
+            "add to the dose"
+          ]
+        }
+      ],
+      "model": "A higher filament current heats the filament more, so more electrons per second are emitted by thermionic emission, and the tube produces more photons per second: the intensity rises. A higher accelerating p.d. gives the electrons more kinetic energy, so the maximum photon energy e V rises and the beam is more penetrating. The aluminium filter absorbs the soft, low-energy photons, which would only be absorbed by the patient and increase the dose without helping to make the image.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The marks are for the filament current linked to the intensity, the accelerating p.d. linked to the photon energy, and the filter linked to dose. The common error is to say the current controls penetrating power."
+    },
+    {
+      "id": "phy-a2-x-rays-ct-11",
+      "type": "short",
+      "q": "Describe how a CT scanner produces an image of a slice through the body, and state two advantages that it has over a single conventional X-ray image.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "A narrow X-ray beam and a detector (array) rotate around the patient, measuring the transmitted intensity along many paths from many different angles.",
+          "any": [
+            "rotate",
+            "rotates",
+            "different angles",
+            "many angles",
+            "detectors",
+            "around the patient",
+            "narrow beam",
+            "fan beam"
+          ]
+        },
+        {
+          "text": "A computer uses the measurements to calculate the attenuation coefficient of each voxel in the slice, and displays the values as a grey-scale image.",
+          "any": [
+            "computer",
+            "voxel",
+            "attenuation",
+            "grey",
+            "calculates",
+            "reconstruct"
+          ]
+        },
+        {
+          "text": "Advantage: there is no overlap of structures, because a cross-section is seen with depth information.",
+          "any": [
+            "overlap",
+            "cross-section",
+            "cross section",
+            "depth",
+            "superimpos"
+          ]
+        },
+        {
+          "text": "Advantage: better contrast between different soft tissues (and a three-dimensional image can be built from stacked slices).",
+          "any": [
+            "contrast",
+            "soft tissue",
+            "3d",
+            "three-dimensional",
+            "three dimensional"
+          ]
+        }
+      ],
+      "model": "A narrow X-ray beam and detectors rotate around the patient, so that the transmitted intensity is measured along many paths from many different angles. A computer calculates the attenuation coefficient of every voxel in the slice and displays the values as a grey-scale image. Compared with a conventional X-ray, the cross-section shows no overlap of structures, so the depth can be seen, and the contrast between different soft tissues is much better. Stacked slices can give a three-dimensional image.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Four marks: measurements from many angles, the computer calculation of the attenuation of each voxel, and one mark for each of the two advantages over a single X-ray. 'It takes better pictures' is not an advantage."
+    }
+  ]
+}

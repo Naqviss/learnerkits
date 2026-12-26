@@ -1,0 +1,459 @@
+{
+  "id": "phy-wave-properties",
+  "title": "Properties of waves",
+  "level": "igcse",
+  "summary": "Describe transverse and longitudinal waves, use v = f × λ and T = 1 ÷ f, and explain reflection, refraction and diffraction with a ripple tank.",
+  "sections": [
+    {
+      "heading": "Waves transfer energy, not matter",
+      "body": "A **wave** is a regular disturbance that transfers energy from one place to another **without transferring matter**. Water ripples, sound, light, radio signals, waves on a rope and earthquake waves are all examples. Some waves, such as sound and water waves, need a material (a medium) to travel through. Others, such as light and radio waves, can also travel through a vacuum.\n\nDrop a stone in a pond and a cork floating nearby will bob up and down as the ripples pass, but it does not travel across the pond with the wave. The water particles move up and down about fixed positions, passing the energy on to their neighbours. The wave pattern moves outward but the water does not. In the same way, when you speak, the air particles near you vibrate to and fro and pass on the energy as sound, but the air does not travel from your mouth to the listener's ear."
+    },
+    {
+      "heading": "Transverse and longitudinal waves",
+      "body": "Waves are classified by the direction in which the particles oscillate compared with the direction in which the wave transfers energy.\n\nIn a **transverse wave** the oscillations are at **right angles** to the direction of travel. A wave on a rope flicked up and down is transverse, and so are ripples on water (treated as transverse at this level) and all electromagnetic waves, including light, radio waves and X-rays. Transverse waves have peaks called crests and dips called troughs.\n\nIn a **longitudinal wave** the oscillations are **parallel** to the direction of travel. Sound in air is the standard example, and so are waves made by pushing and pulling the end of a spring. The particles are squeezed together in regions called **compressions**, and pulled apart in regions called **rarefactions**. Each compression and rarefaction passes along the medium. Longitudinal waves need a material to travel through, so sound cannot travel in a vacuum."
+    },
+    {
+      "heading": "Describing a wave",
+      "body": "Four quantities describe a wave, and each has a unit.\n\n- **Amplitude** is the maximum displacement of a point on the wave from its rest (undisturbed) position. A bigger amplitude means more energy; for sound it means a louder note, and for light a brighter beam.\n- **Wavelength**, λ, is the distance between two matching points on neighbouring waves, for example from one crest to the next crest. It is measured in metres (m).\n- **Frequency**, f, is the number of complete waves that pass a point each second, measured in hertz (Hz). 1 Hz is one wave per second.\n- **Period**, T, is the time for one complete wave to pass a point, in seconds. **T = 1 ÷ f**. A frequency of 50 Hz has a period of 1 ÷ 50 = 0.020 s.\n\nTo show how waves spread out, they are drawn with **wavefronts**, lines joining points that are at the same stage of the wave, such as all the crests. A **ray** is a line drawn at right angles to the wavefronts to show the direction in which the wave travels. Straight wavefronts mean the rays are parallel."
+    },
+    {
+      "heading": "The wave equation: v = f × λ",
+      "body": "In one period T, a wave travels forward by one wavelength λ. The speed is distance ÷ time, so v = λ ÷ T, and because 1 ÷ T = f this becomes the **wave equation**:\n\n**v = f × λ**\n\n- v is the wave speed in metres per second (m s⁻¹)\n- f is the frequency in hertz (Hz)\n- λ is the wavelength in metres (m)\n\nRearranged: **f = v ÷ λ** and **λ = v ÷ f**. Convert before you substitute: 1 kHz = 1000 Hz, 1 MHz = 1 000 000 Hz, 1 cm = 0.01 m. Frequencies of radio stations are given in MHz and wavelengths of ripples are often in cm, so conversions are common.\n\nThe speed of a wave depends on the **medium**, not on the frequency. The speed of sound in air is about 330 m s⁻¹ and the speed of light is 3.0 × 10⁸ m s⁻¹ in a vacuum. If the frequency of a source is increased and the wave speed stays the same, the wavelength becomes shorter in proportion. Doubling f halves λ."
+    },
+    {
+      "heading": "Reflection, refraction and diffraction",
+      "body": "Waves can be studied in a **ripple tank**, a shallow tray of water with a motor-driven bar or dipper that makes straight or circular ripples. A lamp above projects the pattern onto a screen below, and a stroboscope can make the moving pattern appear to stand still.\n\n- **Reflection.** When waves meet a barrier they bounce off it. The angle of incidence equals the angle of reflection, both measured from the normal. The speed, wavelength and frequency stay the same.\n- **Refraction.** When a wave moves into a region where its speed changes, such as water that is shallower, it may change direction. The **frequency stays the same** because it is set by the source. The speed falls in shallow water, so by v = f × λ the **wavelength decreases** as well. If the wave meets the boundary at an angle, the part that enters the shallow water first slows down first, so the wavefronts bend towards the normal.\n- **Diffraction.** When waves pass through a gap or round the edge of an obstacle, they spread out into the region behind it. There is more diffraction when the gap is narrower, and it is greatest when the gap is about the same size as the wavelength. A gap much wider than the wavelength lets the waves through almost unchanged. The speed, wavelength and frequency are not changed by diffraction.\n\nThis is the reason you can hear someone talking round a corner, whereas you cannot see them: sound has a wavelength of about a metre, similar to a doorway, but light has a very tiny wavelength."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Finding the speed",
+      "problem": "A wave on a rope has a frequency of 2.5 Hz and a wavelength of 1.2 m. Calculate its speed.",
+      "steps": [
+        "v = f × λ",
+        "v = 2.5 Hz × 1.2 m",
+        "v = 3.0 m s⁻¹"
+      ],
+      "answer": "3.0 m s⁻¹"
+    },
+    {
+      "title": "Finding the frequency of light",
+      "problem": "Orange light has a wavelength of 6.0 × 10⁻⁷ m. The speed of light is 3.0 × 10⁸ m s⁻¹. Calculate its frequency.",
+      "steps": [
+        "f = v ÷ λ",
+        "f = 3.0 × 10⁸ m s⁻¹ ÷ 6.0 × 10⁻⁷ m",
+        "f = 5.0 × 10¹⁴ Hz"
+      ],
+      "answer": "5.0 × 10¹⁴ Hz"
+    }
+  ],
+  "mistakes": [
+    "Believing that the water or air moves along with the wave. → In a wave the energy moves but the particles only oscillate about a fixed position. A cork on a pond bobs up and down as the ripples pass but does not move across the pond.",
+    "Using a wavelength in centimetres or a frequency in kHz in v = f × λ without converting. → Convert to metres and hertz first, otherwise the speed will not come out in m s⁻¹. 2.5 cm is 0.025 m, and 90 kHz is 90 000 Hz.",
+    "Saying that the frequency changes when a wave enters a different medium. → The frequency is fixed by the source and does not change. The speed changes, so the wavelength changes too.",
+    "Saying that higher-frequency waves travel faster. → In a given medium all waves of the same kind travel at the same speed. A higher frequency gives a shorter wavelength, not a higher speed.",
+    "Mixing up the amplitude with the wavelength, or measuring the wavelength from a crest to a trough. → The wavelength is the distance from one crest to the next crest (a complete wave). The amplitude is the maximum height above the rest position."
+  ],
+  "glossary": [
+    {
+      "term": "wave",
+      "definition": "A regular disturbance that transfers energy from one place to another without transferring matter.",
+      "markScheme": "Say that energy is transferred without the matter being transferred. \"Something that moves up and down\" loses the mark."
+    },
+    {
+      "term": "wavelength",
+      "definition": "The distance between two matching points on neighbouring waves, such as crest to crest.",
+      "markScheme": "Say between the same point on two successive waves (for example crest to crest). The distance between a crest and a trough is half a wavelength."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of complete waves that pass a point each second, measured in hertz (Hz).",
+      "markScheme": "Include \"per second\" and say complete waves. Do not say \"how often the wave goes up\"."
+    },
+    {
+      "term": "amplitude",
+      "definition": "The maximum displacement of a point on a wave from its rest position.",
+      "markScheme": "Say the maximum displacement from the rest position. \"The height of the wave\" is not accurate unless it is measured from the rest position."
+    },
+    {
+      "term": "diffraction",
+      "definition": "The spreading out of a wave as it passes through a gap or around the edge of an obstacle.",
+      "markScheme": "Say the wave spreads out. Also say that it is greatest when the gap is about the same size as the wavelength."
+    },
+    {
+      "term": "refraction",
+      "definition": "The change in direction of a wave when its speed changes as it passes from one medium into another.",
+      "markScheme": "Link the change in direction to a change in speed. A change of direction with no mention of speed does not earn the mark."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the speed of water waves in a ripple tank",
+    "steps": [
+      {
+        "do": "Place the ripple tank on a level bench, fill it with water to a depth of about 1 cm, and set up the lamp above so that the image of the ripples is projected onto a sheet of white paper on the floor of the tray or on a screen underneath.",
+        "why": "A level tank gives an even depth, so the speed is the same everywhere. A clear image on the paper allows the wavelength to be measured."
+      },
+      {
+        "do": "Lower the straight dipper just into the surface and switch on the motor. Adjust the frequency until a steady pattern of straight ripples is seen.",
+        "why": "A steady pattern gives waves of constant frequency and wavelength, which makes measuring simple."
+      },
+      {
+        "do": "Measure the frequency. Use a stroboscope and adjust its flash rate until the ripples look as if they have stopped. The flash rate is then equal to the frequency of the waves. (Alternatively, film the dipper and count the vibrations in a known time.)",
+        "why": "The frequency needs to be measured directly, because it cannot be found just by looking at the waves."
+      },
+      {
+        "do": "With the waves frozen, place a ruler along the direction of travel on the screen and measure the distance across 10 wavelengths. Divide by 10 to find one wavelength.",
+        "why": "Measuring across many wavelengths reduces the percentage uncertainty in a wavelength that is only a few millimetres."
+      },
+      {
+        "do": "Correct for magnification: measure the length of a known object, such as a 10.0 cm ruler placed on the bottom of the tank, in the projected image, and scale the wavelength by the ratio of the real length to the image length.",
+        "why": "The lamp magnifies the image, so the wavelength measured on the screen is larger than the true wavelength in the tank."
+      },
+      {
+        "do": "Calculate the speed with v = f × λ. Repeat for at least four different frequencies and for different positions along the tank. Calculate a mean value for the speed.",
+        "why": "Repeating at different frequencies tests the idea that the speed is constant for a given depth. The mean reduces the effect of random errors."
+      },
+      {
+        "do": "Change the depth of the water, for example by placing a flat glass sheet in part of the tank, and repeat the measurement of the wavelength at the same frequency.",
+        "why": "Shallower water gives a shorter wavelength at the same frequency, which shows that the speed is lower and demonstrates refraction."
+      },
+      {
+        "do": "Keep water away from mains plugs and sockets, wipe up spills at once, and dry your hands before handling any electrical equipment.",
+        "why": "Water and mains electricity are a dangerous combination. Spills on the floor are also a slip hazard."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-wave-properties-01",
+      "type": "mcq",
+      "q": "A cork floats on a pond. A ripple passes under the cork. What happens to the cork?",
+      "options": [
+        "It moves along with the ripple across the pond",
+        "It moves up and down about the same position",
+        "It stays perfectly still",
+        "It moves in a straight line towards the source of the ripple"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A wave transfers energy, not matter. The water and the cork oscillate about fixed positions as the wave passes. If the cork travelled with the wave, the matter would be moving too."
+    },
+    {
+      "id": "phy-wave-properties-02",
+      "type": "mcq",
+      "q": "Water waves travel from a deep region into a shallow region. Which row describes what happens to the frequency, the speed and the wavelength of the waves?",
+      "options": [
+        "The frequency stays the same, the speed decreases and the wavelength decreases",
+        "The frequency decreases, the speed decreases and the wavelength stays the same",
+        "The frequency stays the same, the speed stays the same and the wavelength decreases",
+        "The frequency stays the same, the speed increases and the wavelength decreases"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The source fixes the frequency, so it cannot change. The speed falls in shallow water and v = f × λ shows that the wavelength must fall in proportion. Keeping the speed the same while the wavelength changes would break the wave equation."
+    },
+    {
+      "id": "phy-wave-properties-03",
+      "type": "mcq",
+      "q": "A student is using a rope to make waves. The speed of waves on the rope depends only on the rope and how tight it is. She doubles the frequency of her hand movement. What happens to the wavelength of the waves on the rope?",
+      "options": [
+        "It doubles",
+        "It stays the same",
+        "It halves",
+        "It increases four times"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The speed is fixed by the rope, so v = f × λ means that λ is proportional to 1 ÷ f. Doubling the frequency halves the wavelength. The idea that a higher frequency makes the wave faster, and so longer, is the common slip."
+    },
+    {
+      "id": "phy-wave-properties-04",
+      "type": "numeric",
+      "q": "A dipper in a ripple tank vibrates 25 times each second. Calculate the time period of the waves it produces.",
+      "answer": 0.04,
+      "unit": "s",
+      "units": [
+        "seconds"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "f = 25 Hz",
+        "T = 1 ÷ f = 1 ÷ 25",
+        "T = 0.040 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Frequency is 25 waves each second.",
+        "T = 1 ÷ f."
+      ],
+      "why": "The period is the time for one wave, which is the reciprocal of the frequency. 25 waves a second means each wave takes one twenty-fifth of a second."
+    },
+    {
+      "id": "phy-wave-properties-05",
+      "type": "numeric",
+      "q": "A musical note has a wavelength of 0.75 m in air. The speed of sound in air is 330 m s⁻¹. Calculate the frequency of the note.",
+      "answer": 440.0,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = f × λ, so f = v ÷ λ",
+        "f = 330 ÷ 0.75",
+        "f = 440 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange v = f × λ to make f the subject.",
+        "Divide the speed by the wavelength."
+      ],
+      "why": "Rearrange the wave equation to f = v ÷ λ. Multiplying instead of dividing would give 248 Hz, which is a wrong answer from using the wrong rearrangement."
+    },
+    {
+      "id": "phy-wave-properties-06",
+      "type": "numeric",
+      "q": "In a ripple tank a student measures a distance of 12.5 cm across 5 complete wavelengths. The dipper vibrates 240 times in 1.0 minute. Calculate the speed of the water waves in m s⁻¹.",
+      "answer": 0.1,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "λ = 12.5 cm ÷ 5 = 2.5 cm = 0.025 m",
+        "f = 240 ÷ 60 = 4.0 Hz",
+        "v = f × λ = 4.0 × 0.025 = 0.10 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the distance by the number of wavelengths to get λ, and convert it to metres.",
+        "How many vibrations are there in one second?",
+        "Use v = f × λ."
+      ],
+      "why": "Three conversions are needed: the wavelength is the total distance divided by 5, in metres, and the frequency is waves per second, not per minute. Leaving the wavelength in cm would give a speed of 10, which is wrong in m s⁻¹."
+    },
+    {
+      "id": "phy-wave-properties-07",
+      "type": "numeric",
+      "q": "A radio station broadcasts at a frequency of 98.0 MHz. Radio waves travel at 3.0 × 10⁸ m s⁻¹. Calculate the wavelength of the waves in metres.",
+      "answer": 3.0612244898,
+      "unit": "m",
+      "units": [
+        "metres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "f = 98.0 MHz = 98.0 × 10⁶ Hz = 9.80 × 10⁷ Hz",
+        "λ = v ÷ f = 3.0 × 10⁸ ÷ 9.80 × 10⁷",
+        "λ = 3.06 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 98.0 MHz into Hz.",
+        "Rearrange the wave equation to make λ the subject."
+      ],
+      "why": "The frequency must first be changed from MHz to hertz (× 10⁶). Then λ = v ÷ f. Forgetting the conversion would give a wavelength a million times too small."
+    },
+    {
+      "id": "phy-wave-properties-08",
+      "type": "numeric",
+      "q": "Water waves in a deep tank have a wavelength of 2.4 cm and a speed of 0.12 m s⁻¹. They move into a shallower region where their wavelength is 1.5 cm. Calculate the speed of the waves in the shallow region in m s⁻¹.",
+      "answer": 0.075,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "λ in deep water = 2.4 cm = 0.024 m",
+        "f = v ÷ λ = 0.12 ÷ 0.024 = 5.0 Hz, and the frequency does not change in the shallow region",
+        "v = f × λ = 5.0 × 0.015 = 0.075 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which quantity stays the same when a wave refracts?",
+        "Find the frequency in the deep region first.",
+        "Use the frequency with the new wavelength."
+      ],
+      "why": "The frequency stays the same in both regions, so find it in the deep region and use it again in the shallow region. The new speed is lower because the wavelength is shorter."
+    },
+    {
+      "id": "phy-wave-properties-09",
+      "type": "short",
+      "q": "Explain the difference between a transverse wave and a longitudinal wave. Give one example of each.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "In a transverse wave the oscillations are at right angles (perpendicular) to the direction in which the wave travels.",
+          "any": [
+            "right angle",
+            "perpendicular",
+            "90",
+            "at right angles",
+            "across the direction",
+            "sideways"
+          ]
+        },
+        {
+          "text": "In a longitudinal wave the oscillations are parallel to the direction in which the wave travels (along the direction of travel).",
+          "any": [
+            "parallel",
+            "same direction",
+            "along the direction",
+            "back and forth",
+            "to and fro",
+            "backwards and forwards",
+            "along"
+          ]
+        },
+        {
+          "text": "A correct example of each, such as light, water ripples or a wave on a rope (transverse) and sound or a wave on a spring (longitudinal).",
+          "any": [
+            "light",
+            "ripple",
+            "rope",
+            "radio",
+            "electromagnetic",
+            "sound",
+            "spring",
+            "slinky",
+            "seismic",
+            "p wave",
+            "s wave"
+          ]
+        }
+      ],
+      "model": "In a transverse wave the oscillations are at right angles to the direction of travel of the wave, as in light or a wave on a rope. In a longitudinal wave the oscillations are parallel to the direction of travel, as in sound, where compressions and rarefactions pass along the air.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for each direction of oscillation compared with the direction of travel, and one for a correct example of each. Saying that a transverse wave \"goes up and down\" is not enough without mentioning the direction of travel."
+    },
+    {
+      "id": "phy-wave-properties-10",
+      "type": "short",
+      "q": "Water waves of a constant frequency travel from deep water into shallow water at an angle to the boundary, and their direction changes. Explain what happens to the speed and to the wavelength, and why the direction changes.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The speed of the waves decreases in the shallow water.",
+          "any": [
+            "speed decreases",
+            "speed is lower",
+            "speed is less",
+            "speed is reduced",
+            "speed falls",
+            "lower speed",
+            "slows down",
+            "slower",
+            "slow down"
+          ]
+        },
+        {
+          "text": "The wavelength decreases as well, because v = f × λ and the frequency is constant (fixed by the source).",
+          "any": [
+            "wavelength decreases",
+            "wavelength is shorter",
+            "wavelength gets shorter",
+            "wavelength becomes shorter",
+            "shorter wavelength",
+            "wavelength is smaller",
+            "wavelength is less",
+            "wavelength is reduced",
+            "wavelength falls",
+            "wavelengths decrease"
+          ]
+        },
+        {
+          "text": "The part of the wavefront that enters the shallow region first slows down first, so the wavefronts turn and the direction of travel changes.",
+          "any": [
+            "slows first",
+            "slows down first",
+            "slow down first",
+            "one side",
+            "one end",
+            "part of the wavefront",
+            "part of each wavefront",
+            "part of the wave",
+            "parts of the wavefront",
+            "enters first",
+            "reaches the shallow",
+            "reaches the shallower"
+          ]
+        }
+      ],
+      "model": "The frequency is fixed by the source and does not change. The speed decreases in shallow water, so, using v = f × λ, the wavelength decreases too. The part of each wavefront that reaches the shallow water first slows down first, so the wavefront swings round and the direction of travel changes towards the normal.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "One mark each for the lower speed, the shorter wavelength (linked to v = f × λ, with the frequency fixed by the source) and the explanation of the change in direction, which needs the idea that one part of the wavefront slows before the rest. The usual error is to say that the frequency decreases. Saying only that the waves bend earns no mark."
+    },
+    {
+      "id": "phy-wave-properties-11",
+      "type": "short",
+      "q": "Describe what is meant by diffraction and state the condition for the greatest diffraction when waves pass through a gap.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Diffraction is the spreading out of waves as they pass through a gap (or round an obstacle).",
+          "any": [
+            "spread",
+            "spreading",
+            "spreads out",
+            "bend round",
+            "bends round",
+            "bend around",
+            "go round",
+            "goes round"
+          ]
+        },
+        {
+          "text": "It is greatest when the width of the gap is about the same as the wavelength (or smaller).",
+          "any": [
+            "same as the wavelength",
+            "similar to the wavelength",
+            "about the same size",
+            "equal to the wavelength",
+            "comparable",
+            "similar size",
+            "same size as the wavelength",
+            "narrow",
+            "smaller"
+          ]
+        }
+      ],
+      "model": "Diffraction is the spreading out of waves as they pass through a gap or round an obstacle. It is greatest when the gap is about the same size as the wavelength, or narrower.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark for the spreading and one mark for the gap width related to the wavelength. Saying that the waves \"bounce back\" describes reflection, not diffraction."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "id": "phy-as-practical-vibrating-string",
+  "title": "Core practical: vibrating strings and stationary waves",
+  "level": "as",
+  "summary": "Set up stationary waves on a stretched string, measure wavelength between nodes and frequency at resonance, and use the relationship between frequency, length, tension and mass per unit length to find the wave speed and the mass per unit length.",
+  "sections": [
+    {
+      "heading": "Stationary waves on a string",
+      "body": "A stationary (standing) wave forms when two progressive waves of the same frequency and amplitude travel in opposite directions and superpose. On a string fixed at one end and driven at the other, the wave sent down the string reflects from the end, and the reflected wave combines with the incoming one. The pattern does not travel. Points called **nodes** never move, because the two waves always cancel there. Points halfway between nodes, called **antinodes**, vibrate with the largest amplitude. Every point between two adjacent nodes moves in phase, and points on opposite sides of a node move in antiphase.\n\nThe distance between two adjacent nodes is half a wavelength, λ ÷ 2. For a string of length L fixed at both ends, only wavelengths that fit a whole number of half-wavelengths into the length can form: L = n λ ÷ 2, with n = 1, 2, 3 and so on. The case n = 1 is the **fundamental** (first harmonic), with one antinode and λ = 2L. Higher harmonics have n loops and frequencies n times the fundamental.\n\nIn the experiment the end next to the vibrator moves with only a small amplitude, so it behaves almost as a node. The waves reflect at the other fixed end, which is where the string touches the pulley."
+    },
+    {
+      "heading": "Wave speed, tension and mass per unit length",
+      "body": "The speed v of a transverse wave on a stretched string depends on the tension T in the string and on its mass per unit length μ (in kg m⁻¹):\n\n**v = √(T ÷ μ)**\n\nA tighter string carries waves faster, and a heavier string carries them more slowly. Combining this with v = f λ and λ = 2L for the fundamental gives\n\n**f = (1 ÷ 2L) × √(T ÷ μ)**\n\nSo for the fundamental, f is proportional to 1 ÷ L when T and μ are fixed, and proportional to √T when L and μ are fixed. Squaring gives f² = T ÷ (4 L² μ), so a graph of f² against T is a straight line through the origin with gradient 1 ÷ (4 L² μ).\n\nThe tension is provided by the weight of the masses hung over the pulley, T = m g, which includes the mass of the hanger. The mass per unit length is found by weighing a measured length of the string, μ = mass ÷ length, and is used to check the result."
+    },
+    {
+      "heading": "The experiment",
+      "body": "A vibrator, driven by a signal generator, is attached to one end of a string. The string passes over a pulley fixed at a measured distance L from the vibrator and carries a mass hanger. The signal generator frequency is increased slowly from zero. When the driving frequency equals a natural frequency of the string, the string resonates: a large-amplitude stationary wave forms with clearly marked nodes and antinodes.\n\nTwo versions are common:\n\n- Vary L at a constant tension. Change the length by moving the pulley, find the resonant frequency of the fundamental for each, and plot f against 1 ÷ L. The graph is a straight line through the origin with gradient ½ √(T ÷ μ), which is half the wave speed.\n- Vary the tension at a fixed length. Add masses, find the fundamental frequency for each, and plot f² against T. The gradient is 1 ÷ (4 L² μ), which gives μ, to be checked against the value found by weighing. Plotting f against √T is equivalent: the line is straight through the origin with gradient 1 ÷ (2L √μ).\n\nTo find the wavelength directly, set a higher harmonic and measure the distance between the first and last node with a metre rule, then divide by the number of loops to get λ ÷ 2. Measuring across several loops reduces the percentage uncertainty. The speed is then v = f λ."
+    },
+    {
+      "heading": "Data and uncertainties",
+      "body": "Nodes are easier to locate than antinodes. At a node the string stays still, so a small shift of the observer's eye changes the position little, while the top of an antinode is a broad, flat region. Measuring between nodes, rather than from the vibrator end, also avoids the end correction at the vibrator. Where several nodes are used, the distance over N loops divided by N gives λ ÷ 2 with a smaller percentage uncertainty than a single loop.\n\nThe resonance is not sharp, so the frequency at which the amplitude is greatest is hard to pin down. Pass through the maximum from below and from above, choose the frequency with the clearest pattern each time, and take the mean of several attempts. For the percentage uncertainty in a quantity such as f = (1 ÷ 2L) √(T ÷ μ), add the percentage uncertainty in L, half that in T and half that in μ, because the square root halves each percentage.\n\nThe frequency dial of a signal generator is not very accurate. A frequency counter or an oscilloscope gives a better reading of the frequency."
+    },
+    {
+      "heading": "Errors, improvements and safety",
+      "body": "Friction at the pulley makes the tension in the string smaller than m g by a roughly constant amount. A graph of f² against m g then crosses the T axis at a positive value instead of passing through the origin. Using a low-friction pulley, or measuring T directly with a newton meter, reduces the error. Leaving out the mass of the hanger gives an intercept the other way. The string can stretch under load, which changes both its length and its μ, and a kinked string vibrates unevenly.\n\nThe end of the string at the vibrator moves, so it is only approximately a node and a length measured from the vibrator end is slightly uncertain. Measuring from node to node along the string, and keeping the amplitude at resonance small, reduces this.\n\nSafety: keep the masses over a tray or a box of sand so that they do not fall on feet. Wear eye protection, because a string under tension can snap, and do not drive the vibrator at a large amplitude. Keep loose clothing and hair clear of the vibrator and the pulley."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Fundamental frequency of a string",
+      "problem": "A string of mass per unit length 5.0 × 10⁻⁴ kg m⁻¹ is stretched over a pulley with a 0.50 kg mass hanging from it. The length between the vibrator and the pulley is 0.60 m. Calculate the frequency of the fundamental. (g = 9.81 m s⁻²)",
+      "steps": [
+        "T = m g = 0.50 kg × 9.81 m s⁻² = 4.905 N",
+        "v = √(T ÷ μ) = √(4.905 ÷ 5.0 × 10⁻⁴) = 99.0 m s⁻¹",
+        "For the fundamental λ = 2L = 2 × 0.60 m = 1.20 m",
+        "f = v ÷ λ = 99.0 m s⁻¹ ÷ 1.20 m = 82.5 Hz"
+      ],
+      "answer": "82.5 Hz"
+    },
+    {
+      "title": "Mass per unit length from a graph of f² against T",
+      "problem": "For a string of length 0.75 m between its fixed ends, a graph of f² against T for the fundamental is a straight line through the origin with gradient 1.00 × 10³ Hz² N⁻¹. Calculate the mass per unit length of the string.",
+      "steps": [
+        "f = (1 ÷ 2L) √(T ÷ μ), so f² = T ÷ (4 L² μ)",
+        "The gradient of f² against T is 1 ÷ (4 L² μ), so μ = 1 ÷ (4 L² × gradient)",
+        "μ = 1 ÷ (4 × (0.75 m)² × 1.00 × 10³ Hz² N⁻¹) = 1 ÷ 2250",
+        "μ = 4.4 × 10⁻⁴ kg m⁻¹"
+      ],
+      "answer": "4.4 × 10⁻⁴ kg m⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Taking the distance between adjacent nodes as a full wavelength. → Adjacent nodes are half a wavelength apart. For N loops between the first and last node, the distance is N × λ ÷ 2.",
+    "Using the mass in kilograms as the tension. → T = m g, in newtons, and the mass of the hanger must be included in m.",
+    "Using the mass of the whole string instead of the mass per unit length. → μ is in kg m⁻¹. Weigh a measured length and divide.",
+    "Expecting f to be proportional to T. → f = (1 ÷ 2L) √(T ÷ μ), so f is proportional to √T. A graph of f² against T, not f against T, is the straight line.",
+    "Taking the length L of the vibrating string from the vibrator body to the pulley and assuming both ends are perfect nodes. → The vibrator end has a small amplitude and is only approximately a node. Measure from node to node across several loops.",
+    "Setting the frequency once and accepting the first large amplitude. → Adjust the frequency slowly each side of the maximum, and choose the frequency at which the amplitude is greatest and the pattern is clearest."
+  ],
+  "glossary": [
+    {
+      "term": "stationary wave",
+      "definition": "A wave pattern formed by the superposition of two progressive waves of the same frequency travelling in opposite directions, in which energy is not transferred along the wave.",
+      "markScheme": "Say it is formed by superposition of two waves travelling in opposite directions, with fixed nodes and antinodes. Do not say that it \"does not move\" without saying the string vibrates."
+    },
+    {
+      "term": "node",
+      "definition": "A point on a stationary wave where the amplitude is always zero.",
+      "markScheme": "Say zero amplitude (the two waves always cancel). \"A point of minimum movement\" is not enough."
+    },
+    {
+      "term": "antinode",
+      "definition": "A point on a stationary wave where the amplitude is a maximum.",
+      "markScheme": "Say maximum amplitude. It is midway between adjacent nodes."
+    },
+    {
+      "term": "fundamental frequency",
+      "definition": "The lowest frequency at which a stationary wave forms on a string fixed at both ends; the wavelength is twice the length of the string.",
+      "markScheme": "Credit \"lowest natural frequency\" with one antinode and λ = 2L."
+    },
+    {
+      "term": "mass per unit length",
+      "definition": "The mass of a length of string divided by that length, μ, in kg m⁻¹.",
+      "markScheme": "Give mass ÷ length and the unit kg m⁻¹; \"the mass of the string\" loses the mark."
+    },
+    {
+      "term": "resonance",
+      "definition": "The large-amplitude vibration produced when the driving frequency equals a natural frequency of the system.",
+      "markScheme": "Say driving frequency equal to a natural frequency, giving a maximum amplitude. Just \"a loud sound\" or \"a large vibration\" does not earn the mark."
+    }
+  ],
+  "practical": {
+    "title": "Stationary waves on a stretched string",
+    "steps": [
+      {
+        "do": "Attach one end of a string to a vibrator connected to a signal generator. Pass the string over a pulley fixed 0.60 m from the vibrator and hang a mass hanger with a known mass from its end. Calculate T = m g, including the mass of the hanger.",
+        "why": "The weight of the masses provides the tension. Leaving out the hanger would give a tension that is too small."
+      },
+      {
+        "do": "Weigh a measured length of the string, say 2.00 m, on a balance and calculate the mass per unit length μ.",
+        "why": "μ is needed for v = √(T ÷ μ), and it can be compared with the value found from the graph. A long sample reduces the percentage uncertainty in the mass."
+      },
+      {
+        "do": "Switch on the signal generator and increase the frequency slowly from zero. Stop when a large-amplitude stationary wave with one loop appears. Adjust the frequency on each side of the maximum and note the frequency at which the amplitude is greatest.",
+        "why": "At resonance the driving frequency equals a natural frequency of the string, so the amplitude is largest. The peak is broad, so approaching it from both sides and averaging reduces the error."
+      },
+      {
+        "do": "Record the frequency of the fundamental, preferably using a frequency counter or an oscilloscope rather than the dial of the signal generator.",
+        "why": "The dial of a signal generator is often inaccurate, so an independent measurement of the frequency reduces the systematic error."
+      },
+      {
+        "do": "Increase the frequency further to find the second and third harmonics. With a metre rule, measure the distance between the first and the last node, and divide by the number of loops to find λ ÷ 2.",
+        "why": "Nodes can be located more precisely than antinodes, and measuring over several loops reduces the percentage uncertainty in the half-wavelength."
+      },
+      {
+        "do": "Calculate the wave speed v = f λ, and compare it with √(T ÷ μ).",
+        "why": "This tests the equation for the speed of waves on the string, and shows whether tension and μ have been measured correctly."
+      },
+      {
+        "do": "Repeat with a fixed length and different masses, such as 0.20 kg to 1.00 kg in steps of 0.20 kg, finding the resonant frequency of the fundamental for each. Keep L, μ and the amplitude constant.",
+        "why": "Tension is the independent variable, and the frequency of the fundamental is the dependent variable. Controls are L, the string and the amplitude of the vibrator."
+      },
+      {
+        "do": "Plot f² against T. Draw a best-fit line through the origin and find the gradient. Calculate μ = 1 ÷ (4 L² × gradient) and compare it with the weighed value.",
+        "why": "From f² = T ÷ (4 L² μ), the gradient is 1 ÷ (4 L² μ). A straight line through the origin supports the relationship."
+      },
+      {
+        "do": "Estimate the uncertainty with a worst-fit line. Check for a positive intercept on the T axis, which would suggest friction at the pulley.",
+        "why": "Friction makes the true tension smaller than m g by a constant amount, which shifts the line without changing its gradient much."
+      },
+      {
+        "do": "Keep the masses over a tray or a box of sand, and wear eye protection.",
+        "why": "Hanging masses can fall, and a string under tension can snap."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-vibrating-string-01",
+      "type": "mcq",
+      "q": "What is the distance between two adjacent nodes of a stationary wave of wavelength λ?",
+      "options": [
+        "λ",
+        "λ ÷ 2",
+        "λ ÷ 4",
+        "2λ"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Adjacent nodes are half a wavelength apart, and so are adjacent antinodes. A node and the next antinode are λ ÷ 4 apart, which is the slip behind the λ ÷ 4 option."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-02",
+      "type": "mcq",
+      "q": "In an experiment with a vibrating string, nodes rather than antinodes are used to measure the wavelength. What is the main reason?",
+      "options": [
+        "The nodes are further apart than the antinodes, so there are fewer of them to count",
+        "The nodes are the places where the amplitude is a maximum, so they are easier to see",
+        "A node is a point of zero amplitude, so its position can be judged more precisely than the centre of a broad antinode",
+        "The distance between adjacent nodes is a whole wavelength, which is easier to use"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "At a node the string is at rest and the position is well defined. The top of an antinode is flat and its centre is hard to judge. Nodes and antinodes are equally spaced, and adjacent nodes are half a wavelength apart, not one."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-03",
+      "type": "mcq",
+      "q": "A string fixed at both ends vibrates in its fundamental mode. The length and the mass per unit length stay the same, but the tension is increased to four times its original value. What happens to the frequency of the fundamental?",
+      "options": [
+        "It doubles",
+        "It is multiplied by four",
+        "It is multiplied by sixteen",
+        "It is multiplied by √2"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "f = (1 ÷ 2L) √(T ÷ μ), so f is proportional to √T. Four times the tension gives √4 = 2 times the frequency. Choosing four forgets the square root."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-04",
+      "type": "mcq",
+      "q": "A student measures the frequency f of the fundamental of a string for several lengths L, at a constant tension T. The mass per unit length is μ. She plots f against 1 ÷ L and obtains a straight line through the origin. What does the gradient equal?",
+      "options": [
+        "√(T ÷ μ), which is the speed of the waves on the string",
+        "2 √(T ÷ μ), which is twice the speed of the waves on the string",
+        "√(μ ÷ T), which is the reciprocal of the speed of waves",
+        "½ √(T ÷ μ), which is half the speed of the waves on the string"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "From f = (1 ÷ 2L) v with v = √(T ÷ μ), f against 1 ÷ L has a gradient of v ÷ 2. The mistake of giving v forgets that for the fundamental, λ = 2L, not L."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-05",
+      "type": "numeric",
+      "q": "In a stationary-wave experiment on a string, the distance between the first node and the fifth node is 0.60 m. Calculate the wavelength of the waves.",
+      "answer": 0.3,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Between the first and fifth node there are 4 half-wavelengths",
+        "4 × λ ÷ 2 = 0.60 m",
+        "λ = 2 × 0.60 m ÷ 4 = 0.30 m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "How many gaps are there between the first and fifth nodes?",
+        "Each gap is half a wavelength."
+      ],
+      "why": "Counting from the first node to the fifth gives four gaps, not five. Each gap is λ ÷ 2, so λ = 0.30 m."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-06",
+      "type": "numeric",
+      "q": "A string vibrates at a frequency of 120 Hz and the distance between adjacent nodes is 0.25 m. Calculate the speed of waves on the string.",
+      "answer": 60.0,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "λ = 2 × 0.25 m = 0.50 m",
+        "v = f λ = 120 Hz × 0.50 m",
+        "v = 60 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Adjacent nodes are half a wavelength apart.",
+        "Use v = f λ."
+      ],
+      "why": "The distance between nodes is λ ÷ 2, so the wavelength is 0.50 m. The speed is the frequency times the wavelength. Using 0.25 m as λ would give a speed of 30 m s⁻¹, which is the usual slip."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-07",
+      "type": "numeric",
+      "q": "A string of length 0.50 m between its fixed ends vibrates in its fundamental mode at 108 Hz when the tension is 8.0 N. Calculate the mass per unit length of the string. Give your answer in standard form, for example 2.5 × 10⁻³ or 2.5e-3.",
+      "answer": 0.0006858710562414266,
+      "unit": "kg m⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = 2L = 1.00 m, so v = f λ = 108 Hz × 1.00 m = 108 m s⁻¹",
+        "v = √(T ÷ μ), so μ = T ÷ v²",
+        "μ = 8.0 N ÷ (108 m s⁻¹)² = 6.86 × 10⁻⁴ kg m⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What is the wavelength of the fundamental?",
+        "Find v = f λ, then rearrange v = √(T ÷ μ)."
+      ],
+      "why": "The fundamental has λ = 2L, which gives the wave speed. Then μ = T ÷ v². Using L as the wavelength would make v half as large and μ four times too large."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-08",
+      "type": "numeric",
+      "q": "A string of mass per unit length 5.0 × 10⁻⁴ kg m⁻¹ is 0.60 m long between its fixed ends. Calculate the tension needed for the fundamental frequency to be 100 Hz.",
+      "answer": 7.2,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "For the fundamental λ = 2L = 1.20 m",
+        "v = f λ = 100 Hz × 1.20 m = 120 m s⁻¹",
+        "T = μ v² = 5.0 × 10⁻⁴ × (120)² = 7.20 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "What is the wavelength of the fundamental?",
+        "Rearrange v = √(T ÷ μ) to make T the subject."
+      ],
+      "why": "Find the wave speed from f and λ = 2L, then rearrange v = √(T ÷ μ) to get T = μ v². The tension is about 7 N, which is the weight of a mass of about 0.73 kg."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-09",
+      "type": "numeric",
+      "q": "A student calculates the fundamental frequency from f = (1 ÷ 2L) √(T ÷ μ) with L = 0.600 m ± 0.005 m, T = 4.9 N ± 0.1 N and μ = 5.0 × 10⁻⁴ kg m⁻¹ ± 0.2 × 10⁻⁴ kg m⁻¹. Calculate the percentage uncertainty in f.",
+      "answer": 3.8537414965986394,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in L = 0.005 ÷ 0.600 × 100 = 0.833 %",
+        "Percentage uncertainty in T = 0.1 ÷ 4.9 × 100 = 2.04 %, so ½ × 2.04 % = 1.02 % in f",
+        "Percentage uncertainty in μ = 0.2 ÷ 5.0 × 100 = 4.0 %, so ½ × 4.0 % = 2.0 % in f",
+        "Total = 0.833 % + 1.02 % + 2.0 % = 3.85 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in L, T and μ.",
+        "Square roots halve the percentage uncertainty.",
+        "Add the three results."
+      ],
+      "why": "L appears to the power −1, and T and μ appear under a square root, so they count half each. All three percentage uncertainties are added. The uncertainty in μ is the largest contribution."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-10",
+      "type": "short",
+      "q": "Describe how a student can find the resonant frequency of the fundamental of a string using a vibrator and a signal generator, and explain why the amplitude is greatest at that frequency.",
+      "points": [
+        {
+          "text": "Increase the frequency of the signal generator slowly, keeping the length and tension of the string fixed.",
+          "any": [
+            "slowly",
+            "increase the frequency",
+            "vary the frequency",
+            "adjust the frequency",
+            "gradually",
+            "increase",
+            "tune"
+          ]
+        },
+        {
+          "text": "Stop at the frequency where the amplitude is a maximum and a clear stationary wave with one loop is seen; fine-tune on each side.",
+          "any": [
+            "maximum amplitude",
+            "largest amplitude",
+            "greatest amplitude",
+            "one loop",
+            "clear",
+            "nodes",
+            "stationary wave",
+            "biggest amplitude",
+            "maximum"
+          ]
+        },
+        {
+          "text": "At this frequency the driving frequency equals a natural frequency of the string, so reflected waves reinforce the incident waves (resonance).",
+          "any": [
+            "natural frequency",
+            "resonance",
+            "resonates",
+            "reinforce",
+            "in phase",
+            "constructive",
+            "superpos"
+          ]
+        }
+      ],
+      "model": "Slowly increase the frequency of the signal generator, with the length and tension unchanged, until the string shows a large-amplitude stationary wave with a single loop and clear nodes. Fine-tune the frequency each side to find the maximum amplitude. This happens when the driving frequency equals a natural frequency of the string: resonance, when waves reflected from the ends reinforce the incident waves.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "describe",
+      "why": "Describe the method (slow change, watch for maximum amplitude) and explain it with resonance, the driving frequency matching a natural frequency."
+    },
+    {
+      "id": "phy-as-practical-vibrating-string-11",
+      "type": "short",
+      "q": "A student plots f² against the weight mg of the hanging masses for a string of fixed length. The line is straight but crosses the horizontal axis at mg = 0.4 N instead of passing through the origin. Suggest a cause and explain how it produces this intercept.",
+      "points": [
+        {
+          "text": "Friction at the pulley (or a similar constant force) reduces the tension in the string.",
+          "any": [
+            "friction",
+            "pulley",
+            "resist",
+            "drag",
+            "tension is less"
+          ]
+        },
+        {
+          "text": "The tension is less than mg by a roughly constant amount, so the true tension is mg minus about 0.4 N.",
+          "any": [
+            "less than mg",
+            "smaller than mg",
+            "constant",
+            "mg − 0.4",
+            "mg - 0.4",
+            "reduced by",
+            "lower than mg",
+            "tension is smaller"
+          ]
+        },
+        {
+          "text": "The true tension is zero when mg = 0.4 N, so f² is zero there and the line meets the horizontal axis at a positive value instead of passing through the origin.",
+          "any": [
+            "zero when",
+            "tension is zero",
+            "zero tension",
+            "no tension",
+            "f² is zero",
+            "f² = 0"
+          ]
+        }
+      ],
+      "model": "Friction at the pulley reduces the tension, so the true tension is about 0.4 N less than mg. Because this loss is roughly constant, the true tension is zero when mg = 0.4 N, so f² is zero there and the line meets the horizontal axis at a positive value instead of passing through the origin.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "suggest",
+      "why": "The tension is not the same as mg: a constant loss to friction moves the line sideways, giving an intercept on the weight axis. An intercept on the other side would point to a mass, such as the hanger, being left out."
+    }
+  ]
+}

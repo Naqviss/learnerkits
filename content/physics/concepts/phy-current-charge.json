@@ -1,0 +1,390 @@
+{
+  "id": "phy-current-charge",
+  "title": "Electric current and charge",
+  "level": "igcse",
+  "summary": "Describe current as the flow of charge, use I = Q ÷ t with sensible unit conversions, measure current with an ammeter, and apply the current rules for series and parallel circuits.",
+  "sections": [
+    {
+      "heading": "Current is a flow of charge",
+      "body": "In a metal wire, some of the electrons are not tied to a particular atom. These **free electrons** drift around between the fixed positive metal ions. When a cell or other power supply is connected across the ends of the wire, it sets up an electric field in the wire that pushes the free electrons in one direction. The flow of charge that results is an **electric current**.\n\nIn a metal, the charge carriers are electrons. In a salt solution or a molten compound the charge carriers are ions, which are charged atoms or groups of atoms. In every case, current is the **rate of flow of charge**: how much charge passes a point each second.\n\nThe electrons actually drift quite slowly, at roughly a millimetre per second, but a lamp lights almost the instant that you close the switch. This is because the field is set up in the whole circuit at almost the speed of light, and all the free electrons in the wire, including those already in the filament, begin to move together. A tube already full of water behaves in the same way: push in water at one end, and water comes out at the other end at once, even though each drop moves slowly.\n\nA circuit must be a complete loop of conductor to carry a current. A break anywhere, such as an open switch, stops the flow everywhere."
+    },
+    {
+      "heading": "Conventional current and electron flow",
+      "tier": "supplement",
+      "body": "Scientists decided on the direction of current before electrons were discovered. By convention, the current in a circuit is taken to flow from the **positive** terminal of the cell, round the circuit, to the **negative** terminal. This is **conventional current**.\n\nThe electrons, however, are negatively charged and are pushed towards the positive terminal. They flow round the circuit in the **opposite direction** to the conventional current. A negative charge moving one way has the same effect as a positive charge moving the opposite way, so the convention gives all the right predictions.\n\nIn exams and in circuit diagrams, the direction of current is the conventional direction, from positive to negative, unless the question specifically asks about the flow of electrons. The arrow in the symbol of a diode, for example, points the way conventional current can flow."
+    },
+    {
+      "heading": "Charge, current and time: I = Q ÷ t",
+      "tier": "supplement",
+      "body": "Current, charge and time are linked by one equation:\n\n**I = Q ÷ t**\n\nHere I is the current in **amperes** (A), Q is the charge in **coulombs** (C) and t is the time in seconds (s). One ampere is a flow of one coulomb of charge each second, so 1 A = 1 C s⁻¹. The equation can be rearranged as Q = I × t and t = Q ÷ I. A current of 2.0 A for 10 s moves 20 C.\n\nUnits are where marks are lost, so convert before you substitute:\n\n- Milliamperes: 1 mA = 10⁻³ A, so 25 mA = 0.025 A. Microamperes: 1 µA = 10⁻⁶ A.\n- Time must be in seconds: 1 minute = 60 s and 1 hour = 3600 s.\n- If you are asked for a time in hours, find it in seconds and divide by 3600.\n\nA coulomb is a very large amount of charge, since one electron carries only 1.6 × 10⁻¹⁹ C. A 60 W lamp on the mains takes about 0.26 A, which means about 0.26 C pass through it each second.\n\nWhen you have found an answer, check that it is sensible. A phone charger delivering 0.50 A for an hour moves 1800 C. If your answer is far from what you expect, look for an unconverted time or a unit in milliamperes."
+    },
+    {
+      "heading": "Measuring current: the ammeter",
+      "body": "Current is measured with an **ammeter**, which is connected in **series**, meaning in the same loop as the component. To insert one, you break the circuit at the point you want to measure and put the ammeter in the gap, so that all of the current must pass through it. The positive terminal of the ammeter should be connected towards the positive side of the cell.\n\nAn ideal ammeter has **very low resistance**, so it hardly changes the current that it is measuring. This is the reason that an ammeter must never be connected across (in parallel with) a component or a cell. The current would pour through the ammeter, which could damage it and would stop the component working.\n\nMany ammeters have ranges, for example 0 to 1 A and 0 to 5 A, and you pick the smallest range that does not go off the scale for the best accuracy. With an analogue meter, read the needle from straight in front to avoid parallax, and check the zero before you begin. With a digital meter, take care to note whether the reading is in A or mA.\n\nCurrent is not used up as it goes round a circuit. A lamp transfers energy to its surroundings as light and heat, but the charge keeps flowing, and the same amount of charge leaves the lamp every second as enters it. An ammeter before the lamp and one after it read the same."
+    },
+    {
+      "heading": "Current in series and parallel circuits",
+      "body": "In a **series circuit** the components are connected one after another in a single loop. There is only one path, so the **current is the same at every point**. If one component fails, the break stops the current in all of them.\n\nIn a **parallel circuit** the components are connected on separate branches, which join and split at **junctions**. Charge cannot be created or destroyed or build up at a junction, so the current flowing into a junction equals the current flowing out of it. This means that the current from the supply is shared between the branches, and the **branch currents add up to the total**:\n\n**I total = I₁ + I₂ + …**\n\nIf a total current of 5.0 A reaches a junction and 1.8 A flows through one branch, the other branch carries 3.2 A. Identical lamps in parallel share the current equally. A branch with a lower resistance takes a larger share of the current. If one branch is broken, the current in the others is not affected, which is why the lights in a house are connected in parallel: one lamp can fail and the others stay on."
+    },
+    {
+      "heading": "Direct current and alternating current",
+      "body": "In a **direct current (d.c.)** the charge flows in one direction only. Cells and batteries provide direct current. Conventional current flows from the positive terminal to the negative terminal, always in the same direction.\n\nIn an **alternating current (a.c.)** the current repeatedly reverses direction. The electrons do not travel round the circuit. They vibrate backwards and forwards about a fixed position, which is enough to transfer energy to a lamp or heater. Mains electricity is alternating current, and it is supplied at 50 Hz in the UK. This means that the current goes through 50 complete cycles each second, and changes direction 100 times each second. Alternating current comes from generators, and it is easier to transmit over long distances at high voltages, as you will see when you meet transformers.\n\nA graph of the current against time is a straight horizontal line for d.c. and an up-and-down wave, usually a sine wave, for a.c. The current in a lamp heats the filament whichever way it flows, so a lamp lights equally well on a.c. and on d.c."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Charge from current and time",
+      "problem": "A current of 0.40 A flows through a lamp for 3.0 minutes. Calculate the charge that passes through the lamp.",
+      "steps": [
+        "Convert the time to seconds: 3.0 minutes = 3.0 × 60 = 180 s",
+        "Q = I × t",
+        "Q = 0.40 × 180",
+        "Q = 72 C"
+      ],
+      "answer": "72 C"
+    },
+    {
+      "title": "Current from charge and time",
+      "problem": "A charge of 540 C passes through a heater in 6.0 minutes. Calculate the current.",
+      "steps": [
+        "t = 6.0 × 60 = 360 s",
+        "I = Q ÷ t",
+        "I = 540 ÷ 360",
+        "I = 1.5 A"
+      ],
+      "answer": "1.5 A"
+    },
+    {
+      "title": "Currents at a junction",
+      "problem": "A current of 5.0 A flows in the wire that leads to two parallel branches. One branch carries 1.8 A. Calculate the current in the other branch.",
+      "steps": [
+        "The currents in the branches add up to the total current.",
+        "I₁ + I₂ = 5.0 A",
+        "I₂ = 5.0 − 1.8",
+        "I₂ = 3.2 A"
+      ],
+      "answer": "3.2 A"
+    }
+  ],
+  "mistakes": [
+    "The lamp uses up the current, so less current comes out than goes in. → The same current leaves the lamp as enters it. Charge is not used up. The lamp transfers energy from the charge.",
+    "Electrons flow from the positive terminal to the negative terminal. → Electrons flow from negative to positive. Conventional current is drawn from positive to negative, the opposite way.",
+    "Using the time in minutes or the current in milliamperes straight in I = Q ÷ t. → Convert first: time in seconds and current in amperes. For example, 20 mA for 2 minutes is 0.020 A × 120 s = 2.4 C.",
+    "Connecting the ammeter across a component, in parallel. → An ammeter goes in series, in the loop. It has a very low resistance, so across a component it would short-circuit it.",
+    "In a parallel circuit the current is the same in every branch. → The branch currents add up to the supply current, and each branch takes a share depending on its resistance. It is in a series circuit that the current is the same everywhere.",
+    "Electrons travel round the circuit at nearly the speed of light, which is why a lamp lights at once. → The electrons drift slowly. The lamp lights at once because the electric field is set up around the whole circuit almost immediately, so every free electron starts to move together."
+  ],
+  "glossary": [
+    {
+      "term": "electric current",
+      "definition": "The rate of flow of electric charge round a circuit, measured in amperes.",
+      "markScheme": "Say rate of flow of charge. \"Flow of electricity\" or \"flow of electrons\" alone is weaker."
+    },
+    {
+      "term": "coulomb",
+      "definition": "The unit of electric charge. One coulomb is the charge that passes a point in one second when the current is one ampere.",
+      "markScheme": "Link it to current and time: 1 C is the charge flowing each second when the current is 1 A."
+    },
+    {
+      "term": "ampere",
+      "definition": "The unit of electric current. A current of one ampere is a flow of one coulomb of charge each second.",
+      "markScheme": "Give it as one coulomb per second. The symbol is A."
+    },
+    {
+      "term": "conventional current",
+      "definition": "The direction of current taken as flowing from the positive terminal of a cell, round the circuit, to the negative terminal.",
+      "markScheme": "Say positive to negative. Electrons flow the opposite way."
+    },
+    {
+      "term": "ammeter",
+      "definition": "An instrument used to measure current. It is connected in series and has a very low resistance.",
+      "markScheme": "Say in series. Mention low resistance for a second mark."
+    },
+    {
+      "term": "direct current",
+      "definition": "A current that always flows in the same direction, such as the current from a cell.",
+      "markScheme": "Say one direction only. Do not describe it as \"constant\" unless the value stays the same."
+    },
+    {
+      "term": "alternating current",
+      "definition": "A current that repeatedly reverses its direction, such as the mains supply.",
+      "markScheme": "Say that its direction keeps changing (reverses). Mention the frequency of 50 Hz if asked about the UK mains."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-current-charge-01",
+      "type": "mcq",
+      "q": "Which statement correctly defines electric current?",
+      "options": [
+        "The rate of flow of charge",
+        "The energy transferred to each coulomb of charge",
+        "The number of electrons stored in a battery",
+        "The push that a cell gives to the charges in a circuit"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Current is the rate of flow of charge, I = Q ÷ t. The second option is energy per coulomb (e.m.f. or p.d.), which is not current, and the last option is a loose description of the e.m.f. of the cell."
+    },
+    {
+      "id": "phy-current-charge-02",
+      "type": "mcq",
+      "q": "A metal wire is connected to a battery. How does the direction of the electron flow compare with the direction of conventional current?",
+      "options": [
+        "It is the same direction",
+        "It is the opposite direction",
+        "It is at right angles to it",
+        "The electrons do not flow in any particular direction"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Electrons are negative and are pushed towards the positive terminal. Conventional current is drawn from positive to negative, so the two are opposite."
+    },
+    {
+      "id": "phy-current-charge-03",
+      "type": "mcq",
+      "q": "Three identical lamps are connected in series with a cell. An ammeter between the cell and the first lamp reads 0.30 A. What would the same ammeter read if it were placed between the second and third lamps?",
+      "options": [
+        "0.10 A",
+        "0.20 A",
+        "0.30 A",
+        "0.90 A"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a series circuit the current is the same everywhere, because charge is not used up. The lamps transfer energy, but each lets all the charge through. The 0.10 A option is the slip of sharing the current out between the lamps, as in a parallel circuit."
+    },
+    {
+      "id": "phy-current-charge-04",
+      "type": "mcq",
+      "q": "A student connects an ammeter in parallel across a lamp in a working circuit. What is most likely to happen?",
+      "options": [
+        "The ammeter reads zero and the lamp stays at the same brightness",
+        "A large current flows through the ammeter, the lamp goes out, and the ammeter may be damaged",
+        "The lamp gets brighter, because there is more current",
+        "The ammeter gives the same reading as if it had been connected in series"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "An ammeter has a very low resistance, so almost all the current goes through it and bypasses the lamp, which goes out. The large current could damage the meter. This is why ammeters are connected in series."
+    },
+    {
+      "id": "phy-current-charge-05",
+      "type": "numeric",
+      "q": "A current of 0.50 A flows through a bulb for 30 s. Calculate the charge that passes through the bulb.",
+      "answer": 15,
+      "unit": "C",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Q = I × t",
+        "Q = 0.50 × 30",
+        "Q = 15 C"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links charge, current and time?",
+        "Multiply the current by the time."
+      ],
+      "tier": "supplement",
+      "why": "Charge is current multiplied by time. The time is already in seconds, so no conversion is needed. The unit is the coulomb."
+    },
+    {
+      "id": "phy-current-charge-06",
+      "type": "numeric",
+      "q": "A charge of 90 C passes a point in a circuit in 1.5 minutes. Calculate the current in amperes.",
+      "answer": 1,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = 1.5 × 60 = 90 s",
+        "I = Q ÷ t",
+        "I = 90 ÷ 90 = 1.0 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the time to seconds first.",
+        "Divide the charge by the time."
+      ],
+      "tier": "supplement",
+      "why": "Convert 1.5 minutes to 90 s and divide. Dividing by 1.5 would give 60 A, which is far too large for an ordinary circuit."
+    },
+    {
+      "id": "phy-current-charge-07",
+      "type": "numeric",
+      "q": "A current of 25 mA flows through a light-emitting diode for 2.0 minutes. Calculate the charge that passes through it.",
+      "answer": 3,
+      "unit": "C",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = 25 mA = 0.025 A",
+        "t = 2.0 × 60 = 120 s",
+        "Q = I × t = 0.025 × 120 = 3.0 C"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert both the current and the time into the right units first.",
+        "Then use Q = I × t."
+      ],
+      "tier": "supplement",
+      "why": "Two conversions are needed: milliamperes to amperes (divide by 1000) and minutes to seconds (multiply by 60). Using 25 for the current without converting gives 3000 C."
+    },
+    {
+      "id": "phy-current-charge-08",
+      "type": "numeric",
+      "q": "A portable power bank can deliver a total charge of 10 800 C. It is used to power a device that takes a current of 0.30 A. For how many hours can the device run before the charge is used up?",
+      "answer": 10,
+      "unit": "h",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "t = Q ÷ I",
+        "t = 10 800 ÷ 0.30 = 36 000 s",
+        "36 000 ÷ 3600 = 10 hours"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange I = Q ÷ t to make t the subject.",
+        "Your answer will be in seconds. Divide by 3600 to convert it to hours."
+      ],
+      "tier": "supplement",
+      "why": "Divide the charge by the current to find the time in seconds, then convert to hours. Stopping at 36 000 gives the right time in the wrong unit."
+    },
+    {
+      "id": "phy-current-charge-09",
+      "type": "numeric",
+      "q": "The current from a battery in a parallel circuit is 1.2 A. It splits at a junction into two branches. The current in one branch is 450 mA. Calculate the current in the other branch in milliamperes.",
+      "answer": 750,
+      "unit": "mA",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "total current = 1.2 A = 1200 mA",
+        "I₂ = 1200 − 450",
+        "I₂ = 750 mA"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Put both currents in the same unit first.",
+        "The two branch currents add up to the total."
+      ],
+      "why": "The branch currents add up to the total, so subtract the known branch from the total after both are in milliamperes. Subtracting 450 from 1.2 directly gives a meaningless answer."
+    },
+    {
+      "id": "phy-current-charge-10",
+      "type": "short",
+      "q": "Explain why a lamp does not use up the current in a circuit, although it transfers energy.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Current is the rate of flow of charge (the charge passing a point each second).",
+          "any": [
+            "rate of flow",
+            "flow of charge",
+            "charge flowing",
+            "charge per second",
+            "charge passing",
+            "charges moving"
+          ]
+        },
+        {
+          "text": "Charge is not used up in the lamp, so the same current leaves the lamp as enters it.",
+          "any": [
+            "not used up",
+            "charge is conserved",
+            "same current",
+            "same amount",
+            "same charge",
+            "same number of electrons",
+            "same rate"
+          ]
+        },
+        {
+          "text": "The charges transfer energy to the lamp (as heat and light) and then carry on round the circuit.",
+          "any": [
+            "heat and light",
+            "light and heat",
+            "energy to the lamp",
+            "energy to the bulb",
+            "carry on round",
+            "carries on round",
+            "continue round"
+          ]
+        }
+      ],
+      "model": "Current is the flow of charge, and the charge is not used up as it passes through the lamp. The same amount of charge leaves the lamp each second as enters it, so the current is the same on both sides. What the charges lose in the lamp is energy, which is transferred as heat and light.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The key is to separate charge from energy. Charge keeps flowing round the circuit, and energy is transferred from it. Saying that the current is \"smaller\" after the lamp is the mistake."
+    },
+    {
+      "id": "phy-current-charge-11",
+      "type": "short",
+      "q": "Explain why an ammeter must be connected in series with a component and why it should have a very low resistance.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "It is in series so that all the current flowing in the component also flows through the ammeter.",
+          "any": [
+            "same current",
+            "all the current",
+            "all of the current",
+            "whole current",
+            "same loop",
+            "same path",
+            "flows through the ammeter",
+            "passes through the ammeter"
+          ]
+        },
+        {
+          "text": "A low resistance means it does not change (reduce) the current it is measuring.",
+          "any": [
+            "does not change",
+            "doesn't change",
+            "not change",
+            "not reduce",
+            "does not affect",
+            "doesn't affect",
+            "no effect",
+            "little effect",
+            "not alter",
+            "does not alter",
+            "affect the current"
+          ]
+        }
+      ],
+      "model": "The ammeter is connected in series so that the same current passes through it as through the component being measured. It has a very low resistance so that it does not reduce the current in the circuit and the reading is accurate.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two ideas are needed: the series connection, so that the whole current goes through the meter, and the low resistance, so that the meter does not alter what it measures."
+    }
+  ]
+}

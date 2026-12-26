@@ -1,0 +1,481 @@
+{
+  "id": "phy-pressure-force-area",
+  "title": "Pressure, force and area",
+  "level": "igcse",
+  "summary": "Use p = F ÷ A to explain why knives are sharp and skis are wide, calculate the pressure of a solid on the ground, convert cm² and N cm⁻², and apply pressure to hydraulic force multipliers.",
+  "sections": [
+    {
+      "heading": "What pressure is",
+      "body": "A force pressed onto a small area has a very different effect from the same force spread over a large area. You can press a finger on a drawing pin without pain, but if the pin is turned over and pressed into your hand, it hurts. The force is the same, but the area is not. **Pressure** is the force acting at right angles to a surface, divided by the area of the surface:\n\n**pressure = force ÷ area**\n\n**p = F ÷ A**\n\nIn the SI system F is in newtons (N), A is in square metres (m²) and p is in **pascals (Pa)**. One pascal is a pressure of one newton on each square metre, so 1 Pa = 1 N m⁻². This is a very small pressure, about the pressure of a banknote lying flat on a table, so kilopascals (1 kPa = 1000 Pa) and megapascals (1 MPa = 1 000 000 Pa) are also used.\n\nOnly the part of the force that acts at right angles to the surface counts. For the weight of an object resting on a horizontal surface, the force is its weight, which acts straight down."
+    },
+    {
+      "heading": "Making pressure bigger or smaller",
+      "body": "The equation p = F ÷ A shows two ways to change pressure. For a given force, pressure is **inversely proportional to the area**: halve the area and the pressure doubles. For a given area, it is **directly proportional to the force**.\n\n**To make the pressure large, make the area small.** A knife has a very thin edge and a nail has a very small point, so that a modest force produces a very large pressure and the material gives way. Sharpening a knife reduces the area of its edge, so it cuts more easily with the same push. Drawing pins, needles, teeth and spikes work in the same way.\n\n**To make the pressure small, make the area large.** Skis and snowshoes spread a person's weight over a large area, so the pressure on the snow is small and they do not sink in. A tractor has wide tyres, and a tank has caterpillar tracks, so that the pressure on soft ground is smaller. A camel's broad feet do the same for the desert sand. A stiletto heel does the opposite: the whole weight of the wearer rests on a tiny area, giving a very large pressure, which is why such heels can damage a wooden floor.\n\nIn an explanation, always say which quantity is the same, which is different, and what the effect on pressure is."
+    },
+    {
+      "heading": "The pressure of a solid on the ground",
+      "body": "A solid object resting on a horizontal surface exerts a force on the surface equal to its weight, W = m × g. The area is the area of contact, which is the area of the part touching the surface, not the whole surface of the object. So:\n\n**p = W ÷ A = (m × g) ÷ A**\n\nIf an object touches the ground at several places, add the contact areas. A person standing on two feet of 0.020 m² each is standing on 0.040 m². Standing on one foot halves the area and doubles the pressure, though the force (the weight) stays the same. A brick has three different faces. Lying flat on its largest face it exerts the smallest pressure, and standing on its smallest end it exerts the greatest. The weight is the same each time; only the area changes.\n\nTake care with the mass and weight. A question may give a mass in kg, so you must multiply by g (10 N kg⁻¹ here) to find the force. A question that gives the weight in newtons needs no multiplication."
+    },
+    {
+      "heading": "Units and rearranging",
+      "body": "The equation can be arranged to give any of the three quantities:\n\n- **p = F ÷ A** to find the pressure\n- **F = p × A** to find the force\n- **A = F ÷ p** to find the area\n\nKeep the units consistent. If the area is given in cm² or mm², convert it to m² before you use it, because the pascal is a newton per square metre.\n\n- 1 m = 100 cm, so 1 m² = 100 × 100 = 10 000 cm². To change cm² to m², **divide by 10 000**. So 12 cm² = 0.0012 m².\n- 1 m = 1000 mm, so 1 m² = 1 000 000 mm². To change mm² to m², divide by 1 000 000.\n- A pressure in N cm⁻² is converted to Pa by multiplying by 10 000. So 3.0 N cm⁻² = 30 000 N m⁻² = 30 000 Pa.\n\nThe usual mistake is to divide by 100 instead of 10 000, since the factor is squared. A quick check on size helps: the pressure of a person standing is typically some tens of kilopascals, and a pressure of millions of pascals only occurs under very sharp points."
+    },
+    {
+      "heading": "Hydraulic systems and force multipliers",
+      "body": "A **hydraulic system** uses a liquid in a sealed tube to transmit pressure. Two properties of liquids are used: they are almost incompressible, and a pressure applied to an enclosed liquid is transmitted equally to every part of it.\n\nA small piston of area A₁ has a force F₁ applied to it. The pressure in the liquid is p = F₁ ÷ A₁. The same pressure acts on a large piston of area A₂, which therefore experiences a force F₂ = p × A₂. Putting these together:\n\n**F₁ ÷ A₁ = F₂ ÷ A₂**, so **F₂ = F₁ × (A₂ ÷ A₁)**\n\nIf the large piston has 40 times the area, the output force is 40 times the input force. That is why a small push on a garage jack lifts a car, and why the brakes in a car, hydraulic lifts, diggers and presses use liquids.\n\nThere is no free gain. Energy is conserved, so the work done on each piston is the same (ignoring friction): F₁ × d₁ = F₂ × d₂. The large piston moves a smaller distance than the small piston by the same factor. The force is multiplied at the cost of distance.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Pressure from the weight of a person",
+      "problem": "A person of mass 60 kg stands on both feet. The area of contact of each foot is 0.020 m². Calculate the pressure that the person exerts on the ground. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Weight W = m × g = 60 × 10 = 600 N",
+        "Total contact area A = 2 × 0.020 = 0.040 m²",
+        "p = F ÷ A = 600 ÷ 0.040",
+        "p = 15 000 Pa (15 kPa)"
+      ],
+      "answer": "15 000 Pa"
+    },
+    {
+      "title": "Finding an area from a force and a pressure",
+      "problem": "A loaded trailer has a weight of 2400 N. The soft ground it stands on can safely carry a pressure of no more than 30 kPa. Calculate the smallest total area of its wheels that must be in contact with the ground.",
+      "steps": [
+        "Convert the pressure to pascals: 30 kPa = 30 × 1000 = 30 000 Pa",
+        "Rearrange p = F ÷ A to give A = F ÷ p",
+        "A = 2400 ÷ 30 000",
+        "A = 0.080 m²"
+      ],
+      "answer": "0.080 m²"
+    },
+    {
+      "title": "A hydraulic jack",
+      "problem": "A force of 40 N is applied to a small piston of area 5.0 cm² in a hydraulic jack. The large piston has an area of 200 cm². Calculate the pressure in the liquid in N cm⁻², and the force on the large piston.",
+      "steps": [
+        "Pressure p = F₁ ÷ A₁ = 40 ÷ 5.0 = 8.0 N cm⁻²",
+        "The same pressure acts on the large piston: F₂ = p × A₂ = 8.0 × 200",
+        "F₂ = 1600 N",
+        "Check: area ratio = 200 ÷ 5.0 = 40, and force ratio = 1600 ÷ 40 = 40"
+      ],
+      "answer": "8.0 N cm⁻² (80 000 Pa); output force 1600 N"
+    }
+  ],
+  "mistakes": [
+    "Pressure and force are the same thing. → Pressure is the force on each unit of area. The same force gives a high pressure on a small area and a low pressure on a large area.",
+    "Dividing by 100 to change cm² into m². → 1 m² is 100 cm × 100 cm = 10 000 cm², so divide by 10 000. The same factor applies to N cm⁻² to Pa, where you multiply by 10 000.",
+    "A larger object always exerts a larger pressure. → What matters is the force divided by the area of contact. A heavy elephant has large feet, so its pressure is smaller than that of a person in stiletto heels.",
+    "A knife cuts well because it has a greater force. → The force of the cut may be the same. The sharp edge has a much smaller area, which gives a much larger pressure.",
+    "Forgetting to convert the mass to a weight. → In p = F ÷ A, F is a force in newtons. For a resting object F = m × g, so a mass of 60 kg gives a force of 600 N, not 60 N.",
+    "In a hydraulic system, the larger piston moves the same distance as the smaller one. → The output force is bigger, but the piston moves a smaller distance, so that the work is the same on each side."
+  ],
+  "glossary": [
+    {
+      "term": "pressure",
+      "definition": "The force acting normally (at right angles) on a surface divided by the area of the surface.",
+      "markScheme": "Say \"force per unit area\" or \"force ÷ area\", and mention that the force is at right angles to the surface."
+    },
+    {
+      "term": "pascal",
+      "definition": "The unit of pressure; one pascal is a force of one newton acting on an area of one square metre (1 Pa = 1 N m⁻²).",
+      "markScheme": "Give both parts: one newton and one square metre. Do not confuse the pascal with the newton."
+    },
+    {
+      "term": "area of contact",
+      "definition": "The area of the surface of an object that is actually touching the other surface.",
+      "markScheme": "Use the area of the part touching, not the whole surface of the object."
+    },
+    {
+      "term": "hydraulic system",
+      "definition": "A system in which a pressure applied to a liquid in a sealed tube is transmitted to another piston, often to multiply a force.",
+      "markScheme": "Mention a liquid that cannot be compressed and a pressure that is transmitted equally."
+    },
+    {
+      "term": "force multiplier",
+      "definition": "A device in which a small input force produces a larger output force, usually at the cost of a smaller distance moved.",
+      "markScheme": "Say that the output force is larger but the output moves a smaller distance, because the work is the same."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-pressure-force-area-01",
+      "type": "mcq",
+      "q": "The same force of 100 N acts on four different areas. On which area is the pressure greatest?",
+      "options": [
+        "0.10 m²",
+        "0.50 m²",
+        "0.020 m²",
+        "0.050 m²"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "For a fixed force, the pressure is greatest on the smallest area. The pressures are 1000 Pa on 0.10 m², 200 Pa on 0.50 m², 5000 Pa on 0.020 m² and 2000 Pa on 0.050 m². Choosing the largest area comes from thinking that more area means more pressure."
+    },
+    {
+      "id": "phy-pressure-force-area-02",
+      "type": "mcq",
+      "q": "A brick rests on a table on its largest face. It is turned so that it rests on its smallest face, which has one quarter of the area. What happens to the force and the pressure that the brick exerts on the table?",
+      "options": [
+        "The force is unchanged and the pressure becomes four times greater",
+        "The force becomes four times greater and the pressure is unchanged",
+        "The force and the pressure both stay the same",
+        "The force is unchanged and the pressure becomes four times smaller"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The force on the table is the weight of the brick, which does not change. Pressure = force ÷ area, so dividing by a quarter of the area makes the pressure four times larger. Many students think a smaller area means a smaller pressure."
+    },
+    {
+      "id": "phy-pressure-force-area-03",
+      "type": "mcq",
+      "q": "In a hydraulic press the output piston has 10 times the area of the input piston. Compared with the input piston, the output piston exerts",
+      "options": [
+        "10 times the force and moves 10 times the distance",
+        "the same force and moves one tenth of the distance",
+        "one tenth of the force and moves 10 times the distance",
+        "10 times the force and moves one tenth of the distance"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The pressure is the same, so the force is proportional to the area: 10 times as much. Work is conserved, so the force multiplied by the distance must be the same on both sides, and the output piston moves one tenth of the distance. A force multiplier cannot also multiply distance.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-pressure-force-area-04",
+      "type": "numeric",
+      "q": "A force of 300 N acts at right angles to a surface of area 0.50 m². Calculate the pressure on the surface.",
+      "answer": 600.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p = F ÷ A",
+        "p = 300 ÷ 0.50",
+        "p = 600 Pa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Pressure is the force divided by the area. The units are N m⁻², which is the pascal.",
+      "hints": [
+        "Which equation links pressure, force and area?"
+      ]
+    },
+    {
+      "id": "phy-pressure-force-area-05",
+      "type": "numeric",
+      "q": "A block of mass 12 kg rests on a table. The face in contact with the table is a rectangle 0.20 m by 0.30 m. Calculate the pressure on the table. (g = 10 N kg⁻¹)",
+      "answer": 2000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Weight = m × g = 12 × 10 = 120 N",
+        "Area = 0.20 × 0.30 = 0.060 m²",
+        "p = F ÷ A = 120 ÷ 0.060 = 2000 Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The force on the table is the weight of the block. The area is the area of the face in contact. Forgetting to calculate the weight would give 200 Pa.",
+      "hints": [
+        "Find the weight first.",
+        "Find the area of the rectangle in m²."
+      ]
+    },
+    {
+      "id": "phy-pressure-force-area-06",
+      "type": "numeric",
+      "q": "A force of 36 N acts at right angles on a surface of area 12 cm². Calculate the pressure in pascals.",
+      "answer": 30000,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "A = 12 cm² = 12 ÷ 10 000 = 0.0012 m²",
+        "p = F ÷ A = 36 ÷ 0.0012",
+        "p = 30 000 Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The area has to be in m² for the answer to be in pascals. 12 cm² is 0.0012 m², not 0.12 m². In N cm⁻² the pressure is 3.0, which is 30 000 when multiplied by 10 000.",
+      "hints": [
+        "Convert the area to m² by dividing by 10 000.",
+        "Then use p = F ÷ A."
+      ]
+    },
+    {
+      "id": "phy-pressure-force-area-07",
+      "type": "numeric",
+      "q": "A student of mass 50 kg stands on two stiletto heels. The area of each heel in contact with the floor is 1.0 cm². Calculate the pressure that the student exerts on the floor. Give your answer in kPa. (g = 10 N kg⁻¹)",
+      "answer": 2500.0,
+      "unit": "kPa",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Weight = 50 × 10 = 500 N",
+        "Total area = 2 × 1.0 cm² = 2.0 cm² = 2.0 × 10⁻⁴ m²",
+        "p = 500 ÷ (2.0 × 10⁻⁴) = 2 500 000 Pa",
+        "p = 2500 kPa"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The whole weight rests on a very small total area, so the pressure is huge compared with a person on flat shoes. Remember to convert cm² to m² and Pa to kPa.",
+      "hints": [
+        "Add the two areas of contact.",
+        "Convert the area from cm² to m².",
+        "Divide the answer in pascals by 1000 for kPa."
+      ]
+    },
+    {
+      "id": "phy-pressure-force-area-08",
+      "type": "numeric",
+      "q": "A force of 150 N is applied to a small piston of area 4.0 cm² in a hydraulic jack. The large piston has an area of 160 cm². Calculate the force exerted on the large piston.",
+      "answer": 6000.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Pressure in liquid = F₁ ÷ A₁ = 150 ÷ 4.0 = 37.5 N cm⁻²",
+        "F₂ = p × A₂ = 37.5 × 160",
+        "F₂ = 6000 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The pressure in the liquid is the same everywhere, so F₂ = F₁ × A₂ ÷ A₁. The area ratio is 40, so the force is 40 times larger: 6000 N. The area units cancel, so there is no need to convert cm² to m² here.",
+      "hints": [
+        "Calculate the pressure produced by the small piston.",
+        "The same pressure acts on the large piston."
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-pressure-force-area-09",
+      "type": "short",
+      "q": "Explain why a sharp knife cuts more easily than a blunt knife when the same force is applied.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The sharp knife has a much smaller area of edge in contact with the material.",
+          "any": [
+            "smaller area",
+            "less area",
+            "small area",
+            "thinner edge",
+            "smaller surface",
+            "narrow",
+            "thin edge"
+          ]
+        },
+        {
+          "text": "So the same force gives a greater pressure on the material (pressure = force ÷ area), which makes it cut.",
+          "any": [
+            "greater pressure",
+            "higher pressure",
+            "larger pressure",
+            "more pressure",
+            "bigger pressure",
+            "pressure is greater",
+            "force ÷ area",
+            "force / area",
+            "force divided by area",
+            "pressure on the material is greater",
+            "pressure on the material is higher",
+            "pressure on the material is larger",
+            "pressure on the material is bigger",
+            "pressure on the material increases",
+            "increases the pressure",
+            "increased pressure",
+            "pressure is increased",
+            "pressure is higher",
+            "pressure is larger",
+            "pressure is bigger"
+          ]
+        }
+      ],
+      "model": "The edge of a sharp knife has a much smaller area. The same force acts over a smaller area, so the pressure on the material is greater, and the material is cut.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: the smaller area, and the link to a greater pressure for the same force. Saying that \"a sharp knife has more force\" is wrong."
+    },
+    {
+      "id": "phy-pressure-force-area-10",
+      "type": "short",
+      "q": "A tractor works on soft, muddy ground. Explain why wide tyres reduce the chance of the tractor sinking into the ground.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The weight of the tractor, and so the force on the ground, is the same, but wide tyres have a larger area of contact with the ground.",
+          "any": [
+            "larger area",
+            "greater area",
+            "bigger area",
+            "more area",
+            "wider area",
+            "spread",
+            "large area"
+          ]
+        },
+        {
+          "text": "Pressure = force ÷ area, so a larger area gives a smaller pressure on the ground, so it sinks less.",
+          "any": [
+            "smaller pressure",
+            "less pressure",
+            "lower pressure",
+            "pressure is smaller",
+            "pressure is less",
+            "pressure is lower",
+            "reduces the pressure",
+            "reduced pressure",
+            "pressure decreases",
+            "pressure on the ground is smaller",
+            "pressure on the ground is less",
+            "pressure on the ground is lower",
+            "pressure on the ground decreases",
+            "pressure on the ground is reduced",
+            "reduces pressure",
+            "pressure is reduced",
+            "pressure decreases",
+            "decreases the pressure"
+          ]
+        }
+      ],
+      "model": "The tractor's weight is the same whatever tyres it has. Wide tyres spread this force over a larger area of contact. Because pressure = force ÷ area, the pressure on the ground is smaller, so the tractor is less likely to sink in.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The two links are: larger area for the same force, then smaller pressure. Many candidates say that wide tyres \"reduce the weight\", which they do not."
+    },
+    {
+      "id": "phy-pressure-force-area-11",
+      "type": "short",
+      "q": "Explain how a hydraulic jack allows a small force applied by a person to lift a heavy car.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The liquid cannot be compressed, so the pressure applied by the small piston is transmitted equally through the liquid to the large piston.",
+          "any": [
+            "incompressible",
+            "cannot be compressed",
+            "can't be compressed",
+            "transmitted",
+            "same pressure",
+            "equally",
+            "everywhere",
+            "pressure is the same"
+          ]
+        },
+        {
+          "text": "Pressure = force ÷ area, so the same pressure acting on a much larger area produces a much larger force.",
+          "any": [
+            "larger area",
+            "greater area",
+            "bigger area",
+            "force ÷ area",
+            "force / area",
+            "force = pressure × area",
+            "force = pressure x area",
+            "pressure × area",
+            "pressure x area",
+            "force is larger",
+            "bigger force",
+            "greater force"
+          ]
+        },
+        {
+          "text": "The small piston has to move a greater distance than the large piston, so the work done on each side is the same.",
+          "any": [
+            "greater distance",
+            "further",
+            "larger distance",
+            "bigger distance",
+            "smaller distance",
+            "work done",
+            "same work",
+            "energy is conserved",
+            "less distance",
+            "moves less"
+          ]
+        }
+      ],
+      "model": "The liquid is incompressible, and the pressure applied to it by the small piston is transmitted equally to the large piston. Because force = pressure × area, the large piston has a much greater force. The small piston moves through a greater distance than the large piston, so the work done on both is the same.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Look for three ideas: pressure transmitted through an incompressible liquid, force = pressure × area for the larger piston, and the trade-off of distance. Students often leave out the third.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-pressure-force-area-12",
+      "type": "numeric",
+      "q": "A force of 480 N acts at right angles on a surface and produces a pressure of 12 kPa. Calculate the area of the surface in m².",
+      "answer": 0.04,
+      "unit": "m²",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p = 12 kPa = 12 × 1000 = 12 000 Pa",
+        "Rearrange p = F ÷ A to give A = F ÷ p",
+        "A = 480 ÷ 12 000",
+        "A = 0.040 m²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The area is the force divided by the pressure, and the pressure must be in pascals first. Using 12 instead of 12 000 gives 40 m², which is far too large for a force of only 480 N.",
+      "hints": [
+        "Change kilopascals to pascals first.",
+        "Rearrange p = F ÷ A to make A the subject."
+      ]
+    },
+    {
+      "id": "phy-pressure-force-area-13",
+      "type": "numeric",
+      "q": "A small block rests on a bench. The pressure under the block is 3.5 N cm⁻² and the area of the block in contact with the bench is 0.0040 m². Calculate the weight of the block in newtons.",
+      "answer": 140,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "3.5 N cm⁻² = 3.5 × 10 000 = 35 000 Pa",
+        "Rearrange p = F ÷ A to give F = p × A",
+        "F = 35 000 × 0.0040",
+        "F = 140 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The pressure is in N cm⁻² and the area is in m², so one of them has to be converted: multiplying by 10 000 changes N cm⁻² to pascals. Multiplying 3.5 by 0.0040 with no conversion gives 0.014 N, which is far too small to be the weight of a block.",
+      "hints": [
+        "Change N cm⁻² to pascals by multiplying by 10 000.",
+        "Then use F = p × A."
+      ]
+    }
+  ]
+}

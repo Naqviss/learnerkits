@@ -1,0 +1,385 @@
+{
+  "id": "phy-as-resistance-resistivity-iv",
+  "title": "Resistance, resistivity and I–V characteristics",
+  "level": "as",
+  "summary": "Use R = V ÷ I and R = ρL ÷ A, recognise and explain the I–V characteristics of a wire, filament lamp, diode, thermistor and LDR, and describe how resistivity is measured.",
+  "sections": [
+    {
+      "heading": "Resistance and Ohm's law",
+      "body": "The **resistance** R of a component is the ratio of the p.d. across it to the current through it:\n\n**R = V ÷ I**\n\nThe unit is the **ohm (Ω)**, and 1 Ω = 1 V A⁻¹: a component has a resistance of 1 Ω if a p.d. of 1 V drives a current of 1 A. Resistance tells you how hard it is to push current through something. For a given p.d., a high resistance means a small current.\n\nThis equation is a definition and it works for every component at every point. **Ohm's law** is a separate statement about one kind of behaviour: for a metallic conductor at constant temperature, the current is directly proportional to the p.d. across it. A component that obeys it is **ohmic**, and its resistance is constant. Its I–V graph is a straight line through the origin, and with I on the vertical axis the gradient is 1 ÷ R, so a steeper line means a smaller resistance.\n\nFor a component that is not ohmic the resistance changes with the p.d., so the I–V graph is a curve. The resistance at any point on the curve is still V ÷ I for that point, the coordinates divided. It is not 1 ÷ (gradient of the tangent), and not the gradient of the curve. That is a very common slip."
+    },
+    {
+      "heading": "I–V characteristics of five components",
+      "body": "A characteristic is a graph of the current in a component against the p.d. across it. You need to recognise five of them and explain their shape in terms of charge carriers.\n\n- **Metal wire at constant temperature:** a straight line through the origin, the same in both directions. The resistance is constant because the number density of electrons stays the same and the ions vibrate the same amount.\n- **Filament lamp:** a curve through the origin, symmetrical in both directions, which flattens as the p.d. rises. As more current flows, more energy is transferred as thermal energy and the filament becomes very hot. The positive ions vibrate with greater amplitude and collide with the electrons more often, which lowers the drift speed for a given p.d. The resistance V ÷ I rises, even though the number of free electrons barely changes.\n- **Semiconductor diode:** it conducts in one direction only. In the forward direction almost no current flows until the p.d. reaches a threshold (about 0.6 V for a silicon diode), and then the current rises very steeply. In the reverse direction the current is negligible, which means the resistance is very high, until the diode breaks down at a large reverse p.d.\n- **NTC thermistor:** an NTC (negative temperature coefficient) thermistor has a resistance that falls as its temperature rises. The heating releases more charge carriers, so n rises sharply, and this outweighs the increase in lattice vibrations. If the current is raised, the self-heating lowers the resistance, and the I–V curve becomes steeper.\n- **Light-dependent resistor (LDR):** its resistance falls as the light intensity increases, because photons release more charge carriers. At a constant light level and a small current, it is close to ohmic.\n\nIn each case, remember how to read the graph. The resistance at a point is V ÷ I. If the ratio I ÷ V at a point (the slope of the straight line from the origin to that point) rises as the p.d. increases, the resistance is falling."
+    },
+    {
+      "heading": "Resistivity",
+      "body": "Two wires of different length or thickness have different resistances even when they are made from the same metal. Resistance depends on the material and on the shape.\n\n- Doubling the length doubles the resistance, because the charge carriers make twice as many collisions on the way through. R ∝ L.\n- Doubling the cross-sectional area halves the resistance, because there are twice as many carriers sharing the current. R ∝ 1 ÷ A.\n\nThe constant of proportionality is a property of the material called the **resistivity ρ**:\n\n**R = ρ L ÷ A**, so **ρ = R A ÷ L**\n\nThe unit of resistivity is the **ohm metre (Ω m)**, not Ω m⁻¹. It is the resistance of a sample of the material 1 m long and 1 m² in cross-section, at a stated temperature. Copper, a good conductor, has ρ ≈ 1.7 × 10⁻⁸ Ω m. The alloy nichrome, used in heating elements, has ρ ≈ 1.1 × 10⁻⁶ Ω m, about 65 times higher, so a short length of thin nichrome wire gives enough resistance to glow in a toaster, without being so long that it would not fit. Pure silicon is around 10³ Ω m, and good insulators are above 10¹⁰ Ω m.\n\nFor a wire, A = π d² ÷ 4. Convert diameters in mm to m before squaring, or convert the area from mm² to m² afterwards (1 mm² = 10⁻⁶ m²). If a wire is stretched, its volume stays the same: it becomes longer and thinner, and both changes increase the resistance. Stretching it to three times its length makes the area one third, so the resistance rises by 3 × 3 = 9 times."
+    },
+    {
+      "heading": "Temperature, semiconductors and superconductors",
+      "body": "Resistance changes with temperature. For a **metal**, a higher temperature makes the ions vibrate more and collide more with the electrons, so the resistance increases. The number density of carriers hardly changes. For a **semiconductor** such as the one in an NTC thermistor, the carrier number density rises quickly with temperature and the resistance falls. This is why a thermistor can act as a temperature sensor.\n\nA **superconductor** is a material whose resistance falls to exactly zero when it is cooled below a critical temperature. Mercury does this at about 4.2 K, and some ceramic compounds become superconducting above 90 K. With zero resistance, a current in a closed loop can continue with no source, and there is no heating (P = I² R is zero), which makes a superconducting coil useful for the very strong magnetic fields in medical MRI scanners. The need for cooling is the main limitation."
+    },
+    {
+      "heading": "Measuring the resistivity of a wire",
+      "body": "The standard method rewrites R = ρ L ÷ A as a straight-line graph. Stretch a length of uniform wire along a metre rule. Connect it in series with a cell (or a low-voltage supply), an ammeter and a switch. Connect a voltmeter across the wire, using a clip or a jockey so that you can change the length L between the voltmeter leads. For each L from about 0.100 m to 1.000 m, record V and I and calculate R = V ÷ I. Plot R against L. The gradient is ρ ÷ A, so ρ = gradient × A.\n\nThe diameter d of the wire is the key measurement, and a micrometer is the right instrument. Measure it at several places along the wire and in two perpendicular directions at each place, because the wire may not be perfectly round or uniform. Take the mean and calculate A = π d² ÷ 4. Because d is squared, the percentage uncertainty in A is twice the percentage uncertainty in d, so this measurement often dominates the uncertainty in ρ.\n\nKeep the current small and switch it off between readings. A large current heats the wire, and the resistance of a metal rises with temperature, which would make the graph curve. Check the micrometer for a zero error before you start, and check the ammeter and voltmeter zeros."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resistance from the dimensions",
+      "problem": "A heating element is made from 1.5 m of nichrome wire of diameter 0.40 mm. The resistivity of nichrome is 1.1 × 10⁻⁶ Ω m. Calculate the resistance of the wire and the current when it is connected to a 12 V supply.",
+      "steps": [
+        "Radius = 0.20 × 10⁻³ m, so A = π r² = π × (0.20 × 10⁻³)² = 1.26 × 10⁻⁷ m²",
+        "R = ρ L ÷ A = (1.1 × 10⁻⁶ × 1.5) ÷ 1.26 × 10⁻⁷",
+        "R = 13.1 Ω",
+        "I = V ÷ R = 12 ÷ 13.1 = 0.91 A"
+      ],
+      "answer": "R = 13.1 Ω and I = 0.91 A"
+    },
+    {
+      "title": "Resistivity from measurements",
+      "problem": "A student measures the p.d. across a 0.820 m length of wire as 1.50 V when the current is 0.30 A. The mean diameter of the wire, measured with a micrometer, is 0.32 mm. Calculate the resistivity of the metal.",
+      "steps": [
+        "R = V ÷ I = 1.50 ÷ 0.30 = 5.0 Ω",
+        "A = π d² ÷ 4 = π × (0.32 × 10⁻³)² ÷ 4 = 8.04 × 10⁻⁸ m²",
+        "ρ = R A ÷ L = (5.0 × 8.04 × 10⁻⁸) ÷ 0.820",
+        "ρ = 4.9 × 10⁻⁷ Ω m"
+      ],
+      "answer": "4.9 × 10⁻⁷ Ω m"
+    }
+  ],
+  "mistakes": [
+    "The resistance of a filament lamp at a point on its I–V curve is the gradient of the curve there. → The resistance is V ÷ I, the coordinates at that point. The gradient of an I–V line is 1 ÷ R only for an ohmic component, with I on the vertical axis.",
+    "Ohm's law says V = I R, so every component obeys it. → V = I R is the definition of resistance. Ohm's law says that I is proportional to V for a metal at constant temperature. A lamp, diode and thermistor are not ohmic.",
+    "A filament lamp's resistance rises because it has fewer electrons when hot. → The number of free electrons is almost unchanged. The ions vibrate more at higher temperature, so there are more collisions and the electrons drift more slowly for the same p.d.",
+    "Doubling the diameter of a wire halves its resistance. → The area depends on d², so doubling the diameter makes the area four times larger and the resistance one quarter of its value.",
+    "Resistivity is measured in Ω m⁻¹ and means the same as resistance. → Resistivity is a property of the material, with unit Ω m. A sample's resistance depends on its length and area as well."
+  ],
+  "glossary": [
+    {
+      "term": "resistance",
+      "definition": "The ratio of the potential difference across a component to the current through it: R = V ÷ I.",
+      "markScheme": "Write \"p.d. divided by current\" with the p.d. across the component. \"Opposition to current\" alone is not enough, and \"V = IR\" without saying what the symbols mean loses the mark."
+    },
+    {
+      "term": "Ohm's law",
+      "definition": "For a metallic conductor at constant temperature, the current is directly proportional to the potential difference across it.",
+      "markScheme": "You must include \"constant temperature\" and \"directly proportional\". Stating V = I R only loses the mark, because that is the definition of resistance."
+    },
+    {
+      "term": "resistivity",
+      "definition": "A property of a material, ρ = R A ÷ L, equal to the resistance of a 1 m length with a cross-section of 1 m² at a stated temperature.",
+      "markScheme": "Give the equation with the meaning of each symbol, and the unit ohm metre (Ω m). Calling it \"resistance per unit length\" loses the mark."
+    },
+    {
+      "term": "ohmic conductor",
+      "definition": "A conductor whose current is directly proportional to the p.d. across it, so that its resistance is constant (the I–V graph is a straight line through the origin).",
+      "markScheme": "Say that the resistance is constant, and that this holds at constant temperature. \"Obeys V = I R\" is not enough."
+    },
+    {
+      "term": "superconductor",
+      "definition": "A material that has zero electrical resistance when it is cooled below its critical temperature.",
+      "markScheme": "Say \"zero resistance\" and \"below a critical temperature\". Saying \"very low resistance\" loses the mark."
+    },
+    {
+      "term": "NTC thermistor",
+      "definition": "A semiconductor resistor whose resistance decreases as its temperature increases.",
+      "markScheme": "Say that resistance decreases as temperature rises. Add that more charge carriers are released for a full explanation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-resistance-resistivity-iv-01",
+      "type": "mcq",
+      "q": "Which statement is Ohm's law?",
+      "options": [
+        "For a metallic conductor at constant temperature, the current is directly proportional to the p.d. across it.",
+        "The resistance of every conductor is equal to V ÷ I.",
+        "For any conductor, the p.d. across it is proportional to the current at any temperature.",
+        "The current in a conductor is inversely proportional to the p.d. across it."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Ohm's law is a statement about a metallic conductor at constant temperature. Statements that leave out the conditions, or that simply restate R = V ÷ I, are not Ohm's law: the definition of resistance applies to every component."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-02",
+      "type": "mcq",
+      "q": "Which description of the I–V characteristic of a silicon semiconductor diode is correct?",
+      "options": [
+        "A straight line through the origin in both directions.",
+        "A symmetrical curve that flattens as the p.d. increases in both directions.",
+        "Almost no current in the forward direction until about 0.6 V, then a rapid rise, and almost no current in the reverse direction.",
+        "Large current in the reverse direction and almost none in the forward direction."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A diode conducts in one direction only, once the forward p.d. exceeds a threshold. A straight line through the origin describes a metal at constant temperature, and a symmetrical curve that flattens describes a filament lamp."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-03",
+      "type": "mcq",
+      "q": "A student measures R for a wire at several lengths L and plots R on the vertical axis against L on the horizontal axis. The graph is a straight line through the origin. The wire has a uniform cross-sectional area A and resistivity ρ. What is the gradient?",
+      "options": [
+        "ρ × A",
+        "A ÷ ρ",
+        "ρ",
+        "ρ ÷ A"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "R = ρ L ÷ A has the form y = m x with m = ρ ÷ A. Choosing ρ × A is what you get by multiplying by the area instead of dividing."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-04",
+      "type": "mcq",
+      "q": "An LDR is moved from a dim room into bright light. What happens to its resistance, and why?",
+      "options": [
+        "It increases, because the light heats the ions and they vibrate more.",
+        "It decreases, because the light releases more charge carriers.",
+        "It decreases, because the light makes the charge carriers move faster.",
+        "It stays the same, because an LDR is a metallic conductor."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "In an LDR (a semiconductor) incoming photons release extra charge carriers, which increases n and decreases the resistance. The answer that the light heats the ions applies the explanation for a metal."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-05",
+      "type": "numeric",
+      "q": "A resistor has a p.d. of 4.5 V across it when the current is 15 mA. Calculate its resistance.",
+      "answer": 300.0,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "I = 15 mA = 15 × 10⁻³ A = 0.015 A",
+        "R = V ÷ I = 4.5 ÷ 0.015",
+        "R = 300 Ω"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the current to amperes first."
+      ],
+      "why": "R = V ÷ I with I in amperes. Using 15 instead of 0.015 gives 0.30 Ω, which is a factor of a thousand too small."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-06",
+      "type": "numeric",
+      "q": "A heating coil is made from 2.4 m of nichrome wire of diameter 0.30 mm. The resistivity of nichrome is 1.1 × 10⁻⁶ Ω m. Calculate the resistance of the wire.",
+      "answer": 37.3483599789,
+      "unit": "Ω",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "r = 0.15 × 10⁻³ m, so A = π r² = 7.07 × 10⁻⁸ m²",
+        "R = ρ L ÷ A = (1.1 × 10⁻⁶ × 2.4) ÷ 7.07 × 10⁻⁸",
+        "R = 37.3 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the area of cross-section from the diameter.",
+        "Use R = ρ L ÷ A with the area in m²."
+      ],
+      "why": "The common slip is using the diameter in place of the radius, which makes A four times too large and R four times too small. The value of 37 Ω is a realistic element resistance."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-07",
+      "type": "numeric",
+      "q": "A student plots resistance R against length L for a uniform wire of diameter 0.28 mm. The line of best fit is straight, passes through the origin and has a gradient of 6.4 Ω m⁻¹. Calculate the resistivity of the metal.",
+      "answer": 3.94081382466e-07,
+      "unit": "Ω m",
+      "units": [
+        "Ω m",
+        "ohm m"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Gradient = ρ ÷ A, so ρ = gradient × A",
+        "A = π d² ÷ 4 = π × (0.28 × 10⁻³)² ÷ 4 = 6.16 × 10⁻⁸ m²",
+        "ρ = 6.4 × 6.16 × 10⁻⁸ = 3.9 × 10⁻⁷ Ω m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What does the gradient of an R against L graph represent?",
+        "Find A from the diameter before you multiply."
+      ],
+      "why": "From R = ρ L ÷ A, the gradient ρ ÷ A must be multiplied by A. A diameter of 0.28 mm means a very small area, about 6.2 × 10⁻⁸ m²."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-08",
+      "type": "numeric",
+      "q": "A metal wire has a resistance of 2.5 Ω. It is drawn out uniformly, without any change of volume, until it is three times as long as before. The resistivity of the metal stays the same. Calculate the new resistance of the wire.",
+      "answer": 22.5,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Volume is constant, so tripling the length makes the area one third of the original",
+        "R ∝ L ÷ A, so the resistance increases by a factor of 3 ÷ (1 ÷ 3) = 9",
+        "R = 9 × 2.5 = 22.5 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The volume L × A stays the same. What happens to A when L is tripled?",
+        "Both changes increase the resistance."
+      ],
+      "why": "Tripling the length triples the resistance, and the area falling to one third triples it again, so the total factor is 9. Answering 7.5 Ω forgets the change in area."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-09",
+      "type": "short",
+      "q": "A filament lamp passes a current of 0.20 A when the p.d. across it is 2.0 V and a current of 0.50 A when the p.d. is 12 V. Show that the resistance of the filament is greater at 12 V and explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At 2.0 V, R = 2.0 ÷ 0.20 = 10 Ω.",
+          "any": [
+            "10 ω",
+            "10 ohm",
+            "10 ω",
+            "= 10",
+            "10 ω"
+          ]
+        },
+        {
+          "text": "At 12 V, R = 12 ÷ 0.50 = 24 Ω, which is greater.",
+          "any": [
+            "24 ω",
+            "24 ohm",
+            "24 ω",
+            "= 24",
+            "24"
+          ]
+        },
+        {
+          "text": "At the higher p.d. the filament is hotter, so the ions vibrate more and collide with the electrons more often, which increases the resistance.",
+          "any": [
+            "hotter",
+            "temperature",
+            "vibrat",
+            "collision",
+            "collide",
+            "heat"
+          ]
+        }
+      ],
+      "model": "At 2.0 V, R = V ÷ I = 2.0 ÷ 0.20 = 10 Ω. At 12 V, R = 12 ÷ 0.50 = 24 Ω, so the resistance has increased. The larger current heats the filament, the metal ions vibrate with greater amplitude, and there are more frequent collisions with the electrons, which reduces their drift speed.",
+      "command": "show",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Calculate each resistance as V ÷ I at that point, then explain with temperature and collisions. Saying \"there are fewer electrons\" is the usual error."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-10",
+      "type": "short",
+      "q": "A student determines the resistivity of a wire using a micrometer to measure the diameter and an ammeter and voltmeter to find the resistance. Suggest why (a) the diameter is measured at several places along the wire and in two directions at each place, and (b) the current is kept small and switched off between readings.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "(a) The wire may not be of uniform diameter or perfectly circular, so a mean value of d is more reliable (and random errors are reduced).",
+          "any": [
+            "uniform",
+            "circular",
+            "round",
+            "vary",
+            "varies",
+            "mean",
+            "average",
+            "not the same",
+            "different"
+          ]
+        },
+        {
+          "text": "(b) A large current heats the wire, which raises its resistance (metals), so R would not be constant and the results would be too high.",
+          "any": [
+            "heat",
+            "hot",
+            "warm",
+            "temperature",
+            "thermal"
+          ]
+        }
+      ],
+      "model": "(a) The diameter may vary along the wire and the wire may not have a circular cross-section, so the mean of several readings is a better value. (b) A large current would heat the wire, and the resistance of a metal increases with temperature, so the readings would not give the resistivity at the stated temperature.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Part (a) needs the reason for the repeated readings, not only \"to be accurate\". Part (b) needs the link from current to heating to resistance."
+    },
+    {
+      "id": "phy-as-resistance-resistivity-iv-11",
+      "type": "short",
+      "q": "Explain why the resistance of an NTC thermistor decreases as its temperature rises, whereas the resistance of a metal wire increases.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "In a thermistor, a higher temperature releases more charge carriers, so the number density of carriers rises greatly.",
+          "any": [
+            "more charge carriers",
+            "more carriers",
+            "more free electrons",
+            "number density",
+            "more electrons",
+            "n increases",
+            "n rises",
+            "carriers released",
+            "more charge"
+          ]
+        },
+        {
+          "text": "This increase in n outweighs the increased lattice vibration, so the resistance falls.",
+          "any": [
+            "outweigh",
+            "greater effect",
+            "more significant",
+            "bigger effect",
+            "dominates",
+            "dominant",
+            "larger effect",
+            "overcomes"
+          ]
+        },
+        {
+          "text": "In a metal, n is almost constant, but the ions vibrate with greater amplitude at a higher temperature, so there are more collisions and the resistance rises.",
+          "any": [
+            "collision",
+            "collide",
+            "vibrat",
+            "ions",
+            "lattice",
+            "n is constant",
+            "same number"
+          ]
+        }
+      ],
+      "model": "In a thermistor, heating releases many more charge carriers, so n increases greatly, and this has a larger effect than the increased vibration of the lattice, so the resistance falls. In a metal, n is almost constant. The ions vibrate more at a higher temperature, there are more frequent collisions with the electrons, and the resistance rises.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The mark scheme needs both contrasts: more carriers in the semiconductor (which dominates), and more collisions in the metal with n unchanged."
+    }
+  ]
+}

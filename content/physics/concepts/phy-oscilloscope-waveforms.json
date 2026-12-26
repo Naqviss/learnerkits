@@ -1,0 +1,366 @@
+{
+  "id": "phy-oscilloscope-waveforms",
+  "title": "Oscilloscope waveforms",
+  "level": "igcse",
+  "summary": "Read a trace on an oscilloscope to find the peak p.d., period and frequency, tell a.c. from d.c., and compare the pitch and loudness of sounds from their traces.",
+  "sections": [
+    {
+      "heading": "What an oscilloscope shows",
+      "body": "An oscilloscope is an instrument that draws a graph of a changing potential difference (p.d.) as it happens. The line it draws on the screen is called the **trace**. The **vertical axis** (y-axis) shows the p.d. of the signal, in volts, and the **horizontal axis** (x-axis) shows **time**. So a trace is a graph of p.d. against time, not a picture of the wave itself.\n\nIn a cathode-ray oscilloscope (CRO), a heated cathode gives off electrons, and an electron gun forms them into a narrow beam that hits a fluorescent screen and makes a bright spot. The signal is connected to a pair of plates that deflect the beam up and down, so a bigger p.d. makes the spot move higher. Another pair of plates moves the spot steadily across the screen from left to right, and then flicks it back, over and over again. This sweep across the screen is controlled by the timebase. Together the two movements draw the graph. Modern oscilloscopes show the same display on a flat digital screen, and have the same controls.\n\nThe screen is marked with a grid. Each square is a **division**, normally 1 cm wide. The scales are set by the controls, and you must always check them before you read a value."
+    },
+    {
+      "heading": "The timebase and the Y-gain",
+      "body": "Two controls decide how a trace is drawn.\n\nThe **timebase** sets the horizontal scale. It is marked in time per division, for example 5 ms per division. If it is set to 5 ms per division, the spot takes 5 ms to cross each square. A longer time per division squeezes more waves onto the screen. A shorter time per division stretches the wave out so that fewer waves are shown.\n\nThe **Y-gain** sets the vertical scale. It is marked in volts per division, for example 2 V per division. If the Y-gain is set to 2 V per division, a trace that is 3 divisions above the centre line has a p.d. of 6 V. A larger number of volts per division makes the trace look smaller on the screen, and a smaller number makes it look taller.\n\nChanging these settings changes how the trace looks but does not change the signal. A signal does not become louder or faster because you turned a knob. If the timebase is switched off, the spot no longer sweeps sideways, so it just moves up and down, and you see a single vertical line instead of a wave."
+    },
+    {
+      "heading": "Reading a trace: peak p.d., period and frequency",
+      "body": "Three quantities can be read from a trace.\n\nThe **peak p.d.** (also called the amplitude) is the maximum vertical distance of the trace from the centre line, which is the line of zero p.d. Count the divisions from the centre line to a peak, then multiply by the Y-gain setting: peak p.d. = number of divisions × volts per division. The distance from the highest point to the lowest is the peak-to-peak p.d., which is twice the amplitude for a symmetrical wave.\n\nThe **period**, T, is the time for one complete wave. Count the divisions occupied by one complete wave, from a point on the wave to the next point at the same stage, such as peak to peak, then multiply by the timebase: period = number of divisions × time per division.\n\nThe **frequency**, f, is the number of complete waves per second. It is the reciprocal of the period:\n\n**f = 1 ÷ T**\n\nWith T in seconds, f comes out in hertz. Always change milliseconds into seconds first (1 ms = 10⁻³ s). A period of 8.0 ms is 0.0080 s, so the frequency is 1 ÷ 0.0080 = 125 Hz. To reduce the reading error, measure the width of several complete waves, then divide by the number of waves. If 2.5 waves fill 10 divisions, one wave occupies 4 divisions."
+    },
+    {
+      "heading": "Alternating current and direct current traces",
+      "body": "The trace tells you what kind of supply you have.\n\nA **direct current (d.c.)** supply, such as a cell or a battery, produces a constant p.d. that does not change direction. Its trace is a **straight horizontal line**, which is above the centre line if the terminal is positive and below it if it is the other way round. A 3 V battery gives a flat line at a height of 3 V. A flat line on the centre line itself means zero p.d.\n\nAn **alternating current (a.c.)** supply, such as the mains or the output of a signal generator, produces a p.d. that keeps changing direction. Its trace goes repeatedly above and below the centre line. A common a.c. signal is a smooth wave called a sine wave, which rises to a peak, falls through zero to a negative peak, and returns. The p.d. is positive for half of each cycle and negative for the other half, so the current changes direction twice per cycle.\n\nThe UK mains supply is a.c. with a frequency of 50 Hz. Its period is 1 ÷ 50 = 0.020 s, or 20 ms, so with a timebase of 5.0 ms per division one complete wave would occupy 4 divisions."
+    },
+    {
+      "heading": "Comparing sounds with an oscilloscope",
+      "body": "A microphone converts the pressure changes of a sound wave into a varying p.d. that follows the same pattern. If the microphone is connected to the input of an oscilloscope, the trace shows the sound as a graph of p.d. against time. It is a graph of how the pressure at the microphone varies with time, not a picture of the compressions travelling through the air.\n\nTwo features of a sound can be read directly:\n\n- **Pitch** depends on frequency. A high-pitched note has a high frequency, so it has a short period and many waves squeezed across the screen. A low-pitched note has a long period and fewer waves.\n- **Loudness** depends on amplitude. A louder sound produces a taller trace, with a larger peak p.d. A quiet sound produces a smaller trace.\n\nIf the same note is played louder, the waves keep the same period but grow taller. If a note is played at a higher pitch with the same loudness, the waves keep the same height but get closer together. To make a fair comparison, the timebase and Y-gain must stay the same.\n\nTwo instruments playing the same note at the same loudness produce traces with the same period and the same amplitude, but the shape of the wave differs, which is why a violin and a flute sound different. A tuning fork produces a very pure, smooth wave. To find the frequency of a note, set the timebase so that two to five complete waves fill the screen, measure the period and use f = 1 ÷ T."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Frequency from a trace",
+      "problem": "A trace on an oscilloscope screen shows 2.5 complete waves across the full width of 10 divisions. The timebase is set to 2.0 ms per division. Calculate the frequency of the signal.",
+      "steps": [
+        "total time across the screen = 10 × 2.0 ms = 20 ms",
+        "period T = 20 ms ÷ 2.5 = 8.0 ms = 0.0080 s",
+        "f = 1 ÷ T = 1 ÷ 0.0080",
+        "f = 125 Hz"
+      ],
+      "answer": "125 Hz"
+    },
+    {
+      "title": "Peak p.d. from a trace",
+      "problem": "The peak of a trace is 3.2 divisions above the centre line. The Y-gain is set to 0.50 V per division. Calculate the peak p.d. and the peak-to-peak p.d., assuming the wave is symmetrical.",
+      "steps": [
+        "peak p.d. = number of divisions × volts per division",
+        "peak p.d. = 3.2 × 0.50 V = 1.6 V",
+        "peak-to-peak p.d. = 2 × 1.6 V = 3.2 V"
+      ],
+      "answer": "Peak p.d. 1.6 V; peak-to-peak p.d. 3.2 V"
+    }
+  ],
+  "mistakes": [
+    "The horizontal axis shows how far the wave has travelled. → The horizontal axis shows time. The trace is a graph of p.d. against time, drawn as it happens, not a picture of the wave in space.",
+    "Frequency is the number of divisions one wave takes. → The number of divisions gives the period when multiplied by the timebase. Then use f = 1 ÷ T.",
+    "Using the period in milliseconds in f = 1 ÷ T and getting a frequency in hertz. → Convert to seconds first. A period of 5 ms is 0.005 s, so f = 200 Hz, not 0.2 Hz.",
+    "The amplitude is the distance from the bottom to the top of the wave. → The amplitude (peak p.d.) is measured from the centre line to a peak. The bottom-to-top distance is the peak-to-peak value, which is twice as big.",
+    "A louder sound has waves that are closer together. → Loudness changes the height of the waves (amplitude). The waves are closer together for a higher pitch (higher frequency).",
+    "A d.c. trace is a flat line, so it must be at 0 V. → A d.c. trace is a flat line at a constant non-zero level, such as 3 V for a 3 V battery. A flat line on the centre line is 0 V, which means no signal."
+  ],
+  "glossary": [
+    {
+      "term": "oscilloscope",
+      "definition": "An instrument that displays a graph of potential difference against time for an electrical signal.",
+      "markScheme": "Say that it shows p.d. (voltage) against time. \"Measures sound\" is not enough."
+    },
+    {
+      "term": "timebase",
+      "definition": "The oscilloscope setting that decides how much time each horizontal division represents, such as 5 ms per division.",
+      "markScheme": "Link it to the horizontal (time) axis and the time per division."
+    },
+    {
+      "term": "Y-gain",
+      "definition": "The oscilloscope setting that decides how many volts each vertical division represents, such as 2 V per division.",
+      "markScheme": "Link it to the vertical axis and volts per division."
+    },
+    {
+      "term": "period",
+      "definition": "The time taken for one complete wave, measured in seconds.",
+      "markScheme": "Say time for one complete wave (oscillation or cycle). The frequency is 1 ÷ the period."
+    },
+    {
+      "term": "peak p.d.",
+      "definition": "The maximum p.d. of a signal, measured from the centre (zero) line to the top of a peak. It is also called the amplitude.",
+      "markScheme": "Say that it is from the zero line to the peak. A distance from trough to peak is the peak-to-peak value."
+    },
+    {
+      "term": "alternating current (a.c.)",
+      "definition": "A current that repeatedly reverses direction, so that the p.d. alternates between positive and negative.",
+      "markScheme": "Say that the direction of the current keeps changing (reverses). \"A current that changes\" is not specific enough."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-oscilloscope-waveforms-01",
+      "type": "mcq",
+      "q": "What do the two axes of an oscilloscope trace show?",
+      "options": [
+        "Horizontal axis: p.d. and vertical axis: time",
+        "Horizontal axis: time and vertical axis: p.d.",
+        "Horizontal axis: distance and vertical axis: p.d.",
+        "Horizontal axis: frequency and vertical axis: amplitude"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The oscilloscope plots the p.d. of the signal on the vertical axis against time on the horizontal axis. The third option is the slip of thinking that the trace is a picture of the wave in space."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-02",
+      "type": "mcq",
+      "q": "A microphone is connected to an oscilloscope. The same note is played again, but louder. How does the trace change?",
+      "options": [
+        "The waves are taller and the period stays the same",
+        "The waves are taller and the period is shorter",
+        "The waves stay the same height and the period is shorter",
+        "The waves stay the same height and the period is longer"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A louder sound has a larger amplitude, so the waves are taller. The pitch has not changed, so the frequency and the period are the same. The second option confuses loudness with pitch."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-03",
+      "type": "mcq",
+      "q": "Which trace on an oscilloscope shows a direct current (d.c.) supply?",
+      "options": [
+        "A regular wave that goes alternately above and below the centre line",
+        "A vertical line through the middle of the screen",
+        "A horizontal straight line that lies above the centre line",
+        "A horizontal straight line exactly on the centre line"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A d.c. supply gives a constant p.d., so the trace is a flat line at that level, such as 3 V above the centre line. A wave that goes above and below is a.c., a vertical line is what you see if the timebase is switched off, and a flat line on the centre line means 0 V, which is no supply at all."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-04",
+      "type": "mcq",
+      "q": "The timebase of an oscilloscope is changed from 5 ms per division to 10 ms per division. The signal is unchanged. What happens to the trace?",
+      "options": [
+        "Fewer waves are shown and each wave looks wider",
+        "More waves are shown and each wave looks narrower",
+        "The same number of waves is shown but they are taller",
+        "The waves become taller and fewer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "At 10 ms per division, each division on the screen represents a longer time, so the full screen width covers twice as much time. More waves fit on the screen and each one looks narrower. The first option is the common slip, thinking that a bigger number on the knob stretches the wave."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-05",
+      "type": "numeric",
+      "q": "The peak of a trace is 2.4 divisions above the centre line. The Y-gain is set to 2.0 V per division. Calculate the peak p.d. of the signal.",
+      "answer": 4.8,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "peak p.d. = number of divisions × volts per division",
+        "peak p.d. = 2.4 × 2.0",
+        "peak p.d. = 4.8 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many divisions is the peak above the centre line?",
+        "Multiply that number by the volts per division."
+      ],
+      "why": "Multiply the number of divisions by the Y-gain setting. The Y-gain gives the p.d. each division stands for, so 2.4 divisions is 4.8 V."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-06",
+      "type": "numeric",
+      "q": "The trace of a signal has a period of 2.5 ms. Calculate the frequency of the signal in hertz.",
+      "answer": 400,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "f = 1 ÷ T",
+        "T = 2.5 ms = 2.5 × 10⁻³ s = 0.0025 s",
+        "f = 1 ÷ 0.0025 = 400 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links frequency to period?",
+        "Convert the period from milliseconds to seconds before you divide."
+      ],
+      "why": "Convert 2.5 ms to 0.0025 s, then take the reciprocal. If you use 2.5 without converting you get 0.4, which is a frequency in kilohertz, not hertz."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-07",
+      "type": "numeric",
+      "q": "Three complete waves of a signal fill exactly 12 divisions of the screen. The timebase is set to 0.50 ms per division. Calculate the frequency of the signal.",
+      "answer": 500,
+      "unit": "Hz",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "total time = 12 × 0.50 ms = 6.0 ms",
+        "period = 6.0 ms ÷ 3 = 2.0 ms = 0.0020 s",
+        "f = 1 ÷ 0.0020 = 500 Hz"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How much time do the 12 divisions represent?",
+        "Divide by the number of waves to get the period, then use f = 1 ÷ T."
+      ],
+      "why": "The three waves take 6.0 ms altogether, so each one takes 2.0 ms. Forgetting to divide by 3 gives a period of 6.0 ms and a frequency of 167 Hz."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-08",
+      "type": "numeric",
+      "q": "A student plays a tuning fork of frequency 256 Hz near a microphone connected to an oscilloscope. The timebase is set to 2.0 ms per division and the screen is 10 divisions wide. Calculate how many complete waves are displayed across the screen.",
+      "answer": 5.12,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "period T = 1 ÷ 256 = 0.003906 s = 3.906 ms",
+        "time across the screen = 10 × 2.0 ms = 20 ms",
+        "number of waves = 20 ÷ 3.906 = 5.12"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the period of the note from its frequency.",
+        "How much time does the whole screen cover? Divide that time by the period."
+      ],
+      "why": "Find the time covered by the screen (20 ms) and divide by the period of the note (3.906 ms). The answer, 5.12 waves, means a bit more than five waves. Using the frequency directly with the timebase in ms would give a number that is 1000 times too big."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-09",
+      "type": "short",
+      "q": "Describe how the trace from a 1.5 V cell differs from the trace from an alternating supply.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The trace from the cell (d.c.) is a straight horizontal line at a constant level, above or below the centre line depending on how the cell is connected.",
+          "any": [
+            "straight",
+            "horizontal",
+            "flat",
+            "constant",
+            "does not change",
+            "same level"
+          ]
+        },
+        {
+          "text": "The trace from the alternating (a.c.) supply is a wave that goes above and below the centre line repeatedly.",
+          "any": [
+            "wave",
+            "above and below",
+            "positive and negative",
+            "up and down",
+            "repeat",
+            "reverses",
+            "changes direction",
+            "oscillat"
+          ]
+        }
+      ],
+      "model": "The cell gives a straight, flat horizontal line at a constant height, above or below the centre line depending on how the cell is connected, because its p.d. is constant. An alternating supply gives a wave that rises above and falls below the centre line again and again, because its p.d. keeps reversing.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Contrast the two: constant p.d. gives a flat line, alternating p.d. gives a wave on both sides of the zero line."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-10",
+      "type": "short",
+      "q": "Two sounds are displayed on an oscilloscope using the same timebase and Y-gain settings. Sound A is high-pitched and quiet. Sound B is low-pitched and loud. Describe how the two traces compare.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Trace A has waves that are closer together (shorter period, higher frequency) than trace B.",
+          "any": [
+            "closer together",
+            "shorter period",
+            "more waves",
+            "higher frequency",
+            "narrower",
+            "closer"
+          ]
+        },
+        {
+          "text": "Trace A has a smaller amplitude (the waves are shorter) than trace B.",
+          "any": [
+            "smaller amplitude",
+            "lower amplitude",
+            "smaller",
+            "shorter waves",
+            "less tall",
+            "lower height",
+            "less height",
+            "not as tall"
+          ]
+        }
+      ],
+      "model": "Sound A has a higher frequency, so its waves have a shorter period and are closer together on the screen. Sound A is quieter, so its waves have a smaller amplitude and are not as tall as those of sound B.",
+      "command": "compare",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Pitch is shown by the horizontal spacing of the waves (the period) and loudness by their height (the amplitude). Mixing the two up is the main error."
+    },
+    {
+      "id": "phy-oscilloscope-waveforms-11",
+      "type": "short",
+      "q": "Describe how you would use the trace on an oscilloscope to find the frequency of a sound from a loudspeaker.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Connect a microphone to the oscilloscope and adjust the timebase so that several complete waves are shown on the screen.",
+          "any": [
+            "microphone",
+            "timebase",
+            "several waves",
+            "complete waves",
+            "adjust"
+          ]
+        },
+        {
+          "text": "Measure the number of divisions for one (or more) complete wave and multiply by the timebase setting to find the period T.",
+          "any": [
+            "divisions",
+            "timebase",
+            "period",
+            "multiply"
+          ]
+        },
+        {
+          "text": "Calculate the frequency using f = 1 ÷ T.",
+          "any": [
+            "1 ÷ t",
+            "1/t",
+            "1 ÷ the period",
+            "1 divided by",
+            "reciprocal",
+            "f = 1",
+            "divide 1 by"
+          ]
+        }
+      ],
+      "model": "Connect the microphone to the oscilloscope and adjust the timebase until a few complete waves are on the screen. Count the divisions occupied by a number of complete waves and divide by the number of waves, then multiply by the timebase setting to find the period T in seconds. The frequency is f = 1 ÷ T.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The method has three stages: show the wave clearly, find the period from divisions and the timebase, then take the reciprocal. Marks are lost for forgetting to use the timebase or for not converting to seconds."
+    }
+  ]
+}

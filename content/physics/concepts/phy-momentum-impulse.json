@@ -1,0 +1,425 @@
+{
+  "id": "phy-momentum-impulse",
+  "title": "Momentum and impulse",
+  "level": "igcse",
+  "summary": "Calculate momentum, use conservation of momentum in one-dimensional collisions and explosions, and link force, impulse and change of momentum to explain safety features such as crumple zones and air bags.",
+  "sections": [
+    {
+      "heading": "Momentum: mass in motion",
+      "tier": "supplement",
+      "body": "The **momentum** of a moving object is its mass multiplied by its velocity.\n\n**p = m × v**\n\nHere p is the momentum in kg m s⁻¹, m is the mass in kg and v is the velocity in m s⁻¹. A heavy lorry creeping along can have far more momentum than a bullet, because mass counts as much as speed. Momentum is a **vector**: it has a direction, the same as the direction of the velocity. In one-dimensional problems you show direction with a sign. Choose a direction, usually to the right, as positive, and give anything moving the other way a negative velocity and so a negative momentum.\n\nAlways convert to kg and m s⁻¹ first. A car travelling at 72 km h⁻¹ is travelling at 72 × 1000 ÷ 3600 = 20 m s⁻¹, and a mass of 800 g is 0.800 kg. Forgetting to convert is the most common reason for an answer that is out by a factor of 1000 or 3.6."
+    },
+    {
+      "heading": "The conservation of momentum",
+      "tier": "supplement",
+      "body": "In a collision or explosion, forces act between the objects. Those forces are equal and opposite (Newton's third law) and last for exactly the same time, so each object gains as much momentum as the other loses. The total never changes. This is the **principle of conservation of momentum**:\n\n**the total momentum of a system before an interaction equals the total momentum after it, provided no external resultant force acts on it.**\n\nThe condition matters. Friction, air resistance or a push from outside takes momentum in or out of the system. For a short collision between trolleys on a smooth track, or two cars colliding, these forces are small compared with the forces between the objects, so conservation is an excellent approximation.\n\nTo solve a problem, write a line for the total momentum before and a line for the total momentum after, with signs for direction, and put them equal."
+    },
+    {
+      "heading": "Collisions",
+      "tier": "supplement",
+      "body": "There are two kinds of collision in the exam:\n\n- **Objects stick together.** After the collision the objects move as one, with a combined mass. Total momentum before = (m₁ + m₂) × v after.\n- **Objects bounce apart.** After the collision each object has its own velocity. Total momentum before = m₁v₁ + m₂v₂ after, using the velocities after the collision, with signs.\n\nMomentum is conserved in both. Kinetic energy is a different matter. In a collision where objects stick, or in a car crash, some kinetic energy is transferred to heating, sound and deformation of the objects, so the total kinetic energy after is less than before. Only in an elastic collision, such as two snooker balls glancing off each other, is almost all the kinetic energy kept. You can check which kind of collision has happened by working out the kinetic energy (½ m v²) before and after.\n\nA useful picture is a moving trolley that hits an identical stationary trolley and sticks. The mass doubles, so the speed after the collision must halve to keep the momentum the same."
+    },
+    {
+      "heading": "Explosions and recoil",
+      "tier": "supplement",
+      "body": "In an explosion the objects start together, usually at rest, so the total momentum before is zero. The total after must also be zero, so the parts move off in opposite directions with equal and opposite momenta. If a gun of mass M fires a bullet of mass m at speed v, the gun's recoil speed V is found from\n\n0 = m × v + M × (−V), so V = (m × v) ÷ M\n\nThe much heavier gun moves back at a much smaller speed than the bullet, but with exactly the same size of momentum. Two skaters pushing apart, a rocket expelling gas and a cannon firing are all the same idea. A rocket works not by pushing against the air but because the gas it throws backwards has momentum, which means the rocket gains the same momentum forwards, so rockets also work in space."
+    },
+    {
+      "heading": "Force, impulse and changing momentum",
+      "body": "Newton's second law is more general when written in terms of momentum. If the force F acts for a time Δt, it changes the momentum by Δp:\n\n**F = Δp ÷ Δt**, where Δp = m × v − m × u (final momentum − initial momentum).\n\nThis is the same as F = m × a when the mass is constant, because a = (v − u) ÷ Δt. The force is the rate of change of momentum.\n\nRearranging gives the **impulse**:\n\n**impulse = F × Δt = Δp**\n\nImpulse is measured in N s, which is the same unit as kg m s⁻¹. If an object reverses direction, the change in momentum includes both parts. A ball that hits a wall at 10 m s⁻¹ and bounces back at 6 m s⁻¹ has a change in velocity of 10 + 6 = 16 m s⁻¹, not 10 − 6 = 4 m s⁻¹, because the final velocity is negative when towards the wall is positive.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Safety features and making a force smaller",
+      "body": "The equation F = Δp ÷ Δt shows how to make a force smaller. If a moving person must be brought to rest, the change in momentum Δp is fixed by their mass and speed. Increasing the **time** over which they stop reduces the average force on them in proportion.\n\n- **Crumple zones** at the front and rear of a car collapse in a controlled way, so the car takes longer to stop and the force on the passengers is smaller.\n- **Air bags** and **seat belts** make the passenger's body stop over a longer time than a hard dashboard would, and they spread the force over a larger area.\n- **Cycle helmets** contain soft material that crushes over a few milliseconds more than a bare skull would take.\n- A cricketer catching a fast ball moves the hands backwards with the ball, and a person landing from a jump bends the knees, for the same reason.\n\nThe key words in an answer are: same change in momentum, longer time, smaller force. Do not say that the safety feature reduces the momentum or the impulse, because both are fixed by the person's mass and speed.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Objects that stick together",
+      "problem": "A trolley of mass 0.50 kg moves at 1.2 m s⁻¹ and hits a stationary trolley of mass 1.5 kg. The trolleys stick together. Calculate their common velocity, and the kinetic energy lost.",
+      "steps": [
+        "Momentum before = 0.50 × 1.2 + 1.5 × 0 = 0.60 kg m s⁻¹",
+        "Momentum after = (0.50 + 1.5) × v = 2.0 × v",
+        "Conservation: 2.0 × v = 0.60, so v = 0.30 m s⁻¹ in the original direction",
+        "Kinetic energy before = ½ × 0.50 × 1.2² = 0.36 J",
+        "Kinetic energy after = ½ × 2.0 × 0.30² = 0.090 J",
+        "Kinetic energy lost = 0.36 − 0.090 = 0.27 J (transferred to heating, sound and deformation)"
+      ],
+      "answer": "0.30 m s⁻¹; 0.27 J of kinetic energy is lost"
+    },
+    {
+      "title": "Force from a change in momentum",
+      "problem": "A tennis ball of mass 0.060 kg hits a wall at 20 m s⁻¹ and rebounds along the same line at 15 m s⁻¹. The ball is in contact with the wall for 0.010 s. Calculate the average force on the ball.",
+      "steps": [
+        "Take the direction towards the wall as positive",
+        "Initial momentum = 0.060 × 20 = +1.2 kg m s⁻¹",
+        "Final momentum = 0.060 × (−15) = −0.90 kg m s⁻¹",
+        "Δp = −0.90 − 1.2 = −2.1 kg m s⁻¹ (size 2.1 kg m s⁻¹, away from the wall)",
+        "F = Δp ÷ Δt = 2.1 ÷ 0.010 = 210 N",
+        "The force on the ball is 210 N directed away from the wall"
+      ],
+      "answer": "210 N, away from the wall"
+    }
+  ],
+  "mistakes": [
+    "Momentum depends only on speed, so a fast bullet always has more momentum than a slow lorry. → Momentum is mass × velocity. A 9000 kg lorry at 2 m s⁻¹ has a momentum of 18 000 kg m s⁻¹, thousands of times that of a 0.02 kg bullet at 400 m s⁻¹, which is 8 kg m s⁻¹.",
+    "When an object bounces back at a lower speed, the change in momentum is the difference of the two speeds. → Velocities in opposite directions have opposite signs, so you add the sizes: Δp = m × (v + u). Choose a positive direction and carry the signs through.",
+    "Kinetic energy is always conserved if momentum is. → Momentum is conserved in every collision with no external force, but kinetic energy is only conserved in elastic collisions. Sticking together always loses kinetic energy.",
+    "In an explosion the lighter piece has less momentum. → The pieces have equal and opposite momentum, because the total before was zero. The lighter piece has the higher speed.",
+    "Safety features reduce the change in momentum. → The change in momentum is fixed by the mass and speed of the person. A crumple zone or air bag increases the time of the stop, so the force falls.",
+    "Using g in conservation of momentum problems, or mixing units (km h⁻¹, g). → Convert everything to kg and m s⁻¹ first. Conservation of momentum uses mass, not weight."
+  ],
+  "glossary": [
+    {
+      "term": "momentum",
+      "definition": "The product of an object's mass and its velocity (p = m × v), measured in kg m s⁻¹. It is a vector.",
+      "markScheme": "Say \"mass × velocity\". \"Mass × speed\" leaves out the direction, so it may not earn the mark; momentum is a vector and the best answers say so."
+    },
+    {
+      "term": "principle of conservation of momentum",
+      "definition": "In a closed system with no external resultant force, the total momentum before an interaction equals the total momentum after.",
+      "markScheme": "Include both \"total momentum\" and the condition \"no external force\". \"Momentum is conserved\" on its own is a weaker answer."
+    },
+    {
+      "term": "impulse",
+      "definition": "The product of a force and the time for which it acts. It equals the change in momentum of the object it acts on (impulse = F × Δt = Δp).",
+      "markScheme": "Say that impulse = force × time = change of momentum. The unit is N s (equivalent to kg m s⁻¹). Do not call it \"the force\"."
+    },
+    {
+      "term": "elastic collision",
+      "definition": "A collision in which the total kinetic energy of the objects is the same before and after.",
+      "markScheme": "State that kinetic energy is conserved. \"Objects bounce\" is not a definition."
+    },
+    {
+      "term": "recoil",
+      "definition": "The backward movement of an object (such as a gun) when it launches another object forwards, so that total momentum stays the same.",
+      "markScheme": "Mention equal and opposite momentum. Do not say that the gun and bullet have equal speeds."
+    },
+    {
+      "term": "crumple zone",
+      "definition": "A part of a vehicle designed to collapse in a crash, so it takes longer to stop and the force on the passengers is smaller.",
+      "markScheme": "Say that it increases the time of the collision, for the same change in momentum, giving a smaller force."
+    }
+  ],
+  "practical": {
+    "title": "Testing conservation of momentum with trolleys",
+    "steps": [
+      {
+        "do": "Set up a runway and tilt it very slightly, so that a trolley given a push runs at constant speed without being pushed all the way. Find the mass of each trolley on a balance.",
+        "why": "A slight slope cancels friction, so there is no external resultant force. Momentum conservation only holds under that condition."
+      },
+      {
+        "do": "Place the second trolley at rest in the middle of the runway. Put a Velcro pad, or a needle and a piece of cork or plasticine, on the facing ends so the trolleys stick together on impact.",
+        "why": "Sticking together means the two trolleys move with one velocity after the impact, so only one speed has to be measured afterwards."
+      },
+      {
+        "do": "Fit a card of known length on each moving trolley and position one light gate before the collision and another after it, connected to a data logger.",
+        "why": "A light gate measures the time the card takes to pass, which gives the speed through v = card length ÷ time, to a resolution of 0.001 s or better."
+      },
+      {
+        "do": "Give the first trolley a push so that it passes through the first gate and hits the stationary one. Record the speed before and the speed after.",
+        "why": "These are the two speeds needed to compare total momentum before and after the collision."
+      },
+      {
+        "do": "Calculate the total momentum before (m₁ × u) and after ((m₁ + m₂) × v) for each run. Repeat three times, then repeat with extra mass added to the second trolley.",
+        "why": "Repeats show how consistent the results are. Changing the mass is the independent variable that tests whether the pattern is general."
+      },
+      {
+        "do": "Compare the two totals for each run, by percentage difference. Then comment on the possible causes of any difference.",
+        "why": "A small consistent difference (a few per cent), with momentum after slightly smaller, suggests a small external force such as friction or a measuring error in the card length."
+      },
+      {
+        "do": "Keep fingers and feet clear of the trolleys, and stop them at the end of the runway with a soft barrier.",
+        "why": "Trolleys can run off the end and fall; a barrier prevents injuries and damage."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-momentum-impulse-01",
+      "type": "mcq",
+      "q": "Which object has the greatest momentum?",
+      "options": [
+        "A bullet of mass 0.040 kg moving at 350 m s⁻¹",
+        "A sprinter of mass 70 kg moving at 10 m s⁻¹",
+        "A car of mass 1200 kg moving at 15 m s⁻¹",
+        "A lorry of mass 9000 kg moving at 1.5 m s⁻¹"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Momentum is mass × velocity: the bullet 14, the sprinter 700, the lorry 13 500 and the car 18 000 kg m s⁻¹. The lorry is the tempting choice because it is the heaviest, but it is moving much more slowly."
+    },
+    {
+      "id": "phy-momentum-impulse-02",
+      "type": "mcq",
+      "q": "An air bag in a car reduces injury in a crash because it",
+      "options": [
+        "increases the time over which the passenger's momentum changes, so the average force is smaller",
+        "reduces the change in momentum of the passenger",
+        "reduces the mass of the passenger who is slowed down",
+        "increases the force needed to stop the passenger"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The change in momentum is the same with or without an air bag, because it is fixed by the passenger's mass and speed. A longer stopping time gives a smaller average force from F = Δp ÷ Δt. The idea that it reduces the momentum change is the tempting wrong answer.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-momentum-impulse-03",
+      "type": "mcq",
+      "q": "A ball of mass 0.50 kg travelling at 4.0 m s⁻¹ to the east hits a wall and rebounds at 4.0 m s⁻¹ to the west. What is the change in momentum of the ball?",
+      "options": [
+        "zero, because the speed is unchanged",
+        "2.0 kg m s⁻¹ to the west",
+        "4.0 kg m s⁻¹ to the east",
+        "4.0 kg m s⁻¹ to the west"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "tier": "supplement",
+      "why": "Taking east as positive, Δp = 0.50 × (−4.0) − 0.50 × (+4.0) = −4.0 kg m s⁻¹, which is 4.0 kg m s⁻¹ to the west. The speed is the same but the velocity has reversed, so momentum has changed. Giving 2.0 comes from forgetting to count both the stop and the restart."
+    },
+    {
+      "id": "phy-momentum-impulse-04",
+      "type": "numeric",
+      "q": "A car of mass 1200 kg is travelling at 72 km h⁻¹. Calculate its momentum in kg m s⁻¹.",
+      "answer": 24000.0,
+      "unit": "kg m s⁻¹",
+      "units": [
+        "N s",
+        "kg m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "v = 72 km h⁻¹ = 72 × 1000 ÷ 3600 = 20 m s⁻¹",
+        "p = m × v = 1200 × 20",
+        "p = 24 000 kg m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert the speed to m s⁻¹ first (divide by 3.6). Using 72 directly would give 86 400, which is wrong by a factor of 3.6.",
+      "hints": [
+        "Convert the speed to m s⁻¹.",
+        "p = m × v."
+      ]
+    },
+    {
+      "id": "phy-momentum-impulse-05",
+      "type": "numeric",
+      "q": "A trolley of mass 1.2 kg moves at 3.0 m s⁻¹ and collides with a stationary trolley of mass 0.80 kg. The two trolleys stick together. Calculate their speed immediately after the collision.",
+      "answer": 1.7999999999999998,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Momentum before = 1.2 × 3.0 + 0.80 × 0 = 3.6 kg m s⁻¹",
+        "Momentum after = (1.2 + 0.80) × v = 2.0 v",
+        "2.0 v = 3.6, so v = 1.8 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Total momentum is conserved, and the combined mass is 2.0 kg. The speed is lower than 3.0 m s⁻¹ because the same momentum is now shared by a bigger mass.",
+      "hints": [
+        "Write the total momentum before the collision.",
+        "After the collision, there is one object with mass 1.2 + 0.80 kg."
+      ]
+    },
+    {
+      "id": "phy-momentum-impulse-06",
+      "type": "numeric",
+      "q": "A rifle of mass 4.0 kg fires a bullet of mass 0.030 kg at 400 m s⁻¹. The rifle is free to move. Calculate the recoil speed of the rifle.",
+      "answer": 3.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "tier": "supplement",
+      "working": [
+        "Momentum before firing = 0",
+        "Momentum after = 0.030 × 400 − 4.0 × V = 0 (taking the bullet's direction as positive)",
+        "12 = 4.0 × V, so V = 3.0 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The total momentum stays zero, so the rifle's backward momentum equals the bullet's forward momentum, 12 kg m s⁻¹. Dividing by the larger mass gives a small recoil speed.",
+      "hints": [
+        "What is the total momentum before the shot?",
+        "The bullet's momentum forward equals the rifle's momentum backward."
+      ]
+    },
+    {
+      "id": "phy-momentum-impulse-07",
+      "type": "numeric",
+      "q": "A ball of mass 0.15 kg hits a wall at 12 m s⁻¹ and rebounds along the same line at 8.0 m s⁻¹. It is in contact with the wall for 0.030 s. Calculate the average force exerted by the wall on the ball.",
+      "answer": 100.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Take the direction towards the wall as positive: u = +12 m s⁻¹, v = −8.0 m s⁻¹",
+        "Δp = 0.15 × (−8.0) − 0.15 × 12 = −3.0 kg m s⁻¹",
+        "F = Δp ÷ Δt = 3.0 ÷ 0.030 = 100 N"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The change in velocity is 12 + 8.0 = 20 m s⁻¹, because the ball reverses. Using 12 − 8.0 = 4.0 would give a force five times too small.",
+      "hints": [
+        "The ball reverses direction, so the velocities have opposite signs.",
+        "Δp = m × (change in velocity), then F = Δp ÷ Δt."
+      ],
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-momentum-impulse-08",
+      "type": "short",
+      "q": "Two skaters stand still, facing each other on smooth ice. They push each other and move apart. Explain why they move in opposite directions.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The total momentum before the push is zero.",
+          "any": [
+            "zero",
+            "nothing",
+            "at rest"
+          ]
+        },
+        {
+          "text": "Total momentum is conserved, so the skaters must have equal and opposite momentum after the push.",
+          "any": [
+            "conserved",
+            "equal and opposite",
+            "opposite",
+            "cancel"
+          ]
+        }
+      ],
+      "model": "Both skaters are at rest, so the total momentum is zero. Momentum is conserved, so after pushing their momenta add up to zero again. That is only possible if one moves one way and the other moves the opposite way, with the same size of momentum.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Look for the starting total of zero and the conservation of momentum. Saying that \"they push each other away\" restates the question."
+    },
+    {
+      "id": "phy-momentum-impulse-09",
+      "type": "short",
+      "q": "Explain how a crumple zone in a car reduces the risk of serious injury to the passengers in a collision.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The crumple zone collapses, so the car takes a longer time to come to rest.",
+          "any": [
+            "longer time",
+            "increases the time",
+            "more time",
+            "takes longer",
+            "longer to stop",
+            "greater time",
+            "stopping time longer",
+            "time longer",
+            "longer stopping time"
+          ]
+        },
+        {
+          "text": "The change in momentum of the passengers is the same, so the rate of change of momentum, and therefore the force on them, is smaller.",
+          "any": [
+            "smaller force",
+            "less force",
+            "force is reduced",
+            "reduces the force",
+            "lower force",
+            "force decreases",
+            "reduce the force",
+            "force on the passengers is smaller",
+            "force is smaller",
+            "force on them is smaller"
+          ]
+        }
+      ],
+      "model": "In a crash the passengers' momentum has to fall to zero, and the change is the same with or without a crumple zone. The zone crumples, which makes the stopping time longer. As force equals change in momentum divided by time, the force on the passengers is smaller.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two links: longer time, then smaller force for the same change of momentum. Saying that the crumple zone \"absorbs the impact\" with no reference to time does not earn the marks.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-momentum-impulse-10",
+      "type": "short",
+      "q": "A cricket fielder catches a fast ball. A coach tells the fielder to move the hands backwards as the ball is caught. Explain why this reduces the force on the hands.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The ball's momentum must change from its initial value to zero, whatever the fielder does.",
+          "any": [
+            "same change in momentum",
+            "change in momentum is the same",
+            "momentum change",
+            "momentum is the same",
+            "same momentum",
+            "to zero",
+            "lose all of its momentum",
+            "lose all its momentum",
+            "momentum is fixed",
+            "change in momentum is fixed"
+          ]
+        },
+        {
+          "text": "Moving the hands back makes the ball stop over a longer time.",
+          "any": [
+            "longer time",
+            "increases the time",
+            "more time",
+            "takes longer",
+            "greater time"
+          ]
+        },
+        {
+          "text": "Force = change in momentum ÷ time, so a longer time gives a smaller force on the hands (and less pain or injury).",
+          "any": [
+            "smaller force",
+            "less force",
+            "force is smaller",
+            "reduce the force",
+            "lower force",
+            "force decreases",
+            "δp",
+            "÷ time",
+            "divided by time"
+          ]
+        }
+      ],
+      "model": "The ball has to lose all of its momentum whatever the fielder does, so the change in momentum is fixed. Moving the hands backwards while catching makes the stopping time longer. Since force equals change in momentum divided by time, the longer time means the average force on the hands is smaller.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Full marks need all three links: fixed momentum change, longer time, smaller force. A frequent slip is to say that the momentum is reduced by moving the hands.",
+      "tier": "supplement"
+    }
+  ]
+}

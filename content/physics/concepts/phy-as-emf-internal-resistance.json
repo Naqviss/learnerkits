@@ -1,0 +1,371 @@
+{
+  "id": "phy-as-emf-internal-resistance",
+  "title": "E.m.f. and internal resistance",
+  "level": "as",
+  "summary": "Use E = I(R + r) and V = E − Ir to explain why the terminal p.d. of a cell falls when it supplies current, and find E and r from a V–I graph.",
+  "sections": [
+    {
+      "heading": "Why a real cell has an internal resistance",
+      "body": "The e.m.f. E of a cell is the energy it transfers to each coulomb of charge passing through it. If the cell were perfect, every one of those joules would be available to the external circuit. A real cell is not perfect. The charge has to travel through the materials inside it, which have a resistance of their own, the **internal resistance r**. Some of the energy per coulomb is converted to thermal energy inside the cell, so the cell warms up when it supplies a large current.\n\nImagine a cell as a perfect source of e.m.f. E with a small resistor r in series, all in one case. The p.d. that you can measure between the two terminals of the cell is the **terminal p.d. V**, and it is the p.d. across the external circuit. The energy per coulomb that is lost inside the cell is the p.d. across r, which is Ir. These \"lost volts\" are not available outside the cell. Energy conservation per coulomb gives\n\n**E = V + I r**, so **V = E − I r**\n\nWhen no current flows (an open circuit), there are no lost volts and the terminal p.d. equals the e.m.f. This is why a voltmeter of very high resistance, connected straight across a cell, reads very nearly the e.m.f. When the cell supplies current, the terminal p.d. is smaller than E, and the larger the current the larger the difference."
+    },
+    {
+      "heading": "The circuit equations",
+      "body": "For a cell of e.m.f. E and internal resistance r connected to an external resistor R, the same current I flows through both. The terminal p.d. is also the p.d. across R, so V = I R. Substituting into E = V + I r gives\n\n**E = I R + I r = I (R + r)**, so **I = E ÷ (R + r)**\n\nThe total resistance in the circuit is R + r. Multiplying every term in E = I R + I r by I gives a statement of power, E I = I² R + I² r: the power the cell supplies is shared between the external resistor and the cell's own internal resistance. The fraction of the power delivered to the load is R ÷ (R + r), which is the same as V ÷ E. A cell with a small r compared with R is efficient: most of the energy goes to the circuit.\n\nTwo points follow when R is reduced. First, the current rises, because the total resistance is smaller. Second, the lost volts I r rise with it, so the terminal p.d. falls. This is why the lights of a car dim a little when the starter motor is operated: the starter draws a very large current, and the p.d. across the lamps, which is the terminal p.d. of the battery, drops."
+    },
+    {
+      "heading": "Finding E and r from a graph",
+      "body": "Because V = E − I r is the equation of a straight line, an experiment can find both quantities at once. Compare it with y = m x + c:\n\n- plot V on the vertical axis and I on the horizontal axis\n- the **gradient** is −r, so r is the size of the gradient (the line slopes downward)\n- the **intercept on the V axis** (where I = 0) is E\n- the intercept on the I axis is E ÷ r, the largest current the cell could supply, if the line is extended\n\nTo collect the data, connect the cell in series with an ammeter, a switch and a variable resistor (a rheostat). Connect a voltmeter directly across the terminals of the cell. Alter the variable resistor to obtain a range of currents, and record V and I for each. Use a large triangle on the line to find the gradient. Close the switch only while you take a reading. A large current makes the cell warm up and run down, and r depends on the state of the cell, so the points would not stay on one line.\n\nA single pair of readings can also give you r and E. If a cell gives V₁ at I₁ and V₂ at I₂, then r = (V₁ − V₂) ÷ (I₂ − I₁), and E = V₁ + I₁ r."
+    },
+    {
+      "heading": "Short circuits and maximum power transfer",
+      "body": "If the terminals of a cell are joined by a wire of negligible resistance, R ≈ 0 and the current is limited only by the cell: **I = E ÷ r**. This is the short-circuit current. A small r is a benefit in some uses and a hazard in others.\n\n- A car battery has an e.m.f. of about 12 V and an internal resistance of only a few hundredths of an ohm or less, so it can deliver hundreds of amperes. This is what the starter motor needs, and also why a spanner dropped across the terminals can become red hot and cause serious burns.\n- A high-voltage supply for school experiments has a large internal resistance, in the order of megohms. Even if you touch both terminals, the current is limited to a few milliamperes. The larger r protects the user at the cost of being a poor supply for heavy loads.\n\nThe power in the external resistor is P = I² R = E² R ÷ (R + r)². If R is very small, the current is large but little power is delivered to R, because most of it is wasted in r. If R is very large, the current is tiny and P is small again. The power delivered to the load is largest between these, when **R = r**. At that point the power in the load is E² ÷ 4r, and half of the total power is lost in the cell, so it is not an efficient condition. It matters when the aim is to transfer the most power, for instance from a signal source to a loudspeaker, rather than to save energy."
+    },
+    {
+      "heading": "Cells in series and in parallel",
+      "body": "A battery is a group of cells joined together, and its e.m.f. and internal resistance follow from the same rules.\n\n- **In series**, with the cells pushing in the same direction, the e.m.f.s add and the internal resistances add: E = E₁ + E₂ and r = r₁ + r₂. Joining a cell the wrong way round subtracts its e.m.f. but its internal resistance still adds.\n- **In parallel**, identical cells give the same e.m.f. as one cell, E. The internal resistance of n identical cells is r ÷ n, since the current has n paths. Each cell provides only 1 ÷ n of the current, so the battery can supply a larger current, or the same current for longer, but not a larger p.d.\n\nFor example, three identical 1.5 V cells in series have E = 4.5 V and a total internal resistance of 3r. Three of them in parallel give E = 1.5 V and an internal resistance of r ÷ 3."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Terminal p.d. and lost volts",
+      "problem": "A cell of e.m.f. 1.50 V and internal resistance 0.50 Ω is connected to a resistor of resistance 2.5 Ω. Calculate the current, the terminal p.d. and the power wasted in the cell.",
+      "steps": [
+        "I = E ÷ (R + r) = 1.50 ÷ (2.5 + 0.50) = 0.50 A",
+        "V = I R = 0.50 × 2.5 = 1.25 V (check: E − I r = 1.50 − 0.50 × 0.50 = 1.25 V)",
+        "Lost volts = I r = 0.50 × 0.50 = 0.25 V",
+        "Power wasted in the cell = I² r = 0.50² × 0.50 = 0.125 W"
+      ],
+      "answer": "I = 0.50 A, V = 1.25 V, power wasted = 0.125 W"
+    },
+    {
+      "title": "E and r from two readings",
+      "problem": "A cell gives a terminal p.d. of 1.80 V when it supplies 0.20 A, and 1.50 V when it supplies 0.80 A. Calculate the e.m.f. and the internal resistance of the cell.",
+      "steps": [
+        "V = E − I r, so the change in V is ΔV = −r ΔI",
+        "r = ΔV ÷ ΔI = (1.80 − 1.50) ÷ (0.80 − 0.20) = 0.30 ÷ 0.60 = 0.50 Ω",
+        "E = V + I r = 1.80 + 0.20 × 0.50 = 1.90 V",
+        "Check with the second reading: 1.50 + 0.80 × 0.50 = 1.90 V"
+      ],
+      "answer": "E = 1.90 V and r = 0.50 Ω"
+    }
+  ],
+  "mistakes": [
+    "The terminal p.d. of a cell is always equal to its e.m.f. → They are equal only when no current flows. When there is a current I, the terminal p.d. is E − I r, because some energy per coulomb is lost in the internal resistance.",
+    "Using E = I R and forgetting r. → The e.m.f. drives current through both the external resistor and the cell, so E = I (R + r). Only use E = I R if the cell has negligible internal resistance.",
+    "Taking the gradient of the V–I graph as +r, or reading E from the I axis. → The line slopes downward, so the gradient is −r. E is the intercept on the V axis, where I = 0. The intercept on the I axis is the short-circuit current E ÷ r.",
+    "Connecting two identical cells in parallel doubles the e.m.f. → Parallel cells have the same e.m.f. as one cell and half the internal resistance. Only a series connection adds the e.m.f.s.",
+    "A bigger external resistance always delivers more power to the load. → Power in the load is greatest when R = r. Above that, a larger R reduces the current by more than it raises the p.d. across R, and the power falls."
+  ],
+  "glossary": [
+    {
+      "term": "e.m.f.",
+      "definition": "The energy transferred to each unit of charge by a source, converting chemical (or other) energy into electrical energy, as the charge is driven round a complete circuit.",
+      "markScheme": "Say \"energy transferred per unit charge by the source\". \"The p.d. across the cell\" or \"the voltage of the cell\" loses the mark, because the terminal p.d. is smaller when a current flows."
+    },
+    {
+      "term": "internal resistance",
+      "definition": "The resistance of the materials inside a source, which makes some of the energy per unit charge become thermal energy inside the source.",
+      "markScheme": "Say it is the resistance within the cell or source, and that energy is dissipated in it. Naming it as the resistance of the wires does not earn the mark."
+    },
+    {
+      "term": "terminal p.d.",
+      "definition": "The p.d. across the terminals of a cell, which is the p.d. across the external circuit. V = E − I r.",
+      "markScheme": "Give V = E − I r or say \"e.m.f. minus the lost volts\". Saying it is \"the p.d. across the cell\" with no reference to the internal resistance is incomplete."
+    },
+    {
+      "term": "lost volts",
+      "definition": "The p.d. across the internal resistance of a cell, I r, which is the energy per coulomb dissipated inside the cell.",
+      "markScheme": "State that it is the energy per coulomb lost inside the cell, equal to I r. It is the difference between e.m.f. and terminal p.d."
+    },
+    {
+      "term": "short-circuit current",
+      "definition": "The largest current a cell can supply, when the external resistance is zero: I = E ÷ r.",
+      "markScheme": "Give I = E ÷ r and say that the external resistance is negligible. The unit is amperes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-emf-internal-resistance-01",
+      "type": "mcq",
+      "q": "A voltmeter of very high resistance is connected directly across the terminals of a cell that is not connected to anything else. What does the voltmeter read?",
+      "options": [
+        "Zero, because no current flows.",
+        "Exactly the lost volts, I r.",
+        "Very nearly the e.m.f. of the cell.",
+        "Half of the e.m.f. of the cell."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "With almost no current there are almost no lost volts, so V = E − I r is very nearly E. Reading zero confuses the lack of a current with the lack of a p.d."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-02",
+      "type": "mcq",
+      "q": "A cell is connected to a variable resistor. The resistance of the variable resistor is reduced. What happens to the current in the circuit and to the terminal p.d. of the cell?",
+      "options": [
+        "The current increases and the terminal p.d. decreases.",
+        "The current increases and the terminal p.d. increases.",
+        "The current decreases and the terminal p.d. increases.",
+        "The current increases and the terminal p.d. stays the same."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A smaller external resistance reduces the total resistance R + r, so I rises. The lost volts I r rise too, so the terminal p.d. V = E − I r falls. The terminal p.d. stays the same only for a cell with no internal resistance."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-03",
+      "type": "mcq",
+      "q": "A student plots the terminal p.d. V of a cell on the vertical axis against the current I on the horizontal axis. The points lie on a straight line. Which pair of statements is correct?",
+      "options": [
+        "The gradient is r and the intercept on the V axis is E.",
+        "The gradient is −E and the intercept on the V axis is r.",
+        "The gradient is −r and the intercept on the I axis is E.",
+        "The gradient is −r and the intercept on the V axis is E."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "V = E − I r compares with y = m x + c, so m = −r and c = E, the value of V when I = 0. The intercept on the I axis is E ÷ r, not E, so the answer that places E on the I axis fails."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-04",
+      "type": "mcq",
+      "q": "Three identical cells, each of e.m.f. 1.5 V and internal resistance 0.60 Ω, are connected in parallel. What are the e.m.f. and the internal resistance of the combination?",
+      "options": [
+        "4.5 V and 0.20 Ω",
+        "1.5 V and 0.20 Ω",
+        "1.5 V and 1.8 Ω",
+        "4.5 V and 1.8 Ω"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Cells in parallel keep the e.m.f. of one cell, and their resistances combine in parallel: 0.60 ÷ 3 = 0.20 Ω. The answers with 4.5 V or 1.8 Ω use the series rule for one of the quantities."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-05",
+      "type": "numeric",
+      "q": "A cell of e.m.f. 6.0 V and internal resistance 1.0 Ω is connected to a resistor of resistance 11 Ω. Calculate the current in the circuit.",
+      "answer": 0.5,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Total resistance = R + r = 11 + 1.0 = 12 Ω",
+        "I = E ÷ (R + r) = 6.0 ÷ 12",
+        "I = 0.50 A"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The cell's own resistance is in series with the resistor."
+      ],
+      "why": "I = E ÷ (R + r). Leaving out the internal resistance gives 0.55 A, which is the answer if r is forgotten."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-06",
+      "type": "numeric",
+      "q": "A car battery has an e.m.f. of 12.0 V and an internal resistance of 0.030 Ω. The starter motor draws a current of 150 A from it. Calculate the terminal p.d. of the battery while the starter motor is working.",
+      "answer": 7.5,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Lost volts = I r = 150 × 0.030 = 4.5 V",
+        "V = E − I r = 12.0 − 4.5",
+        "V = 7.5 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the p.d. lost across the internal resistance first.",
+        "Terminal p.d. is the e.m.f. minus the lost volts."
+      ],
+      "why": "The large current means that 4.5 V is lost inside the battery. This is why the headlamps dim when the starter motor is on."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-07",
+      "type": "numeric",
+      "q": "A student plots terminal p.d. against current for a cell. The line of best fit is straight and passes through the points (0 A, 1.55 V) and (0.60 A, 1.19 V). Calculate the internal resistance of the cell.",
+      "answer": 0.6,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Gradient = (1.19 − 1.55) ÷ (0.60 − 0) = −0.60 V A⁻¹",
+        "r = −gradient",
+        "r = 0.60 Ω"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "V = E − I r compares with y = m x + c. What is the gradient?",
+        "The gradient is negative, but r is positive."
+      ],
+      "why": "The size of the gradient of the V–I line is the internal resistance, 0.60 Ω. The intercept, 1.55 V, is the e.m.f."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-08",
+      "type": "numeric",
+      "q": "Two identical cells, each of e.m.f. 1.5 V and internal resistance 0.40 Ω, are connected in series with a resistor of resistance 5.2 Ω. Calculate the p.d. across the resistor.",
+      "answer": 2.6,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Total e.m.f. = 1.5 + 1.5 = 3.0 V and total internal resistance = 0.40 + 0.40 = 0.80 Ω",
+        "I = E ÷ (R + r) = 3.0 ÷ (5.2 + 0.80) = 0.50 A",
+        "V = I R = 0.50 × 5.2 = 2.6 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Add the e.m.f.s and add the internal resistances for cells in series.",
+        "The p.d. across the resistor is the current multiplied by R."
+      ],
+      "why": "Treat the two cells as one source with E = 3.0 V and r = 0.80 Ω. Using 3.0 V directly across the resistor ignores the lost volts of 0.40 V."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-09",
+      "type": "short",
+      "q": "A voltmeter connected across a cell reads 1.55 V when the cell is not supplying a current, and 1.40 V when the cell supplies a current to a lamp. Explain the difference.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "With no current there is no p.d. across the internal resistance, so the voltmeter reads the e.m.f. (1.55 V).",
+          "any": [
+            "no current",
+            "e.m.f.",
+            "emf",
+            "open circuit",
+            "no lost volts"
+          ]
+        },
+        {
+          "text": "When a current flows, energy is dissipated in the internal resistance (lost volts, I r), so the terminal p.d. is lower than the e.m.f. (V = E − I r).",
+          "any": [
+            "internal resistance",
+            "lost volts",
+            "i r",
+            "ir",
+            "e − ir",
+            "e - ir",
+            "e-ir"
+          ]
+        }
+      ],
+      "model": "With no current the voltmeter reads the e.m.f., 1.55 V. When a current flows there is a p.d. of Ir across the internal resistance of the cell, so the terminal p.d. is E − Ir, which is smaller. Here Ir = 0.15 V.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The marks are for the e.m.f. as the open-circuit reading and for the lost volts across the internal resistance. \"The cell is running out\" earns neither."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-10",
+      "type": "short",
+      "q": "A cell of internal resistance r is connected to an external resistor of variable resistance R. Describe how the power dissipated in the external resistor changes as R is increased from zero to a very large value.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "When R is zero, the power in the external resistor is zero (the current is large but all the energy is lost in r).",
+          "any": [
+            "zero",
+            "0 w",
+            "none",
+            "no power",
+            "starts at 0",
+            "starts at zero"
+          ]
+        },
+        {
+          "text": "The power increases to a maximum when R = r.",
+          "any": [
+            "maximum",
+            "peak",
+            "equal to the internal resistance",
+            "equals the internal resistance",
+            "equal to r",
+            "equals r",
+            "r = r"
+          ]
+        },
+        {
+          "text": "For larger R the power falls again towards zero, since the current becomes small.",
+          "any": [
+            "falls",
+            "decreases",
+            "drops",
+            "goes down",
+            "reduces",
+            "decrease"
+          ]
+        }
+      ],
+      "model": "At R = 0 no power is dissipated in the external resistor. The power rises as R increases, reaches a maximum when R equals the internal resistance r, and then decreases towards zero because the current becomes very small.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The shape is the answer: zero, a maximum at R = r, then a fall. Saying \"it keeps increasing\" is the usual error."
+    },
+    {
+      "id": "phy-as-emf-internal-resistance-11",
+      "type": "short",
+      "q": "Describe how a graph can be used to find both the e.m.f. and the internal resistance of a cell from measurements of the terminal p.d. and the current.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Plot a graph of V (vertical axis) against I (horizontal axis), which gives a straight line.",
+          "any": [
+            "plot v against i",
+            "v against i",
+            "v on the y",
+            "v on the vertical",
+            "v-i",
+            "v–i",
+            "v vs i",
+            "v and i"
+          ]
+        },
+        {
+          "text": "The e.m.f. is the intercept on the V axis (the value of V when I = 0).",
+          "any": [
+            "intercept",
+            "y-intercept",
+            "when i = 0",
+            "i is zero",
+            "i = 0"
+          ]
+        },
+        {
+          "text": "The internal resistance is the negative of the gradient of the line.",
+          "any": [
+            "gradient",
+            "slope",
+            "−gradient",
+            "negative",
+            "minus the gradient"
+          ]
+        }
+      ],
+      "model": "Plot V on the vertical axis against I on the horizontal axis. The intercept on the V axis is the e.m.f. and the internal resistance is minus the gradient of the straight line, from V = E − I r.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: the axes, E from the intercept, and r from the gradient with its sign. A common slip is to say that r is the intercept."
+    }
+  ]
+}

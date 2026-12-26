@@ -1,0 +1,398 @@
+{
+  "id": "phy-a2-pet-scanning",
+  "title": "PET scanning",
+  "level": "a2",
+  "summary": "Explain how positron emission tomography uses radiotracers, positron–electron annihilation and coincidence detection to image function in the body, and calculate the energies, activities and times involved.",
+  "sections": [
+    {
+      "heading": "What a PET scan shows",
+      "body": "An X-ray or CT scan shows structure: bone, organs, the outline of a tumour. A **positron emission tomography** (PET) scan shows function: where in the body cells are busy using a particular chemical. The patient is given a **radiotracer**, a molecule in which one atom has been replaced by a radioactive atom that emits positrons. The tracer travels in the blood and collects wherever the body uses that molecule. The scanner then maps where the radioactivity has gathered, so an active region appears as a bright patch even when it is too small to see on a structural scan.\n\nThe commonest tracer is fluorodeoxyglucose (FDG). It is glucose with one hydroxyl group swapped for a fluorine-18 atom. Cells that burn a lot of glucose, such as the brain, the heart muscle and fast-growing tumour cells, take FDG in. Once inside, the cell cannot break it down further, so the tracer is trapped and its radioactivity builds up where the demand for glucose is highest."
+    },
+    {
+      "heading": "Positron emitters and the half-life they need",
+      "body": "In β⁺ decay a proton in an unstable nucleus turns into a neutron and the nucleus emits a **positron** (the antiparticle of the electron, with the same mass and opposite charge) and a neutrino. For fluorine-18 the nucleus becomes oxygen-18. Nuclei with too many protons for their neutrons decay this way. Several light elements have useful positron emitters: carbon-11 (half-life about 20 minutes), nitrogen-13 (about 10 minutes), oxygen-15 (about 2 minutes) and fluorine-18 (about 110 minutes). These atoms are the ones found in biological molecules, which is why they make good tracers.\n\nThe half-life has to sit in a narrow window. It must be long enough to make the tracer, check it, deliver it and wait while it spreads through the patient; fluorine-18 can be made in a cyclotron at a central site and sent to hospitals some hours away, whereas oxygen-15 must be made next to the scanner. It must also be short enough that the activity, and so the dose to the patient, falls quickly once the scan is over. The activity follows the usual decay law, so after a time t it is A = A₀ × (½) to the power (t ÷ t½), where t½ is the half-life. A tracer with a half-life of days would leave the patient radioactive for far longer than the scan needs, and would give a larger dose for the same image."
+    },
+    {
+      "heading": "Annihilation: mass turns into two photons",
+      "body": "A positron leaves the nucleus with some kinetic energy, travels a millimetre or so through tissue, and loses that energy in collisions. When it has nearly stopped it meets an electron and the pair **annihilate**: both particles disappear and their mass becomes electromagnetic energy in the form of gamma photons.\n\nTwo photons are produced, not one. Before the event the electron and positron are almost at rest, so their total momentum is almost zero. A single photon always carries momentum, so one photon would break conservation of momentum. Two photons of equal energy travelling in exactly opposite directions have zero total momentum, which is why the photons leave back to back, 180° apart, to a very good approximation.\n\nThe energy of each photon follows from E = mc². The rest energy of one electron is m c² = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.20 × 10⁻¹⁴ J, which is about 512 keV with these rounded constants (the accepted value is 511 keV; 1 eV = 1.60 × 10⁻¹⁹ J). The pair has a total rest energy of 1.02 MeV, shared equally, so each photon carries 511 keV. The photon wavelength is λ = h c ÷ E, about 2.4 × 10⁻¹² m, which is gamma radiation. Gamma photons of this energy pass out through the patient with a reasonable chance of escaping, which is what makes detection from outside the body possible."
+    },
+    {
+      "heading": "Detecting and locating the source",
+      "body": "The patient lies inside a ring of detectors. Each detector is a block of scintillator crystal that turns an absorbed 511 keV photon into a flash of visible light, and a photomultiplier tube or a silicon light sensor turns the flash into an electrical pulse. The size of the pulse tells the electronics the photon's energy, so photons that have lost energy by scattering in the body can be rejected.\n\nThe key idea is **coincidence detection**. The electronics accept a pair of pulses only if two detectors fire within a very short time of each other, a few nanoseconds. Two photons from one annihilation arrive almost together, so a coincident pair means that one annihilation happened somewhere on the straight line joining the two detectors. That line is the **line of response**. The scanner does not need a lead collimator to decide direction, as a gamma camera does, so it uses far more of the emitted photons.\n\nOne line of response does not give a position. After millions of events the computer has millions of lines, and the tracer concentration is highest where the most lines cross. Image reconstruction software turns the pattern of lines into slices of the tracer distribution.\n\nA scanner with fast electronics can also use **time of flight**. The photon from the nearer side arrives first. If the arrival times differ by Δt, the annihilation was a distance x = c Δt ÷ 2 from the midpoint of the line, on the side of the earlier detector. The factor of two appears because one path is shorter by x and the other longer by x, so the path difference is 2x. A timing resolution of a few hundred picoseconds fixes x only to some centimetres, so time of flight does not replace the crossing lines, but it reduces noise in the image."
+    },
+    {
+      "heading": "Reading the image: benefits and limitations",
+      "body": "A PET image is a colour-coded map of tracer concentration. Bright regions are called hot spots and show high uptake. With FDG a hot spot can be a tumour, an inflamed region or simply a part of the body that is normally busy, such as the brain or the bladder, where the tracer is excreted. Interpretation therefore needs a trained specialist, and the scan is usually combined with a CT scan taken in the same machine so that the hot spots can be placed on a picture of the anatomy.\n\nThe benefits are real. PET can find cancer that has spread, measure whether a treatment is working within days, show which regions of the brain are active or damaged, and show whether heart muscle is still alive. It reveals disease earlier than many structural scans because the chemistry changes before the shape does.\n\nThe limitations are just as important. The patient receives a radiation dose, so the scan has to be justified by the benefit. The tracer must be made in a cyclotron shortly before use, so PET is expensive. Spatial resolution is a few millimetres at best, limited by the distance the positron travels before annihilation, the slight departure from 180° in the photon directions, and the size of the crystals. Some coincidences are false: photons that scatter in the body give lines that point the wrong way, and two photons from different annihilations can arrive together by chance. Patients must lie still for tens of minutes, and a high blood sugar level can reduce FDG uptake."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Photon energy from mass",
+      "problem": "An electron and a positron annihilate, both almost at rest. Calculate the energy of each photon in J and in keV. (Mass of electron 9.11 × 10⁻³¹ kg; c = 3.00 × 10⁸ m s⁻¹; 1 eV = 1.60 × 10⁻¹⁹ J)",
+      "steps": [
+        "Each photon carries the rest energy of one particle: E = m c²",
+        "E = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.20 × 10⁻¹⁴ J",
+        "In eV: 8.20 × 10⁻¹⁴ ÷ 1.60 × 10⁻¹⁹ = 5.12 × 10⁵ eV",
+        "E = 512 keV, which agrees with the accepted 511 keV to within the rounding of the constants"
+      ],
+      "answer": "8.20 × 10⁻¹⁴ J, about 512 keV"
+    },
+    {
+      "title": "Activity after a delay",
+      "problem": "A batch of fluorine-18 tracer has an activity of 400 MBq when it is made. It is injected 3.0 hours later. The half-life of fluorine-18 is 110 minutes. Calculate the activity at injection.",
+      "steps": [
+        "Convert the delay to the same unit as the half-life: t = 3.0 × 60 = 180 minutes",
+        "Number of half-lives: t ÷ t½ = 180 ÷ 110 = 1.636",
+        "A = A₀ × (½) to the power (t ÷ t½) = 400 × (½) to the power 1.636",
+        "A = 400 × 0.3217 = 129 MBq"
+      ],
+      "answer": "129 MBq"
+    },
+    {
+      "title": "Time of flight",
+      "problem": "In a PET scanner the photon reaching detector A arrives 0.40 ns before the photon reaching detector B. How far from the midpoint of the line AB did the annihilation occur, and on which side? (c = 3.00 × 10⁸ m s⁻¹)",
+      "steps": [
+        "Path difference = c Δt = 3.00 × 10⁸ × 0.40 × 10⁻⁹ = 0.12 m",
+        "The source is displaced by half the path difference: x = 0.12 ÷ 2 = 0.060 m",
+        "The earlier photon came from the nearer detector, so the source is on the side of A"
+      ],
+      "answer": "6.0 cm from the midpoint, towards detector A"
+    }
+  ],
+  "mistakes": [
+    "The scanner detects the positrons coming out of the patient. → A positron travels only about a millimetre before it annihilates with an electron. What reaches the detectors is the pair of gamma photons produced by the annihilation.",
+    "One photon of energy 1.02 MeV is emitted. → One photon could not conserve momentum. Two photons are emitted, each of 511 keV, back to back. The 1.02 MeV is the total for the pair.",
+    "A longer half-life is better because the tracer stays active longer. → There is a trade-off. The half-life must allow time to make, deliver and scan, but be short enough for the dose to fall soon after. Hours suits PET; days would not.",
+    "Time of flight pinpoints the position of the annihilation. → Timing resolution of a few hundred picoseconds gives a position only to some centimetres, and a distance of c Δt ÷ 2, not c Δt. It sharpens the image statistically but does not replace the crossing of many lines of response.",
+    "A hot spot on a PET scan means cancer. → A hot spot means high uptake of the tracer. Inflammation, infection and normally active organs also take up FDG, so the result must be interpreted with other evidence."
+  ],
+  "glossary": [
+    {
+      "term": "positron",
+      "definition": "The antiparticle of the electron: the same mass as an electron but a positive charge. It is emitted in β⁺ decay.",
+      "markScheme": "Say \"same mass as an electron and opposite (positive) charge\". Calling it a \"positive electron\" with no mention of antimatter is usually accepted, but \"a proton\" is wrong."
+    },
+    {
+      "term": "annihilation",
+      "definition": "The event in which a particle and its antiparticle meet and their mass is converted into the energy of gamma photons.",
+      "markScheme": "State that the particles disappear and two photons are produced. \"The particles are destroyed\" alone does not say where the energy goes."
+    },
+    {
+      "term": "radiotracer",
+      "definition": "A biologically active molecule labelled with a radioactive atom so that its path and uptake in the body can be followed from outside.",
+      "markScheme": "Mention both a radioactive nuclide and a molecule that the body uses. \"A radioactive liquid\" is too vague."
+    },
+    {
+      "term": "coincidence detection",
+      "definition": "Accepting a signal only when two detectors register a photon within a few nanoseconds of each other.",
+      "markScheme": "Say \"two detectors\" and \"at (almost) the same time\". Wording that says \"at the same place\" loses the mark."
+    },
+    {
+      "term": "line of response",
+      "definition": "The straight line joining two detectors that fire in coincidence, along which the annihilation must have occurred.",
+      "markScheme": "The source is \"somewhere on the line between the two detectors\". It does not give the exact position on that line."
+    },
+    {
+      "term": "time of flight (PET)",
+      "definition": "Using the difference in arrival times of the two photons to estimate where along the line of response the annihilation took place.",
+      "markScheme": "Link a time difference to a position along the line, with the source nearer to the detector that fired first."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-pet-scanning-01",
+      "type": "mcq",
+      "q": "Which particle is emitted by the radioactive nuclei in a PET radiotracer?",
+      "options": [
+        "An electron from a neutron changing to a proton",
+        "A positron",
+        "An alpha particle",
+        "A neutron"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "PET tracers decay by β⁺ emission, so a positron is emitted. An electron is emitted in β⁻ decay, which is a different process and does not lead to annihilation photons."
+    },
+    {
+      "id": "phy-a2-pet-scanning-02",
+      "type": "mcq",
+      "q": "An electron and a positron, both almost at rest, annihilate. Which description is correct?",
+      "options": [
+        "Two photons are produced, travelling in almost opposite directions",
+        "One photon is produced, carrying away all the energy",
+        "Two photons are produced, travelling in the same direction",
+        "Two photons are produced, each with an energy of 1.02 MeV"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Two photons leave back to back so that the total momentum stays at about zero. A single photon would carry momentum and break conservation. Each photon has 511 keV, so 1.02 MeV is the total, not the energy of each."
+    },
+    {
+      "id": "phy-a2-pet-scanning-03",
+      "type": "mcq",
+      "q": "Why do the two annihilation photons travel in almost exactly opposite directions?",
+      "options": [
+        "Charge must be conserved in the annihilation, which fixes the directions of the photons",
+        "The two photons repel each other as they are produced, so they fly off in opposite directions",
+        "The electron and positron have almost no momentum before annihilation, so the photons' momenta must cancel",
+        "The detector ring only records photons travelling in opposite directions, so other pairs are never seen"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Momentum conservation fixes the geometry: nearly zero momentum before means the two photon momenta must cancel. Charge conservation matters too but does not decide the directions, and photons do not repel each other."
+    },
+    {
+      "id": "phy-a2-pet-scanning-04",
+      "type": "mcq",
+      "q": "Which radiotracer is best suited to a PET scan at a hospital that receives it from a cyclotron several hours away?",
+      "options": [
+        "A positron emitter with a half-life of about 5 years",
+        "A positron emitter with a half-life of about 10 seconds",
+        "An alpha emitter with a half-life of about 2 hours",
+        "A positron emitter with a half-life of about 2 hours"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Hours is long enough for delivery and scanning but short enough for the dose to fall quickly. A half-life of years would leave the patient radioactive and give almost no activity per atom; 10 seconds would decay before reaching the patient; an alpha emitter gives no annihilation photons."
+    },
+    {
+      "id": "phy-a2-pet-scanning-05",
+      "type": "numeric",
+      "q": "An electron and a positron annihilate, both almost at rest. Each of the two photons carries the rest energy of one electron. Calculate the energy of one photon in joules. (Mass of electron = 9.11 × 10⁻³¹ kg; c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form, for example 4.5 × 10⁻¹⁵ or 4.5e-15.",
+      "answer": 8.199e-14,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = m c²",
+        "E = 9.11 × 10⁻³¹ × (3.00 × 10⁸)²",
+        "E = 8.20 × 10⁻¹⁴ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links mass and energy?",
+        "Remember to square the speed of light."
+      ],
+      "why": "E = m c² gives 8.20 × 10⁻¹⁴ J, which is about 512 keV with these constants (the accepted value is 511 keV). Forgetting to square c gives a number 3 × 10⁸ times too small."
+    },
+    {
+      "id": "phy-a2-pet-scanning-06",
+      "type": "numeric",
+      "q": "A batch of fluorine-18 has an activity of 400 MBq when it is made. The half-life of fluorine-18 is 110 minutes. Calculate the activity 3.0 hours after it was made.",
+      "answer": 128.66648980094317,
+      "unit": "MBq",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "t = 3.0 h = 180 min",
+        "t ÷ t½ = 180 ÷ 110 = 1.636",
+        "A = 400 × (½) to the power 1.636 = 129 MBq"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Put the time and the half-life in the same unit.",
+        "The number of half-lives is the elapsed time divided by the half-life.",
+        "Multiply the original activity by ½ raised to that number."
+      ],
+      "why": "Convert hours to minutes first so that the time and the half-life use the same unit. The activity falls to about a third of its starting value. Using 3.0 as the time in the exponent without converting would give about 390 MBq, which is almost no decay and far too large."
+    },
+    {
+      "id": "phy-a2-pet-scanning-07",
+      "type": "numeric",
+      "q": "A PET detector ring has a radius of 0.40 m. An annihilation occurs on the diameter joining detectors A and B, 0.10 m from the centre of the ring and on the side of detector A. Calculate the difference between the arrival times of the two photons, in nanoseconds. (c = 3.00 × 10⁸ m s⁻¹)",
+      "answer": 0.6666666666666667,
+      "unit": "ns",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Distance to A = 0.40 − 0.10 = 0.30 m; distance to B = 0.40 + 0.10 = 0.50 m",
+        "Path difference = 0.50 − 0.30 = 0.20 m",
+        "Δt = 0.20 ÷ (3.00 × 10⁸) = 0.667 ns"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the distance from the source to each detector.",
+        "The difference in arrival time is the path difference divided by c."
+      ],
+      "why": "The path difference is twice the offset from the centre, 2 × 0.10 m, so Δt = 2x ÷ c. Using 0.10 m as the path difference gives half the correct time."
+    },
+    {
+      "id": "phy-a2-pet-scanning-08",
+      "type": "numeric",
+      "q": "A tracer sample has an activity of 200 MBq. Its half-life is 110 minutes. Calculate the number of radioactive nuclei in the sample. Give your answer in standard form. (ln 2 = 0.693)",
+      "answer": 1904357453973.4316,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "t½ = 110 × 60 = 6600 s",
+        "Decay constant λ = ln 2 ÷ t½ = 0.693 ÷ 6600 = 1.05 × 10⁻⁴ s⁻¹",
+        "N = A ÷ λ = 200 × 10⁶ ÷ 1.05 × 10⁻⁴",
+        "N = 1.90 × 10¹²"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links activity, decay constant and number of nuclei?",
+        "Convert the half-life to seconds before finding the decay constant."
+      ],
+      "why": "The activity A = λ N, so N = A ÷ λ. The half-life has to be in seconds because the activity is in decays per second (becquerel). Using minutes gives an answer 60 times too small."
+    },
+    {
+      "id": "phy-a2-pet-scanning-09",
+      "type": "short",
+      "q": "Explain how a PET scanner uses coincidence detection to find where in the body the tracer has collected.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Each annihilation produces two photons travelling in opposite directions (back to back).",
+          "any": [
+            "two photons",
+            "opposite",
+            "back to back",
+            "back-to-back",
+            "180"
+          ]
+        },
+        {
+          "text": "Two detectors in the ring fire within a few nanoseconds of each other, so the annihilation lies on the line between them (the line of response).",
+          "any": [
+            "same time",
+            "nanosecond",
+            "simultaneous",
+            "line of response",
+            "line between",
+            "line joining"
+          ]
+        },
+        {
+          "text": "Many lines are collected and the source lies where lines cross, so the computer reconstructs the tracer concentration.",
+          "any": [
+            "lines cross",
+            "intersect",
+            "many lines",
+            "reconstruct"
+          ]
+        }
+      ],
+      "model": "Each annihilation sends two 511 keV photons in opposite directions. When two detectors in the ring register photons at almost the same time, within a few nanoseconds, the annihilation must lie on the line joining them. After millions of events the lines cross most densely where the tracer is concentrated, and a computer reconstructs the distribution from them.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three ideas earn the marks: the photons are back to back, only simultaneous pairs are accepted, and the position comes from many lines crossing. One line alone only gives the line, not the point."
+    },
+    {
+      "id": "phy-a2-pet-scanning-10",
+      "type": "short",
+      "q": "Explain why the half-life of a PET radiotracer should be neither a few seconds nor a few days.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "If it is too short, the tracer decays before it can be made up, delivered and distributed in the patient (not enough activity left for a scan).",
+          "any": [
+            "decay before",
+            "decays before",
+            "decayed before",
+            "before it can",
+            "delivered",
+            "transport",
+            "not enough activity",
+            "too little activity",
+            "decays too quickly"
+          ]
+        },
+        {
+          "text": "If it is too long, the patient stays radioactive for longer and the radiation dose is greater (the activity per atom is also low).",
+          "any": [
+            "larger dose",
+            "greater dose",
+            "higher dose",
+            "stays radioactive",
+            "remain radioactive",
+            "radioactive for longer"
+          ]
+        }
+      ],
+      "model": "A very short half-life means the tracer has decayed before it can be made, delivered and spread through the body, so there is too little activity to scan. A very long half-life means the patient stays radioactive for days and receives a larger dose, while each nucleus rarely decays. A few hours balances the two.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Both sides of the trade-off are needed. Saying only that a short half-life is safer misses that it must still last long enough for delivery and imaging."
+    },
+    {
+      "id": "phy-a2-pet-scanning-11",
+      "type": "short",
+      "q": "Evaluate the use of a PET scan, rather than a CT scan alone, to find out whether a tumour is still active after treatment. Give two benefits and two limitations.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Benefit: PET shows function, so it shows metabolic activity (uptake of tracer) rather than just the size or shape of the tumour.",
+          "any": [
+            "function",
+            "metabolic",
+            "uptake",
+            "metabolism"
+          ]
+        },
+        {
+          "text": "Benefit: it can detect changes before the structure changes (earlier detection, or whether treatment is working).",
+          "any": [
+            "earlier",
+            "before the structure",
+            "before the size",
+            "before the shape",
+            "response to treatment",
+            "treatment is working",
+            "detect early",
+            "change in activity"
+          ]
+        },
+        {
+          "text": "Limitation: cost. The tracer is made in a cyclotron and has a short half-life, so it has to be made nearby and is expensive.",
+          "any": [
+            "cyclotron",
+            "expensive",
+            "cost",
+            "short half-life",
+            "made nearby",
+            "made on site"
+          ]
+        },
+        {
+          "text": "Limitation: poorer spatial resolution than CT, little anatomical detail, or false positives (for example from inflammation).",
+          "any": [
+            "resolution",
+            "anatomical",
+            "anatomy",
+            "inflammation",
+            "false positive",
+            "blurred"
+          ]
+        }
+      ],
+      "model": "PET shows metabolic activity, so it can tell active tumour tissue from dead or scarred tissue and can show a change in activity before the size changes. Its limitations are the cost of a cyclotron-made tracer with a short half-life, and poorer spatial resolution than CT with little anatomical detail, as well as false positives from inflammation. A combined PET/CT machine overcomes the lack of anatomical detail, although the patient then receives the dose from both scans.",
+      "command": "evaluate",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "An evaluation gives both sides. A bare list of advantages with no limitation, or the reverse, earns at most half the marks. Radiation dose is not a point of difference here, because a CT scan is also ionising."
+    }
+  ]
+}

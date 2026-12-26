@@ -1,0 +1,403 @@
+{
+  "id": "phy-as-doppler-effect",
+  "title": "The Doppler effect for sound",
+  "level": "as",
+  "summary": "Explain the Doppler shift of sound from a moving source using wavefronts, use f = f₀ v ÷ (v ± u) to find observed frequencies and source speeds, and describe applications and limitations.",
+  "sections": [
+    {
+      "heading": "The Doppler effect",
+      "body": "An ambulance approaches with its siren sounding, and the pitch is higher than the driver hears. As it passes and moves away, the pitch drops. Nothing has changed in the siren: it emits the same frequency all the time. What changes is the frequency that arrives at the listener. The **Doppler effect** is the change in the observed frequency (and wavelength) of a wave caused by relative motion between the source of the wave and the observer.\n\nIn this lesson the source of sound moves and the observer is at rest in the air. A moving observer with a stationary source also hears a shifted frequency, but the equation is different and is not needed here. Boards write the observed frequency as fo, the source frequency as fs and the source speed as vs, giving fo = fs v ÷ (v ± vs). Here the same equation is written with f for the observed frequency, f₀ for the frequency emitted by the source, v for the speed of sound and u for the speed of the source. **Take care with the symbols: here f₀ is the frequency of the source, but a board formula that uses fo means the frequency the observer hears. Check which is which before you substitute.**"
+    },
+    {
+      "heading": "Explaining it with wavefronts",
+      "body": "Picture a source that sends out one wavefront every period T = 1 ÷ f₀. Once a wavefront has been emitted, it travels outwards at the speed of sound v through the air, whatever the source does afterwards. That is a property of the air, not of the source.\n\nWhen the source is at rest the wavefronts are circles around one point, a distance λ = v ÷ f₀ apart. When the source is moving at speed u, it moves a distance u T forward between one wavefront and the next. So in front of the source each new wavefront starts closer to the previous one, and the distance between wavefronts is\n\nλ in front = v T − u T = (v − u) ÷ f₀\n\nBehind the source the wavefronts are spread further apart, by\n\nλ behind = (v + u) ÷ f₀\n\nAn observer at rest in the air receives wavefronts that arrive at speed v, so the observed frequency is f = v ÷ λ. For a source **approaching** the observer, and for one **receding** from the observer,\n\n**f = f₀ v ÷ (v − u)** (approaching)  and  **f = f₀ v ÷ (v + u)** (receding)\n\nTogether: f = f₀ v ÷ (v ± u), with the minus sign for approach and the plus sign for recession. In front the wavelength is shorter, so the frequency is higher; behind it is longer, so the frequency is lower. The speed of sound relative to the air does not change at all."
+    },
+    {
+      "heading": "Using the equation",
+      "body": "Decide the sign by thinking, not by memory. If the source approaches, the frequency heard must be higher than f₀, so the denominator must be smaller: v − u. If it recedes, the frequency must be lower, so use v + u. Always check the answer against that expectation.\n\nTo find the speed of the source from the two frequencies, rearrange. For an approaching source, v − u = f₀ v ÷ f, so u = v (1 − f₀ ÷ f). For a receding source, u = v (f₀ ÷ f − 1). If the same source is heard both while approaching (f₁) and while receding (f₂), dividing the two equations gives f₁ ÷ f₂ = (v + u) ÷ (v − u), which leads to u = v (f₁ − f₂) ÷ (f₁ + f₂).\n\nWhen u is much smaller than v there is a handy approximation: the fractional change in frequency, (f − f₀) ÷ f₀, is about u ÷ v. A train moving at 30 m s⁻¹ with sound at 340 m s⁻¹ changes the pitch by roughly 9 %. All speeds must be in the same units, and the speed of sound must be stated or given: a value of about 330 to 340 m s⁻¹ is typical for air."
+    },
+    {
+      "heading": "Applications",
+      "body": "- **Police radar speed guns** send out a beam of microwaves and detect the reflection from a moving vehicle. The reflected wave is shifted in frequency, by an amount that increases with the speed of the vehicle. The shift is twice as big as for a single motion, because the vehicle first acts as a moving observer of the incoming wave and then as a moving source of the reflected one. Laser speed guns work differently: they time short pulses of infrared and find the speed from how the distance changes, so they do not use the Doppler shift.\n- **Medical Doppler ultrasound** directs ultrasound of a few megahertz into the body. Red blood cells reflect it, and the echo is shifted in frequency in proportion to the speed of the blood along the beam. The method detects narrowed arteries and listens to the heartbeat of a foetus.\n- **Astronomy**: light from a distant galaxy is received with its spectral lines at longer wavelengths than in a laboratory. This redshift is evidence that galaxies are moving away. For speeds much less than the speed of light, (change in wavelength) ÷ (wavelength) is about the speed of the galaxy divided by the speed of light. The same effect lets astronomers find planets by the small wobble of a star's motion.\n- **Weather radar** measures the speed of raindrops towards or away from the radar from the shift in the reflected frequency."
+    },
+    {
+      "heading": "Limitations",
+      "body": "The equation f = f₀ v ÷ (v ± u) describes a source moving through air that is itself still. A wind blowing from the source to the listener changes the result. It also assumes the source moves directly towards or away from the observer. If it travels along a path that passes the observer, only the component of its velocity along the line to the observer counts, so the pitch changes smoothly instead of switching suddenly as the source passes.\n\nThe equation cannot be used when u reaches the speed of sound. As u approaches v the denominator tends to zero and the frequency rises without limit. At and above the speed of sound the source keeps up with, or outruns, its own wavefronts, and they pile up into a shock wave, heard as a sonic boom. For light, which needs no medium, the sound equation is not valid at speeds that are a significant fraction of the speed of light, and relativity must be used. Finally, a change in loudness as a source approaches is a separate effect from the change in pitch."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Frequency heard from an ambulance",
+      "problem": "An ambulance siren emits a steady 700 Hz. The ambulance travels at 25 m s⁻¹ along a straight road. Calculate the frequency heard by a stationary listener (i) as it approaches directly towards them and (ii) as it moves directly away. The speed of sound is 340 m s⁻¹.",
+      "steps": [
+        "Approaching: f = f₀ v ÷ (v − u) = 700 × 340 ÷ (340 − 25)",
+        "f = 238 000 ÷ 315 = 756 Hz (higher than 700 Hz, as expected)",
+        "Receding: f = f₀ v ÷ (v + u) = 700 × 340 ÷ (340 + 25)",
+        "f = 238 000 ÷ 365 = 652 Hz (lower than 700 Hz, as expected)"
+      ],
+      "answer": "756 Hz approaching and 652 Hz receding"
+    },
+    {
+      "title": "Speed of a train from its horn",
+      "problem": "A train horn emits 400 Hz. A person on the platform hears 440 Hz as the train approaches at constant speed. The speed of sound is 330 m s⁻¹. Calculate the speed of the train.",
+      "steps": [
+        "Approaching: f = f₀ v ÷ (v − u), so v − u = f₀ v ÷ f",
+        "v − u = 400 × 330 ÷ 440 = 300 m s⁻¹",
+        "u = 330 − 300 = 30 m s⁻¹ (about 108 km h⁻¹)"
+      ],
+      "answer": "30 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "The sound travels faster towards the observer because the source is moving towards them. → The speed of sound is set by the air and does not depend on the motion of the source. The source's motion shortens the wavelength in front of it, so more wavefronts arrive each second and the frequency rises.",
+    "Using v + u in the denominator for an approaching source. → An approaching source gives a higher frequency, so the denominator must be smaller, v − u. Always check that the answer is greater than f₀ for approach and smaller for recession.",
+    "Believing that the source itself emits a different frequency when it moves. → The source emits f₀ throughout. The observer receives a different frequency because the wavefronts are bunched up or spread out.",
+    "Mixing up f and f₀ when finding the speed of the source. → f₀ is the frequency the source emits (the one at rest) and f is the frequency the observer hears. Write both down before you rearrange.",
+    "Saying a rise in pitch is the same as an increase in loudness. → Pitch is frequency; loudness depends on the amplitude. The Doppler effect changes the frequency, not the amplitude."
+  ],
+  "glossary": [
+    {
+      "term": "Doppler effect",
+      "definition": "The change in the observed frequency and wavelength of a wave when there is relative motion between the source and the observer.",
+      "markScheme": "Say \"change in observed frequency (or wavelength) due to relative motion of source and observer\". Saying the source frequency changes loses the mark."
+    },
+    {
+      "term": "observed frequency",
+      "definition": "The frequency of the waves as received by the observer, which differs from the frequency emitted by a moving source.",
+      "markScheme": "Distinguish it from the source frequency. For an approaching source it is higher, and for a receding source it is lower."
+    },
+    {
+      "term": "wavefront",
+      "definition": "A line or surface joining points on a wave that are in phase, such as the crest of a ripple or a compression of a sound wave.",
+      "markScheme": "Credit \"points in phase\" and the idea that waves travel at right angles to the wavefront."
+    },
+    {
+      "term": "redshift",
+      "definition": "The increase in the wavelength of light from a source that is moving away from the observer, shifting spectral lines towards the red end of the spectrum.",
+      "markScheme": "Say that the wavelengths are longer because the source is receding. It is not a change in the colour of the source itself."
+    },
+    {
+      "term": "shock wave",
+      "definition": "A single very intense wavefront formed when a source moves at or above the speed of the waves in the medium, so that the wavefronts pile up.",
+      "markScheme": "Say that the source reaches or exceeds the wave speed, so that the wavefronts overlap and merge. The Doppler equation cannot be used."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-doppler-effect-01",
+      "type": "mcq",
+      "q": "A siren on a moving vehicle sounds higher in pitch to a stationary listener as the vehicle approaches. What is the reason?",
+      "options": [
+        "The siren emits sound at a higher frequency when the vehicle is moving",
+        "The sound travels faster through the air when the source is moving towards the listener",
+        "The wavefronts in front of the moving source are closer together, so more of them reach the listener each second",
+        "The amplitude of the sound wave increases as the vehicle gets nearer"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The source does not change its frequency, and the speed of sound in air does not depend on the source. The wavelength in front is shorter, so with the same wave speed more wavefronts arrive each second. Louder sound at close range is a separate effect and does not change the pitch."
+    },
+    {
+      "id": "phy-as-doppler-effect-02",
+      "type": "mcq",
+      "q": "A source emitting sound of frequency f₀ moves directly away from a stationary observer at speed u. The speed of sound is v. Which expression gives the frequency heard by the observer?",
+      "options": [
+        "f₀ v ÷ (v − u)",
+        "f₀ (v + u) ÷ v",
+        "f₀ (v − u) ÷ v",
+        "f₀ v ÷ (v + u)"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The wavelength behind a moving source is (v + u) ÷ f₀, and the observed frequency is v divided by that wavelength, so f = f₀ v ÷ (v + u), which is lower than f₀. The expression with v − u is for approach, and the two expressions that multiply by a ratio are the form for a moving observer, not a moving source."
+    },
+    {
+      "id": "phy-as-doppler-effect-03",
+      "type": "mcq",
+      "q": "A source emitting sound of frequency 500 Hz moves towards a stationary observer in still air. Which row describes the sound as it is received?",
+      "options": [
+        "The frequency is above 500 Hz, the wavelength is unchanged and the speed of the sound is greater",
+        "The frequency is above 500 Hz, the wavelength is shorter and the speed of the sound is unchanged",
+        "The frequency is above 500 Hz, the wavelength is longer and the speed of the sound is unchanged",
+        "The frequency is 500 Hz, the wavelength is shorter and the speed of the sound is unchanged"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The wavelength in front of the source is shorter, the speed in air is unchanged, and so v = f λ means a higher frequency. The row with the unchanged wavelength and greater speed is the common misconception that the source's speed adds to the wave speed."
+    },
+    {
+      "id": "phy-as-doppler-effect-04",
+      "type": "mcq",
+      "q": "A source of sound of frequency f₀ moves directly towards a stationary observer at a speed of one fifth of the speed of sound. What frequency does the observer hear?",
+      "options": [
+        "1.20 f₀",
+        "0.83 f₀",
+        "1.25 f₀",
+        "0.80 f₀"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "f = f₀ v ÷ (v − v ÷ 5) = f₀ ÷ 0.80 = 1.25 f₀. Choosing 1.20 adds u ÷ v to 1 instead of dividing by (1 − u ÷ v). The two values below f₀ come from using the receding formula or from multiplying by (v − u) ÷ v."
+    },
+    {
+      "id": "phy-as-doppler-effect-05",
+      "type": "numeric",
+      "q": "A high-speed train sounds a horn of frequency 1000 Hz while travelling at 50 m s⁻¹ directly towards a stationary observer. Calculate the frequency heard by the observer. The speed of sound is 330 m s⁻¹.",
+      "answer": 1178.5714285714287,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Approaching source: f = f₀ v ÷ (v − u)",
+        "f = 1000 × 330 ÷ (330 − 50) = 330 000 ÷ 280",
+        "f = 1179 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Is the frequency heard higher or lower than 1000 Hz?",
+        "Use f = f₀ v ÷ (v − u) for an approaching source."
+      ],
+      "why": "An approaching source gives a higher frequency, so use v − u in the denominator. The answer of about 1179 Hz is higher than 1000 Hz, which is a good check. Multiplying by (v + u) ÷ v, the form for a moving observer, would give about 1152 Hz and loses the mark."
+    },
+    {
+      "id": "phy-as-doppler-effect-06",
+      "type": "numeric",
+      "q": "A car on a test track sounds its horn, which emits a steady note of frequency 520 Hz. The car moves at 50 m s⁻¹ directly away from a stationary observer. Calculate the frequency heard by the observer. The speed of sound is 340 m s⁻¹.",
+      "answer": 453.3333333333333,
+      "unit": "Hz",
+      "units": [
+        "hertz"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Receding source: f = f₀ v ÷ (v + u)",
+        "f = 520 × 340 ÷ (340 + 50) = 176 800 ÷ 390",
+        "f = 453 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The source is moving away, so the pitch heard will be lower.",
+        "Use f = f₀ v ÷ (v + u)."
+      ],
+      "why": "A receding source gives a lower frequency, so the denominator is v + u. The result, 453 Hz, is less than 520 Hz as expected. Multiplying by (v − u) ÷ v, the form for a moving observer, would give about 444 Hz and loses the mark."
+    },
+    {
+      "id": "phy-as-doppler-effect-07",
+      "type": "numeric",
+      "q": "A whistle emitting a steady 800 Hz moves directly towards a stationary listener, who hears a frequency of 850 Hz. The speed of sound is 340 m s⁻¹. Calculate the speed of the whistle.",
+      "answer": 20.000000000000004,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "f = f₀ v ÷ (v − u), so v − u = f₀ v ÷ f",
+        "v − u = 800 × 340 ÷ 850 = 320 m s⁻¹",
+        "u = 340 − 320 = 20 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make (v − u) the subject first.",
+        "v − u = f₀ v ÷ f."
+      ],
+      "why": "Rearrange for v − u first and then subtract from the speed of sound. The speed comes out at 20 m s⁻¹, which is much less than the speed of sound, as it should be for the equation to apply."
+    },
+    {
+      "id": "phy-as-doppler-effect-08",
+      "type": "numeric",
+      "q": "A car sounds its horn continuously and drives at constant speed along a straight road past a stationary observer. Assume that the car is moving directly towards the observer when the first frequency is heard and directly away from the observer when the second is heard. The observer hears a frequency of 640 Hz while the car approaches and 560 Hz after it has passed and is moving away. The speed of sound is 340 m s⁻¹. Calculate the speed of the car.",
+      "answer": 22.666666666666668,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Approaching: 640 = f₀ v ÷ (v − u) and receding: 560 = f₀ v ÷ (v + u)",
+        "Dividing: 640 ÷ 560 = (v + u) ÷ (v − u), so 640 (v − u) = 560 (v + u)",
+        "80 v = 1200 u, so u = 340 × 80 ÷ 1200 = 22.7 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the Doppler equation once for approach and once for recession.",
+        "Divide one equation by the other so that f₀ cancels."
+      ],
+      "why": "The unknown frequency f₀ cancels when the two equations are divided. That leaves u = v (f₁ − f₂) ÷ (f₁ + f₂). The car's speed is about 22.7 m s⁻¹ (roughly 82 km h⁻¹)."
+    },
+    {
+      "id": "phy-as-doppler-effect-09",
+      "type": "short",
+      "q": "Use the idea of wavefronts to explain why the frequency heard by a stationary observer is higher when a source of sound moves towards them.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The source moves forward between emitting one wavefront and the next, so each wavefront starts from a position nearer the observer than the previous one.",
+          "any": [
+            "moves forward",
+            "forward between",
+            "between emissions",
+            "between emitting",
+            "emitted from",
+            "starts from a position",
+            "moves a distance"
+          ]
+        },
+        {
+          "text": "So the wavefronts in front of the source are closer together (the wavelength is shorter).",
+          "any": [
+            "closer together",
+            "shorter wavelength",
+            "wavelength is shorter",
+            "wavelength decreases",
+            "bunched",
+            "squashed",
+            "compressed",
+            "shorter"
+          ]
+        },
+        {
+          "text": "The speed of the wave in the air is unchanged, so more wavefronts arrive each second: the observed frequency is higher.",
+          "any": [
+            "more wavefronts",
+            "more waves",
+            "more per second",
+            "speed is unchanged",
+            "speed of sound is the same",
+            "same speed",
+            "speed does not change",
+            "speed of the sound",
+            "speed of the wave",
+            "f = v"
+          ]
+        }
+      ],
+      "model": "The source moves forward between emitting one wavefront and the next, so in front of it the wavefronts are closer together and the wavelength is shorter. The speed of the sound in the air does not change, so more wavefronts reach the observer each second and the observed frequency is higher.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A full answer shows the shortened wavelength in front, keeps the wave speed constant, and ends with more wavefronts per second. Saying the waves travel faster is wrong."
+    },
+    {
+      "id": "phy-as-doppler-effect-10",
+      "type": "short",
+      "q": "Describe how the Doppler effect is used in medical ultrasound to measure the speed of blood flowing in an artery.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A beam of ultrasound is sent into the body and is reflected from moving red blood cells.",
+          "any": [
+            "reflect",
+            "red blood cells",
+            "beam",
+            "echo",
+            "probe"
+          ]
+        },
+        {
+          "text": "The reflected ultrasound has a different frequency from the transmitted beam: higher for blood moving towards the probe and lower for blood moving away.",
+          "any": [
+            "different frequency",
+            "frequency is shifted",
+            "frequency shift",
+            "shifted",
+            "change in frequency",
+            "higher frequency",
+            "lower frequency",
+            "frequency changes",
+            "doppler shift"
+          ]
+        },
+        {
+          "text": "The size of the shift is proportional to the speed of the blood, so measuring the shift gives the speed (allowing for the angle of the beam).",
+          "any": [
+            "proportional",
+            "size of the shift",
+            "calculate the speed",
+            "angle",
+            "gives the speed",
+            "determine the speed",
+            "bigger shift",
+            "larger shift"
+          ]
+        }
+      ],
+      "model": "Pulses of ultrasound are sent into the body and some are reflected from the moving red blood cells. The frequency of the reflected wave differs from that transmitted, higher if the blood is flowing towards the probe and lower if it is flowing away. The frequency shift is proportional to the speed of the blood, so measuring it gives the speed, taking the angle of the beam into account.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for reflection from moving blood cells, the frequency shift in each direction, and the link between the size of the shift and the speed. \"The Doppler effect measures the blood\" on its own is too vague."
+    },
+    {
+      "id": "phy-as-doppler-effect-11",
+      "type": "short",
+      "q": "State two limitations of the equation f = f₀ v ÷ (v ± u) (minus for approach, plus for recession) for the frequency of sound heard from a moving source: one concerning the air and one concerning the motion of the source.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A limitation about the air: the equation applies only when the air is still, because a wind or other motion of the medium changes the frequency heard.",
+          "any": [
+            "wind",
+            "still air",
+            "air is moving",
+            "medium is moving",
+            "air is still",
+            "moving medium",
+            "air moves",
+            "moving air"
+          ]
+        },
+        {
+          "text": "A limitation about the motion of the source: its speed must be below the speed of sound (the equation fails as u approaches v), or only the component of its velocity along the line to the observer counts.",
+          "any": [
+            "speed of sound",
+            "supersonic",
+            "faster than sound",
+            "shock",
+            "sonic boom",
+            "u = v",
+            "component",
+            "line to the observer",
+            "line joining",
+            "along the line",
+            "directly towards",
+            "u is close to v"
+          ]
+        }
+      ],
+      "model": "The equation applies only to a source moving through still air, since a wind would change the frequency. It also assumes the source is moving directly towards or away from the observer at a speed below the speed of sound, because only the component of velocity along the line to the observer matters and the equation fails when the source reaches the speed of sound.",
+      "command": "state",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "One mark for a limitation about the air (it must be still, since a wind changes the frequency) and one for a limitation about how the source moves (its speed must be less than the speed of sound, or only the component of velocity along the line to the observer counts). A limitation such as \"it only works for sound\" is incomplete without saying why."
+    }
+  ]
+}

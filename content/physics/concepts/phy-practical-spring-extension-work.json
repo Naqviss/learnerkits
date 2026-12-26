@@ -1,0 +1,469 @@
+{
+  "id": "phy-practical-spring-extension-work",
+  "title": "Core practical: extension and work done on a spring",
+  "level": "igcse",
+  "summary": "Measure the extension of a spring against force, plot a force–extension graph, find the spring constant from its gradient, and use the area under the graph to find work done and elastic energy.",
+  "sections": [
+    {
+      "heading": "Springs, extension and Hooke's law",
+      "body": "When a stretching force is applied to a spring, it gets longer. The **extension** x is the increase in length: the new length minus the original (natural) length of the spring. It is not the total length. For a spring that is not stretched too far, doubling the force doubles the extension. This is **Hooke's law**:\n\n**F = k × x**\n\nwhere F is the force in newtons (N), x is the extension in metres (m) and k is the **spring constant** in N m⁻¹. The spring constant is the force needed for 1 m of extension. A stiff spring has a large k, and a weak spring has a small one. The law applies to compression as well, with x the decrease in length.\n\nA spring that returns to its original length when the force is removed is behaving **elastically**. If the spring is stretched beyond its **elastic limit**, it is permanently deformed and will not return to its original length. Closely connected is the **limit of proportionality**, the point on a force–extension graph where the line stops being straight; for many springs it is at or very near the elastic limit. In this practical you find k, test Hooke's law, and calculate the energy stored in the spring."
+    },
+    {
+      "heading": "The method: measuring force and extension",
+      "body": "Clamp a spring so that it hangs vertically from a stand, and fix a metre rule vertically next to it. Attach a small marker, such as a pointer made from a piece of tape or a pin, to the bottom of the spring so that you can read its position on the scale. Measure the **natural length** l₀ of the spring, with only the hanger (or nothing) attached. Add slotted masses of 100 g one at a time. Each adds a force equal to its weight, W = m × g = 0.100 × 10 = 1.0 N (with g = 10 N kg⁻¹). After each addition, wait for the spring to stop moving, then read the length l with your eye level with the marker. The extension is x = l − l₀.\n\nTake readings for at least six loads, going up to a force that is still within the elastic limit of the spring, and then remove the masses one by one, measuring the length again on the way down. Matching readings on the way up and down show that the spring is still elastic. Record the results in a table with headings **force / N**, **length / cm** and **extension / cm**. Convert extensions to metres before using the equations."
+    },
+    {
+      "heading": "Plotting the graph and finding the spring constant",
+      "body": "Plot **force (vertical axis) against extension (horizontal axis)**. If the spring obeys Hooke's law, the points lie on a straight line through the origin. Draw the line of best fit and find its gradient using a large triangle, with extension in metres. The gradient is the spring constant:\n\n**k = F ÷ x = gradient**\n\nFor example, if the line passes through (0.12 m, 6.0 N), then k = 6.0 ÷ 0.12 = 50 N m⁻¹. If you plot extension against force instead, the gradient is 1 ÷ k.\n\nIf you carry on adding load, the graph eventually curves: extension increases by more for each extra newton. The point where it first departs from the straight line is the limit of proportionality. A coil spring that has its turns touching at the start may not stretch at all for the first small force, so the line begins slightly off the origin; do not include that stage when you calculate the gradient."
+    },
+    {
+      "heading": "Work done and elastic potential energy",
+      "body": "When you stretch a spring, you do work on it, because the force moves its point of application. The force is not constant: it rises from zero to F as the extension increases from zero to x. The **work done** is the area under the force–extension graph. For a spring that obeys Hooke's law the graph is a straight line through the origin, so the area is a triangle:\n\n**work done = ½ × F × x = ½ × k × x²**\n\nThe second form follows by replacing F with k × x. For a spring with k = 50 N m⁻¹ stretched by 0.10 m, E = ½ × 50 × 0.10² = 0.25 J. Notice that doubling the extension quadruples the energy, because of the x².\n\nThe energy is stored as **elastic potential energy** in the stretched spring and is transferred back if it is released, for example to the kinetic energy of a toy dart. If the spring has been stretched beyond the elastic limit, some of the work done goes into permanent deformation and heating of the metal and does not come back. Beyond the straight part of the graph, find the area by counting squares."
+    },
+    {
+      "heading": "Errors, improvements and safety",
+      "body": "Sources of error include parallax in reading the ruler (look level with the marker, or fix a mirror strip behind the scale, and make sure the ruler is vertical, using a set square if necessary), not waiting for the spring to settle, a hanger that has weight (include it in the force or the starting length), a ruler whose zero end is worn, and the resolution of the ruler, which is 1 mm. Because 1 mm is a large fraction of a small extension, use loads that give extensions of several centimetres. Repeat the loading and unloading and compare the readings. Check that you have not gone past the elastic limit, or the spring will be permanently stretched and the natural length will have changed.\n\nSafety: wear eye protection, because a spring can snap or the masses can slip off; stand the clamp stand on a heavy base or secure it to the bench; and place a sand tray or box below the masses to protect feet and the floor. Do not exceed the loads recommended for the spring."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Spring constant from a loading experiment",
+      "problem": "A spring has a natural length of 8.0 cm. A load of 300 g makes its length 14.0 cm. Calculate the spring constant in N m⁻¹. (g = 10 N kg⁻¹; assume the spring has not passed its limit of proportionality.)",
+      "steps": [
+        "Force F = m × g = 0.300 × 10 = 3.0 N",
+        "Extension x = 14.0 − 8.0 = 6.0 cm = 0.060 m",
+        "k = F ÷ x = 3.0 ÷ 0.060",
+        "k = 50 N m⁻¹"
+      ],
+      "answer": "k = 50 N m⁻¹"
+    },
+    {
+      "title": "Energy stored in a stretched spring",
+      "problem": "A spring with a spring constant of 50 N m⁻¹ is stretched by 0.10 m, within its limit of proportionality. Calculate the elastic potential energy stored in the spring.",
+      "steps": [
+        "Force at this extension F = k × x = 50 × 0.10 = 5.0 N",
+        "Work done = area under the graph = ½ × F × x = ½ × 5.0 × 0.10",
+        "E = 0.25 J (the same as ½ × k × x² = ½ × 50 × 0.10²)"
+      ],
+      "answer": "E = 0.25 J"
+    }
+  ],
+  "mistakes": [
+    "The extension is the length of the spring. → The extension is the increase in length: the new length minus the natural length. Subtract the original length every time.",
+    "Work done on the spring = force × extension. → The force rises from zero as the spring is stretched, so the work is the area under the graph, ½ × F × x. F × x is twice too large.",
+    "Hooke's law works for any force. → It works only up to the limit of proportionality. Beyond that, the graph curves, and beyond the elastic limit the spring is permanently stretched.",
+    "Use the extension in centimetres to find k in N m⁻¹. → Convert to metres first, otherwise k is 100 times too small. Check the unit before you finish.",
+    "The gradient of a force–extension graph is 1 ÷ k. → With force on the vertical axis the gradient is k. The gradient is 1 ÷ k only if extension is plotted on the vertical axis."
+  ],
+  "glossary": [
+    {
+      "term": "extension",
+      "definition": "The increase in the length of a spring (or wire) from its natural length.",
+      "markScheme": "Say \"new length minus original length\". Quoting the whole length is wrong."
+    },
+    {
+      "term": "Hooke's law",
+      "definition": "The extension of a spring is directly proportional to the force applied, provided the limit of proportionality is not exceeded: F = k × x.",
+      "markScheme": "Say \"directly proportional\" and mention the limit. Just writing the equation earns the mark only if F, k and x are defined."
+    },
+    {
+      "term": "spring constant",
+      "definition": "The force needed per unit extension of a spring, k = F ÷ x, in N m⁻¹.",
+      "markScheme": "It is force per unit extension, with the unit N m⁻¹."
+    },
+    {
+      "term": "elastic limit",
+      "definition": "The maximum force or extension for which a spring returns to its original length when the force is removed.",
+      "markScheme": "Say it returns to the original length. Beyond it the spring is permanently deformed."
+    },
+    {
+      "term": "elastic potential energy",
+      "definition": "The energy stored in a stretched or compressed spring, E = ½ × k × x².",
+      "markScheme": "Link it to the stretching of the spring and give the equation with k and x defined."
+    }
+  ],
+  "practical": {
+    "title": "Force–extension for a spring, spring constant and work done",
+    "steps": [
+      {
+        "do": "Clamp the spring to a stand so that it hangs vertically, and fix a metre rule vertically beside it. Attach a small marker or pointer to the bottom of the spring, and place a sand tray on the floor below.",
+        "why": "A vertical ruler and a marker allow the position of the spring to be read without parallax, and the tray protects feet and the floor from falling masses."
+      },
+      {
+        "do": "Measure the natural length l₀ of the spring (with only the hanger attached, or none) and record it, reading with your eye level with the marker.",
+        "why": "The extension is measured from the natural length, so any error in l₀ affects every extension."
+      },
+      {
+        "do": "Add a 100 g slotted mass to the hanger. Wait for the spring to stop moving and read the length l. Record the load, the force W = m × g (taking g = 10 N kg⁻¹) and the length in a table headed force / N, length / cm and extension / cm.",
+        "why": "Waiting avoids reading a moving spring. The force is the weight of the load, and the table keeps the readings clear with their units."
+      },
+      {
+        "do": "Continue to add masses one at a time, up to at least six masses, or until the extension begins to increase by more than before for each extra mass. Stop before the spring is overstretched.",
+        "why": "A range of loads shows the pattern, and stopping before the elastic limit protects the spring from permanent stretching."
+      },
+      {
+        "do": "Remove the masses one at a time and read the length at each load on the way down. Compare it with the reading on the way up.",
+        "why": "Agreement shows the spring is behaving elastically. A difference means the elastic limit has been passed."
+      },
+      {
+        "do": "Calculate the extension x = l − l₀ for each load, convert it to metres and add it to the table.",
+        "why": "Using the extension rather than the length, and metres rather than centimetres, is needed for the gradient to be in N m⁻¹."
+      },
+      {
+        "do": "Plot force (vertical axis) against extension (horizontal axis). Draw a line of best fit for the straight part and a smooth curve beyond, and mark where the line stops being straight.",
+        "why": "The straight part shows Hooke's law, and the point where it departs from the line marks the limit of proportionality."
+      },
+      {
+        "do": "Find the gradient of the straight line with a large triangle to obtain the spring constant k. Compare it with the value of F ÷ x calculated for each reading.",
+        "why": "The gradient uses all the readings and reduces random error, and k = F ÷ x for each reading shows if the ratio is constant."
+      },
+      {
+        "do": "Find the work done in stretching the spring to its largest extension within the straight part as the area of a triangle, ½ × F × x, and check it against ½ × k × x². Beyond the straight part, count squares.",
+        "why": "The area under the graph is the work done, which equals the elastic potential energy stored."
+      },
+      {
+        "do": "Wear eye protection, secure the stand with a clamp or a heavy base, and keep feet clear of the masses.",
+        "why": "A spring can snap or a mass can slip, and these could injure eyes or feet."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-practical-spring-extension-work-01",
+      "type": "mcq",
+      "q": "A spring has a natural length of 10.0 cm. When a load is added, its length is 14.5 cm. What is the extension of the spring?",
+      "options": [
+        "10.0 cm",
+        "14.5 cm",
+        "24.5 cm",
+        "4.5 cm"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The extension is the new length minus the natural length: 14.5 − 10.0 = 4.5 cm. The total length (14.5 cm) is the most common slip, and adding the two lengths has no meaning."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-02",
+      "type": "mcq",
+      "q": "A student plots a graph of force (vertical axis) against extension for a spring and finds a straight line through the origin up to 8 N. What does this show?",
+      "options": [
+        "The spring has stopped obeying Hooke's law at 8 N",
+        "The extension is directly proportional to the force up to 8 N",
+        "The spring constant increases with the force",
+        "The spring has been stretched beyond its elastic limit"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A straight line through the origin means that doubling the force doubles the extension, which is Hooke's law. The gradient is the spring constant and it is constant. Departure from a straight line, not the line itself, shows the limit has been passed."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-03",
+      "type": "mcq",
+      "q": "A spring is stretched beyond its elastic limit and the load is then removed. What happens to the spring?",
+      "options": [
+        "It returns exactly to its original length",
+        "It becomes shorter than its original length",
+        "It stays longer than its original length",
+        "It has the same spring constant as before"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Beyond the elastic limit the spring is permanently deformed, so it does not return to its original length. It stays longer than before."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-04",
+      "type": "mcq",
+      "q": "A spring obeys Hooke's law. A force F produces an extension x. Which expression gives the elastic potential energy stored in the spring?",
+      "options": [
+        "F × x",
+        "F ÷ x",
+        "½ × F × x",
+        "½ × F ÷ x"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The force rises steadily from zero to F as the extension rises to x, so the work done is the area of a triangle, ½ × F × x. F × x is the area of a rectangle and is twice too large. F ÷ x is the spring constant."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-05",
+      "type": "numeric",
+      "q": "A force of 8.0 N produces an extension of 4.0 cm in a spring that obeys Hooke's law. Calculate the spring constant in N m⁻¹.",
+      "answer": 200.0,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "x = 4.0 cm = 0.040 m",
+        "k = F ÷ x = 8.0 ÷ 0.040",
+        "k = 200 N m⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the extension to metres.",
+        "Use k = F ÷ x."
+      ],
+      "why": "Convert the extension to metres first. Dividing by 4.0 instead of 0.040 would give 2.0, which is 100 times too small."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-06",
+      "type": "numeric",
+      "q": "A spring is 8.0 cm long when unloaded. A mass of 300 g hangs from it and its length becomes 14.0 cm. Calculate the spring constant in N m⁻¹. (g = 10 N kg⁻¹; the spring obeys Hooke's law.)",
+      "answer": 50.0,
+      "unit": "N m⁻¹",
+      "units": [
+        "N/m"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "F = m × g = 0.300 × 10 = 3.0 N",
+        "x = 14.0 − 8.0 = 6.0 cm = 0.060 m",
+        "k = F ÷ x = 3.0 ÷ 0.060 = 50 N m⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the weight of the 300 g mass in newtons.",
+        "The extension is the new length minus the natural length.",
+        "Convert centimetres to metres."
+      ],
+      "why": "Convert the mass to a force with W = m × g, find the extension (not the length), and convert it to metres. Using the length 14.0 cm in place of the extension would give about 21 N m⁻¹."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-07",
+      "type": "numeric",
+      "q": "A spring has a spring constant of 120 N m⁻¹. It is stretched by 5.0 cm and stays within its limit of proportionality. Calculate the elastic potential energy stored in the spring.",
+      "answer": 0.15,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "x = 5.0 cm = 0.050 m",
+        "E = ½ × k × x² = ½ × 120 × 0.050²",
+        "E = ½ × 120 × 0.0025 = 0.15 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the extension to metres.",
+        "Use E = ½ × k × x² and square the extension."
+      ],
+      "why": "Convert the extension to metres and remember to square it. Forgetting to square gives 3.0 J, which is 20 times too large."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-08",
+      "type": "numeric",
+      "q": "A mass of 0.50 kg hangs at rest on a spring of spring constant 80 N m⁻¹. The spring obeys Hooke's law. Calculate the elastic potential energy stored in the spring. (g = 10 N kg⁻¹)",
+      "answer": 0.15625,
+      "unit": "J",
+      "units": [
+        "joules"
+      ],
+      "tolerance": 0.04,
+      "sf": 2,
+      "working": [
+        "The force on the spring is the weight: F = m × g = 0.50 × 10 = 5.0 N",
+        "x = F ÷ k = 5.0 ÷ 80 = 0.0625 m",
+        "E = ½ × k × x² = ½ × 80 × 0.0625² = 0.16 J"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The force that stretches the spring is the weight of the mass.",
+        "Find the extension from x = F ÷ k.",
+        "Then use E = ½ × k × x² (or ½ × F × x)."
+      ],
+      "why": "First find the extension from the weight, then use the energy equation. Equivalently, E = ½ × F × x = ½ × 5.0 × 0.0625 = 0.16 J. Using F × x would give 0.31 J, twice too much."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-09",
+      "type": "short",
+      "q": "Describe how to measure the extension of a spring for different loads as accurately as possible.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Measure the natural (unloaded) length of the spring with a ruler held vertically beside it.",
+          "any": [
+            "natural length",
+            "original length",
+            "unloaded length",
+            "starting length",
+            "length with no load",
+            "length before"
+          ]
+        },
+        {
+          "text": "Add known masses (weights) one at a time, waiting for the spring to settle, and read the position of a marker on the spring from the ruler with the eye level with it (to avoid parallax).",
+          "any": [
+            "eye level",
+            "eye-level",
+            "parallax",
+            "pointer",
+            "marker",
+            "settle",
+            "stop moving",
+            "level with"
+          ]
+        },
+        {
+          "text": "Take at least six readings, staying within the limit of proportionality, and subtract the natural length from each length to find the extension.",
+          "any": [
+            "at least six",
+            "six readings",
+            "subtract",
+            "length minus",
+            "new length",
+            "extension =",
+            "within the limit",
+            "do not exceed",
+            "elastic limit"
+          ]
+        },
+        {
+          "text": "Convert the load to a force using W = m × g, and repeat (including taking readings on removing the load) to check.",
+          "any": [
+            "m × g",
+            "mg",
+            "weight",
+            "newtons",
+            "repeat",
+            "unload",
+            "remove the load",
+            "remove the masses"
+          ]
+        }
+      ],
+      "model": "Measure the natural length with a vertical ruler. Add 100 g masses one at a time, waiting for the spring to settle, and read the position of a marker on the spring with the eye level with it. Take at least six readings without going beyond the elastic limit. Subtract the natural length from each length to find the extension, find the force from W = m × g, and repeat on unloading to check the spring is still elastic.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Look for the natural length, a method for reading the scale without parallax, several loads within the limit, the subtraction to find the extension and the conversion of mass to force."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-10",
+      "type": "short",
+      "q": "A student plots force against extension for a spring that obeys Hooke's law. Explain how the work done in stretching the spring is found from the graph, and give an expression for it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The work done is the area under the force–extension graph.",
+          "any": [
+            "area under",
+            "area beneath",
+            "area between the line",
+            "area of the triangle",
+            "area"
+          ]
+        },
+        {
+          "text": "The graph is a straight line through the origin, so the area is a triangle of base x and height F.",
+          "any": [
+            "triangle",
+            "straight line",
+            "through the origin",
+            "base",
+            "height"
+          ]
+        },
+        {
+          "text": "Work done = ½ × F × x, which is also ½ × k × x².",
+          "any": [
+            "½",
+            "0.5",
+            "half",
+            "1/2",
+            "k x²",
+            "k × x²"
+          ]
+        }
+      ],
+      "model": "The work done in stretching the spring is the area under the force–extension graph. For a spring obeying Hooke's law the graph is a straight line through the origin, so the area is a triangle: work done = ½ × F × x = ½ × k × x².",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Name the area, describe the shape that gives it, and state the expression with the half. F × x for the work is a common error because the force is not constant."
+    },
+    {
+      "id": "phy-practical-spring-extension-work-11",
+      "type": "short",
+      "q": "Suggest two different ways to improve the accuracy of the measurements of extension in this experiment.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One improvement that removes a named error, for example reducing parallax by reading the marker with the eye level with it, a ruler held vertical (checked with a set square) or a mirror strip behind the ruler; waiting for the spring to stop moving before reading; using loads that give bigger extensions; or repeating the readings and taking means.",
+          "any": [
+            "parallax",
+            "eye level",
+            "eye-level",
+            "set square",
+            "mirror",
+            "vertical",
+            "pointer",
+            "marker",
+            "wait",
+            "settle",
+            "stop moving",
+            "larger extensions",
+            "bigger extensions",
+            "greater extensions",
+            "repeat",
+            "mean",
+            "average",
+            "unload"
+          ]
+        },
+        {
+          "text": "A second, different improvement that removes a named error (any one from the same range of ideas, but not the first idea again).",
+          "any": [
+            "parallax",
+            "eye level",
+            "eye-level",
+            "set square",
+            "mirror",
+            "vertical",
+            "pointer",
+            "marker",
+            "wait",
+            "settle",
+            "stop moving",
+            "larger extensions",
+            "bigger extensions",
+            "greater extensions",
+            "repeat",
+            "mean",
+            "average",
+            "unload"
+          ]
+        }
+      ],
+      "model": "Read the position of a marker on the spring with the eye level with it, using a ruler held exactly vertically, to avoid parallax. Wait for the spring to stop moving before each reading and repeat the readings (loading and unloading) to find a mean.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what is changed and the error it removes. \"Measure more carefully\" is not a method."
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "id": "phy-as-work-energy-power",
+  "title": "Work, energy and power",
+  "level": "as",
+  "summary": "Calculate the work done by a force at any angle, use areas under force–displacement graphs, and apply the ideas of power, efficiency and conservation of energy to vehicles, lifts and heating.",
+  "sections": [
+    {
+      "heading": "Work done by a force",
+      "body": "Work is done when a force moves its point of application. The **work done** by a force is the product of the force and the displacement in the direction of the force:\n\n**W = F s cos θ**\n\nwhere θ is the angle between the force and the displacement. The unit is the joule (J): one joule is the work done when a force of 1 N moves an object by 1 m in the direction of the force. The equation has some important special cases:\n\n- if the force and the displacement are in the same direction, θ = 0° and W = Fs\n- if the force is at 90° to the displacement, cos 90° = 0 and no work is done: examples are the normal contact force on a sliding object, the weight of a suitcase carried along a level corridor, and the pull of the Earth on a satellite in a circular orbit\n- if the force is opposite to the displacement, θ = 180°, cos 180° = −1 and the work is negative: friction on a sliding block removes energy from it\n- if nothing moves, s = 0 and no work is done, however hard you push against a wall\n\nThe work done by a force is the energy that the force transfers. You can also think of it as the component of the force along the displacement, F cos θ, multiplied by the displacement."
+    },
+    {
+      "heading": "Energy and its conservation",
+      "body": "Energy is stored in several ways: kinetic, gravitational potential, elastic, chemical, thermal (internal), electrical and nuclear. The **principle of conservation of energy** states that energy cannot be created or destroyed. It can only be transferred from one object to another or changed from one form into another, so the total energy of an isolated system is constant. Doing work is one of the ways of transferring energy. When you push a trolley, the energy transferred is the work done on it, and it appears as kinetic energy.\n\nIn every real process some energy is transferred to the thermal energy of the surroundings. This energy is not destroyed; it is spread among a huge number of particles, so it cannot be usefully recovered, and we say that it is **dissipated**. A car that brakes to a stop transfers its kinetic energy to thermal energy in the brakes and the air, and the engine must burn more fuel to get the energy back. This is why every real machine needs a continual supply of energy to keep going."
+    },
+    {
+      "heading": "Force–displacement graphs",
+      "body": "When a constant force acts in the direction of the displacement, the graph of force against displacement is a horizontal line, and the area of the rectangle under it is Fs, which is the work done. This is a general result: **the work done by a force is the area under its force–displacement graph**. For a force that varies, split the area into rectangles and triangles and add them, or count squares and convert the scales.\n\nThe best known example is a spring that obeys Hooke's law. The force rises from zero in proportion to the extension x, F = kx, so the area under the graph is a triangle and the work done in stretching the spring is W = ½Fx = ½kx². This work is stored as elastic potential energy. If the force is opposite to the displacement, the area counts as negative work. Convert the axes before you calculate an area: force in kN and distance in cm must be changed to N and m."
+    },
+    {
+      "heading": "Power",
+      "body": "**Power** is the rate of doing work, or the rate at which energy is transferred:\n\n**P = W ÷ t = ΔE ÷ Δt**\n\nThe unit is the watt (W), which is one joule per second. A kilowatt is 10³ W and a megawatt is 10⁶ W. If a constant force F moves an object at a constant speed v in the direction of the force, then W = Fs and P = Fs ÷ t, so:\n\n**P = F v**\n\nThis equation is used for vehicles and lifts. A car travelling at constant speed has a driving force equal to the total resistive force, so the useful power at the wheels is the resistive force multiplied by the speed. A lift that raises a load of mass m at a constant speed v needs a force mg, so the useful power is mgv. Since air resistance rises roughly as v², the power needed to overcome it rises as v³, so doubling the speed needs about eight times the power.\n\nIt helps to distinguish average power, the total work divided by the total time, from the instantaneous power Fv at one moment. A person of mass 60 kg who climbs a flight of stairs 3.0 m high in 5.0 s does 60 × 9.81 × 3.0 = 1766 J of work against gravity, which is an average power of 353 W."
+    },
+    {
+      "heading": "Efficiency",
+      "body": "The **efficiency** of a device is the fraction of the total energy supplied that is transferred in a useful way:\n\n**efficiency = useful energy output ÷ total energy input**\n\nThis is the same as the useful power output divided by the total power input. It is a ratio with no unit, written as a fraction or multiplied by 100 to give a percentage. No device is 100 % efficient, because some energy is always dissipated as thermal energy by friction, resistance or air resistance, and energy conservation means that the useful output and the wasted energy add up to the input. An efficiency greater than 100 % would mean that the device creates energy, which is impossible.\n\nA petrol engine in a car typically has an efficiency of about 25 % to 35 %, which means that most of the energy in the fuel is wasted as thermal energy. An electric motor lifting a load may be 70 % to 90 % efficient. In a chain of devices, such as a power station, a transformer and a motor, the overall efficiency is the product of the separate efficiencies. Efficiency can be improved by reducing the energy wasted, for example with lubrication to cut friction or with thermal insulation."
+    },
+    {
+      "heading": "Thermal and electrical equivalents",
+      "body": "Work is only one way in which energy is transferred, and calculations often involve heating or electricity. An electric current transfers energy at a rate P = VI, so the energy in a time t is E = VIt. To raise the temperature of a mass m of a substance by Δθ, the thermal energy needed is Q = mcΔθ, where c is the specific heat capacity: for water c = 4180 J kg⁻¹ K⁻¹. If a heater supplies energy at power P with efficiency η, then ηPt = mcΔθ.\n\nThe **kilowatt-hour** is the unit used on electricity bills. It is the energy transferred by a device of power 1 kW in 1 hour: 1 kW h = 1000 W × 3600 s = 3.6 × 10⁶ J. A 2.0 kW heater that runs for 3.0 hours therefore transfers 6.0 kW h, which is 2.16 × 10⁷ J. Be careful with the units: the kilowatt is a unit of power and the kilowatt-hour is a unit of energy, and an answer in kW h should not be quoted as a power."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Work done by an angled force",
+      "problem": "A sledge is pulled across level ground by a rope that makes an angle of 30° with the ground. The tension in the rope is 80 N and the sledge moves 12 m in 20 s. Calculate the work done by the rope and the average power.",
+      "steps": [
+        "The component of the tension along the ground is 80 cos 30° = 69.3 N",
+        "W = F s cos θ = 80 × 12 × cos 30°",
+        "W = 960 × 0.866 = 831 J",
+        "P = W ÷ t = 831 ÷ 20",
+        "P = 41.6 W"
+      ],
+      "answer": "831 J of work; 41.6 W"
+    },
+    {
+      "title": "Power and efficiency of a lift motor",
+      "problem": "A lift motor raises a load of mass 1200 kg through 20 m at a constant speed in 15 s. The electrical power supplied to the motor is 22 kW. Calculate the useful power output and the efficiency of the motor (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Energy gained by the load = mgh = 1200 × 9.81 × 20 = 235 440 J",
+        "Useful power output = 235 440 ÷ 15 = 15 696 W (15.7 kW)",
+        "Efficiency = useful power output ÷ total power input = 15 696 ÷ 22 000",
+        "Efficiency = 0.713, or 71.3 %"
+      ],
+      "answer": "15.7 kW useful power; efficiency 71.3 %"
+    }
+  ],
+  "mistakes": [
+    "Using work = force × distance when the force is at an angle to the motion. → Only the component of the force along the displacement does work: W = Fs cos θ. At 90° no work is done.",
+    "Saying that a person holding a heavy box in the air at rest does work on the box. → No displacement means no work done on the box in the physics sense. The person's muscles transfer chemical energy to thermal energy, but the box gains no energy.",
+    "Saying that energy is lost or used up. → Energy is conserved. It is transferred to the surroundings, usually as thermal energy, where it is dissipated. 'Wasted' or 'dissipated' is the correct language.",
+    "Confusing power with energy, and kW with kW h. → Power is the rate of energy transfer (W). The kilowatt-hour is an amount of energy: 1 kW h = 3.6 × 10⁶ J.",
+    "Putting a speed in km h⁻¹ straight into P = Fv. → Convert to m s⁻¹ first (divide by 3.6). The power in watts needs the force in newtons and the speed in m s⁻¹.",
+    "Quoting an efficiency greater than 100 %. → Useful output cannot exceed input. If your answer is above 1 (or 100 %), the ratio has been inverted."
+  ],
+  "glossary": [
+    {
+      "term": "work done",
+      "definition": "The product of the force and the displacement in the direction of the force; it is the energy transferred by the force.",
+      "markScheme": "Say 'force × displacement in the direction of the force' (or W = Fs cos θ with θ defined). 'Force × distance' alone loses the mark."
+    },
+    {
+      "term": "joule",
+      "definition": "The work done when a force of one newton moves its point of application one metre in the direction of the force.",
+      "markScheme": "Give the 1 N and 1 m and 'in the direction of the force'. 1 J = 1 N m is acceptable as the relation."
+    },
+    {
+      "term": "power",
+      "definition": "The rate of doing work, or the rate of transfer of energy: P = W ÷ t, measured in watts (J s⁻¹).",
+      "markScheme": "Say 'rate of doing work' or 'work done (energy transferred) per unit time'. 'How much energy' without the time is energy, not power."
+    },
+    {
+      "term": "efficiency",
+      "definition": "The ratio of the useful energy (or power) output of a device to the total energy (or power) input.",
+      "markScheme": "Say 'useful output ÷ total input' and name energy or power. The ratio has no unit and cannot be greater than 1."
+    },
+    {
+      "term": "principle of conservation of energy",
+      "definition": "Energy cannot be created or destroyed; it can only be transferred from one form to another, so the total energy of an isolated system stays constant.",
+      "markScheme": "Say 'cannot be created or destroyed' and 'transferred (changed) between forms'. 'Energy is conserved' alone repeats the name."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-work-energy-power-01",
+      "type": "mcq",
+      "q": "How many joules are there in 1 kilowatt-hour (1 kW h)?",
+      "options": [
+        "3.6 × 10³ J",
+        "3.6 × 10⁶ J",
+        "6.0 × 10⁴ J",
+        "1.0 × 10³ J"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A power of 1 kW is 1000 J s⁻¹ and 1 hour is 3600 s, so 1 kW h = 1000 × 3600 = 3.6 × 10⁶ J. The value 3.6 × 10³ J is only 1 kW for 3.6 s, the value 6.0 × 10⁴ J uses 60 s in place of 3600 s, and 1.0 × 10³ J forgets the time."
+    },
+    {
+      "id": "phy-as-work-energy-power-02",
+      "type": "mcq",
+      "q": "A person carries a suitcase at a constant speed along a level corridor, holding it with a vertical force. What is the work done by the person's force on the suitcase?",
+      "options": [
+        "Zero, because the force is perpendicular to the displacement",
+        "Equal to the weight of the suitcase multiplied by the distance moved",
+        "Equal to the weight of the suitcase multiplied by the height of the person's hand",
+        "Negative, because the suitcase is moving against gravity"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Which direction does the force act in, and which direction is the movement?"
+      ],
+      "why": "The person's force is vertical and the displacement is horizontal, so the angle is 90° and cos 90° = 0. No energy is transferred to the suitcase. The tempting wrong answer is to multiply the weight by the distance, which ignores the angle between the force and the displacement."
+    },
+    {
+      "id": "phy-as-work-energy-power-03",
+      "type": "mcq",
+      "q": "A car moves at a constant speed along a level road. Air resistance is proportional to the square of the speed. The speed is doubled. By what factor does the power needed to overcome air resistance increase?",
+      "options": [
+        "2",
+        "4",
+        "16",
+        "8"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Use P = Fv.",
+        "Work out what happens to F and to v separately."
+      ],
+      "why": "The drag force is proportional to v², so doubling the speed gives four times the force. The power is P = Fv, so it is multiplied by a further factor of 2: 4 × 2 = 8, so P ∝ v³. The factor 4 forgets that the car also travels twice as far each second."
+    },
+    {
+      "id": "phy-as-work-energy-power-04",
+      "type": "numeric",
+      "q": "A force of 35 N pulls a box 6.0 m along a level floor, in the direction of the force. Calculate the work done by the force.",
+      "answer": 210.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "W = F s",
+        "W = 35 × 6.0",
+        "W = 210 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links work, force and distance?"
+      ],
+      "why": "The force is along the displacement, so the work done is the product of the two. The unit is the joule, 1 N m. If the force had been at an angle, a cosine factor would be needed."
+    },
+    {
+      "id": "phy-as-work-energy-power-05",
+      "type": "numeric",
+      "q": "A crate is pulled 8.0 m along level ground by a rope that makes an angle of 40° with the ground. The tension in the rope is 150 N. Calculate the work done by the rope on the crate.",
+      "answer": 919.2533317,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "W = F s cos θ",
+        "W = 150 × 8.0 × cos 40°",
+        "W = 1200 × 0.766 = 919 J"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which component of the force is in the direction of the motion?"
+      ],
+      "why": "Only the component of the tension along the ground, 150 cos 40° = 115 N, does work. Using the full 150 N would give 1200 J, an overestimate. Using sin 40° (the vertical component) gives 771 J, which is a different quantity."
+    },
+    {
+      "id": "phy-as-work-energy-power-06",
+      "type": "numeric",
+      "q": "A force acts on an object in the direction of its motion. For the first 3.0 m the force is constant at 20 N. Over the next 2.0 m the force decreases uniformly from 20 N to zero. Calculate the total work done by the force over the 5.0 m.",
+      "answer": 80.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Work = area under the force–displacement graph",
+        "First 3.0 m: rectangle = 20 × 3.0 = 60 J",
+        "Next 2.0 m: triangle = ½ × 20 × 2.0 = 20 J",
+        "Total = 60 + 20 = 80 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The work done is an area under the force–displacement graph.",
+        "Split the area into a rectangle and a triangle."
+      ],
+      "why": "The work done by a varying force is the area under its force–displacement graph, which splits into a rectangle and a triangle. Taking the full 20 N for all 5.0 m gives 100 J, which ignores the falling force."
+    },
+    {
+      "id": "phy-as-work-energy-power-07",
+      "type": "numeric",
+      "q": "A car travels at a constant 90 km h⁻¹ along a level road. The total resistive force on the car is 640 N. The engine transfers energy from the fuel at a rate of 50 kW. Calculate the percentage efficiency of the engine in providing the power needed to overcome the resistive force.",
+      "answer": 32.0,
+      "unit": "%",
+      "units": [
+        "percent",
+        "per cent"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Speed = 90 ÷ 3.6 = 25 m s⁻¹",
+        "At constant speed, driving force = resistive force = 640 N, so useful power = Fv = 640 × 25 = 16 000 W",
+        "Efficiency = useful power ÷ input power = 16 000 ÷ 50 000",
+        "Efficiency = 0.32, or 32 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the speed to m s⁻¹.",
+        "At constant speed what is the driving force?",
+        "Efficiency = useful power ÷ total power."
+      ],
+      "why": "At constant speed the driving force equals the resistive force. The useful power is Fv, but the speed has to be in m s⁻¹, not km h⁻¹. Using 90 directly gives a useful power of 57 600 W, which is greater than the input, an impossible efficiency of over 100 %."
+    },
+    {
+      "id": "phy-as-work-energy-power-08",
+      "type": "numeric",
+      "q": "An electric kettle has a power of 2.4 kW. It is used to heat 1.5 kg of water from 20 °C to 100 °C, and 85 % of the electrical energy is transferred to the water. The specific heat capacity of water is 4180 J kg⁻¹ K⁻¹. Calculate the time taken.",
+      "answer": 245.8823529,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Thermal energy needed Q = mcΔθ = 1.5 × 4180 × 80 = 501 600 J",
+        "Electrical energy needed = 501 600 ÷ 0.85 = 590 118 J",
+        "Power = 2.4 kW = 2400 W, so t = E ÷ P = 590 118 ÷ 2400",
+        "t = 246 s"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First find the thermal energy that the water must gain.",
+        "The electrical energy supplied must be larger than this.",
+        "Use P = E ÷ t."
+      ],
+      "why": "The efficiency means that more electrical energy has to be supplied than the water gains, so the energy is divided by 0.85. Multiplying by 0.85 instead would give 178 s, which is the commonest slip. Convert the 2.4 kW to 2400 W before you divide."
+    },
+    {
+      "id": "phy-as-work-energy-power-09",
+      "type": "short",
+      "q": "State what is meant by the work done by a force, and give one example in which a force acts on a moving object but does no work on it.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The work done is the force multiplied by the displacement in the direction of the force (W = Fs cos θ).",
+          "any": [
+            "force × displacement",
+            "force x displacement",
+            "force multiplied",
+            "product of force",
+            "fs cos",
+            "in the direction of the force",
+            "direction of the force"
+          ]
+        },
+        {
+          "text": "An example: a force perpendicular to the motion, such as the pull of the Earth on a satellite in a circular orbit, or the weight of an object moving horizontally.",
+          "any": [
+            "perpendicular",
+            "right angle",
+            "90",
+            "satellite",
+            "circular",
+            "horizontal",
+            "level",
+            "normal force"
+          ]
+        }
+      ],
+      "model": "The work done by a force is the force multiplied by the displacement in the direction of the force. A force does no work when it is perpendicular to the motion, for example the gravitational force on a satellite in a circular orbit, which always acts at right angles to its velocity.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: the definition with 'in the direction of the force', and a valid example where force and displacement are perpendicular. An example of no movement at all does not meet 'acts on a moving object'."
+    },
+    {
+      "id": "phy-as-work-energy-power-10",
+      "type": "short",
+      "q": "Explain why the efficiency of a machine can never be 100 % or more.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Some of the energy supplied is always transferred to thermal energy in the surroundings (by friction, resistance or air resistance), and is wasted.",
+          "any": [
+            "thermal",
+            "heat",
+            "friction",
+            "wasted",
+            "dissipated",
+            "surroundings",
+            "resistance",
+            "sound"
+          ]
+        },
+        {
+          "text": "By conservation of energy, the useful output plus the wasted energy equals the input, so the useful output must be less than the input.",
+          "any": [
+            "conservation of energy",
+            "conserved",
+            "output is less",
+            "less than the input",
+            "cannot create",
+            "cannot be created",
+            "input is greater",
+            "total energy"
+          ]
+        }
+      ],
+      "model": "In any real machine some of the input energy is dissipated as thermal energy by friction or resistance. Energy is conserved, so the useful output plus the wasted energy equals the input. The useful output is therefore less than the input, and the efficiency is below 100 %. An efficiency of more than 100 % would mean that energy was created.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give the cause (wasted energy as thermal energy) and the principle (conservation of energy). 'Energy is lost' without saying where it goes is penalised."
+    },
+    {
+      "id": "phy-as-work-energy-power-11",
+      "type": "short",
+      "q": "A car travels at constant velocity along a level road. Explain, in terms of forces and energy, why the engine must continue to do work.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At constant velocity the resultant force is zero, so the driving force equals the total resistive force (air resistance and friction).",
+          "any": [
+            "resultant force is zero",
+            "no resultant force",
+            "balanced",
+            "driving force equals",
+            "driving force is equal",
+            "equal and opposite",
+            "equal to the resistive",
+            "equal to the drag"
+          ]
+        },
+        {
+          "text": "The resistive forces do negative work on the car, transferring energy to the surroundings as thermal energy.",
+          "any": [
+            "negative work",
+            "thermal",
+            "heat",
+            "dissipated",
+            "surroundings",
+            "work against",
+            "work is done against",
+            "wasted"
+          ]
+        },
+        {
+          "text": "The engine must do work at the rate P = Fv to replace this energy, otherwise the car would slow down.",
+          "any": [
+            "p = fv",
+            "force × velocity",
+            "force x velocity",
+            "rate fv",
+            "replace",
+            "slow down",
+            "supply this energy",
+            "supply the energy"
+          ]
+        }
+      ],
+      "model": "At constant velocity the resultant force is zero, so the driving force is equal to the resistive forces. The resistive forces transfer energy to the surroundings as thermal energy, at a rate Fv. The engine must keep doing work at the same rate to supply this energy, otherwise the car would slow down.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners want the link between constant velocity (zero resultant force), the equal driving force, and the energy dissipated against resistance at a rate P = Fv. A common slip is to say that no work is needed 'because the kinetic energy is constant'."
+    }
+  ]
+}

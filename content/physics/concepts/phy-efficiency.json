@@ -1,0 +1,440 @@
+{
+  "id": "phy-efficiency",
+  "title": "Efficiency and energy losses",
+  "level": "igcse",
+  "summary": "Calculate efficiency from energy or power, rearrange the equation to find the useful output or the total input, and explain how lubrication, insulation and design reduce wasted energy.",
+  "sections": [
+    {
+      "heading": "Useful and wasted energy",
+      "body": "Every device is built to transfer energy from one store to another in a way we find useful. A lamp should transfer electrical energy into light, a motor into kinetic energy, and a kettle into the thermal store of the water. But in every real device, some energy is transferred to stores that we do not want: the lamp also warms up, the motor also makes sound and heats its bearings, and the kettle also warms its own body and the air around it.\n\nThe energy that ends up where we want it is the **useful energy output**. The rest is **wasted energy**, which is dissipated into the surroundings, usually as thermal energy. By the conservation of energy the two always add up to the energy put in:\n\n**total energy input = useful energy output + wasted energy**\n\nSo if you are given any two of these, you can work out the third."
+    },
+    {
+      "heading": "Efficiency",
+      "body": "The **efficiency** of a device tells you what proportion of the energy supplied is usefully transferred. It is a ratio:\n\n**efficiency = useful energy output ÷ total energy input**\n\nThis gives a number between 0 and 1. To give it as a percentage, multiply by 100:\n\n**efficiency (%) = (useful energy output ÷ total energy input) × 100**\n\nA device that wastes half the energy has an efficiency of 0.5, or 50 %. Efficiency has no unit, because it is a ratio of two energies (or two powers). Because wasted energy is always greater than zero, and because of conservation of energy, efficiency can never be greater than 1 (100 %). An answer of 120 % means a mistake: the useful and total have been swapped.\n\nSome real examples show the range. A filament lamp transfers only a few per cent of its input as light, which is why it feels hot. A well-made electric motor can be over 80 % efficient. A petrol engine in a car is only about 25 % efficient, and a coal-fired power station is about 35 to 40 %."
+    },
+    {
+      "heading": "Calculating with efficiency",
+      "body": "Efficiency can be worked out with energies or, since power is the rate of energy transfer, with powers:\n\n**efficiency = useful power output ÷ total power input**\n\nThe ratio is the same, because the time cancels. Make sure the two quantities are in the same unit before dividing. A device with an input of 2.5 kW and an output of 900 W needs one of these converted: 2500 W and 900 W give an efficiency of 0.36 (36 %).\n\nThe equation can be rearranged:\n\n- useful output = efficiency × total input\n- total input = useful output ÷ efficiency\n\nIf you are given the wasted energy rather than the useful energy, work out the useful part first: useful = total input − wasted. If a question gives the efficiency as a percentage, convert it to a fraction (divide by 100) before you multiply, or keep the percentage and divide by 100 at the end.\n\nThe useful output is often a quantity from an earlier topic: the gain in gravitational potential energy (m × g × h) when a motor lifts a load, the kinetic energy gained by an object, or the thermal energy in a heated liquid. Work that out first and then use it as the useful output."
+    },
+    {
+      "heading": "Why no device is 100 % efficient",
+      "body": "In real devices there is always friction between moving parts, air resistance on moving objects, electrical resistance that heats wires, and sound from vibrating parts. Each of these transfers some energy to the thermal store of the surroundings, or as sound, and these energy transfers cannot be completely removed. The wasted energy is spread out among the particles of the surroundings and cannot easily be collected and reused.\n\nThis is not a defect that a clever engineer could remove completely. A device can come close, but it cannot reach 100 %. When you see an examination question about a machine with an efficiency of more than 100 %, it is testing whether you know that such a machine would be creating energy."
+    },
+    {
+      "heading": "Improving efficiency",
+      "body": "The aim is to make more of the input energy go to the useful store, so reducing the wasted energy. The method depends on where the energy is being wasted.\n\n- **Lubrication.** Oil or grease between moving surfaces reduces friction, so less energy is transferred to the thermal store of the bearings, gears and chain.\n- **Streamlining.** A smooth shape reduces air resistance on cars, cyclists and trains, so less energy is transferred to the air.\n- **Thermal insulation.** Loft insulation, cavity walls, double glazing and a lagging jacket on a hot-water tank reduce the rate at which energy is transferred from a hot place to a cold one, so less energy is wasted to the surroundings.\n- **Better design.** An LED lamp transfers much more of its electrical energy as light than a filament lamp, so for the same light it needs far less energy from the supply. A thicker wire in a circuit reduces the heating from electrical resistance.\n\nImprovements usually cost money. A good answer compares the extra cost with the saving: an LED lamp costs more to buy but uses less electricity, so it pays for itself over time."
+    },
+    {
+      "heading": "Comparing devices",
+      "body": "When two devices do the same job, the more efficient one wastes a smaller fraction of its input. Careful wording is needed. The device with the higher efficiency is not always the one that gives more useful output. A 100 W lamp that is 5 % efficient gives 5.0 W of light. A 15 W lamp that is 20 % efficient gives 3.0 W of light. The second lamp is four times as efficient and costs far less to run, but gives less light. To compare fairly, you could compare the input power needed to give the same light output.\n\nWhen asked to compare, use numbers: calculate each efficiency, and say which one is greater. When asked to suggest how to improve a device, say where the energy is wasted and which change would reduce it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Efficiency from energy values",
+      "problem": "A motor takes 800 J of electrical energy. It wastes 200 J as thermal energy and sound. Calculate its efficiency as a fraction and as a percentage.",
+      "steps": [
+        "Useful energy output = total input − wasted = 800 − 200 = 600 J",
+        "Efficiency = useful output ÷ total input = 600 ÷ 800",
+        "Efficiency = 0.75",
+        "As a percentage = 0.75 × 100 = 75 %"
+      ],
+      "answer": "0.75 (75 %)"
+    },
+    {
+      "title": "Finding the input from the useful output",
+      "problem": "An electric hoist lifts a 150 kg load through 4.0 m. It is 80 % efficient. Calculate the electrical energy that it takes from the supply. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Useful energy output = gain in gravitational potential energy = m × g × h = 150 × 10 × 4.0 = 6000 J",
+        "Efficiency = 80 % = 0.80",
+        "Total input = useful output ÷ efficiency = 6000 ÷ 0.80",
+        "Total input = 7500 J"
+      ],
+      "answer": "7500 J (7.5 kJ)"
+    }
+  ],
+  "mistakes": [
+    "Efficiency = total input ÷ useful output. → It is the other way up: useful ÷ total. If the answer is more than 1 (or 100 %), the fraction is upside down.",
+    "A machine with a high efficiency must give a lot of useful output. → Efficiency is a ratio. A small, low-power device can be very efficient and still give little output; the output and the efficiency are two different things.",
+    "Energy that is wasted is lost. → It is transferred to the surroundings, usually as thermal energy. Energy is always conserved. Write \"wasted\" or \"dissipated\", never \"lost\".",
+    "Efficiency is measured in joules or watts. → Efficiency has no unit. It is a fraction, or a percentage with the % sign.",
+    "Comparing an input in kW with an output in W without converting. → Convert to the same unit first. 2.5 kW is 2500 W, so 900 W out is 36 % and not 900 ÷ 2.5.",
+    "Lubrication reduces the energy needed because the oil is slippy. → Lubrication reduces friction, so less energy is transferred to thermal energy in the parts, and a larger fraction of the input goes into useful movement."
+  ],
+  "glossary": [
+    {
+      "term": "efficiency",
+      "definition": "The fraction (or percentage) of the energy supplied to a device that is transferred usefully: useful output ÷ total input.",
+      "markScheme": "Say \"useful output energy ÷ total input energy\". Efficiency has no unit; do not give it in joules."
+    },
+    {
+      "term": "useful energy output",
+      "definition": "The energy transferred by a device to the store or place where it is wanted.",
+      "markScheme": "Say what it is for the device, such as \"light from a lamp\". \"The energy that comes out\" is not specific enough."
+    },
+    {
+      "term": "wasted energy",
+      "definition": "The energy transferred by a device to stores that are not useful, usually the thermal store of the surroundings.",
+      "markScheme": "Say that it is transferred to the surroundings (often as thermal energy). Do not say it is destroyed or lost."
+    },
+    {
+      "term": "dissipation",
+      "definition": "The spreading out of energy among the surroundings, so that it is less useful.",
+      "markScheme": "Say that the energy is spread out into the surroundings. This is what happens to the wasted energy."
+    },
+    {
+      "term": "thermal insulation",
+      "definition": "A material that reduces the rate of transfer of thermal energy, for example by trapping air.",
+      "markScheme": "Say that it reduces the rate of transfer of thermal energy. Do not say that it \"keeps the cold out\"."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the efficiency of an electric motor",
+    "steps": [
+      {
+        "do": "Fix a small electric motor to the edge of a bench with a pulley or spindle that winds up a thread carrying a 0.100 kg load. Connect it to a joulemeter (or to a power supply with an ammeter and voltmeter, plus a stopwatch).",
+        "why": "The joulemeter measures the total energy input directly. With a meter and a stopwatch the energy is V × I × t."
+      },
+      {
+        "do": "Measure the vertical height h the load will rise, using a metre rule, and mark the start and end positions. Reset the joulemeter to zero.",
+        "why": "The useful output is the gain in gravitational potential energy, which needs the height, so the measurement must be careful: a resolution of 1 mm."
+      },
+      {
+        "do": "Switch on and let the load rise through the marked height. Switch off at the end mark and read the joulemeter. Write down the energy supplied.",
+        "why": "This is the total energy input that has been supplied by the electrical supply."
+      },
+      {
+        "do": "Calculate the useful energy output, m × g × h, using g = 10 N kg⁻¹ and the mass of the load in kg.",
+        "why": "The gain in gravitational potential energy is the energy usefully transferred to the load."
+      },
+      {
+        "do": "Calculate efficiency = useful output ÷ total input. Repeat three times and calculate a mean. Then repeat with loads of 0.200 kg and 0.300 kg.",
+        "why": "Repeats show how reliable the result is. The load is the independent variable, and efficiency is the dependent variable."
+      },
+      {
+        "do": "Describe the main sources of error and one way to reduce each: friction in the pulley (add a drop of oil), thermal energy in the motor (cannot remove), thread stretching (use a stiff thread) and starting-up energy (measure from the moment the load moves).",
+        "why": "Wasted energy in the motor and pulley makes the efficiency less than 100 %, so the sources of waste explain the result. Reducing them gives a more efficient set-up."
+      },
+      {
+        "do": "Keep your feet clear of the load, and do not touch the motor immediately after use.",
+        "why": "A falling mass can hurt a foot, and the motor can become warm because of wasted thermal energy."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-efficiency-01",
+      "type": "mcq",
+      "q": "Which of these values cannot be the efficiency of a real device?",
+      "options": [
+        "8 %",
+        "35 %",
+        "92 %",
+        "120 %"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Efficiency is useful output divided by total input. The useful output can never exceed the input, because that would mean that energy had been created. 120 % comes from dividing the wrong way round."
+    },
+    {
+      "id": "phy-efficiency-02",
+      "type": "mcq",
+      "q": "A machine is 40 % efficient and transfers 600 J of useful energy. How much energy was supplied to it?",
+      "options": [
+        "240 J",
+        "1500 J",
+        "640 J",
+        "150 J"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Total input = useful output ÷ efficiency = 600 ÷ 0.40 = 1500 J. Multiplying 600 by 0.40 gives 240 J, which is the common slip of using the equation the wrong way round."
+    },
+    {
+      "id": "phy-efficiency-03",
+      "type": "mcq",
+      "q": "Lamp P has an input power of 60 W and gives out 3.0 W as light. Lamp Q has an input power of 8.0 W and gives out 2.4 W as light. Which statement is correct?",
+      "options": [
+        "Lamp Q is more efficient than lamp P, but gives out less light",
+        "Lamp P is more efficient than lamp Q because it gives out more light",
+        "Both lamps have the same efficiency because they both give out light",
+        "Lamp P wastes less energy every second because its input power is bigger"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "P has an efficiency of 3.0 ÷ 60 = 5 % and Q has 2.4 ÷ 8.0 = 30 %. Q is more efficient. Lamp P wastes 57 W and Q wastes 5.6 W. A device that gives more output is not necessarily the more efficient one."
+    },
+    {
+      "id": "phy-efficiency-04",
+      "type": "numeric",
+      "q": "A lamp takes 250 J of electrical energy and transfers 20 J of it as light. Calculate the efficiency of the lamp as a percentage.",
+      "answer": 8.0,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Efficiency = useful energy output ÷ total energy input",
+        "Efficiency = 20 ÷ 250 = 0.080",
+        "Efficiency = 8.0 %"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Only the light is useful. The fraction 20 ÷ 250 = 0.08, which is 8.0 % as a percentage.",
+      "hints": [
+        "Which energy is useful, and which is the total input?",
+        "Multiply the fraction by 100 to get a percentage."
+      ]
+    },
+    {
+      "id": "phy-efficiency-05",
+      "type": "numeric",
+      "q": "A heater has an input power of 2.5 kW and a useful output power of 900 W. Calculate its efficiency as a percentage.",
+      "answer": 36.0,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Input power = 2.5 kW = 2500 W",
+        "Efficiency = useful power output ÷ total power input = 900 ÷ 2500",
+        "Efficiency = 0.36 = 36 %"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The units must match before dividing. Using 900 ÷ 2.5 without converting would give 360, which is impossible.",
+      "hints": [
+        "Convert kW to W first.",
+        "Efficiency = useful power output ÷ total power input."
+      ]
+    },
+    {
+      "id": "phy-efficiency-06",
+      "type": "numeric",
+      "q": "A petrol engine is 28 % efficient. In one minute, the burning fuel supplies 5.0 MJ of energy to the engine. Calculate the useful energy output of the engine in that minute. Give your answer in MJ.",
+      "answer": 1.4,
+      "unit": "MJ",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Efficiency = 28 % = 0.28",
+        "Useful output = efficiency × total input = 0.28 × 5.0",
+        "Useful output = 1.4 MJ"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Rearrange efficiency = useful ÷ input to give useful = efficiency × input. Only 28 % of the 5.0 MJ is useful.",
+      "hints": [
+        "Write the efficiency as a decimal.",
+        "Useful output = efficiency × total input."
+      ]
+    },
+    {
+      "id": "phy-efficiency-07",
+      "type": "numeric",
+      "q": "An electric hoist lifts a load of mass 200 kg through a vertical height of 6.0 m. The hoist is 60 % efficient. Calculate the electrical energy that it takes from the supply. (g = 10 N kg⁻¹)",
+      "answer": 20000.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Useful output = gravitational potential energy gained = m × g × h = 200 × 10 × 6.0 = 12 000 J",
+        "Total input = useful output ÷ efficiency = 12 000 ÷ 0.60",
+        "Total input = 20 000 J"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The useful energy is the work done on the load, m g h. Dividing by the efficiency gives the larger energy supplied. Multiplying instead would give an input smaller than the output.",
+      "hints": [
+        "What is the useful output of the hoist?",
+        "Total input = useful output ÷ efficiency."
+      ]
+    },
+    {
+      "id": "phy-efficiency-08",
+      "type": "numeric",
+      "q": "A lamp has an input power of 60 W and an efficiency of 8.0 %. It is switched on for 2.0 hours. Calculate the total wasted energy in that time. Give your answer in kJ.",
+      "answer": 397.44,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Time = 2.0 × 3600 = 7200 s",
+        "Useful power = 0.080 × 60 = 4.8 W, so wasted power = 60 − 4.8 = 55.2 W",
+        "Wasted energy = power × time = 55.2 × 7200 = 397 440 J",
+        "Wasted energy ≈ 397 kJ"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Find the wasted power from the efficiency, and then multiply it by the time in seconds. It is easy to use the useful power by mistake, which would give a much smaller answer, or to forget to convert hours to seconds.",
+      "hints": [
+        "What percentage of the input is wasted?",
+        "Convert 2.0 hours to seconds.",
+        "Energy = power × time."
+      ]
+    },
+    {
+      "id": "phy-efficiency-09",
+      "type": "short",
+      "q": "A student claims to have built a machine that takes in 100 J of energy and delivers 120 J of useful energy. Explain why the claim cannot be correct.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Energy cannot be created, so the output energy cannot be more than the input energy (conservation of energy).",
+          "any": [
+            "conservation",
+            "cannot be created",
+            "can't be created",
+            "not be created",
+            "cannot create",
+            "energy is conserved",
+            "output cannot be greater",
+            "more than the input"
+          ]
+        },
+        {
+          "text": "The efficiency would be 120 %, but some energy is always wasted, so efficiency is always less than 100 %.",
+          "any": [
+            "more than 100",
+            "greater than 100",
+            "less than 100",
+            "always wasted",
+            "some energy is wasted",
+            "wasted energy",
+            "120 %",
+            "120%",
+            "efficiency of 120",
+            "efficiency would be 120"
+          ]
+        }
+      ],
+      "model": "By the conservation of energy, energy cannot be created, so the useful output cannot be greater than the input. The claim gives an efficiency of 120 %, but some energy is always wasted, so the efficiency of any real machine is less than 100 %.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The first point is conservation of energy. The second is the calculation or the idea that efficiency is always below 100 %. \"The machine is wrong\" is not an explanation."
+    },
+    {
+      "id": "phy-efficiency-10",
+      "type": "short",
+      "q": "A cyclist oils the chain and bearings of a bicycle. Explain why this increases the efficiency of the bicycle.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Oil reduces friction between the moving parts.",
+          "any": [
+            "reduces the friction",
+            "reduce the friction",
+            "reduces friction",
+            "reduce friction",
+            "less friction",
+            "lower friction",
+            "friction is reduced",
+            "friction is lower",
+            "friction is less",
+            "friction decreases",
+            "removes friction",
+            "smaller friction"
+          ]
+        },
+        {
+          "text": "So less energy is transferred to the thermal store of the parts and surroundings, and a greater fraction of the input is transferred to the useful kinetic energy.",
+          "any": [
+            "less energy wasted",
+            "less energy is wasted",
+            "less energy is therefore",
+            "less energy therefore",
+            "less energy is lost",
+            "less energy lost",
+            "less thermal",
+            "less heat",
+            "less energy is transferred",
+            "greater fraction",
+            "greater proportion",
+            "larger fraction",
+            "larger proportion",
+            "higher proportion",
+            "higher fraction",
+            "more of the energy",
+            "smaller proportion",
+            "less wasted"
+          ]
+        }
+      ],
+      "model": "Oiling the chain and bearings reduces the friction between moving parts. Less energy is therefore transferred to the thermal store of the parts, and a greater proportion of the cyclist's energy is transferred to the bicycle's kinetic energy. The efficiency is higher.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two links: less friction, then less wasted energy and a greater fraction useful. Writing that the oil \"gives more energy\" is the usual wrong answer."
+    },
+    {
+      "id": "phy-efficiency-11",
+      "type": "short",
+      "q": "A householder is deciding whether to add loft insulation, which costs £500 and reduces the energy needed for heating by 30 %. Describe how the insulation improves the efficiency of the heating, and suggest one factor, other than efficiency, that the householder should consider.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Insulation reduces the rate of transfer of thermal energy from the house to the outside.",
+          "any": [
+            "reduces the rate",
+            "less thermal energy",
+            "less heat",
+            "reduces heat loss",
+            "reduces the transfer",
+            "slows",
+            "less energy is transferred"
+          ]
+        },
+        {
+          "text": "So less energy is wasted, and a larger proportion of the energy from the heating stays in the house as useful energy.",
+          "any": [
+            "less energy is wasted",
+            "less wasted",
+            "less energy wasted",
+            "greater proportion",
+            "larger proportion",
+            "more of the energy",
+            "less energy needed",
+            "uses less"
+          ]
+        },
+        {
+          "text": "The householder should compare the cost of the insulation with the money saved on heating (the payback time).",
+          "any": [
+            "payback",
+            "pay back",
+            "saving",
+            "savings",
+            "money saved",
+            "bills",
+            "worth",
+            "how long",
+            "compare the cost",
+            "compared with the cost",
+            "cost against",
+            "cheaper"
+          ]
+        }
+      ],
+      "model": "Loft insulation reduces the rate at which thermal energy is transferred from the house to the outside, so less energy is wasted and the heating system needs to supply less energy to keep the house at the same temperature. The householder should compare the £500 cost with the savings in heating bills, which gives the payback time.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three points: reduced rate of transfer, less wasted energy, and the cost against savings. Do not write that insulation \"keeps the cold out\"."
+    }
+  ]
+}

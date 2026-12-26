@@ -1,0 +1,372 @@
+{
+  "id": "a2-nmr-spectroscopy",
+  "title": "NMR spectroscopy",
+  "level": "a2",
+  "summary": "Interpret ¹³C and ¹H NMR spectra using environments, chemical shifts, integration and the n + 1 rule, use D₂O exchange, and combine NMR with IR and mass spectra to deduce structures.",
+  "sections": [
+    {
+      "heading": "What NMR measures and the chemical shift scale",
+      "body": "Nuclei such as ¹H and ¹³C behave like tiny magnets. In a strong magnetic field they can absorb radio-frequency radiation and flip between two energy states. The exact frequency absorbed depends on the **chemical environment** of the nucleus: the electrons around it shield it from the field, and electronegative atoms or π systems nearby change the shielding. Nuclei in different environments therefore absorb at different frequencies, and each different environment gives its own peak. Atoms in identical environments (for example the three H of a CH₃ group, which spin and swap places rapidly) give a single peak.\n\nThe position of a peak is its **chemical shift**, δ, measured in parts per million (ppm) from a reference signal. The reference is **tetramethylsilane**, Si(CH₃)₄ (TMS), whose signal is defined as δ = 0. TMS is used because its twelve equivalent hydrogens (and four equivalent carbons) give one strong, sharp peak; it is chemically inert, it boils at only 27 °C so it is easily removed from the sample afterwards, and its signal lies at a lower δ than almost every organic peak, so it does not overlap with the signals of the sample.\n\nA higher δ means the nucleus is **deshielded**, usually because it is close to an electronegative atom or a double bond. So, for example, CH₂ attached to oxygen appears at a higher δ than CH₂ in the middle of an alkane chain. The sample is dissolved in a solvent without ¹H atoms, such as CDCl₃ or CCl₄, so that the solvent does not produce a large peak of its own."
+    },
+    {
+      "heading": "¹³C NMR: counting environments",
+      "body": "In a ¹³C NMR spectrum, **each different carbon environment gives one peak**, so the number of peaks equals the number of different carbon environments. Symmetry reduces the count: carbon atoms that are equivalent because of symmetry give a single peak. The spectra used at this level show one peak per environment with no splitting, and the peak heights are not a reliable measure of how many carbons are present.\n\nNumber of ¹³C peaks for some molecules:\n\n- Propane, CH₃CH₂CH₃: 2 (the two CH₃ carbons are equivalent, plus the CH₂).\n- Butane: 2. 2-Methylpropane, (CH₃)₃CH: 2 (three equivalent CH₃, plus the CH).\n- Ethanol: 2. Propanone, CH₃COCH₃: 2.\n- Benzene: 1. Methylbenzene: 5 (CH₃; ring carbon C1 bearing CH₃; the two equivalent C2/C6; the two equivalent C3/C5; and C4).\n- 1,4-Dimethylbenzene: 3. Ethylbenzene: 6.\n\nTypical ¹³C chemical shifts (δ, ppm):\n\n- C–C (alkyl): 5–40\n- C–Cl or C–Br: 10–70\n- C–N: 25–60\n- C–O (alcohols, ethers, esters): 50–90\n- C=C (alkenes): 90–150\n- aromatic carbons: 110–160\n- C≡N: 110–125\n- C=O in esters, carboxylic acids and amides: 160–185\n- C=O in aldehydes and ketones: 190–220\n\nThe C=O carbon is the easiest to spot, and its shift distinguishes an aldehyde or ketone (above 190) from an acid or ester (below 185). A carbon bonded to oxygen (50–90) is clearly separated from a plain alkyl carbon (5–40)."
+    },
+    {
+      "heading": "¹H NMR: environments, shifts and integration",
+      "body": "A ¹H NMR spectrum has one peak (or group of peaks, called a multiplet) for each environment of hydrogen. Three things are read from it: the position of the peak (what kind of H), the area under it (how many H) and its splitting (what is next door).\n\nTypical ¹H chemical shifts (δ, ppm):\n\n- Alkyl C–H (CH₃, CH₂, CH not near a functional group): 0.9–1.8\n- H on a carbon next to C=O or a benzene ring (CH₃CO, CH₂CO, C₆H₅CH₃): 2.0–3.0\n- H on a carbon next to nitrogen (H–C–N): 2.3–3.0\n- H on a carbon next to a halogen (H–C–Cl, H–C–Br): 3.1–4.2\n- H on a carbon next to oxygen (alcohol, ether or the O–CH of an ester): 3.3–4.3\n- Alkene C=C–H: 4.5–6.0\n- Aromatic H: 6.5–8.0\n- Aldehyde H, –CHO: 9.0–10.0\n- Carboxylic acid O–H: 10.0–12.0\n- Alcohol O–H: 0.5–5.0 (it varies with concentration and solvent)\n- Phenol O–H: 4.0–7.0; N–H of amines: 1.0–5.0\n\nThe **integration** (peak area) is proportional to the number of H giving the peak. It is shown as an integration trace whose step heights are in the ratio of the numbers of H, or as numbers beside the peaks. The ratio gives the simplest whole-number ratio only. To find the actual numbers of hydrogens, scale the ratio so that the total equals the number of H in the molecular formula. For example, in a compound C₄H₈O₂ with step heights 4.5 cm, 3.0 cm and 4.5 cm (total 12.0 cm for 8 H), the three peaks represent 3 H, 2 H and 3 H."
+    },
+    {
+      "heading": "Splitting and the n + 1 rule",
+      "body": "A peak is split into a pattern of lines because of the hydrogens on the **neighbouring** carbon atoms (spin–spin coupling). The **n + 1 rule** says that a hydrogen environment next to n equivalent hydrogens on the adjacent carbon is split into **n + 1 lines**. The relative heights of the lines follow Pascal's triangle.\n\n- n = 0: a singlet (1 line).\n- n = 1: a doublet (2 lines, 1 : 1).\n- n = 2: a triplet (3 lines, 1 : 2 : 1).\n- n = 3: a quartet (4 lines, 1 : 3 : 3 : 1).\n- n = 6: a septet (7 lines), seen for the CH of an isopropyl group.\n\nThe key points for using the rule:\n\n- A hydrogen is not split by H on its own carbon or by equivalent hydrogens, only by hydrogens on adjacent carbons.\n- Count the neighbours, not the hydrogens in the group itself. In chloroethane, CH₃CH₂Cl, the CH₂ is next to three H (CH₃) so it is a **quartet**, and the CH₃ is next to two H (CH₂) so it is a **triplet**. The integration is 2 H for the quartet and 3 H for the triplet.\n- An ethyl group CH₃CH₂– attached to something without H, as in ethyl ethanoate, shows a 3H triplet and a 2H quartet. An isopropyl group, (CH₃)₂CH–, shows a 6H doublet and a 1H septet. A tert-butyl group, (CH₃)₃C–, shows a 9H singlet. A CH₃ attached to C=O with no adjacent H, as in propanone, is a 3H singlet.\n- When the carbon has different neighbouring groups on both sides, the H count of both is added: the middle CH₂ of CH₃CH₂CH₂X has five neighbouring H and is a sextet.\n- O–H and N–H peaks are usually singlets because these protons exchange rapidly and are not split by neighbours, and they do not split neighbouring H."
+    },
+    {
+      "heading": "Deuterium exchange and combining NMR with IR and MS",
+      "body": "**D₂O exchange.** To find out which peak is an O–H or N–H, a few drops of deuterium oxide, D₂O, are added to the sample and the tube is shaken. Hydrogen atoms on oxygen and nitrogen swap with deuterium: R–OH + D₂O ⇌ R–OD + HOD. Deuterium does not absorb in the ¹H spectrum, so the O–H (or N–H) peak **disappears or shrinks** when the spectrum is run again. Hydrogens bonded to carbon do not exchange, so their peaks stay. The test gives the position of an exchangeable proton such as the COOH signal at δ 10–12 or an alcohol OH.\n\n**Using all the data.** Structures are deduced by combining mass spectrometry (MS), infrared (IR) and NMR evidence:\n\n- **Mass spectrum:** the molecular ion peak M⁺, the peak with the highest m/z, gives the relative molecular mass. Fragment peaks fit pieces: m/z 15 for CH₃⁺, 29 for C₂H₅⁺, 43 for CH₃CO⁺ or C₃H₇⁺, 77 for C₆H₅⁺.\n- **IR (cm⁻¹):** O–H (alcohol) 3230–3550, broad; O–H (carboxylic acid) 2500–3300, very broad; N–H 3300–3500; C–H 2850–3100; C≡N 2220–2260; C=O 1680–1750; C=C 1620–1680; C–O 1000–1300.\n- **¹³C NMR:** the number of peaks, and any C=O (160–220), C=C or aromatic (90–160) and C–O (50–90) carbons.\n- **¹H NMR:** the number of environments, integration, splitting, and special peaks (aldehyde 9–10, acid 10–12, aromatic 6.5–8).\n\nMethod: (1) find the molecular formula from M⁺ and the data; (2) use the IR to find functional groups; (3) use the ¹³C peak count and shifts to confirm the carbon environments and the type of C=O; (4) use the ¹H integration to divide the hydrogens into groups; (5) use the splitting to join the groups together; (6) check that the proposed structure accounts for every peak, and for the formula."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Counting ¹³C environments",
+      "problem": "State the number of peaks in the ¹³C NMR spectra of (a) 2-methylpropane, (b) methylbenzene, (c) 1,4-dichlorobenzene.",
+      "steps": [
+        "(a) (CH₃)₃CH: the three CH₃ carbons are equivalent, plus the CH: 2 peaks.",
+        "(b) C₆H₅CH₃: CH₃; ring C1 (attached to CH₃); C2 and C6 (equivalent); C3 and C5 (equivalent); C4: 5 peaks.",
+        "(c) C₆H₄Cl₂ with Cl at positions 1 and 4: the two carbons bonded to Cl are equivalent, and the four CH carbons are all equivalent: 2 peaks."
+      ],
+      "answer": "(a) 2, (b) 5, (c) 2"
+    },
+    {
+      "title": "Deducing ethyl ethanoate from combined data",
+      "problem": "Compound A has the molecular formula C₄H₈O₂. Its IR spectrum has a strong absorption at 1740 cm⁻¹ and no absorption between 2500 and 3550 cm⁻¹. ¹³C NMR: δ 14, 21, 60, 171. ¹H NMR: δ 1.2 (3H, triplet), δ 2.0 (3H, singlet), δ 4.1 (2H, quartet). Deduce the structure of A.",
+      "steps": [
+        "IR: 1740 cm⁻¹ is C=O; no broad band means no O–H, so A is not a carboxylic acid or alcohol.",
+        "¹³C: four peaks, four carbon environments. δ 171 is C=O of an ester (160–185). δ 60 is a carbon bonded to oxygen (50–90). δ 14 and 21 are alkyl carbons (5–40).",
+        "¹H: the 2H quartet and 3H triplet are an ethyl group, CH₃CH₂–. The quartet at δ 4.1 is a CH₂ bonded to oxygen (3.3–4.3). The 3H singlet at δ 2.0 is a CH₃ next to C=O with no neighbouring H.",
+        "Join the pieces: CH₃–CO–O–CH₂CH₃, ethyl ethanoate. Check: C₄H₈O₂, 8 H = 3 + 3 + 2 ✔."
+      ],
+      "answer": "CH₃COOCH₂CH₃, ethyl ethanoate"
+    },
+    {
+      "title": "Telling isomers apart: propanoic acid",
+      "problem": "A compound C₃H₆O₂ has the ¹H NMR spectrum: δ 1.1 (3H, triplet), δ 2.4 (2H, quartet), δ 11.5 (1H, singlet). The peak at δ 11.5 disappears when D₂O is added. Identify it and explain why the isomers methyl ethanoate and ethyl methanoate do not fit.",
+      "steps": [
+        "δ 11.5 (1H, singlet) is in the carboxylic acid range 10–12, and it disappears with D₂O, so it is an exchangeable O–H: a COOH group.",
+        "The 3H triplet and 2H quartet are CH₃CH₂–. The CH₂ at δ 2.4 is next to C=O (2.0–3.0). The structure is CH₃CH₂COOH, propanoic acid.",
+        "Methyl ethanoate, CH₃COOCH₃, would show only two 3H singlets (about δ 2.0 and 3.7) and has no peak at δ 11.5. Ethyl methanoate, HCOOCH₂CH₃, would show a 1H singlet near δ 8, a 2H quartet near δ 4.1 and a 3H triplet, and no peak above δ 10."
+      ],
+      "answer": "CH₃CH₂COOH, propanoic acid"
+    },
+    {
+      "title": "A ketone with an aromatic ring",
+      "problem": "Compound B, C₈H₈O, has an IR absorption at 1685 cm⁻¹ and no broad O–H band. ¹³C NMR: δ 26, 128, 129, 133, 137, 198. ¹H NMR: δ 2.6 (3H, singlet), δ 7.4–8.0 (5H, multiplet). Deduce the structure of B.",
+      "steps": [
+        "C₈H₈O has 5 double-bond equivalents (4 for a benzene ring and 1 for C=O). The IR shows C=O and no O–H.",
+        "¹³C: δ 198 is in the 190–220 range, so C=O is of a ketone or aldehyde. δ 128, 129, 133 and 137 are aromatic carbons (110–160): four environments means a monosubstituted benzene ring (C1, C2/6, C3/5, C4). δ 26 is an alkyl carbon.",
+        "¹H: 5 H at δ 7.4–8.0 is a monosubstituted benzene ring, C₆H₅–. The 3H singlet at δ 2.6 is a CH₃ next to C=O with no neighbouring H.",
+        "The pieces C₆H₅–, CO and CH₃ join as C₆H₅COCH₃: phenylethanone."
+      ],
+      "answer": "C₆H₅COCH₃, phenylethanone"
+    }
+  ],
+  "mistakes": [
+    "Saying the number of ¹³C peaks equals the number of carbon atoms. → It equals the number of different carbon environments. Symmetry makes some carbons equivalent: 2-methylpropane has four carbons but only two peaks.",
+    "Applying the n + 1 rule using the hydrogens on the same carbon. → Count only the hydrogens on the adjacent carbon(s). The CH₂ of CH₃CH₂Cl has three neighbours and is a quartet; the CH₃ has two neighbours and is a triplet.",
+    "Reading the integration as the exact number of hydrogens, or ignoring the molecular formula. → The integration gives a ratio. Scale the ratio so that the total equals the number of H in the formula.",
+    "Thinking that D₂O removes every peak, or that it adds a new splitting pattern. → Only exchangeable protons (O–H, N–H, including COOH) are replaced by D and their peaks disappear. Hydrogens bonded to carbon are not affected.",
+    "Confusing ketone and ester C=O shifts. → In ¹³C NMR a ketone or aldehyde C=O is above 190 (190–220); an ester, acid or amide C=O is lower (160–185).",
+    "Calling TMS the solvent, or saying a higher δ means more shielded. → TMS is the reference (δ = 0). A higher δ means the nucleus is more deshielded, for example by a neighbouring oxygen.",
+    "Splitting O–H peaks into multiplets. → O–H and N–H protons exchange rapidly, so they usually appear as singlets and do not cause splitting of other peaks."
+  ],
+  "glossary": [
+    {
+      "term": "chemical shift",
+      "definition": "The position of an NMR peak, in ppm relative to TMS (δ = 0), which depends on the chemical environment of the nucleus.",
+      "markScheme": "Say it is the position of the peak relative to TMS, in ppm, and it depends on the environment (shielding) of the nucleus."
+    },
+    {
+      "term": "TMS (tetramethylsilane)",
+      "definition": "The reference compound for NMR, Si(CH₃)₄, whose single peak is defined as δ = 0.",
+      "markScheme": "Say 'reference standard, δ = 0'. Reasons: one sharp peak from 12 equivalent H, inert, volatile (easily removed), and its signal is away from other peaks."
+    },
+    {
+      "term": "n + 1 rule",
+      "definition": "A hydrogen environment next to n equivalent hydrogens on the adjacent carbon is split into n + 1 lines in a ¹H NMR spectrum.",
+      "markScheme": "Say that the splitting is caused by hydrogens on adjacent carbons (not on the same carbon). Give n + 1 lines for n neighbouring H."
+    },
+    {
+      "term": "integration",
+      "definition": "The area under an NMR peak, which is proportional to the number of hydrogen atoms responsible for the peak.",
+      "markScheme": "Say 'area under the peak is proportional to the number of H atoms in that environment'. Express as a ratio."
+    },
+    {
+      "term": "deuterium exchange (D₂O shake)",
+      "definition": "Adding D₂O to a sample so that the hydrogens of O–H and N–H are replaced by deuterium, making their ¹H NMR peaks disappear.",
+      "markScheme": "Say that the O–H or N–H peak disappears. Do not say that all peaks are lost."
+    },
+    {
+      "term": "chemical environment (equivalent hydrogens or carbons)",
+      "definition": "The set of surroundings of an atom in a molecule; atoms with the same environment are equivalent and give a single NMR peak.",
+      "markScheme": "Equivalent atoms are in the same position relative to the rest of the molecule (often by symmetry), and so give one peak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-nmr-spectroscopy-01",
+      "type": "mcq",
+      "q": "How many peaks are there in the ¹³C NMR spectrum of 2-methylpropane, (CH₃)₃CH?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The three CH₃ carbons are equivalent and give one peak, and the CH carbon gives a second. Choosing 4 counts every carbon atom, and 3 treats one of the CH₃ groups as different from the other two."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-02",
+      "type": "numeric",
+      "q": "Determine the number of peaks in the ¹³C NMR spectrum of ethylbenzene, C₆H₅CH₂CH₃.",
+      "answer": 6,
+      "tolerance": 0.01,
+      "working": [
+        "CH₃ carbon: 1 peak",
+        "CH₂ carbon: 1 peak",
+        "Ring carbons: C1 (attached to the ethyl group), C2 and C6 (equivalent), C3 and C5 (equivalent), C4: 4 peaks",
+        "Total = 1 + 1 + 4 = 6"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "determine",
+      "why": "The ring has a plane of symmetry through C1 and C4, so the ring carbons give four peaks, not six. Adding the two side-chain carbons gives six. Counting all eight carbons would give eight, and treating the ring as a single environment would give three.",
+      "hints": [
+        "Which ring carbons are equivalent by symmetry?"
+      ]
+    },
+    {
+      "id": "a2-nmr-spectroscopy-03",
+      "type": "mcq",
+      "q": "Why is tetramethylsilane (TMS) added to a sample for NMR spectroscopy?",
+      "options": [
+        "It is the solvent, because it contains no hydrogen atoms that give peaks",
+        "It splits the signals of the sample so that the n + 1 rule can be used",
+        "It strengthens the magnetic field applied to the sample",
+        "It is a reference compound whose twelve equivalent hydrogens give a single sharp peak defined as δ = 0"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "TMS gives one strong peak at δ = 0, from which all other chemical shifts are measured. It cannot be the solvent as it contains twelve hydrogens, which is the slip behind the first option. It does not affect splitting or the magnetic field."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-04",
+      "type": "mcq",
+      "q": "Which describes the ¹H NMR spectrum of chloroethane, CH₃CH₂Cl?",
+      "options": [
+        "A triplet of area 3 and a quartet of area 2",
+        "A quartet of area 3 and a triplet of area 2",
+        "Two singlets in the ratio 3 : 2",
+        "A doublet of area 3 and a doublet of area 2"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The CH₃ is next to two H of the CH₂, so it is a triplet (2 + 1 = 3) with area 3. The CH₂ is next to three H of the CH₃, so it is a quartet (3 + 1 = 4) with area 2. The second option has the patterns swapped, which comes from counting the hydrogens in the group itself instead of the neighbours."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-05",
+      "type": "mcq",
+      "q": "A sample of ethanol, CH₃CH₂OH, is shaken with a few drops of D₂O and its ¹H NMR spectrum is run again. What change is seen?",
+      "options": [
+        "All the peaks move to a lower δ value",
+        "The peak from the CH₂ group disappears",
+        "The peak from the O–H group disappears or shrinks",
+        "All the splitting patterns disappear"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The hydrogen of O–H is exchanged for deuterium, which does not absorb in the ¹H region, so that peak vanishes. Hydrogens on carbon do not exchange, so the CH₂ and CH₃ peaks remain, and their splitting is unchanged. The CH₂ is not affected by D₂O."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-06",
+      "type": "mcq",
+      "q": "Which alcohol gives a ¹H NMR spectrum with only two peaks, both singlets, with areas in the ratio 9 : 1?",
+      "options": [
+        "Butan-1-ol",
+        "Butan-2-ol",
+        "2-Methylpropan-1-ol",
+        "2-Methylpropan-2-ol"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In (CH₃)₃COH the nine hydrogens of the three CH₃ groups are equivalent and have no hydrogens on the adjacent carbon, so they give a 9H singlet. The O–H gives a 1H singlet. The other three isomers all have CH or CH₂ groups next to hydrogens, which give split peaks and more than two environments."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-07",
+      "type": "short",
+      "q": "A compound with the molecular formula C₃H₆O₂ has this ¹H NMR spectrum: δ 1.1 (3H, triplet), δ 2.4 (2H, quartet), δ 11.5 (1H, singlet). The peak at δ 11.5 disappears when D₂O is added. Deduce the structure of the compound, explaining your reasoning.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The peak at δ 11.5 (1H, singlet, lost on adding D₂O) is the O–H of a carboxylic acid, –COOH.",
+          "any": [
+            "carboxylic",
+            "cooh",
+            "o–h",
+            "o-h",
+            "exchangeable",
+            "acid"
+          ]
+        },
+        {
+          "text": "The 3H triplet and 2H quartet show a CH₃CH₂– group, because the CH₂ has three neighbouring H (n + 1 = 4) and the CH₃ has two (n + 1 = 3).",
+          "any": [
+            "ethyl",
+            "ch₃ch₂",
+            "n + 1",
+            "n+1",
+            "three neighbouring",
+            "two neighbouring"
+          ]
+        },
+        {
+          "text": "The structure is CH₃CH₂COOH, propanoic acid.",
+          "any": [
+            "propanoic",
+            "ch₃ch₂cooh"
+          ]
+        }
+      ],
+      "model": "The singlet at δ 11.5 is in the carboxylic acid O–H range (10–12) and disappears with D₂O, so the compound has a COOH group. The 3H triplet and 2H quartet are an ethyl group: the CH₂ (δ 2.4, next to C=O) has three neighbouring H, so it is a quartet, and the CH₃ has two, so it is a triplet. The compound is CH₃CH₂COOH, propanoic acid.",
+      "command": "deduce",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Use each peak for a reason: the shift and D₂O result for the acid group, the splitting for the ethyl group. Without the splitting argument you cannot choose between propanoic acid and the isomeric esters, which have no peak above δ 10.",
+      "hints": [
+        "What kind of hydrogen appears at δ 10–12 and disappears with D₂O?",
+        "Which group gives a 3H triplet and a 2H quartet?"
+      ]
+    },
+    {
+      "id": "a2-nmr-spectroscopy-08",
+      "type": "short",
+      "q": "Compound X has the molecular formula C₄H₈O. Its mass spectrum has M⁺ at m/z 72. Its IR spectrum has a strong absorption at 1715 cm⁻¹ and no broad absorption between 2500 and 3550 cm⁻¹ (no O–H). Its ¹³C NMR spectrum has four peaks at δ 8, 30, 37 and 209. Its ¹H NMR spectrum has δ 1.0 (3H, triplet), δ 2.1 (3H, singlet) and δ 2.4 (2H, quartet). Deduce the structure of X, using all of the data.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "IR at 1715 cm⁻¹ shows a C=O group, and the lack of a broad O–H band shows it is not an alcohol or carboxylic acid.",
+          "any": [
+            "c=o",
+            "carbonyl",
+            "no o–h",
+            "no o-h",
+            "no broad",
+            "1715"
+          ]
+        },
+        {
+          "text": "The ¹³C peak at δ 209 (190–220) is the C=O of a ketone (or aldehyde), not an ester or acid, and four peaks show four different carbon environments.",
+          "any": [
+            "209",
+            "ketone",
+            "190",
+            "four",
+            "4 peaks",
+            "four different"
+          ]
+        },
+        {
+          "text": "The 3H triplet and 2H quartet show CH₃CH₂–, and the 3H singlet at δ 2.1 is a CH₃ next to C=O with no neighbouring H.",
+          "any": [
+            "ethyl",
+            "ch₃ch₂",
+            "singlet",
+            "no neighbouring",
+            "next to c=o"
+          ]
+        },
+        {
+          "text": "X is CH₃COCH₂CH₃, butanone, whose Mr is 72 (4 × 12 + 8 + 16), matching M⁺.",
+          "any": [
+            "butanone",
+            "ch₃coch₂ch₃",
+            "72"
+          ]
+        }
+      ],
+      "model": "The IR peak at 1715 cm⁻¹ and the absence of a broad O–H band show a C=O group in a compound that is not an acid or alcohol. The ¹³C peak at δ 209 puts the C=O in the aldehyde or ketone range, and four peaks mean four carbon environments. In the ¹H spectrum the 3H triplet and 2H quartet are an ethyl group, and the 3H singlet at δ 2.1 is a CH₃ attached to C=O with no neighbouring H. The structure is CH₃COCH₂CH₃, butanone, with Mr 72 as in the mass spectrum.",
+      "command": "deduce",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each type of data contributes one step. Butanal and 2-methylpropanal have the same formula, but they would have an aldehyde peak near δ 9–10 in the ¹H spectrum, so the missing peak there confirms a ketone.",
+      "hints": [
+        "What does the ¹³C peak at δ 209 tell you about the type of C=O?",
+        "Which fragments do the ¹H splitting patterns show?"
+      ]
+    },
+    {
+      "id": "a2-nmr-spectroscopy-09",
+      "type": "mcq",
+      "q": "A compound C₄H₈O₂ has the ¹H NMR spectrum: δ 1.2 (3H, triplet), δ 2.3 (2H, quartet), δ 3.7 (3H, singlet). Which compound is it?",
+      "options": [
+        "Ethyl ethanoate",
+        "Methyl propanoate",
+        "Propyl methanoate",
+        "Butanoic acid"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The 3H singlet at δ 3.7 is a CH₃ bonded to oxygen (3.3–4.3) with no neighbouring H, so the ester is a methyl ester. The triplet and quartet are CH₃CH₂ next to C=O, giving CH₃CH₂COOCH₃. Ethyl ethanoate has an OCH₂ quartet near δ 4.1 and a singlet near δ 2.0, the tempting alternative. Butanoic acid would have a peak at δ 10–12."
+    },
+    {
+      "id": "a2-nmr-spectroscopy-10",
+      "type": "numeric",
+      "q": "A compound with the molecular formula C₄H₈O₂ gives a ¹H NMR spectrum with three peaks. The integration trace steps are 4.5 cm, 3.0 cm and 4.5 cm. Calculate the number of hydrogen atoms responsible for the peak with an integration step of 3.0 cm.",
+      "answer": 2,
+      "tolerance": 0.01,
+      "working": [
+        "Total step height = 4.5 + 3.0 + 4.5 = 12.0 cm, for 8 H",
+        "Height per H = 12.0 ÷ 8 = 1.5 cm",
+        "H for the 3.0 cm peak = 3.0 ÷ 1.5 = 2"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The ratio 4.5 : 3.0 : 4.5 is 3 : 2 : 3, which adds to 8, the number of H in the formula. The 3.0 cm peak therefore stands for 2 H. Reading the step heights as numbers of H would give 3, which does not fit the formula.",
+      "hints": [
+        "How many H does the whole spectrum represent?",
+        "Work out the height for one H."
+      ]
+    },
+    {
+      "id": "a2-nmr-spectroscopy-11",
+      "type": "mcq",
+      "q": "A ¹H NMR spectrum has a doublet of area 6 and a septet of area 1. Which group is responsible?",
+      "options": [
+        "CH₃CH₂CH₂–",
+        "(CH₃)₃C–",
+        "(CH₃)₂CH–",
+        "CH₃CH₂–"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In (CH₃)₂CH– the six hydrogens of the two CH₃ groups are equivalent and each is next to one H (doublet, n + 1 = 2), while the CH is next to six H (septet, n + 1 = 7). A tert-butyl group would be a single 9H singlet, and the others do not give a 6H doublet."
+    }
+  ]
+}

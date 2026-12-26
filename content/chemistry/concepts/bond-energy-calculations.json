@@ -1,0 +1,392 @@
+{
+  "id": "bond-energy-calculations",
+  "title": "Bond energy calculations",
+  "level": "igcse",
+  "summary": "Explain why breaking bonds is endothermic and making bonds is exothermic, and calculate the overall energy change of a reaction from bond energies with the correct sign.",
+  "sections": [
+    {
+      "heading": "Breaking bonds takes in energy; making bonds gives it out",
+      "body": "Atoms in molecules are held together by chemical bonds. To pull two bonded atoms apart you have to put energy in, so **breaking a bond is endothermic**. When atoms join to make a bond, the same amount of energy is given out, so **making a bond is exothermic**.\n\nEvery chemical reaction involves both. The bonds in the reactants are broken, and then new bonds are made to form the products. The overall energy change depends on which of the two is larger.\n\n- If more energy is released making the new bonds than was taken in breaking the old ones, the reaction is **exothermic**.\n- If more energy is needed to break the old bonds than is released making the new ones, the reaction is **endothermic**.\n\nA useful way to remember it: energy going in is broken bonds, energy going out is made bonds."
+    },
+    {
+      "heading": "Bond energies and a method for the calculation",
+      "body": "The **bond energy** is the energy needed to break one mole of a particular bond, measured in kJ/mol. The same value is released when that bond forms. A strong bond has a high bond energy. The values are given in the question: you do not have to remember them, but you must be able to use them.\n\nUse this method every time:\n\n- Draw or picture the full displayed formula of every substance in the equation, so that every bond can be counted.\n- Add up the energy for **all the bonds broken** in the reactants, multiplying each bond energy by how many of that bond there are, including the equation coefficient.\n- Add up the energy for **all the bonds made** in the products in the same way.\n- Calculate **ΔH = energy of bonds broken − energy of bonds made**.\n\nIf ΔH is negative the reaction is exothermic. If it is positive the reaction is endothermic. The answer is in kJ/mol of the equation as written."
+    },
+    {
+      "heading": "Counting the bonds correctly",
+      "body": "Most lost marks come from miscounting bonds, not from the arithmetic. Check each molecule:\n\n- H₂ has one H–H bond, Cl₂ has one Cl–Cl bond and O₂ has one **double** bond, O=O.\n- N₂ has one **triple** bond, N≡N.\n- CH₄ has four C–H bonds.\n- NH₃ has three N–H bonds.\n- CO₂ is O=C=O, which has **two** C=O double bonds.\n- H₂O has **two** O–H bonds.\n\nThen multiply by the coefficient in the equation. In CH₄ + 2O₂ → CO₂ + 2H₂O there are two O₂ molecules, so two O=O bonds are broken. There are two water molecules, so four O–H bonds are made. In H₂ + Cl₂ → 2HCl there are two HCl molecules, so two H–Cl bonds are made. Write the count next to each bond energy before you multiply."
+    },
+    {
+      "heading": "What the sign and size of the answer tell you",
+      "body": "The result links straight back to reaction profiles. A negative ΔH means that the products are lower in energy than the reactants, so energy is released to the surroundings. A positive ΔH means that energy is absorbed. When you reverse a reaction, the numerical value stays the same but the sign changes: if making ammonia from nitrogen and hydrogen is −93 kJ/mol, then breaking ammonia down into its elements is +93 kJ/mol.\n\nThe calculation is not the same as the activation energy. Bond energies tell you about the overall energy change, whereas the activation energy is the energy barrier at the start of the reaction.\n\nCalculated values are good estimates but not exact. Bond energies are **mean** (average) values for a bond measured in many different compounds, and the method assumes that every substance is a gas. In a real reaction in which a product such as water forms as a liquid, more energy is released than the calculation suggests, because condensing the gas to a liquid gives out extra energy."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Hydrogen and chlorine",
+      "problem": "Calculate the energy change for H₂ + Cl₂ → 2HCl. Bond energies in kJ/mol: H–H 436, Cl–Cl 243, H–Cl 432.",
+      "steps": [
+        "Bonds broken: 1 × H–H and 1 × Cl–Cl = 436 + 243 = 679 kJ.",
+        "Bonds made: 2 × H–Cl = 2 × 432 = 864 kJ.",
+        "ΔH = bonds broken − bonds made = 679 − 864 = −185 kJ/mol.",
+        "ΔH is negative, so the reaction is exothermic."
+      ],
+      "answer": "ΔH = −185 kJ/mol (exothermic)"
+    },
+    {
+      "title": "Burning methane",
+      "problem": "Calculate the energy change for CH₄ + 2O₂ → CO₂ + 2H₂O. Bond energies in kJ/mol: C–H 413, O=O 498, C=O (in CO₂) 805, O–H 464.",
+      "steps": [
+        "Bonds broken: 4 × C–H = 4 × 413 = 1652 kJ, and 2 × O=O = 2 × 498 = 996 kJ. Total = 2648 kJ.",
+        "Bonds made: 2 × C=O = 2 × 805 = 1610 kJ, and 4 × O–H = 4 × 464 = 1856 kJ. Total = 3466 kJ.",
+        "ΔH = 2648 − 3466 = −818 kJ/mol.",
+        "The reaction is exothermic, as expected for a fuel."
+      ],
+      "answer": "ΔH = −818 kJ/mol (exothermic)"
+    },
+    {
+      "title": "Making ammonia",
+      "problem": "Calculate the energy change for N₂ + 3H₂ → 2NH₃. Bond energies in kJ/mol: N≡N 945, H–H 436, N–H 391.",
+      "steps": [
+        "Bonds broken: 1 × N≡N = 945 kJ and 3 × H–H = 3 × 436 = 1308 kJ. Total = 2253 kJ.",
+        "Bonds made: 2 NH₃ molecules have 6 N–H bonds, so 6 × 391 = 2346 kJ.",
+        "ΔH = 2253 − 2346 = −93 kJ/mol.",
+        "The reaction is exothermic, but only slightly, because the very strong N≡N bond is hard to break."
+      ],
+      "answer": "ΔH = −93 kJ/mol (exothermic)"
+    },
+    {
+      "title": "Finding an unknown bond energy",
+      "problem": "For H₂ + Br₂ → 2HBr, ΔH = −103 kJ/mol. The bond energies are H–H 436 and Br–Br 193 kJ/mol. Calculate the bond energy of H–Br.",
+      "steps": [
+        "Bonds broken = 436 + 193 = 629 kJ.",
+        "ΔH = bonds broken − bonds made, so −103 = 629 − bonds made.",
+        "Bonds made = 629 + 103 = 732 kJ.",
+        "Two H–Br bonds are made, so one H–Br bond = 732 ÷ 2 = 366 kJ/mol."
+      ],
+      "answer": "H–Br = 366 kJ/mol"
+    }
+  ],
+  "mistakes": [
+    "Adding the bonds broken and the bonds made to get the energy change. → The two totals are subtracted: ΔH = energy of bonds broken − energy of bonds made.",
+    "Saying that bond breaking is exothermic because the bond 'releases' its energy. → Energy must be put in to pull atoms apart, so breaking bonds is endothermic. Energy is released only when bonds form.",
+    "Forgetting the coefficient from the equation. → In 2HCl there are two H–Cl bonds. Multiply the bond energy by the number of bonds, taking the coefficient into account.",
+    "Counting one C=O bond in CO₂ or one O–H bond in H₂O. → CO₂ is O=C=O, with two C=O bonds, and H₂O has two O–H bonds. Draw the displayed formula before counting.",
+    "Getting the sign wrong, for example giving +818 kJ/mol for burning methane. → If the bonds made release more energy than the bonds broken absorb, ΔH is negative and the reaction is exothermic.",
+    "Taking the bond energy of one bond as the energy change of the reaction. → The energy change uses every bond broken and every bond made, combined in the subtraction."
+  ],
+  "glossary": [
+    {
+      "term": "bond energy",
+      "definition": "The energy needed to break one mole of a particular covalent bond (in the gaseous state), in kJ/mol. The same amount is released when the bond forms.",
+      "markScheme": "Say 'energy needed to break one mole of a bond' and give the unit kJ/mol. 'The energy in a bond' alone is not enough."
+    },
+    {
+      "term": "bond breaking",
+      "definition": "The process of separating bonded atoms. It takes in energy, so it is endothermic.",
+      "markScheme": "Say 'endothermic' or 'energy is absorbed (taken in)'. A statement that breaking bonds 'releases energy' loses the mark."
+    },
+    {
+      "term": "bond making",
+      "definition": "The process of joining atoms with a new bond. It gives out energy, so it is exothermic.",
+      "markScheme": "Say 'exothermic' or 'energy is released'. Say that this is a different process from breaking the bonds in the reactants."
+    },
+    {
+      "term": "mean bond energy",
+      "definition": "The average energy needed to break a particular type of bond, taken over many different compounds.",
+      "markScheme": "Use the word 'average' or 'mean'. This is why calculated energy changes are only approximate."
+    },
+    {
+      "term": "ΔH",
+      "definition": "The overall energy change for a reaction, equal to the energy of bonds broken minus the energy of bonds made.",
+      "markScheme": "Give the sign and the unit kJ/mol. Negative means exothermic and positive means endothermic."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bond-energy-calculations-01",
+      "type": "mcq",
+      "q": "Which statement about bonds and energy is correct?",
+      "options": [
+        "Breaking bonds releases energy and making bonds takes in energy",
+        "Breaking bonds takes in energy and making bonds releases energy",
+        "Both breaking and making bonds release energy",
+        "Both breaking and making bonds take in energy"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Energy must be supplied to separate atoms, so breaking bonds is endothermic. Energy is released when atoms join, so making bonds is exothermic. The first option swaps the two, which is the most common misconception."
+    },
+    {
+      "id": "bond-energy-calculations-02",
+      "type": "mcq",
+      "q": "In a reaction, the bonds broken need a total of 1650 kJ and the bonds made release a total of 1900 kJ. What is the overall energy change and what type of reaction is it?",
+      "options": [
+        "−250 kJ, exothermic",
+        "+250 kJ, endothermic",
+        "+3550 kJ, endothermic",
+        "−250 kJ, endothermic"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "ΔH = bonds broken − bonds made = 1650 − 1900 = −250 kJ. More energy is released than taken in, so it is exothermic. Choosing +250 kJ comes from subtracting the wrong way round, and the last option mixes a negative value with the wrong label."
+    },
+    {
+      "id": "bond-energy-calculations-03",
+      "type": "mcq",
+      "q": "How many C=O bonds and how many O–H bonds are made in total in the reaction CH₄ + 2O₂ → CO₂ + 2H₂O?",
+      "options": [
+        "1 C=O bond and 2 O–H bonds",
+        "2 C=O bonds and 2 O–H bonds",
+        "1 C=O bond and 4 O–H bonds",
+        "2 C=O bonds and 4 O–H bonds"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "CO₂ is O=C=O, so it has two C=O bonds. Two H₂O molecules have two O–H bonds each, so four in total. The other options miss either the second double bond in CO₂ or the second water molecule."
+    },
+    {
+      "id": "bond-energy-calculations-04",
+      "type": "mcq",
+      "q": "The energy change for N₂ + 3H₂ → 2NH₃ is −93 kJ/mol. What is the energy change for the reverse reaction, 2NH₃ → N₂ + 3H₂?",
+      "options": [
+        "−93 kJ/mol",
+        "+46.5 kJ/mol",
+        "+93 kJ/mol",
+        "−186 kJ/mol"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Reversing a reaction swaps the bonds broken with the bonds made, so the value stays at 93 but the sign changes: +93 kJ/mol, endothermic. Keeping −93 forgets the sign change, and halving gives the value per mole of ammonia, which the question does not ask for."
+    },
+    {
+      "id": "bond-energy-calculations-05",
+      "type": "numeric",
+      "q": "Hydrogen reacts with chlorine: H₂ + Cl₂ → 2HCl. The bond energies in kJ/mol are H–H = 436, Cl–Cl = 243 and H–Cl = 432. Calculate the size of the overall energy change in kJ/mol, giving your answer as a positive number. The reaction is exothermic.",
+      "answer": 185,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹",
+        "kj"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken = 436 + 243 = 679 kJ",
+        "Bonds made = 2 × 432 = 864 kJ",
+        "ΔH = 679 − 864 = −185 kJ/mol, so the energy released is 185 kJ/mol"
+      ],
+      "marks": 3,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Add up the energy to break the bonds in the reactants.",
+        "Two H–Cl bonds are made, not one."
+      ],
+      "why": "The broken bonds need 679 kJ and the new bonds release 864 kJ, so 185 kJ is released overall. Counting only one H–Cl bond would give 679 − 432 = +247 kJ/mol, which wrongly suggests an endothermic reaction."
+    },
+    {
+      "id": "bond-energy-calculations-06",
+      "type": "numeric",
+      "q": "Ammonia is made by N₂ + 3H₂ → 2NH₃. The bond energies in kJ/mol are N≡N = 945, H–H = 436 and N–H = 391. Calculate the size of the overall energy change in kJ/mol, giving your answer as a positive number. The reaction is exothermic.",
+      "answer": 93,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹",
+        "kj"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken = 945 + (3 × 436) = 945 + 1308 = 2253 kJ",
+        "Bonds made = 2 NH₃ × 3 N–H = 6 × 391 = 2346 kJ",
+        "ΔH = 2253 − 2346 = −93 kJ/mol, so the energy released is 93 kJ/mol"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many H–H bonds are broken? Look at the 3 in front of H₂.",
+        "Each NH₃ molecule has three N–H bonds, and there are two NH₃ molecules."
+      ],
+      "why": "The usual slip is counting only 3 N–H bonds for the two ammonia molecules, which gives 2253 − 1173 = +1080 kJ/mol and wrongly suggests a strongly endothermic reaction. There are 6 N–H bonds in 2NH₃."
+    },
+    {
+      "id": "bond-energy-calculations-07",
+      "type": "numeric",
+      "q": "Nitrogen and oxygen react at the high temperature in a car engine: N₂ + O₂ → 2NO. The bond energies in kJ/mol are N≡N = 945, O=O = 498 and N=O (in NO) = 631. Calculate the size of the overall energy change in kJ/mol, giving your answer as a positive number. The reaction is endothermic.",
+      "answer": 181,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹",
+        "kj"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken = 945 + 498 = 1443 kJ",
+        "Bonds made = 2 × 631 = 1262 kJ",
+        "ΔH = 1443 − 1262 = +181 kJ/mol, so the energy absorbed is 181 kJ/mol"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Two NO molecules are made, each with one N=O bond.",
+        "Subtract the bonds made from the bonds broken."
+      ],
+      "why": "More energy is needed to break the bonds in N₂ and O₂ (1443 kJ) than is released making two N=O bonds (1262 kJ), so the reaction is endothermic. This is why nitrogen oxides form only at very high temperatures."
+    },
+    {
+      "id": "bond-energy-calculations-08",
+      "type": "numeric",
+      "q": "Methane burns in oxygen: CH₄ + 2O₂ → CO₂ + 2H₂O. The bond energies in kJ/mol are C–H = 413, O=O = 498, C=O (in CO₂) = 805 and O–H = 464. Calculate the size of the overall energy change in kJ/mol, giving your answer as a positive number. The reaction is exothermic.",
+      "answer": 818,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹",
+        "kj"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken = (4 × 413) + (2 × 498) = 1652 + 996 = 2648 kJ",
+        "Bonds made = (2 × 805) + (4 × 464) = 1610 + 1856 = 3466 kJ",
+        "ΔH = 2648 − 3466 = −818 kJ/mol, so the energy released is 818 kJ/mol"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Count the C–H bonds in CH₄ and the O=O bonds in 2O₂.",
+        "CO₂ has two C=O bonds and each of the two H₂O molecules has two O–H bonds."
+      ],
+      "why": "The marks are won by counting correctly: 4 C–H and 2 O=O broken, 2 C=O and 4 O–H made. Counting only one O–H bond per water molecule is the commonest error."
+    },
+    {
+      "id": "bond-energy-calculations-09",
+      "type": "numeric",
+      "q": "The overall energy change for H₂ + Br₂ → 2HBr is −103 kJ/mol. The bond energies in kJ/mol are H–H = 436 and Br–Br = 193. Calculate the bond energy of the H–Br bond in kJ/mol.",
+      "answer": 366,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹",
+        "kj"
+      ],
+      "tolerance": 0.01,
+      "working": [
+        "Bonds broken = 436 + 193 = 629 kJ",
+        "ΔH = bonds broken − bonds made, so −103 = 629 − bonds made",
+        "Bonds made = 629 + 103 = 732 kJ, which is for 2 H–Br bonds",
+        "H–Br = 732 ÷ 2 = 366 kJ/mol"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange ΔH = bonds broken − bonds made to find the bonds made.",
+        "Remember that two H–Br bonds are made."
+      ],
+      "why": "The energy released when the bonds form is 103 kJ more than the energy absorbed in breaking the old ones, so it is 732 kJ. This is the energy for two bonds, so one H–Br bond is 366 kJ/mol. Stopping at 732 forgets to divide by 2."
+    },
+    {
+      "id": "bond-energy-calculations-10",
+      "type": "short",
+      "q": "Explain, in terms of bond breaking and bond making, why the reaction of hydrogen with chlorine, H₂ + Cl₂ → 2HCl, is exothermic.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Energy is taken in (absorbed) to break the H–H and Cl–Cl bonds in the reactants; bond breaking is endothermic.",
+          "any": [
+            "break",
+            "breaking",
+            "taken in",
+            "absorbed",
+            "endothermic",
+            "needed to break"
+          ]
+        },
+        {
+          "text": "Energy is released when the H–Cl bonds form; bond making is exothermic.",
+          "any": [
+            "forming",
+            "making",
+            "form",
+            "released",
+            "given out",
+            "exothermic"
+          ]
+        },
+        {
+          "text": "More energy is released making the new bonds than is taken in breaking the old ones, so the overall reaction is exothermic.",
+          "any": [
+            "more energy is released",
+            "more energy released",
+            "greater",
+            "larger",
+            "more energy is given out",
+            "more than"
+          ]
+        }
+      ],
+      "model": "Energy is taken in to break the H–H and Cl–Cl bonds. Energy is released when the two H–Cl bonds form. The energy released making the new bonds (864 kJ) is greater than the energy taken in breaking the old bonds (679 kJ), so the reaction is exothermic overall.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A complete answer names both processes and compares the two energies. Stating only that 'bonds are broken and made' earns nothing without the comparison."
+    },
+    {
+      "id": "bond-energy-calculations-11",
+      "type": "short",
+      "q": "A student uses bond energies to calculate the energy change for a reaction. Suggest two reasons why a value calculated from bond energies may differ from the true value.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Bond energies are mean (average) values taken from many different compounds, so they are not exact for the molecules in this reaction.",
+          "any": [
+            "mean",
+            "average",
+            "different compounds",
+            "not exact",
+            "approximate"
+          ]
+        },
+        {
+          "text": "The calculation assumes that all substances are gases, but in the experiment some may be liquids or solids (for example liquid water), which have different energy levels.",
+          "any": [
+            "gas",
+            "gaseous",
+            "liquid",
+            "state",
+            "solid",
+            "water"
+          ]
+        }
+      ],
+      "model": "Bond energies are average values taken from many compounds, so they are only approximate for any particular molecule. Also, the calculation treats every substance as a gas, whereas in the experiment some substances, such as water, may be liquids.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Two distinct reasons are needed. 'Human error' or 'heat loss' relate to the experiment, not to the calculation, and are not credited here."
+    }
+  ]
+}

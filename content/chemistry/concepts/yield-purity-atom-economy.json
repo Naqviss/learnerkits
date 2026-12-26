@@ -1,0 +1,359 @@
+{
+  "id": "yield-purity-atom-economy",
+  "title": "Percentage yield, purity and atom economy",
+  "level": "igcse",
+  "summary": "Calculate percentage yield, percentage purity and atom economy, explain why real yields fall short of 100%, and explain why a high atom economy matters for sustainable chemistry.",
+  "sections": [
+    {
+      "heading": "Theoretical yield, actual yield and percentage yield",
+      "body": "The **theoretical yield** is the maximum mass of product that a reaction could give, calculated from the balanced equation and the limiting reagent as if every particle reacted perfectly. The **actual yield** is the mass you really collect at the end of the experiment. The **percentage yield** compares the two:\n\n**percentage yield = (actual yield ÷ theoretical yield) × 100**\n\nIf 10.0 g of calcium carbonate is heated, the equation CaCO₃ → CaO + CO₂ predicts 5.6 g of calcium oxide. If only 4.2 g is collected, the percentage yield is 4.2 ÷ 5.6 × 100 = 75%. The theoretical yield is always found first, using the reacting-mass method with the limiting reagent."
+    },
+    {
+      "heading": "Why the yield is less than 100%",
+      "body": "A percentage yield of exactly 100% is almost never achieved in practice, and it can never be higher than 100% if the product is pure. The usual reasons are:\n\n- **The reaction is reversible.** Some of the product turns back into the reactants, so the reaction does not go to completion.\n- **Side reactions.** Some of the reactants form other, unwanted products instead of the one you want.\n- **Incomplete reaction.** The reaction may be slow and not finished when it is stopped, or some reactant may be wasted.\n- **Losses during the process.** Product is left behind on filter paper, glassware or in the transfer, or is lost during crystallisation, washing and drying.\n- **Impure reactants.** Some of the mass of a reactant is not the substance you thought it was.\n\nThe law of conservation of mass is not broken when the yield is low. The missing mass is in the by-products, in the leftover reactants and in the losses. A yield above 100% means the product is wet or contaminated, so it weighs more than the pure substance would."
+    },
+    {
+      "heading": "Percentage purity",
+      "body": "A pure substance contains only one compound. Many materials are mixtures: limestone contains some other minerals, and a medicine tablet contains fillers. The **percentage purity** tells you how much of a sample is the substance you want:\n\n**percentage purity = (mass of pure substance ÷ total mass of sample) × 100**\n\nIn a calculation only the pure part of the sample reacts, so the impurities have to be allowed for. A pure solid melts at one sharp, fixed temperature, while an impure solid melts over a range of temperatures that starts lower than the melting point of the pure substance. Melting point is therefore a simple test of purity. Chromatography is another, because a pure substance gives a single spot or peak."
+    },
+    {
+      "heading": "Atom economy",
+      "body": "Percentage yield describes how well an experiment was carried out. **Atom economy** describes the reaction itself: what fraction of the mass of all the reactants ends up in the product you want, and what fraction is turned into waste products. It is worked out from the balanced equation alone:\n\n**atom economy = (Mr of the desired product ÷ sum of the Mr of all products) × 100**\n\nEvery formula is multiplied by its number from the equation. For Fe₂O₃ + 3CO → 2Fe + 3CO₂, the desired product is iron: 2 × 56 = 112. The total of all products is 112 + (3 × 44) = 244. The atom economy is 112 ÷ 244 × 100 = 45.9%. This tells you that even in a perfect experiment, more than half the mass of the reactants becomes carbon dioxide.\n\nA reaction with only one product, such as an addition reaction, has an atom economy of 100%, because every atom of the reactants ends up in the desired product."
+    },
+    {
+      "heading": "Why a high atom economy matters",
+      "body": "In industry a process with a high atom economy is more sustainable and usually cheaper. Less of the starting material is turned into waste, so:\n\n- fewer raw materials, many of which are finite resources, are used for each tonne of product\n- less energy is used to make, separate and purify the product\n- there is less waste to store or dispose of, which can be harmful or expensive\n- by-products, if they are useful, can be sold instead of thrown away\n\nAtom economy is not the only factor. Percentage yield, the rate of reaction, the energy needed and the hazards of the chemicals all matter too. But when two routes make the same product, the one with the higher atom economy generates less waste."
+    },
+    {
+      "heading": "Yield and atom economy are different things",
+      "body": "A reaction can give a 100% yield and still have a poor atom economy. Heating limestone, CaCO₃ → CaO + CO₂, can give calcium oxide in 100% yield, but the atom economy for making CaO is 56 ÷ 100 × 100 = 56%, because 44% of the mass leaves as carbon dioxide. Equally, a reaction with a perfect atom economy can give a low yield if it is reversible or slow.\n\nYou can also work backwards from a yield. If a reaction has an 80% yield and you need 22.4 g of product, the theoretical yield must be 22.4 ÷ 0.80 = 28 g, and the reactant mass is calculated from that figure, not from 22.4 g."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Percentage yield",
+      "problem": "10.0 g of calcium carbonate is heated strongly and 4.2 g of calcium oxide is collected. CaCO₃ → CaO + CO₂. Calculate the percentage yield. (Ar: Ca = 40, C = 12, O = 16)",
+      "steps": [
+        "Mr of CaCO₃ = 100, so n = 10.0 ÷ 100 = 0.100 mol",
+        "The ratio CaCO₃ : CaO is 1 : 1, so the theoretical yield is 0.100 × 56 = 5.6 g",
+        "Percentage yield = 4.2 ÷ 5.6 × 100 = 75%"
+      ],
+      "answer": "75%"
+    },
+    {
+      "title": "Percentage purity",
+      "problem": "12.5 g of impure limestone is heated until it has all decomposed and 4.4 g of carbon dioxide is given off. CaCO₃ → CaO + CO₂. Calculate the percentage purity of the limestone, assuming only the calcium carbonate decomposes. (Ar: Ca = 40, C = 12, O = 16)",
+      "steps": [
+        "n(CO₂) = 4.4 ÷ 44 = 0.10 mol",
+        "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CaCO₃) = 0.10 mol",
+        "Mass of pure CaCO₃ = 0.10 × 100 = 10 g",
+        "Percentage purity = 10 ÷ 12.5 × 100 = 80%"
+      ],
+      "answer": "80%"
+    },
+    {
+      "title": "Atom economy",
+      "problem": "Ethanol is made by fermenting glucose: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Calculate the atom economy for making ethanol. (Ar: H = 1, C = 12, O = 16)",
+      "steps": [
+        "Mr of C₂H₅OH = (2 × 12) + (6 × 1) + 16 = 46, so the desired product is 2 × 46 = 92",
+        "Mr of CO₂ = 44, so the other product is 2 × 44 = 88",
+        "Sum of all products = 92 + 88 = 180 (this equals the Mr of glucose)",
+        "Atom economy = 92 ÷ 180 × 100 = 51.1%"
+      ],
+      "answer": "51.1%"
+    }
+  ],
+  "mistakes": [
+    "Dividing theoretical by actual yield, or forgetting to multiply by 100. → Percentage yield = actual ÷ theoretical × 100. A sensible answer is between 0 and 100.",
+    "Calculating atom economy without multiplying the Mr by the number in front in the equation. → For 2Fe, use 2 × 56 = 112. Every formula in the equation is multiplied by its balancing number.",
+    "Treating yield and atom economy as the same thing. → Yield measures the experiment, atom economy measures the equation. A reaction with a 100% yield can have a low atom economy.",
+    "Saying that mass has been lost, or that the law of conservation of mass is broken, when the yield is low. → Mass is conserved. The missing product is in by-products, unreacted starting materials or losses during handling.",
+    "Using the mass of an impure sample as if it were all the reactant. → Only the pure part reacts. Multiply by the purity first, or work from the product backwards to find the pure mass."
+  ],
+  "glossary": [
+    {
+      "term": "percentage yield",
+      "definition": "The actual mass of product obtained divided by the theoretical maximum mass, multiplied by 100.",
+      "markScheme": "Give actual ÷ theoretical × 100. The theoretical yield must come from the balanced equation."
+    },
+    {
+      "term": "percentage purity",
+      "definition": "The mass of the pure substance in a sample divided by the total mass of the sample, multiplied by 100.",
+      "markScheme": "Give mass of pure substance ÷ total mass of sample × 100. Do not confuse it with percentage yield."
+    },
+    {
+      "term": "atom economy",
+      "definition": "The mass of the desired product divided by the total mass of all the products in the balanced equation, multiplied by 100.",
+      "markScheme": "Say \"Mr of desired product ÷ sum of Mr of all products × 100\". Saying it is \"how much product you get\" describes yield, not atom economy."
+    },
+    {
+      "term": "by-product",
+      "definition": "A substance made in a reaction that is not the desired product.",
+      "markScheme": "Say it is an unwanted (or less useful) product formed alongside the one you want."
+    },
+    {
+      "term": "reversible reaction",
+      "definition": "A reaction in which the products can turn back into the reactants, so it does not go to completion.",
+      "markScheme": "Say that the products can react to form the reactants again. This is why some reactions give a yield below 100%."
+    }
+  ],
+  "questions": [
+    {
+      "id": "yield-purity-atom-economy-01",
+      "type": "mcq",
+      "q": "Which of these is NOT a reason why the percentage yield of a reaction is less than 100%?",
+      "options": [
+        "The reaction is reversible and does not go to completion",
+        "Some of the product is left behind on the filter paper",
+        "Some of the reactants take part in side reactions",
+        "The law of conservation of mass is not obeyed in the reaction"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Mass is always conserved. A low yield happens because product is lost, made in other reactions or not formed because the reaction is reversible, not because mass has been destroyed."
+    },
+    {
+      "id": "yield-purity-atom-economy-02",
+      "type": "mcq",
+      "q": "Hydrogen is made industrially from methane: CH₄ + H₂O → CO + 3H₂. What is the atom economy for making hydrogen? (Ar: H = 1, C = 12, O = 16)",
+      "options": [
+        "5.9%",
+        "17.6%",
+        "82.4%",
+        "100%"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The desired product is 3H₂, which is 3 × 2 = 6, and the total of the products is 28 + 6 = 34, so the atom economy is 6 ÷ 34 × 100 = 17.6%. Choosing 5.9% uses one H₂ instead of three, and 82.4% is the proportion made up of the carbon monoxide."
+    },
+    {
+      "id": "yield-purity-atom-economy-03",
+      "type": "mcq",
+      "q": "Which is the best reason why a high atom economy is important for a chemical process?",
+      "options": [
+        "The reaction happens faster",
+        "It guarantees that the percentage yield will be high",
+        "Less waste is produced and fewer raw materials are used for each tonne of product",
+        "The reaction gives out more heat"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A high atom economy means most of the mass of the reactants ends up in the useful product, so less waste is made and fewer raw materials are needed. It says nothing about the speed, the energy change or the yield obtained in practice."
+    },
+    {
+      "id": "yield-purity-atom-economy-04",
+      "type": "mcq",
+      "q": "A student calculates a percentage yield of 108% for a crystalline product. What is the most likely explanation?",
+      "options": [
+        "The product was still wet or contained impurities",
+        "The reaction produced extra atoms",
+        "Some of the product evaporated",
+        "The reactants were in excess, so more product could form"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A yield above 100% is impossible for a pure, dry product. Water or impurities add mass. The theoretical yield is fixed by the limiting reagent, so an excess of the other reactant cannot increase it, and evaporation would lower the yield."
+    },
+    {
+      "id": "yield-purity-atom-economy-05",
+      "type": "numeric",
+      "q": "The theoretical yield of a reaction is 25.0 g and the actual yield is 18.0 g. Calculate the percentage yield.",
+      "answer": 72,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "percentage yield = actual ÷ theoretical × 100",
+        "= 18.0 ÷ 25.0 × 100",
+        "= 72%"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Divide the actual yield by the theoretical yield, then multiply by 100."
+      ],
+      "why": "The actual yield is always smaller than the theoretical yield, so the answer is below 100%."
+    },
+    {
+      "id": "yield-purity-atom-economy-06",
+      "type": "numeric",
+      "q": "2.4 g of magnesium is burned in excess oxygen: 2Mg + O₂ → 2MgO. The student collects 3.6 g of magnesium oxide. Calculate the percentage yield. (Ar: Mg = 24, O = 16)",
+      "answer": 90,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n(Mg) = 2.4 ÷ 24 = 0.10 mol",
+        "n(MgO) = 0.10 mol, so the theoretical yield = 0.10 × 40 = 4.0 g",
+        "percentage yield = 3.6 ÷ 4.0 × 100 = 90%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First work out the theoretical yield from the equation.",
+        "The ratio of Mg to MgO is 1 : 1."
+      ],
+      "why": "The theoretical yield is the mass of MgO if all of the magnesium formed oxide, 4.0 g. The 3.6 g collected is 90% of that."
+    },
+    {
+      "id": "yield-purity-atom-economy-07",
+      "type": "numeric",
+      "q": "Iron is extracted in the blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Calculate the atom economy for making iron, as a percentage. (Ar: Fe = 56, C = 12, O = 16)",
+      "answer": 45.9,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mass of desired product: 2Fe = 2 × 56 = 112",
+        "Total mass of products: 112 + (3 × 44) = 244",
+        "atom economy = 112 ÷ 244 × 100 = 45.9%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Multiply each Mr by the number in front of it in the equation.",
+        "Atom economy = desired product ÷ total of all the products × 100."
+      ],
+      "why": "Over half of the mass of the products is carbon dioxide, so the atom economy is below 50%. Using 56 instead of 112 for the iron in the top line only gives 23.0% (56 ÷ 244), the slip of not multiplying by the number in the equation."
+    },
+    {
+      "id": "yield-purity-atom-economy-08",
+      "type": "numeric",
+      "q": "6.00 g of impure marble chips are reacted with excess dilute hydrochloric acid and 1.20 dm³ of carbon dioxide is collected at room temperature and pressure: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Assuming only the calcium carbonate reacts, calculate the percentage purity of the marble. (Ar: Ca = 40, C = 12, O = 16. Molar gas volume = 24 dm³)",
+      "answer": 83.33,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(CO₂) = 1.20 ÷ 24 = 0.0500 mol",
+        "n(CaCO₃) = 0.0500 mol (ratio 1 : 1)",
+        "mass of CaCO₃ = 0.0500 × 100 = 5.00 g",
+        "percentage purity = 5.00 ÷ 6.00 × 100 = 83.3%"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the moles of gas, then the moles and mass of pure calcium carbonate.",
+        "Divide the pure mass by the mass of the sample."
+      ],
+      "why": "Only the pure calcium carbonate produces gas, so the volume of gas gives the mass of pure CaCO₃ in the sample. Comparing it with the 6.00 g of the whole sample gives the purity."
+    },
+    {
+      "id": "yield-purity-atom-economy-09",
+      "type": "numeric",
+      "q": "Calcium carbonate is heated to make calcium oxide: CaCO₃ → CaO + CO₂. The reaction has a percentage yield of 80%. Calculate the mass of calcium carbonate that must be heated to make 22.4 g of calcium oxide. (Ar: Ca = 40, C = 12, O = 16)",
+      "answer": 50,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Theoretical yield needed = 22.4 ÷ 0.80 = 28 g of CaO",
+        "n(CaO) = 28 ÷ 56 = 0.50 mol",
+        "n(CaCO₃) = 0.50 mol, so mass = 0.50 × 100 = 50 g"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The 22.4 g is the actual yield. What theoretical yield would give 80% of it?",
+        "Then use the reacting-mass method."
+      ],
+      "why": "To collect 22.4 g from an 80% yield, the reaction must be capable of producing 28 g. Working from 22.4 g would give 40 g of calcium carbonate, which is too little."
+    },
+    {
+      "id": "yield-purity-atom-economy-10",
+      "type": "short",
+      "q": "Give three reasons why the actual yield of a reaction is less than the theoretical yield.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The reaction may be reversible, so it does not go to completion.",
+          "any": [
+            "reversible",
+            "completion",
+            "not complete",
+            "incomplete"
+          ]
+        },
+        {
+          "text": "Some reactants may take part in side reactions that make other products.",
+          "any": [
+            "side reaction",
+            "other product",
+            "by-product",
+            "unwanted"
+          ]
+        },
+        {
+          "text": "Some product is lost during separation, transfer, filtering or washing (or the reactants were impure).",
+          "any": [
+            "lost",
+            "left behind",
+            "filter",
+            "transfer",
+            "impure",
+            "washing",
+            "spilt",
+            "spill"
+          ]
+        }
+      ],
+      "model": "The reaction may be reversible, so not all of the reactants turn into products. Some of the reactants may take part in side reactions that make other products. Some product may be lost when it is filtered, washed or transferred between containers.",
+      "command": "give",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Any three valid reasons earn the marks: reversibility, side reactions, incomplete reaction, losses in handling or impure reactants. \"Human error\" and \"mass is lost\" are too vague to be credited."
+    },
+    {
+      "id": "yield-purity-atom-economy-11",
+      "type": "short",
+      "q": "Process A has an atom economy of 95% and process B has an atom economy of 40%. Both make the same product. Explain why process A is more sustainable.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "In process A most of the atoms of the reactants end up in the desired product, so less waste (fewer by-products) is made.",
+          "any": [
+            "less waste",
+            "fewer by-products",
+            "less by-product",
+            "most of the atoms",
+            "more of the reactants"
+          ]
+        },
+        {
+          "text": "Fewer raw materials (and less energy) are used for each tonne of product, and less waste needs disposing of.",
+          "any": [
+            "fewer raw materials",
+            "less raw material",
+            "conserves",
+            "less energy",
+            "disposal",
+            "resources"
+          ]
+        }
+      ],
+      "model": "In process A most of the mass of the reactants ends up in the useful product, so little waste is produced. This means fewer raw materials and less energy are needed for each tonne of product, and less waste has to be disposed of, so the process uses resources more sustainably.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link the high atom economy to less waste and then to the saving of raw materials, energy or disposal costs. Writing only \"it is more efficient\" does not earn the mark."
+    }
+  ]
+}

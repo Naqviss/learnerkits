@@ -1,0 +1,379 @@
+{
+  "id": "phy-as-physical-quantities-estimation",
+  "title": "Physical quantities and estimation",
+  "level": "as",
+  "summary": "Treat every physical quantity as a number times a unit, convert units with prefixes and standard form, know typical orders of magnitude and use estimates to check calculated answers.",
+  "sections": [
+    {
+      "heading": "A physical quantity is a number multiplied by a unit",
+      "body": "Every measurable property in physics is a **physical quantity**, and every physical quantity is the product of a **numerical value** and a **unit**:\n\n**quantity = numerical value × unit**\n\nThe length 4.5 cm means 4.5 multiplied by the centimetre. The same length is also 0.045 m, which is 0.045 multiplied by the metre. The quantity is the same in both cases; only the unit, and therefore the number that goes with it, has changed. This is why a bare number is meaningless: \"the speed is 12\" could be 12 m s⁻¹ or 12 km h⁻¹, which are very different.\n\nTwo consequences follow. You can only add, subtract or equate quantities of the same kind: 5 m + 3 s makes no sense. And in a table heading or on a graph axis, a label such as *F* / N means \"the force divided by one newton\", which is the pure number that goes in the table. Some quantities have no unit because they are ratios of like quantities: refractive index, strain, the efficiency of a machine written as a fraction, and an angle in radians (a ratio of arc length to radius). Their value is simply a number. You should always write the unit with your final answer to a calculation, because an answer without a unit loses marks."
+    },
+    {
+      "heading": "Standard form, prefixes and converting units",
+      "body": "Physics covers an enormous range of numbers, so you need to be fluent with **standard form** (a number from 1 up to 10, multiplied by a power of ten) and **prefixes**. The ones used at this level are:\n\n- tera T 10¹², giga G 10⁹, mega M 10⁶, kilo k 10³\n- deci d 10⁻¹, centi c 10⁻², milli m 10⁻³\n- micro µ 10⁻⁶, nano n 10⁻⁹, pico p 10⁻¹²\n\nA prefix is part of the unit and is raised to the same power as the unit. So 1 cm² is (10⁻² m)² = 10⁻⁴ m², and 1 cm³ is (10⁻² m)³ = 10⁻⁶ m³. Forgetting to apply the power to the prefix is the most common conversion error. For example, 35 mm² = 35 × (10⁻³)² m² = 35 × 10⁻⁶ m² = 3.5 × 10⁻⁵ m².\n\nOther conversions to know: 1 g cm⁻³ = 10³ kg m⁻³; 1 km h⁻¹ = 1 ÷ 3.6 m s⁻¹, so you divide a speed in km h⁻¹ by 3.6 to get m s⁻¹; 1 kW h = 3.6 × 10⁶ J; 1 eV = 1.60 × 10⁻¹⁹ J; 1 year ≈ 3.16 × 10⁷ s. To convert, write the unit as a product and substitute, which also works for derived units: 1 g cm⁻³ = 10⁻³ kg ÷ 10⁻⁶ m³ = 10³ kg m⁻³.\n\nGive answers to a sensible number of significant figures. A result should not have more significant figures than the least precise value used to calculate it, and three significant figures is usual at this level. Keep extra figures in the calculator until the final step."
+    },
+    {
+      "heading": "Orders of magnitude: how big are things?",
+      "body": "The **order of magnitude** of a quantity is its value rounded to the nearest power of ten. Knowing typical sizes lets you check whether an answer is sensible and lets you estimate when no data are given. Learn a few benchmarks in each category:\n\n- **Length:** radius of a proton about 1 × 10⁻¹⁵ m; diameter of an atom about 1 × 10⁻¹⁰ m; wavelength of visible light about 5 × 10⁻⁷ m; thickness of a human hair about 8 × 10⁻⁵ m; height of a person about 1.7 m; radius of the Earth 6.4 × 10⁶ m; distance from the Earth to the Sun 1.5 × 10¹¹ m; diameter of the Milky Way about 10²¹ m.\n- **Mass:** an electron 9.11 × 10⁻³¹ kg; a proton 1.67 × 10⁻²⁷ kg; an adult about 70 kg; a car about 1 × 10³ kg; the Earth 6.0 × 10²⁴ kg; the Sun 2.0 × 10³⁰ kg.\n- **Time:** one heartbeat about 1 s; a day 8.6 × 10⁴ s; a year 3.2 × 10⁷ s; a human lifetime about 2.5 × 10⁹ s.\n- **Speed:** walking about 1.5 m s⁻¹; a car on a motorway about 30 m s⁻¹; sound in air about 330 m s⁻¹; light 3.00 × 10⁸ m s⁻¹.\n- **Power:** an LED lamp about 10 W; an adult at rest about 100 W; a domestic electric kettle about 2 kW; a power station about 1 GW.\n- **Others:** atmospheric pressure 1.0 × 10⁵ Pa; density of water 1.0 × 10³ kg m⁻³; density of air about 1.2 kg m⁻³; the energy in a chocolate bar about 1 MJ."
+    },
+    {
+      "heading": "Making an estimate",
+      "body": "An estimate is a calculation done with rounded numbers to find the order of magnitude of a quantity. The method is to decide which equation links the quantity to others, estimate each input to one significant figure from what you know, then calculate with simple numbers. State the assumptions you make. The answer will not be exact, and it should not be quoted to more than one or two significant figures.\n\nFor example, to estimate the number of heartbeats in a lifetime, take a pulse of about 70 beats per minute and a lifetime of about 80 years. There are 60 × 24 × 365 ≈ 5.3 × 10⁵ minutes in a year, so a lifetime is about 80 × 5.3 × 10⁵ ≈ 4.2 × 10⁷ minutes. The number of beats is 70 × 4.2 × 10⁷ ≈ 3 × 10⁹, an order of magnitude of 10⁹. Different reasonable inputs give answers within a factor of two or three, and that is good enough.\n\nA second example is the mass of the air in a classroom 8 m long, 6 m wide and 3 m high. The volume is 8 × 6 × 3 = 144 m³. With the density of air as 1.2 kg m⁻³, the mass is about 170 kg, of the order of 10² kg. Many people are surprised that air has a mass of that size."
+    },
+    {
+      "heading": "Using estimates to check your answers",
+      "body": "Estimates are a powerful check on calculations. Before you accept a numerical answer, ask whether it has a sensible size and a sensible unit. A car travelling at 3 × 10⁵ m s⁻¹ would be faster than any spacecraft; a kettle of power 2 MW would blow the fuses; a human of mass 700 kg is impossible. Such results nearly always come from a slip in a power of ten, such as using grams in an equation that needs kilograms, or entering 10⁻³ instead of 10³ on a calculator.\n\nYou can also check the size of an answer by rounding every input to one significant figure and doing the calculation in your head. If the quick answer differs from the calculator by a factor of 10, 100 or 1000, look for a unit conversion that has been missed. A check of this kind takes ten seconds and often finds errors that would otherwise lose several marks."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Converting units and calculating kinetic energy",
+      "problem": "A car of mass 1200 kg travels at 108 km h⁻¹. Convert the speed to m s⁻¹, then calculate the kinetic energy of the car.",
+      "steps": [
+        "108 km h⁻¹ = 108 × 1000 m ÷ 3600 s = 108 ÷ 3.6 = 30 m s⁻¹",
+        "E = ½ × m × v² = ½ × 1200 × 30²",
+        "E = ½ × 1200 × 900 = 5.4 × 10⁵ J"
+      ],
+      "answer": "speed = 30 m s⁻¹; kinetic energy = 5.4 × 10⁵ J"
+    },
+    {
+      "title": "An order-of-magnitude estimate",
+      "problem": "Estimate the number of times a heart beats in a lifetime of 80 years at 70 beats per minute. Give your answer as a power of ten.",
+      "steps": [
+        "Minutes in one year = 60 × 24 × 365 = 5.26 × 10⁵",
+        "Minutes in 80 years = 80 × 5.26 × 10⁵ = 4.2 × 10⁷",
+        "Number of beats = 70 × 4.2 × 10⁷ = 2.9 × 10⁹, which is of the order of 10⁹"
+      ],
+      "answer": "about 3 × 10⁹ beats, of order 10⁹"
+    }
+  ],
+  "mistakes": [
+    "The quantity changes when the unit changes. → The quantity stays the same; only the numerical value changes. 4.5 cm and 0.045 m are the same length.",
+    "1 cm³ = 10⁻² m³. → The prefix is cubed as well: 1 cm³ = (10⁻² m)³ = 10⁻⁶ m³. The same applies to mm², cm² and g cm⁻³.",
+    "Multiply a speed in km h⁻¹ by 3.6 to get m s⁻¹. → Divide by 3.6. A speed of 36 km h⁻¹ is 10 m s⁻¹, which is a smaller number because a metre per second is a bigger unit than a kilometre per hour.",
+    "An estimate has to be accurate to three significant figures. → An estimate is only good to an order of magnitude. Use one significant figure for the inputs and quote the answer to one or two.",
+    "If the calculator gives an answer, it must be right. → Check that its size and unit are sensible. A speed of 3 × 10⁵ m s⁻¹ for a car signals a power-of-ten error."
+  ],
+  "glossary": [
+    {
+      "term": "physical quantity",
+      "definition": "A measurable property, expressed as the product of a numerical value and a unit.",
+      "markScheme": "Say \"numerical value × unit\". A number alone, or a unit alone, is not a quantity."
+    },
+    {
+      "term": "order of magnitude",
+      "definition": "The value of a quantity rounded to the nearest power of ten.",
+      "markScheme": "Give it as a power of ten, such as 10⁹. Giving a precise value with several significant figures is not an order of magnitude."
+    },
+    {
+      "term": "standard form",
+      "definition": "A way of writing a number as a value from 1 up to (but not including) 10, multiplied by a power of ten, such as 3.00 × 10⁸.",
+      "markScheme": "The first number must be at least 1 and less than 10: 30 × 10⁷ is not in standard form."
+    },
+    {
+      "term": "prefix",
+      "definition": "A symbol that multiplies a unit by a power of ten, such as k for 10³, µ for 10⁻⁶ and n for 10⁻⁹.",
+      "markScheme": "A prefix is raised to the same power as the unit: 1 cm² is 10⁻⁴ m²."
+    },
+    {
+      "term": "significant figures",
+      "definition": "The digits in a number that carry meaning about its precision, starting from the first non-zero digit.",
+      "markScheme": "A calculated answer should not have more significant figures than the least precise data used."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-physical-quantities-estimation-01",
+      "type": "mcq",
+      "q": "Which is the best estimate of the mass of an adult human?",
+      "options": [
+        "0.7 kg",
+        "7 kg",
+        "70 kg",
+        "700 kg"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "An adult has a mass of the order of 70 kg, which is about 10² kg. The weight of that mass is around 700 N, which is the quantity students sometimes confuse it with."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-02",
+      "type": "mcq",
+      "q": "A processor has a clock frequency of 3.5 GHz. What is this frequency in hertz?",
+      "options": [
+        "3.5 × 10⁶ Hz",
+        "3.5 × 10⁹ Hz",
+        "3.5 × 10¹² Hz",
+        "3.5 × 10⁻⁹ Hz"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The prefix G (giga) means 10⁹, so 3.5 GHz = 3.5 × 10⁹ Hz. The first option uses the prefix for mega (M), and 10⁻⁹ is the prefix for nano (n)."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-03",
+      "type": "mcq",
+      "q": "Which value is the most reasonable estimate for the power of a domestic electric kettle?",
+      "options": [
+        "2 W",
+        "20 W",
+        "2 MW",
+        "2 kW"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A kettle must heat about a litre of water in a few minutes, which takes a few kilowatts. For example, heating 1 kg of water by 80 K needs about 3.3 × 10⁵ J, and at 2 kW this takes about 170 s. A power of 20 W is typical for a small lamp, and 2 MW is for a factory."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-04",
+      "type": "mcq",
+      "q": "A cross-sectional area of a wire is 35 mm². Which is the area in m²?",
+      "options": [
+        "3.5 × 10⁻² m²",
+        "3.5 × 10⁻⁴ m²",
+        "3.5 × 10⁻⁵ m²",
+        "3.5 × 10⁻⁸ m²"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "1 mm² = (10⁻³ m)² = 10⁻⁶ m², so 35 mm² = 35 × 10⁻⁶ m² = 3.5 × 10⁻⁵ m². The first option uses 10⁻³ without squaring it, the usual slip with area units."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-05",
+      "type": "numeric",
+      "q": "The wavelength of a laser is 450 nm. Express this wavelength in metres. Give your answer in standard form, for example 6.1 × 10⁻⁵ or 6.1e-5.",
+      "answer": 4.5e-07,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "1 nm = 10⁻⁹ m",
+        "450 nm = 450 × 10⁻⁹ m",
+        "450 nm = 4.50 × 10⁻⁷ m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What power of ten does the prefix n stand for?",
+        "Move the decimal point so that the number is between 1 and 10."
+      ],
+      "why": "The prefix n (nano) is 10⁻⁹. Writing 450 × 10⁻⁹ m is correct, but in standard form the number must be between 1 and 10, so it is 4.50 × 10⁻⁷ m."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-06",
+      "type": "numeric",
+      "q": "The density of iron is 7.87 g cm⁻³. Express this density in kg m⁻³.",
+      "answer": 7870.0,
+      "unit": "kg m⁻³",
+      "units": [
+        "kg/m³"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "1 g = 10⁻³ kg and 1 cm³ = 10⁻⁶ m³",
+        "1 g cm⁻³ = 10⁻³ kg ÷ 10⁻⁶ m³ = 10³ kg m⁻³",
+        "7.87 g cm⁻³ = 7.87 × 10³ kg m⁻³ = 7870 kg m⁻³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write 1 g cm⁻³ using kg and m³.",
+        "(10⁻² m)³ = 10⁻⁶ m³."
+      ],
+      "why": "Substitute the SI equivalents of each unit: 1 g = 10⁻³ kg and 1 cm³ = 10⁻⁶ m³. The ratio is 10³, so the number is multiplied by 1000."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-07",
+      "type": "numeric",
+      "q": "A kettle has a power of 2.4 kW. It is switched on for 3.0 minutes. Calculate the energy transferred, in MJ.",
+      "answer": 0.432,
+      "unit": "MJ",
+      "units": [
+        "MJ"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "P = 2.4 kW = 2400 W and t = 3.0 × 60 = 180 s",
+        "E = P × t = 2400 × 180 = 4.32 × 10⁵ J",
+        "E = 4.32 × 10⁵ ÷ 10⁶ = 0.432 MJ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the power to W and the time to seconds.",
+        "1 MJ = 10⁶ J."
+      ],
+      "why": "Convert the power to watts and the time to seconds, then E = P × t gives joules. A megajoule is 10⁶ J, so divide by a million. The answer is 0.432 MJ."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-08",
+      "type": "numeric",
+      "q": "A person's heart beats at 72 beats per minute. Calculate the number of beats in 80 years. (1 year = 3.16 × 10⁷ s.) Give your answer in standard form, for example 4.50 × 10⁸ or 4.50e8.",
+      "answer": 3033600000.0,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "frequency = 72 ÷ 60 = 1.2 beats per second",
+        "time = 80 × 3.16 × 10⁷ = 2.53 × 10⁹ s",
+        "number of beats = 1.2 × 2.53 × 10⁹ = 3.03 × 10⁹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert 72 beats per minute to beats per second.",
+        "Calculate the time in seconds, then multiply the rate by the time."
+      ],
+      "why": "Change the rate to beats per second and the time to seconds, then multiply. The result is of the order of 10⁹, in agreement with the estimate in the lesson."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-09",
+      "type": "short",
+      "q": "Explain what is meant by a physical quantity, using an example to show how the numerical value and unit are related.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A physical quantity is the product of a numerical value and a unit.",
+          "any": [
+            "product",
+            "numerical value",
+            "number and a unit",
+            "number × unit",
+            "number multiplied by",
+            "value × unit",
+            "value and a unit",
+            "number times"
+          ]
+        },
+        {
+          "text": "Example: a length of 4.5 cm is 4.5 × cm, which is also 0.045 m; changing the unit changes the number, but not the quantity.",
+          "any": [
+            "4.5",
+            "0.045",
+            "changing the unit",
+            "same quantity",
+            "number changes",
+            "unit changes",
+            "example",
+            "5.0 m",
+            "length of"
+          ]
+        }
+      ],
+      "model": "A physical quantity is the product of a numerical value and a unit. For example, a length of 4.5 cm is 4.5 multiplied by the centimetre, and it is also 0.045 m. If the unit is changed, the numerical value changes to match, but the quantity, the length, is the same.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give the definition as a product and back it with an example that shows the same quantity in two units. Saying that a quantity \"has a unit\" is not enough."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-10",
+      "type": "short",
+      "q": "A student calculates the kinetic energy of a car of mass 1200 kg travelling at 30 m s⁻¹ as 5.4 × 10⁸ J. Use an estimate to show that this answer is not sensible and suggest the likely slip.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Estimate: E = ½ m v² ≈ ½ × 1000 × 30² ≈ 5 × 10⁵ J (of the order of 10⁵ J).",
+          "any": [
+            "5 × 10⁵",
+            "5e5",
+            "10⁵",
+            "½ m v²",
+            "½mv²",
+            "0.5 × 1000",
+            "450 000",
+            "540 000",
+            "5.4 × 10⁵",
+            "4.5 × 10⁵"
+          ]
+        },
+        {
+          "text": "The student's answer is about 1000 times too big.",
+          "any": [
+            "1000 times",
+            "thousand times",
+            "10³",
+            "factor of 1000",
+            "factor of a thousand",
+            "three orders",
+            "too big",
+            "too large",
+            "too high"
+          ]
+        },
+        {
+          "text": "The likely slip is using the mass in grams (1.2 × 10⁶ g) instead of kilograms in the equation.",
+          "any": [
+            "grams",
+            "kilograms",
+            "in g",
+            "not converted",
+            "unit conversion",
+            "forgot to convert",
+            "g instead of kg",
+            "g rather than kg"
+          ]
+        }
+      ],
+      "model": "A quick estimate gives ½ × 1000 × 30² ≈ 5 × 10⁵ J. The student's answer of 5.4 × 10⁸ J is about 1000 times too large. The likely slip is using the mass in grams (1.2 × 10⁶ g) instead of kilograms, which makes the answer a thousand times too big.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A factor of exactly 1000 is a clue to a missed prefix or unit conversion. Credit is given for the estimate, the comparison and the diagnosis."
+    },
+    {
+      "id": "phy-as-physical-quantities-estimation-11",
+      "type": "short",
+      "q": "Estimate, to the nearest order of magnitude, the number of atoms in a straight line 1 mm long. Take the diameter of an atom as about 1 × 10⁻¹⁰ m. Show your working.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Convert the length to metres: 1 mm = 1 × 10⁻³ m.",
+          "any": [
+            "10⁻³",
+            "10-3",
+            "0.001",
+            "1 × 10⁻³",
+            "1e-3",
+            "10^-3"
+          ]
+        },
+        {
+          "text": "Divide by the diameter: 10⁻³ ÷ 10⁻¹⁰ = 10⁷ atoms.",
+          "any": [
+            "10⁷",
+            "10^7",
+            "1e7",
+            "ten million",
+            "10 million",
+            "10 000 000",
+            "10000000",
+            "1 × 10⁷"
+          ]
+        }
+      ],
+      "model": "The length is 1 mm = 1 × 10⁻³ m. The number of atoms = length ÷ diameter = 10⁻³ ÷ 10⁻¹⁰ = 10⁷, so the order of magnitude is 10⁷ atoms.",
+      "command": "estimate",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Convert to SI units first, then divide. The powers of ten subtract: −3 − (−10) = 7. An answer without the conversion of mm to m would be 10 orders of magnitude out."
+    }
+  ]
+}

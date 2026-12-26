@@ -1,0 +1,377 @@
+{
+  "id": "a2-arenes",
+  "title": "Benzene and electrophilic substitution",
+  "level": "a2",
+  "summary": "Explain the delocalised structure of benzene using bond lengths and enthalpy data, and describe the mechanisms and conditions of nitration, halogenation, Friedel-Crafts and sulfonation.",
+  "sections": [
+    {
+      "heading": "The structure of benzene and the evidence for delocalisation",
+      "body": "Benzene, C₆H₆, is a flat, regular hexagon of six carbon atoms, each bonded to one hydrogen. Every carbon uses three σ bonds (to two carbons and one hydrogen) with bond angles of 120°. That leaves each carbon with one p orbital, at right angles to the plane of the ring, holding one electron. The six p orbitals overlap sideways around the whole ring, forming a ring of **delocalised π electron density** above and below the plane of the carbon atoms. The six π electrons belong to the ring as a whole, not to particular pairs of carbons. This is why benzene is drawn as a hexagon with a circle, and why Kekulé's structure of three fixed double bonds alternating with single bonds is only a convenient approximation.\n\nThe main evidence:\n\n- **Bond lengths.** X-ray diffraction shows that all six carbon–carbon bonds are the same length, 0.140 nm. This lies between the C–C single bond (0.154 nm) and the C=C double bond (0.134 nm). A Kekulé structure would have three long bonds and three short ones.\n- **Isomers.** Kekulé's structure predicts two different 1,2-dibromobenzenes (Br atoms on carbons joined by a single bond or by a double bond). Only one has ever been found.\n- **Chemical reactivity.** Benzene does not decolourise bromine water and does not give the addition reactions of a C=C double bond. It reacts by substitution, which keeps the ring intact.\n- **Enthalpy of hydrogenation**, described in the next section, shows that benzene is much more stable than the Kekulé structure would be."
+    },
+    {
+      "heading": "Stability: enthalpy of hydrogenation and why benzene substitutes instead of adding",
+      "body": "When one mole of cyclohexene (one C=C) is hydrogenated to cyclohexane, ΔH = −120 kJ mol⁻¹. A hypothetical cyclohexa-1,3,5-triene with three separate C=C bonds would release three times this when hydrogenated: 3 × (−120) = −360 kJ mol⁻¹. The measured value for benzene is only **−208 kJ mol⁻¹**.\n\nBenzene releases 360 − 208 = **152 kJ mol⁻¹** less energy than the Kekulé model predicts, so it is 152 kJ mol⁻¹ more stable than three isolated double bonds would be. This extra stability is the **delocalisation energy** (or stabilisation energy). It arises because spreading six π electrons over the whole ring lowers the energy compared with keeping them in three localised pairs.\n\nThis stability decides how benzene reacts. An electron-rich π cloud attracts **electrophiles**. If an electrophile added across the ring, as it does to an alkene, the delocalised system would be destroyed and the 152 kJ mol⁻¹ would be lost. Instead the electrophile replaces a hydrogen atom and the delocalised ring is kept. So benzene undergoes **electrophilic substitution**, not addition.\n\nBenzene is also less reactive towards electrophiles than an alkene. In an alkene the π electron density is concentrated between two carbon atoms and can polarise a bromine molecule strongly enough for it to react in the cold. In benzene the same six electrons are spread around six carbons, so the density at any one point is lower and bromine is not polarised enough. A stronger electrophile, or a catalyst that makes one, is needed."
+    },
+    {
+      "heading": "The general mechanism of electrophilic substitution",
+      "body": "All electrophilic substitutions of benzene follow the same two-step pattern, where E⁺ stands for the electrophile.\n\n- **Step 1 (slow, rate-determining).** Two electrons from the delocalised π system form a σ bond to the electrophile. The ring is left with a **positively charged intermediate**. The carbon bonded to E now has four σ bonds (it is sp³, with H and E on it) and the delocalised system is shortened to four π electrons spread over the other five carbons. The intermediate is drawn as a horseshoe-shaped partial circle with a + inside, covering the five carbons, with H and E on the sp³ carbon.\n- **Step 2 (fast).** A base removes H⁺ from the sp³ carbon. The two electrons from the C–H bond return to the ring and the full delocalised system of six π electrons is restored. The product is the substituted benzene.\n\nStep 1 is the slow step because it breaks up the stable delocalised ring. The base in step 2 is usually the anion produced when the electrophile was generated (HSO₄⁻, AlCl₄⁻ or FeBr₄⁻). It takes H⁺ and so regenerates the catalyst: for example H⁺ + AlCl₄⁻ → AlCl₃ + HCl.\n\nIn exams, mark the curly arrow from the middle of the ring (the π electrons, not a single carbon) to E⁺, draw the intermediate with the broken ring and a + inside, and draw the second curly arrow from the C–H bond into the ring."
+    },
+    {
+      "heading": "Nitration and halogenation",
+      "body": "**Nitration** uses a mixture of concentrated nitric acid and concentrated sulfuric acid (the nitrating mixture) at about 50 °C, kept below 55 °C. Sulfuric acid is the stronger acid, so it protonates nitric acid, which then loses water to form the **nitronium ion**, the electrophile:\n\nHNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻\n\nThe NO₂⁺ is attacked by the π electrons and nitrobenzene forms: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O. The H⁺ lost in step 2 combines with HSO₄⁻, so sulfuric acid is a catalyst. The temperature is limited because nitrobenzene can be nitrated again at higher temperatures, giving 1,3-dinitrobenzene.\n\n**Halogenation** needs the halogen and a **halogen carrier**: anhydrous aluminium chloride or iron(III) chloride for chlorination, anhydrous iron(III) bromide or aluminium bromide for bromination. Iron filings are often used, since they react with bromine to form FeBr₃. The carrier is a Lewis acid: it accepts a lone pair from the halogen molecule, which polarises it, or removes Br⁻ from it to leave Br⁺ as the electrophile: Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻. After the π electrons attack Br⁺, FeBr₄⁻ takes the H⁺ and FeBr₃ is regenerated, so it is a catalyst: C₆H₆ + Br₂ → C₆H₅Br + HBr. The conditions are room temperature and anhydrous (dry), because water destroys the carrier.\n\nContrast this with cyclohexene, which decolourises bromine water at room temperature with no catalyst. Benzene needs the carrier because its π electrons are less available to polarise Br₂."
+    },
+    {
+      "heading": "Friedel–Crafts alkylation and acylation",
+      "body": "Friedel–Crafts reactions make a new carbon–carbon bond to the ring. Both need **anhydrous aluminium chloride** as the catalyst, in dry conditions and with warming or heating under reflux, because AlCl₃ reacts violently with water and would be destroyed.\n\n**Alkylation** uses a halogenoalkane. AlCl₃ accepts a chloride ion from it, generating a carbocation as the electrophile:\n\nCH₃CH₂Cl + AlCl₃ → CH₃CH₂⁺ + AlCl₄⁻\n\nThe π electrons attack CH₃CH₂⁺ and the usual two-step mechanism follows, giving ethylbenzene, C₆H₅CH₂CH₃, and HCl. AlCl₄⁻ takes the H⁺ and regenerates AlCl₃. A drawback is that an alkyl group donates electrons to the ring, so the product is more reactive than benzene and further alkylation occurs. This **polysubstitution** gives a mixture and lowers the yield of the product wanted.\n\n**Acylation** uses an acyl chloride, such as ethanoyl chloride. AlCl₃ removes Cl⁻ to give an acylium ion:\n\nCH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻\n\nThe product is phenylethanone, C₆H₅COCH₃, a ketone. The C=O group withdraws electrons from the ring, making it less reactive than benzene, so a second acyl group does not add and acylation stops cleanly after one substitution. An acid anhydride can be used in place of the acyl chloride.\n\nAcylation is therefore the cleaner way to attach a carbon chain, and the C=O group can afterwards be reduced if an alkyl group is wanted."
+    },
+    {
+      "heading": "Sulfonation and a summary of benzene reactions",
+      "body": "**Sulfonation** replaces a hydrogen by SO₃H. Benzene is heated under reflux with concentrated sulfuric acid, or warmed with fuming sulfuric acid (oleum, which contains dissolved SO₃). The electrophile is sulfur trioxide, SO₃, in which sulfur is strongly δ+ because it is bonded to three oxygen atoms. The product is benzenesulfonic acid, C₆H₅SO₃H. Sulfonation is reversible: heating the sulfonic acid with dilute acid or steam removes the SO₃H group. Sulfonic acid derivatives are used in detergents and dyes.\n\nSummary of the electrophilic substitution reactions of benzene:\n\n- Nitration: conc. HNO₃ with conc. H₂SO₄, about 50 °C; electrophile NO₂⁺; gives nitrobenzene.\n- Bromination: Br₂ with anhydrous FeBr₃ (or AlBr₃), room temperature; electrophile Br⁺ (or a polarised Br₂–FeBr₃ complex); gives bromobenzene.\n- Chlorination: Cl₂ with anhydrous AlCl₃ or FeCl₃; gives chlorobenzene.\n- Friedel–Crafts alkylation: RCl with anhydrous AlCl₃; electrophile R⁺; gives an alkylbenzene (polysubstitution is a problem).\n- Friedel–Crafts acylation: RCOCl with anhydrous AlCl₃; electrophile RCO⁺; gives a phenyl ketone.\n- Sulfonation: conc. H₂SO₄ under reflux, or oleum; electrophile SO₃; gives benzenesulfonic acid.\n\nIn every case the delocalised ring is retained, and H⁺ is lost in the final step."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calculating the delocalisation energy",
+      "problem": "ΔH of hydrogenation of cyclohexene to cyclohexane is −120 kJ mol⁻¹. ΔH of hydrogenation of benzene to cyclohexane is −208 kJ mol⁻¹. Calculate the delocalisation energy of benzene and explain what it shows.",
+      "steps": [
+        "Hypothetical cyclohexa-1,3,5-triene has three C=C bonds: 3 × (−120) = −360 kJ mol⁻¹.",
+        "Actual benzene value: −208 kJ mol⁻¹.",
+        "Difference = −208 − (−360) = +152 kJ mol⁻¹: benzene releases 152 kJ mol⁻¹ less energy than expected.",
+        "So benzene is 152 kJ mol⁻¹ more stable than the Kekulé structure, which is the delocalisation energy. It shows that the π electrons are delocalised, not held in three separate double bonds."
+      ],
+      "answer": "152 kJ mol⁻¹ (benzene is more stable than the Kekulé structure)"
+    },
+    {
+      "title": "Nitration of benzene, step by step",
+      "problem": "Describe the mechanism of the nitration of benzene, including the formation of the electrophile.",
+      "steps": [
+        "Electrophile formation: HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻ (H₂SO₄ is the stronger acid and protonates HNO₃, which loses water).",
+        "Curly arrow 1: from the delocalised π ring to the N of NO₂⁺. A new C–N σ bond forms.",
+        "Intermediate: positively charged, the delocalisation is partial over five carbons (a horseshoe with +), and the carbon attached to NO₂ also has an H (sp³).",
+        "Curly arrow 2: from the C–H bond back into the ring, as H⁺ is released. The full delocalised ring is restored.",
+        "H⁺ + HSO₄⁻ → H₂SO₄, so the sulfuric acid is regenerated. The product is nitrobenzene, C₆H₅NO₂."
+      ],
+      "answer": "Electrophilic substitution giving nitrobenzene; NO₂⁺ is the electrophile"
+    },
+    {
+      "title": "Choosing a Friedel–Crafts reagent",
+      "problem": "Suggest reagents for converting benzene into 1-phenylpropan-1-one, C₆H₅COCH₂CH₃, and give the electrophile.",
+      "steps": [
+        "The product is a phenyl ketone, so an acylation is needed, not an alkylation.",
+        "Use propanoyl chloride, CH₃CH₂COCl, with anhydrous aluminium chloride, in dry conditions and warmed.",
+        "AlCl₃ removes Cl⁻: CH₃CH₂COCl + AlCl₃ → CH₃CH₂CO⁺ + AlCl₄⁻. The electrophile is the acylium ion CH₃CH₂CO⁺.",
+        "Attack by the π electrons, then loss of H⁺ to AlCl₄⁻, gives the ketone, HCl and regenerated AlCl₃."
+      ],
+      "answer": "CH₃CH₂COCl with anhydrous AlCl₃; electrophile CH₃CH₂CO⁺"
+    }
+  ],
+  "mistakes": [
+    "Treating benzene as three ordinary C=C bonds, so expecting it to decolourise bromine water. → The six π electrons are delocalised over the ring, so benzene has no localised double bonds. It does not decolourise bromine water and reacts by substitution, not addition.",
+    "Explaining the stability of benzene by 'alternating double and single bonds'. → The evidence is that all C–C bonds have the same length (0.140 nm), between single and double bonds, and the enthalpy of hydrogenation is 152 kJ mol⁻¹ less exothermic than for three isolated C=C bonds.",
+    "Saying HNO₃ is the electrophile in nitration, or leaving out the sulfuric acid. → The electrophile is NO₂⁺, formed when H₂SO₄ protonates HNO₃. H₂SO₄ is regenerated, so it is a catalyst.",
+    "Using plain bromine (or bromine water) on benzene, or UV light, to make bromobenzene. → Electrophilic substitution of benzene needs Br₂ with an anhydrous halogen carrier such as FeBr₃, at room temperature.",
+    "Drawing the intermediate with a complete circle and a charge outside it, or putting the charge on one carbon. → The intermediate has a partial ring covering five carbons with a + inside, and H and E on the sp³ carbon.",
+    "Using aqueous or damp conditions for Friedel–Crafts reactions. → AlCl₃ reacts with water, so the reactants, solvent and apparatus must be dry (anhydrous)."
+  ],
+  "glossary": [
+    {
+      "term": "delocalised π system",
+      "definition": "A set of π electrons shared over three or more atoms, as in benzene, where six electrons spread over the six carbon atoms of the ring.",
+      "markScheme": "Say the π electrons are 'spread over (shared by) all six carbons', formed by sideways overlap of p orbitals above and below the plane of the ring. 'Free electrons' is not accepted."
+    },
+    {
+      "term": "electrophile",
+      "definition": "A species that accepts a pair of electrons from another species to form a covalent bond; it is attracted to regions of high electron density.",
+      "markScheme": "Use 'electron pair acceptor'. 'Electron-loving' alone is too vague."
+    },
+    {
+      "term": "electrophilic substitution",
+      "definition": "A reaction in which an electrophile replaces a hydrogen atom on an aromatic ring while the delocalised ring is kept.",
+      "markScheme": "Mention attack by an electrophile and replacement of H on the ring. In benzene, the ring is retained, which explains why substitution happens instead of addition."
+    },
+    {
+      "term": "halogen carrier",
+      "definition": "A Lewis acid catalyst such as anhydrous FeBr₃ or AlCl₃, which helps a halogen molecule to act as an electrophile.",
+      "markScheme": "Say it generates the electrophile (polarises the halogen or forms Br⁺) and is regenerated at the end. It must be anhydrous."
+    },
+    {
+      "term": "delocalisation (stabilisation) energy",
+      "definition": "The extra stability of benzene compared with the hypothetical cyclohexa-1,3,5-triene, about 152 kJ mol⁻¹, found from enthalpies of hydrogenation.",
+      "markScheme": "Quote it as the difference between the predicted (−360) and measured (−208 kJ mol⁻¹) enthalpy of hydrogenation, with a positive 152 kJ mol⁻¹ for stability."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-arenes-01",
+      "type": "mcq",
+      "q": "Which observation is direct evidence that benzene does not contain alternating single and double carbon–carbon bonds?",
+      "options": [
+        "Benzene burns with a smoky flame",
+        "All six carbon–carbon bonds have the same length, between that of C–C and C=C",
+        "Benzene has the molecular formula C₆H₆",
+        "Benzene is a colourless liquid at room temperature"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "X-ray diffraction shows six equal bonds of 0.140 nm. A Kekulé structure would give three long bonds and three short bonds. The smoky flame is caused by the high proportion of carbon in the molecule, and neither it nor the formula says anything about bond lengths."
+    },
+    {
+      "id": "a2-arenes-02",
+      "type": "numeric",
+      "q": "The enthalpy change of hydrogenation of cyclohexene to cyclohexane is −120 kJ mol⁻¹. The enthalpy change of hydrogenation of benzene to cyclohexane is −208 kJ mol⁻¹. Calculate the delocalisation energy of benzene, as a positive number in kJ mol⁻¹.",
+      "answer": 152,
+      "unit": "kJ mol⁻¹",
+      "units": [
+        "kj/mol",
+        "kj mol-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Predicted ΔH for cyclohexa-1,3,5-triene = 3 × (−120) = −360 kJ mol⁻¹",
+        "Measured ΔH for benzene = −208 kJ mol⁻¹",
+        "Delocalisation energy = 360 − 208 = 152 kJ mol⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Three isolated C=C bonds would release −360 kJ mol⁻¹. Benzene releases only −208, so it was already 152 kJ mol⁻¹ more stable. Using 2 × (−120) or subtracting −120 gives the wrong answer, a slip made when the three double bonds are forgotten.",
+      "hints": [
+        "How many C=C bonds does the Kekulé structure have?",
+        "Subtract the real value from the predicted value."
+      ]
+    },
+    {
+      "id": "a2-arenes-03",
+      "type": "mcq",
+      "q": "What is the electrophile in the nitration of benzene with a mixture of concentrated nitric and concentrated sulfuric acids, and how is it formed?",
+      "options": [
+        "NO₂⁻, formed when nitric acid loses H⁺ to sulfuric acid",
+        "NO₂⁺, formed when nitric acid is protonated by sulfuric acid and loses water",
+        "HNO₃, which is already electron deficient and needs no activation",
+        "NO₂⁺, formed when nitric acid reacts directly with the benzene ring"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Sulfuric acid is the stronger acid, so it protonates HNO₃, which loses H₂O to form NO₂⁺ (the nitronium ion). The other positive option misses the role of sulfuric acid, and an anion such as NO₂⁻ could not attack an electron-rich ring."
+    },
+    {
+      "id": "a2-arenes-04",
+      "type": "mcq",
+      "q": "Which conditions convert benzene into bromobenzene?",
+      "options": [
+        "Bromine water at room temperature",
+        "Bromine in tetrachloromethane in UV light",
+        "Bromine with anhydrous iron(III) bromide at room temperature",
+        "Hydrogen bromide with concentrated sulfuric acid under reflux"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Bromine with a halogen carrier (FeBr₃, or iron filings that form it) gives electrophilic substitution. Bromine water does not react with benzene, and UV light would start free-radical reactions, which suit alkanes and side chains rather than the ring. HBr is not an electrophilic brominating agent for an aromatic ring."
+    },
+    {
+      "id": "a2-arenes-05",
+      "type": "short",
+      "q": "Benzene is attacked by electrophiles but reacts mostly by substitution rather than addition. Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Benzene has a high electron density (a delocalised π system) above and below the ring, which attracts electrophiles.",
+          "any": [
+            "electron density",
+            "delocalised",
+            "π electrons",
+            "pi electrons",
+            "electron-rich",
+            "attracts"
+          ]
+        },
+        {
+          "text": "Addition would destroy the delocalised π system, losing the delocalisation (stabilisation) energy.",
+          "any": [
+            "destroy",
+            "lose",
+            "stabilis",
+            "delocalisation energy",
+            "break the delocalised",
+            "stable"
+          ]
+        },
+        {
+          "text": "Substitution replaces H and keeps the delocalised ring, so the product remains stable.",
+          "any": [
+            "keeps",
+            "retain",
+            "preserve",
+            "maintain",
+            "remains",
+            "restore"
+          ]
+        }
+      ],
+      "model": "The delocalised π electrons above and below the ring attract electrophiles. If the electrophile added across the ring, the delocalised system would be lost, along with the delocalisation energy of about 152 kJ mol⁻¹. Substitution replaces a hydrogen atom and keeps the stable delocalised ring in the product.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link three ideas: the π cloud attracts electrophiles, addition would lose the stability, and substitution keeps it. 'Benzene is stable' on its own, without saying what would be lost, earns little.",
+      "hints": [
+        "What would happen to the delocalised ring if an electrophile added across it?"
+      ]
+    },
+    {
+      "id": "a2-arenes-06",
+      "type": "short",
+      "q": "Describe the mechanism of the nitration of benzene using concentrated nitric acid and concentrated sulfuric acid, including the formation of the electrophile. You may describe the curly arrows in words.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Equation or description showing NO₂⁺ formed: HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻ (or HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O).",
+          "any": [
+            "no₂⁺",
+            "nitronium",
+            "hno₃ + h₂so₄"
+          ]
+        },
+        {
+          "text": "An electron pair from the delocalised π ring is donated to NO₂⁺ (curly arrow from the ring to N), forming a C–N bond.",
+          "any": [
+            "electron pair",
+            "curly arrow",
+            "from the ring",
+            "π electrons",
+            "pi electrons",
+            "attacks"
+          ]
+        },
+        {
+          "text": "This gives a positively charged intermediate in which the delocalisation is partly broken (the carbon bonded to NO₂ also has an H).",
+          "any": [
+            "intermediate",
+            "partial",
+            "positive",
+            "five carbons",
+            "horseshoe"
+          ]
+        },
+        {
+          "text": "H⁺ is lost from the carbon (C–H electrons return to the ring), restoring the delocalised ring; H⁺ reacts with HSO₄⁻ to regenerate H₂SO₄.",
+          "any": [
+            "lost",
+            "h⁺",
+            "regenerat",
+            "restor",
+            "catalyst"
+          ]
+        }
+      ],
+      "model": "Nitric acid is protonated by sulfuric acid and loses water to give the electrophile NO₂⁺ (HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻). An electron pair from the delocalised π system forms a bond to the nitrogen of NO₂⁺. The positively charged intermediate has partly broken delocalisation. H⁺ is then lost from the carbon bonded to NO₂, restoring the ring, and it combines with HSO₄⁻ to regenerate sulfuric acid.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Four marks: the electrophile with its equation, the first curly arrow from the ring, the intermediate and the loss of H⁺. The common loss is showing HNO₃ itself attacking the ring.",
+      "hints": [
+        "How does the electrophile form?",
+        "Where does the first curly arrow start?"
+      ]
+    },
+    {
+      "id": "a2-arenes-07",
+      "type": "mcq",
+      "q": "What is the role of anhydrous aluminium chloride in the reaction of benzene with ethanoyl chloride?",
+      "options": [
+        "It removes H⁺ from the benzene ring so that it becomes a nucleophile",
+        "It accepts a chloride ion from ethanoyl chloride, generating the CH₃CO⁺ electrophile",
+        "It acts as an oxidising agent, converting the ring into a ketone",
+        "It donates a lone pair to the carbonyl carbon, making it more electron rich"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "AlCl₃ is a Lewis acid (an electron pair acceptor): it takes Cl⁻ from CH₃COCl, forming AlCl₄⁻ and the acylium ion CH₃CO⁺, which is the electrophile. Benzene already supplies the electrons, so no base is needed at the start, and the catalyst makes the carbonyl carbon more positive, not more electron rich."
+    },
+    {
+      "id": "a2-arenes-08",
+      "type": "mcq",
+      "q": "Which reagents convert benzene into phenylethanone, C₆H₅COCH₃?",
+      "options": [
+        "Chloroethane and anhydrous aluminium chloride",
+        "Ethanoic acid and concentrated sulfuric acid",
+        "Ethanoyl chloride and anhydrous aluminium chloride",
+        "Ethanal and iron(III) chloride"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A Friedel–Crafts acylation with CH₃COCl and anhydrous AlCl₃ attaches the CH₃CO group. Chloroethane and AlCl₃ would be an alkylation giving ethylbenzene, the tempting alternative. Ethanoic acid is not electrophilic enough and ethanal does not take part in Friedel–Crafts substitution."
+    },
+    {
+      "id": "a2-arenes-09",
+      "type": "mcq",
+      "q": "Friedel–Crafts alkylation of benzene often gives a mixture of products with more than one alkyl group, but Friedel–Crafts acylation gives only monosubstitution. Which statement explains this?",
+      "options": [
+        "Alkyl groups withdraw electrons from the ring but acyl groups donate them",
+        "The alkyl group makes the ring more reactive than benzene, but the acyl group makes it less reactive",
+        "AlCl₃ is regenerated in acylation but is used up in alkylation",
+        "Acylation uses a different type of mechanism that does not involve an electrophile"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "An alkyl group donates electron density, so the product is more reactive than benzene and is attacked again. The C=O of the acyl group withdraws electron density, so the product is less reactive and the reaction stops. The first option reverses the effects. AlCl₃ is regenerated in both reactions, and both are electrophilic substitutions."
+    },
+    {
+      "id": "a2-arenes-10",
+      "type": "numeric",
+      "q": "In an experiment, 7.80 g of benzene is converted into nitrobenzene using a nitrating mixture. The mass of pure nitrobenzene isolated is 9.20 g. Calculate the percentage yield. (Ar: H = 1.0, C = 12.0, N = 14.0, O = 16.0)",
+      "answer": 74.797,
+      "unit": "%",
+      "units": [
+        "%",
+        "percent"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of C₆H₆ = 6 × 12.0 + 6 × 1.0 = 78.0; Mr of C₆H₅NO₂ = 72.0 + 5.0 + 14.0 + 32.0 = 123.0",
+        "Moles of benzene = 7.80 ÷ 78.0 = 0.100 mol; moles of nitrobenzene possible = 0.100 mol (1:1)",
+        "Theoretical mass = 0.100 × 123.0 = 12.3 g",
+        "Yield = 9.20 ÷ 12.3 × 100 = 74.8 %"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The mole ratio is 1 : 1, so the theoretical yield is 12.3 g and the percentage yield is 74.8 %. Dividing 9.20 by 7.80 (mass of reactant) is the usual slip: compare masses of product only.",
+      "hints": [
+        "Work out the theoretical mass of nitrobenzene first.",
+        "Percentage yield = actual ÷ theoretical × 100."
+      ]
+    },
+    {
+      "id": "a2-arenes-11",
+      "type": "mcq",
+      "q": "A Kekulé structure for benzene, with alternate single and double bonds, would predict how many different isomers of 1,2-dibromobenzene? What is found by experiment?",
+      "options": [
+        "Two isomers predicted, one found",
+        "One isomer predicted, one found",
+        "Two isomers predicted, two found",
+        "Three isomers predicted, three found"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a Kekulé structure the two carbons carrying the Br atoms could be joined by a C=C bond or by a C–C bond, giving two different isomers. Only one 1,2-dibromobenzene exists, which supports the delocalised structure with identical bonds. Three isomers is the number of dibromobenzenes in total (1,2-, 1,3- and 1,4-), a different question."
+    }
+  ]
+}

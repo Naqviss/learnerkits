@@ -1,0 +1,432 @@
+{
+  "id": "phy-as-stress-strain-young-modulus",
+  "title": "Stress, strain and the Young modulus",
+  "level": "as",
+  "summary": "Use Hooke's law, stress, strain and the Young modulus to analyse tensile and compressive deformation, read stress–strain graphs for ductile, brittle and polymeric materials, and describe how to measure E for a wire.",
+  "sections": [
+    {
+      "heading": "Tensile and compressive forces, elastic and plastic behaviour",
+      "body": "A **tensile** force stretches an object and a **compressive** force squashes it. If the object returns to its original size and shape when the force is removed, the deformation is **elastic**. If it does not, and some of the change remains, the deformation is **plastic**. A metal wire that carries a small load stretches elastically. Overload it, and it takes up a permanent extension, so that it is longer after the load has been taken off. A force that stretches a wire has to be applied at both ends, equal and opposite, or the wire would accelerate rather than stretch.\n\nThe word elastic describes what happens when the load is removed, not how far the object stretches. A steel spring is elastic, and so is a rubber band, but a rubber band stretches much further for the same force."
+    },
+    {
+      "heading": "Hooke's law and the spring constant",
+      "body": "**Hooke's law** states that the extension of a spring or wire is directly proportional to the force applied, provided that the limit of proportionality is not exceeded:\n\n**F = kx**\n\nHere x is the extension, the increase in length, not the total length, and k is the **spring constant**, the force per unit extension, measured in N m⁻¹. A stiff spring has a large k. The graph of force against extension is a straight line through the origin, with gradient k, up to the limit of proportionality. Beyond this point the line curves, since the extension is growing faster than the force. The **elastic limit** is the greatest force, or stress, that can be applied without leaving a permanent extension. It is usually close to, and often slightly beyond, the limit of proportionality.\n\nA spring that is compressed by x obeys F = kx in the same way, with the force acting the other way. Rubber is elastic but not proportional: it returns to its original length, but its force–extension graph is curved."
+    },
+    {
+      "heading": "Stress and strain",
+      "body": "A thick wire needs more force than a thin wire to stretch by the same amount, and a long wire stretches more than a short one. To compare materials rather than particular samples, we use stress and strain. **Stress** is the force per unit cross-sectional area:\n\n**σ = F ÷ A**\n\nIts unit is the pascal (Pa), which is N m⁻². The area A is the cross-section at right angles to the force; for a wire of diameter d it is A = πd² ÷ 4. Convert areas before you start: 1 mm² = 10⁻⁶ m².\n\n**Strain** is the extension per unit original length:\n\n**ε = ΔL ÷ L**\n\nIt is a ratio of two lengths, so it has no unit, and it is sometimes given as a percentage. A wire of original length 2.0 m that extends by 1.0 mm has a strain of 0.0010 ÷ 2.0 = 5.0 × 10⁻⁴, or 0.05 %. Use the original length, not the stretched length. The advantage of stress and strain is that a short, thin wire and a long, thick wire of the same material follow the same stress–strain graph."
+    },
+    {
+      "heading": "The Young modulus",
+      "body": "The **Young modulus** E of a material is the ratio of stress to strain, for stresses below the limit of proportionality:\n\n**E = σ ÷ ε = (F ÷ A) ÷ (ΔL ÷ L) = FL ÷ AΔL**\n\nIts unit is the pascal, as strain has no unit. It is a property of the material, not of a particular sample, and it measures stiffness: a material with a high Young modulus needs a large stress to produce a given strain. On a graph of stress against strain, E is the gradient of the straight part. Typical values are about 2 × 10¹¹ Pa for steel, 1.2 × 10¹¹ Pa for copper, 7 × 10¹⁰ Pa for aluminium and glass and 10⁷ to 10⁸ Pa for rubber.\n\nRearranging gives the extension of a wire, ΔL = FL ÷ EA. The extension is proportional to the force and to the original length, and inversely proportional to the area and the Young modulus. Because A is proportional to d², halving the diameter makes the extension four times larger. Comparing F = kx with F = (EA ÷ L)ΔL shows that the spring constant of a wire is k = EA ÷ L.\n\nStiff and strong are not the same thing. Stiffness is a high Young modulus, and strength is the ability to stand a large stress before breaking. Glass is stiff but weak in tension, and rubber is the opposite: it is not stiff, but it can be strained a long way without breaking."
+    },
+    {
+      "heading": "Stress–strain graphs: ductile, brittle and polymeric materials",
+      "body": "On the stress–strain graph of a ductile metal, such as copper, the line is straight from the origin up to the limit of proportionality, where Hooke's law stops being obeyed. Just beyond is the elastic limit. At the yield point the material begins to deform plastically, and the strain increases greatly for little extra stress. The stress then rises to a maximum, the **ultimate tensile stress** (UTS), the greatest stress that the material can withstand. After this the wire narrows at one place (necking), the force needed falls and the wire breaks. If a wire is unloaded from the plastic region, the line drawn on the graph is parallel to the original straight line, and a permanent strain is left. Ductile materials have a large plastic region and can be drawn into wires.\n\nA **brittle** material, such as glass, ceramics or cast iron, breaks with little or no plastic deformation: the graph is almost a straight line up to the point where the material suddenly fractures, often at a tiny flaw. **Polymeric** materials behave differently. Rubber stretches elastically to several times its length, but the graph is curved. The loading and unloading curves are not the same, and the area between them represents the energy dissipated as thermal energy in each cycle, which is called hysteresis. Polythene extends plastically at a nearly constant stress once past its yield.\n\nThe area under a force–extension graph is the work done, which is stored as **elastic strain energy** if the material behaves elastically. For a straight-line graph it is ½Fx = ½kx². The area under a stress–strain graph is the energy stored per unit volume, which is ½σε in the linear region."
+    },
+    {
+      "heading": "Measuring the Young modulus of a wire",
+      "body": "A standard method uses a long thin wire, about 2 m, fixed to a clamp at the top of a bench and hung with a weight hanger so that it is vertical, or run horizontally over a pulley. Measure the original length L from the clamp to a marker on the wire with a metre rule. Measure the diameter with a micrometer at several places along the wire and in two perpendicular directions, take the mean, and calculate A = πd² ÷ 4. Add masses in equal steps and record the extension at each step by reading the position of the marker on a scale, then remove the masses in turn to check that the wire returns to its original length. A graph of force against extension is a straight line through the origin with a gradient of EA ÷ L, so E = gradient × L ÷ A. Alternatively, plot stress against strain and take the gradient.\n\nThe wire is long so that the extension, which is small, is large enough to measure with a small percentage uncertainty, and it is thin so that a modest load gives a large stress. The greatest percentage uncertainty is normally in the diameter, since A depends on d² and the percentage uncertainty in A is twice that in d. Measuring the diameter at several places averages out variations in the wire. For safety, wear eye protection and put a box of sand under the masses in case the wire snaps."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Extension of a steel wire under load",
+      "problem": "A steel wire of length 2.50 m and diameter 0.80 mm carries a tension of 50 N. The Young modulus of steel is 2.0 × 10¹¹ Pa. Calculate the stress, the strain and the extension of the wire.",
+      "steps": [
+        "Radius = 0.40 mm = 4.0 × 10⁻⁴ m, so A = πr² = π × (4.0 × 10⁻⁴)² = 5.03 × 10⁻⁷ m²",
+        "Stress σ = F ÷ A = 50 ÷ (5.03 × 10⁻⁷) = 9.95 × 10⁷ Pa",
+        "Strain ε = σ ÷ E = 9.95 × 10⁷ ÷ (2.0 × 10¹¹) = 4.97 × 10⁻⁴",
+        "Extension ΔL = ε × L = 4.97 × 10⁻⁴ × 2.50 = 1.24 × 10⁻³ m",
+        "The extension is about 1.2 mm, which is too small to see without a scale, which is why a long wire is used."
+      ],
+      "answer": "stress 9.95 × 10⁷ Pa, strain 4.97 × 10⁻⁴, extension 1.24 mm"
+    },
+    {
+      "title": "Young modulus from a force–extension graph",
+      "problem": "A wire of original length 2.00 m and diameter 0.50 mm is loaded. The graph of force against extension is a straight line through the origin, with a gradient of 1.20 × 10⁴ N m⁻¹ up to the limit of proportionality. Calculate the Young modulus of the material.",
+      "steps": [
+        "The gradient of a force–extension graph is F ÷ ΔL = EA ÷ L",
+        "Area A = π × (0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m²",
+        "E = gradient × L ÷ A = 1.20 × 10⁴ × 2.00 ÷ (1.96 × 10⁻⁷)",
+        "E = 2.4 × 10⁴ ÷ 1.96 × 10⁻⁷ = 1.22 × 10¹¹ Pa",
+        "This is close to the value for copper, so the wire could be copper."
+      ],
+      "answer": "1.22 × 10¹¹ Pa"
+    }
+  ],
+  "mistakes": [
+    "Using the diameter, or the area in mm², directly in σ = F ÷ A. → Find the cross-sectional area A = πd² ÷ 4, and convert to m² (1 mm² = 10⁻⁶ m²) so that the stress is in pascals.",
+    "Calculating the strain with the new length instead of the original length. → Strain is extension ÷ original length, ΔL ÷ L. The extension and the length must be in the same unit.",
+    "Giving strain a unit such as m or %. → Strain is a ratio of two lengths and has no unit. A percentage is acceptable only if the answer is stated as such.",
+    "Saying that the Young modulus is the gradient of the force–extension graph. → The gradient of that graph is the spring constant, EA ÷ L. The Young modulus is the gradient of the stress–strain graph, or gradient × L ÷ A.",
+    "Using 'stiff' and 'strong' as if they meant the same thing. → Stiffness is a high Young modulus. Strength is a high breaking stress. Glass is stiff but weak in tension.",
+    "Thinking 'elastic' means 'stretches easily'. → An elastic material returns to its original shape when the load is removed. A steel wire is elastic but stretches very little."
+  ],
+  "glossary": [
+    {
+      "term": "Hooke's law",
+      "definition": "The extension of a spring or wire is directly proportional to the force applied, provided the limit of proportionality is not exceeded.",
+      "markScheme": "Say 'extension is directly proportional to the force (load)' and add 'up to the limit of proportionality'. Leaving out the limit loses the mark."
+    },
+    {
+      "term": "stress",
+      "definition": "The force applied per unit cross-sectional area, σ = F ÷ A, measured in pascals.",
+      "markScheme": "Say 'force per unit cross-sectional area'. 'Force on a wire' loses the mark."
+    },
+    {
+      "term": "strain",
+      "definition": "The extension per unit original length, ε = ΔL ÷ L; it has no unit.",
+      "markScheme": "Say 'extension ÷ original length' (change in length per unit length). 'How much it stretches' loses the mark."
+    },
+    {
+      "term": "Young modulus",
+      "definition": "The ratio of stress to strain for a material, below the limit of proportionality; E = σ ÷ ε, measured in pascals.",
+      "markScheme": "Say 'stress ÷ strain' and add 'below the limit of proportionality'. It is a property of the material, not of the sample."
+    },
+    {
+      "term": "elastic limit",
+      "definition": "The point beyond which a material does not return to its original length when the load is removed; permanent (plastic) deformation begins.",
+      "markScheme": "Say that beyond it there is a permanent extension after the load is removed. It is not the same as the limit of proportionality."
+    },
+    {
+      "term": "ultimate tensile stress",
+      "definition": "The maximum stress that a material can withstand before it begins to fail (neck and fracture).",
+      "markScheme": "Say 'maximum stress' that the material can withstand. It is calculated using the original cross-sectional area, and it is not the stress at which the wire breaks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-stress-strain-young-modulus-01",
+      "type": "mcq",
+      "q": "Which one of these quantities has no unit?",
+      "options": [
+        "Stress",
+        "Young modulus",
+        "Spring constant",
+        "Strain"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Strain is extension divided by original length, a ratio of two lengths, so it has no unit. Stress and the Young modulus are both measured in pascals, and the spring constant is measured in N m⁻¹. The Young modulus is the tempting wrong answer because it contains a ratio, but it is the ratio of stress to strain, which has the unit of stress."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-02",
+      "type": "mcq",
+      "q": "Wire A has length L and diameter d. Wire B is made of the same material and has length 2L and diameter 2d. The same force is applied to each wire. What is the ratio of the extension of B to the extension of A?",
+      "options": [
+        "1 : 2",
+        "1 : 1",
+        "1 : 4",
+        "2 : 1"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Write the equation for the extension of a wire.",
+        "How does the area depend on the diameter?"
+      ],
+      "why": "ΔL = FL ÷ EA and A is proportional to d². Doubling the length doubles the extension, and doubling the diameter makes the area four times larger so the extension is divided by 4, which gives 2 ÷ 4 = 1 : 2. The answer 1 : 1 arises when the area is taken as proportional to d, not d², and 2 : 1 ignores the area altogether."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-03",
+      "type": "mcq",
+      "q": "What does it mean to say that glass is a brittle material?",
+      "options": [
+        "It can be drawn into thin wires.",
+        "It breaks with little or no plastic deformation.",
+        "It returns to its original length after being stretched a long way.",
+        "It has a very low Young modulus."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A brittle material fractures suddenly, with almost no plastic deformation, so its stress–strain graph is nearly a straight line up to the breaking point. Being drawn into wires describes a ductile material, and being stretched a long way and returning describes rubber. Glass has a high Young modulus, about 7 × 10¹⁰ Pa, so it is stiff."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-04",
+      "type": "numeric",
+      "q": "A force of 450 N is applied to a rod with a uniform cross-sectional area of 2.5 × 10⁻⁵ m². Calculate the stress in the rod. Give your answer in standard form.",
+      "answer": 18000000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²",
+        "N/m²",
+        "N m-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Stress = force ÷ cross-sectional area",
+        "σ = 450 ÷ (2.5 × 10⁻⁵)",
+        "σ = 1.8 × 10⁷ Pa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, area and stress?"
+      ],
+      "why": "Stress is force divided by area, and the area is already in m². The unit is the pascal. Multiplying the force by the area, in place of dividing, would give a tiny and meaningless number, 0.011."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-05",
+      "type": "numeric",
+      "q": "A wire of original length 1.60 m has a cross-sectional area of 0.20 mm². A tension of 24 N stretches the wire by 0.85 mm, and the wire obeys Hooke's law. Calculate the Young modulus of the material.",
+      "answer": 225882352900.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²",
+        "N/m²",
+        "N m-2"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "A = 0.20 mm² = 0.20 × 10⁻⁶ m² = 2.0 × 10⁻⁷ m²",
+        "Stress = F ÷ A = 24 ÷ 2.0 × 10⁻⁷ = 1.2 × 10⁸ Pa",
+        "Strain = ΔL ÷ L = 0.85 × 10⁻³ ÷ 1.60 = 5.31 × 10⁻⁴",
+        "E = stress ÷ strain = 1.2 × 10⁸ ÷ 5.31 × 10⁻⁴ = 2.26 × 10¹¹ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the stress and the strain separately.",
+        "Convert mm² to m² with a factor of 10⁻⁶.",
+        "E = stress ÷ strain."
+      ],
+      "why": "Convert the area from mm² to m² (1 mm² = 10⁻⁶ m²) and the extension from mm to m. Using the area as 0.20 m² gives an answer of 2.26 × 10⁵ Pa, which would be 10⁶ times too small. The value of about 2.3 × 10¹¹ Pa is typical of steel."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-06",
+      "type": "numeric",
+      "q": "A spring obeys Hooke's law and has a spring constant of 160 N m⁻¹. It is stretched by 6.0 cm. Calculate the elastic strain energy stored in the spring.",
+      "answer": 0.288,
+      "unit": "J",
+      "units": [
+        "joule"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Extension x = 6.0 cm = 0.060 m",
+        "Force at this extension F = kx = 160 × 0.060 = 9.6 N",
+        "Energy stored = ½Fx = ½ × 9.6 × 0.060 = 0.288 J (or ½kx² = ½ × 160 × 0.060²)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the extension to metres.",
+        "The work done is the area under a straight-line graph that starts at the origin."
+      ],
+      "why": "The energy stored is the area under the force–extension graph, a triangle, so there is a factor ½. Using Fx without the half gives 0.576 J, and leaving the extension in centimetres would make the answer 10⁴ times too big."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-07",
+      "type": "numeric",
+      "q": "A copper wire of diameter 0.60 mm and original length 1.8 m carries a tension of 40 N. The Young modulus of copper is 1.2 × 10¹¹ Pa. Calculate the extension of the wire in millimetres.",
+      "answer": 2.122065908,
+      "unit": "mm",
+      "units": [
+        "mm"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Area A = π × (0.30 × 10⁻³)² = 2.83 × 10⁻⁷ m²",
+        "Stress = 40 ÷ 2.83 × 10⁻⁷ = 1.41 × 10⁸ Pa",
+        "Strain = stress ÷ E = 1.41 × 10⁸ ÷ 1.2 × 10¹¹ = 1.18 × 10⁻³",
+        "Extension = strain × L = 1.18 × 10⁻³ × 1.8 = 2.12 × 10⁻³ m = 2.1 mm"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the cross-sectional area from the radius.",
+        "Work out the stress, then the strain from E.",
+        "Multiply the strain by the original length."
+      ],
+      "why": "The area is πr², and the radius is half the diameter, 0.30 mm. Using the diameter as the radius gives an extension four times too small. The result, about 2 mm for a 40 N load, shows why a long wire is used to measure the Young modulus."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-08",
+      "type": "numeric",
+      "q": "A square concrete column is 3.0 m tall and has sides of 0.30 m. It supports a compressive load of 90 kN. The Young modulus of the concrete is 3.0 × 10¹⁰ Pa. Calculate the amount by which the column is compressed, in millimetres.",
+      "answer": 0.1,
+      "unit": "mm",
+      "units": [
+        "mm"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Cross-sectional area = 0.30 × 0.30 = 0.090 m²",
+        "Stress = 90 × 10³ ÷ 0.090 = 1.0 × 10⁶ Pa",
+        "Strain = stress ÷ E = 1.0 × 10⁶ ÷ 3.0 × 10¹⁰ = 3.33 × 10⁻⁵",
+        "Compression = strain × L = 3.33 × 10⁻⁵ × 3.0 = 1.0 × 10⁻⁴ m = 0.10 mm"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the area of the square cross-section.",
+        "Convert 90 kN to newtons.",
+        "Use ΔL = stress × L ÷ E."
+      ],
+      "why": "The same equations apply to compression as to tension. The force must be converted from kN to N, and the area of a square is side × side. A compression of only 0.10 mm shows how stiff concrete is. Using 90 for the force, in kN, would give an answer 1000 times too small."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-09",
+      "type": "short",
+      "q": "Define the Young modulus.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The Young modulus is the ratio of stress to strain (stress ÷ strain).",
+          "any": [
+            "stress ÷ strain",
+            "stress divided by strain",
+            "ratio of stress to strain",
+            "stress/strain",
+            "stress over strain",
+            "stress to strain",
+            "ratio of the stress to the strain",
+            "stress to the strain",
+            "ratio of the stress to strain"
+          ]
+        },
+        {
+          "text": "It applies provided the limit of proportionality is not exceeded (the straight part of the graph).",
+          "any": [
+            "limit of proportionality",
+            "hooke",
+            "proportional",
+            "straight part",
+            "linear",
+            "below the",
+            "elastic region"
+          ]
+        }
+      ],
+      "model": "The Young modulus is the ratio of the stress to the strain for a material, provided that the limit of proportionality has not been exceeded.",
+      "command": "define",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: stress ÷ strain, and the condition that Hooke's law is obeyed. Writing 'force ÷ extension' describes the spring constant, not the Young modulus."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-10",
+      "type": "short",
+      "q": "Describe the shape of the stress–strain graph for a ductile metal wire, up to the point where it breaks, and say what happens to the wire beyond the elastic limit.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The graph is a straight line through the origin up to the limit of proportionality: stress is proportional to strain.",
+          "any": [
+            "straight line",
+            "proportional",
+            "limit of proportionality",
+            "through the origin",
+            "hooke",
+            "linear"
+          ]
+        },
+        {
+          "text": "Beyond the elastic limit the deformation is plastic: the wire does not return to its original length when the load is removed, and the strain increases a lot for little extra stress (yield).",
+          "any": [
+            "plastic",
+            "permanent",
+            "yield",
+            "does not return",
+            "won't return",
+            "will not return",
+            "does not go back"
+          ]
+        },
+        {
+          "text": "The stress reaches a maximum (the ultimate tensile stress), then the wire necks (becomes narrower) and breaks.",
+          "any": [
+            "ultimate tensile",
+            "maximum stress",
+            "neck",
+            "necking",
+            "narrow",
+            "fracture",
+            "uts"
+          ]
+        }
+      ],
+      "model": "The graph is a straight line through the origin up to the limit of proportionality, where stress is proportional to strain. Beyond the elastic limit the wire deforms plastically, so a permanent extension remains when the load is removed, and a small increase in stress produces a large increase in strain at the yield point. The stress reaches a maximum, the ultimate tensile stress, and then the wire necks and fractures.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners look for the straight section, the plastic region with permanent deformation, and the maximum followed by necking and fracture. A wire that 'just keeps stretching' misses the rise to the UTS."
+    },
+    {
+      "id": "phy-as-stress-strain-young-modulus-11",
+      "type": "short",
+      "q": "A student is going to measure the Young modulus of a metal wire. Explain why the student should use a long, thin wire, and why the diameter should be measured at several places along the wire.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A long wire gives a larger extension for a given stress (ΔL = strain × L, and the stress fixes the strain), so the extension can be measured with a smaller percentage uncertainty.",
+          "any": [
+            "larger extension",
+            "greater extension",
+            "bigger extension",
+            "longer extension",
+            "percentage uncertainty",
+            "measure the extension",
+            "easier to measure",
+            "small extension"
+          ]
+        },
+        {
+          "text": "A thin wire has a small cross-sectional area, so a modest load gives a large stress and a measurable extension.",
+          "any": [
+            "small area",
+            "smaller area",
+            "large stress",
+            "greater stress",
+            "bigger stress",
+            "small load",
+            "smaller load",
+            "less load",
+            "modest load"
+          ]
+        },
+        {
+          "text": "The diameter may vary along the wire, and the area depends on d², so the percentage uncertainty in the area is twice that in the diameter; using the mean of several readings reduces this.",
+          "any": [
+            "varies",
+            "vary",
+            "mean",
+            "average",
+            "d²",
+            "squared",
+            "twice",
+            "uneven",
+            "not uniform"
+          ]
+        }
+      ],
+      "model": "The extension is very small, so a long wire gives a larger extension that can be measured with a smaller percentage uncertainty. A thin wire has a small cross-sectional area, so a modest load gives a large stress and a measurable extension. The diameter may vary along the wire and the area depends on the square of the diameter, so the percentage uncertainty in the area is twice that in the diameter. Taking several readings and a mean reduces the error.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Each mark is for a different reason: length, thinness and diameter. 'To make the results more accurate' is too vague to earn a mark."
+    }
+  ]
+}

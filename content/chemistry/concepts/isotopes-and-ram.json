@@ -1,0 +1,375 @@
+{
+  "id": "isotopes-and-ram",
+  "title": "Isotopes and relative atomic mass",
+  "level": "igcse",
+  "summary": "Define isotopes, explain why they behave the same chemically but differ physically, describe their uses, and calculate relative atomic mass from isotope abundances.",
+  "sections": [
+    {
+      "heading": "Isotopes: same element, different numbers of neutrons",
+      "body": "All atoms of an element have the same number of protons, because that number (the proton number) decides which element it is. The number of neutrons, however, can vary. **Isotopes** are atoms of the same element that have the **same number of protons but different numbers of neutrons**, so they have different nucleon numbers.\n\nCarbon has three isotopes found in nature. Each has 6 protons and 6 electrons:\n\n- carbon-12 (¹²₆C) has 6 neutrons\n- carbon-13 (¹³₆C) has 7 neutrons\n- carbon-14 (¹⁴₆C) has 8 neutrons\n\nChlorine has two common isotopes, chlorine-35 (18 neutrons) and chlorine-37 (20 neutrons). Hydrogen has three: ordinary hydrogen (¹₁H, no neutrons), deuterium (²₁H, one neutron) and tritium (³₁H, two neutrons).\n\nIn a sample of an element from nature the isotopes are mixed, and the proportion of each, its **abundance**, is nearly the same everywhere. The name of the isotope is the element plus the nucleon number, so ¹⁴₆C is carbon-14."
+    },
+    {
+      "heading": "Chemical and physical properties of isotopes",
+      "body": "The chemical behaviour of an atom depends on its electrons, and especially its outer electrons. Isotopes of an element have the same number of electrons and the same electron arrangement, so they have **identical chemical properties**. Chlorine-35 and chlorine-37 both form Cl⁻ ions and react in the same way. Carbon-12 and carbon-14 both burn to form carbon dioxide.\n\nThe neutrons do change the **mass** of the atom, so properties that depend on mass differ slightly. Isotopes have different densities, different rates of diffusion (the lighter isotope diffuses a little faster), and slightly different melting and boiling points. Some isotopes have a nucleus that is unstable, which makes them **radioactive**: carbon-14 is radioactive, but carbon-12 and carbon-13 are not.\n\nThe summary to remember: same protons and electrons, so the same chemistry; different neutrons, so different mass and possibly different stability."
+    },
+    {
+      "heading": "Uses of isotopes",
+      "body": "Radioactive isotopes have unstable nuclei, which give out radiation as they decay at a steady, known rate. This makes them useful.\n\n- **Carbon-14 dating.** Living things take in carbon, including a tiny, constant proportion of radioactive carbon-14. When an organism dies no more is taken in, and the carbon-14 already present decays steadily (its half-life is about 5730 years). The proportion of carbon-14 left in wood, bone or cloth tells scientists how long ago the organism died.\n- **Medical tracers.** A small dose of a radioactive isotope with a short half-life is swallowed or injected. Its radiation can be followed with a detector to show how an organ is working. Iodine-131 is used to study and treat the thyroid gland.\n- **Radiotherapy and sterilising.** Cobalt-60 gives out gamma rays that kill cancer cells and bacteria. They are used to treat tumours and to sterilise surgical instruments and some foods.\n- **Industry.** Radioactive sources can be used to check the thickness of metal foil or paper, as the amount of radiation passing through changes with thickness.\n\nIsotopes used inside the body have short half-lives so that they stop being radioactive quickly and cause little harm."
+    },
+    {
+      "heading": "Relative atomic mass",
+      "body": "Because a natural sample of an element is a mixture of isotopes with different masses, the mass of a typical atom is an average. The **relative atomic mass (Ar)** of an element is the **weighted average mass of its atoms, taking into account the abundance of each isotope, compared with one twelfth of the mass of an atom of carbon-12**.\n\nThis is why many Ar values are not whole numbers. Chlorine has an Ar of 35.5. No chlorine atom has a mass of 35.5: every atom is either chlorine-35 or chlorine-37. The value 35.5 is the average of a sample in which about three quarters of the atoms are chlorine-35 and one quarter are chlorine-37.\n\nA whole number Ar, such as 12 for carbon, means that one isotope is overwhelmingly abundant. Ar has no unit because it is a ratio."
+    },
+    {
+      "heading": "Calculating relative atomic mass from isotope abundances",
+      "body": "To calculate Ar, multiply the mass of each isotope by its abundance, add the results, and divide by the total abundance (which is 100 if the abundances are percentages).\n\n**Ar = (mass 1 × abundance 1 + mass 2 × abundance 2 + …) ÷ 100**\n\nIf the abundance is given as a ratio instead of a percentage, divide by the total of the ratio. For chlorine in the ratio 3 : 1, the total is 4, so Ar = (35 × 3 + 37 × 1) ÷ 4 = 35.5.\n\nIt is worth checking the answer. The Ar must lie between the lightest and the heaviest isotope, and it will be closer to the isotope that is more abundant. A result of 36 for a mixture that is 75% chlorine-35 is a sign that the isotopes have been averaged without taking their abundances into account.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Working backwards from the relative atomic mass",
+      "body": "You may be given the Ar and the masses of two isotopes and asked to find their percentages. Let the percentage of the heavier isotope be x, so that the lighter isotope is (100 − x). Put these into the Ar equation and solve for x.\n\nFor boron, Ar = 10.8 with isotopes ¹⁰B and ¹¹B: 10.8 = [10 × (100 − x) + 11 × x] ÷ 100. This gives 1080 = 1000 + x, so x = 80. Boron is 80% boron-11 and 20% boron-10.\n\nThe answer should again be sensible: the Ar of 10.8 is close to 11, so boron-11 must be the more abundant isotope.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Relative atomic mass of chlorine",
+      "problem": "A sample of chlorine contains 75% chlorine-35 and 25% chlorine-37. Calculate its relative atomic mass.",
+      "steps": [
+        "Multiply each mass number by its percentage: 35 × 75 = 2625 and 37 × 25 = 925.",
+        "Add the results: 2625 + 925 = 3550.",
+        "Divide by 100: Ar = 3550 ÷ 100 = 35.5."
+      ],
+      "answer": "35.5"
+    },
+    {
+      "title": "Relative atomic mass of copper",
+      "problem": "Copper has two isotopes: 69% is copper-63 and 31% is copper-65. Calculate the relative atomic mass of copper to 3 significant figures.",
+      "steps": [
+        "63 × 69 = 4347 and 65 × 31 = 2015.",
+        "Total = 4347 + 2015 = 6362.",
+        "Ar = 6362 ÷ 100 = 63.62, which is 63.6 to 3 significant figures. This lies between 63 and 65, and is nearer 63, the more abundant isotope."
+      ],
+      "answer": "63.6"
+    },
+    {
+      "title": "Finding the abundance from the relative atomic mass",
+      "problem": "Boron has two isotopes, ¹⁰B and ¹¹B, and a relative atomic mass of 10.8. Calculate the percentage abundance of boron-11.",
+      "steps": [
+        "Let x be the percentage of boron-11, so the percentage of boron-10 is 100 − x.",
+        "10.8 = [10 × (100 − x) + 11 × x] ÷ 100, so 1080 = 1000 − 10x + 11x = 1000 + x.",
+        "x = 80, so boron is 80% boron-11 and 20% boron-10."
+      ],
+      "answer": "80% boron-11"
+    }
+  ],
+  "mistakes": [
+    "Saying that isotopes have different numbers of protons or electrons. → Isotopes have the same number of protons (and electrons) but different numbers of neutrons.",
+    "Saying that isotopes of an element react differently. → Their chemical properties are identical because the electron arrangement is identical. Only the physical properties that depend on mass differ.",
+    "Averaging the mass numbers without using the abundances, for example (35 + 37) ÷ 2 = 36 for chlorine. → Each isotope must be multiplied by its abundance. The Ar will be closer to the more abundant isotope.",
+    "Forgetting to divide by 100 (or by the total of the ratio) at the end. → Check that the answer lies between the masses of the isotopes. If it is far bigger, the division is missing.",
+    "Believing that Ar = 35.5 means a chlorine atom has half a neutron. → No atom has that mass. The value is an average across a mixture of isotopes.",
+    "Saying that all isotopes are radioactive. → Many, such as carbon-12 and chlorine-35, are stable. Only isotopes with unstable nuclei are radioactive."
+  ],
+  "glossary": [
+    {
+      "term": "isotopes",
+      "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "markScheme": "Say 'same number of protons' and 'different number of neutrons' (or different nucleon number). 'Different masses' alone is incomplete."
+    },
+    {
+      "term": "relative atomic mass (Ar)",
+      "definition": "The weighted average mass of the atoms of an element, taking account of the abundance of its isotopes, compared with one twelfth of the mass of a carbon-12 atom.",
+      "markScheme": "Include 'average mass' (weighted by abundance of isotopes) and 'compared with one twelfth of the mass of carbon-12'. It has no unit."
+    },
+    {
+      "term": "abundance",
+      "definition": "The proportion, usually written as a percentage, of the atoms of an element that are a particular isotope.",
+      "markScheme": "Describe it as the percentage (or ratio) of the atoms in a natural sample that are that isotope."
+    },
+    {
+      "term": "radioactive isotope",
+      "definition": "An isotope with an unstable nucleus that gives out radiation as it decays.",
+      "markScheme": "Say 'unstable nucleus' and 'emits radiation'. Do not say that radioactive isotopes have different electrons."
+    },
+    {
+      "term": "half-life",
+      "definition": "The time taken for half of the radioactive atoms in a sample to decay.",
+      "markScheme": "Say 'time for half of the atoms (or the activity) to decay'. 'Time for the isotope to decay' is not enough."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isotopes-and-ram-01",
+      "type": "mcq",
+      "q": "Which statement correctly defines isotopes?",
+      "options": [
+        "Atoms of different elements that have the same number of neutrons",
+        "Atoms of the same element that have the same number of protons but different numbers of neutrons",
+        "Atoms of the same element that have different numbers of protons",
+        "Atoms of different elements that have the same nucleon number"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Isotopes are atoms of one element, so they have the same proton number, but they differ in neutrons and so in nucleon number. Atoms of different elements that happen to have the same nucleon number are not isotopes."
+    },
+    {
+      "id": "isotopes-and-ram-02",
+      "type": "mcq",
+      "q": "Which pair of atoms are isotopes of the same element?",
+      "options": [
+        "¹⁴₆C and ¹⁴₇N",
+        "¹²₆C and ¹⁶₈O",
+        "¹²₆C and ¹⁴₆C",
+        "²³₁₁Na and ²⁴₁₂Mg"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Both ¹²₆C and ¹⁴₆C have 6 protons but a different number of neutrons (6 and 8). Carbon-14 and nitrogen-14 share a nucleon number but have different proton numbers, which makes them different elements."
+    },
+    {
+      "id": "isotopes-and-ram-03",
+      "type": "mcq",
+      "q": "Chlorine-35 and chlorine-37 have the same chemical properties. Why?",
+      "options": [
+        "They have the same number of neutrons",
+        "They have the same nucleon number",
+        "They have the same relative mass",
+        "They have the same electron arrangement"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Chemical properties depend on the electrons, and both isotopes have 17 electrons arranged 2,8,7. They differ in their neutrons, so having the same neutrons, nucleon number or relative mass are all properties that differ, not ones they share."
+    },
+    {
+      "id": "isotopes-and-ram-04",
+      "type": "mcq",
+      "q": "The relative atomic mass of chlorine is 35.5. Which statement explains why it is not a whole number?",
+      "options": [
+        "It is the weighted average mass of the atoms in a natural sample, which is a mixture of chlorine-35 and chlorine-37",
+        "Each chlorine atom has half a neutron",
+        "It is the mean of 35 and 36, the nucleon numbers of the two isotopes",
+        "Chlorine atoms lose some of their mass when they form molecules"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Chlorine is a mixture of two isotopes, so Ar is an average that takes account of how much of each is present. There is no isotope of mass 36, and the neutrons cannot be divided."
+    },
+    {
+      "id": "isotopes-and-ram-05",
+      "type": "mcq",
+      "q": "Which property of carbon-14 makes it useful for dating wooden objects?",
+      "options": [
+        "It reacts more slowly than carbon-12",
+        "It decays at a steady, known rate because it is radioactive",
+        "It has a higher boiling point than carbon-12",
+        "It has more electrons than carbon-12"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The proportion of carbon-14 falls steadily with a known half-life after an organism dies, so it works like a clock. Isotopes have the same chemical behaviour and the same number of electrons, so reacting more slowly and having more electrons are both wrong."
+    },
+    {
+      "id": "isotopes-and-ram-06",
+      "type": "numeric",
+      "q": "Neon has two main isotopes. In a sample, 90% of the atoms are neon-20 and 10% are neon-22. Calculate the relative atomic mass of neon in this sample. Give your answer to 3 significant figures.",
+      "answer": 20.2,
+      "tolerance": 0.003,
+      "sf": 3,
+      "working": [
+        "20 × 90 = 1800 and 22 × 10 = 220",
+        "Total = 1800 + 220 = 2020",
+        "Ar = 2020 ÷ 100 = 20.2"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Multiply each mass number by its percentage.",
+        "Divide the total by 100."
+      ],
+      "why": "The weighted average is 20.2, close to 20 because neon-20 is far more abundant. The unweighted mean of 20 and 22 would give 21, which ignores the abundances."
+    },
+    {
+      "id": "isotopes-and-ram-07",
+      "type": "numeric",
+      "q": "Magnesium has three isotopes. In a sample, 79% of the atoms are magnesium-24, 10% are magnesium-25 and 11% are magnesium-26. Calculate the relative atomic mass of magnesium to 3 significant figures.",
+      "answer": 24.32,
+      "tolerance": 0.003,
+      "sf": 3,
+      "working": [
+        "24 × 79 = 1896; 25 × 10 = 250; 26 × 11 = 286",
+        "Total = 1896 + 250 + 286 = 2432",
+        "Ar = 2432 ÷ 100 = 24.32, which is 24.3 to 3 significant figures"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Include all three isotopes in the sum.",
+        "The three percentages add up to 100."
+      ],
+      "why": "The same method applies with three isotopes: multiply each mass number by its percentage, add the three results and divide by 100. The answer sits close to 24 because 79% of the atoms are magnesium-24."
+    },
+    {
+      "id": "isotopes-and-ram-08",
+      "type": "numeric",
+      "q": "An element Z has two isotopes, ⁶⁹Z and ⁷¹Z. Its relative atomic mass is 69.8. Calculate the percentage abundance of ⁷¹Z.",
+      "answer": 40,
+      "unit": "%",
+      "units": [
+        "percent",
+        "per cent"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Let x be the percentage of ⁷¹Z, so ⁶⁹Z is (100 − x)",
+        "69.8 = [69 × (100 − x) + 71 × x] ÷ 100, so 6980 = 6900 + 2x",
+        "2x = 80, so x = 40%"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Let the percentage of the heavier isotope be x.",
+        "The lighter isotope has an abundance of (100 − x)."
+      ],
+      "why": "Setting up the equation with x and (100 − x) gives x = 40. It is reasonable because 69.8 is nearer to 69 than to 71, so the lighter isotope should be the more abundant (60%)."
+    },
+    {
+      "id": "isotopes-and-ram-09",
+      "type": "short",
+      "q": "Chlorine has two isotopes, ³⁵₁₇Cl and ³⁷₁₇Cl. State the number of protons, neutrons and electrons in an atom of each isotope.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Both isotopes have 17 protons.",
+          "any": [
+            "17 protons",
+            "17 p"
+          ]
+        },
+        {
+          "text": "Chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons.",
+          "any": [
+            "18 neutrons",
+            "20 neutrons",
+            "18 and 20",
+            "18, 20"
+          ]
+        },
+        {
+          "text": "Both isotopes have 17 electrons.",
+          "any": [
+            "17 electrons",
+            "17 e"
+          ]
+        }
+      ],
+      "model": "Both isotopes have 17 protons and 17 electrons. Chlorine-35 has 18 neutrons (35 − 17) and chlorine-37 has 20 neutrons (37 − 17).",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The protons and electrons are the same for both isotopes. Only the neutrons differ, and they are found by subtracting the proton number from the nucleon number."
+    },
+    {
+      "id": "isotopes-and-ram-10",
+      "type": "short",
+      "q": "Explain how the amount of carbon-14 in a piece of ancient wood can be used to find out how long ago the tree died.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "While the tree was alive it took in carbon-14, so the proportion of carbon-14 in it was the same as in the atmosphere. After death no more is taken in.",
+          "any": [
+            "took in",
+            "absorbs",
+            "alive",
+            "no more",
+            "stops taking",
+            "stops absorbing",
+            "after death"
+          ]
+        },
+        {
+          "text": "Carbon-14 is radioactive and decays at a steady, known rate (it has a known half-life).",
+          "any": [
+            "radioactive",
+            "decays",
+            "half-life",
+            "half life",
+            "5730"
+          ]
+        },
+        {
+          "text": "The proportion of carbon-14 left is measured and compared with that in living wood. The smaller the proportion left, the older the wood.",
+          "any": [
+            "compare",
+            "measure",
+            "proportion",
+            "remaining",
+            "left",
+            "smaller"
+          ]
+        }
+      ],
+      "model": "While the tree was alive it took in carbon-14, so the proportion of carbon-14 in the wood matched that in the atmosphere. After it died no more was taken in, and the carbon-14 decays at a steady rate with a known half-life. The proportion of carbon-14 remaining is measured and compared with that in living wood, and the smaller it is, the longer ago the tree died.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "There are three links: carbon-14 stops being replaced at death, it decays at a known rate, and the remaining proportion is compared with living material. A common slip is to say the wood 'gives out carbon' or 'loses its carbon-12'."
+    },
+    {
+      "id": "isotopes-and-ram-11",
+      "type": "short",
+      "q": "The relative atomic mass of chlorine is 35.5, although no chlorine atom has this mass. Explain why chlorine has this value.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Chlorine exists as two isotopes, chlorine-35 and chlorine-37, which have different masses.",
+          "any": [
+            "two isotopes",
+            "isotopes",
+            "35 and 37",
+            "chlorine-35",
+            "chlorine-37",
+            "different masses"
+          ]
+        },
+        {
+          "text": "The relative atomic mass is a weighted average that takes account of how much of each isotope is present (about 3 parts chlorine-35 to 1 part chlorine-37).",
+          "any": [
+            "average",
+            "abundance",
+            "proportion",
+            "weighted",
+            "mean",
+            "3 : 1",
+            "75%"
+          ]
+        }
+      ],
+      "model": "Chlorine exists as two isotopes, chlorine-35 and chlorine-37, with different masses. The relative atomic mass is a weighted average of their masses, which takes account of the proportion of each isotope (about three atoms of chlorine-35 for every atom of chlorine-37), giving 35.5.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give both the isotopes and the idea of an average weighted by abundance. Stating that 'the average of 35 and 37 is 36' loses the second mark, because the abundances are not equal."
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "id": "phy-as-photons-photoelectric-effect",
+  "title": "Photons and the photoelectric effect",
+  "level": "as",
+  "summary": "Use E = hf = hc ÷ λ and the electronvolt, describe the photoelectric effect, explain why the wave model fails, and use hf = Φ + Ekmax with stopping potential and graphs.",
+  "sections": [
+    {
+      "heading": "Photons and the electronvolt",
+      "body": "Electromagnetic radiation travels as a wave, but it is emitted and absorbed in packets of energy called **photons**. The energy of one photon depends only on the frequency of the radiation:\n\n**E = h f = h c ÷ λ**\n\nwhere h is the Planck constant, 6.63 × 10⁻³⁴ J s, f is the frequency in Hz, c = 3.00 × 10⁸ m s⁻¹ is the speed of light and λ is the wavelength in metres. A higher frequency, or a shorter wavelength, means more energy per photon. An ultraviolet photon carries more energy than a photon of red light, and a gamma-ray photon carries far more.\n\nPhoton energies are tiny when expressed in joules, so a smaller unit is used. The **electronvolt (eV)** is the energy gained by an electron when it is accelerated through a potential difference of 1 V, so 1 eV = 1.60 × 10⁻¹⁹ J. To convert joules to electronvolts, divide by 1.60 × 10⁻¹⁹, and to convert eV to joules, multiply by it. A photon of visible light has an energy of roughly 2 to 3 eV.\n\nThe **intensity** of a beam is the energy arriving per second on each square metre. For light of a single frequency it equals the number of photons arriving per second per square metre, multiplied by the energy hf of each photon. Doubling the intensity at the same frequency means twice as many photons, not photons of twice the energy."
+    },
+    {
+      "heading": "What is observed in the photoelectric effect",
+      "body": "When light or ultraviolet radiation shines on a clean metal surface, electrons can be released. These are called **photoelectrons**. A typical demonstration uses ultraviolet light on a clean zinc plate attached to a charged gold-leaf electroscope, or a vacuum photocell connected to a sensitive ammeter. The observations are:\n\n- Electrons are emitted only if the frequency of the radiation is greater than a minimum value, the **threshold frequency f₀**, which is different for each metal. Below f₀ no electrons are emitted, however intense the radiation, and however long the metal is illuminated.\n- Above the threshold frequency, emission starts **instantaneously**. There is no measurable delay, even when the radiation is very dim.\n- The **maximum kinetic energy** of the emitted electrons, Ekmax, increases with the frequency of the radiation, but it does **not depend on the intensity**.\n- For radiation above the threshold frequency, the number of electrons emitted per second, and therefore the photocurrent, is **proportional to the intensity**.\n\nElectrons come out with a range of kinetic energies from zero up to Ekmax. The maximum value is for the electrons that are least tightly held and lose the least energy on the way out."
+    },
+    {
+      "heading": "Why the wave model fails",
+      "body": "If light were only a continuous wave, with its energy spread evenly over the wavefront, then you would expect different results.\n\n- The energy delivered to an electron would depend on the intensity, so a bright beam of any frequency would give electrons enough energy to escape. There would be no threshold frequency.\n- A dim beam would take time to deliver enough energy to a single electron, a delay of many seconds or even minutes. Emission would not be instantaneous.\n- A more intense beam would give the electrons more energy, so Ekmax would rise with intensity.\n\nNone of these predictions agrees with the observations. Einstein explained the results with the **photon model**. A photon transfers all of its energy hf to a single electron in a one-to-one interaction, or none at all. An electron cannot save up energy from several photons. If hf is less than the energy needed to remove the electron, nothing is emitted, however many photons arrive. If hf is large enough, the electron leaves at once, and the number of photons arriving per second sets the number of electrons emitted per second. The kinetic energy of an electron depends only on the energy of the single photon that released it, and so on the frequency."
+    },
+    {
+      "heading": "Einstein's photoelectric equation",
+      "body": "The **work function Φ** of a metal is the minimum energy needed to remove an electron from the surface of the metal. It differs between metals: caesium has a low value of about 2.1 eV and zinc a high value of about 4.3 eV. The photon gives its energy hf to an electron. Some, Φ, is used to escape from the metal. The rest becomes kinetic energy:\n\n**h f = Φ + Ekmax**\n\nThis is conservation of energy for a single photon and a single electron. The equation gives the maximum kinetic energy, for the electrons that lose nothing but the work function on the way out. Electrons that come from deeper in the metal lose more energy and emerge with less.\n\nAt the threshold frequency, Ekmax is zero, so h f₀ = Φ, and\n\n**f₀ = Φ ÷ h**, or in terms of wavelength, **λ₀ = h c ÷ Φ**\n\nA photon with a frequency lower than f₀ (or a wavelength longer than λ₀) cannot release an electron. When you use the equation, keep to one system of units. Either work in joules, with h = 6.63 × 10⁻³⁴ J s, or convert hf to eV. If the work function is given in eV, change it to joules by multiplying by 1.60 × 10⁻¹⁹. Convert nanometres to metres (1 nm = 10⁻⁹ m) before using c ÷ λ."
+    },
+    {
+      "heading": "Stopping potential, photocurrent and graphs",
+      "body": "In a vacuum photocell the emitting metal and a collecting electrode are in an evacuated tube. If the collector is made negative with respect to the emitter, it repels the electrons. The minimum reverse p.d. that stops even the most energetic electrons, and reduces the photocurrent to zero, is the **stopping potential Vs**. An electron has to do work eVs to cross this p.d., so\n\n**e Vs = Ekmax**\n\nNumerically, Vs in volts is the same as Ekmax in electronvolts. Combining this with Einstein's equation gives e Vs = h f − Φ.\n\nGraphs are tested often. A graph of Ekmax (vertical axis) against f is a straight line:\n\n- the **gradient is h** (the same for every metal)\n- the intercept on the frequency axis is the threshold frequency f₀\n- the intercept on the vertical axis, if the line is extended back, is −Φ\n\nA metal with a larger work function has a parallel line, shifted to a higher threshold frequency. A graph of Vs against f is also a straight line, with gradient h ÷ e. If the photocurrent is plotted against the p.d. at one frequency, the current levels off at a saturation value as the collector is made positive, and the saturation current is proportional to the intensity. Doubling the intensity doubles the current, but the stopping potential does not change. Changing the frequency, on the other hand, changes the stopping potential."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Photon energy, maximum kinetic energy and stopping potential",
+      "problem": "Light of wavelength 350 nm shines on a metal with a work function of 2.30 eV. Calculate the energy of one photon in eV, the maximum kinetic energy of the photoelectrons in eV and in joules, and the stopping potential. (h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹; e = 1.60 × 10⁻¹⁹ C)",
+      "steps": [
+        "E = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (350 × 10⁻⁹) = 5.68 × 10⁻¹⁹ J",
+        "In eV: 5.68 × 10⁻¹⁹ ÷ (1.60 × 10⁻¹⁹) = 3.55 eV",
+        "Ekmax = hf − Φ = 3.55 − 2.30 = 1.25 eV",
+        "In joules: 1.25 × 1.60 × 10⁻¹⁹ = 2.0 × 10⁻¹⁹ J",
+        "The stopping potential has the same numerical value as Ekmax in eV: Vs = 1.25 V"
+      ],
+      "answer": "3.55 eV; Ekmax = 1.25 eV = 2.0 × 10⁻¹⁹ J; Vs = 1.25 V"
+    },
+    {
+      "title": "Threshold frequency and electron speed",
+      "problem": "Caesium has a work function of 2.1 eV. Calculate its threshold frequency. Then calculate the maximum speed of the photoelectrons when it is illuminated with light of frequency 7.5 × 10¹⁴ Hz. (h = 6.63 × 10⁻³⁴ J s; e = 1.60 × 10⁻¹⁹ C; mass of an electron = 9.11 × 10⁻³¹ kg)",
+      "steps": [
+        "Φ = 2.1 × 1.60 × 10⁻¹⁹ = 3.36 × 10⁻¹⁹ J",
+        "f₀ = Φ ÷ h = 3.36 × 10⁻¹⁹ ÷ (6.63 × 10⁻³⁴) = 5.07 × 10¹⁴ Hz",
+        "Ekmax = h (f − f₀) = 6.63 × 10⁻³⁴ × (7.5 × 10¹⁴ − 5.07 × 10¹⁴) = 1.61 × 10⁻¹⁹ J",
+        "Ekmax = ½ m v², so v = √(2 × 1.61 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹)",
+        "v = 5.9 × 10⁵ m s⁻¹"
+      ],
+      "answer": "f₀ = 5.1 × 10¹⁴ Hz; v = 5.9 × 10⁵ m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Increasing the intensity of the radiation gives the photoelectrons more kinetic energy. → Intensity changes the number of photons arriving each second, so it changes the number of electrons emitted. The maximum kinetic energy depends only on the frequency, through hf − Φ.",
+    "Very bright light of low frequency will release electrons if the metal is illuminated for long enough. → Each electron interacts with one photon and cannot build up energy from several. If hf < Φ no electron can escape, however bright the light or however long the exposure.",
+    "Mixing joules and electronvolts in Ekmax = hf − Φ. → Put everything in joules (multiply eV by 1.60 × 10⁻¹⁹) or everything in eV (divide joules by 1.60 × 10⁻¹⁹) before you subtract.",
+    "Using wavelength in nanometres directly in E = hc ÷ λ. → Change nm to m (× 10⁻⁹) first. A photon with a wavelength of 500 nm has a wavelength of 5.00 × 10⁻⁷ m.",
+    "The wave model cannot explain the photoelectric effect because light does not have energy. → Waves do carry energy. The problem is that the wave model predicts the wrong things: no threshold frequency, a delay for dim light, and an Ekmax that depends on intensity."
+  ],
+  "glossary": [
+    {
+      "term": "photon",
+      "definition": "A quantum (packet) of electromagnetic radiation, with energy E = hf.",
+      "markScheme": "Say \"quantum (or packet) of electromagnetic energy\" and give E = hf. \"A particle of light\" with no mention of energy is not enough."
+    },
+    {
+      "term": "electronvolt",
+      "definition": "The energy gained by an electron when it is accelerated through a potential difference of 1 V; 1 eV = 1.60 × 10⁻¹⁹ J.",
+      "markScheme": "Give the idea of an electron moving through 1 V and the value in joules. \"A unit of voltage\" loses the mark."
+    },
+    {
+      "term": "work function",
+      "definition": "The minimum energy needed to remove an electron from the surface of a metal.",
+      "markScheme": "Say \"minimum energy\" and \"from the surface of the metal\". Saying \"the energy needed to remove an electron\" without \"minimum\" loses the mark."
+    },
+    {
+      "term": "threshold frequency",
+      "definition": "The minimum frequency of electromagnetic radiation that will cause photoelectrons to be emitted from a given metal surface.",
+      "markScheme": "Say \"minimum frequency\" and link it to a particular metal. Do not confuse it with the threshold wavelength, which is a maximum."
+    },
+    {
+      "term": "stopping potential",
+      "definition": "The minimum reverse potential difference that must be applied between the emitter and collector to reduce the photocurrent to zero.",
+      "markScheme": "Say \"minimum reverse p.d. that stops the most energetic electrons\" and give e Vs = Ekmax."
+    },
+    {
+      "term": "photocurrent",
+      "definition": "The current in a photocell caused by the photoelectrons that are collected.",
+      "markScheme": "Say it is the current due to photoelectrons. It is proportional to the number of electrons collected per second."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-photons-photoelectric-effect-01",
+      "type": "mcq",
+      "q": "The frequency of a beam of electromagnetic radiation is doubled. What happens to the energy of each photon?",
+      "options": [
+        "It doubles.",
+        "It halves.",
+        "It stays the same.",
+        "It increases by a factor of four."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "E = h f, so the photon energy is directly proportional to the frequency. Choosing \"the same\" mixes up photon energy with the number of photons, and choosing \"four times\" squares the frequency."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-02",
+      "type": "mcq",
+      "q": "Ultraviolet radiation of a frequency above the threshold frequency falls on a metal surface. The intensity of the radiation is doubled, with the frequency unchanged. What is the effect on the photocurrent and the maximum kinetic energy of the electrons?",
+      "options": [
+        "The photocurrent is unchanged and the maximum kinetic energy doubles.",
+        "The photocurrent doubles and the maximum kinetic energy is unchanged.",
+        "The photocurrent and the maximum kinetic energy both double.",
+        "The photocurrent doubles and the maximum kinetic energy halves."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Twice the intensity means twice as many photons each second, so twice as many electrons are released each second. The energy of each photon, and so the maximum kinetic energy, is set by the frequency and is the same."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-03",
+      "type": "mcq",
+      "q": "Light of a frequency below the threshold frequency of a metal shines on its surface for a long time. Which statement is correct?",
+      "options": [
+        "Electrons are emitted after a delay while enough energy builds up.",
+        "Electrons are emitted, but with a smaller maximum kinetic energy.",
+        "No electrons are emitted, because each photon has less energy than the work function and an electron cannot gather energy from several photons.",
+        "Electrons are emitted only if the intensity of the light is high enough."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The photon model says that each electron receives energy from one photon only, so if hf < Φ no electron can escape. The delay and intensity ideas are predictions of the wave model, which the experiments do not support."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-04",
+      "type": "mcq",
+      "q": "Graphs of maximum kinetic energy against frequency are plotted for two metals, X and Y, and the work function of Y is larger than that of X. How does the line for Y compare with the line for X?",
+      "options": [
+        "It has a greater gradient and the same intercept on the frequency axis.",
+        "It has a smaller gradient and a larger intercept on the frequency axis.",
+        "It has the same gradient and a smaller intercept on the frequency axis.",
+        "It has the same gradient and a larger intercept on the frequency axis."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The gradient of every such line is the Planck constant h, so the lines are parallel. A larger work function means a larger threshold frequency f₀ = Φ ÷ h, so the line crosses the frequency axis further to the right."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-05",
+      "type": "numeric",
+      "q": "Calculate the energy of a photon of light of wavelength 500 nm. (h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹.) Give your answer in joules, in standard form, for example 6.1 × 10⁻²⁰ or 6.1e-20.",
+      "answer": 3.978e-19,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "λ = 500 nm = 500 × 10⁻⁹ = 5.00 × 10⁻⁷ m",
+        "E = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (5.00 × 10⁻⁷)",
+        "E = 3.98 × 10⁻¹⁹ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links the energy of a photon to its wavelength?",
+        "Convert the wavelength to metres first."
+      ],
+      "why": "E = h c ÷ λ, with λ in metres. This is about 2.5 eV, typical of visible light. If you leave λ in nanometres, the answer is 10⁹ times too large."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-06",
+      "type": "numeric",
+      "q": "A laser emits light of wavelength 633 nm with a power of 2.0 mW. Calculate the number of photons emitted each second. (h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹.) Give your answer in standard form, for example 4.2 × 10¹⁶ or 4.2e16.",
+      "answer": 6365007541480000.0,
+      "unit": "s⁻¹",
+      "units": [
+        "per second",
+        "/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Energy of one photon = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (633 × 10⁻⁹) = 3.14 × 10⁻¹⁹ J",
+        "Power = energy per second = N × E, with P = 2.0 × 10⁻³ W",
+        "N = P ÷ E = (2.0 × 10⁻³) ÷ 3.14 × 10⁻¹⁹ = 6.4 × 10¹⁵ s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the energy of one photon first.",
+        "The power is the energy emitted each second. How many photons make that energy?"
+      ],
+      "why": "The power is the number of photons per second multiplied by the energy of each photon. A small power still means a very large number of photons, because each carries only about 3 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-07",
+      "type": "numeric",
+      "q": "A student plots Ekmax in joules (vertical axis) against frequency f in Hz (horizontal axis) for a photoelectric experiment. The straight line of best fit passes through the points (5.0 × 10¹⁴ Hz, 0) and (8.0 × 10¹⁴ Hz, 1.99 × 10⁻¹⁹ J). Calculate the value of the Planck constant given by this graph. Give your answer in standard form, for example 8.8 × 10⁻³⁰ or 8.8e-30.",
+      "answer": 6.63333333333e-34,
+      "unit": "J s",
+      "units": [
+        "J s"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Gradient = h = Δ(Ekmax) ÷ Δf",
+        "Gradient = (1.99 × 10⁻¹⁹ − 0) ÷ (8.0 × 10¹⁴ − 5.0 × 10¹⁴)",
+        "h = 1.99 × 10⁻¹⁹ ÷ (3.0 × 10¹⁴) = 6.63 × 10⁻³⁴ J s"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "From hf = Φ + Ekmax, what does the gradient of an Ekmax against f graph represent?"
+      ],
+      "why": "Rearranging to Ekmax = h f − Φ shows that h is the gradient. The point on the frequency axis (5.0 × 10¹⁴ Hz) is the threshold frequency, and from it Φ = h f₀ = 3.3 × 10⁻¹⁹ J."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-08",
+      "type": "numeric",
+      "q": "Ultraviolet radiation of wavelength 250 nm shines on a metal surface with a work function of 4.30 eV. Calculate the stopping potential. (h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹; e = 1.60 × 10⁻¹⁹ C)",
+      "answer": 0.6725,
+      "unit": "V",
+      "tolerance": 0.03,
+      "sf": 2,
+      "working": [
+        "Photon energy = h c ÷ λ = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ (250 × 10⁻⁹) = 7.96 × 10⁻¹⁹ J = 4.97 eV",
+        "Ekmax = hf − Φ = 4.97 − 4.30 = 0.67 eV",
+        "e Vs = Ekmax, so Vs = 0.67 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the photon energy in eV.",
+        "Subtract the work function to find Ekmax.",
+        "The stopping potential in volts equals Ekmax in eV."
+      ],
+      "why": "The photon energy is about 4.97 eV, which is greater than 4.30 eV, so electrons are released with up to 0.67 eV. In volts, the stopping potential is numerically the same as Ekmax in eV."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-09",
+      "type": "short",
+      "q": "Explain why no photoelectrons are emitted when light of a frequency below the threshold frequency is shone on a metal surface, however intense the light.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Light consists of photons, each with energy E = hf.",
+          "any": [
+            "photon",
+            "hf",
+            "h f",
+            "quantum",
+            "quanta",
+            "packet"
+          ]
+        },
+        {
+          "text": "Each photon interacts with only one electron, and gives it all of its energy (a one-to-one interaction), and electrons cannot accumulate energy from several photons.",
+          "any": [
+            "one electron",
+            "one photon",
+            "single",
+            "one-to-one",
+            "one to one",
+            "all of its energy",
+            "accumulate",
+            "build up",
+            "store"
+          ]
+        },
+        {
+          "text": "If hf is less than the work function, no electron can gain enough energy to escape from the metal, so none is emitted.",
+          "any": [
+            "work function",
+            "less than",
+            "not enough energy",
+            "insufficient",
+            "cannot escape",
+            "cannot leave",
+            "enough energy"
+          ]
+        }
+      ],
+      "model": "Light is made of photons, each of energy hf. Each photon gives all of its energy to a single electron, and an electron cannot store energy from several photons. Below the threshold frequency, hf is less than the work function, so no electron can gain enough energy to escape, however many photons arrive.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A mark for photons with E = hf, one for the one-to-one interaction, and one for the comparison with the work function. \"The energy builds up slowly\" is the wave-model idea that has to be avoided."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-10",
+      "type": "short",
+      "q": "Define the work function of a metal and state Einstein's photoelectric equation, explaining what each term represents.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The work function is the minimum energy needed to remove an electron from the surface of the metal.",
+          "any": [
+            "minimum energy",
+            "least energy",
+            "smallest energy",
+            "minimum amount"
+          ]
+        },
+        {
+          "text": "hf = Φ + Ekmax, where hf is the photon energy, Φ the work function and Ekmax the maximum kinetic energy of the emitted electrons.",
+          "any": [
+            "hf = ",
+            "h f = ",
+            "hf=",
+            "ekmax",
+            "maximum kinetic",
+            "photon energy",
+            "max ke"
+          ]
+        }
+      ],
+      "model": "The work function is the minimum energy needed to remove an electron from the surface of a metal. Einstein's equation is hf = Φ + Ekmax: the photon energy hf is shared between the work function Φ and the maximum kinetic energy Ekmax of the electron.",
+      "command": "define",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "\"Minimum\" is the word that matters in the definition, and the equation must have each term described."
+    },
+    {
+      "id": "phy-as-photons-photoelectric-effect-11",
+      "type": "short",
+      "q": "In a photocell, the frequency of the radiation is kept constant, above the threshold frequency, and the intensity of the radiation is doubled. State and explain the effect on (a) the photocurrent and (b) the stopping potential.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "(a) The photocurrent doubles, because twice as many photons arrive each second, so twice as many electrons are emitted each second.",
+          "any": [
+            "doubles",
+            "double",
+            "twice",
+            "proportional",
+            "increases",
+            "more photons",
+            "more electrons",
+            "greater number"
+          ]
+        },
+        {
+          "text": "(b) The stopping potential is unchanged.",
+          "any": [
+            "unchanged",
+            "same",
+            "no change",
+            "does not change",
+            "stays",
+            "remains",
+            "constant",
+            "not change",
+            "doesn't change"
+          ]
+        },
+        {
+          "text": "Because the energy of each photon (hf) is unchanged, so Ekmax = hf − Φ is unchanged, and e Vs = Ekmax.",
+          "any": [
+            "energy of each photon",
+            "each photon",
+            "hf",
+            "ekmax",
+            "kinetic energy",
+            "frequency"
+          ]
+        }
+      ],
+      "model": "(a) Doubling the intensity at constant frequency doubles the number of photons arriving each second, so twice as many electrons are released each second and the photocurrent doubles. (b) The energy of each photon is unchanged, so Ekmax = hf − Φ is unchanged and the stopping potential, given by e Vs = Ekmax, is unchanged.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The two effects come from two different ideas: the number of photons for the current, and the energy of each photon for the stopping potential."
+    }
+  ]
+}

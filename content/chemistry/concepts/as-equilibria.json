@@ -1,0 +1,355 @@
+{
+  "id": "as-equilibria",
+  "title": "Chemical equilibrium and Le Chatelier's principle",
+  "level": "as",
+  "summary": "Describe dynamic equilibrium, predict how the position of equilibrium shifts when conditions change, and explain the compromise conditions used in the Haber and Contact processes.",
+  "sections": [
+    {
+      "heading": "Reversible reactions and dynamic equilibrium",
+      "body": "Many reactions can go in both directions. In a reversible reaction, written with the symbol ⇌, the products can react to re-form the reactants. If the reaction takes place in a **closed system**, where nothing can enter or leave, the mixture eventually reaches a state called **dynamic equilibrium**.\n\nAt dynamic equilibrium:\n\n- the rate of the forward reaction equals the rate of the reverse reaction;\n- the concentrations of all the reactants and products are **constant**, though not necessarily equal to each other;\n- both reactions are still happening, which is why it is called dynamic;\n- the macroscopic properties of the mixture, such as colour, pressure and density, stay constant.\n\nThe system must be closed. If the carbon dioxide made when calcium carbonate is heated is allowed to escape from an open tube, the reverse reaction cannot take place and equilibrium is never reached. Equilibrium can be approached from either side: mixing H₂ and I₂, or starting with pure HI, gives the same final mixture at the same temperature."
+    },
+    {
+      "heading": "Le Chatelier's principle",
+      "body": "**Le Chatelier's principle** says that when a change is made to a system in dynamic equilibrium, the position of equilibrium shifts in the direction that tends to oppose the change. 'Position of equilibrium' means the relative amounts of reactants and products in the equilibrium mixture. 'Shifts to the right' means that more products are present once equilibrium has been re-established.\n\nThe principle is a rule for predicting the direction of the shift, not an explanation of why it happens. It tells you the direction, but it does not say that the original conditions are fully restored. After extra reactant is added, the new equilibrium contains more product, but there is still more reactant than before the addition.\n\nThe principle is applied to four types of change, covered in the next section: concentration, pressure, temperature and catalyst. Only the first three can alter the position of equilibrium, and **only temperature changes the equilibrium constant**, which is covered in a later topic."
+    },
+    {
+      "heading": "Predicting the shift for each type of change",
+      "body": "Apply the principle with one question each time: which direction would oppose this change?\n\n- **Concentration.** Adding reactant (or removing product) opposes the change by using up reactant, so the position shifts **right**. Adding product (or removing reactant) shifts it left. Industrial processes remove the product continuously so that the reaction keeps moving towards it.\n- **Pressure (gases only).** An increase in pressure is opposed by reducing the number of gas molecules, so the position shifts towards the side with **fewer moles of gas**. In N₂ + 3H₂ ⇌ 2NH₃, there are 4 mol of gas on the left and 2 mol on the right, so high pressure favours ammonia. If the number of moles of gas is the same on both sides, as in H₂ + I₂ ⇌ 2HI, pressure has no effect on the position.\n- **Temperature.** A rise in temperature is opposed by absorbing heat, so the position shifts in the **endothermic** direction. For an exothermic forward reaction (ΔH negative), raising the temperature shifts the position left and lowers the yield. Cooling favours the exothermic direction. Temperature also changes the rate, but it is the only one of these changes that alters the equilibrium constant.\n- **Catalyst.** A catalyst speeds the forward and reverse reactions equally, so it does **not** change the position of equilibrium or the yield. It only makes the equilibrium mixture form faster."
+    },
+    {
+      "heading": "Colour changes as evidence of a shift",
+      "body": "Coloured equilibria make shifts visible. Nitrogen dioxide (brown) and dinitrogen tetroxide (colourless) are in equilibrium: 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. Cooling the gas mixture favours the exothermic forward reaction, so the position shifts right and the brown colour fades. Compressing the mixture also favours N₂O₄, because there are fewer moles of gas on the right. The colour may look darker for a moment simply because the gas has been squeezed into a smaller volume, then fade as the position shifts.\n\nThe chromate(VI) and dichromate(VI) system is a useful solution example: 2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l), with yellow chromate on the left and orange dichromate on the right. Adding acid raises [H⁺] and shifts the position right, giving orange. Adding alkali removes H⁺ (it reacts to make water), which shifts the position left and the solution turns yellow.\n\nWhen you explain a colour change, state the change imposed, the direction of the shift and the colour of the species that is now favoured."
+    },
+    {
+      "heading": "The Haber process: yield, rate and cost",
+      "body": "The Haber process makes ammonia: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. The forward reaction is exothermic and reduces the number of moles of gas from 4 to 2. Le Chatelier's principle therefore says the **equilibrium yield is highest at low temperature and high pressure**.\n\nThe industrial conditions are a compromise between yield, rate and cost:\n\n- **Temperature about 450 °C.** A lower temperature would give a better yield but the reaction would be far too slow. The temperature chosen gives an acceptable rate and a useful yield.\n- **Pressure about 200 atm.** Higher pressure increases both the yield and the rate, but very high pressure needs thicker, more expensive equipment and more energy for compression, and it is more dangerous.\n- **Iron catalyst.** It increases the rate so that equilibrium is reached quickly at a moderate temperature. It does not change the yield.\n- **Recycling.** Only a minor fraction of the gases is converted on each pass through the reactor. Ammonia is condensed and removed, and the unreacted nitrogen and hydrogen are returned to the reactor."
+    },
+    {
+      "heading": "The Contact process and choosing compromise conditions",
+      "body": "Sulfuric acid is made by the Contact process, whose key step is 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −196 kJ mol⁻¹. As with the Haber process, the forward reaction is exothermic and decreases the number of moles of gas (3 to 2). A temperature of about 450 °C is used with a vanadium(V) oxide catalyst, as a compromise between yield and rate.\n\nThe pressure is only slightly above atmospheric, about 1 to 2 atm. This surprises students who expect 'fewer moles, so use high pressure', but the conversion is already around 99 % when the gases pass over several catalyst beds with cooling in between, so high pressure would add large costs for almost no gain. The SO₃ is then absorbed in concentrated sulfuric acid, not water, because adding SO₃ directly to water gives a fine acid mist that is hard to condense.\n\nThe general method for any compromise question is: (1) state what the equilibrium position wants (temperature and pressure direction, from ΔH and moles of gas), (2) state what the rate wants (higher temperature and pressure, catalyst), (3) say where the two conflict, and (4) mention cost and safety. Examiners reward explicit reasoning, not a list of conditions."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Predicting a shift from ΔH and gas moles",
+      "problem": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −196 kJ mol⁻¹, predict the effect on the equilibrium yield of SO₃ of (a) raising the temperature, (b) raising the pressure, (c) adding a catalyst.",
+      "steps": [
+        "(a) The forward reaction is exothermic, so the backward reaction is endothermic. Raising the temperature shifts the position in the endothermic direction, to the left. The yield of SO₃ falls.",
+        "(b) There are 3 mol of gas on the left and 2 mol on the right. Raising the pressure shifts the position towards fewer moles of gas, to the right. The yield of SO₃ rises.",
+        "(c) A catalyst speeds up the forward and reverse reactions by the same factor. The position and yield do not change, but equilibrium is reached more quickly."
+      ],
+      "answer": "(a) yield decreases; (b) yield increases; (c) no change in yield"
+    },
+    {
+      "title": "Explaining a colour change",
+      "problem": "A sealed syringe contains brown NO₂ and colourless N₂O₄ in equilibrium: 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. The syringe is placed in iced water. Explain the observation.",
+      "steps": [
+        "Cooling removes heat, so the system opposes the change by releasing heat, which is the exothermic direction.",
+        "The forward reaction is exothermic (ΔH negative), so the position shifts right.",
+        "More colourless N₂O₄ and less brown NO₂ are present, so the colour fades."
+      ],
+      "answer": "Cooling shifts the position to the exothermic side (right); more colourless N₂O₄ forms, so the mixture becomes paler."
+    }
+  ],
+  "mistakes": [
+    "Saying a catalyst increases the yield at equilibrium. → A catalyst speeds up both directions equally, so the position and yield are the same; the only gain is that equilibrium is reached faster.",
+    "Saying that at equilibrium the reaction has stopped, or that the concentrations of reactants and products are equal. → At dynamic equilibrium both reactions continue at equal rates and the concentrations are constant, not necessarily equal.",
+    "Saying that raising the temperature increases the yield of an exothermic reaction because the rate is higher. → The rate goes up, but the position shifts to the endothermic side, so an exothermic forward reaction gives a lower equilibrium yield at higher temperature. The industrial temperature is a compromise.",
+    "Predicting a pressure effect when there are equal moles of gas on each side, as in H₂ + I₂ ⇌ 2HI. → Count the moles of gas on each side first. If they are equal, pressure has no effect on the position.",
+    "Believing Le Chatelier's principle means the original concentrations are restored. → The shift only partly opposes the change. After adding extra reactant, the new equilibrium still contains more of that reactant than before.",
+    "Applying a pressure argument to a reaction in solution or to solids. → Pressure affects only gas-phase equilibria. For solutions, concentration is the relevant variable."
+  ],
+  "glossary": [
+    {
+      "term": "dynamic equilibrium",
+      "definition": "The state of a reversible reaction in a closed system in which the forward and reverse reactions occur at the same rate, so the concentrations of reactants and products stay constant.",
+      "markScheme": "Credit both \"rates of the forward and backward reactions are equal\" and \"concentrations remain constant\", and mention a closed system. Do not write that the reaction has stopped."
+    },
+    {
+      "term": "Le Chatelier's principle",
+      "definition": "If a change is made to a system at equilibrium, the position of equilibrium shifts to oppose the change.",
+      "markScheme": "Say that the equilibrium position moves in the direction that opposes (counteracts) the change. Do not say it 'cancels' the change."
+    },
+    {
+      "term": "position of equilibrium",
+      "definition": "The relative amounts of reactants and products in the equilibrium mixture.",
+      "markScheme": "Use \"relative amounts (proportions or concentrations) of reactants and products at equilibrium\". 'Shifts to the right' means more products."
+    },
+    {
+      "term": "closed system",
+      "definition": "A system in which no substance can enter or leave, so a reversible reaction can reach equilibrium.",
+      "markScheme": "Mention that no matter is exchanged with the surroundings. 'Sealed' is accepted."
+    },
+    {
+      "term": "catalyst",
+      "definition": "A substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is not used up.",
+      "markScheme": "Credit \"alternative route\" or \"lower activation energy\" and \"not used up\". At equilibrium: \"speeds up both directions equally so no change in position\"."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-equilibria-01",
+      "type": "mcq",
+      "q": "A reversible reaction reaches dynamic equilibrium in a closed container. Which statement is true at equilibrium?",
+      "options": [
+        "The concentrations of the reactants and products are equal",
+        "All the reactants have been converted into products",
+        "The rate of the forward reaction equals the rate of the reverse reaction",
+        "Both reactions have stopped"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Dynamic equilibrium means the forward and reverse rates are equal, so the concentrations are constant. Equal concentrations are a common mistake: the amounts depend on the position of equilibrium and are usually not equal."
+    },
+    {
+      "id": "as-equilibria-02",
+      "type": "mcq",
+      "q": "A catalyst is added to a mixture that is already at equilibrium at constant temperature. What is the effect?",
+      "options": [
+        "The composition of the equilibrium mixture does not change",
+        "The equilibrium yield of the product increases",
+        "The forward reaction speeds up but the reverse reaction does not",
+        "The equilibrium moves to the endothermic side"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A catalyst speeds up both directions by the same factor, so the position does not change. Choosing a higher yield confuses a faster approach to equilibrium with a different equilibrium."
+    },
+    {
+      "id": "as-equilibria-03",
+      "type": "mcq",
+      "q": "The equilibrium 2NO₂(g) ⇌ N₂O₄(g) has ΔH = −57 kJ mol⁻¹ for the forward reaction. The pressure on the mixture is increased at constant temperature. What happens?",
+      "options": [
+        "The position shifts left because the forward reaction is exothermic",
+        "The position does not change because a higher pressure speeds up the forward and reverse reactions equally",
+        "There is no change because the temperature is constant",
+        "The position shifts right because there are fewer moles of gas on the right"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Two moles of gas become one, so higher pressure favours N₂O₄. The sign of ΔH matters for temperature changes, not for a pressure change at constant temperature. Raising the pressure does speed up both reactions, but not equally: the side with more gas molecules is speeded up more, so the position still shifts to the right. The option that says the rates change equally is therefore wrong."
+    },
+    {
+      "id": "as-equilibria-04",
+      "type": "mcq",
+      "q": "H₂(g) + I₂(g) ⇌ 2HI(g) has ΔH = −10 kJ mol⁻¹ for the forward reaction. Which change increases the proportion of HI in the equilibrium mixture?",
+      "options": [
+        "Increasing the pressure",
+        "Decreasing the temperature",
+        "Adding a catalyst",
+        "Increasing the temperature"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The forward reaction is exothermic, so cooling shifts the position to the right. There are 2 mol of gas on each side, so pressure has no effect on the position, and a catalyst does not change it either. Raising the temperature is tempting because it speeds up the reaction, but it shifts the position left."
+    },
+    {
+      "id": "as-equilibria-05",
+      "type": "mcq",
+      "q": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) has ΔH = −196 kJ mol⁻¹. In the Contact process the conditions are about 450 °C, a pressure of 1 to 2 atm and a vanadium(V) oxide catalyst. Which statement explains the choice of conditions?",
+      "options": [
+        "A higher temperature would increase the equilibrium yield, so 450 °C is used as it is high enough for a good yield",
+        "The catalyst increases the equilibrium yield, so a low temperature is unnecessary",
+        "450 °C is a compromise between a good yield (favoured by low temperature) and a fast rate, and high pressure is not worth its cost because the conversion is already high",
+        "A low pressure is used because there are more moles of gas on the right"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Exothermic reactions favour low temperature for yield, but the rate would be too slow, so 450 °C is a compromise. The pressure is low because the conversion is already about 99 % and high pressure would be expensive. The last option reverses the gas moles: there are fewer on the right (2 against 3)."
+    },
+    {
+      "id": "as-equilibria-06",
+      "type": "mcq",
+      "q": "In the equilibrium 2CrO₄²⁻(aq) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) + H₂O(l), chromate is yellow and dichromate is orange. Aqueous sodium hydroxide is added to an orange solution at equilibrium. What is observed, and why?",
+      "options": [
+        "It becomes darker orange because OH⁻ ions are added to the right-hand side",
+        "It turns yellow because OH⁻ removes H⁺, so the position shifts to the left",
+        "It turns yellow because the forward reaction is exothermic",
+        "There is no change because sodium ions are not in the equation"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "OH⁻ reacts with H⁺ to form water, lowering [H⁺], so the position shifts left towards yellow chromate. The first option guesses that adding anything shifts the system to the right."
+    },
+    {
+      "id": "as-equilibria-07",
+      "type": "mcq",
+      "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is at equilibrium in a closed vessel at constant temperature. Extra hydrogen is added and the mixture settles to a new equilibrium. Compared with the original equilibrium, which statement is correct?",
+      "options": [
+        "The concentration of NH₃ is higher, the concentration of N₂ is lower and the concentration of H₂ is higher",
+        "The concentration of H₂ returns to its original value because the system opposes the change completely",
+        "The concentration of NH₃ is lower because the system moves left to use up the extra H₂",
+        "The concentration of N₂ is unchanged because only H₂ was added"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The position shifts right: some of the added hydrogen reacts with nitrogen to make more ammonia, so NH₃ rises and N₂ falls. Not all the extra H₂ is used, so its new concentration is higher than the original. The second option claims the change is fully cancelled, which Le Chatelier's principle does not say."
+    },
+    {
+      "id": "as-equilibria-08",
+      "type": "short",
+      "q": "Describe what is meant by dynamic equilibrium in a reversible reaction.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The rate of the forward reaction is equal to the rate of the reverse reaction.",
+          "any": [
+            "rate of the forward",
+            "forward and reverse",
+            "forward and backward",
+            "same rate",
+            "equal rate",
+            "equal rates"
+          ]
+        },
+        {
+          "text": "The concentrations of reactants and products stay constant (in a closed system).",
+          "any": [
+            "constant",
+            "do not change",
+            "stay the same",
+            "remain",
+            "closed"
+          ]
+        }
+      ],
+      "model": "In dynamic equilibrium the forward and reverse reactions are both still taking place at the same rate, so the concentrations of reactants and products stay constant in a closed system.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Both ideas are needed: equal rates and constant concentrations. 'Nothing is happening' or 'the amounts are equal' would each lose both marks."
+    },
+    {
+      "id": "as-equilibria-09",
+      "type": "short",
+      "q": "In the Haber process, N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, a pressure of about 200 atm is used rather than a much higher pressure. Explain why 200 atm is a compromise.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Higher pressure shifts the equilibrium to the right (fewer moles of gas: 4 on the left, 2 on the right), increasing the yield of ammonia.",
+          "any": [
+            "fewer moles",
+            "fewer molecules",
+            "right",
+            "increases the yield",
+            "higher yield",
+            "more ammonia"
+          ]
+        },
+        {
+          "text": "Higher pressure also increases the rate of reaction (more frequent collisions).",
+          "any": [
+            "rate",
+            "collisions",
+            "faster"
+          ]
+        },
+        {
+          "text": "But very high pressure is expensive (strong equipment and high energy costs for compression) and more dangerous, so a moderate pressure is used.",
+          "any": [
+            "expensive",
+            "cost",
+            "energy",
+            "safety",
+            "dangerous",
+            "strong",
+            "thick"
+          ]
+        }
+      ],
+      "model": "Raising the pressure shifts the equilibrium to the right because there are fewer moles of gas on the right (2 against 4), so it increases the yield of ammonia, and it also increases the rate. However, very high pressures need thicker, stronger pipes and vessels and more energy for compressors, which raises costs and safety risks, so about 200 atm is used as a compromise.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give the benefit (yield and rate), the cost (equipment, energy, safety) and conclude that the pressure is a compromise. Simply writing 'it is expensive' without the benefit side loses marks."
+    },
+    {
+      "id": "as-equilibria-10",
+      "type": "short",
+      "q": "The Haber process uses a temperature of about 450 °C even though the forward reaction is exothermic. Explain why this temperature is used, and why a catalyst is also used.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The forward reaction is exothermic, so a lower temperature would give a higher equilibrium yield of ammonia.",
+          "any": [
+            "exothermic",
+            "lower temperature",
+            "low temperature",
+            "higher yield",
+            "higher equilibrium yield"
+          ]
+        },
+        {
+          "text": "At a lower temperature the rate is too slow, so 450 °C is a compromise between yield and rate.",
+          "any": [
+            "too slow",
+            "rate",
+            "slow",
+            "compromise"
+          ]
+        },
+        {
+          "text": "An iron catalyst increases the rate (by providing an alternative pathway of lower activation energy), allowing a moderate temperature to be used; it does not change the yield.",
+          "any": [
+            "catalyst",
+            "alternative",
+            "activation energy",
+            "lower activation",
+            "faster"
+          ]
+        }
+      ],
+      "model": "Because the forward reaction is exothermic, a lower temperature would increase the equilibrium yield of ammonia, but the rate would be too slow. 450 °C is a compromise that gives a reasonable rate and yield. The iron catalyst speeds up the reaction by providing a route with a lower activation energy so that equilibrium is reached quickly at this moderate temperature; it does not change the position of equilibrium.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Examiners want the conflict between yield and rate stated, then the role of the catalyst. Saying that the catalyst 'increases the yield' is wrong and cancels the third mark."
+    },
+    {
+      "id": "as-equilibria-11",
+      "type": "short",
+      "q": "A sealed tube contains a brown mixture of NO₂ and colourless N₂O₄ in equilibrium: 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. The tube is warmed. State and explain the colour change.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The mixture becomes darker brown.",
+          "any": [
+            "darker",
+            "more brown",
+            "browner",
+            "deeper brown"
+          ]
+        },
+        {
+          "text": "Raising the temperature shifts the equilibrium in the endothermic direction (to the left), forming more NO₂.",
+          "any": [
+            "endothermic",
+            "left",
+            "more no₂",
+            "opposes",
+            "absorbs heat"
+          ]
+        }
+      ],
+      "model": "The mixture becomes darker brown. Increasing the temperature moves the position of equilibrium in the endothermic direction, which is the reverse reaction (to the left), so more brown NO₂ is formed.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "State the direction of the shift, the reason (endothermic direction favoured on heating) and link it to the colour. Reversing the colour change, because the forward reaction is exothermic, is a common slip."
+    }
+  ]
+}

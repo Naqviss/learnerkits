@@ -1,0 +1,352 @@
+{
+  "id": "reacting-masses",
+  "title": "Reacting masses from equations",
+  "level": "igcse",
+  "summary": "Use the mole ratio in a balanced equation to calculate the mass of a product or reactant, work with kilograms and tonnes, and use conservation of mass to explain and calculate mass changes.",
+  "sections": [
+    {
+      "heading": "A balanced equation is a recipe in moles",
+      "body": "The large numbers in a balanced equation tell you how many moles of each substance take part. They do not tell you how many grams. In 2Mg + O₂ → 2MgO, 2 mol of magnesium react with 1 mol of oxygen molecules to give 2 mol of magnesium oxide. The **mole ratio** Mg : O₂ : MgO is 2 : 1 : 2.\n\nTo see the masses, multiply each amount by its Mr: 2 × 24 = 48 g of magnesium reacts with 1 × 32 = 32 g of oxygen to give 2 × 40 = 80 g of magnesium oxide. The reacting masses add up (48 + 32 = 80) because mass is conserved, but notice that they are not in the ratio 2 : 1 : 2. The ratio of the large numbers is a ratio of moles, never of masses."
+    },
+    {
+      "heading": "The four-step method",
+      "body": "Almost every reacting-mass question can be solved the same way:\n\n- **Step 1.** Write the balanced equation for the reaction.\n- **Step 2.** Convert the mass of the substance you are given into moles, using n = m ÷ Mr.\n- **Step 3.** Use the mole ratio from the equation to find the moles of the substance you want.\n- **Step 4.** Convert those moles into a mass, using m = n × Mr.\n\nFor example, in CaCO₃ → CaO + CO₂, how much calcium oxide forms from 10 g of calcium carbonate? The moles of CaCO₃ are 10 ÷ 100 = 0.10 mol. The ratio CaCO₃ : CaO is 1 : 1, so 0.10 mol of CaO forms, with a mass of 0.10 × 56 = 5.6 g. Check the answer: the oxide is lighter than the carbonate because carbon dioxide has been lost, so 5.6 g is sensible."
+    },
+    {
+      "heading": "Scaling up: kilograms and tonnes",
+      "body": "A balanced equation also gives a set of reacting masses that can be scaled to any size. From CaCO₃ → CaO + CO₂, 100 g of calcium carbonate gives 56 g of calcium oxide. The same ratio applies to 100 kg or 100 tonnes, as long as you use the same unit for both the reactant and the product. A tonne is 1000 kg, which is 1 000 000 g.\n\nSo 2.5 tonnes of pure limestone gives 2.5 × 56 ÷ 100 = 1.4 tonnes of quicklime. This is how industry estimates how much product a given amount of raw material can make, before allowing for impurities and for yield. If you prefer to use the four-step method with big masses, the moles are large numbers, but the answer converted back to tonnes will be the same."
+    },
+    {
+      "heading": "Conservation of mass and mass changes",
+      "body": "In every reaction the total mass of the reactants equals the total mass of the products, because atoms are rearranged and none are made or destroyed. The mass of a flask and its contents may still change, if a gas enters or leaves.\n\nWhen calcium carbonate is heated, or when a carbonate reacts with acid in an open flask, carbon dioxide escapes, so the mass of what is left behind goes down. When a metal burns in air, oxygen joins it and the mass of the solid goes up. In both cases the missing or extra mass is the mass of the gas.\n\nThis can be used in calculations. If a flask loses 2.2 g, then 2.2 g of carbon dioxide has escaped, which is 2.2 ÷ 44 = 0.050 mol. The equation then gives the moles, and so the mass, of any other substance in the reaction."
+    },
+    {
+      "heading": "Presenting and checking a calculation",
+      "body": "Write each step so that a mark can be given for method even if an arithmetic slip is made. Quote the Mr you used, show the moles, state the ratio you took from the equation and give the answer with a unit.\n\nChecking is easy with the idea of conservation of mass. A product that is only part of a decomposition should have a lower mass than the reactant. A product that has gained a gas from the air, such as a metal oxide, should have a greater mass than the metal. If the answer is bigger than the total mass of everything that went into the reaction, a mole ratio has been inverted. Take care that the Mr is for the whole substance as it is written in the equation: oxygen gas is O₂ with Mr = 32, not 16."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Mass of product from a mass of reactant",
+      "problem": "Magnesium burns in oxygen: 2Mg + O₂ → 2MgO. Calculate the mass of magnesium oxide formed when 6.0 g of magnesium burns completely. (Ar: Mg = 24, O = 16)",
+      "steps": [
+        "n(Mg) = 6.0 ÷ 24 = 0.25 mol",
+        "The ratio Mg : MgO is 2 : 2, which is 1 : 1, so n(MgO) = 0.25 mol",
+        "Mr of MgO = 24 + 16 = 40",
+        "m(MgO) = 0.25 × 40 = 10 g"
+      ],
+      "answer": "10 g"
+    },
+    {
+      "title": "Scaling to tonnes",
+      "problem": "Iron is made in the blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Calculate the mass of iron that can be made from 1.0 tonne of pure iron(III) oxide. (Ar: Fe = 56, O = 16)",
+      "steps": [
+        "Mr of Fe₂O₃ = (2 × 56) + (3 × 16) = 160",
+        "From the equation, 1 mol of Fe₂O₃ (160 g) gives 2 mol of Fe (2 × 56 = 112 g)",
+        "So 160 tonnes of Fe₂O₃ would give 112 tonnes of iron (the ratio is the same in any unit)",
+        "1.0 tonne of Fe₂O₃ gives 112 ÷ 160 = 0.70 tonnes of iron"
+      ],
+      "answer": "0.70 tonnes"
+    },
+    {
+      "title": "Using a mass loss",
+      "problem": "A sample of calcium carbonate is heated strongly: CaCO₃ → CaO + CO₂. The mass of the solid falls by 2.2 g. Calculate the mass of calcium carbonate that decomposed. (Ar: Ca = 40, C = 12, O = 16)",
+      "steps": [
+        "The mass lost is the mass of carbon dioxide, 2.2 g.",
+        "Mr of CO₂ = 12 + (2 × 16) = 44, so n(CO₂) = 2.2 ÷ 44 = 0.050 mol",
+        "The ratio CaCO₃ : CO₂ is 1 : 1, so n(CaCO₃) = 0.050 mol",
+        "Mr of CaCO₃ = 100, so m(CaCO₃) = 0.050 × 100 = 5.0 g"
+      ],
+      "answer": "5.0 g"
+    }
+  ],
+  "mistakes": [
+    "Using the balancing numbers as masses, so that 2Mg + O₂ → 2MgO is read as 2 g of magnesium reacting with 1 g of oxygen. → The balancing numbers are ratios of moles. Convert to masses by multiplying each by its Mr.",
+    "Calculating with an unbalanced equation. → The mole ratio only works from a balanced equation. Check that the atoms balance before you take the ratio.",
+    "Using the Mr of the wrong substance in the last step, for example the Mr of the reactant instead of the product. → Use the Mr of the substance whose mass you are finding.",
+    "Using 16 for oxygen gas instead of 32. → Oxygen gas is O₂ with Mr = 32. Use the Mr of the species that is in the equation.",
+    "Converting tonnes to grams with the wrong factor. → One tonne is 1000 kg or 1 000 000 g. If both quantities are in tonnes, there is no need to convert at all, just scale.",
+    "Saying that mass is lost in a reaction when a flask gets lighter. → The mass of the gas that escaped accounts for the loss. The total mass of everything has not changed."
+  ],
+  "glossary": [
+    {
+      "term": "mole ratio",
+      "definition": "The ratio of the amounts, in moles, of the substances in a balanced equation, given by the numbers in front of the formulae.",
+      "markScheme": "Say it is the ratio of moles from the balanced equation. Do not describe it as a ratio of masses."
+    },
+    {
+      "term": "law of conservation of mass",
+      "definition": "In a chemical reaction the total mass of the reactants equals the total mass of the products.",
+      "markScheme": "Say that no atoms are created or destroyed, so total mass is unchanged. Do not say \"the substances stay the same\"."
+    },
+    {
+      "term": "reacting mass",
+      "definition": "The mass of a substance that takes part in, or is formed in, a reaction, found from the mole ratio and the Mr.",
+      "markScheme": "Quote the masses as moles from the equation × Mr, with units in grams, kilograms or tonnes."
+    },
+    {
+      "term": "tonne",
+      "definition": "A unit of mass equal to 1000 kg, or 1 000 000 g.",
+      "markScheme": "Give the value as 1000 kg (10⁶ g). Do not confuse it with 1000 g."
+    }
+  ],
+  "questions": [
+    {
+      "id": "reacting-masses-01",
+      "type": "mcq",
+      "q": "In the equation 2H₂ + O₂ → 2H₂O, what is the mole ratio of hydrogen, H₂, to water, H₂O?",
+      "options": [
+        "2 : 1",
+        "1 : 1",
+        "1 : 2",
+        "2 : 3"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The numbers in front of H₂ and H₂O are both 2, so the ratio is 2 : 2, which is 1 : 1. The ratio 2 : 1 is hydrogen to oxygen, and 1 : 2 is oxygen to water."
+    },
+    {
+      "id": "reacting-masses-02",
+      "type": "mcq",
+      "q": "Calcium carbonate decomposes on heating: CaCO₃ → CaO + CO₂. What mass of calcium carbonate is needed to make 28 g of calcium oxide? (Ar: Ca = 40, C = 12, O = 16)",
+      "options": [
+        "28 g",
+        "56 g",
+        "50 g",
+        "100 g"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "28 g of CaO is 28 ÷ 56 = 0.50 mol, so 0.50 mol of CaCO₃ is needed, which is 0.50 × 100 = 50 g. Choosing 28 g assumes the masses are equal, 56 g is the Mr of CaO, and 100 g is the mass of a full mole of CaCO₃."
+    },
+    {
+      "id": "reacting-masses-03",
+      "type": "mcq",
+      "q": "Aluminium reacts with chlorine: 2Al + 3Cl₂ → 2AlCl₃. How many moles of chlorine molecules react with 0.40 mol of aluminium?",
+      "options": [
+        "0.60 mol",
+        "0.27 mol",
+        "0.40 mol",
+        "0.80 mol"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The ratio Al : Cl₂ is 2 : 3, so 0.40 mol of aluminium needs 0.40 × 3 ÷ 2 = 0.60 mol of chlorine. Choosing 0.27 turns the ratio upside down, and 0.40 assumes a 1 : 1 ratio."
+    },
+    {
+      "id": "reacting-masses-04",
+      "type": "mcq",
+      "q": "Which statement about 2Mg + O₂ → 2MgO is correct? (Ar: Mg = 24, O = 16)",
+      "options": [
+        "2 g of magnesium reacts with 1 g of oxygen to make 2 g of magnesium oxide",
+        "24 g of magnesium reacts with 32 g of oxygen to make 56 g of magnesium oxide",
+        "48 g of magnesium reacts with 16 g of oxygen to make 64 g of magnesium oxide",
+        "48 g of magnesium reacts with 32 g of oxygen to make 80 g of magnesium oxide"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Two moles of Mg weigh 48 g, one mole of O₂ weighs 32 g and two moles of MgO weigh 80 g, and 48 + 32 = 80. Reading the equation numbers as grams gives the statement with 2 g, 1 g and 2 g. Using 24 g of Mg ignores the 2 in front, and using 16 g of oxygen uses the mass of one atom instead of one O₂ molecule."
+    },
+    {
+      "id": "reacting-masses-05",
+      "type": "numeric",
+      "q": "Sodium burns in chlorine: 2Na + Cl₂ → 2NaCl. Calculate the mass of sodium chloride formed when 4.6 g of sodium burns in excess chlorine. (Ar: Na = 23, Cl = 35.5)",
+      "answer": 11.7,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(Na) = 4.6 ÷ 23 = 0.20 mol",
+        "Ratio Na : NaCl is 2 : 2, so n(NaCl) = 0.20 mol",
+        "Mr of NaCl = 23 + 35.5 = 58.5",
+        "m = 0.20 × 58.5 = 11.7 g"
+      ],
+      "marks": 3,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the moles of sodium first.",
+        "The ratio of Na to NaCl is 1 : 1."
+      ],
+      "why": "The ratio is 1 : 1, so the moles of sodium chloride equal the moles of sodium. The mass is greater than the sodium alone because chlorine has joined it."
+    },
+    {
+      "id": "reacting-masses-06",
+      "type": "numeric",
+      "q": "Aluminium burns in oxygen: 4Al + 3O₂ → 2Al₂O₃. Calculate the mass of aluminium oxide formed when 5.4 g of aluminium burns completely. (Ar: Al = 27, O = 16)",
+      "answer": 10.2,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(Al) = 5.4 ÷ 27 = 0.20 mol",
+        "Ratio Al : Al₂O₃ is 4 : 2, so n(Al₂O₃) = 0.20 ÷ 2 = 0.10 mol",
+        "Mr of Al₂O₃ = (2 × 27) + (3 × 16) = 102",
+        "m = 0.10 × 102 = 10.2 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many moles of Al₂O₃ form from 4 mol of Al?",
+        "Halve the moles of aluminium."
+      ],
+      "why": "The 4 : 2 ratio means each mole of aluminium makes only half a mole of Al₂O₃. Using 0.20 mol of Al₂O₃ instead gives 20.4 g."
+    },
+    {
+      "id": "reacting-masses-07",
+      "type": "numeric",
+      "q": "Limestone is heated in a kiln: CaCO₃ → CaO + CO₂. What mass of calcium oxide, in tonnes, is made from 2.5 tonnes of pure calcium carbonate? (Ar: Ca = 40, C = 12, O = 16)",
+      "answer": 1.4,
+      "unit": "tonnes",
+      "units": [
+        "t",
+        "tonne"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Mr of CaCO₃ = 100 and Mr of CaO = 56",
+        "From the equation, 100 tonnes of CaCO₃ gives 56 tonnes of CaO",
+        "2.5 tonnes of CaCO₃ gives 2.5 × 56 ÷ 100 = 1.4 tonnes of CaO"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The ratio of masses is the same in any unit.",
+        "Work out the reacting masses in the order 100 : 56."
+      ],
+      "why": "The reacting masses 100 and 56 can be read as tonnes as well as grams. The product is lighter than the limestone because carbon dioxide is lost."
+    },
+    {
+      "id": "reacting-masses-08",
+      "type": "numeric",
+      "q": "Hydrogen peroxide decomposes: 2H₂O₂ → 2H₂O + O₂. Calculate the mass of hydrogen peroxide that must decompose to give 0.48 g of oxygen gas. (Ar: H = 1, O = 16)",
+      "answer": 1.02,
+      "unit": "g",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mr of O₂ = 32, so n(O₂) = 0.48 ÷ 32 = 0.015 mol",
+        "Ratio H₂O₂ : O₂ is 2 : 1, so n(H₂O₂) = 2 × 0.015 = 0.030 mol",
+        "Mr of H₂O₂ = (2 × 1) + (2 × 16) = 34",
+        "m = 0.030 × 34 = 1.02 g"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Oxygen gas is O₂, with Mr = 32.",
+        "Two moles of H₂O₂ are needed for each mole of O₂."
+      ],
+      "why": "The unknown is the reactant, and it has a 2 : 1 ratio to the oxygen. Using Mr = 16 for oxygen or forgetting to double the moles are the two traps."
+    },
+    {
+      "id": "reacting-masses-09",
+      "type": "numeric",
+      "q": "6.20 g of copper(II) carbonate, CuCO₃, is heated strongly until it has all decomposed: CuCO₃ → CuO + CO₂. Calculate the mass of solid residue left. (Ar: Cu = 64, C = 12, O = 16)",
+      "answer": 4,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mr of CuCO₃ = 64 + 12 + (3 × 16) = 124",
+        "n(CuCO₃) = 6.20 ÷ 124 = 0.0500 mol",
+        "Ratio CuCO₃ : CuO is 1 : 1, so n(CuO) = 0.0500 mol",
+        "Mr of CuO = 64 + 16 = 80, so m = 0.0500 × 80 = 4.00 g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The solid left behind is copper(II) oxide, not carbon dioxide.",
+        "You can check by calculating the mass of CO₂ lost: 6.20 minus the residue."
+      ],
+      "why": "Only the copper(II) oxide remains as a solid. Check: 0.0500 mol of CO₂ has a mass of 2.20 g, and 6.20 − 2.20 = 4.00 g, so mass is conserved."
+    },
+    {
+      "id": "reacting-masses-10",
+      "type": "short",
+      "q": "Describe the steps used to calculate the mass of a product from the mass of one reactant, using a balanced equation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Write the balanced equation to get the mole ratio of the reactant and the product.",
+          "any": [
+            "balanced equation",
+            "mole ratio",
+            "ratio"
+          ]
+        },
+        {
+          "text": "Convert the mass of the given reactant to moles using moles = mass ÷ Mr.",
+          "any": [
+            "mass ÷ mr",
+            "mass / mr",
+            "divide",
+            "moles of",
+            "convert"
+          ]
+        },
+        {
+          "text": "Use the ratio to find the moles of product, then multiply by its Mr to find the mass.",
+          "any": [
+            "multiply",
+            "× mr",
+            "x mr",
+            "mass of product"
+          ]
+        }
+      ],
+      "model": "Write the balanced equation so that the mole ratio is known. Convert the mass of the reactant to moles by dividing by its Mr. Use the mole ratio to find the moles of the product and multiply by the Mr of the product to get its mass.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The sequence is mass → moles → moles of the other substance → mass. A student who skips the moles stage and compares masses directly will get the wrong answer."
+    },
+    {
+      "id": "reacting-masses-11",
+      "type": "short",
+      "q": "5.0 g of calcium carbonate is added to excess dilute hydrochloric acid in an open conical flask standing on a balance. The reading falls by 2.2 g. Explain why the reading falls and state the mass of carbon dioxide produced.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Carbon dioxide gas is produced and escapes into the air from the open flask.",
+          "any": [
+            "escape",
+            "gas",
+            "leaves",
+            "lost"
+          ]
+        },
+        {
+          "text": "The mass of carbon dioxide is equal to the mass lost, 2.2 g (total mass is conserved).",
+          "any": [
+            "2.2",
+            "same as the mass lost",
+            "equal to"
+          ]
+        }
+      ],
+      "model": "Carbon dioxide gas is formed and escapes from the open flask into the air, so the balance reads less. The mass of carbon dioxide made is equal to the mass lost, 2.2 g, and the total mass of all the substances has not changed.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The mass is not destroyed: it is carried away by the gas. In a flask closed with a bung the balance reading would stay constant. As a check, 5.0 g of calcium carbonate is 0.050 mol, which gives 0.050 mol of CO₂ = 2.2 g."
+    }
+  ]
+}

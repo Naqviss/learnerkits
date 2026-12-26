@@ -1,0 +1,376 @@
+{
+  "id": "phy-as-diffraction-grating",
+  "title": "The diffraction grating",
+  "level": "as",
+  "summary": "Derive and use d sin θ = n λ for a diffraction grating, find the maximum number of orders, measure wavelengths from lasers and spectra, and compare gratings with double slits.",
+  "sections": [
+    {
+      "heading": "What a diffraction grating is",
+      "body": "A **diffraction grating** is a piece of glass or plastic with a very large number of narrow, parallel, equally spaced slits (or lines) ruled on it, often hundreds per millimetre. The distance between the centres of neighbouring slits is the **grating spacing** d. A grating is usually described by the number of lines per unit length, N, so that d = 1 ÷ N. A grating of 600 lines per mm has N = 6.00 × 10⁵ lines per metre and d = 1 ÷ (6.00 × 10⁵) = 1.67 × 10⁻⁶ m.\n\nA transmission grating lets the light pass through. A reflection grating works on the same principle, and a compact disc is a natural example: the closely spaced tracks, about 1.6 µm apart, split reflected white light into colours. When parallel monochromatic light shines normally on a grating, it emerges as a set of narrow, bright beams at particular angles. They are the **maxima**, and each is numbered by its **order** n."
+    },
+    {
+      "heading": "The grating equation d sin θ = n λ",
+      "body": "Consider parallel light of wavelength λ meeting the grating normally, so that all the slits are lit in phase. Look at the light leaving in a direction that makes an angle θ with the straight-through direction. Light from two neighbouring slits has to travel different distances to reach a distant point in that direction, and the path difference is\n\n**path difference = d sin θ**\n\nThis comes from the right-angled triangle formed by the slit spacing d (the hypotenuse) and the extra distance travelled by the ray from the lower slit (the side opposite θ). If this path difference is a whole number of wavelengths, light from every pair of neighbouring slits arrives in phase, and so light from all the slits adds constructively. The condition for a maximum is therefore\n\n**d sin θ = n λ**, where n = 0, 1, 2, 3 ...\n\nThe n = 0 beam goes straight through at θ = 0° and is called the central (zeroth-order) maximum, which is the same for every wavelength. The beams with n = 1 are the first order, one on each side, then n = 2 and so on. Angles are measured from the straight-through direction. Unlike the double-slit formula, this equation is exact: the angles are large, tens of degrees, so you must not replace sin θ with θ or tan θ."
+    },
+    {
+      "heading": "Why a grating is better than a double slit",
+      "body": "A grating and a double slit with the same spacing d produce maxima in exactly the same directions, since both obey d sin θ = n λ. The difference is in the quality of the maxima.\n\nWith two slits the fringes are broad and fade gradually from bright to dark. With a grating there are hundreds or thousands of slits. Move a little away from the angle of a maximum, and the path differences between slits that are far apart begin to add up so that, for example, the light from slit 1 is cancelled by the light from a slit somewhere along the grating. With very many slits, cancellation occurs at almost every angle, leaving only narrow **sharp maxima** with wide dark gaps between. The more slits are illuminated, the sharper they are.\n\nAll the light that the slits transmit is concentrated into these few narrow beams, so each maximum is also much **brighter**. The sharpness lets the angle be measured precisely, so a grating gives accurate values for wavelength, and it separates two close wavelengths that would overlap in a double-slit pattern."
+    },
+    {
+      "heading": "How many orders can be seen?",
+      "body": "The sine of an angle cannot be larger than 1, so d sin θ = n λ can only be satisfied if n λ ≤ d. The highest order is the largest whole number below d ÷ λ. If d ÷ λ is exactly a whole number, that order would leave at 90°, along the grating, and cannot be seen, so take the next whole number down.\n\nThe maxima are present on both sides of the centre, so the total number seen is 2 n(max) + 1, counting the central one. For d = 1.67 × 10⁻⁶ m and λ = 589 nm, d ÷ λ = 2.83, so the highest order is 2 and there are 5 maxima in all. Using a shorter wavelength, or a grating with a larger spacing, gives more orders."
+    },
+    {
+      "heading": "Measuring wavelengths and spectra",
+      "body": "**Laser light.** A narrow laser beam is passed normally through a grating of known spacing, and the bright spots on a screen at a distance D are located. If a spot of order n is a distance x from the central spot, then tan θ = x ÷ D, and from this θ is found. Then λ = d sin θ ÷ n. Measuring the spots on both sides and using the average, and using a high order to get a larger angle, both reduce the percentage uncertainty.\n\n**White light.** The central maximum is white, because all wavelengths have zero path difference at θ = 0°. In each higher order the light is spread into a continuous **spectrum**. Since sin θ = n λ ÷ d, a longer wavelength gives a larger angle, so violet is nearest the centre and red furthest from it, the opposite way round from a prism. For white light from 400 nm to 700 nm, the first-order spectrum does not overlap the second (700 nm in first order falls before 800 nm in second order), but the second and third orders do overlap, because 3 × 400 nm = 1200 nm is less than 2 × 700 nm = 1400 nm.\n\n**Line spectra.** Light from a gas discharge lamp gives separate coloured lines instead of a continuous spectrum, each line at an angle that gives the wavelength. Astronomers and chemists use gratings in spectrometers to identify elements from the wavelengths of their spectral lines."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Angles and number of maxima for a laser",
+      "problem": "Laser light of wavelength 633 nm falls normally on a diffraction grating with 300 lines per mm. Calculate the angle of the first-order maximum and the total number of maxima that can be seen.",
+      "steps": [
+        "N = 300 lines per mm = 3.00 × 10⁵ lines per m, so d = 1 ÷ (3.00 × 10⁵) = 3.33 × 10⁻⁶ m",
+        "d sin θ = n λ with n = 1: sin θ = 633 × 10⁻⁹ ÷ 3.33 × 10⁻⁶ = 0.190",
+        "θ = 10.9°",
+        "Maximum order: d ÷ λ = 3.33 × 10⁻⁶ ÷ 633 × 10⁻⁹ = 5.27, so n(max) = 5",
+        "Total number of maxima = 2 × 5 + 1 = 11"
+      ],
+      "answer": "θ = 10.9° for the first order and 11 maxima in total"
+    },
+    {
+      "title": "Wavelength from the angle of a maximum",
+      "problem": "A grating has 500 lines per mm. The second-order maximum for a beam of light is at 36.9° to the straight-through direction. Calculate the wavelength of the light.",
+      "steps": [
+        "d = 1 ÷ (5.00 × 10⁵) = 2.00 × 10⁻⁶ m",
+        "λ = d sin θ ÷ n = 2.00 × 10⁻⁶ × sin 36.9° ÷ 2",
+        "sin 36.9° = 0.600, so λ = 2.00 × 10⁻⁶ × 0.600 ÷ 2 = 6.00 × 10⁻⁷ m",
+        "λ = 600 nm"
+      ],
+      "answer": "600 nm"
+    }
+  ],
+  "mistakes": [
+    "Using the number of lines per millimetre as the spacing d. → d is the distance between lines, d = 1 ÷ N. For 400 lines per mm, d = 1 ÷ 400 000 m = 2.5 × 10⁻⁶ m. Convert from mm to m before taking the reciprocal.",
+    "Using the angle between the two first-order maxima as θ. → θ is measured from the straight-through direction to one maximum. If the angle between the two first-order beams is given, halve it.",
+    "Counting the central maximum as the first order. → The central maximum is the zeroth order (n = 0). The first order is the first pair of beams either side of it.",
+    "Finding the total number of maxima as 2n(max). → The central maximum is also seen, so the total is 2n(max) + 1. Also check that the highest order is strictly below d ÷ λ when that is a whole number.",
+    "In a grating spectrum, red is nearest the centre as with a prism. → Since sin θ is proportional to λ, red (the longest wavelength) is at the largest angle, and violet is nearest the centre.",
+    "Using tan θ or θ in d sin θ = n λ. → The equation uses the sine of the angle. If you find θ from a distance on a screen with tan θ = x ÷ D, use that θ in sin θ."
+  ],
+  "glossary": [
+    {
+      "term": "diffraction grating",
+      "definition": "A plate with a large number of equally spaced parallel slits that produces narrow, bright maxima at angles given by d sin θ = n λ.",
+      "markScheme": "Say many equally spaced parallel slits, and give the equation d sin θ = n λ."
+    },
+    {
+      "term": "grating spacing",
+      "definition": "The distance d between the centres of neighbouring slits, equal to 1 divided by the number of lines per metre.",
+      "markScheme": "State that d is the distance between neighbouring slits (the reciprocal of lines per metre). It is not the number of lines per mm."
+    },
+    {
+      "term": "order of a maximum",
+      "definition": "The integer n in d sin θ = n λ, which gives the path difference between neighbouring slits in wavelengths; the central maximum has n = 0.",
+      "markScheme": "Credit \"the whole number of wavelengths in the path difference between adjacent slits\". The central maximum is n = 0."
+    },
+    {
+      "term": "central (zero-order) maximum",
+      "definition": "The undeviated beam at θ = 0° in which light of every wavelength is in phase.",
+      "markScheme": "Say that all wavelengths have zero path difference, so with white light the central maximum is white."
+    },
+    {
+      "term": "line spectrum",
+      "definition": "A spectrum of separate coloured lines, each at a single wavelength, produced by an excited gas.",
+      "markScheme": "Say that it consists of discrete wavelengths. A continuous spectrum has all wavelengths."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-diffraction-grating-01",
+      "type": "mcq",
+      "q": "A diffraction grating has 400 lines per millimetre. What is the spacing between neighbouring lines?",
+      "options": [
+        "2.5 × 10⁻³ m",
+        "4.0 × 10⁻⁴ m",
+        "2.5 × 10⁻⁶ m",
+        "4.0 × 10⁵ m"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The spacing d is the reciprocal of the number of lines per metre: 400 lines per mm is 4.0 × 10⁵ lines per m, so d = 2.5 × 10⁻⁶ m. 2.5 × 10⁻³ m forgets to convert from mm to m, and the other two are the number of lines or its inverse in the wrong units."
+    },
+    {
+      "id": "phy-as-diffraction-grating-02",
+      "type": "mcq",
+      "q": "A diffraction grating and a double slit have the same slit spacing and are illuminated with the same monochromatic light. How do the maxima from the grating compare with the fringes from the double slit?",
+      "options": [
+        "They are in different directions and wider",
+        "They are in the same directions but wider and dimmer",
+        "They are in the same directions but narrower and dimmer",
+        "They are in the same directions but narrower and brighter"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Both obey d sin θ = n λ, so the maxima are in the same directions. With many slits, light cancels at almost all other angles, so the maxima are much sharper, and because all the transmitted light is concentrated into them, they are brighter."
+    },
+    {
+      "id": "phy-as-diffraction-grating-03",
+      "type": "mcq",
+      "q": "White light passes normally through a diffraction grating. In the first-order spectrum, which colour is nearest to the central maximum?",
+      "options": [
+        "Red",
+        "Violet",
+        "Green",
+        "None, because the first-order spectrum is white"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "From sin θ = λ ÷ d, the shortest wavelength has the smallest angle. Violet therefore lies nearest the centre and red furthest, which is the reverse of the order from a prism. The white maximum is the zeroth order, not the first."
+    },
+    {
+      "id": "phy-as-diffraction-grating-04",
+      "type": "mcq",
+      "q": "Light of wavelength 500 nm is incident normally on a grating with a line spacing of 2.0 × 10⁻⁶ m. How many bright maxima, including the central one, can be seen?",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "3"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "d ÷ λ = 4.0, but the fourth order would be at exactly 90° and cannot be seen, so the highest order seen is 3. The total is 2 × 3 + 1 = 7. Choosing 9 includes the fourth order, and 3 forgets the second side and the central beam."
+    },
+    {
+      "id": "phy-as-diffraction-grating-05",
+      "type": "numeric",
+      "q": "A diffraction grating has 250 lines per millimetre. Calculate the spacing between neighbouring lines, in metres, in standard form.",
+      "answer": 4e-06,
+      "unit": "m",
+      "units": [
+        "metres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "N = 250 lines per mm = 2.50 × 10⁵ lines per m",
+        "d = 1 ÷ N = 1 ÷ (2.50 × 10⁵)",
+        "d = 4.0 × 10⁻⁶ m"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "First change the number of lines per mm to lines per metre.",
+        "The spacing is the reciprocal of the number of lines per metre."
+      ],
+      "why": "Convert lines per millimetre to lines per metre, then take the reciprocal. 250 lines per mm gives 4.0 micrometres between lines."
+    },
+    {
+      "id": "phy-as-diffraction-grating-06",
+      "type": "numeric",
+      "q": "Light of wavelength 589 nm falls normally on a grating with 600 lines per millimetre. Calculate the angle between the straight-through direction and the first-order maximum.",
+      "answer": 20.69541590120117,
+      "unit": "°",
+      "units": [
+        "degrees"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (6.00 × 10⁵) = 1.667 × 10⁻⁶ m",
+        "sin θ = n λ ÷ d = 589 × 10⁻⁹ ÷ 1.667 × 10⁻⁶ = 0.3534",
+        "θ = 20.7°"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the spacing d from the number of lines per millimetre.",
+        "Use d sin θ = n λ with n = 1."
+      ],
+      "why": "Find d first, then use d sin θ = n λ with n = 1. A common slip is to use the number of lines per mm as d, which makes sin θ almost zero. Inverting the ratio is also wrong: d ÷ λ = 2.83 would need a sine greater than 1, which is impossible."
+    },
+    {
+      "id": "phy-as-diffraction-grating-07",
+      "type": "numeric",
+      "q": "A diffraction grating has 300 lines per millimetre. A laser beam falls normally on it, and the second-order maximum is at 22.4° to the straight-through direction. Calculate the wavelength of the laser light, in nanometres (nm).",
+      "answer": 635.1172939171234,
+      "unit": "nm",
+      "units": [
+        "nanometres"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (3.00 × 10⁵) = 3.333 × 10⁻⁶ m",
+        "λ = d sin θ ÷ n = 3.333 × 10⁻⁶ × sin 22.4° ÷ 2",
+        "λ = 6.35 × 10⁻⁷ m = 635 nm"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the value of n for the second-order maximum?",
+        "λ = d sin θ ÷ n."
+      ],
+      "why": "Rearrange d sin θ = n λ for the wavelength, using n = 2 for the second order. Using n = 1 would give 1270 nm, which is not visible light."
+    },
+    {
+      "id": "phy-as-diffraction-grating-08",
+      "type": "numeric",
+      "q": "Light of wavelength 656 nm falls normally on a grating with 450 lines per millimetre. Calculate the highest order of maximum that can be observed.",
+      "answer": 3,
+      "tolerance": 0.01,
+      "sf": 1,
+      "working": [
+        "d = 1 ÷ (4.50 × 10⁵) = 2.22 × 10⁻⁶ m",
+        "n(max) is less than d ÷ λ = 2.22 × 10⁻⁶ ÷ 656 × 10⁻⁹ = 3.39",
+        "The highest order is a whole number: 3"
+      ],
+      "marks": 2,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The largest possible value of sin θ is 1.",
+        "Find d ÷ λ and take the whole number below it."
+      ],
+      "why": "The sine of the angle cannot exceed 1, so n must be no greater than d ÷ λ = 3.39. Rounding up to 4 would require sin θ greater than 1, so the highest order is 3."
+    },
+    {
+      "id": "phy-as-diffraction-grating-09",
+      "type": "numeric",
+      "q": "A laser of wavelength 532 nm shines normally onto a grating with 600 lines per millimetre. A screen is placed 1.50 m from the grating, parallel to it. Calculate the distance on the screen between the central spot and the first-order spot.",
+      "answer": 0.5052299026308742,
+      "unit": "m",
+      "units": [
+        "metres"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "d = 1 ÷ (6.00 × 10⁵) = 1.667 × 10⁻⁶ m, so sin θ = 532 × 10⁻⁹ ÷ 1.667 × 10⁻⁶ = 0.3192 and θ = 18.6°",
+        "On the screen tan θ = x ÷ D, so x = D tan θ = 1.50 × tan 18.6°",
+        "x = 0.505 m"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use d sin θ = n λ to find the angle first.",
+        "The spot is at x = D tan θ from the centre."
+      ],
+      "why": "First the grating equation gives the angle, and then simple trigonometry gives the position on the screen with tan θ. Using x = D sin θ would give 0.479 m, which is a few per cent too small."
+    },
+    {
+      "id": "phy-as-diffraction-grating-10",
+      "type": "short",
+      "q": "Explain why the maxima produced by a diffraction grating are much sharper and brighter than the fringes of a double slit with the same spacing.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At the angle of a maximum, light from every pair of neighbouring slits is in phase, so the light from all the slits adds constructively.",
+          "any": [
+            "in phase",
+            "all slits",
+            "every slit",
+            "path difference",
+            "whole number of wavelengths",
+            "constructive"
+          ]
+        },
+        {
+          "text": "At angles slightly away from a maximum, the path differences between the many slits cause cancellation, so the light is dark at nearly all other angles and the maxima are narrow.",
+          "any": [
+            "cancel",
+            "destructive",
+            "slightly different angle",
+            "away from",
+            "narrow",
+            "dark"
+          ]
+        },
+        {
+          "text": "There are many slits, so more light is transmitted and concentrated into the narrow maxima, making them brighter and their positions easier to measure.",
+          "any": [
+            "more light",
+            "many slits",
+            "more slits",
+            "concentrated",
+            "intensity",
+            "precise",
+            "accurate"
+          ]
+        }
+      ],
+      "model": "At the angle of a maximum the light from every pair of neighbouring slits is in phase, so all the slits reinforce. A little away from that angle the path differences between the many slits cause the light from different slits to cancel, so the beams are dark at nearly all other angles and the maxima are narrow. Because many slits send their light into these narrow maxima they are also much brighter than double-slit fringes.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Look for the reinforcement at the maximum, cancellation of light from many slits at other angles, and the greater number of slits giving brighter maxima. Saying that the maxima are sharper \"because there are more slits\" is not enough without the cancellation."
+    },
+    {
+      "id": "phy-as-diffraction-grating-11",
+      "type": "short",
+      "q": "White light passes normally through a diffraction grating. Describe what is seen on a screen, and explain the order of the colours in the first-order spectrum.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The central (zero-order) maximum is white, because all wavelengths have a maximum at θ = 0°.",
+          "any": [
+            "white",
+            "central",
+            "zero order",
+            "zeroth",
+            "θ = 0",
+            "all wavelengths"
+          ]
+        },
+        {
+          "text": "On each side there are spectra (continuous bands of colour) in each order.",
+          "any": [
+            "spectra",
+            "spectrum",
+            "colours",
+            "coloured",
+            "bands",
+            "orders"
+          ]
+        },
+        {
+          "text": "Violet is nearest the centre and red is furthest from it, because sin θ = n λ ÷ d, so the longer the wavelength, the larger the angle.",
+          "any": [
+            "violet",
+            "blue",
+            "red",
+            "longer wavelength",
+            "larger angle",
+            "bigger angle",
+            "greater angle",
+            "sin θ",
+            "d sin"
+          ]
+        }
+      ],
+      "model": "The central maximum is white, since every wavelength has zero path difference at θ = 0°. On either side, each order is a spectrum of colours. In each spectrum violet is nearest the centre and red furthest from it, because d sin θ = n λ gives a larger angle for a longer wavelength.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks: a white central maximum, spectra in the higher orders, and the order violet then red with the link between wavelength and angle. Many students put red nearest the centre, the order produced by a prism."
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": "phy-a2-practical-planning",
+  "title": "Practical skills: planning an investigation",
+  "level": "a2",
+  "summary": "Turn a physics question into a plan that someone else could follow: identify the variables, choose apparatus to give small uncertainties, decide the range and the repeats, plan the graph, and write a specific risk assessment.",
+  "sections": [
+    {
+      "heading": "From a question to a plan: the variables",
+      "body": "A plan starts with a problem that can be answered by measurement. Turn a vague aim such as \"how does a lamp's brightness change with distance?\" into a statement of what is varied and what is measured: the **independent variable** is the quantity you change (the distance d from the lamp), the **dependent variable** is the quantity you measure as a result (the illuminance E, in lux, from a light meter), and every other quantity that could affect the result is a **control variable** that you keep constant or whose effect you remove.\n\nThe skill is in saying how each control is held. For the lamp these include the same lamp driven at the same supply voltage (a lamp changes brightness as it warms up, so allow it to settle), the sensor always facing the lamp at the same height, a darkened room, and a background reading taken with the lamp off and subtracted from every measurement. \"Keep everything else the same\" is too vague to earn credit; name the variable and the means of control.\n\nAlso state the relationship you expect. If the lamp is small and radiates equally in all directions, the inverse-square law predicts E = k ÷ d². A prediction tells you what to plot and how to judge the result, which is what turns a list of readings into an investigation."
+    },
+    {
+      "heading": "Choosing apparatus and measuring techniques",
+      "body": "The apparatus must match the size of the quantity. What matters is the percentage uncertainty, which is the smallest division, or other uncertainty, divided by the measured value. A wire of diameter 0.50 mm measured with a metre rule that reads to 1 mm has a percentage uncertainty of 200%, with a vernier calliper reading to 0.02 mm it is about 4%, and with a micrometer screw gauge reading to 0.01 mm it is 2%. The micrometer is the right choice, and taking readings at several places and in two perpendicular directions, then averaging, deals with the wire not being perfectly uniform and round. In the same way a current of a few milliamperes needs a milliammeter, not an ammeter reading in 0.1 A steps, and a signal that changes in milliseconds needs a data logger rather than a stopwatch.\n\nSome standard ways to reduce uncertainty are:\n\n- time a large number of oscillations or events (20 swings, not one) and divide, so that the reaction time of about 0.2 s is a small fraction of the total;\n- use a fiducial marker, such as a pin at the centre of a swing, and start timing as the moving object passes it, so you can judge the moment accurately;\n- check for a zero error in every instrument before use, and correct for it;\n- use a larger value of the quantity, for example measuring across a stack of ten identical sheets or over a long distance;\n- repeat measurements and use the mean, which reduces the effect of random errors, but not of a systematic error such as a zero error.\n\nWhere the quantity being measured changes quickly or cannot be timed by a person, name a better method, such as light gates, a data logger or a video recording with a scale."
+    },
+    {
+      "heading": "Range, number of readings and repeats",
+      "body": "A relationship cannot be tested with two readings. Plan at least six sets of readings, and spread them over as wide a range as the apparatus allows, ideally a factor of at least five or ten between the smallest and largest values. A narrow range makes the graph's gradient uncertain and hides curvature. Do a preliminary trial first: it shows whether your chosen range is practicable (the light meter may saturate close to the lamp and read almost zero far away) and what size of step is sensible.\n\nSpace the readings so that the plotted points will be spread evenly. If you intend to plot E against 1 ÷ d², equal steps in d would bunch the points together at one end, so choose distances that give roughly equal steps in 1 ÷ d². Repeat each reading at least twice and use the mean. A repeat that differs wildly from the rest is an anomaly: measure it again, do not simply discard it. The spread of repeats also gives an estimate of the random uncertainty."
+    },
+    {
+      "heading": "Planning the analysis: straight-line graphs",
+      "body": "Plan how the results will be analysed before taking them. The best test of a relationship is a graph that should be a straight line, because we judge a line by eye far better than a curve. Rearrange the equation into the form y = m x + c, and decide what the gradient m and intercept c will represent.\n\n- T = 2π √(l ÷ g): plot T² against l. The gradient is 4π² ÷ g.\n- V = V₀ exp(−t ÷ RC): plot ln V against t. The gradient is −1 ÷ RC.\n- I = I₀ exp(−μ x): plot ln I against x. The gradient is −μ and the intercept is ln I₀.\n- y = a xⁿ: plot lg y against lg x. The gradient is n and the intercept is lg a.\n- R = ρ l ÷ A: plot R against l. The gradient is ρ ÷ A.\n- E = k ÷ d²: plot E against 1 ÷ d². The gradient is k, and the line should pass through the origin.\n\nA zero error can be turned into an advantage. If d is measured from the front of the lamp and the filament lies a distance x₀ behind it, then E = k ÷ (d + x₀)². Taking the square root and inverting gives 1 ÷ √E = (d + x₀) ÷ √k. A graph of 1 ÷ √E against d is a straight line with gradient 1 ÷ √k and an intercept on the d axis at −x₀, so the line tells you where the filament really is. To find the gradient use a large triangle, covering at least half the length of the line, and never use data points that are not on the line of best fit. A line through the origin is needed to show direct proportionality; a straight line with an intercept shows only a linear relationship."
+    },
+    {
+      "heading": "Safety, and writing the plan clearly",
+      "body": "Hazards must be specific to the apparatus. \"Be careful\" earns nothing. Say what could cause harm, how, and what you will do. A filament lamp becomes hot enough to burn skin, so switch it off and let it cool before moving it, and use a low-voltage supply. A mains-powered lamp must have an intact lead and be kept away from water. A capacitor charged to a high voltage can give a shock, a radioactive source can only be handled with tongs and kept in its lead-lined box, and a mass that may fall on a foot needs a tray of sand beneath it.\n\nA good plan is a method that another student could follow without asking you anything. Number the steps, give the apparatus with its resolution, give the values you will use (for example, distances from 20 cm to 100 cm in steps chosen to give equal steps in 1 ÷ d²), say what is measured each time and how many times, name the controls and how they are held, and end with the calculation or graph and what you will conclude from it. If a quantity is hard to measure, say so and say how you will reduce the uncertainty.\n\nEvaluating a plan is the same skill in reverse. A weak plan has a missing control, two readings of a variable that change together, a range too narrow to see a trend, or a hazard that is not specific. A strong one names the cause of each uncertainty and the way that it is reduced."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Choosing an instrument by percentage uncertainty",
+      "problem": "A wire has a diameter of about 0.50 mm. Compare the percentage uncertainty in a single measurement of its diameter with (a) a metre rule reading to 1 mm, (b) vernier calipers reading to 0.02 mm and (c) a micrometer reading to 0.01 mm. Which should be used, and what else should be done?",
+      "steps": [
+        "Percentage uncertainty = (uncertainty ÷ measured value) × 100",
+        "(a) Rule: 1 ÷ 0.50 × 100 = 200%, which is useless",
+        "(b) Calipers: 0.02 ÷ 0.50 × 100 = 4%",
+        "(c) Micrometer: 0.01 ÷ 0.50 × 100 = 2%",
+        "Use the micrometer, with readings at several points along the wire and in two perpendicular directions, and take the mean. The area A ∝ d² then has a percentage uncertainty of 2 × 2% = 4%."
+      ],
+      "answer": "Use the micrometer: 2% in d and 4% in the cross-sectional area"
+    },
+    {
+      "title": "A quantity from the gradient",
+      "problem": "A student times a pendulum of different lengths and plots T² (in s²) against l (in m). The best-fit line has a gradient of 4.02 s² m⁻¹. Use T = 2π √(l ÷ g) to find g.",
+      "steps": [
+        "Square both sides: T² = (4π² ÷ g) × l",
+        "This has the form y = m x, so the gradient is 4π² ÷ g",
+        "g = 4π² ÷ gradient = 39.48 ÷ 4.02",
+        "g = 9.82 m s⁻²"
+      ],
+      "answer": "9.82 m s⁻²"
+    }
+  ],
+  "mistakes": [
+    "Control variables are \"kept the same\" with no further detail. → Name each control variable and say how it is held constant, for example \"the same lamp at the same supply voltage, with the room darkened and a background reading subtracted\". A bare list of variables earns little.",
+    "Repeating one reading three times counts as having enough readings to test a relationship. → Repeats reduce random error in one value; they do not show how the quantity varies. A relationship needs at least six different values of the independent variable over a wide range.",
+    "Choosing the instrument with the smallest division on the bench, whatever it is measuring. → Judge by the percentage uncertainty for this measurement. A micrometer is right for a 0.5 mm wire but pointless for a 1 m length.",
+    "Taking the gradient from two data points, or a small triangle, rather than from the line. → Use two points on the line of best fit, far apart (at least half the length of the line), and not two points from the data.",
+    "\"Wear safety goggles\" as the only precaution. → Identify a hazard specific to the method, the harm it can do, and a precaution that deals with that exact hazard, such as letting a hot filament cool before touching it."
+  ],
+  "glossary": [
+    {
+      "term": "independent variable",
+      "definition": "The quantity that the experimenter deliberately changes in an investigation.",
+      "markScheme": "\"The one you change\" or \"the one you vary\". Do not describe it as the quantity measured."
+    },
+    {
+      "term": "dependent variable",
+      "definition": "The quantity that is measured, and that changes as a result of changing the independent variable.",
+      "markScheme": "\"The one you measure\" and that it depends on the independent variable. \"The one that stays constant\" is wrong."
+    },
+    {
+      "term": "control variable",
+      "definition": "Any other quantity that could affect the dependent variable and is therefore kept constant, or has its effect removed.",
+      "markScheme": "Must say it is kept constant, and good answers say how. A control variable is not a \"control experiment\"."
+    },
+    {
+      "term": "percentage uncertainty",
+      "definition": "The uncertainty in a measurement divided by the measured value, multiplied by 100.",
+      "markScheme": "Uncertainty ÷ value × 100. Dividing by the uncertainty, or leaving out the value, loses the mark."
+    },
+    {
+      "term": "linearise",
+      "definition": "Rearrange a relationship into the form y = m x + c so that a graph of suitable quantities is a straight line, whose gradient and intercept give constants.",
+      "markScheme": "Say that it is arranged to y = m x + c, and name what is plotted on each axis for a given equation."
+    },
+    {
+      "term": "systematic error",
+      "definition": "An error that shifts every reading by the same amount or in the same direction, so it cannot be reduced by averaging.",
+      "markScheme": "Give an example such as a zero error, and state that repeating and averaging does not remove it."
+    }
+  ],
+  "practical": {
+    "title": "A model plan: how the illuminance from a small lamp varies with distance",
+    "steps": [
+      {
+        "do": "State the aim and the prediction: the illuminance E at a distance d from a small filament lamp should follow E = k ÷ d², so a graph of E against 1 ÷ d² should be a straight line through the origin.",
+        "why": "A clear prediction decides what is plotted and how the result is judged."
+      },
+      {
+        "do": "Fix a small filament lamp to a clamp at the zero end of a metre rule laid along a bench, and fix a light meter facing the lamp at the same height. Plan to read the distance from the filament to the sensor.",
+        "why": "A small lamp behaves like a point source, and measuring from the filament avoids a zero error."
+      },
+      {
+        "do": "Connect the lamp to a stabilised low-voltage supply and switch it on 5 minutes before the first reading. Darken the room.",
+        "why": "A lamp's brightness changes as it warms up and a fixed supply keeps its output constant. A dark room removes stray light, a control variable."
+      },
+      {
+        "do": "With the lamp off, record the background illuminance. Then switch the lamp on and record E at six or more distances between 20 cm and 100 cm, chosen to give roughly equal steps in 1 ÷ d².",
+        "why": "The background reading is subtracted from every result, and a wide range with even spacing in the plotted quantity gives a reliable gradient."
+      },
+      {
+        "do": "Repeat each reading three times, moving the meter away and back, and record the mean. Remeasure any value that differs greatly from the others.",
+        "why": "Repeating reduces random error and shows up anomalies."
+      },
+      {
+        "do": "Calculate corrected E (reading minus background) and 1 ÷ d², then plot E against 1 ÷ d², draw the line of best fit and find its gradient with a large triangle.",
+        "why": "A straight line through the origin supports the inverse-square law, and the gradient k gives the luminous intensity of the lamp in these units."
+      },
+      {
+        "do": "If the line misses the origin, repeat the analysis by plotting 1 ÷ √E against d, and use the intercept on the d axis to find the distance x₀ between the point that you measured from and the filament.",
+        "why": "A zero error in d shows up as an intercept, and the second graph measures it."
+      },
+      {
+        "do": "Switch off the lamp and allow it to cool before moving it. Use a stabilised low-voltage supply, keep the leads clear of the lamp and keep liquids away from the supply.",
+        "why": "A filament lamp becomes hot enough to cause a burn, and spilled liquid near electrical equipment is an electrical hazard."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-planning-01",
+      "type": "mcq",
+      "q": "A student investigates how the resistance of a metal wire depends on its length. Which quantity should be kept constant?",
+      "options": [
+        "The length of the wire",
+        "The resistance of the wire",
+        "The diameter of the wire",
+        "The number of readings taken at each length"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The length is the independent variable and the resistance is the dependent variable. The diameter (cross-sectional area) affects resistance, so it must be the same for every length, as should the temperature."
+    },
+    {
+      "id": "phy-a2-practical-planning-02",
+      "type": "mcq",
+      "q": "Which instrument gives the smallest percentage uncertainty in the measurement of the diameter of a wire that is about 0.5 mm thick?",
+      "options": [
+        "A micrometer screw gauge reading to 0.01 mm",
+        "Vernier calipers reading to 0.02 mm",
+        "A ruler reading to 1 mm",
+        "A metre rule reading to 1 mm"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The percentage uncertainty is the resolution divided by the measurement: 0.01 ÷ 0.5 is 2%, against 4% for the calipers and 200% for either rule. The calipers are the tempting second choice, but they are twice as coarse."
+    },
+    {
+      "id": "phy-a2-practical-planning-03",
+      "type": "mcq",
+      "q": "A quantity I decreases exponentially with distance x according to I = I₀ exp(−μ x). Which graph is a straight line with a gradient equal to −μ?",
+      "options": [
+        "lg I plotted against x",
+        "I plotted against ln x",
+        "ln I plotted against ln x",
+        "ln I plotted against x"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Taking natural logarithms gives ln I = ln I₀ − μ x, so ln I against x has gradient −μ. A graph of lg I against x is also straight, but its gradient is −μ ÷ 2.30, so it needs a conversion before it gives μ."
+    },
+    {
+      "id": "phy-a2-practical-planning-04",
+      "type": "numeric",
+      "q": "A student measures the diameter of a wire with a micrometer at five places and records 0.52 mm, 0.51 mm, 0.53 mm, 0.52 mm and 0.52 mm. Take the uncertainty in the mean diameter as half the range of the readings. Calculate the percentage uncertainty in the cross-sectional area A = π d² ÷ 4 of the wire.",
+      "answer": 3.8461538461538494,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mean diameter = 2.60 ÷ 5 = 0.52 mm",
+        "Uncertainty = ½ × (0.53 − 0.51) = 0.01 mm",
+        "Percentage uncertainty in d = 0.01 ÷ 0.52 × 100 = 1.92%",
+        "A depends on d², so the percentage uncertainty in A = 2 × 1.92 = 3.85%"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the mean diameter and the half range first.",
+        "Percentage uncertainty = uncertainty ÷ value × 100.",
+        "A power of 2 doubles the percentage uncertainty."
+      ],
+      "why": "The percentage uncertainty in d is about 1.9%. Because the area depends on the square of the diameter, the percentage uncertainty is doubled to about 3.8%. Forgetting that doubling is the common slip."
+    },
+    {
+      "id": "phy-a2-practical-planning-05",
+      "type": "numeric",
+      "q": "A student times 20 swings of a pendulum and records 36.4 s. The uncertainty in the total time, mostly the reaction time, is ±0.2 s. Calculate the percentage uncertainty in the period of the pendulum.",
+      "answer": 0.5494505494505495,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "The period is T = 36.4 ÷ 20 = 1.82 s, with an uncertainty of 0.2 ÷ 20 = 0.010 s",
+        "Percentage uncertainty = 0.2 ÷ 36.4 × 100 = 0.55%",
+        "Dividing the time and its uncertainty by 20 does not change the percentage"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Percentage uncertainty = uncertainty ÷ measured value × 100.",
+        "Use the total time and its uncertainty, or the period and its uncertainty: the percentage is the same."
+      ],
+      "why": "The percentage uncertainty in T equals the percentage uncertainty in the total time, 0.55%, whereas a single swing of 1.82 s would have an uncertainty of 0.2 ÷ 1.82 = 11%. That is why many oscillations are timed."
+    },
+    {
+      "id": "phy-a2-practical-planning-06",
+      "type": "numeric",
+      "q": "A student plots T² (in s²) against l (in m) for a pendulum. Two points on the best-fit line are (0.200, 0.806) and (1.000, 4.03). Use T = 2π √(l ÷ g) to calculate g.",
+      "answer": 9.79613340058497,
+      "unit": "m s⁻²",
+      "units": [
+        "m/s²"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Gradient = (4.03 − 0.806) ÷ (1.000 − 0.200) = 4.03 s² m⁻¹",
+        "T² = (4π² ÷ g) l, so the gradient = 4π² ÷ g",
+        "g = 4π² ÷ 4.03 = 9.80 m s⁻²"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the gradient from the two points.",
+        "Square the equation to see what the gradient is equal to."
+      ],
+      "why": "Use two points on the line, well separated, to find the gradient, then g = 4π² ÷ gradient. Using g = gradient (or 2π ÷ gradient) are the common slips."
+    },
+    {
+      "id": "phy-a2-practical-planning-07",
+      "type": "numeric",
+      "q": "The illuminance E from a small lamp follows E = k ÷ (d + x₀)², where d is the distance measured from the front of the lamp in cm and x₀ is the unknown distance in cm from the front of the lamp to the filament. A student plots 1 ÷ √E (in lx⁻½) against d. The best-fit line passes through the points (20.0, 0.105) and (80.0, 0.345). Calculate x₀.",
+      "answer": 6.249999999999998,
+      "unit": "cm",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "1 ÷ √E = (d + x₀) ÷ √k, so the gradient is 1 ÷ √k and the intercept on the vertical axis is x₀ ÷ √k",
+        "Gradient = (0.345 − 0.105) ÷ (80.0 − 20.0) = 0.00400 lx⁻½ cm⁻¹",
+        "Vertical intercept = 0.105 − 0.00400 × 20.0 = 0.0250 lx⁻½",
+        "x₀ = intercept ÷ gradient = 0.0250 ÷ 0.00400 = 6.25 cm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange the equation into the form y = m x + c.",
+        "Find the gradient from the two points, then the intercept.",
+        "x₀ is the intercept divided by the gradient."
+      ],
+      "why": "The line meets the d axis where 1 ÷ √E = 0, at d = −x₀. Finding the intercept and dividing it by the gradient gives x₀ = 6.25 cm, so the filament is about 6 cm behind the point the distances were measured from."
+    },
+    {
+      "id": "phy-a2-practical-planning-08",
+      "type": "short",
+      "q": "Plan an investigation to test whether the illuminance E from a small filament lamp is inversely proportional to the square of the distance d from the lamp. You may use a lamp, a power supply, a light meter, a metre rule and a darkened room. Give the variables, the method, how the results will be analysed and one safety precaution.",
+      "marks": 6,
+      "points": [
+        {
+          "text": "Independent variable d (distance from the lamp) and dependent variable E (illuminance on the light meter).",
+          "any": [
+            "independent variable",
+            "dependent variable",
+            "independent:",
+            "dependent:",
+            "iv is",
+            "dv is"
+          ]
+        },
+        {
+          "text": "Control: the same lamp at the same supply voltage (allowed to settle), the sensor facing the lamp at the same height and angle, in a darkened room.",
+          "any": [
+            "same voltage",
+            "same lamp",
+            "constant voltage",
+            "facing",
+            "same height",
+            "dark room",
+            "same supply"
+          ]
+        },
+        {
+          "text": "Method: at least six distances over a wide range (for example 20 cm to 100 cm), each reading repeated and averaged, with d measured from the lamp filament to the sensor.",
+          "any": [
+            "at least six",
+            "six distances",
+            "six readings",
+            "wide range",
+            "repeat",
+            "mean",
+            "average"
+          ]
+        },
+        {
+          "text": "Take a reading with the lamp off (background light) and subtract it from every reading.",
+          "any": [
+            "background",
+            "subtract",
+            "lamp off",
+            "lamp switched off"
+          ]
+        },
+        {
+          "text": "Analysis: plot E against 1 ÷ d², which should be a straight line through the origin if E is inversely proportional to d².",
+          "any": [
+            "1/d²",
+            "1 ÷ d²",
+            "1/d2",
+            "through the origin"
+          ]
+        },
+        {
+          "text": "A specific safety precaution: the lamp becomes hot, so let it cool before moving it (and use a low-voltage supply or keep leads intact).",
+          "any": [
+            "lamp is hot",
+            "filament is hot",
+            "hot lamp",
+            "hot filament",
+            "burn",
+            "let it cool",
+            "allow it to cool",
+            "low voltage",
+            "low-voltage"
+          ]
+        }
+      ],
+      "model": "The independent variable is the distance d, which is changed in at least six steps from about 20 cm to 100 cm and measured with a metre rule from the lamp. The dependent variable is the illuminance E read on the light meter. The lamp, its supply voltage, the height and orientation of the meter and the dark room are kept constant. A reading with the lamp off is subtracted from each measurement, each reading is repeated and averaged, and E is plotted against 1 ÷ d². A straight line through the origin supports the inverse-square law. The lamp is hot, so it is allowed to cool before it is moved.",
+      "command": "plan",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Plans are marked for independent and dependent variables, controls, a method that can be followed, the background correction, the analysis and a specific safety point. Generic phrases such as \"keep it a fair test\" or \"be careful\" earn nothing."
+    },
+    {
+      "id": "phy-a2-practical-planning-09",
+      "type": "short",
+      "q": "A student times a single swing of a pendulum with a hand-held stopwatch. Suggest three changes to the method that would reduce the percentage uncertainty in the period.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Time a large number of oscillations (for example 20) and divide by that number, so that the reaction-time error is a small fraction of the total.",
+          "any": [
+            "20 complete oscillations",
+            "20 oscillations",
+            "20 swings",
+            "many oscillations",
+            "large number of oscillations",
+            "10 oscillations",
+            "several oscillations"
+          ]
+        },
+        {
+          "text": "Use a fiducial marker (such as a pin) at the midpoint of the swing and start and stop as the bob passes it, so the timing is more precise.",
+          "any": [
+            "fiducial",
+            "marker",
+            "equilibrium position",
+            "midpoint",
+            "centre of the swing"
+          ]
+        },
+        {
+          "text": "Repeat the timing and take a mean (or use a light gate and data logger).",
+          "any": [
+            "repeat",
+            "take a mean",
+            "take an average",
+            "average",
+            "light gate",
+            "data logger",
+            "datalogger"
+          ]
+        }
+      ],
+      "model": "Time 20 complete oscillations and divide by 20, so the reaction time of about 0.2 s is a small fraction of the total. Place a fiducial marker at the equilibrium position and start and stop the watch as the bob passes it. Repeat the measurement and take a mean, or use a light gate with a data logger.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Each correct change earns a mark when it is linked to the reduction in uncertainty. Saying \"be more careful\" or \"use a better stopwatch\" does not."
+    },
+    {
+      "id": "phy-a2-practical-planning-10",
+      "type": "short",
+      "q": "Explain why a student planning an investigation should take at least six sets of readings spread over a wide range of the independent variable.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A wide range makes the gradient of the graph more certain and shows whether the relationship is really a straight line (or has some other shape).",
+          "any": [
+            "gradient",
+            "straight line",
+            "shape of the",
+            "whether the relationship"
+          ]
+        },
+        {
+          "text": "Several readings let an anomaly be spotted and give a line of best fit, reducing the effect of random errors.",
+          "any": [
+            "anomal",
+            "random",
+            "best fit",
+            "outlier",
+            "line of best"
+          ]
+        },
+        {
+          "text": "Evenly spaced points (in the plotted quantity) avoid the line being decided by a few points bunched together.",
+          "any": [
+            "evenly",
+            "evenly spaced",
+            "bunched",
+            "equally spaced",
+            "uniform spacing"
+          ]
+        }
+      ],
+      "model": "A wide range makes the gradient of the line more certain and shows whether the points really lie on a straight line or on a curve. With many readings an anomaly can be spotted and a line of best fit reduces the effect of random errors. If the readings are spaced evenly along the plotted axis, no part of the line depends on a few bunched points.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Credit goes to reasons that concern the shape of the graph, random error and the spread of points. Saying only \"for accuracy\" earns no mark."
+    }
+  ]
+}

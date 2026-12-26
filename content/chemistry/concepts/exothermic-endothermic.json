@@ -1,0 +1,443 @@
+{
+  "id": "exothermic-endothermic",
+  "title": "Exothermic and endothermic reactions",
+  "level": "igcse",
+  "summary": "Classify reactions as exothermic or endothermic from temperature changes and reaction profiles, explain activation energy and the effect of a catalyst, and calculate energy changes from calorimetry data.",
+  "sections": [
+    {
+      "heading": "Energy moves between the reaction and its surroundings",
+      "body": "In every chemical reaction energy is transferred between the chemicals and their surroundings. Energy is never created or destroyed; it is moved from one place to another.\n\nIn an **exothermic** reaction, energy is transferred **to** the surroundings. The reaction mixture and everything around it warms up, so a thermometer reading rises. Common examples are combustion (burning fuels), respiration, neutralisation of an acid by an alkali, and the reaction of most metals with acids. Hand warmers and self-heating food cans use exothermic reactions.\n\nIn an **endothermic** reaction, energy is taken **in from** the surroundings. The mixture and its container feel cold and a thermometer reading falls. Examples are thermal decomposition (such as calcium carbonate breaking down to calcium oxide and carbon dioxide), photosynthesis, which takes in light energy, and the reaction of citric acid with sodium hydrogencarbonate. Instant cold packs use dissolving or reactions of this kind.\n\nThe energy change is written ΔH. It is negative for an exothermic reaction and positive for an endothermic reaction."
+    },
+    {
+      "heading": "Reaction profile diagrams",
+      "body": "A reaction profile shows how the energy of the chemicals changes as a reaction goes from reactants to products. Energy is on the vertical axis and the progress of the reaction is on the horizontal axis. The line starts at the energy of the reactants, rises to a peak, and then falls to the energy of the products.\n\n- For an **exothermic** reaction the products are **lower** in energy than the reactants. The vertical difference is the energy given out to the surroundings, shown by a downward arrow.\n- For an **endothermic** reaction the products are **higher** in energy than the reactants. The vertical difference is the energy taken in, shown by an upward arrow.\n\nThe peak shows the **activation energy**. It is measured from the level of the reactants up to the top of the peak, so it is always drawn as an arrow starting at the reactants. The overall energy change ΔH is measured from the reactants to the products. The two arrows start at the same place but end at different heights, and they must not be confused."
+    },
+    {
+      "heading": "Activation energy and catalysts",
+      "body": "**Activation energy** is the minimum energy that colliding particles must have before they can react. It is the energy barrier between the reactants and the products. Even strongly exothermic reactions need it. A mixture of methane and oxygen can sit unchanged for years until a spark supplies the activation energy, and once the reaction has started the energy it releases supplies enough to keep it going.\n\nA **catalyst** speeds up a reaction by providing an alternative pathway with a **lower activation energy**. On a reaction profile the peak is lower, but the reactants and the products stay at exactly the same levels. This means that a catalyst does not change the overall energy change ΔH, and it does not change the amount of product formed. It simply allows more of the colliding particles to have enough energy to react, and it is not used up."
+    },
+    {
+      "heading": "Why reactions give out or take in energy",
+      "body": "During a reaction the bonds in the reactants must be broken, and this takes in energy. New bonds then form in the products, and this releases energy. If more energy is released making the new bonds than is taken in breaking the old ones, the overall reaction is exothermic. If more energy is needed to break the bonds than is released when the new ones form, the reaction is endothermic. The next topic shows how to use bond energies to calculate the size of the energy change."
+    },
+    {
+      "heading": "Measuring an energy change by calorimetry",
+      "body": "To measure the energy change of a reaction in solution, carry it out in an insulated container, such as a polystyrene cup with a lid, and record the temperature rise or fall of the solution. The energy transferred is\n\n**Q = m × c × ΔT**\n\n- Q is the energy transferred in joules (J)\n- m is the mass of the solution being heated or cooled, in grams. For dilute solutions assume 1 cm³ has a mass of 1 g.\n- c is the specific heat capacity of water, 4.18 J/g/°C\n- ΔT is the change in temperature in °C (final minus initial).\n\nTo find the energy change per mole, divide Q, converted to kJ, by the number of moles that reacted: energy per mole = Q ÷ 1000 ÷ n. Then add the sign: a temperature rise means ΔH is negative.\n\nThe same method can find the energy released when a fuel burns, by heating a known mass of water in a metal can. The result is always lower than the true value, because some energy escapes to the air and the can, and because the fuel may burn incompletely. A lid, insulation, a draught shield and stirring all reduce the error.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Reading a reaction profile",
+      "problem": "A reaction profile has reactants at 200 kJ, a peak at 350 kJ and products at 120 kJ. With a catalyst the peak falls to 280 kJ. State the activation energy and ΔH without and with the catalyst, and whether the reaction is exothermic or endothermic.",
+      "steps": [
+        "Activation energy without catalyst = peak − reactants = 350 − 200 = 150 kJ.",
+        "ΔH = products − reactants = 120 − 200 = −80 kJ. The products are lower, so the reaction is exothermic.",
+        "With the catalyst, the activation energy = 280 − 200 = 80 kJ.",
+        "The reactants and products have not moved, so ΔH is still −80 kJ."
+      ],
+      "answer": "Ea = 150 kJ (80 kJ with catalyst); ΔH = −80 kJ in both cases; exothermic"
+    },
+    {
+      "title": "Energy change for neutralisation",
+      "problem": "25.0 cm³ of 1.00 mol/dm³ hydrochloric acid is mixed with 25.0 cm³ of 1.00 mol/dm³ sodium hydroxide. The temperature rises by 6.8 °C. Calculate the energy change per mole of water formed. (Specific heat capacity of the solution = 4.18 J/g/°C; assume 1.00 g/cm³.)",
+      "steps": [
+        "Mass of solution = 25.0 + 25.0 = 50.0 cm³ = 50.0 g.",
+        "Q = m × c × ΔT = 50.0 × 4.18 × 6.8 = 1421 J = 1.421 kJ.",
+        "Moles of HCl = 25.0 ÷ 1000 × 1.00 = 0.0250 mol, and the reaction is 1 : 1, so 0.0250 mol of water forms.",
+        "Energy per mole = 1.421 ÷ 0.0250 = 56.8 kJ/mol. The temperature rose, so ΔH = −56.8 kJ/mol."
+      ],
+      "answer": "ΔH = −56.8 kJ/mol (exothermic)"
+    },
+    {
+      "title": "Burning ethanol to heat water",
+      "problem": "0.50 g of ethanol (Mr = 46) is burned and heats 100 g of water from 20.0 °C to 33.8 °C. Calculate the energy change per mole of ethanol and say why it is smaller than the true value of about 1367 kJ/mol.",
+      "steps": [
+        "ΔT = 33.8 − 20.0 = 13.8 °C.",
+        "Q = 100 × 4.18 × 13.8 = 5768 J = 5.77 kJ.",
+        "Moles of ethanol = 0.50 ÷ 46 = 0.01087 mol.",
+        "Energy per mole = 5.77 ÷ 0.01087 = about 531 kJ/mol, so ΔH ≈ −531 kJ/mol.",
+        "This is far smaller than 1367 kJ/mol because most of the energy was lost to the surroundings and the apparatus, and some ethanol burned incompletely."
+      ],
+      "answer": "ΔH ≈ −531 kJ/mol; low because of heat loss and incomplete combustion"
+    }
+  ],
+  "mistakes": [
+    "In an exothermic reaction the reaction mixture gets colder because energy has left it. → Energy leaves the chemicals and goes to the surroundings, so the surroundings, including the thermometer, get hotter.",
+    "Exothermic reactions do not need any energy to start. → Every reaction has an activation energy. A match supplies it to start a fire, and the reaction then releases more than enough to continue.",
+    "The activation energy is the difference in energy between the reactants and the products. → That difference is ΔH. The activation energy is measured from the reactants up to the top of the peak.",
+    "A catalyst makes an exothermic reaction release more energy. → A catalyst only lowers the peak. The reactants and products stay at the same energy, so ΔH does not change.",
+    "In Q = mcΔT, m is the mass of the solid or the volume of acid alone. → m is the total mass of the solution whose temperature changed, in grams. Also use the temperature change, not the final temperature, and convert J to kJ before dividing by moles to get kJ/mol."
+  ],
+  "glossary": [
+    {
+      "term": "exothermic reaction",
+      "definition": "A reaction that transfers energy to the surroundings, so the temperature of the surroundings rises.",
+      "markScheme": "Say 'gives out (releases) energy to the surroundings' and mention the temperature rise. 'It gives out heat' is accepted, but 'it creates energy' is not."
+    },
+    {
+      "term": "endothermic reaction",
+      "definition": "A reaction that takes in energy from the surroundings, so the temperature of the surroundings falls.",
+      "markScheme": "Say 'takes in energy from the surroundings' and mention the temperature fall. Do not say that it 'uses up' energy."
+    },
+    {
+      "term": "activation energy",
+      "definition": "The minimum energy that colliding particles must have in order to react.",
+      "markScheme": "Say 'minimum energy' and 'colliding particles' or 'needed for a reaction to occur'. 'The energy needed to start the reaction' is often accepted, but 'the energy of the reaction' is not."
+    },
+    {
+      "term": "reaction profile",
+      "definition": "A diagram showing the energy of the chemicals as a reaction proceeds, from reactants through the energy barrier to products.",
+      "markScheme": "In a description, label the energy of the reactants, the products, the peak (activation energy) and the energy change ΔH, with correct arrows."
+    },
+    {
+      "term": "catalyst",
+      "definition": "A substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is not used up.",
+      "markScheme": "Say 'alternative pathway with lower activation energy' and 'not used up' or 'unchanged at the end'. 'It gives the reaction energy' loses the mark."
+    },
+    {
+      "term": "ΔH",
+      "definition": "The energy change of a reaction. It is negative for an exothermic reaction and positive for an endothermic reaction.",
+      "markScheme": "Quote the sign with the value. A negative sign means energy released and a positive sign means energy absorbed. Give the unit kJ/mol."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the energy released when an acid is neutralised",
+    "steps": [
+      {
+        "do": "Use a measuring cylinder to put 25.0 cm³ of 2.0 mol/dm³ hydrochloric acid in a polystyrene cup standing in a beaker. Measure the temperature.",
+        "why": "Polystyrene is a good insulator, so little energy escapes. The beaker keeps the cup upright. The initial temperature is needed to find the change."
+      },
+      {
+        "do": "Measure 25.0 cm³ of 2.0 mol/dm³ sodium hydroxide solution. Check that its starting temperature is the same as the acid's.",
+        "why": "Equal volumes and concentrations mean that the acid and alkali react exactly (1 : 1), and the same starting temperature means that the temperature rise is only due to the reaction."
+      },
+      {
+        "do": "Add the alkali to the acid in one go, put on the lid, and stir gently with the thermometer. Record the highest temperature reached.",
+        "why": "Adding it at once and covering the cup stops energy being lost. Stirring makes the temperature even throughout the solution."
+      },
+      {
+        "do": "Calculate ΔT (highest minus starting temperature), then Q = m × c × ΔT with m = 50 g, then divide by the moles of water formed.",
+        "why": "This turns a temperature rise into an energy change per mole, which can be compared with other reactions and with the value in a data book."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "exothermic-endothermic-01",
+      "type": "mcq",
+      "q": "Which process is endothermic?",
+      "options": [
+        "Neutralisation of hydrochloric acid with sodium hydroxide",
+        "Burning methane in oxygen",
+        "Thermal decomposition of calcium carbonate",
+        "Respiration in cells"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Thermal decomposition needs a continuous supply of energy to break the compound down, so it is endothermic. Neutralisation, combustion and respiration all release energy to the surroundings."
+    },
+    {
+      "id": "exothermic-endothermic-02",
+      "type": "mcq",
+      "q": "A student dissolves a solid in water and the temperature of the solution falls from 21 °C to 14 °C. What does this show?",
+      "options": [
+        "The process is endothermic because energy is taken in from the surroundings",
+        "The process is exothermic because the water has lost energy",
+        "Energy has been destroyed in the process",
+        "The products have less energy than the reactants"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The solution gets colder because the process takes in energy from it. Choosing exothermic confuses the water losing energy with the chemicals releasing energy. In an endothermic change the products end with more energy than the reactants."
+    },
+    {
+      "id": "exothermic-endothermic-03",
+      "type": "mcq",
+      "q": "A reaction profile has reactants at 200 kJ, the top of the peak at 320 kJ and products at 150 kJ. Which row gives the activation energy and the energy change ΔH?",
+      "options": [
+        "Activation energy 170 kJ, ΔH = −50 kJ",
+        "Activation energy 120 kJ, ΔH = −50 kJ",
+        "Activation energy 120 kJ, ΔH = +50 kJ",
+        "Activation energy 50 kJ, ΔH = −120 kJ"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Activation energy is measured from the reactants to the peak: 320 − 200 = 120 kJ. ΔH is products minus reactants: 150 − 200 = −50 kJ, so the reaction is exothermic. The first option measures from the products, and the fourth swaps the two quantities."
+    },
+    {
+      "id": "exothermic-endothermic-04",
+      "type": "mcq",
+      "q": "How does adding a catalyst change the reaction profile of an exothermic reaction?",
+      "options": [
+        "It raises the energy of the reactants so less energy is needed",
+        "It lowers the energy of the products so more energy is released",
+        "It lowers the peak and makes ΔH more negative",
+        "It lowers the peak but leaves the levels of reactants and products unchanged"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A catalyst provides a pathway with lower activation energy, so only the peak moves. The reactants and products stay where they are, so ΔH is the same. The third option is the tempting slip: a catalyst speeds a reaction up but does not release extra energy."
+    },
+    {
+      "id": "exothermic-endothermic-05",
+      "type": "numeric",
+      "q": "In a calorimetry experiment, 40.0 g of water is heated from 20.0 °C to 31.5 °C. Calculate the energy transferred to the water in joules. (Specific heat capacity of water = 4.18 J/g/°C)",
+      "answer": 1923,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔT = 31.5 − 20.0 = 11.5 °C",
+        "Q = m × c × ΔT = 40.0 × 4.18 × 11.5",
+        "Q = 1923 J (1920 J to 3 significant figures)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links energy, mass, specific heat capacity and temperature change?",
+        "Use the temperature change, not the final temperature."
+      ],
+      "why": "The temperature change is 11.5 °C, not 31.5 °C. Multiplying 40.0 by 4.18 by 11.5 gives 1923 J."
+    },
+    {
+      "id": "exothermic-endothermic-06",
+      "type": "numeric",
+      "q": "25.0 cm³ of 2.0 mol/dm³ hydrochloric acid is mixed with 25.0 cm³ of 2.0 mol/dm³ sodium hydroxide solution in an insulated cup. The temperature rises by 13.7 °C. Calculate the energy released per mole of water formed, in kJ/mol. Give the size of the energy change as a positive number. (Assume that 1.00 cm³ of solution has a mass of 1.00 g and that the specific heat capacity is 4.18 J/g/°C.)",
+      "answer": 57.3,
+      "unit": "kJ/mol",
+      "units": [
+        "kj/mol",
+        "kj per mol",
+        "kj mol⁻¹"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Mass of solution = 25.0 + 25.0 = 50.0 g",
+        "Q = 50.0 × 4.18 × 13.7 = 2863 J = 2.863 kJ",
+        "Moles of HCl = 0.0250 dm³ × 2.0 mol/dm³ = 0.0500 mol, which gives 0.0500 mol of water",
+        "Energy per mole = 2.863 ÷ 0.0500 = 57.3 kJ/mol"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The mass of solution is the total volume, because the density is 1.00 g/cm³.",
+        "Moles = volume in dm³ × concentration.",
+        "Divide Q in kJ by the moles."
+      ],
+      "why": "Three steps are needed: Q = mcΔT, the moles that reacted, and Q ÷ moles. Using 25 g instead of 50 g for the mass, or leaving the answer in J rather than kJ, are the usual slips. The reaction is exothermic, so ΔH is −57.3 kJ/mol."
+    },
+    {
+      "id": "exothermic-endothermic-07",
+      "type": "numeric",
+      "q": "0.80 g of a fuel is burned and all of the energy released heats 200 g of water by 15.0 °C. Calculate the energy released per gram of fuel, in kJ/g. (Specific heat capacity of water = 4.18 J/g/°C)",
+      "answer": 15.7,
+      "unit": "kJ/g",
+      "units": [
+        "kj/g",
+        "kj per g",
+        "kj g⁻¹"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Q = m × c × ΔT = 200 × 4.18 × 15.0 = 12 540 J = 12.54 kJ",
+        "Energy per gram = 12.54 ÷ 0.80",
+        "Energy per gram = 15.7 kJ/g"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The mass in Q = mcΔT is the mass of water, not the mass of fuel.",
+        "Convert joules to kilojoules by dividing by 1000, then divide by the mass of fuel."
+      ],
+      "why": "The mass of water (200 g) goes in Q = mcΔT, and the mass of fuel (0.80 g) is used to find the energy per gram. Using the mass of fuel (0.80 g) instead of the mass of water (200 g) in Q = mcΔT gives an answer 250 times too small."
+    },
+    {
+      "id": "exothermic-endothermic-08",
+      "type": "short",
+      "q": "State what is meant by an exothermic reaction and give one example.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A reaction that transfers (releases) energy to the surroundings, so the temperature of the surroundings rises.",
+          "any": [
+            "gives out",
+            "releases",
+            "transfers energy",
+            "to the surroundings",
+            "temperature rises",
+            "temperature increases",
+            "gets hotter",
+            "heat is given out"
+          ]
+        },
+        {
+          "text": "A correct example such as combustion, neutralisation, respiration or a metal reacting with acid.",
+          "any": [
+            "combustion",
+            "burning",
+            "neutralisation",
+            "respiration",
+            "rusting",
+            "metal reacting with acid",
+            "metal and acid",
+            "magnesium and acid"
+          ]
+        }
+      ],
+      "model": "An exothermic reaction transfers energy to the surroundings, so the temperature of the surroundings rises. An example is the combustion of methane.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The definition must say that energy goes to the surroundings. Writing that the reaction 'needs heat' or 'gets hot' without mentioning the energy transfer is a weak answer."
+    },
+    {
+      "id": "exothermic-endothermic-09",
+      "type": "short",
+      "q": "Describe the features of the reaction profile diagram for an exothermic reaction.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The products are at a lower energy than the reactants.",
+          "any": [
+            "products lower",
+            "products are lower",
+            "lower energy",
+            "below the reactants",
+            "lower than the reactants"
+          ]
+        },
+        {
+          "text": "There is a peak above the reactants and the activation energy is the energy from the reactants up to the top of the peak.",
+          "any": [
+            "peak",
+            "hump",
+            "activation energy",
+            "barrier",
+            "up to the top"
+          ]
+        },
+        {
+          "text": "The energy change ΔH is shown by an arrow pointing downwards from the reactants to the products (energy released).",
+          "any": [
+            "downward",
+            "downwards",
+            "arrow down",
+            "arrow pointing down",
+            "δh",
+            "energy released",
+            "energy given out",
+            "energy change"
+          ]
+        }
+      ],
+      "model": "The reactants start at a higher energy level and the products finish at a lower energy level. The line rises to a peak between them, and the activation energy is the arrow from the reactants up to the top of the peak. The overall energy change is an arrow pointing downward from the reactants to the products.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three features are needed: the relative levels, the activation energy measured from the reactants to the peak, and the direction of the ΔH arrow. Drawing the activation energy from the products is a common slip."
+    },
+    {
+      "id": "exothermic-endothermic-10",
+      "type": "short",
+      "q": "A student burns ethanol to heat a metal can of water and calculates the energy released per mole. The result is much smaller than the value in a data book. Give two reasons for this.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Energy is lost to the surroundings (the air or the apparatus, such as the can), so not all the energy heats the water.",
+          "any": [
+            "lost to the surroundings",
+            "heat loss",
+            "heat is lost",
+            "energy is lost",
+            "lost to the air",
+            "surroundings",
+            "lost to the can"
+          ]
+        },
+        {
+          "text": "The ethanol may burn incompletely (producing carbon monoxide or soot), so less energy is released.",
+          "any": [
+            "incomplete",
+            "not burn completely",
+            "soot",
+            "carbon monoxide"
+          ]
+        }
+      ],
+      "model": "Some of the energy released escapes to the surroundings and the metal can instead of heating the water, and the ethanol may not burn completely, so less energy is released than the data book value.",
+      "command": "suggest",
+      "difficulty": 2,
+      "tier": "supplement",
+      "paper": "structured",
+      "why": "Heat loss and incomplete combustion are the two accepted reasons. 'Human error' on its own is not credited."
+    },
+    {
+      "id": "exothermic-endothermic-11",
+      "type": "short",
+      "q": "Explain, using ideas about a reaction profile, why adding a catalyst increases the rate of a reaction but does not change the overall energy released.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The catalyst provides an alternative pathway with a lower activation energy.",
+          "any": [
+            "alternative pathway",
+            "alternative route",
+            "different pathway",
+            "lower activation energy",
+            "lowers the activation energy",
+            "lowers the peak"
+          ]
+        },
+        {
+          "text": "More of the colliding particles have enough energy to react, so there are more successful collisions per second and the rate increases.",
+          "any": [
+            "more particles",
+            "more collisions",
+            "successful collisions",
+            "more of the",
+            "greater proportion",
+            "higher proportion",
+            "faster"
+          ]
+        },
+        {
+          "text": "The reactants and products are at the same energy levels, so the overall energy change ΔH is unchanged.",
+          "any": [
+            "same energy",
+            "same level",
+            "unchanged",
+            "does not change",
+            "doesn't change",
+            "same overall",
+            "δh"
+          ]
+        }
+      ],
+      "model": "A catalyst provides an alternative pathway with a lower activation energy, so a greater proportion of collisions have enough energy to react and the rate increases. The catalyst does not change the energy of the reactants or the products, so the overall energy change is the same.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the lower activation energy to the number of successful collisions, then say what stays the same. Writing that a catalyst 'provides energy' or 'lowers the energy of the products' loses marks."
+    }
+  ]
+}

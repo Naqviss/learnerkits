@@ -1,0 +1,439 @@
+{
+  "id": "phy-gas-pressure-temperature-volume",
+  "title": "Gas pressure, temperature and volume",
+  "level": "igcse",
+  "summary": "Explain gas pressure with moving particles, use the kelvin scale, and calculate with p₁V₁ = p₂V₂ and p₁ ÷ T₁ = p₂ ÷ T₂ for a fixed mass of gas.",
+  "sections": [
+    {
+      "heading": "What gas pressure is",
+      "body": "A gas is made of tiny particles moving randomly at high speed, with large gaps between them. As they move they collide with each other and with the walls of their container. Each collision gives the wall a very small push. Billions of these collisions happen every second, so together they produce a steady force on the wall.\n\n**Pressure** is the force acting on each unit of area: p = F ÷ A. It is measured in pascals (Pa), where 1 Pa = 1 N m⁻². Atmospheric pressure at sea level is about 1.0 × 10⁵ Pa, which is 100 kPa. Gas pressure acts equally in every direction, which is why a balloon expands evenly rather than only downwards.\n\nThis picture explains everything else in this lesson. The pressure of a gas depends on how often the particles hit the wall and how hard each hit is. Anything that changes the rate or the strength of the collisions changes the pressure. For a fixed mass of gas there are three linked quantities: pressure p, volume V and temperature T. The method is to hold one fixed and see how the other two are related."
+    },
+    {
+      "heading": "The kelvin scale and absolute zero",
+      "body": "Celsius is built on the freezing and boiling points of water, so 0 °C is not a natural zero. If you cool a gas, its particles move more slowly. There is a limit to this: a lowest possible temperature, called **absolute zero**, where the particles have as little kinetic energy as they can have. It is −273 °C (more exactly −273.15 °C).\n\nThe **kelvin scale** starts at absolute zero, so 0 K is absolute zero. A change of 1 K is the same size as a change of 1 °C, so converting only needs a shift of 273:\n\n**T = θ + 273**, where T is the temperature in kelvin (K) and θ is the temperature in °C.\n\nSo 0 °C = 273 K, 20 °C = 293 K, 100 °C = 373 K and −273 °C = 0 K. Write 293 K, not 293 °K. Because the zero is real, kelvin temperatures can be compared as ratios: the average kinetic energy of the particles is proportional to the kelvin temperature, so a gas at 600 K has particles with twice the average kinetic energy of the same gas at 300 K. Celsius temperatures cannot be used this way: 20 °C is not \"twice as hot\" as 10 °C.\n\nEvery gas law in this lesson needs temperatures in kelvin."
+    },
+    {
+      "heading": "Pressure and temperature at constant volume",
+      "body": "Seal a fixed mass of gas in a rigid flask and heat it. The particles move faster, so they hit the walls more often and with greater force each time. The pressure rises. Because the volume cannot change, this is the whole story.\n\nWhen the pressure is measured at several temperatures, the result is a clear pattern: **pressure is directly proportional to the kelvin temperature**.\n\n**p ∝ T**, so **p₁ ÷ T₁ = p₂ ÷ T₂** (fixed mass, constant volume, T in kelvin)\n\nDoubling the kelvin temperature doubles the pressure. On a graph of pressure against temperature in °C the points lie on a straight line, but the line does not pass through the origin. If you extend it backwards (extrapolate) until the pressure would be zero, it meets the temperature axis at about −273 °C. This is how absolute zero was first estimated. No real gas can actually be cooled that far, because every gas turns into a liquid first, but the straight-line trend points to it.\n\nEveryday examples are a car tyre whose pressure is higher after a long drive, and the warning on an aerosol can not to heat it: in a fire the pressure of the gas inside rises until the can may burst."
+    },
+    {
+      "heading": "Why squashing a gas raises its pressure",
+      "body": "Now keep the temperature constant and change the volume, for example by pushing the plunger of a sealed syringe. The smaller the space the gas is squeezed into, the higher its pressure becomes, and when the volume is allowed to grow the pressure falls.\n\nThe particle explanation needs care. The temperature is constant, so the particles have the same average speed and each collision is just as hard as before. When the volume is smaller, the particles have less distance to travel between hits on the wall, so they hit it **more often**. More collisions per second means a bigger total force on each unit of area, so the pressure rises. Do not write that the particles \"hit harder\" or \"move faster\": that would be a temperature effect."
+    },
+    {
+      "heading": "Boyle's law: p × V = constant",
+      "tier": "supplement",
+      "body": "The exact pattern between pressure and volume is called **Boyle's law**: for a fixed mass of gas at constant temperature, **pressure × volume is constant**.\n\n**p × V = constant**, so **p₁V₁ = p₂V₂**\n\nPressure is inversely proportional to volume: halve the volume and the pressure doubles; make the volume three times bigger and the pressure falls to a third.\n\nUnits: in p₁V₁ = p₂V₂ the same unit appears on both sides, so you may leave the volume in cm³ or dm³ and the pressure in Pa or kPa without converting, provided you use the same unit for both readings. Temperature is different: it must be in kelvin whenever it appears in a ratio."
+    },
+    {
+      "heading": "Volume and temperature at constant pressure",
+      "body": "Suppose the gas is free to expand, as in a syringe with a light plunger, so that its pressure stays equal to the pressure of the air outside. Heating the gas makes its particles faster, so they hit the plunger harder and more often. The plunger moves out. As the volume grows, the particles have farther to travel and hit the wall less often, so the pressure falls back until it again equals the outside pressure.\n\nThe result is that **the volume is directly proportional to the kelvin temperature** at constant pressure: **V₁ ÷ T₁ = V₂ ÷ T₂**. A balloon left in a freezer shrinks for the same reason in reverse: the slower particles hit less often and less hard, the pressure inside drops below the pressure outside, and the air outside squeezes the balloon smaller until the two pressures match.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Work done when a gas is compressed",
+      "body": "When you push the handle of a bicycle pump you exert a force on the gas through a distance, so you do work on it (work done = force × distance moved). That energy is transferred to the gas. The particles rebound from the moving piston faster than they arrived, just as a ball bounces back faster from a bat that is swinging towards it. Their average kinetic energy rises, which means the internal energy and the temperature of the gas rise.\n\nThis is why the barrel of a pump becomes warm. Friction adds a little, but the compression is the main cause. If the gas is compressed quickly there is no time for energy to escape to the surroundings, so the temperature rise is greater. In the same way, a gas that expands and pushes something out of the way does work on it and loses internal energy, so it cools slightly.",
+      "tier": "supplement"
+    }
+  ],
+  "worked": [
+    {
+      "title": "Boyle's law",
+      "problem": "A fixed mass of gas has a volume of 600 cm³ at a pressure of 1.0 × 10⁵ Pa. It is compressed slowly, at constant temperature, to a volume of 150 cm³. Calculate the new pressure.",
+      "steps": [
+        "p₁V₁ = p₂V₂",
+        "p₂ = p₁ × V₁ ÷ V₂ = (1.0 × 10⁵ Pa × 600 cm³) ÷ 150 cm³",
+        "p₂ = 4.0 × 10⁵ Pa",
+        "Check: the volume fell to a quarter, so the pressure should be four times bigger. It is."
+      ],
+      "answer": "4.0 × 10⁵ Pa"
+    },
+    {
+      "title": "Pressure and temperature",
+      "problem": "A sealed rigid flask holds air at 20 °C and a pressure of 1.0 × 10⁵ Pa. The flask is heated to 80 °C. Calculate the new pressure.",
+      "steps": [
+        "Convert to kelvin: T₁ = 20 + 273 = 293 K and T₂ = 80 + 273 = 353 K",
+        "p₁ ÷ T₁ = p₂ ÷ T₂",
+        "p₂ = p₁ × T₂ ÷ T₁ = 1.0 × 10⁵ Pa × 353 K ÷ 293 K",
+        "p₂ = 1.2 × 10⁵ Pa",
+        "Check: the Celsius temperature went up four times, but the pressure rose by only a fifth. Using °C would have wrongly given 4.0 × 10⁵ Pa."
+      ],
+      "answer": "1.2 × 10⁵ Pa"
+    }
+  ],
+  "mistakes": [
+    "Putting Celsius temperatures straight into p₁ ÷ T₁ = p₂ ÷ T₂. → The law only works when T is the kelvin temperature. Add 273 to every Celsius value before you divide, and convert back at the end if the question asks for °C.",
+    "Saying that squashing a gas raises its pressure because the particles move faster or hit harder. → At constant temperature the speed does not change. The pressure rises because the particles hit the walls more often, since they are closer together.",
+    "Saying that the particles expand or get bigger when a gas is heated. → The particles themselves do not change size. The gas expands because the particles move faster and push the boundary outward, so they spread further apart.",
+    "Treating absolute zero as simply \"very cold\". → Absolute zero, 0 K or −273 °C, is a fixed lower limit: the temperature at which the particles have the least possible kinetic energy. No lower temperature exists.",
+    "Using pV = constant when the temperature changes or when gas leaks out. → Boyle's law needs a fixed mass of gas and a constant temperature. If either changes, p₁V₁ = p₂V₂ no longer holds."
+  ],
+  "glossary": [
+    {
+      "term": "pressure",
+      "definition": "The force acting normally on each unit of area, p = F ÷ A, measured in pascals (1 Pa = 1 N m⁻²).",
+      "markScheme": "State force per unit area (or force ÷ area). \"Force on a surface\" with no mention of area loses the mark."
+    },
+    {
+      "term": "absolute zero",
+      "definition": "The lowest possible temperature, 0 K or −273 °C, at which the particles have the least possible kinetic energy.",
+      "markScheme": "Give both values (0 K and −273 °C) and say it is the lowest possible temperature. \"The coldest temperature we have reached\" is wrong."
+    },
+    {
+      "term": "kelvin scale",
+      "definition": "A temperature scale that starts at absolute zero; the temperature in kelvin is the Celsius temperature plus 273.",
+      "markScheme": "Say it starts at absolute zero and that a degree is the same size as a Celsius degree. Writing °K loses the mark."
+    },
+    {
+      "term": "Boyle's law",
+      "definition": "For a fixed mass of gas at constant temperature, the pressure is inversely proportional to the volume, so pV is constant.",
+      "markScheme": "Both conditions are needed: fixed mass and constant temperature. \"Pressure and volume are inversely proportional\" with no conditions is incomplete."
+    },
+    {
+      "term": "internal energy",
+      "definition": "The total kinetic energy and potential energy of all the particles in a substance.",
+      "markScheme": "Say it is the sum of the kinetic and potential energies of the particles. Writing \"heat energy\" loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-gas-pressure-temperature-volume-01",
+      "type": "mcq",
+      "q": "What is a temperature of 27 °C on the kelvin scale?",
+      "options": [
+        "246 K",
+        "27 K",
+        "300 K",
+        "273 K"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "T = θ + 273 = 27 + 273 = 300 K. The answer 246 K comes from subtracting 27 from 273 instead of adding."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-02",
+      "type": "mcq",
+      "q": "A sealed rigid container of gas is heated. Which statement explains why the pressure of the gas increases?",
+      "options": [
+        "The particles move faster, so they hit the walls more often and with a bigger force",
+        "The particles become larger, so they hit the walls more often",
+        "More particles are produced, so there are more collisions",
+        "The particles hit each other harder, which pushes the walls outward"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A higher temperature means a higher average speed. The collisions with the wall are more frequent and each is harder, so the pressure rises. The particles do not change size and their number does not change in a sealed container."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-03",
+      "type": "mcq",
+      "q": "A fixed mass of gas has a pressure of 200 kPa and a volume of 3.0 dm³. It is compressed at constant temperature to 2.0 dm³. What is the new pressure?",
+      "options": [
+        "133 kPa",
+        "300 kPa",
+        "400 kPa",
+        "600 kPa"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "p₂ = p₁V₁ ÷ V₂ = 200 × 3.0 ÷ 2.0 = 300 kPa. The value 133 kPa comes from inverting the ratio, 400 kPa from multiplying by the final volume instead of dividing by it, and 600 kPa from stopping at p₁V₁.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-04",
+      "type": "mcq",
+      "q": "A fixed mass of gas is kept at constant volume. Its pressure is measured between 0 °C and 100 °C, and the results are plotted as pressure against temperature in °C. The points lie on a straight line. The line is extended backwards to the temperature where the pressure would be zero. What is that temperature?",
+      "options": [
+        "0 °C",
+        "273 °C",
+        "−373 °C",
+        "−273 °C"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Zero pressure means the particles are not hitting the walls at all.",
+        "Which temperature is the lowest possible one?"
+      ],
+      "why": "Zero pressure means the particles have the least possible kinetic energy, which is absolute zero, −273 °C. The value 0 °C is the freezing point of water, 273 °C has the wrong sign and −373 °C confuses the boiling point of water in kelvin with the zero."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-05",
+      "type": "numeric",
+      "q": "A fixed mass of gas has a volume of 4.0 dm³ at a pressure of 150 kPa. It is compressed at constant temperature until its volume is 2.5 dm³. Calculate the new pressure.",
+      "answer": 240.0,
+      "unit": "kPa",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p₁V₁ = p₂V₂",
+        "p₂ = p₁V₁ ÷ V₂ = (150 × 4.0) ÷ 2.5",
+        "p₂ = 240 kPa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The temperature is constant, so which law links pressure and volume?",
+        "Rearrange p₁V₁ = p₂V₂ to make p₂ the subject."
+      ],
+      "why": "Use Boyle's law with the volume ratio the right way up. The volume has fallen, so the pressure must rise from 150 kPa. The answer 240 kPa is larger, as expected.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-06",
+      "type": "numeric",
+      "q": "A bubble of air has a volume of 2.0 cm³ at the bottom of a lake, where the pressure is 3.0 × 10⁵ Pa. It rises to the surface, where the pressure is 1.0 × 10⁵ Pa. Assume the temperature and the mass of air stay constant. Calculate the volume of the bubble at the surface.",
+      "answer": 6.0,
+      "unit": "cm³",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p₁V₁ = p₂V₂",
+        "V₂ = p₁V₁ ÷ p₂ = (3.0 × 10⁵ × 2.0) ÷ (1.0 × 10⁵)",
+        "V₂ = 6.0 cm³"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Is the pressure on the bubble getting bigger or smaller as it rises?",
+        "Rearrange Boyle's law to make V₂ the subject."
+      ],
+      "why": "The pressure on the bubble falls to a third, so its volume triples. The units of pressure cancel, so they do not need converting.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-07",
+      "type": "numeric",
+      "q": "A car tyre holds air at a pressure of 2.4 × 10⁵ Pa when the air temperature is 15 °C. After a long drive the air in the tyre is at 45 °C. Assume the volume of the tyre does not change. Calculate the new pressure of the air.",
+      "answer": 265000.0,
+      "unit": "Pa",
+      "units": [
+        "Pa"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Convert to kelvin: T₁ = 15 + 273 = 288 K and T₂ = 45 + 273 = 318 K",
+        "p₂ = p₁ × T₂ ÷ T₁ = 2.4 × 10⁵ × 318 ÷ 288",
+        "p₂ = 2.65 × 10⁵ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert both temperatures to kelvin first.",
+        "Which law links pressure and temperature at constant volume?",
+        "p₂ = p₁ × T₂ ÷ T₁."
+      ],
+      "why": "Pressure is proportional to the kelvin temperature at constant volume. Using 45 ÷ 15 = 3 would give a pressure three times too large."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-08",
+      "type": "numeric",
+      "q": "A sealed rigid container holds a gas at 27 °C and a pressure of 1.0 × 10⁵ Pa. The container is heated until the pressure is 2.0 × 10⁵ Pa. Calculate the final temperature of the gas in °C.",
+      "answer": 327.0,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T₁ = 27 + 273 = 300 K",
+        "p₁ ÷ T₁ = p₂ ÷ T₂, so T₂ = T₁ × p₂ ÷ p₁ = 300 × 2.0 ÷ 1.0 = 600 K",
+        "θ₂ = 600 − 273 = 327 °C"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work in kelvin: what is 27 °C on the kelvin scale?",
+        "Doubling the pressure doubles the kelvin temperature.",
+        "Convert your kelvin answer back to °C."
+      ],
+      "why": "Doubling the pressure at constant volume doubles the kelvin temperature, giving 600 K. The final step converts back to Celsius. The answer 54 °C comes from doubling the Celsius temperature."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-09",
+      "type": "short",
+      "q": "Use ideas about particles to explain why the pressure of a fixed mass of gas rises when its volume is reduced at constant temperature.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The temperature is constant, so the average speed (kinetic energy) of the particles does not change.",
+          "any": [
+            "same speed",
+            "same average speed",
+            "speed does not change",
+            "speed stays",
+            "speed is the same",
+            "not faster",
+            "speed of the particles does not change",
+            "speed of the particles is the same",
+            "speed of the particles stays",
+            "same kinetic energy",
+            "kinetic energy does not change",
+            "kinetic energy is the same",
+            "kinetic energy stays"
+          ]
+        },
+        {
+          "text": "The particles are closer together, so they hit the walls more often (more collisions per second).",
+          "any": [
+            "more often",
+            "more frequent",
+            "more collisions",
+            "collide more",
+            "hit the walls more",
+            "frequency of collisions",
+            "collisions per second",
+            "greater frequency",
+            "higher frequency"
+          ]
+        },
+        {
+          "text": "The total force on each unit area of the wall is greater, so the pressure is greater.",
+          "any": [
+            "force per unit area",
+            "force per area",
+            "more force",
+            "greater force",
+            "larger force",
+            "bigger force",
+            "force on each"
+          ]
+        }
+      ],
+      "model": "The temperature is constant, so the particles keep the same average speed. In a smaller volume they have less distance to travel between collisions, so they hit the walls more often. More collisions each second give a greater force on each unit area of the wall, which is a greater pressure.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "hints": [
+        "What stays the same about each particle when the temperature is constant?",
+        "What happens to the time between collisions with the wall?"
+      ],
+      "why": "One mark each for constant speed, more frequent collisions and a greater force per unit area. The common slip is to say the particles hit harder, which would need a higher temperature."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-10",
+      "type": "short",
+      "q": "A balloon filled with air is put into a freezer and becomes smaller. Explain this in terms of the particles of the air inside it.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The particles lose kinetic energy and move more slowly.",
+          "any": [
+            "slower",
+            "less kinetic",
+            "lower kinetic",
+            "lose kinetic",
+            "lower speed",
+            "move more slowly",
+            "less energy",
+            "lower average speed",
+            "slow down"
+          ]
+        },
+        {
+          "text": "They hit the inside of the balloon less often and with less force, so the pressure inside falls.",
+          "any": [
+            "less often",
+            "less frequent",
+            "fewer collisions",
+            "collide less",
+            "less force",
+            "smaller force",
+            "weaker",
+            "pressure inside",
+            "pressure decreases",
+            "pressure falls",
+            "lower pressure"
+          ]
+        },
+        {
+          "text": "The pressure outside is then greater, so the air outside pushes the balloon in until the two pressures are equal.",
+          "any": [
+            "outside pressure",
+            "atmospheric pressure",
+            "atmosphere",
+            "air outside",
+            "outside air",
+            "pressures are equal",
+            "equal pressure",
+            "balanced",
+            "same pressure",
+            "equal to the outside",
+            "pushes the balloon in"
+          ]
+        }
+      ],
+      "model": "Cooling makes the air particles slower. They hit the inside of the balloon less often and with less force, so the pressure inside drops below the pressure outside. The air outside squeezes the balloon smaller until the pressures are equal again.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "The pressure inside the balloon stays equal to the air pressure outside, so the volume changes. Marks go for slower particles, a lower pressure from the weaker and less frequent collisions, and the outside air squeezing the balloon smaller."
+    },
+    {
+      "id": "phy-gas-pressure-temperature-volume-11",
+      "type": "short",
+      "q": "A bicycle pump becomes warm when it is used to pump up a tyre. Explain, in terms of work and particles, why the air in the pump gets hotter.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Work is done on the gas by the moving piston (a force moves through a distance).",
+          "any": [
+            "work is done",
+            "work done",
+            "does work",
+            "doing work",
+            "force moves",
+            "force × distance",
+            "pushing the piston",
+            "piston does work"
+          ]
+        },
+        {
+          "text": "Energy is transferred to the gas particles, so their kinetic energy (the internal energy) increases.",
+          "any": [
+            "kinetic energy",
+            "internal energy",
+            "gain energy",
+            "gains energy",
+            "energy is transferred",
+            "energy transferred",
+            "particles move faster",
+            "faster"
+          ]
+        },
+        {
+          "text": "The temperature of the gas rises because it depends on the average kinetic energy of the particles.",
+          "any": [
+            "temperature rises",
+            "temperature increases",
+            "temperature of the gas",
+            "higher temperature",
+            "temperature goes up"
+          ]
+        }
+      ],
+      "model": "The piston does work on the air as it moves in. This energy is transferred to the air particles, which bounce off the moving piston faster, so their average kinetic energy and the internal energy of the gas rise. A higher average kinetic energy means a higher temperature.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "tier": "supplement",
+      "why": "Examiners look for work done on the gas, energy going to the particles' kinetic energy, and the link to temperature. Saying only that friction heats the pump misses the main idea."
+    }
+  ]
+}

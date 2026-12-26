@@ -1,0 +1,271 @@
+{
+  "id": "water-treatment",
+  "title": "Water: tests and treatment",
+  "level": "igcse",
+  "summary": "Test for water, decide whether a sample is pure, describe the stages that make water safe to drink, and explain how distillation removes dissolved salts from seawater.",
+  "sections": [
+    {
+      "heading": "Chemical tests for water",
+      "body": "Two simple tests show that a liquid contains water. Both use a compound that changes colour when it takes up water.\n\n- **Anhydrous copper(II) sulfate** is a white powder. When water is added it forms hydrated copper(II) sulfate, which is **blue**: CuSO₄ + 5H₂O → CuSO₄·5H₂O. The word anhydrous means without water. Heating the blue solid drives the water off and turns it white again, so the change is reversible.\n- **Cobalt(II) chloride paper** is blue when dry and turns **pink** when water touches it. Dry paper must be kept in a desiccator or sealed container, because damp air turns it pink.\n\nThese tests show that **water is present**. They do not show that the water is pure. A salt solution, a sample of orange juice or even ethanol that contains a little moisture will also turn the white powder blue. To show that a liquid is pure water you have to measure a physical property such as its boiling point."
+    },
+    {
+      "heading": "Testing the purity of water",
+      "body": "A pure substance contains only one compound. Pure water melts and freezes at exactly 0 °C and boils at exactly 100 °C when the pressure is normal atmospheric pressure. Dissolved impurities change both: the boiling point is raised and the freezing point is lowered, and the liquid boils over a range of temperatures instead of at a single temperature.\n\nSo the test for purity is to heat the sample, measure the boiling point with a thermometer and compare it with 100 °C. A sample that boils at 100 °C and stays at 100 °C while it boils is very probably pure water. A sample that boils at 102 °C, or whose boiling temperature keeps climbing, contains something dissolved in it.\n\nYou can also evaporate a small drop of the water on a clean glass slide. Pure water leaves no residue, while tap water usually leaves a faint white mark of the dissolved minerals."
+    },
+    {
+      "heading": "Making water safe to drink",
+      "body": "**Potable water** is water that is safe to drink. It is not the same thing as pure water. Drinking water normally contains small amounts of dissolved minerals, and these are harmless and give water its taste. What matters is that it contains no harmful microorganisms and no harmful chemicals.\n\nWater from a reservoir, river or lake is treated in stages. Each stage removes a different kind of impurity.\n\n- **Screening.** Water passes through coarse screens (mesh) that remove large objects such as branches, litter and fish.\n- **Sedimentation.** The water is held in large tanks where fine solid particles such as sand and clay settle to the bottom. A chemical such as aluminium sulfate is often added to make very small particles clump together so that they settle faster.\n- **Filtration.** The water passes slowly through beds of sand and gravel, which trap the small insoluble particles that are left. Sometimes a filter containing carbon is used to remove tastes and smells.\n- **Chlorination.** A small amount of chlorine is added to kill bacteria and other microorganisms that could cause diseases such as cholera and typhoid. It is done last so that the chlorine is not used up on solid particles, and a little remains in the pipes to keep the water safe on its way to the tap.\n\nNotice that none of these stages removes dissolved salts. Filtration cannot take out a substance that is dissolved, because the particles are far too small to be caught by a filter."
+    },
+    {
+      "heading": "Dissolved substances and distillation",
+      "body": "Seawater contains about 3.5% dissolved salts, mostly sodium chloride. It cannot be treated by filtration and chlorination alone, because the salt is dissolved. To get fresh water from seawater, the water has to be separated from the salt by **simple distillation**.\n\nIn simple distillation the solution is heated in a flask. Water boils at about 100 °C and turns to steam, while the dissolved salt, which has a much higher boiling point, stays behind in the flask. The steam passes into a condenser, where it is cooled by cold water flowing around the outside. It condenses to liquid water, called the **distillate**, which drips into a collecting vessel. The distillate is pure water, or very nearly so.\n\nIn a Liebig condenser the cold water enters at the **bottom** and leaves at the **top**. This keeps the outer jacket full of water, so the cooling is as effective as possible. The thermometer bulb is placed level with the opening to the side arm, where it measures the temperature of the vapour that is about to enter the condenser.\n\nDistillation uses a great deal of energy, because the water has to be boiled. It is used for drinking water only in dry countries that have little fresh water, often alongside other desalination methods such as reverse osmosis, which forces seawater under pressure through a membrane."
+    }
+  ],
+  "worked": [
+    {
+      "title": "What does a liquid's test results show?",
+      "problem": "A colourless liquid turns white anhydrous copper(II) sulfate blue. When it is heated at normal atmospheric pressure it boils steadily at 103 °C. Is it pure water?",
+      "steps": [
+        "The white powder turned blue, so the liquid contains water.",
+        "Pure water boils at exactly 100 °C at normal atmospheric pressure.",
+        "103 °C is higher than 100 °C, so something is dissolved in the water and raising the boiling point."
+      ],
+      "answer": "It contains water but it is not pure; it must contain a dissolved substance."
+    },
+    {
+      "title": "Putting the treatment stages in order",
+      "problem": "A water company takes water from a river. Put these stages in the correct order and state what each one removes: chlorination, filtration, screening, sedimentation.",
+      "steps": [
+        "Screening first: it removes large objects such as branches and fish.",
+        "Sedimentation second: fine solid particles such as clay settle out.",
+        "Filtration third: sand and gravel beds trap the small particles that did not settle.",
+        "Chlorination last: it kills bacteria and other microorganisms in the clean water."
+      ],
+      "answer": "Screening → sedimentation → filtration → chlorination"
+    }
+  ],
+  "mistakes": [
+    "Saying that potable water is pure water. → Potable means safe to drink. It usually contains dissolved minerals and is not pure. Pure water has only H₂O in it.",
+    "Writing that anhydrous copper(II) sulfate tests for pure water. → It only tests for the presence of water. Salt solution turns it blue too. Use the boiling point to test for purity.",
+    "Saying that cobalt chloride paper turns blue when it touches water. → Dry cobalt chloride paper is blue and it turns pink with water.",
+    "Saying that filtering seawater makes it drinkable, or that chlorine removes dirt. → Filtration removes only insoluble solids, not dissolved salt. Chlorine kills microorganisms; it does not remove particles.",
+    "Putting the cold water into the condenser at the top. → Cold water enters at the bottom and leaves at the top, so that the jacket is always full and the cooling is effective."
+  ],
+  "glossary": [
+    {
+      "term": "anhydrous",
+      "definition": "Containing no water, for example anhydrous copper(II) sulfate, which is white.",
+      "markScheme": "Say without water (or without water of crystallisation). Do not write dry as a replacement for water-free unless it means that no water has been absorbed."
+    },
+    {
+      "term": "potable water",
+      "definition": "Water that is safe to drink, although it may still contain dissolved substances.",
+      "markScheme": "Say safe to drink. Do not write that it is pure or contains nothing but water."
+    },
+    {
+      "term": "distillation",
+      "definition": "A method of separating a liquid from a solution by boiling it and condensing the vapour.",
+      "markScheme": "Mention evaporating (boiling) and condensing, and that the dissolved solid is left behind in the flask."
+    },
+    {
+      "term": "sedimentation",
+      "definition": "The settling of solid particles to the bottom of a tank, which removes suspended solids from water.",
+      "markScheme": "Say that insoluble particles settle to the bottom (under gravity). It does not remove dissolved substances."
+    },
+    {
+      "term": "chlorination",
+      "definition": "Adding chlorine to water to kill bacteria and other microorganisms.",
+      "markScheme": "Say that chlorine kills microorganisms or bacteria. It does not remove solid particles."
+    }
+  ],
+  "practical": {
+    "title": "Distilling seawater and checking the distillate",
+    "steps": [
+      {
+        "do": "Half fill a round-bottomed flask with seawater and add a few anti-bumping granules.",
+        "why": "The granules let bubbles form smoothly, so the liquid does not boil violently and spit over into the condenser."
+      },
+      {
+        "do": "Fit a thermometer with its bulb level with the opening of the side arm, and connect a Liebig condenser.",
+        "why": "The thermometer then shows the temperature of the vapour that is about to enter the condenser."
+      },
+      {
+        "do": "Connect the cold-water supply so that water enters at the bottom of the condenser and leaves at the top.",
+        "why": "This keeps the condenser jacket full of cold water so that the vapour is cooled as much as possible."
+      },
+      {
+        "do": "Heat the flask gently until the seawater boils and collect the liquid that drips from the condenser in a clean flask. Stop heating before all the liquid has gone.",
+        "why": "Steam condenses to pure water while the salt stays in the flask. Boiling the flask dry could crack it."
+      },
+      {
+        "do": "Add a few drops of dilute nitric acid and silver nitrate solution to a sample of the distillate, and to a sample of the original seawater.",
+        "why": "Seawater gives a white precipitate of silver chloride because it contains chloride ions. The distillate should give no precipitate, which shows that the salt has been removed."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "water-treatment-01",
+      "type": "mcq",
+      "q": "What is the colour change when water is added to anhydrous copper(II) sulfate?",
+      "options": ["Blue to white", "White to blue", "Colourless to pink", "Blue to pink"],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Anhydrous copper(II) sulfate is white and turns blue as hydrated copper(II) sulfate forms. Blue to white is the reverse change when the blue solid is heated, and blue to pink is the colour change of cobalt(II) chloride paper."
+    },
+    {
+      "id": "water-treatment-02",
+      "type": "mcq",
+      "q": "Which colour change shows that cobalt(II) chloride paper has come into contact with water?",
+      "options": ["White to blue", "Pink to blue", "Blue to green", "Blue to pink"],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Dry cobalt(II) chloride paper is blue and it turns pink when it takes up water. White to blue is the copper(II) sulfate test, which is the one students confuse it with."
+    },
+    {
+      "id": "water-treatment-03",
+      "type": "mcq",
+      "q": "A colourless liquid turns anhydrous copper(II) sulfate blue and boils steadily at 102 °C at normal atmospheric pressure. What can be concluded?",
+      "options": [
+        "It is pure water, because it contains water",
+        "It is not water, because it boils above 100 °C",
+        "It contains water, but it is not pure water",
+        "It contains no water, because the boiling point is wrong"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The colour change shows that water is present, and the boiling point of 102 °C shows that something else is dissolved in it. The first option makes the common slip of treating the copper(II) sulfate test as a test for purity."
+    },
+    {
+      "id": "water-treatment-04",
+      "type": "mcq",
+      "q": "Which stage of water treatment kills bacteria?",
+      "options": [
+        "Adding chlorine",
+        "Filtering through sand and gravel",
+        "Sedimentation",
+        "Screening"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Chlorine is a chemical that kills microorganisms. Sand filters remove small solid particles and are often thought to remove bacteria, but they are not relied upon to make water safe."
+    },
+    {
+      "id": "water-treatment-05",
+      "type": "mcq",
+      "q": "What is the purpose of passing water through beds of sand and gravel during treatment?",
+      "options": [
+        "To remove dissolved salts",
+        "To kill harmful bacteria",
+        "To remove small insoluble particles left after sedimentation",
+        "To add oxygen to the water"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The sand and gravel trap fine insoluble particles. Dissolved salts are far smaller than the gaps in the filter and pass straight through, which is why the first option is wrong."
+    },
+    {
+      "id": "water-treatment-06",
+      "type": "mcq",
+      "q": "In a Liebig condenser used for distillation, the cold water enters at the bottom and leaves at the top. Why?",
+      "options": [
+        "So that the vapour is pushed up through the condenser",
+        "So that the jacket stays full of cold water and cools the vapour effectively",
+        "So that the thermometer reading is more accurate",
+        "So that the cold water mixes with the distillate and dilutes it"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Water entering at the bottom rises and fills the whole jacket. If it entered at the top, it would run down the bottom of the jacket and leave air gaps, so the cooling would be poor. The cooling water and the distillate never mix."
+    },
+    {
+      "id": "water-treatment-07",
+      "type": "short",
+      "q": "Explain why filtering seawater through filter paper does not make it suitable for drinking.",
+      "marks": 2,
+      "points": [
+        { "text": "The salt is dissolved, so its particles are very small and pass through the filter paper.", "any": ["dissolved", "pass through", "small", "tiny", "solution", "ions"] },
+        { "text": "Filtration only removes insoluble solids, so the salt remains in the water.", "any": ["insoluble", "only removes", "still contains", "remains", "still salty", "salt is still"] }
+      ],
+      "model": "The salt in seawater is dissolved, so its particles are far too small to be trapped by the filter paper and they pass through with the water. Filtration removes only insoluble solids, so the water is still salty.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The idea to state is dissolved versus insoluble. Writing that salt crystals are too big for the filter paper gets it the wrong way round."
+    },
+    {
+      "id": "water-treatment-08",
+      "type": "short",
+      "q": "Describe how you could test whether a sample of water is pure, and what result would show that it is pure.",
+      "marks": 3,
+      "points": [
+        { "text": "Heat the sample and measure its boiling point with a thermometer.", "any": ["boiling point", "thermometer", "heat", "boil"] },
+        { "text": "Pure water boils at exactly 100 °C at normal atmospheric pressure.", "any": ["100"] },
+        { "text": "Water that is not pure boils at a different temperature (higher than 100 °C) or over a range of temperatures.", "any": ["higher", "above 100", "range", "not 100", "different", "greater than 100"] }
+      ],
+      "model": "Heat the sample and measure the temperature at which it boils using a thermometer. Pure water boils at exactly 100 °C at normal atmospheric pressure. If the sample boils above 100 °C, or over a range of temperatures, it contains impurities.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Name the measurement (boiling point) and the value for pure water, and say what a different result means. Using anhydrous copper(II) sulfate scores nothing here, because it only shows that water is present."
+    },
+    {
+      "id": "water-treatment-09",
+      "type": "short",
+      "q": "Explain the difference between potable water and pure water.",
+      "marks": 2,
+      "points": [
+        { "text": "Potable water is safe to drink.", "any": ["safe to drink", "safe", "drinkable", "fit to drink"] },
+        { "text": "Pure water contains only H₂O (nothing dissolved), whereas potable water may contain dissolved substances such as minerals.", "any": ["only water", "only h₂o", "only h2o", "nothing else", "dissolved", "minerals", "other substances"] }
+      ],
+      "model": "Potable water is water that is safe to drink, but it may contain dissolved substances such as minerals. Pure water contains only water molecules and nothing else.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Potable describes safety, pure describes composition. Tap water is potable but not pure, and distilled water is pure but not what water companies supply."
+    },
+    {
+      "id": "water-treatment-10",
+      "type": "short",
+      "q": "Describe how simple distillation can be used to obtain pure water from seawater.",
+      "marks": 3,
+      "points": [
+        { "text": "The seawater is heated until it boils, so that the water evaporates as steam (vapour).", "any": ["heat", "boil", "evaporat", "steam", "vapour"] },
+        { "text": "The vapour passes through a condenser, where it is cooled and condenses to liquid water.", "any": ["condens", "cool"] },
+        { "text": "The salt is left behind in the flask because it does not evaporate (it has a much higher boiling point).", "any": ["salt", "left behind", "remains", "residue", "stays in the flask", "stays behind"] }
+      ],
+      "model": "The seawater is heated until it boils and the water turns to steam. The steam travels into a condenser, where it is cooled and condenses to pure liquid water, which is collected. The salt has a much higher boiling point, so it stays behind in the flask.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three stages earn the marks: evaporation, condensation and the salt left behind. Do not write that the salt evaporates or that it is filtered out."
+    },
+    {
+      "id": "water-treatment-11",
+      "type": "short",
+      "q": "Suggest why most towns do not use distillation to produce their drinking water from a river or reservoir.",
+      "marks": 2,
+      "points": [
+        { "text": "Distillation needs a large amount of energy (to boil huge volumes of water), so it is expensive.", "any": ["energy", "expensive", "cost", "heat", "fuel"] },
+        { "text": "Fresh water from rivers and reservoirs can be made safe more cheaply by screening, sedimentation, filtration and chlorination.", "any": ["filtration", "chlorin", "cheaper", "no dissolved salt", "not salty", "treatment"] }
+      ],
+      "model": "Distillation needs a lot of energy to boil the huge volumes of water a town uses, so it would be very expensive. River and reservoir water has little dissolved salt and can be made safe much more cheaply by filtration and chlorination.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Link the method to the cost and to the nature of the source water. Distillation makes sense only where the water is salty and fresh water is scarce."
+    }
+  ]
+}

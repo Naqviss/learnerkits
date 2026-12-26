@@ -1,0 +1,346 @@
+{
+  "id": "phy-a2-coulombs-law-point-charge-field",
+  "title": "Coulomb's law and the field of a point charge",
+  "level": "a2",
+  "summary": "Use Coulomb's law and E = Q ÷ 4πε₀r² to find forces and fields from point charges, including the vector sum of several fields.",
+  "sections": [
+    {
+      "heading": "Coulomb's law",
+      "body": "Two charged objects exert forces on each other. For small charged objects, whose size is much smaller than their separation (**point charges**), **Coulomb's law** states that the force between them is proportional to the product of the charges and inversely proportional to the square of their separation:\n\n**F = Q₁Q₂ ÷ (4πε₀r²)**\n\nHere Q₁ and Q₂ are the charges in coulombs, r is the distance between them in metres, and ε₀ is the **permittivity of free space**, 8.85 × 10⁻¹² F m⁻¹. The combination 1 ÷ 4πε₀ has the value 8.99 × 10⁹ N m² C⁻² (often rounded to 9.0 × 10⁹).\n\nThe force acts along the straight line joining the charges. Like charges repel and unlike charges attract. The two forces form a Newton's third law pair, so they are equal in size and opposite in direction, however different the two charges are. A 1.0 nC charge pulls on a 1.0 mC charge with exactly as much force as the larger charge pulls on it.\n\nThe equation as written is for charges in a vacuum, and air is so close to a vacuum that the same value of ε₀ is used. In an insulating material the force is smaller because the material weakens the field."
+    },
+    {
+      "heading": "The inverse-square law",
+      "body": "The factor 1 ÷ r² gives the force a particular pattern with distance.\n\n- Doubling the distance reduces the force to a quarter.\n- Trebling the distance reduces the force to one ninth.\n- Halving the distance increases the force by a factor of four.\n\nA graph of force against distance falls steeply at first and then flattens, never reaching zero. A graph of force against 1 ÷ r² is a straight line through the origin, and its gradient is Q₁Q₂ ÷ 4πε₀.\n\nTo compare two situations you do not need the constants at all. If a force F₁ acts at a distance r₁, the force at r₂ is F₂ = F₁ × (r₁ ÷ r₂)². Just check that the force decreases when the distance increases.\n\nYou have met the same pattern in gravity. The electric force has the same inverse-square form as Newton's law of gravitation, with the product of the charges in place of the product of the masses. The electric force between a proton and an electron in a hydrogen atom, separated by about 5.3 × 10⁻¹¹ m, is about 8 × 10⁻⁸ N. The gravitational force between the same two particles is about 10³⁹ times smaller."
+    },
+    {
+      "heading": "Charged spheres as point charges",
+      "body": "Real charged objects are not points. Fortunately, for a sphere whose charge is spread symmetrically (a charged conducting sphere, for instance), the field outside it is exactly the same as if all of the charge were concentrated at the centre. So a charged sphere acts as a point charge for points outside it, and r is measured from the **centre of the sphere** to the other charge, not from its surface.\n\nTwo spheres of radius 2.0 cm whose surfaces are 6.0 cm apart are separated by 10 cm for the purposes of Coulomb's law (6.0 + 2.0 + 2.0 = 10.0 cm).\n\nThe point-charge model works best when the spheres are far apart compared with their radius. If a charged conducting sphere is brought very close to another charged object, the charges on the surface move and are no longer symmetrical, so the calculation becomes an approximation. In exam questions, charged spheres are treated as point charges unless the question says otherwise."
+    },
+    {
+      "heading": "The field of a point charge",
+      "body": "The electric field strength is the force per unit positive charge, E = F ÷ q. Put a small positive test charge q at a distance r from a point charge Q and use Coulomb's law for the force:\n\nF = Qq ÷ (4πε₀r²), so **E = Q ÷ (4πε₀r²)**\n\nThe field is radial, pointing away from a positive Q and towards a negative Q. The strength falls with the square of the distance, so at three times the distance the field is one ninth as strong. The unit is N C⁻¹. Once you know E, the force on any charge q placed there is F = qE, which gives the same result as Coulomb's law.\n\nAs an example, a charge of +1.0 nC creates a field of 8.99 × 10⁹ × 1.0 × 10⁻⁹ ÷ (0.10)² = 9.0 × 10² N C⁻¹ at 10 cm. A charge of 1.0 nC is typical of what rubbing puts on an insulating rod, and a field of 900 N C⁻¹ at 10 cm is tiny compared with the roughly 3 × 10⁶ V m⁻¹ at which air breaks down and sparks."
+    },
+    {
+      "heading": "Superposition: the field from several charges",
+      "body": "The field at a point due to several charges is the **vector sum** of the fields due to each charge separately. This is the **principle of superposition**. A reliable method is:\n\n- Draw the point and each charge, and mark the distance from each charge to the point.\n- Work out the size of the field from each charge using E = Q ÷ (4πε₀r²), using the size of Q only.\n- Draw the direction of each field: away from a positive charge and towards a negative one.\n- Add them as vectors. If they lie on one line, choose a positive direction and add with signs. If they are at right angles, use Pythagoras for the size and trigonometry for the angle.\n\nTwo important cases occur on the line between two charges. For equal and opposite charges the two fields at the midpoint point in the same direction (towards the negative charge), so they add. For two equal like charges the fields at the midpoint are opposite in direction, so they cancel and the field is zero. If the like charges are unequal, the zero-field point lies nearer to the smaller charge, at the point where the two field strengths are equal.\n\nThe same method works for forces: the resultant force on one charge is the vector sum of the Coulomb forces from all the others."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Force between two charged spheres",
+      "problem": "Two small charged spheres, +3.0 nC and −5.0 nC, are 4.0 cm apart in air. Calculate the force between them and state whether it is attractive or repulsive. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "steps": [
+        "1 ÷ 4πε₀ = 1 ÷ (4π × 8.85 × 10⁻¹²) = 8.99 × 10⁹ N m² C⁻²",
+        "F = Q₁Q₂ ÷ (4πε₀r²) = 8.99 × 10⁹ × (3.0 × 10⁻⁹ × 5.0 × 10⁻⁹) ÷ (0.040)²",
+        "F = 8.43 × 10⁻⁵ N",
+        "The charges are unlike, so the force is attractive"
+      ],
+      "answer": "8.4 × 10⁻⁵ N, attractive"
+    },
+    {
+      "title": "Field at the midpoint of equal and opposite charges",
+      "problem": "A charge of +4.0 nC and a charge of −4.0 nC are 10 cm apart. Calculate the electric field strength at the midpoint and state its direction. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "steps": [
+        "The midpoint is 0.050 m from each charge",
+        "Field from one charge: E = Q ÷ (4πε₀r²) = 8.99 × 10⁹ × 4.0 × 10⁻⁹ ÷ (0.050)² = 14390 N C⁻¹",
+        "From the positive charge the field points away from it; from the negative charge it points towards it. Both point in the same direction, towards the negative charge",
+        "Resultant E = 2 × 14390 = 28800 N C⁻¹"
+      ],
+      "answer": "2.88 × 10⁴ N C⁻¹ towards the negative charge"
+    }
+  ],
+  "mistakes": [
+    "Measuring r from the surface of a charged sphere. → The distance in Coulomb's law is between the centres of the spheres, since a charged sphere acts as if all its charge is at its centre.",
+    "Forgetting to square the distance, or squaring only the number and not the unit conversion. → F ∝ 1 ÷ r². Convert centimetres to metres first (4.0 cm = 0.040 m), then square.",
+    "Saying the force on the smaller charge is smaller than the force on the larger charge. → The two forces are a Newton's third law pair and are always equal in size and opposite in direction.",
+    "Adding the sizes of the fields from two charges without checking directions. → Fields are vectors. At the midpoint of two equal like charges the fields cancel, and for equal and opposite charges they add. Draw the direction of each field first.",
+    "Using the sign of the charges to decide the size of the force, and getting a negative size. → Use the magnitudes of Q₁ and Q₂ for the size of the force, and use the signs to decide whether it is attractive or repulsive. A negative value from the signed equation means attraction.",
+    "Using E = Q ÷ (4πε₀r) with r instead of r². → The field of a point charge is an inverse-square field, so the distance appears squared. Check that the field falls to a quarter when you double the distance."
+  ],
+  "glossary": [
+    {
+      "term": "Coulomb's law",
+      "definition": "The force between two point charges is proportional to the product of the charges and inversely proportional to the square of their separation: F = Q₁Q₂ ÷ (4πε₀r²).",
+      "markScheme": "Give both proportionalities: product of the charges and inverse square of the separation. Mention point charges."
+    },
+    {
+      "term": "permittivity of free space",
+      "definition": "The constant ε₀ = 8.85 × 10⁻¹² F m⁻¹ that appears in Coulomb's law in a vacuum.",
+      "markScheme": "Give the symbol ε₀ and its value with the unit F m⁻¹. It is a property of the vacuum, not of charges."
+    },
+    {
+      "term": "point charge",
+      "definition": "A charged object whose size is negligible compared with the distances involved, so all its charge can be treated as being at one point.",
+      "markScheme": "Say that the size is negligible, or that all the charge is concentrated at a point."
+    },
+    {
+      "term": "principle of superposition",
+      "definition": "The resultant field at a point due to several charges is the vector sum of the fields due to each charge separately.",
+      "markScheme": "Use the word \"vector\" and \"sum\" (or add). Adding the magnitudes only is wrong."
+    },
+    {
+      "term": "inverse-square law",
+      "definition": "A law in which a quantity is inversely proportional to the square of the distance from a point source.",
+      "markScheme": "State that the quantity is proportional to 1 ÷ r², and that doubling the distance gives one quarter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-01",
+      "type": "mcq",
+      "q": "The distance between two point charges is doubled. What happens to the electrostatic force between them?",
+      "options": [
+        "It is halved",
+        "It falls to one quarter",
+        "It is doubled",
+        "It falls to one eighth"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Coulomb's law gives F ∝ 1 ÷ r². With r doubled, r² is four times as large, so the force falls to one quarter. Halving the force comes from forgetting to square the distance."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-02",
+      "type": "mcq",
+      "q": "A small sphere A has a charge of +4Q and a small sphere B has a charge of −Q. The magnitude of the force on A due to B is F. What is the magnitude of the force on B due to A?",
+      "options": [
+        "F ÷ 4",
+        "4F",
+        "F",
+        "F ÷ 2"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The two forces are a Newton's third law pair, so they are equal in size and opposite in direction. The charges do not need to be equal. Choosing 4F assumes that the larger charge experiences a larger force."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-03",
+      "type": "mcq",
+      "q": "Two point charges, +2Q and +Q, are separated by a distance 2d. Point X is midway between them, on the line joining them. What is the resultant electric field at X?",
+      "options": [
+        "Zero, because the charges have the same sign",
+        "Of magnitude Q ÷ (4πε₀d²), directed towards the charge +2Q",
+        "Of magnitude Q ÷ (4πε₀d²), directed towards the charge +Q",
+        "Of magnitude 3Q ÷ (4πε₀d²), directed towards the charge +Q"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Work out the field from each charge separately at X.",
+        "Draw the direction of each field at X."
+      ],
+      "why": "Each charge is a distance d from X. The field from +2Q has size 2Q ÷ (4πε₀d²) and points away from it, towards +Q. The field from +Q has size Q ÷ (4πε₀d²) and points the other way. The resultant is the difference, Q ÷ (4πε₀d²), in the direction of the larger field, towards +Q. Adding the sizes gives 3Q ÷ (4πε₀d²), which treats the fields as if they point in the same direction."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-04",
+      "type": "numeric",
+      "q": "Two point charges of +2.0 µC and +3.0 µC are 0.50 m apart in a vacuum. Calculate the force between them. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 0.21580331266697672,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = Q₁Q₂ ÷ (4πε₀r²)",
+        "F = (2.0 × 10⁻⁶ × 3.0 × 10⁻⁶) ÷ (4π × 8.85 × 10⁻¹² × 0.50²)",
+        "F = 0.216 N (repulsive)"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the charges from µC to C.",
+        "Substitute into Coulomb's law."
+      ],
+      "why": "Convert the charges to coulombs (1 µC = 10⁻⁶ C) and use Coulomb's law. The charges have the same sign, so the force is repulsive."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-05",
+      "type": "numeric",
+      "q": "Calculate the magnitude of the electric field strength at a distance of 0.30 m from a point charge of −5.0 nC. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 499.5447052476313,
+      "unit": "N C⁻¹",
+      "units": [
+        "V m⁻¹"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E = Q ÷ (4πε₀r²) (using the size of the charge)",
+        "E = (5.0 × 10⁻⁹) ÷ (4π × 8.85 × 10⁻¹² × 0.30²)",
+        "E = 500 N C⁻¹ (directed towards the charge)"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the charge to coulombs.",
+        "Use E = Q ÷ (4πε₀r²)."
+      ],
+      "why": "Use the size of the charge in the equation for the magnitude. Because the charge is negative, the field points towards it."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-06",
+      "type": "numeric",
+      "q": "In a hydrogen atom the electron and the proton are separated by about 5.3 × 10⁻¹¹ m. Calculate the electrostatic force between them. (e = 1.60 × 10⁻¹⁹ C; ε₀ = 8.85 × 10⁻¹² F m⁻¹) Give your answer in standard form, for example 2.5 × 10⁻⁶ or 2.5e-6.",
+      "answer": 8.194738347387273e-08,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The charges have size e each",
+        "F = e² ÷ (4πε₀r²)",
+        "F = (1.60 × 10⁻¹⁹)² ÷ (4π × 8.85 × 10⁻¹² × (5.3 × 10⁻¹¹)²)",
+        "F = 8.19 × 10⁻⁸ N"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the charge on each particle?",
+        "Square the separation as well as the charge."
+      ],
+      "why": "Both particles have a charge of magnitude e, so the product of the charges is e². Squaring the very small distance gives a large denominator, and the force is still about 8 × 10⁻⁸ N, which is huge for a particle of this size."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-07",
+      "type": "numeric",
+      "q": "Point P is 0.20 m from a charge of +5.0 nC at A and 0.20 m from a charge of −5.0 nC at B. The line AP is at right angles to the line BP. Calculate the magnitude of the resultant electric field strength at P. (ε₀ = 8.85 × 10⁻¹² F m⁻¹)",
+      "answer": 1589.5415186389582,
+      "unit": "N C⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Field from each charge: E = Q ÷ (4πε₀r²) = (5.0 × 10⁻⁹) ÷ (4π × 8.85 × 10⁻¹² × 0.20²)",
+        "E = 1124 N C⁻¹ from each charge",
+        "The two fields are at right angles (one points away from A, the other towards B)",
+        "Resultant = √(E² + E²) = √2 × 1124 = 1590 N C⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the size of the field from each charge separately.",
+        "Are the two fields in the same direction? How should they be added?"
+      ],
+      "why": "The two fields have the same size and are at right angles, so the resultant is found by Pythagoras: √2 times the field from one charge. Adding the magnitudes gives a value that is too big by about 40%."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-08",
+      "type": "numeric",
+      "q": "Point charges of +4.0 nC and +1.0 nC are placed 0.30 m apart. At what distance from the +4.0 nC charge, on the line between the charges, is the resultant electric field zero? Give your answer in metres.",
+      "answer": 0.19999999999999998,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "At the point the two field strengths are equal: 4.0 ÷ x² = 1.0 ÷ (0.30 − x)² (the constant 1 ÷ 4πε₀ cancels)",
+        "Take the square root of both sides: 2.0 ÷ x = 1.0 ÷ (0.30 − x)",
+        "2.0 (0.30 − x) = x, so 0.60 = 3x",
+        "x = 0.200 m from the +4.0 nC charge"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Set the field from the first charge equal to the field from the second.",
+        "Let the distance from the +4.0 nC charge be x, so the distance from the other charge is 0.30 − x.",
+        "Take the square root of both sides before rearranging."
+      ],
+      "why": "The fields point in opposite directions between two like charges, so they cancel where their sizes are equal. Taking square roots makes the algebra simple: the point is twice as far from the larger charge as from the smaller one, which gives x = 0.20 m and 0.10 m from the smaller charge."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-09",
+      "type": "short",
+      "q": "A student calculates the force between two charged metal spheres of radius 2.0 cm whose surfaces are 6.0 cm apart. Explain how the student should treat the spheres, and state the distance that should be used in Coulomb's law.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "A charged sphere with its charge spread symmetrically can be treated as a point charge, with all its charge at its centre (for points outside the sphere).",
+          "any": [
+            "point charge",
+            "at the centre",
+            "at its centre",
+            "centre of the sphere",
+            "all the charge",
+            "concentrated"
+          ]
+        },
+        {
+          "text": "The distance to use is the distance between the centres of the spheres, 6.0 + 2.0 + 2.0 = 10 cm (0.10 m), not the gap between the surfaces.",
+          "any": [
+            "centres",
+            "10 cm",
+            "0.10 m",
+            "0.1 m",
+            "between the centres",
+            "centre to centre"
+          ]
+        }
+      ],
+      "model": "The spheres can be treated as point charges with all their charge at their centres, because the field outside a symmetrically charged sphere is the same as that of a point charge. The distance in Coulomb's law is therefore between the centres: 2.0 + 6.0 + 2.0 = 10 cm, or 0.10 m.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "One mark is for the point-charge treatment and one for using the centre-to-centre distance. Using 6.0 cm, the gap between the surfaces, is the common mistake."
+    },
+    {
+      "id": "phy-a2-coulombs-law-point-charge-field-10",
+      "type": "short",
+      "q": "Explain how to find the resultant electric field at a point due to two point charges, and why the field at the midpoint of two equal like charges is zero while the field at the midpoint of two equal and opposite charges is not.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Calculate the field from each charge separately using E = Q ÷ (4πε₀r²), directed away from a positive charge and towards a negative charge.",
+          "any": [
+            "each charge",
+            "separately",
+            "individually",
+            "away from",
+            "towards",
+            "toward",
+            "q/4πε₀r²",
+            "q ÷ 4πε₀r²",
+            "q ÷ (4πε₀r²)"
+          ]
+        },
+        {
+          "text": "Add the fields as vectors, taking their directions into account (the principle of superposition).",
+          "any": [
+            "vector",
+            "superposition",
+            "directions",
+            "direction",
+            "add"
+          ]
+        },
+        {
+          "text": "At the midpoint the two fields are equal in size; for like charges they point in opposite directions and cancel, but for opposite charges they point in the same direction and add.",
+          "any": [
+            "opposite directions",
+            "cancel",
+            "same direction",
+            "add",
+            "equal and opposite",
+            "point towards the negative"
+          ]
+        }
+      ],
+      "model": "Work out the field from each charge on its own using E = Q ÷ (4πε₀r²), away from a positive charge and towards a negative charge, and then add them as vectors (superposition). At the midpoint the two fields have the same size. For equal like charges they point in opposite directions and cancel to zero. For equal and opposite charges they point in the same direction, towards the negative charge, and add.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Marks are for the individual fields, the vector sum, and the use of directions to explain cancellation or addition at the midpoint."
+    }
+  ]
+}

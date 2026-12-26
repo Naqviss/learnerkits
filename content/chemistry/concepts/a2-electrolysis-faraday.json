@@ -1,0 +1,397 @@
+{
+  "id": "a2-electrolysis-faraday",
+  "title": "Electrolysis calculations and Faraday's laws",
+  "level": "a2",
+  "summary": "Calculate masses and gas volumes from a current and time, use electrolysis to determine the Avogadro constant, and predict the products of electrolysis of aqueous solutions with different concentrations and electrodes.",
+  "sections": [
+    {
+      "heading": "Electrons, half-equations and what each ion needs",
+      "body": "In electrolysis, a direct current forces a non-spontaneous redox reaction to happen. Electrons are pushed through the external circuit by the power supply and into the **cathode** (the negative electrode), where reduction takes place. Electrons are pulled out of the **anode** (the positive electrode), where oxidation takes place. Inside the electrolyte the current is carried by moving ions, not by electrons.\n\nThe key to every calculation is the number of electrons in the half-equation for the product you are interested in:\n\n- Ag⁺ + e⁻ → Ag: 1 mol of electrons per mole of silver\n- Cu²⁺ + 2e⁻ → Cu: 2 mol of electrons per mole of copper\n- Al³⁺ + 3e⁻ → Al: 3 mol of electrons per mole of aluminium\n- 2H⁺ + 2e⁻ → H₂: 2 mol of electrons per mole of hydrogen molecules\n- 2Cl⁻ → Cl₂ + 2e⁻: 2 mol of electrons per mole of chlorine molecules\n- 4OH⁻ → O₂ + 2H₂O + 4e⁻: 4 mol of electrons per mole of oxygen molecules\n\nNotice that gases made of two atoms need twice as many electrons as the single atom would suggest. Counting electrons per mole of the actual product formula, not per atom, avoids the most common slip in these calculations."
+    },
+    {
+      "heading": "Q = It, the Faraday constant and moles of electrons",
+      "body": "The quantity of electric charge, Q, in coulombs is the current in amperes multiplied by the time in **seconds**:\n\n**Q = I × t**\n\nOne mole of electrons carries a fixed charge, the **Faraday constant**, F = 96 500 C mol⁻¹. It is the product of the Avogadro constant and the charge on one electron: F = L × e = 6.02 × 10²³ × 1.60 × 10⁻¹⁹ ≈ 9.6 × 10⁴ C mol⁻¹, and more precise values of L and e give 96 485, which is rounded to 96 500. So the moles of electrons delivered to the electrodes is\n\n**n(e⁻) = Q ÷ F = I × t ÷ F**\n\nEvery electrolysis calculation then follows the same chain. Find Q from the current and time, find the moles of electrons, use the half-equation to turn moles of electrons into moles of product, and finally convert to mass (n × Ar or Mr) or to a gas volume (n × 24 dm³ mol⁻¹ at room temperature and pressure).\n\nWorking backwards works equally well: from a mass of product to moles, to moles of electrons, to charge, and then to time if the current is known. These are Faraday's laws in modern form: the amount of product is proportional to the charge passed, and for the same charge, the amount of different products is inversely proportional to the number of electrons in each half-equation. Check your answer against common sense: a small current for a few minutes should give a small mass, a fraction of a gram."
+    },
+    {
+      "heading": "Mass and volume of products",
+      "body": "Always keep three steps in view and write each one. For copper deposited by 2.00 A flowing for 965 s: Q = 2.00 × 965 = 1930 C. The moles of electrons are 1930 ÷ 96 500 = 0.0200 mol. Copper needs two electrons per atom, so the moles of copper are 0.0200 ÷ 2 = 0.0100 mol, and the mass is 0.0100 × 63.5 = 0.635 g.\n\nFor gases, compare the two electrodes. When dilute sulfuric acid is electrolysed, hydrogen is formed at the cathode and oxygen at the anode. Each mole of electrons gives ½ mol of H₂ (12 dm³) and ¼ mol of O₂ (6 dm³), so the volume of hydrogen is always twice the volume of oxygen. The ratio of 2 : 1 by volume is a quick way to check results.\n\nWhen the same charge passes through two cells in series, the moles of electrons are identical in both, so you can compare two products directly. A charge that deposits 0.635 g of copper (0.0200 mol of electrons) would also deposit 2.16 g of silver, 0.18 g of aluminium and release 0.24 dm³ of chlorine at rtp. In an exam, show Q, then n(e⁻), then n(product), then the final answer with its unit."
+    },
+    {
+      "heading": "Determining the Avogadro constant by electrolysis",
+      "body": "Electrolysis lets you measure the Avogadro constant, L, in the laboratory. The idea is to count how many electrons carry a known charge, and to find how many moles of electrons that charge corresponds to by weighing a metal deposit.\n\n- Pass a steady current I for a measured time t through copper(II) sulfate solution between copper electrodes. The charge is Q = It.\n- Weigh the cathode before and after. The mass increase, m, gives the moles of copper as m ÷ 63.5, and the moles of electrons as twice that number.\n- The number of electrons that passed is Q ÷ e, where e = 1.60 × 10⁻¹⁹ C is the charge on one electron.\n- Dividing the number of electrons by the moles of electrons gives the number per mole, which is L.\n\nEquivalently, F = Q ÷ n(e⁻) can be found from the mass, and L = F ÷ e. A good result is close to 6.02 × 10²³ mol⁻¹. The main sources of error are loss of copper from the cathode when it is rinsed and dried, a current that drifts during the experiment (use the mean of the readings), and timing. The practical steps are set out below."
+    },
+    {
+      "heading": "Electrolysis of aqueous solutions: which ion is discharged?",
+      "body": "Aqueous solutions contain water as well as the ions of the solute, so there is a choice at each electrode. At the **cathode**, the species that is easiest to reduce, the one with the more positive E°, wins. Cu²⁺ and Ag⁺ (E° +0.34 V and +0.80 V) are discharged in preference to H⁺ (0.00 V), so the metal is deposited. Sodium, magnesium and other reactive metals have negative E° values, so hydrogen is made instead from the water: 2H₂O + 2e⁻ → H₂ + 2OH⁻.\n\nAt the **anode**, the species that is easiest to oxidise is discharged. Sulfate and nitrate ions are not oxidised, so water or hydroxide ions form oxygen: 2H₂O → O₂ + 4H⁺ + 4e⁻. Halide ions are the interesting case.\n\n- Dilute sulfuric acid: H₂ at the cathode, O₂ at the anode. The net effect is that water is electrolysed.\n- Aqueous copper(II) sulfate, inert electrodes: Cu at the cathode, O₂ at the anode. The solution loses Cu²⁺, so the blue colour fades, and H⁺ forms at the anode, so the solution becomes acidic.\n- Concentrated aqueous sodium chloride: H₂ at the cathode and Cl₂ at the anode, leaving NaOH in solution. This is the basis of the chlor-alkali industry.\n- Very dilute aqueous sodium chloride: oxygen is made at the anode, either alone or in a mixture with chlorine.\n\nThe chlorine result needs care, because E°(O₂/H₂O) is +1.23 V and E°(Cl₂/Cl⁻) is +1.36 V, which suggests that oxygen should always form first. There are two reasons why it does not. A high concentration of Cl⁻ makes the electrode potential for the chlorine half-cell less positive, so chloride becomes easier to oxidise. Also, making oxygen is kinetically slow at most electrodes, and a larger voltage than E° predicts must be applied (this is called overpotential). The concentration of the halide therefore changes the product."
+    },
+    {
+      "heading": "The effect of the electrode material",
+      "body": "Inert electrodes, made of graphite or platinum, only carry electrons. Active electrodes can take part in the reaction. In copper(II) sulfate solution with **copper** electrodes, the oxidation that happens at the anode is the one that is easiest, and copper metal (E° +0.34 V) is far easier to oxidise than water (+1.23 V). So:\n\n- Anode: Cu(s) → Cu²⁺(aq) + 2e⁻. The anode loses mass and no oxygen forms.\n- Cathode: Cu²⁺(aq) + 2e⁻ → Cu(s). The cathode gains mass.\n- The concentration of Cu²⁺ stays constant, and the mass lost by the anode equals the mass gained by the cathode.\n\nCompare this with inert electrodes, where the solution loses copper ions and becomes acidic. Two industrial applications use active anodes. In **copper refining**, the impure anode dissolves and pure copper is deposited on the cathode, while less reactive metals such as silver and gold fall away as anode sludge. In **electroplating**, the object to be coated is the cathode, and the anode is made of the plating metal so that the solution keeps its concentration.\n\nIn molten electrolytes there is no water to compete. Aluminium oxide dissolved in molten cryolite is electrolysed with carbon electrodes: Al³⁺ + 3e⁻ → Al at the cathode and 2O²⁻ → O₂ + 4e⁻ at the anode. The oxygen reacts with the hot carbon anodes to form carbon dioxide, so the anodes burn away and must be replaced. Because each mole of aluminium needs 3 mol of electrons, a huge amount of electrical energy is needed to make aluminium."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Mass of metal deposited",
+      "problem": "A current of 0.800 A passes through copper(II) sulfate solution for 25.0 minutes using inert electrodes. Calculate the mass of copper deposited. (F = 96 500 C mol⁻¹; Ar: Cu = 63.5)",
+      "steps": [
+        "Time in seconds: 25.0 × 60 = 1500 s",
+        "Q = It = 0.800 × 1500 = 1200 C",
+        "n(e⁻) = Q ÷ F = 1200 ÷ 96 500 = 0.01244 mol",
+        "Cu²⁺ + 2e⁻ → Cu, so n(Cu) = 0.01244 ÷ 2 = 0.006218 mol",
+        "Mass = 0.006218 × 63.5 = 0.395 g"
+      ],
+      "answer": "0.395 g"
+    },
+    {
+      "title": "Gas volumes from the electrolysis of dilute sulfuric acid",
+      "problem": "A current of 1.50 A passes through dilute sulfuric acid for 30.0 minutes between platinum electrodes. Calculate the volumes of hydrogen and oxygen formed, measured at room temperature and pressure. (F = 96 500 C mol⁻¹; molar gas volume 24 dm³ mol⁻¹)",
+      "steps": [
+        "Q = 1.50 × (30.0 × 60) = 2700 C and n(e⁻) = 2700 ÷ 96 500 = 0.02798 mol",
+        "Cathode: 2H⁺ + 2e⁻ → H₂, so n(H₂) = 0.02798 ÷ 2 = 0.01399 mol, and the volume is 0.01399 × 24 = 0.336 dm³ (336 cm³)",
+        "Anode: 2H₂O → O₂ + 4H⁺ + 4e⁻, so n(O₂) = 0.02798 ÷ 4 = 0.006995 mol, and the volume is 0.006995 × 24 = 0.168 dm³ (168 cm³)",
+        "The ratio H₂ : O₂ is 2 : 1 by volume, as expected"
+      ],
+      "answer": "H₂ 336 cm³; O₂ 168 cm³"
+    },
+    {
+      "title": "Finding the Avogadro constant",
+      "problem": "A student passes a steady current of 0.150 A for 60.0 minutes through copper(II) sulfate solution with copper electrodes. The mass of the cathode rises by 0.180 g. Calculate the Avogadro constant. (Charge on an electron = 1.60 × 10⁻¹⁹ C; Ar: Cu = 63.5)",
+      "steps": [
+        "Q = It = 0.150 × 3600 = 540 C",
+        "Number of electrons = Q ÷ e = 540 ÷ 1.60 × 10⁻¹⁹ = 3.375 × 10²¹",
+        "n(Cu) = 0.180 ÷ 63.5 = 2.835 × 10⁻³ mol, so n(e⁻) = 2 × 2.835 × 10⁻³ = 5.669 × 10⁻³ mol",
+        "L = 3.375 × 10²¹ ÷ 5.669 × 10⁻³ = 5.95 × 10²³ mol⁻¹",
+        "This is within about 1.1% of the accepted value of 6.02 × 10²³ mol⁻¹"
+      ],
+      "answer": "5.95 × 10²³ mol⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Putting the time in minutes or hours into Q = It. → Time must be in seconds. Multiply minutes by 60 and hours by 3600 before using the equation.",
+    "Using the wrong number of electrons for the product: for example, 2 mol of electrons for each mole of O₂. → Write the half-equation. O₂ needs 4 mol of electrons per mole, Cl₂ and H₂ need 2 and aluminium needs 3 per mole of atoms.",
+    "Forgetting that a gas is diatomic, so the moles of Cl₂ are half the moles of Cl atoms. → Use the half-equation for the formula of the gas, 2Cl⁻ → Cl₂ + 2e⁻, and use 24 dm³ for one mole of Cl₂.",
+    "Saying that sodium is deposited when aqueous sodium chloride is electrolysed. → Sodium has a negative E° (−2.71 V), so water is reduced instead and hydrogen is formed. Only metals less reactive than hydrogen are deposited from aqueous solution.",
+    "Writing that oxygen forms at a copper anode in copper(II) sulfate solution. → Copper itself is oxidised, since it is easier to oxidise than water, so the anode dissolves as Cu²⁺.",
+    "Saying that electrons flow through the electrolyte. → Electrons flow through the external circuit. In the electrolyte the current is carried by ions moving towards the electrodes."
+  ],
+  "glossary": [
+    {
+      "term": "Faraday constant",
+      "definition": "The charge carried by one mole of electrons: 96 500 C mol⁻¹. It equals the Avogadro constant multiplied by the charge on one electron.",
+      "markScheme": "Give the value as 96 500 C mol⁻¹ (the unit is required) and say it is the charge on one mole of electrons. Do not say it is the charge on one electron."
+    },
+    {
+      "term": "coulomb",
+      "definition": "The unit of electric charge: the charge passed when a current of 1 ampere flows for 1 second.",
+      "markScheme": "Say Q = I × t with the time in seconds. A common slip is using minutes."
+    },
+    {
+      "term": "electrolysis",
+      "definition": "The decomposition of an ionic compound, molten or in aqueous solution, by passing a direct electric current through it.",
+      "markScheme": "State that a direct current causes decomposition of an ionic compound that is molten or dissolved, with oxidation at the anode and reduction at the cathode."
+    },
+    {
+      "term": "inert electrode",
+      "definition": "An electrode, such as graphite or platinum, that carries electrons but does not itself react during electrolysis.",
+      "markScheme": "Say that it does not take part in the reaction. Graphite and platinum are the usual examples."
+    },
+    {
+      "term": "selective discharge",
+      "definition": "The preferential reaction at an electrode of one of several possible ions, decided by electrode potential, concentration and the nature of the electrode.",
+      "markScheme": "Mention that the product depends on the E° value of the competing species, the concentration of the ions, and the electrode material."
+    },
+    {
+      "term": "electroplating",
+      "definition": "Coating an object with a thin layer of metal by making the object the cathode in a solution of ions of the plating metal.",
+      "markScheme": "Say the object is the cathode, the anode is the plating metal and the solution contains ions of the plating metal."
+    }
+  ],
+  "practical": {
+    "title": "Determining the Avogadro constant by electrolysis of copper(II) sulfate",
+    "steps": [
+      {
+        "do": "Clean two copper electrodes with fine emery paper, rinse with distilled water and then propanone, dry them and weigh the one to be used as the cathode to the nearest 0.001 g.",
+        "why": "Cleaning removes oxide and grease. Propanone evaporates quickly, so the electrode dries without any water adding to the mass."
+      },
+      {
+        "do": "Place the electrodes in copper(II) sulfate solution and connect them in series with a power supply, ammeter and variable resistor, with the weighed electrode attached to the negative terminal.",
+        "why": "The weighed electrode must be the cathode, where copper is deposited. The variable resistor allows the current to be kept constant."
+      },
+      {
+        "do": "Switch on, start the stopwatch, and adjust the variable resistor to hold the current at about 0.20 A. Record the current every minute.",
+        "why": "The current drifts as the solution warms and the electrode surfaces change. The mean current is used in Q = It."
+      },
+      {
+        "do": "After about 50 minutes, switch off, stop the clock, take out the cathode and rinse it gently with distilled water and then propanone. Dry it and weigh it again.",
+        "why": "Gentle rinsing avoids washing off loosely held copper, which would make the mass gain too small and the result for L too large."
+      },
+      {
+        "do": "Calculate Q = It, the number of electrons Q ÷ e, the moles of copper and moles of electrons from the mass gain, and then L.",
+        "why": "The number of electrons divided by the moles of electrons gives the number of electrons per mole, which is the Avogadro constant."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a2-electrolysis-faraday-01",
+      "type": "mcq",
+      "q": "Dilute aqueous sodium sulfate is electrolysed using inert electrodes. Which products form at the cathode and at the anode?",
+      "options": [
+        "Hydrogen at the cathode and oxygen at the anode",
+        "Sodium at the cathode and sulfur dioxide at the anode",
+        "Sodium at the cathode and oxygen at the anode",
+        "Hydrogen at the cathode and sulfur trioxide at the anode"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Sodium has a negative E° (−2.71 V), so water is reduced to hydrogen at the cathode. Sulfate ions are not oxidised, so water is oxidised to oxygen at the anode. Predicting sodium at the cathode is the usual slip."
+    },
+    {
+      "id": "a2-electrolysis-faraday-02",
+      "type": "mcq",
+      "q": "Which product requires the greatest quantity of electric charge when one mole is formed by electrolysis?",
+      "options": [
+        "Aluminium, Al, from Al³⁺",
+        "Oxygen gas, O₂, from the oxidation of water or hydroxide ions",
+        "Chlorine gas, Cl₂, from Cl⁻",
+        "Copper, Cu, from Cu²⁺"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "One mole of O₂ needs 4 mol of electrons (4F), more than aluminium (3F), copper (2F) or chlorine (2F). Choosing aluminium comes from comparing the charges on the ions, not the number of electrons needed for each mole of the product."
+    },
+    {
+      "id": "a2-electrolysis-faraday-03",
+      "type": "numeric",
+      "q": "A current of 2.00 A passes through a solution of copper(II) sulfate with inert electrodes for 965 seconds. Calculate the mass of copper deposited at the cathode. (F = 96 500 C mol⁻¹; Ar: Cu = 63.5)",
+      "answer": 0.635,
+      "unit": "g",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Q = I × t = 2.00 × 965 = 1930 C",
+        "n(e⁻) = 1930 ÷ 96 500 = 0.0200 mol",
+        "Cu²⁺ + 2e⁻ → Cu, so n(Cu) = 0.0100 mol",
+        "Mass = 0.0100 × 63.5 = 0.635 g"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Follow the chain charge → moles of electrons → moles of copper → mass. Forgetting to halve the moles of electrons gives 1.27 g, which is double the correct value.",
+      "hints": [
+        "Find Q first, then moles of electrons.",
+        "How many electrons does each Cu²⁺ need?"
+      ]
+    },
+    {
+      "id": "a2-electrolysis-faraday-04",
+      "type": "numeric",
+      "q": "Dilute sulfuric acid is electrolysed using platinum electrodes with a current of 0.500 A for 2.00 hours. Calculate the volume of oxygen formed at the anode, in cm³, measured at room temperature and pressure. (F = 96 500 C mol⁻¹; molar gas volume 24 dm³ mol⁻¹)",
+      "answer": 223.8341969,
+      "unit": "cm³",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "t = 2.00 × 3600 = 7200 s, so Q = 0.500 × 7200 = 3600 C",
+        "n(e⁻) = 3600 ÷ 96 500 = 0.03731 mol",
+        "2H₂O → O₂ + 4H⁺ + 4e⁻, so n(O₂) = 0.03731 ÷ 4 = 0.009326 mol",
+        "Volume = 0.009326 × 24 = 0.2238 dm³ = 224 cm³"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Convert hours to seconds first, and divide by 4 because oxygen needs four electrons per molecule. Dividing by 2 gives 448 cm³, which is the volume of hydrogen formed at the other electrode.",
+      "hints": [
+        "Convert the time to seconds.",
+        "Use the half-equation to find the electrons needed per O₂.",
+        "Multiply moles by 24 dm³, then convert to cm³."
+      ]
+    },
+    {
+      "id": "a2-electrolysis-faraday-05",
+      "type": "numeric",
+      "q": "How long, in seconds, must a current of 0.250 A pass through silver nitrate solution to deposit 1.00 g of silver on the cathode? (F = 96 500 C mol⁻¹; Ar: Ag = 107.9)",
+      "answer": 3577.386469,
+      "unit": "s",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "n(Ag) = 1.00 ÷ 107.9 = 9.268 × 10⁻³ mol",
+        "Ag⁺ + e⁻ → Ag, so n(e⁻) = 9.268 × 10⁻³ mol",
+        "Q = n(e⁻) × F = 9.268 × 10⁻³ × 96 500 = 894.3 C",
+        "t = Q ÷ I = 894.3 ÷ 0.250 = 3577 s"
+      ],
+      "marks": 4,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Work backwards: mass to moles, moles to electrons, electrons to charge, and charge to time. Silver needs only one electron per atom, so the moles of electrons equal the moles of silver. The time is about 60 minutes.",
+      "hints": [
+        "Work backwards from mass to charge.",
+        "Rearrange Q = It for t."
+      ]
+    },
+    {
+      "id": "a2-electrolysis-faraday-06",
+      "type": "numeric",
+      "q": "A current of 2.50 A passes for 40.0 minutes through a molten salt of a metal M that forms M³⁺ ions. The cathode gains 1.45 g of M. Calculate the relative atomic mass, Ar, of M. (F = 96 500 C mol⁻¹)",
+      "answer": 69.9625,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "t = 40.0 × 60 = 2400 s, so Q = 2.50 × 2400 = 6000 C",
+        "n(e⁻) = 6000 ÷ 96 500 = 0.06218 mol",
+        "M³⁺ + 3e⁻ → M, so n(M) = 0.06218 ÷ 3 = 0.02073 mol",
+        "Ar = mass ÷ moles = 1.45 ÷ 0.02073 = 70.0"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The charge on the ion tells you how many electrons are needed per atom, so divide the moles of electrons by 3. Dividing by 2 would give Ar = 46.7 and by 1 would give Ar = 23.3, which do not match a metal forming 3+ ions. The answer, about 70, is close to gallium.",
+      "hints": [
+        "How many electrons does each M³⁺ ion need?",
+        "Ar = mass ÷ moles of metal."
+      ]
+    },
+    {
+      "id": "a2-electrolysis-faraday-07",
+      "type": "numeric",
+      "q": "In an experiment to find the Avogadro constant, a current of 0.200 A passes for 50.0 minutes through copper(II) sulfate solution between copper electrodes. The cathode gains 0.197 g. Calculate the Avogadro constant in mol⁻¹, giving your answer in standard form such as 3.1e21. (Charge on an electron = 1.60 × 10⁻¹⁹ C; Ar: Cu = 63.5)",
+      "answer": 6.043781726e+23,
+      "unit": "mol⁻¹",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Q = It = 0.200 × 3000 = 600 C",
+        "Number of electrons = 600 ÷ 1.60 × 10⁻¹⁹ = 3.75 × 10²¹",
+        "n(Cu) = 0.197 ÷ 63.5 = 3.102 × 10⁻³ mol, so n(e⁻) = 6.205 × 10⁻³ mol",
+        "L = 3.75 × 10²¹ ÷ 6.205 × 10⁻³ = 6.04 × 10²³ mol⁻¹"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The number of electrons comes from the charge, and the moles of electrons come from the mass, so their ratio is the number of electrons per mole. Using n(Cu) instead of n(e⁻) would give a value that is half as large, near 3.0 × 10²³.",
+      "hints": [
+        "Number of electrons = Q ÷ e.",
+        "Moles of electrons = 2 × moles of copper."
+      ]
+    },
+    {
+      "id": "a2-electrolysis-faraday-08",
+      "type": "mcq",
+      "q": "Concentrated aqueous sodium chloride and very dilute aqueous sodium chloride are each electrolysed with inert electrodes. Which statement about the anode product is correct?",
+      "options": [
+        "Chlorine is the main product from the concentrated solution, while oxygen is made in greater amount from the dilute solution",
+        "Oxygen is made from both solutions, because E°(O₂/H₂O) is less positive than E°(Cl₂/Cl⁻)",
+        "Chlorine is made from both solutions, because chloride ions are always discharged in preference to hydroxide ions",
+        "Oxygen is the main product from the concentrated solution, while chlorine is made from the dilute solution"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A high concentration of Cl⁻ makes the chlorine half-cell less positive, and oxygen evolution is kinetically slow, so chloride is oxidised in concentrated solution. In dilute solution, little chloride is available and oxygen is made. Relying only on the E° values (+1.23 V against +1.36 V) predicts oxygen in both cases, ignoring concentration and overpotential."
+    },
+    {
+      "id": "a2-electrolysis-faraday-09",
+      "type": "mcq",
+      "q": "Aqueous copper(II) sulfate is electrolysed using copper electrodes. Which statement is correct?",
+      "options": [
+        "Oxygen forms at the anode and the solution becomes acidic",
+        "The cathode gains mass but the anode is unchanged, so the solution becomes paler blue",
+        "Hydrogen forms at the cathode because H⁺ is easier to reduce than Cu²⁺",
+        "The anode loses mass, the cathode gains the same mass, and the concentration of Cu²⁺ in the solution stays the same"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Copper (E° +0.34 V) is easier to oxidise than water (+1.23 V), so the copper anode dissolves and the same amount of copper is deposited at the cathode. Oxygen and a loss of Cu²⁺ happen only with inert electrodes. Cu²⁺ (+0.34 V) is easier to reduce than H⁺ (0.00 V), so copper, not hydrogen, forms at the cathode."
+    },
+    {
+      "id": "a2-electrolysis-faraday-10",
+      "type": "short",
+      "q": "Describe and explain what happens when aqueous copper(II) sulfate is electrolysed using inert graphite electrodes.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "At the cathode, copper is deposited, Cu²⁺ + 2e⁻ → Cu (Cu²⁺ is more easily reduced than H⁺, E° +0.34 V against 0.00 V).",
+          "any": [
+            "copper is deposited",
+            "cu2+",
+            "cu²⁺",
+            "copper forms",
+            "pink",
+            "brown"
+          ]
+        },
+        {
+          "text": "At the anode, oxygen is formed by oxidation of water (or hydroxide ions), for example 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+          "any": [
+            "oxygen",
+            "o2",
+            "o₂",
+            "bubbles"
+          ]
+        },
+        {
+          "text": "The blue colour fades as Cu²⁺ is removed, and the solution becomes acidic because H⁺ is produced.",
+          "any": [
+            "blue",
+            "fades",
+            "paler",
+            "acidic",
+            "h+",
+            "h⁺"
+          ]
+        }
+      ],
+      "model": "Copper is deposited at the cathode, because Cu²⁺ is more easily reduced than H⁺: Cu²⁺ + 2e⁻ → Cu. Oxygen is released at the anode by oxidation of water: 2H₂O → O₂ + 4H⁺ + 4e⁻. As Cu²⁺ ions are used up the blue colour fades, and the solution becomes more acidic because H⁺ ions are produced.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Give the product at each electrode with a balanced half-equation, and describe a change in the solution. A common slip is to forget that H⁺ is produced, so the solution becomes acidic."
+    },
+    {
+      "id": "a2-electrolysis-faraday-11",
+      "type": "short",
+      "q": "The electrode potential for O₂/H₂O (+1.23 V) is less positive than that for Cl₂/Cl⁻ (+1.36 V), yet chlorine is the main product at the anode when concentrated aqueous sodium chloride is electrolysed. Suggest two reasons.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The high concentration of chloride ions makes the electrode potential of the Cl₂/Cl⁻ half-cell less positive, so chloride is more easily oxidised.",
+          "any": [
+            "concentration",
+            "concentrated",
+            "less positive",
+            "more easily oxidised",
+            "easier to oxidise"
+          ]
+        },
+        {
+          "text": "The formation of oxygen from water is kinetically slow (it has a high activation energy or overpotential at the electrode), so it is not the favoured reaction in practice.",
+          "any": [
+            "overpotential",
+            "slow",
+            "kinetic",
+            "activation energy",
+            "rate"
+          ]
+        }
+      ],
+      "model": "First, in a concentrated solution the high concentration of Cl⁻ makes the electrode potential for Cl₂/Cl⁻ less positive, so chloride ions are oxidised more easily. Second, the production of oxygen from water has a high overpotential (it is kinetically slow), so chlorine is formed in preference.",
+      "command": "suggest",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The question needs both a thermodynamic idea (the effect of concentration on E) and a kinetic one (overpotential or slow rate of oxygen formation). Answers that simply say that chlorine is 'more reactive' score nothing."
+    }
+  ]
+}

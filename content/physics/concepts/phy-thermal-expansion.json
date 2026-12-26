@@ -1,0 +1,370 @@
+{
+  "id": "phy-thermal-expansion",
+  "title": "Thermal expansion",
+  "level": "igcse",
+  "summary": "Explain thermal expansion with particles, compare expansion in solids, liquids and gases, and describe how expansion is allowed for and used in everyday devices.",
+  "sections": [
+    {
+      "heading": "Most things expand when they are heated",
+      "body": "When a solid, a liquid or a gas is heated, it usually gets bigger. This is called **thermal expansion**. When the same material is cooled it **contracts**. A metal ball that just passes through a metal ring when cold will no longer fit through the ring after the ball is heated in a flame, but will fit again once it has cooled. A glass flask filled with coloured water and fitted with a narrow tube shows the same thing for a liquid: warm the flask and the water level climbs up the tube.\n\nThe size of the object changes but the mass does not. The same mass now takes up a larger volume, so the **density falls** when a material is heated. This single fact becomes important in the next topic, because it is what makes hot fluids rise.\n\nThe changes can be very small, which is why you rarely notice them. A steel rail 20 m long lengthens by only about 2.4 mm when its temperature rises by 10 °C. Small is not the same as harmless, though: the forces involved when an expanding object is stopped from moving are enormous, and engineers have to plan for them."
+    },
+    {
+      "heading": "The particle explanation",
+      "body": "Heating a substance transfers energy to its particles and increases their kinetic energy. In a solid the particles cannot move from place to place. They vibrate about fixed positions, and with more energy they vibrate with a larger amplitude. As they swing further they push against their neighbours, so on average the particles end up slightly further apart. Add up that tiny increase over billions of particles and the whole solid is a little bigger.\n\nThe particles themselves do **not** get bigger, and no new particles appear. Only the spacing between them increases. Write this in an exam answer, because \"the particles expand\" is one of the most common ways to lose a mark.\n\nIn a liquid the particles are also close together, but they can slide past each other. Extra energy makes them move faster and spread slightly further apart. In a gas the particles are already far apart and move freely. When a gas is heated its particles move much faster, and if the gas is free to expand (for example in a balloon) they take up a much larger volume.\n\n**Why gases expand more than liquids, and liquids more than solids.** The forces between particles decide how easily they can be pulled apart. In a solid these forces are strong, so the particles are held tightly and move apart only slightly. In a liquid the forces are weaker. In a gas the forces between particles are almost zero, so the particles are free to spread out."
+    },
+    {
+      "heading": "How much do they expand?",
+      "body": "For the same starting volume and the same temperature rise, the order is always **gases expand most, then liquids, then solids**. Roughly, for a rise of 1 °C a litre of air at room temperature expands by about 3.4 cm³, a litre of water by about 0.2 cm³ and a litre of steel by only about 0.04 cm³. Different materials of the same state also differ. Brass expands more than iron, and aluminium more than steel, for the same temperature rise.\n\nFor small temperature changes, the expansion of a solid is roughly **proportional to its original length and to its temperature rise**. A rail twice as long expands twice as much, and heating it by 20 °C instead of 10 °C doubles the expansion again. You can use this to scale a known result up or down.\n\n**The liquid-in-glass thermometer** uses the expansion of a liquid. A bulb of mercury or coloured alcohol is joined to a very narrow tube. When the bulb is warmed, the liquid expands more than the glass around it and is pushed up the tube. Because the bore is narrow, a tiny increase in volume makes the thread move a long way along the scale, so the thermometer is sensitive. The scale is marked by putting the bulb in melting ice (0 °C) and in boiling water at standard pressure (100 °C), then dividing the length between the two marks into equal steps."
+    },
+    {
+      "heading": "Problems caused by expansion",
+      "body": "When a solid is stopped from expanding, huge forces build up and things bend, buckle or crack. Engineers deal with the problem in several ways.\n\n- **Bridges.** A steel bridge 100 m long changes in length by roughly 5 cm between a cold winter night and a hot summer afternoon. One end is fixed and the other rests on **rollers**, so it can slide a little. The road surface has **expansion gaps** with interlocking metal teeth that fill the gap without leaving a bump.\n- **Railway lines.** On older lines, rails are laid in short sections with small gaps between them, which is the \"clickety-clack\" sound. Modern lines use long welded rails that are fixed under tension, because a rail that is free to expand in hot weather can buckle sideways.\n- **Pipes.** Long pipes carrying hot water or steam include a loop or a bend, which gives the pipe room to flex rather than burst a joint.\n- **Overhead cables.** Power lines are hung with some slack. In summer they expand and sag; in winter they contract, and a tight cable could snap or pull the pylon.\n\nThese examples all follow the same idea: leave a gap, allow a slide, or build in slack so that the object can change its size without forcing against anything."
+    },
+    {
+      "heading": "Making use of expansion",
+      "body": "Expansion is also useful. A **bimetallic strip** is made by joining two different metals along their length, for example brass and iron. Brass expands more than iron for the same temperature rise. When the strip is heated, the brass tries to become longer than the iron, but the two are fixed together, so the strip bends. It curves with the metal that expands more on the **outside** of the curve, because that side has to be the longer one. When the strip is cooled it bends the opposite way.\n\nIn a **thermostat**, a bimetallic strip is part of the circuit of a heater or iron. When the temperature rises too high the strip bends away from a contact and breaks the circuit, which switches the heater off. When it cools down the strip straightens and reconnects the circuit. Fire alarms and some car indicator units use the same idea.\n\nA small everyday example is a stuck metal lid on a glass jar. Running hot water over the lid for a short time heats the metal first, so it expands and loosens its grip on the jar."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Calibrating a liquid-in-glass thermometer",
+      "problem": "The mercury thread in an unmarked thermometer is 3.0 cm long in melting ice and 23.0 cm long in boiling water. In a cup of water the thread is 12.0 cm long. Estimate the temperature of the water.",
+      "steps": [
+        "The thread lengthens by 23.0 − 3.0 = 20.0 cm for a rise of 100 °C, so 1.0 cm of thread represents 5.0 °C.",
+        "In the cup the thread is 12.0 − 3.0 = 9.0 cm longer than at 0 °C.",
+        "Temperature = 9.0 cm × 5.0 °C per cm = 45 °C"
+      ],
+      "answer": "45 °C"
+    },
+    {
+      "title": "Scaling an expansion",
+      "problem": "A steel rail 20 m long expands by 2.4 mm when its temperature rises by 10 °C. Estimate the expansion of a 50 m rail of the same steel for a rise of 30 °C.",
+      "steps": [
+        "Length is 50 ÷ 20 = 2.5 times bigger, so the expansion is 2.5 times bigger.",
+        "The temperature rise is 30 ÷ 10 = 3 times bigger, so the expansion is 3 times bigger again.",
+        "Expansion = 2.4 mm × 2.5 × 3 = 18 mm"
+      ],
+      "answer": "18 mm"
+    }
+  ],
+  "mistakes": [
+    "The particles get bigger when a substance is heated. → The particles keep the same size. They gain kinetic energy, vibrate or move more, and the average spacing between them grows.",
+    "A hot object has more mass or more particles. → Mass does not change on heating. The same mass fills a bigger volume, so the density goes down.",
+    "Expansion gaps are left so that the metal can \"breathe\" or let heat escape. → The gap is there so that the metal has room to get longer when it warms up. State that it prevents buckling or cracking.",
+    "The two metals in a bimetallic strip bend because one expands and the other contracts. → Both metals expand when heated. One expands more than the other, and because they are joined the strip curves, with the metal that expands more on the outside of the bend.",
+    "Solids expand more than gases because they are denser. → Gases expand much more than solids, because the forces between gas particles are almost zero while those in solids are strong."
+  ],
+  "glossary": [
+    {
+      "term": "thermal expansion",
+      "definition": "The increase in the size (length, area or volume) of a substance when its temperature rises.",
+      "markScheme": "Say that the size or volume increases when the temperature rises. \"It gets hotter and bigger\" is too vague; \"the particles expand\" loses the mark."
+    },
+    {
+      "term": "contraction",
+      "definition": "The decrease in size of a substance when its temperature falls.",
+      "markScheme": "State that the substance becomes smaller as it cools, and that the particles come slightly closer together."
+    },
+    {
+      "term": "bimetallic strip",
+      "definition": "Two strips of different metals joined together, which bends when the temperature changes because the metals expand by different amounts.",
+      "markScheme": "Name two different metals fixed together and say they expand by different amounts. Saying one expands and the other does not is wrong."
+    },
+    {
+      "term": "thermostat",
+      "definition": "A device, often using a bimetallic strip, that switches a heater on and off to keep a temperature roughly constant.",
+      "markScheme": "Say it switches the heating off when too hot and on when too cold. \"It controls the temperature\" alone is not enough."
+    },
+    {
+      "term": "expansion gap",
+      "definition": "A small space left between parts of a structure so that they can expand without pushing on one another.",
+      "markScheme": "Say it gives room for expansion and prevents buckling or cracking. Do not say it \"lets heat out\"."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-thermal-expansion-01",
+      "type": "mcq",
+      "q": "A litre of air, a litre of water and a litre of steel are each heated by the same temperature rise. Which row lists them in order of how much they expand, from the greatest to the least?",
+      "options": [
+        "air, water, steel",
+        "steel, water, air",
+        "water, air, steel",
+        "air, steel, water"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Gases expand most, then liquids, then solids, because the forces between particles are weakest in a gas and strongest in a solid. The reverse order, steel first, is the tempting answer for students who think denser materials expand more."
+    },
+    {
+      "id": "phy-thermal-expansion-02",
+      "type": "mcq",
+      "q": "A bimetallic strip is made of brass joined along its length to iron. For the same temperature rise brass expands more than iron. The strip is heated evenly. What happens to it?",
+      "options": [
+        "It bends, with the brass on the inside of the curve",
+        "It bends, with the brass on the outside of the curve",
+        "It stays straight but gets longer",
+        "It bends, with the iron on the outside of the curve"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The metal that expands more becomes the longer side, and the longer side must be on the outside of a curve. The strip does not stay straight because the two metals are joined and cannot lengthen by different amounts."
+    },
+    {
+      "id": "phy-thermal-expansion-03",
+      "type": "mcq",
+      "q": "The bore (the hollow tube) of a liquid-in-glass thermometer is made very narrow. What is the reason?",
+      "options": [
+        "It makes the liquid expand more than it would in a wide tube",
+        "It stops the liquid from expanding as much as the glass",
+        "A small expansion of the liquid makes the thread move a long way along the scale",
+        "It makes the glass contract when the thermometer is warmed"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The liquid has a fixed volume increase for a given temperature rise, but in a narrow tube that volume is a long thin column, so the thread moves further and the thermometer is easier to read. A narrow bore does not change how much the liquid expands."
+    },
+    {
+      "id": "phy-thermal-expansion-04",
+      "type": "mcq",
+      "q": "A glass jar has a tight metal lid that will not turn. A student holds the lid under hot running water for a few seconds and it then turns easily. Which statement explains this best?",
+      "options": [
+        "The hot water makes the glass jar contract so the lid can turn",
+        "The lid becomes lighter when it is heated, so it turns more easily",
+        "Hot water melts the glue that held the lid on",
+        "The lid is warmed first and expands, so it fits more loosely around the jar"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The metal lid is the part in direct contact with the hot water and it also expands more than glass, so it becomes a looser fit. Heated materials do not lose mass, and glass does not contract when it is warmed."
+    },
+    {
+      "id": "phy-thermal-expansion-05",
+      "type": "numeric",
+      "q": "The mercury thread in an unmarked thermometer is 5.0 cm long in melting ice and 25.0 cm long in boiling water. When the thermometer is placed in a cup of water the thread is 16.0 cm long. Calculate the temperature of the water.",
+      "answer": 55.0,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The thread is 25.0 − 5.0 = 20.0 cm longer for a rise of 100 °C, which is 5.0 °C per cm",
+        "At 16.0 cm the thread is 16.0 − 5.0 = 11.0 cm longer than at 0 °C",
+        "Temperature = 11.0 × 5.0 = 55 °C"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the thread rise between 0 °C and 100 °C?",
+        "How many °C does each centimetre of thread represent?"
+      ],
+      "why": "The thread length changes steadily with temperature, so the temperature is the fraction of the way up the scale multiplied by 100 °C. The common slip is to divide 16.0 by the 25.0 cm length and forget the 5.0 cm at 0 °C."
+    },
+    {
+      "id": "phy-thermal-expansion-06",
+      "type": "numeric",
+      "q": "A steel rail 30 m long expands by 9.0 mm when its temperature rises by 25 °C. Assume the expansion is proportional to the original length and to the temperature rise. Calculate the expansion of a rail of the same steel that is 45 m long when its temperature rises by 40 °C.",
+      "answer": 21.6,
+      "unit": "mm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Length factor = 45 ÷ 30 = 1.5",
+        "Temperature factor = 40 ÷ 25 = 1.6",
+        "Expansion = 9.0 mm × 1.5 × 1.6 = 21.6 mm"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out how many times longer the new rail is.",
+        "Work out how many times bigger the new temperature rise is.",
+        "Multiply the original expansion by both factors."
+      ],
+      "why": "Both the length and the temperature rise are bigger, so both factors multiply the original 9.0 mm. Using only one of the two factors is the usual slip."
+    },
+    {
+      "id": "phy-thermal-expansion-07",
+      "type": "short",
+      "q": "Two sections of a steel bridge are separated by a small gap, and one end of the bridge rests on rollers. Explain why engineers build bridges in this way.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Steel expands when the temperature rises (in hot weather).",
+          "any": [
+            "expands",
+            "expansion",
+            "gets longer",
+            "longer when hot",
+            "increase in length"
+          ]
+        },
+        {
+          "text": "The gap (or rollers) gives room for the steel to expand or slide, so it does not push against anything.",
+          "any": [
+            "room",
+            "space",
+            "allow",
+            "slide",
+            "move freely",
+            "free to move",
+            "free to expand",
+            "gap for"
+          ]
+        },
+        {
+          "text": "This prevents buckling, bending or cracking of the bridge.",
+          "any": [
+            "buckle",
+            "buckling",
+            "crack",
+            "bend",
+            "damage",
+            "distort",
+            "break",
+            "stress"
+          ]
+        }
+      ],
+      "model": "Steel expands in hot weather. The gap and the rollers leave room for the steel to get longer or to slide, so it does not push against the rest of the structure. This stops the bridge from buckling or cracking.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "One mark for expansion of the steel, one for the gap or rollers giving it room and one for the damage that this avoids. Saying the gap is to let heat escape earns nothing."
+    },
+    {
+      "id": "phy-thermal-expansion-08",
+      "type": "short",
+      "q": "Explain, in terms of particles, why a solid expands slightly when it is heated and why a gas expands much more than a solid for the same temperature rise.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Heating gives the particles more energy, so the particles in a solid vibrate with a larger amplitude.",
+          "any": [
+            "vibrate more",
+            "vibrate with",
+            "larger amplitude",
+            "bigger amplitude",
+            "greater amplitude",
+            "more energy",
+            "more kinetic",
+            "vibrations increase"
+          ]
+        },
+        {
+          "text": "The vibrating particles push their neighbours slightly further apart, so the average spacing increases (the particles themselves do not get bigger).",
+          "any": [
+            "further apart",
+            "farther apart",
+            "spacing",
+            "separation",
+            "push",
+            "space between",
+            "distance between",
+            "do not get bigger",
+            "do not expand"
+          ]
+        },
+        {
+          "text": "The forces between particles in a solid are strong, so the increase in spacing is small.",
+          "any": [
+            "strong force",
+            "strong bonds",
+            "strongly held",
+            "held tightly",
+            "forces are strong",
+            "strong attraction",
+            "held together",
+            "forces between particles in a solid are strong",
+            "forces between the particles in a solid are strong",
+            "forces in a solid are strong",
+            "solid are strong",
+            "strong forces"
+          ]
+        },
+        {
+          "text": "In a gas the forces between particles are almost zero (the particles are far apart and free to move), so they spread out much more.",
+          "any": [
+            "weak force",
+            "no force",
+            "almost no force",
+            "negligible",
+            "very weak",
+            "free to move",
+            "far apart",
+            "move freely",
+            "forces are weak",
+            "little force"
+          ]
+        }
+      ],
+      "model": "When a solid is heated its particles gain energy and vibrate with a larger amplitude. They push their neighbours slightly further apart, so the average spacing increases and the solid expands, but the particles themselves do not get bigger. The forces between particles in a solid are strong, so the expansion is small. In a gas the forces between particles are almost zero and the particles move freely, so they spread out far more.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Examiners award marks for larger vibrations, increased spacing (not bigger particles), strong forces limiting the change in a solid, and weak forces in a gas."
+    },
+    {
+      "id": "phy-thermal-expansion-09",
+      "type": "short",
+      "q": "A thermostat in an electric iron contains a bimetallic strip of brass and iron in the heating circuit. Explain how the strip switches the heating off when the iron gets too hot.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Both metals expand when heated but the brass expands more than the iron.",
+          "any": [
+            "brass expands more",
+            "expands more than",
+            "different amounts",
+            "different rates",
+            "expand by different"
+          ]
+        },
+        {
+          "text": "The strip bends (with the brass on the outside of the curve).",
+          "any": [
+            "bends",
+            "curves",
+            "bending",
+            "curve",
+            "bow"
+          ]
+        },
+        {
+          "text": "The bending strip moves away from a contact, which breaks the circuit and switches the heater off.",
+          "any": [
+            "breaks the circuit",
+            "break the circuit",
+            "breaks the contact",
+            "move away from the contact",
+            "moves away from the contact",
+            "opens the circuit",
+            "turns off",
+            "switches off",
+            "switch off",
+            "contact opens"
+          ]
+        }
+      ],
+      "model": "When the iron gets too hot both metals expand, but the brass expands more than the iron. Because they are joined, the strip bends. The bending strip moves away from the contact in the heating circuit, which breaks the circuit and switches the heating off.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "hints": [
+        "Do both metals expand?",
+        "What does the strip do because the two metals are fixed together?"
+      ],
+      "why": "The three ideas are different expansions, bending, and the broken contact. Saying one metal expands and the other does not loses the first mark."
+    }
+  ]
+}

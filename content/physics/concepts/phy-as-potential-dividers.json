@@ -1,0 +1,386 @@
+{
+  "id": "phy-as-potential-dividers",
+  "title": "Potential dividers",
+  "level": "as",
+  "summary": "Use the potential divider equation, design sensing circuits with thermistors and LDRs, allow for a load, and use a potentiometer to compare e.m.f.s.",
+  "sections": [
+    {
+      "heading": "Sharing a supply between two resistors",
+      "body": "A **potential divider** is two or more resistors in series across a supply, used to take a chosen fraction of the supply p.d. Because the resistors are in series, they carry the same current and the supply p.d. is shared between them in proportion to their resistances.\n\nTake a supply of p.d. Vin connected across two resistors R₁ and R₂ in series, with the output Vout taken across R₂. If nothing else is connected to the output, the current is\n\nI = Vin ÷ (R₁ + R₂)\n\nand the p.d. across R₂ is Vout = I R₂, so\n\n**Vout = Vin × R₂ ÷ (R₁ + R₂)**\n\nThe fraction R₂ ÷ (R₁ + R₂) is the share of the supply that falls across R₂. The ratio of the two p.d.s is the ratio of the resistances, V₁ ÷ V₂ = R₁ ÷ R₂, so the bigger resistor takes the bigger share. Equal resistors give exactly half the supply each. Always check which resistor the output is across, because the output across R₁ is Vin × R₁ ÷ (R₁ + R₂), and the two outputs add up to Vin.\n\nIf a divider has a 6.0 kΩ resistor and a 3.0 kΩ resistor across a 9.0 V supply, the p.d.s are 6.0 V and 3.0 V, in the ratio 2 : 1, the same as the resistances."
+    },
+    {
+      "heading": "Sensing circuits with a thermistor or an LDR",
+      "body": "If one of the resistors in a divider changes with a physical quantity, the output p.d. also changes with it. A sensor circuit is built from a **thermistor** (for temperature) or a **light-dependent resistor, LDR** (for light level) and a fixed resistor.\n\nAn NTC thermistor has a resistance that falls as it gets hotter. Put it in series with a fixed resistor and take the output across the **fixed resistor**. When the temperature rises, the thermistor's resistance falls, so it takes a smaller share of the supply, and the output across the fixed resistor rises. If you take the output across the thermistor instead, the output falls as the temperature rises. The same applies to an LDR, whose resistance falls in bright light. An output across the LDR is high in the dark, because the LDR then has a big resistance and takes most of the supply p.d.\n\nThe output is usually connected to a switching circuit, such as a transistor or a comparator. This switches on a heater when the temperature falls below a set value, or a street lamp when it gets dark. Changing the fixed resistor, or replacing it with a variable resistor, moves the switching point. A good design makes the output swing across a useful range, such as from about 1 V to 4 V, between the two conditions you wish to tell apart."
+    },
+    {
+      "heading": "Variable resistors and the potentiometer",
+      "body": "A **potentiometer** is a variable resistor with three connections used as a potential divider. The two ends of its resistive track are connected across the supply, and the output is taken between the **slider** and one end. As the slider moves along the track, R₁ gets smaller and R₂ larger, and the output changes smoothly from 0 V to the full supply p.d. If the slider is at a fraction x of the track length from the end, then Vout = x × Vin.\n\nThis is different from a variable resistor connected in series with a load, which is used to control current. With a rheostat in series with a lamp, the lamp is always connected to the supply through some resistance, so you can reduce the p.d. across it but never to zero. A potentiometer used as a divider can supply any p.d. from zero up to the supply voltage, which is why it is used for volume controls and for setting an adjustable voltage in an experiment."
+    },
+    {
+      "heading": "The effect of a load",
+      "body": "The equation Vout = Vin × R₂ ÷ (R₁ + R₂) holds only when no current is taken from the output. A real device connected to the output, a load resistor of resistance R(load), is in parallel with R₂. The resistance of the lower part of the divider falls to R₂ × R(load) ÷ (R₂ + R(load)), which is less than R₂, so the output p.d. falls.\n\nSuppose R₁ = R₂ = 10 kΩ across a 12 V supply. The unloaded output is 6.0 V. A load of 10 kΩ across R₂ makes a parallel pair of 5.0 kΩ, so Vout = 12 × 5.0 ÷ (10 + 5.0) = 4.0 V. If the load is 1.0 MΩ instead, the pair is 9.9 kΩ and Vout is 5.97 V, very close to the unloaded value.\n\nA useful rule is to make the load resistance at least ten times as large as R₂, so that the output stays close to its calculated value. This is the same reasoning as the voltmeter loading you meet in circuits with meters: a measuring device should have a resistance much larger than the part of the circuit it is across."
+    },
+    {
+      "heading": "Comparing e.m.f.s with a potentiometer",
+      "body": "A potentiometer wire can also compare the e.m.f.s of two cells without drawing current from either cell. A driver cell is connected across the whole of a long, uniform resistance wire, usually 1.000 m. The p.d. along the wire is then proportional to the length, so a length l has a p.d. of k l, where k is the p.d. per unit length.\n\nThe cell to be tested is connected in series with a sensitive galvanometer to a sliding contact (a jockey), with its positive terminal joined to the end of the wire that the driver's positive terminal is joined to. Slide the jockey along the wire to find the **balance point**, where the galvanometer reads zero, at a length l₁. At this point the p.d. along the wire equals the e.m.f. of the test cell and no current flows through it. So E₁ = k l₁. Repeating for a second cell gives E₂ = k l₂, and\n\n**E₁ ÷ E₂ = l₁ ÷ l₂**\n\nIf E₁ is a standard cell of known e.m.f., the unknown is E₂ = E₁ × l₂ ÷ l₁. Because no current flows at balance, there are no lost volts across the internal resistance, so the method measures the true e.m.f. A voltmeter would draw a small current and read a little less. For the method to work, the driver e.m.f. must be greater than any e.m.f. being measured, the wire must be uniform, and the driver current must stay steady."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A temperature sensor",
+      "problem": "A 6.0 V supply is connected across an NTC thermistor in series with a fixed 1.0 kΩ resistor. The resistance of the thermistor is 2.0 kΩ at 20 °C and 0.50 kΩ at 60 °C. The output is taken across the fixed resistor. Calculate the output p.d. at each temperature.",
+      "steps": [
+        "Vout = Vin × R ÷ (R + R(thermistor)), where R is the fixed resistor",
+        "At 20 °C: Vout = 6.0 × 1.0 ÷ (1.0 + 2.0) = 2.0 V",
+        "At 60 °C: Vout = 6.0 × 1.0 ÷ (1.0 + 0.50) = 4.0 V",
+        "The output rises from 2.0 V to 4.0 V as the temperature rises. If the output were taken across the thermistor it would fall from 4.0 V to 2.0 V."
+      ],
+      "answer": "2.0 V at 20 °C and 4.0 V at 60 °C"
+    },
+    {
+      "title": "Designing a divider and adding a load",
+      "problem": "A 12 V supply is connected across a fixed resistor R₁ in series with a 2.0 kΩ resistor R₂. The output across R₂ must be 3.0 V when nothing is connected to it. Calculate R₁. Then calculate the output when a 2.0 kΩ load is connected across R₂.",
+      "steps": [
+        "Vout ÷ Vin = R₂ ÷ (R₁ + R₂), so 3.0 ÷ 12 = 0.25 = 2.0 ÷ (R₁ + 2.0)",
+        "R₁ + 2.0 = 2.0 ÷ 0.25 = 8.0 kΩ, so R₁ = 6.0 kΩ",
+        "With the load: R₂ and the 2.0 kΩ load in parallel give (2.0 × 2.0) ÷ (2.0 + 2.0) = 1.0 kΩ",
+        "Vout = 12 × 1.0 ÷ (6.0 + 1.0) = 1.7 V, much lower than the unloaded 3.0 V"
+      ],
+      "answer": "R₁ = 6.0 kΩ and the loaded output is 1.7 V"
+    }
+  ],
+  "mistakes": [
+    "The output of a potential divider is always half the supply. → It is half only when the two resistors are equal. In general Vout = Vin × R₂ ÷ (R₁ + R₂), where R₂ is the resistor the output is taken across.",
+    "Using the wrong resistor in the numerator, for example putting R₁ on top when the output is taken across R₂. → The output p.d. is the share across the resistor you measure it across: that resistor goes on the top. The two outputs add up to the supply p.d.",
+    "Thinking that the output of an NTC thermistor circuit always rises when the temperature rises. → It depends where the output is taken. Across the fixed resistor it rises, as the thermistor's share falls. Across the thermistor it falls.",
+    "Ignoring the load. → A load in parallel with R₂ lowers the effective R₂ and so lowers the output. The load should be at least ten times R₂ for the output to stay close to the calculated value.",
+    "Thinking that the potentiometer balance method works only if the test cell has no internal resistance. → At balance no current flows through the test cell, so there are no lost volts, and any internal resistance has no effect. The method works for any cell whose e.m.f. is less than the driver e.m.f."
+  ],
+  "glossary": [
+    {
+      "term": "potential divider",
+      "definition": "A circuit of two or more resistors in series across a supply, which provides a fraction of the supply p.d. as the output.",
+      "markScheme": "Say that resistors in series share the supply p.d. in proportion to their resistances. Quoting Vout = Vin × R₂ ÷ (R₁ + R₂) without saying what R₂ is does not earn the mark."
+    },
+    {
+      "term": "potentiometer",
+      "definition": "A variable resistor with three connections, used as a potential divider so that the output can be varied continuously from 0 V to the supply p.d.",
+      "markScheme": "Say it is a variable divider that can give an output from zero to the full supply p.d. Describing it as a variable resistor controlling current is not enough."
+    },
+    {
+      "term": "loaded potential divider",
+      "definition": "A potential divider with a load connected across its output, so that the output p.d. is lower than the unloaded value.",
+      "markScheme": "Say the load is in parallel with the lower resistor, which reduces the effective resistance and so the output. The load should have a high resistance compared with that resistor."
+    },
+    {
+      "term": "balance point (null point)",
+      "definition": "The position of the jockey on a potentiometer wire at which the galvanometer reads zero, so that no current flows in the test cell.",
+      "markScheme": "Say that there is no current (zero deflection) in the galvanometer, and so the p.d. along the wire section equals the e.m.f. of the test cell."
+    },
+    {
+      "term": "thermistor (NTC)",
+      "definition": "A resistor made from a semiconductor, the resistance of which decreases as its temperature rises.",
+      "markScheme": "State the resistance decreases as temperature increases. \"Resistance changes with temperature\" does not say which way."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-potential-dividers-01",
+      "type": "mcq",
+      "q": "A 2.0 kΩ resistor and a 6.0 kΩ resistor are connected in series across a 12 V supply. Nothing else is connected. What is the p.d. across the 6.0 kΩ resistor?",
+      "options": [
+        "9.0 V",
+        "3.0 V",
+        "6.0 V",
+        "4.0 V"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The 6.0 kΩ resistor takes 6.0 ÷ (2.0 + 6.0) = three quarters of the supply, which is 9.0 V. The answer 3.0 V is the p.d. across the 2.0 kΩ resistor."
+    },
+    {
+      "id": "phy-as-potential-dividers-02",
+      "type": "mcq",
+      "q": "An NTC thermistor is connected in series with a fixed resistor across a supply. The output p.d. is taken across the fixed resistor. What happens to the output when the thermistor is warmed?",
+      "options": [
+        "It decreases, because the thermistor's resistance falls so the current falls.",
+        "It increases, because the thermistor's resistance falls so the fixed resistor takes a larger share.",
+        "It stays the same, because the supply p.d. is constant.",
+        "It decreases, because a warmer thermistor has a greater resistance."
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A falling thermistor resistance means a smaller share of the supply across it and so a larger share across the fixed resistor. The total resistance falls and the current rises, not falls."
+    },
+    {
+      "id": "phy-as-potential-dividers-03",
+      "type": "mcq",
+      "q": "A potential divider has two resistors, R₁ and R₂, in series across a supply. The output is across R₂. A load resistor is now connected across R₂. What happens to the output p.d.?",
+      "options": [
+        "It increases, because there is an extra path for current.",
+        "It stays the same, because the supply p.d. is fixed.",
+        "It decreases, because the resistance between the output terminals falls.",
+        "It decreases, because the load is in series with R₂."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The load is in parallel with R₂, so the resistance across the output is lower than R₂. A smaller resistance takes a smaller share of the supply. The load is not in series with R₂."
+    },
+    {
+      "id": "phy-as-potential-dividers-04",
+      "type": "mcq",
+      "q": "A potentiometer wire is used to compare the e.m.f.s of two cells. Which condition is needed for it to work?",
+      "options": [
+        "The internal resistance of the cell being measured must be known.",
+        "The driver cell must have the same e.m.f. as the cell being measured.",
+        "A large current must flow in the cell being measured at the balance point.",
+        "The e.m.f. of the driver cell must be greater than the e.m.f. of the cell being measured."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The p.d. along the wire can only match the test e.m.f. if the driver provides more. At balance no current flows in the test cell, so its internal resistance does not matter and no large current is needed."
+    },
+    {
+      "id": "phy-as-potential-dividers-05",
+      "type": "numeric",
+      "q": "A potentiometer has a uniform track of length 0.50 m connected across a 6.0 V supply. The slider is 0.20 m from the negative end of the track and nothing is connected to the output. Calculate the output p.d. between the slider and the negative end.",
+      "answer": 2.4,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The fraction of the track between the slider and the negative end = 0.20 ÷ 0.50 = 0.40",
+        "Vout = 0.40 × 6.0",
+        "Vout = 2.4 V"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The p.d. along a uniform track is proportional to the length."
+      ],
+      "why": "The p.d. between the slider and one end is the supply p.d. multiplied by the fraction of the track included: 0.40 × 6.0 V = 2.4 V."
+    },
+    {
+      "id": "phy-as-potential-dividers-06",
+      "type": "numeric",
+      "q": "A potential divider is to give an output of 2.5 V from a 10 V supply. The output is taken across a 1.5 kΩ resistor, R₂. Calculate the resistance of the other resistor, R₁, that is in series with it. Give your answer in kΩ.",
+      "answer": 4.5,
+      "unit": "kΩ",
+      "units": [
+        "kohm",
+        "kΩ"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Vout ÷ Vin = R₂ ÷ (R₁ + R₂), so 2.5 ÷ 10 = 0.25 = 1.5 ÷ (R₁ + 1.5)",
+        "R₁ + 1.5 = 1.5 ÷ 0.25 = 6.0 kΩ",
+        "R₁ = 6.0 − 1.5 = 4.5 kΩ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write Vout ÷ Vin as a fraction of the resistances.",
+        "Find the total resistance R₁ + R₂ first."
+      ],
+      "why": "The output is a quarter of the supply, so R₂ must be a quarter of the total resistance, which is 6.0 kΩ. R₁ is the remaining 4.5 kΩ. Answering 6.0 kΩ is the total, not R₁."
+    },
+    {
+      "id": "phy-as-potential-dividers-07",
+      "type": "numeric",
+      "q": "A 12 V supply of negligible internal resistance is connected across an 8.0 kΩ resistor in series with a 4.0 kΩ resistor. A 12 kΩ load is connected across the 4.0 kΩ resistor. Calculate the p.d. across the load.",
+      "answer": 3.27272727273,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The 4.0 kΩ resistor and the 12 kΩ load are in parallel: (4.0 × 12) ÷ (4.0 + 12) = 3.0 kΩ",
+        "Vout = Vin × 3.0 ÷ (8.0 + 3.0) = 12 × 3.0 ÷ 11",
+        "Vout = 3.27 V"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Combine the load with the resistor it is across.",
+        "The load p.d. is the p.d. across this parallel pair."
+      ],
+      "why": "The load reduces the lower resistance from 4.0 kΩ to 3.0 kΩ, so the output is 3.27 V instead of the unloaded 4.0 V."
+    },
+    {
+      "id": "phy-as-potential-dividers-08",
+      "type": "numeric",
+      "q": "A standard cell of e.m.f. 1.02 V gives a balance point at 41.2 cm along a uniform potentiometer wire. An unknown cell gives a balance point at 63.5 cm on the same wire with the same driver cell. Calculate the e.m.f. of the unknown cell.",
+      "answer": 1.57208737864,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "E₁ ÷ E₂ = l₁ ÷ l₂, so E₂ = E₁ × l₂ ÷ l₁",
+        "E₂ = 1.02 × 63.5 ÷ 41.2",
+        "E₂ = 1.57 V"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The e.m.f. is proportional to the balance length."
+      ],
+      "why": "Balance lengths are proportional to e.m.f. The unknown cell has a longer balance length, so its e.m.f. is larger than that of the standard cell. Inverting the ratio gives 0.66 V."
+    },
+    {
+      "id": "phy-as-potential-dividers-09",
+      "type": "short",
+      "q": "A divider is made from an NTC thermistor in series with a fixed resistor across a 5.0 V supply, with the output across the fixed resistor. Explain why the output p.d. increases as the temperature rises.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The resistance of the thermistor decreases as the temperature rises.",
+          "any": [
+            "resistance of the thermistor decreases",
+            "thermistor resistance decreases",
+            "thermistor resistance falls",
+            "resistance falls",
+            "resistance decreases",
+            "resistance of the thermistor falls"
+          ]
+        },
+        {
+          "text": "The current in the circuit increases because the total resistance falls (the supply p.d. is unchanged).",
+          "any": [
+            "current increases",
+            "current rises",
+            "larger current",
+            "greater current",
+            "total resistance",
+            "more current"
+          ]
+        },
+        {
+          "text": "The p.d. across the fixed resistor is I R, so it increases (it takes a larger share of the supply p.d. as the thermistor takes a smaller share).",
+          "any": [
+            "larger share",
+            "greater share",
+            "bigger share",
+            "bigger proportion",
+            "larger proportion",
+            "greater proportion",
+            "i r",
+            "ir"
+          ]
+        }
+      ],
+      "model": "As the temperature rises the thermistor's resistance falls. The total resistance of the circuit falls, so the current increases, and the p.d. I R across the fixed resistor increases. The thermistor takes a smaller share of the 5.0 V and the fixed resistor a larger share.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "A good answer gives the sequence: thermistor resistance falls, then the shares change (or current rises), then the fixed resistor's p.d. rises."
+    },
+    {
+      "id": "phy-as-potential-dividers-10",
+      "type": "short",
+      "q": "A student uses a potentiometer connected as a potential divider to supply a lamp with a p.d. that can be adjusted from 0 V up to the supply p.d. Explain why a variable resistor connected in series with the lamp cannot give an adjustable p.d. from 0 V.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "With the potentiometer, the slider can be moved to the end where the output is 0 V, and to the other end where the output is the full supply p.d.",
+          "any": [
+            "slider",
+            "end",
+            "zero",
+            "full supply",
+            "whole supply"
+          ]
+        },
+        {
+          "text": "With a variable resistor in series, the lamp always remains connected to the supply through the resistor, and the p.d. across the lamp could only be zero if the resistance were infinite.",
+          "any": [
+            "infinite",
+            "always",
+            "never zero",
+            "cannot reach zero",
+            "cannot be zero",
+            "share",
+            "some p.d"
+          ]
+        }
+      ],
+      "model": "With a potentiometer, the slider can reach the end of the track where the output is zero, and the other end where it is the supply p.d. With a variable resistor in series with the lamp, the lamp always has some p.d. across it, since the p.d. would be zero only if the variable resistor had infinite resistance.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The key contrast is the range: zero to full with a potentiometer, but never zero with a series variable resistor."
+    },
+    {
+      "id": "phy-as-potential-dividers-11",
+      "type": "short",
+      "q": "Describe how a potentiometer wire is used to compare the e.m.f.s of two cells, and explain why the method is more reliable than using a voltmeter.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "A driver cell is connected across the whole of a uniform wire, so that the p.d. along the wire is proportional to the length.",
+          "any": [
+            "driver",
+            "across the whole",
+            "whole length",
+            "uniform wire",
+            "proportional to length",
+            "proportional to the length"
+          ]
+        },
+        {
+          "text": "Each cell is connected in turn, through a galvanometer, to the jockey, which is moved to the position where the galvanometer reads zero (balance length).",
+          "any": [
+            "galvanometer",
+            "zero",
+            "null",
+            "balance",
+            "no deflection",
+            "jockey"
+          ]
+        },
+        {
+          "text": "The e.m.f.s are in the ratio of the balance lengths: E₁ ÷ E₂ = l₁ ÷ l₂.",
+          "any": [
+            "ratio",
+            "l₁",
+            "l1",
+            "proportional to the balance",
+            "lengths"
+          ]
+        },
+        {
+          "text": "At balance no current flows from the test cell, so there are no lost volts (the internal resistance has no effect), whereas a voltmeter draws a current and reads below the e.m.f.",
+          "any": [
+            "no current",
+            "internal resistance",
+            "lost volts",
+            "draws current",
+            "draws a current",
+            "takes current",
+            "takes a current"
+          ]
+        }
+      ],
+      "model": "A driver cell is connected across the whole of a uniform wire so the p.d. is proportional to length. Each cell in turn is connected through a galvanometer to a jockey, and the jockey is moved until the galvanometer reads zero, giving the balance length. The e.m.f.s are in the ratio of the balance lengths. At balance no current flows from the test cell, so there are no lost volts, whereas a voltmeter draws some current and reads lower than the e.m.f.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Four separate ideas, one mark each: the driver across the wire, the null method, the ratio of lengths, and the zero current advantage."
+    }
+  ]
+}

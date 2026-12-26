@@ -1,0 +1,419 @@
+{
+  "id": "titration-calculations",
+  "title": "Titration calculations",
+  "level": "igcse",
+  "summary": "Use titration results to find an unknown concentration with n = c × V, deal with 1 : 1 and 1 : 2 mole ratios, average concordant titres, and give the answer in mol/dm³ and g/dm³.",
+  "sections": [
+    {
+      "heading": "What a titration does",
+      "body": "A titration finds the concentration of one solution by reacting it exactly with a measured volume of another solution whose concentration is already known. For an acid and an alkali, a fixed volume of one is placed in a conical flask and the other is added slowly from a burette until the reaction is just complete. An **indicator** in the flask changes colour at this moment, which is the **end-point**.\n\nThe volume of solution added from the burette to reach the end-point is called the **titre**. Because the volumes are measured accurately and the reaction is exactly described by a balanced equation, the titre tells you how many moles reacted, and from that you can calculate the unknown concentration. A solution of accurately known concentration used in this way is a standard solution."
+    },
+    {
+      "heading": "Carrying out the titration and recording the results",
+      "body": "A pipette delivers a fixed volume of solution accurately, usually 25.0 cm³, into a conical flask. A few drops of indicator are added. The burette is filled with the other solution and the starting reading is recorded. The solution is run into the flask while swirling, and the final reading is recorded at the end-point. The titre is the final reading minus the starting reading.\n\nThe first run is a **rough titration**, which only tells you roughly where the end-point is. It is run in quickly and not used in the calculation. In later runs the solution is added drop by drop as the end-point approaches. The titration is repeated until two or more titres are **concordant**, which means they agree within 0.10 cm³. The **mean titre** is then calculated from the concordant titres only. A result outside this range is discarded, because it contains a mistake such as overshooting the end-point."
+    },
+    {
+      "heading": "The calculation in five steps",
+      "body": "Follow these steps in order, and always use volumes in dm³:\n\n- **Step 1.** Write the balanced equation to find the mole ratio.\n- **Step 2.** Calculate the moles of the solution whose concentration you know: n = c × V, with V = titre ÷ 1000 (or pipette volume ÷ 1000).\n- **Step 3.** Use the mole ratio to find the moles of the other substance.\n- **Step 4.** Calculate the concentration of the unknown: c = n ÷ V, using the volume of the unknown solution (usually the 25.0 cm³ pipette volume, converted to dm³).\n- **Step 5.** If asked, convert to g/dm³ by multiplying by the Mr.\n\nIn HCl + NaOH → NaCl + H₂O the ratio is 1 : 1. If 25.0 cm³ of NaOH needs 22.40 cm³ of 0.100 mol/dm³ HCl, the moles of HCl are 0.100 × 0.02240 = 0.00224 mol. The moles of NaOH are the same, so its concentration is 0.00224 ÷ 0.0250 = 0.0896 mol/dm³."
+    },
+    {
+      "heading": "When the mole ratio is not 1 : 1",
+      "body": "The ratio always comes from the balanced equation, never from the volumes. Two common examples are:\n\n- H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, where 1 mol of acid reacts with 2 mol of alkali\n- Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂, where 1 mol of carbonate reacts with 2 mol of acid\n\nSuppose 25.0 cm³ of 0.100 mol/dm³ NaOH is neutralised by 20.0 cm³ of sulfuric acid. The moles of NaOH are 0.100 × 0.0250 = 0.00250 mol. The ratio H₂SO₄ : NaOH is 1 : 2, so the moles of acid are 0.00250 ÷ 2 = 0.00125 mol. The concentration of the acid is 0.00125 ÷ 0.0200 = 0.0625 mol/dm³. Applying the ratio the wrong way, or not at all, is the most common source of lost marks."
+    },
+    {
+      "heading": "Answering in mol/dm³ and g/dm³",
+      "body": "A question may ask for the concentration in mol/dm³, in g/dm³ or both. Calculate mol/dm³ first. To change to g/dm³, multiply by the relative formula mass of the solute. The sulfuric acid above, at 0.0625 mol/dm³, is 0.0625 × 98 = 6.125 g/dm³. A reasonable number of significant figures is the same as the data, usually three, so 6.13 g/dm³.\n\nTitration data can also give the purity of a solid. Work out the moles in the whole solution that was made from the sample, convert to a mass, and divide by the mass of the sample to get the percentage purity."
+    },
+    {
+      "heading": "Sources of error and how they are avoided",
+      "body": "The accuracy of a titration depends on good technique:\n\n- Rinse the burette with the solution it will hold, not with water, so that the solution is not diluted. Rinse the pipette with the solution it will measure for the same reason.\n- The conical flask can be rinsed with distilled water, since water does not change the number of moles of alkali in it.\n- Check that the burette tip is filled and there are no air bubbles before you start, and use a funnel that is removed before reading.\n- Read the bottom of the meniscus at eye level. A burette scale increases downwards, so a reading of 12.40 is a larger volume than 12.35.\n- Swirl the flask, stand it on a white tile, add acid drop by drop near the end-point and stop at the first permanent colour change.\n- Use only a few drops of indicator, because the indicator is itself a weak acid or alkali."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Mean titre and a 1 : 1 titration",
+      "problem": "25.0 cm³ portions of sodium hydroxide solution were titrated with 0.100 mol/dm³ hydrochloric acid. The titres were 23.10 cm³ (rough), 22.40 cm³, 22.45 cm³ and 22.35 cm³. Calculate the concentration of the sodium hydroxide in mol/dm³ and in g/dm³. NaOH + HCl → NaCl + H₂O. (Ar: Na = 23, O = 16, H = 1)",
+      "steps": [
+        "The rough titre is not used. The three accurate titres agree within 0.10 cm³, so they are concordant: mean = (22.40 + 22.45 + 22.35) ÷ 3 = 22.40 cm³",
+        "n(HCl) = 0.100 × 0.02240 = 0.00224 mol",
+        "The ratio is 1 : 1, so n(NaOH) = 0.00224 mol",
+        "c(NaOH) = 0.00224 ÷ 0.0250 = 0.0896 mol/dm³",
+        "Mr of NaOH = 40, so concentration = 0.0896 × 40 = 3.58 g/dm³"
+      ],
+      "answer": "0.0896 mol/dm³ (3.58 g/dm³)"
+    },
+    {
+      "title": "A 1 : 2 titration with sulfuric acid",
+      "problem": "25.0 cm³ of 0.100 mol/dm³ sodium hydroxide is neutralised by 20.0 cm³ of sulfuric acid. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the sulfuric acid in mol/dm³ and g/dm³. (Ar: H = 1, S = 32, O = 16)",
+      "steps": [
+        "n(NaOH) = 0.100 × 0.0250 = 0.00250 mol",
+        "The ratio H₂SO₄ : NaOH is 1 : 2, so n(H₂SO₄) = 0.00250 ÷ 2 = 0.00125 mol",
+        "c(H₂SO₄) = 0.00125 ÷ 0.0200 = 0.0625 mol/dm³",
+        "Mr of H₂SO₄ = 98, so concentration = 0.0625 × 98 = 6.13 g/dm³"
+      ],
+      "answer": "0.0625 mol/dm³ (6.13 g/dm³)"
+    },
+    {
+      "title": "Sodium carbonate and hydrochloric acid",
+      "problem": "25.0 cm³ of sodium carbonate solution needed 20.0 cm³ of 0.100 mol/dm³ hydrochloric acid for neutralisation. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Calculate the concentration of the sodium carbonate in mol/dm³ and g/dm³. (Ar: Na = 23, C = 12, O = 16)",
+      "steps": [
+        "n(HCl) = 0.100 × 0.0200 = 0.00200 mol",
+        "The ratio Na₂CO₃ : HCl is 1 : 2, so n(Na₂CO₃) = 0.00200 ÷ 2 = 0.00100 mol",
+        "c(Na₂CO₃) = 0.00100 ÷ 0.0250 = 0.0400 mol/dm³",
+        "Mr of Na₂CO₃ = 106, so concentration = 0.0400 × 106 = 4.24 g/dm³"
+      ],
+      "answer": "0.0400 mol/dm³ (4.24 g/dm³)"
+    }
+  ],
+  "mistakes": [
+    "Using the volume in cm³ in n = c × V or c = n ÷ V. → Both volumes must be converted to dm³ by dividing by 1000. Do this for the titre and for the pipette volume.",
+    "Including the rough titre, or a result that is not concordant, in the mean. → Use only the titres that agree within 0.10 cm³, and leave the rough titration out.",
+    "Assuming a 1 : 1 ratio without looking at the equation. → Write the balanced equation and read the ratio from it. For H₂SO₄ and NaOH, or Na₂CO₃ and HCl, it is 1 : 2.",
+    "Dividing the moles by the titre volume when finding the concentration of the solution in the flask. → The unknown solution is the one in the conical flask, so divide by the volume pipetted into it (such as 25.0 cm³), not by the titre.",
+    "Rinsing the burette with distilled water only. → Water left in the burette dilutes the solution, which makes the titre too large. Rinse with a small amount of the solution to be put in it.",
+    "Reading the burette from the wrong end, or reading the top of the meniscus. → The scale increases downwards. Read the bottom of the meniscus at eye level."
+  ],
+  "glossary": [
+    {
+      "term": "titration",
+      "definition": "A method of finding the concentration of a solution by reacting an exactly measured volume of it with a solution of known concentration.",
+      "markScheme": "Say that volumes of two solutions that react exactly are measured accurately to find an unknown concentration."
+    },
+    {
+      "term": "titre",
+      "definition": "The volume of solution added from the burette to reach the end-point.",
+      "markScheme": "Say it is the volume added from the burette. It is the difference between the final and the starting readings."
+    },
+    {
+      "term": "concordant results",
+      "definition": "Titres that agree with each other to within 0.10 cm³.",
+      "markScheme": "Say \"agree within 0.10 cm³\". \"The same\" or \"close\" without a number is not enough."
+    },
+    {
+      "term": "end-point",
+      "definition": "The point in a titration when the reaction is just complete, shown by a change in the colour of the indicator.",
+      "markScheme": "Say the reaction is just complete (the indicator changes colour). A single drop of the solution from the burette causes the colour change."
+    },
+    {
+      "term": "indicator",
+      "definition": "A substance that changes colour in acidic and alkaline solutions, used to show the end-point of a titration.",
+      "markScheme": "Say it shows the end-point by changing colour. It does not take part in the calculation."
+    },
+    {
+      "term": "pipette",
+      "definition": "Apparatus that measures a single fixed volume of solution, such as 25.0 cm³, accurately.",
+      "markScheme": "Say it delivers a fixed, accurate volume. A measuring cylinder is much less accurate."
+    }
+  ],
+  "practical": {
+    "title": "Titrating sodium hydroxide with hydrochloric acid",
+    "steps": [
+      {
+        "do": "Rinse the burette with a little of the acid and fill it above the zero mark using a funnel. Run some acid through the tip, remove the funnel and record the starting reading.",
+        "why": "Rinsing with acid avoids dilution, and running solution through the tip removes air bubbles that would give a false volume."
+      },
+      {
+        "do": "Rinse a 25.0 cm³ pipette with the alkali, then use a pipette filler to transfer 25.0 cm³ of the sodium hydroxide solution into a clean conical flask.",
+        "why": "Rinsing with alkali means the pipette is not diluted. The pipette gives an accurate and exactly repeatable volume."
+      },
+      {
+        "do": "Add a few drops of phenolphthalein indicator to the flask and stand it on a white tile.",
+        "why": "The indicator is pink in alkali, and the white tile makes the colour change easier to see."
+      },
+      {
+        "do": "Run in the acid from the burette quickly, swirling the flask, until the pink colour just disappears. Record the final reading and calculate the rough titre.",
+        "why": "This shows approximately where the end-point is, so that the accurate runs can be done carefully."
+      },
+      {
+        "do": "Repeat with a fresh 25.0 cm³ portion of alkali. Add the acid dropwise when within 2 cm³ of the rough titre, and stop at the first permanent change to colourless.",
+        "why": "Dropwise addition near the end-point prevents overshooting, which would make the titre too large."
+      },
+      {
+        "do": "Repeat until you have at least two titres within 0.10 cm³ of each other. Calculate the mean of the concordant titres.",
+        "why": "Concordant results show that the technique is reliable, and the mean reduces the effect of small random errors."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "titration-calculations-01",
+      "type": "mcq",
+      "q": "Which piece of apparatus is used to measure exactly 25.0 cm³ of alkali into the conical flask in a titration?",
+      "options": [
+        "Burette",
+        "Measuring cylinder",
+        "Beaker",
+        "Pipette"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A pipette delivers one fixed volume with great accuracy. A burette is used for the solution that is added gradually, a measuring cylinder is not accurate enough, and a beaker has only rough markings."
+    },
+    {
+      "id": "titration-calculations-02",
+      "type": "mcq",
+      "q": "A student records these titres in a titration: 24.10 cm³, 23.40 cm³, 23.35 cm³ and 23.45 cm³. Which value should be used as the mean titre?",
+      "options": [
+        "23.40 cm³",
+        "23.58 cm³",
+        "24.10 cm³",
+        "23.35 cm³"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The last three titres agree within 0.10 cm³ and their mean is 23.40 cm³. The first, 24.10 cm³, is the rough titre or a mistake and must be left out. Including it gives 23.58 cm³, which is the usual slip."
+    },
+    {
+      "id": "titration-calculations-03",
+      "type": "mcq",
+      "q": "In the reaction H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, 0.0020 mol of sulfuric acid is used up. How many moles of sodium hydroxide reacted?",
+      "options": [
+        "0.0010 mol",
+        "0.0020 mol",
+        "0.0040 mol",
+        "0.0080 mol"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Each mole of H₂SO₄ reacts with 2 mol of NaOH, so the moles of NaOH are 2 × 0.0020 = 0.0040 mol. Choosing 0.0020 ignores the ratio, and 0.0010 divides instead of multiplying."
+    },
+    {
+      "id": "titration-calculations-04",
+      "type": "mcq",
+      "q": "In a titration, alkali is measured into the flask and acid is run in from a burette. Which mistake would make the titre larger than it should be?",
+      "options": [
+        "The pipette was rinsed with the alkali before it was used",
+        "The burette was rinsed with distilled water but not with the acid before it was filled",
+        "The conical flask was rinsed with distilled water before the alkali was added",
+        "The indicator was added to the flask before the alkali"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Water left in the burette dilutes the acid, so more volume is needed to supply the same number of moles. Rinsing the pipette with alkali is correct, and water in the conical flask does not change the moles of alkali in it, so neither affects the titre."
+    },
+    {
+      "id": "titration-calculations-05",
+      "type": "numeric",
+      "q": "25.0 cm³ of sodium hydroxide solution is neutralised by 21.5 cm³ of 0.100 mol/dm³ hydrochloric acid: NaOH + HCl → NaCl + H₂O. Calculate the concentration of the sodium hydroxide solution in mol/dm³.",
+      "answer": 0.086,
+      "unit": "mol/dm³",
+      "units": [
+        "mol dm⁻³",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(HCl) = 0.100 × 0.0215 = 0.00215 mol",
+        "The ratio is 1 : 1, so n(NaOH) = 0.00215 mol",
+        "c(NaOH) = 0.00215 ÷ 0.0250 = 0.0860 mol/dm³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the moles of acid using n = c × V, with V in dm³.",
+        "The ratio of acid to alkali is 1 : 1.",
+        "Divide the moles of NaOH by 0.0250 dm³."
+      ],
+      "why": "The alkali is less concentrated than the acid, because 25.0 cm³ of it needed only 21.5 cm³ of acid. Dividing by the titre instead of by 25.0 cm³ is a common slip."
+    },
+    {
+      "id": "titration-calculations-06",
+      "type": "numeric",
+      "q": "25.0 cm³ of 0.200 mol/dm³ sodium hydroxide is neutralised by 20.0 cm³ of sulfuric acid: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the sulfuric acid in mol/dm³.",
+      "answer": 0.125,
+      "unit": "mol/dm³",
+      "units": [
+        "mol dm⁻³",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(NaOH) = 0.200 × 0.0250 = 0.00500 mol",
+        "The ratio H₂SO₄ : NaOH is 1 : 2, so n(H₂SO₄) = 0.00500 ÷ 2 = 0.00250 mol",
+        "c(H₂SO₄) = 0.00250 ÷ 0.0200 = 0.125 mol/dm³"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Start with the solution whose concentration you know.",
+        "One mole of acid reacts with two moles of alkali, so halve the moles of NaOH."
+      ],
+      "why": "Half as many moles of acid as alkali are used. Treating the ratio as 1 : 1 would give a concentration of 0.250 mol/dm³, twice the correct value."
+    },
+    {
+      "id": "titration-calculations-07",
+      "type": "numeric",
+      "q": "25.0 cm³ of potassium hydroxide solution is neutralised by 18.0 cm³ of 0.250 mol/dm³ hydrochloric acid: KOH + HCl → KCl + H₂O. Calculate the concentration of the potassium hydroxide in g/dm³. (Ar: K = 39, O = 16, H = 1)",
+      "answer": 10.1,
+      "unit": "g/dm³",
+      "units": [
+        "g dm⁻³",
+        "g/dm3"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n(HCl) = 0.250 × 0.0180 = 0.00450 mol",
+        "The ratio is 1 : 1, so n(KOH) = 0.00450 mol",
+        "c(KOH) = 0.00450 ÷ 0.0250 = 0.180 mol/dm³",
+        "Mr of KOH = 39 + 16 + 1 = 56",
+        "concentration = 0.180 × 56 = 10.1 g/dm³"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the concentration in mol/dm³ first.",
+        "Multiply by the Mr to convert to g/dm³."
+      ],
+      "why": "The question asks for g/dm³, so the last step is to multiply the mol/dm³ value by the Mr of 56. Stopping at 0.180 mol/dm³ loses the final mark."
+    },
+    {
+      "id": "titration-calculations-08",
+      "type": "numeric",
+      "q": "25.0 cm³ portions of sodium carbonate solution were titrated with 0.100 mol/dm³ hydrochloric acid. The titres were 20.10 cm³ (rough), 19.40 cm³, 19.35 cm³ and 19.45 cm³. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Calculate the concentration of the sodium carbonate solution in mol/dm³.",
+      "answer": 0.0388,
+      "unit": "mol/dm³",
+      "units": [
+        "mol dm⁻³",
+        "mol/dm3",
+        "M"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Mean of the concordant titres = (19.40 + 19.35 + 19.45) ÷ 3 = 19.40 cm³",
+        "n(HCl) = 0.100 × 0.01940 = 0.00194 mol",
+        "The ratio Na₂CO₃ : HCl is 1 : 2, so n(Na₂CO₃) = 0.00194 ÷ 2 = 0.000970 mol",
+        "c(Na₂CO₃) = 0.000970 ÷ 0.0250 = 0.0388 mol/dm³"
+      ],
+      "marks": 5,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The rough titre is not used in the mean.",
+        "Two moles of acid react with one mole of sodium carbonate."
+      ],
+      "why": "Three steps need care: leave out the rough titre, convert 19.40 cm³ to dm³ and halve the moles of acid. Including the rough titre in the mean would give 19.58 cm³."
+    },
+    {
+      "id": "titration-calculations-09",
+      "type": "numeric",
+      "q": "1.00 g of impure sodium hydroxide is dissolved in water and made up to 250 cm³ in a volumetric flask. 25.0 cm³ of this solution needs 22.5 cm³ of 0.100 mol/dm³ hydrochloric acid for neutralisation: NaOH + HCl → NaCl + H₂O. Assuming only the sodium hydroxide reacts, calculate the percentage purity of the sample. (Ar: Na = 23, O = 16, H = 1)",
+      "answer": 90,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "n(HCl) = 0.100 × 0.0225 = 0.00225 mol, so n(NaOH) in 25.0 cm³ = 0.00225 mol",
+        "In the whole 250 cm³: 0.00225 × 10 = 0.0225 mol",
+        "Mass of NaOH = 0.0225 × 40 = 0.900 g",
+        "Percentage purity = 0.900 ÷ 1.00 × 100 = 90%"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The 25.0 cm³ is only one tenth of the solution that was made.",
+        "Scale the moles up to the full 250 cm³ before converting to a mass."
+      ],
+      "why": "Only a tenth of the solution is in each titration, so the moles must be multiplied by 10. Forgetting this step gives a mass of 0.09 g and a purity of 9%."
+    },
+    {
+      "id": "titration-calculations-10",
+      "type": "short",
+      "q": "Explain why a rough titration is carried out first, and why the accurate titration is then repeated until concordant results are obtained.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The rough titration shows approximately where the end-point is.",
+          "any": [
+            "approximate",
+            "roughly",
+            "where the end-point",
+            "idea of the volume",
+            "end point is"
+          ]
+        },
+        {
+          "text": "This lets the accurate titrations add the solution drop by drop near the end-point, so that it is not overshot.",
+          "any": [
+            "drop by drop",
+            "dropwise",
+            "overshoot",
+            "slowly"
+          ]
+        },
+        {
+          "text": "Concordant results (within 0.10 cm³) show the method is reliable (repeatable) and a mean can be calculated.",
+          "any": [
+            "concordant",
+            "0.10",
+            "reliable",
+            "repeat",
+            "consistent",
+            "mean"
+          ]
+        }
+      ],
+      "model": "The rough titration shows approximately where the end-point is. In the accurate titrations the solution can then be added drop by drop near that volume, so that the end-point is not overshot. Repeating until the titres agree within 0.10 cm³ shows that the results are reliable and allows a mean to be calculated.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Three linked ideas: the rough run locates the end-point, the careful runs avoid overshooting, and concordant titres show reliability."
+    },
+    {
+      "id": "titration-calculations-11",
+      "type": "short",
+      "q": "In a titration, phenolphthalein is added to sodium hydroxide solution in a conical flask and hydrochloric acid is run in from a burette. Describe the colour change at the end-point and state what it shows.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The colour changes from pink to colourless.",
+          "any": [
+            "pink to colourless",
+            "pink to colorless",
+            "pink → colourless",
+            "from pink to",
+            "loses its pink",
+            "pink disappears"
+          ]
+        },
+        {
+          "text": "This shows that the alkali has just been neutralised (the reaction is complete).",
+          "any": [
+            "neutralised",
+            "neutralized",
+            "complete",
+            "just reacted",
+            "exactly"
+          ]
+        }
+      ],
+      "model": "The solution changes from pink to colourless. This shows that the alkali has just been completely neutralised by the acid, so the end-point has been reached.",
+      "command": "describe",
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "Phenolphthalein is pink in alkaline solution and colourless in acid, so the first permanent loss of the pink colour marks the end-point. Writing \"red to colourless\" or \"colourless to pink\" gets the direction wrong."
+    }
+  ]
+}

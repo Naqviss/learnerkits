@@ -1,0 +1,442 @@
+{
+  "id": "a2-practical-planning-analysis",
+  "title": "A Level practical: planning, analysis and evaluation",
+  "level": "a2",
+  "summary": "Plan an investigation with controlled variables and a risk assessment, choose apparatus, calculate absolute and percentage uncertainties and percentage error, process data with straight-line and log graphs, and draw and evaluate conclusions.",
+  "sections": [
+    {
+      "heading": "Planning an investigation",
+      "body": "A good plan is a set of instructions that another student could follow to get the same results. It begins with a clear aim and a prediction that is linked to the chemistry, for example 'the rate will increase with temperature because a greater fraction of molecules have energy of at least the activation energy'.\n\nThen identify the variables.\n\n- The **independent variable** is the one you change. State the range and the values, with at least five values spread evenly across a sensible range, such as 20, 30, 40, 50 and 60 °C.\n- The **dependent variable** is the one you measure to see the effect, for example the time for a cross to disappear, or the volume of gas collected in a fixed time.\n- The **control variables** must be kept constant, and the plan must say **how**, with quantities. For instance: 'use 10.0 cm³ of 0.050 mol dm⁻³ sodium thiosulfate from a pipette in every run' and 'bring both solutions to the required temperature in a water bath before mixing'.\n\nThe method is written as numbered steps, giving the apparatus with sizes (for example a 50 cm³ burette or a 100 cm³ gas syringe), the amounts of each reagent, and the order of addition. It states when timing starts and stops, what is recorded and how many times each measurement is repeated. It also describes how the results will be processed: a table with headings and units, and the graph that will be plotted, along with the way the conclusion will be reached from it. If the aim is to find an activation energy, the plan should say that ln(1 ÷ t) or ln k is plotted against 1 ÷ T and that the gradient is multiplied by −R.\n\nA **control experiment** is used when it is needed to show that the change is caused only by the independent variable, for example a blank with the catalyst left out, or a sample of known concentration run in the same way to test the method."
+    },
+    {
+      "heading": "Choosing apparatus and measurements",
+      "body": "Apparatus should be chosen so that the measurement has a small **percentage** uncertainty, which means matching the precision to the size of the quantity. Typical uncertainties are shown below; in an examination the values you must use are normally printed in the question.\n\n- Burette (50 cm³): ±0.05 cm³ for each reading, so a titre from two readings has an uncertainty of ±0.10 cm³.\n- Bulb pipette (25.0 cm³): about ±0.06 cm³, the tolerance marked on it.\n- Volumetric flask (250 cm³): about ±0.3 cm³.\n- Measuring cylinder (25 cm³): about ±0.5 cm³. Use the smallest cylinder that is large enough.\n- Balance (three decimal places): ±0.001 g per reading, so a mass found by difference has an uncertainty of ±0.002 g.\n- Thermometer (1 °C divisions): ±0.5 °C per reading, so a temperature change has an uncertainty of ±1.0 °C.\n- Gas syringe (100 cm³): about ±1 cm³.\n\nSome standard choices follow from this. A pipette is used to measure a fixed volume of solution accurately for a titration, and a burette to deliver a variable volume. A pipette or burette is chosen in preference to a measuring cylinder when volumes affect the result directly. A gas syringe gives a direct reading of gas volume and is more accurate than collecting gas over water in an upturned cylinder. A colorimeter, pH meter or data logger gives a continuous record where timing by eye would be inaccurate. To weigh a solid precisely, weigh the container with the solid, transfer it and weigh the container again, so that the mass is found by difference, which also accounts for any solid left behind.\n\nWhere a measurement will be small compared to its uncertainty, change the experiment. A temperature rise of 6 °C with a ±1.0 °C uncertainty has a 17% uncertainty, which is much larger than the uncertainty in any other measurement, so using more fuel and a bigger rise, or a thermometer with finer divisions, would improve the result most."
+    },
+    {
+      "heading": "Uncertainties and percentage error",
+      "body": "Every measurement has an uncertainty. The **absolute uncertainty** is written with a ± sign in the same units as the measurement. The **percentage uncertainty** compares it with the size of the measurement:\n\n**percentage uncertainty = (absolute uncertainty ÷ measured value) × 100**\n\nA titre of 23.40 ± 0.10 cm³ has a percentage uncertainty of 0.10 ÷ 23.40 × 100 = 0.43%.\n\nWhen measurements are combined in a calculation the uncertainties combine as well.\n\n- **Adding or subtracting** quantities: add the absolute uncertainties. A titre is a final reading minus an initial reading, each ±0.05, so the titre is ±0.10 cm³.\n- **Multiplying or dividing** quantities: add the percentage uncertainties.\n- **Raising to a power** n: multiply the percentage uncertainty by n.\n- Constants given without an uncertainty, such as Ar values or the Avogadro constant, are treated as exact.\n- For repeated readings, a quick estimate of the uncertainty is half the range, ±(largest − smallest) ÷ 2.\n\nThe percentage uncertainties show which measurement limits the accuracy of the final answer, and so which improvement matters most. Replacing a balance when its uncertainty is a tiny fraction of a per cent will not help if a temperature rise has a 17% uncertainty.\n\n**Percentage error** compares your result with an accepted value:\n\n**percentage error = |experimental value − accepted value| ÷ accepted value × 100**\n\nIf the percentage error is smaller than the total percentage uncertainty, the difference from the accepted value can be explained by the measurement uncertainties alone. If it is much larger, there must be other sources of error, usually **systematic errors**, which shift all results in the same direction (heat loss, impure reagents, incomplete reaction, a miscalibrated instrument) and are not removed by repeating or averaging. **Random errors** scatter the results about the true value, and repeating and averaging reduces them. Do not write 'human error' as an evaluation: name the actual error and its effect."
+    },
+    {
+      "heading": "Processing data and graphs",
+      "body": "Present data in a table with each column headed by the quantity and its unit, separated by a solidus: t / s, T / K, 1/T / K⁻¹, [A] / mol dm⁻³. Record raw measurements to the precision of the instrument (23.40 cm³ from a burette, not 23.4), and give calculated values to a suitable number of significant figures, not more than the least precise data used.\n\n**Anomalous results** are points that clearly do not fit the pattern, or repeats that differ from the others by much more than the usual spread. Identify them, say why they are anomalous, and repeat the measurement if possible. For titrations, results are **concordant** when they are within 0.10 cm³ of each other, and the mean is calculated only from concordant titres. The rough titre is not included in the mean.\n\nWhen drawing a graph, put the independent variable on the x-axis, choose scales so that the points fill more than half of the grid in each direction, plot points accurately with a small cross, and draw one best-fit straight line (or smooth curve) with a rule, leaving points scattered on both sides. To find a **gradient**, draw a large triangle on the line (using more than half of its length) with points on the line and not data points, and give the units. The **y-intercept** is where the line crosses the y-axis, and it must be read from a graph on which the axis includes zero.\n\nThe key skill is to rearrange an equation into the form y = mx + c.\n\n- Arrhenius: ln k = −(Ea ÷ R) × (1 ÷ T) + ln A. Plot ln k against 1/T. The gradient is −Ea ÷ R.\n- Rate equation: rate = k[X]ⁿ gives log₁₀ rate = n × log₁₀[X] + log₁₀ k. Plot log₁₀ rate against log₁₀[X]. The gradient is the order n.\n- First-order decay: ln[A] = −kt + ln[A]₀. Plot ln[A] against t. The gradient is −k.\n- Colorimetry: absorbance is proportional to concentration, so a calibration graph is a straight line through the origin.\n\nThe uncertainty in a gradient is estimated by drawing a **worst acceptable line**, the steepest or shallowest line that still fits the data reasonably, and comparing its gradient with the best-fit gradient. If the best-fit gradient of ln k against 1/T is −7.2 × 10³ K and the worst line is −6.7 × 10³ K, the percentage uncertainty is 0.5 ÷ 7.2 × 100 = 6.9%, so Ea = 59.8 ± 4.2 kJ mol⁻¹."
+    },
+    {
+      "heading": "Conclusions, evaluation and improvements",
+      "body": "A **conclusion** must be supported by the data and must answer the aim. Quote values from the table or graph, for example 'the gradient of the log graph was 1.97, so the reaction is second order in X', and compare the result with the prediction. State the limits of the conclusion by giving the uncertainty and saying whether the result agrees with the accepted value within the uncertainty.\n\nAn **evaluation** looks critically at the method. A strong answer has these parts.\n\n- Identify the largest sources of uncertainty by calculating percentage uncertainties, and say which one limits the final result.\n- Identify systematic errors, such as heat loss to the surroundings, incomplete combustion, loss of gas before the syringe was connected, the reaction not being at the intended temperature, or impurities.\n- Say in which direction each error would affect the result, for example 'heat loss makes the temperature rise too small, so the enthalpy change is less exothermic than the accepted value'.\n\nSuggested **improvements** must tackle a particular weakness and say how.\n\n- Heat loss in calorimetry: use a polystyrene cup with a lid, or a draught shield, and plot a cooling curve to extrapolate back to the maximum temperature.\n- A small temperature change: use larger quantities or a thermometer with finer divisions (to ±0.1 °C), so that the percentage uncertainty is smaller.\n- Rate measured by timing by eye: use a colorimeter or data logger so that the time is not limited by reaction time.\n- Not enough data: take more values over a wider range, which gives a more reliable line.\n- Random scatter: repeat the readings and calculate a mean.\n\nAvoid vague statements such as 'use more accurate equipment' or 'be more careful'. Repeating only reduces random error: it will not correct a systematic error such as heat loss."
+    },
+    {
+      "heading": "Risk assessments",
+      "body": "A **hazard** is a property of a substance or procedure that could cause harm. The **risk** is the chance that harm happens and how serious it would be. A risk assessment lists the hazards in your plan, says how the harm could occur and states a precaution that reduces the risk. Each precaution should be specific to the chemical and the procedure, not general.\n\nExamples to learn:\n\n- **Acidified potassium manganate(VII):** the dilute sulfuric acid is an irritant and the solution stains. Wear eye protection and gloves, wipe spills immediately and wash with plenty of water.\n- **Sodium thiosulfate with hydrochloric acid:** sulfur dioxide gas is formed, which is toxic and irritating to the lungs, particularly for people with asthma. Use dilute solutions in a well-ventilated room or fume cupboard, and rinse the flasks after each run.\n- **Potassium dichromate(VI):** toxic and a cancer risk. Wear gloves and eye protection, avoid contact with skin, and dispose of waste in a labelled heavy metal waste container, not down the sink.\n- **Propanone, ethanol and other flammable liquids:** keep away from naked flames and heat with an electrical heater or a hot water bath, not a Bunsen burner.\n- **Hot water baths and glassware:** risk of scalds and cuts, so use tongs or heat-resistant gloves and keep apparatus stable.\n- **Concentrated acids and alkalis:** corrosive. Wear goggles, add acid to water slowly, and have running water available.\n\nA complete answer links the substance (the hazard), the harm that could be caused, and a precaution, for example 'ethanol is flammable, so heating with a flame could ignite the vapour; use a water bath at 60 °C instead'."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Absolute and percentage uncertainty in a titre",
+      "problem": "A burette is read before and after a titration: the initial reading is 0.00 cm³ and the final reading is 23.40 cm³, each with an uncertainty of ±0.05 cm³. Calculate the titre with its absolute and percentage uncertainty.",
+      "steps": [
+        "Titre = final − initial = 23.40 − 0.00 = 23.40 cm³.",
+        "The titre is a difference, so the absolute uncertainties are added: ±0.05 + ±0.05 = ±0.10 cm³.",
+        "Percentage uncertainty = 0.10 ÷ 23.40 × 100 = 0.43%.",
+        "A larger titre has a smaller percentage uncertainty, which is why a more dilute titrant or less analyte is chosen to give a titre of 20 to 25 cm³."
+      ],
+      "answer": "Titre = 23.40 ± 0.10 cm³ (0.43%)"
+    },
+    {
+      "title": "Combining uncertainties in a titration result",
+      "problem": "The concentration of an iron(II) solution is c = 5 × 0.0200 × 23.40 ÷ 25.0 = 0.0936 mol dm⁻³. The manganate(VII) concentration is 0.0200 ± 0.0002 mol dm⁻³, the titre is 23.40 ± 0.10 cm³ and the pipette volume is 25.0 ± 0.06 cm³. Calculate the percentage uncertainty in the iron(II) concentration and write the result with its absolute uncertainty.",
+      "steps": [
+        "Percentage uncertainties: manganate(VII) concentration 0.0002 ÷ 0.0200 × 100 = 1.0%; titre 0.10 ÷ 23.40 × 100 = 0.43%; pipette 0.06 ÷ 25.0 × 100 = 0.24%.",
+        "The result is found by multiplying and dividing, so the percentage uncertainties are added: 1.0 + 0.43 + 0.24 = 1.67%. The factor 5 is exact.",
+        "Absolute uncertainty = 1.67% of 0.0936 = 0.0016 mol dm⁻³.",
+        "Result: [Fe²⁺] = 0.0936 ± 0.0016 mol dm⁻³. The largest contribution comes from the concentration of the titrant, so improving the burette or pipette would give little benefit."
+      ],
+      "answer": "[Fe²⁺] = 0.0936 ± 0.0016 mol dm⁻³ (1.7%)"
+    },
+    {
+      "title": "Percentage error compared with the total uncertainty",
+      "problem": "A student finds the enthalpy change of combustion of ethanol as −720 kJ mol⁻¹. The accepted value is −1367 kJ mol⁻¹, and the student calculates a total percentage uncertainty of 18%. Comment on the result.",
+      "steps": [
+        "Percentage error = |−720 − (−1367)| ÷ 1367 × 100 = 647 ÷ 1367 × 100 = 47.3%.",
+        "The percentage error (47%) is much larger than the total percentage uncertainty (18%), so measurement uncertainty alone cannot account for the difference.",
+        "There must be systematic errors. The experimental value is less exothermic than the accepted value, which is the direction expected for heat loss to the surroundings, heat absorbed by the calorimeter and incomplete combustion of the ethanol.",
+        "Improvements should be targeted at these: insulation or a draught shield and lid, and a supply of air for complete combustion."
+      ],
+      "answer": "Percentage error 47.3%, greater than the 18% uncertainty, so systematic errors such as heat loss are the main cause"
+    }
+  ],
+  "practical": {
+    "title": "A plan for finding the concentration of iron(II) ions by titration with potassium manganate(VII)",
+    "steps": [
+      {
+        "do": "Weigh a clean, dry weighing bottle containing the iron(II) sulfate sample on a balance reading to 0.001 g. Tip the solid into a beaker and reweigh the bottle. Record both masses.",
+        "why": "Weighing by difference accounts for any solid left on the bottle, and the mass is known to ±0.002 g."
+      },
+      {
+        "do": "Add about 50 cm³ of dilute sulfuric acid to the beaker and stir until the solid has dissolved. Transfer the solution to a 250.0 cm³ volumetric flask with a funnel, rinse the beaker and funnel into the flask, add water to the mark and invert the flask several times.",
+        "why": "Dilute acid helps to prevent the iron(II) from being oxidised by air and from hydrolysing, and rinsing ensures that all of the iron(II) is in the flask. Inverting gives a uniform concentration."
+      },
+      {
+        "do": "Rinse a 25.0 cm³ pipette with the iron(II) solution and use it to transfer 25.0 cm³ to a conical flask. Add about 20 cm³ of dilute sulfuric acid (an excess).",
+        "why": "Rinsing prevents dilution of the solution. The excess acid provides the H⁺ ions needed for MnO₄⁻ to be reduced to Mn²⁺, and prevents the formation of brown MnO₂."
+      },
+      {
+        "do": "Rinse the burette with the 0.0200 mol dm⁻³ potassium manganate(VII) solution, fill it, run some through the tip to remove air bubbles and record the initial reading at the top of the meniscus.",
+        "why": "Rinsing avoids dilution and air bubbles would lead to an incorrect reading. The solution is dark purple, so the bottom of the meniscus cannot be seen clearly."
+      },
+      {
+        "do": "Titrate the contents of the conical flask, swirling continuously. Do a rough titration first, then repeat, adding the manganate(VII) drop by drop as the end point is approached.",
+        "why": "The rough titration finds the approximate end point so that the accurate titration can be done carefully, and swirling mixes the solutions. Dropwise addition near the end point avoids overshooting."
+      },
+      {
+        "do": "Stop at the first permanent pale pink colour that lasts for about 30 seconds. Record the final burette reading to ±0.05 cm³ and repeat until two or more titres agree within 0.10 cm³.",
+        "why": "Manganate(VII) is self-indicating, so the first excess gives the colour. Concordant results show that the random error is small enough for a reliable mean."
+      },
+      {
+        "do": "Calculate the mean of the concordant titres, then use n(Fe²⁺) = 5 × n(MnO₄⁻) to find the amount and concentration of iron(II). Calculate the percentage uncertainty from the burette, pipette and the other measurements.",
+        "why": "The 1 : 5 mole ratio comes from the balanced equation. The percentage uncertainty shows how reliable the result is and which measurement limits it."
+      },
+      {
+        "do": "Wear eye protection and gloves. Wipe up any spills of the potassium manganate(VII) or the acid immediately and dispose of the final solutions as directed.",
+        "why": "Dilute sulfuric acid is an irritant and potassium manganate(VII) is an oxidising agent that stains skin and clothing."
+      }
+    ]
+  },
+  "mistakes": [
+    "Writing 'human error' or 'the equipment was not accurate' as an evaluation point. → Name the specific error and its effect, such as 'heat was lost to the surroundings, so the temperature rise was too small'. Compare percentage uncertainties to say which measurement was least reliable.",
+    "Forgetting that a titre is a difference of two readings, and giving an uncertainty of ±0.05 cm³. → Two readings each ±0.05 cm³ give a titre uncertainty of ±0.10 cm³, because absolute uncertainties are added when subtracting.",
+    "Adding absolute uncertainties when multiplying and dividing. → For multiplication and division add the percentage uncertainties. Only for addition and subtraction do you add absolute uncertainties.",
+    "Including the rough titre, or a titre that is not concordant, in the mean. → Calculate the mean from titres that agree within 0.10 cm³, and leave out the rough titre and any anomalous result, saying why.",
+    "Suggesting 'repeat the experiment' to deal with a systematic error such as heat loss. → Repeating only reduces random error. A systematic error needs a change to the method, such as insulating the calorimeter.",
+    "Plotting a graph that does not give a straight line and then drawing a line through the points anyway. → Rearrange the equation to y = mx + c first (such as ln k against 1/T or log₁₀ rate against log₁₀[X]). Include the units of the gradient and show the triangle on the line."
+  ],
+  "glossary": [
+    {
+      "term": "independent variable",
+      "definition": "The variable that is deliberately changed in an investigation.",
+      "markScheme": "Name the variable, the range of values and the interval, for example 'temperature from 20 to 60 °C in 10 °C steps'."
+    },
+    {
+      "term": "control variable",
+      "definition": "A variable that could affect the result and is kept constant so that only the independent variable changes.",
+      "markScheme": "Say how it is kept constant, with a quantity: 'use 10.0 cm³ of 0.050 mol dm⁻³ solution from a pipette in every run'."
+    },
+    {
+      "term": "percentage uncertainty",
+      "definition": "The absolute uncertainty of a measurement divided by the measured value, multiplied by 100.",
+      "markScheme": "Give the formula and show the substitution. Add the percentage uncertainties when quantities are multiplied or divided."
+    },
+    {
+      "term": "percentage error",
+      "definition": "The difference between the experimental and the accepted value divided by the accepted value, multiplied by 100.",
+      "markScheme": "Use the size of the difference (no sign) divided by the accepted value. Compare with the total uncertainty to judge whether systematic errors are significant."
+    },
+    {
+      "term": "systematic error",
+      "definition": "An error that shifts all of the results in the same direction, for example from heat loss, and is not reduced by repeating the experiment.",
+      "markScheme": "Name the cause and say which way it shifts the result. Distinguish it from random error, which scatters the results and is reduced by averaging."
+    },
+    {
+      "term": "concordant results",
+      "definition": "Repeat titres that agree with each other to within a stated small amount, usually 0.10 cm³.",
+      "markScheme": "Say that the titres are within 0.10 cm³ of each other and that the mean of only the concordant titres is used."
+    }
+  ],
+  "questions": [
+    {
+      "id": "a2-practical-planning-analysis-01",
+      "type": "mcq",
+      "q": "A student investigates how temperature affects the time taken for a cross under a flask to disappear when sodium thiosulfate solution reacts with hydrochloric acid. Which is the dependent variable?",
+      "options": [
+        "The temperature of the mixture",
+        "The time taken for the cross to disappear",
+        "The volume of sodium thiosulfate solution",
+        "The concentration of the hydrochloric acid"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "practical",
+      "why": "The dependent variable is the one that is measured to see the effect of changing the independent variable, here the time for the cross to disappear. The temperature is the independent variable, and the volume of thiosulfate and the concentration of the acid are control variables that must be kept constant."
+    },
+    {
+      "id": "a2-practical-planning-analysis-02",
+      "type": "mcq",
+      "q": "A student needs to measure exactly 25.0 cm³ of a solution for a titration. The uncertainties of the apparatus available are: 25 cm³ measuring cylinder ±0.5 cm³; 100 cm³ beaker graduations ±5 cm³; 50 cm³ burette ±0.05 cm³ per reading; 25.0 cm³ bulb pipette ±0.06 cm³. Which apparatus gives the smallest percentage uncertainty?",
+      "options": [
+        "The 25 cm³ measuring cylinder",
+        "The 100 cm³ beaker",
+        "The 50 cm³ burette",
+        "The 25.0 cm³ bulb pipette"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The pipette has a percentage uncertainty of 0.06 ÷ 25.0 × 100 = 0.24%. A burette used to deliver 25 cm³ is read twice, so its uncertainty is ±0.10 cm³ (0.40%), the cylinder gives 2.0% and the beaker 20%. The burette looks precise because each reading is ±0.05 cm³, but it needs two readings."
+    },
+    {
+      "id": "a2-practical-planning-analysis-03",
+      "type": "mcq",
+      "q": "A student's experimental value differs from the accepted value by 4.0%. The student calculates that the total percentage uncertainty from the measuring instruments is ±6.0%. Which conclusion is best supported?",
+      "options": [
+        "The difference from the accepted value could be explained by the uncertainties in the measurements alone",
+        "The experiment contained a significant systematic error",
+        "The experiment is invalid because the uncertainty is larger than the error",
+        "The accepted value must be incorrect"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "When the percentage error is smaller than the total percentage uncertainty, the measurement uncertainties are enough to account for the difference, so no further source of error needs to be invoked. A significant systematic error is suggested only when the percentage error is larger than the total uncertainty."
+    },
+    {
+      "id": "a2-practical-planning-analysis-04",
+      "type": "mcq",
+      "q": "A student measures the initial rate of a reaction at several different concentrations of X, with all other conditions constant, and wants to find the order of reaction with respect to X from a straight-line graph. Which graph should be plotted?",
+      "options": [
+        "Rate against [X]",
+        "1 ÷ rate against [X]",
+        "log₁₀ rate against log₁₀ [X]",
+        "[X] against time"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Taking logs of rate = k[X]ⁿ gives log₁₀ rate = n log₁₀[X] + log₁₀ k, which is a straight line whose gradient is the order n. A graph of rate against [X] is a straight line only for first order, so its shape depends on the answer that is being sought, and a concentration-time graph does not give the order directly."
+    },
+    {
+      "id": "a2-practical-planning-analysis-05",
+      "type": "mcq",
+      "q": "A student times the disappearance of a cross four times at 40 °C and records 12.3 s, 12.5 s, 15.9 s and 12.4 s. Which is the best way to deal with these results?",
+      "options": [
+        "Calculate the mean of all four results",
+        "Identify 15.9 s as anomalous, repeat the measurement if possible, and use the mean of the three consistent results",
+        "Discard the largest value without comment and use the mean of the others",
+        "Use the median of the four results because it is always the most accurate"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "A result that is much further from the others than their scatter should be identified as anomalous, ideally repeated, and excluded from the mean with a stated reason. Including it distorts the mean, and discarding it silently gives no justification. The median is not 'always the most accurate'."
+    },
+    {
+      "id": "a2-practical-planning-analysis-06",
+      "type": "numeric",
+      "q": "A student carries out four titrations and records titres of 24.10 cm³ (rough), 23.35 cm³, 23.40 cm³ and 23.45 cm³. Titres are concordant if they are within 0.10 cm³ of each other. Calculate the mean titre that should be used in the calculation, to 2 decimal places.",
+      "answer": 23.4,
+      "unit": "cm³",
+      "units": [
+        "cm3",
+        "ml"
+      ],
+      "tolerance": 0.01,
+      "sf": 4,
+      "working": [
+        "The rough titre (24.10) is not used",
+        "23.35, 23.40 and 23.45 are all within 0.10 cm³ of each other, so they are concordant",
+        "Mean = (23.35 + 23.40 + 23.45) ÷ 3 = 23.40 cm³"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Exclude the rough titre.",
+        "Check which of the remaining titres agree within 0.10 cm³."
+      ],
+      "why": "The rough titre is only a guide to the end point, and it differs from the others by far more than 0.10 cm³. The mean of the three concordant titres is 23.40 cm³."
+    },
+    {
+      "id": "a2-practical-planning-analysis-07",
+      "type": "numeric",
+      "q": "The initial reading on a burette is 0.00 cm³ and the final reading is 23.40 cm³. Each reading has an uncertainty of ±0.05 cm³. Calculate the percentage uncertainty in the titre, to 2 significant figures.",
+      "answer": 0.4273504,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Titre = 23.40 − 0.00 = 23.40 cm³",
+        "Absolute uncertainty = 0.05 + 0.05 = ±0.10 cm³ (two readings)",
+        "Percentage uncertainty = 0.10 ÷ 23.40 × 100 = 0.43%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "A titre is found from two readings, so how many uncertainties are involved?",
+        "Percentage uncertainty = absolute uncertainty ÷ measured value × 100."
+      ],
+      "why": "Two burette readings were needed, so the absolute uncertainty in the titre is ±0.10 cm³, which is 0.43% of 23.40 cm³. Using ±0.05 cm³ would give half of this value."
+    },
+    {
+      "id": "a2-practical-planning-analysis-08",
+      "type": "numeric",
+      "q": "A student measures the enthalpy change of combustion of ethanol as −720 kJ mol⁻¹. The accepted value is −1367 kJ mol⁻¹. Calculate the percentage error in the student's value, to 3 significant figures.",
+      "answer": 47.33,
+      "unit": "%",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Difference = |−720 − (−1367)| = 647 kJ mol⁻¹",
+        "Percentage error = 647 ÷ 1367 × 100",
+        "Percentage error = 47.3%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Divide by the accepted value, not the experimental value.",
+        "Give the size of the error without a sign."
+      ],
+      "why": "Percentage error is the size of the difference divided by the accepted value, 647 ÷ 1367 × 100 = 47.3%. Dividing by the experimental value instead gives 89.9%, which is a frequent slip."
+    },
+    {
+      "id": "a2-practical-planning-analysis-09",
+      "type": "numeric",
+      "q": "In a calorimetry experiment the enthalpy change of combustion of ethanol is calculated from q = m × c × ΔT, divided by the amount of ethanol burned. The measurements were: 500 cm³ of water measured in a measuring cylinder with an uncertainty of ±5 cm³; temperature readings of 21.0 °C and 27.0 °C, each ±0.5 °C; and the mass of ethanol burned found as the difference between two balance readings of 112.402 g and 111.592 g, each ±0.001 g. Calculate the total percentage uncertainty in the enthalpy change. Treat the specific heat capacity of water, its density and the Mr of ethanol as exact, and give your answer to 3 significant figures.",
+      "answer": 17.9136,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Water volume: 5 ÷ 500 × 100 = 1.0%",
+        "Temperature rise: ΔT = 6.0 °C with an absolute uncertainty of 0.5 + 0.5 = ±1.0 °C; percentage uncertainty = 1.0 ÷ 6.0 × 100 = 16.7%",
+        "Mass of ethanol burned = 112.402 − 111.592 = 0.810 g with an uncertainty of ±0.002 g; percentage uncertainty = 0.002 ÷ 0.810 × 100 = 0.25%",
+        "The result is found by multiplying and dividing, so add the percentages: 1.0 + 16.7 + 0.25 = 17.9%"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Work out the uncertainty of each of the three measured quantities first.",
+        "Temperature change and mass burned are each differences of two readings, so add the absolute uncertainties before converting to a percentage.",
+        "Add the three percentage uncertainties."
+      ],
+      "why": "The temperature rise dominates: 6.0 °C with an uncertainty of ±1.0 °C is 16.7% uncertain, far more than the water volume (1.0%) and the mass (0.25%). Using ±0.5 °C for ΔT instead of ±1.0 °C would give a total of about 9.6% and underestimate the uncertainty."
+    },
+    {
+      "id": "a2-practical-planning-analysis-10",
+      "type": "short",
+      "q": "Plan an investigation into how temperature affects the rate of the reaction between aqueous sodium thiosulfate and dilute hydrochloric acid, using the time taken for a cross under the flask to disappear. Identify the independent and dependent variables, state two variables to be controlled and how, outline the method and give one hazard with a precaution.",
+      "marks": 5,
+      "points": [
+        {
+          "text": "Independent variable: temperature, with at least five values over a suitable range (for example 20 to 60 °C).",
+          "any": [
+            "independent",
+            "temperature",
+            "five",
+            "20",
+            "range"
+          ]
+        },
+        {
+          "text": "Dependent variable: the time for the cross to disappear (rate is proportional to 1 ÷ t).",
+          "any": [
+            "dependent",
+            "time taken",
+            "time for the cross",
+            "1/t",
+            "1 ÷ t",
+            "cross to disappear"
+          ]
+        },
+        {
+          "text": "Control variables with quantities: the same volume and concentration of thiosulfate and acid (for example 10.0 cm³ of each from measuring apparatus) and the same flask, cross and observer.",
+          "any": [
+            "same volume",
+            "same concentration",
+            "same flask",
+            "same cross",
+            "control",
+            "kept constant",
+            "10.0 cm³"
+          ]
+        },
+        {
+          "text": "Method: bring each solution to the required temperature in a water bath before mixing, mix, start the timer, view from above and record the time when the cross disappears; measure the temperature; repeat each temperature.",
+          "any": [
+            "water bath",
+            "before mixing",
+            "start the timer",
+            "stopwatch",
+            "repeat",
+            "thermometer",
+            "equilibrat"
+          ]
+        },
+        {
+          "text": "Hazard and precaution: sulfur dioxide is formed (toxic, irritant), so use dilute solutions in a well-ventilated room or fume cupboard and wear eye protection.",
+          "any": [
+            "sulfur dioxide",
+            "toxic",
+            "fume cupboard",
+            "ventilated",
+            "eye protection",
+            "goggles",
+            "irritant"
+          ]
+        }
+      ],
+      "model": "The independent variable is the temperature, which is varied at five values from 20 to 60 °C in a water bath. The dependent variable is the time taken for the cross to disappear, since the rate is proportional to 1 ÷ t. The same volume and concentration of each solution (for example 10.0 cm³ from a measuring cylinder or pipette) and the same flask, cross and observer are used in every run. Each solution is brought to the required temperature in the water bath before mixing, the temperature is measured with a thermometer, and the timer is started on mixing and stopped when the cross is no longer visible from above. Each temperature is repeated. Sulfur dioxide is formed, which is toxic, so the experiment is done in a well-ventilated room or fume cupboard with eye protection, and the flasks are rinsed after use.",
+      "command": "plan",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "A planning answer needs named variables, quantities for the controls, how the independent variable is set and measured, how timing is done, repeats and a specific hazard linked to the chemical. 'Keep everything else the same' earns no credit."
+    },
+    {
+      "id": "a2-practical-planning-analysis-11",
+      "type": "short",
+      "q": "A student determines the enthalpy change of combustion of ethanol by heating water in a copper can with a spirit burner. The result is −720 kJ mol⁻¹, whereas the accepted value is −1367 kJ mol⁻¹. The total percentage uncertainty of the measurements is 18%. Evaluate the result and suggest two improvements to the experiment, each with a reason.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The percentage error (about 47%) is much greater than the total percentage uncertainty (18%), so the difference cannot be explained by the measurement uncertainties; there are significant systematic errors.",
+          "any": [
+            "47",
+            "greater than",
+            "larger than",
+            "systematic",
+            "cannot be explained",
+            "more than the uncertainty"
+          ]
+        },
+        {
+          "text": "Improvement 1 with reason: reduce heat loss (for example with a lid and draught shield around the can, or by plotting a cooling curve), because heat lost to the surroundings makes the temperature rise too small.",
+          "any": [
+            "heat loss",
+            "lid",
+            "draught",
+            "insulat",
+            "shield",
+            "cooling curve",
+            "surroundings"
+          ]
+        },
+        {
+          "text": "Improvement 2 with reason: for example ensure complete combustion (a better air supply or burner), because incomplete combustion releases less energy; or use a larger temperature rise, because the thermometer uncertainty is the largest contribution.",
+          "any": [
+            "complete combustion",
+            "incomplete",
+            "air supply",
+            "larger temperature rise",
+            "more precise thermometer",
+            "finer divisions",
+            "soot"
+          ]
+        }
+      ],
+      "model": "The percentage error is about 47%, which is much greater than the 18% total uncertainty, so the measurement uncertainties alone cannot account for it and there must be systematic errors. The experimental value is less exothermic than the accepted value, which is consistent with heat being lost to the surroundings, so a lid and draught shield around the can (or a cooling-curve correction) would reduce the loss and make the temperature rise closer to its true value. Incomplete combustion of the ethanol, indicated by soot on the can, would also release less energy than complete combustion, so improving the air supply to the burner would help.",
+      "command": "evaluate",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The first mark is for comparing the percentage error with the uncertainty. Each improvement must target a named weakness and say how it would affect the result. 'Use more accurate equipment' or 'repeat the experiment' earns no marks because neither reduces a systematic error."
+    }
+  ]
+}

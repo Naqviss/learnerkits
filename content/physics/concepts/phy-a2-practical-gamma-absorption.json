@@ -1,0 +1,410 @@
+{
+  "id": "phy-a2-practical-gamma-absorption",
+  "title": "Core practical: absorption of gamma radiation",
+  "level": "a2",
+  "summary": "Measure how a GM tube count rate falls with the thickness of an absorber, correct for background, plot ln C against thickness to find the absorption coefficient and half-value thickness, and handle sealed sources safely.",
+  "sections": [
+    {
+      "heading": "How gamma rays are absorbed",
+      "body": "Alpha and beta particles lose energy continuously along their path and so have a range: a sheet of paper stops alpha particles and a few millimetres of aluminium stop beta particles. Gamma rays behave differently. A gamma photon interacts with matter in one event, such as being absorbed in a photoelectric interaction, scattered by an electron (Compton scattering), or, above about 1 MeV, creating an electron–positron pair. A photon that has not interacted continues unchanged. So gamma radiation has no definite range: an absorber reduces the intensity but never stops it entirely.\n\nEach photon has the same chance of interacting in each thin slice of the absorber. A fixed fraction of the photons is therefore removed from the beam by each equal thickness, and the intensity falls exponentially:\n\n**I = I₀ exp(−μ x)**\n\nwhere I₀ is the intensity with no absorber, x is the thickness, and μ is the **linear absorption (attenuation) coefficient** of the material for gamma rays of that energy, in cm⁻¹ or m⁻¹. A large μ means strong absorption. Dense materials containing atoms of high atomic number, such as lead, have a large μ. The count rate of a Geiger–Müller (GM) tube is proportional to the intensity of the beam, so the same equation holds for the corrected count rate C.\n\nThe **half-value thickness** x½ is the thickness that reduces the intensity to half its value. Setting I = I₀ ÷ 2 gives x½ = ln 2 ÷ μ = 0.693 ÷ μ. Each further half-value thickness halves the intensity again: 1 half-value thickness gives 50%, 2 give 25% and 3 give 12.5%."
+    },
+    {
+      "heading": "Apparatus and method",
+      "body": "A sealed gamma source (such as cobalt-60) is mounted in a holder at a fixed distance from a GM tube connected to a counter (a scaler) that is switched on for a measured time. Absorbers are sheets or blocks of metal, such as lead (stacked as needed to build up a large thickness), placed in a fixed position between the source and the tube. The thickness of each sheet is measured with a micrometer or calipers, and a stack of sheets gives a total thickness that is the sum of the thicknesses.\n\nFirst, with the source removed to another room or into its box, measure the background count for a long time, such as 10 minutes, and find the count rate. Then, with the source in position, take a count for a fixed time with no absorber, and then for each thickness, making at least six different thicknesses over a range from 0 to about four half-value thicknesses. Count for long enough for each reading to have at least 1000 counts if possible, which may mean longer times for the thickest absorbers. Repeat a count where the result looks unusual.\n\nThe independent variable is the thickness x, and the dependent variable is the count rate. The control variables are the source, the distance from the source to the tube, the position of the absorber, the type of absorber and the counting time (or the use of count rates), and the background corrections."
+    },
+    {
+      "heading": "Background and the random uncertainty in counts",
+      "body": "A GM tube registers a count even with no source nearby. This **background radiation** comes from cosmic rays, radon gas in the air, rocks and building materials, and so on. It must be measured over a long period and the background rate subtracted from every reading to give the corrected count rate C = measured rate − background rate. A background of about 25 counts per minute is typical in a classroom.\n\nRadioactive decay is random, so repeated counts of the same source over the same time vary even though the conditions are identical. If N counts are recorded, the uncertainty is approximately √N, so the percentage uncertainty is 100 ÷ √N. A count of 100 has an uncertainty of 10%, and one of 10 000 has 1%. To halve the percentage uncertainty, collect four times as many counts, which means counting four times as long. This is why thick absorbers, which give low count rates, need longer counting times.\n\nWhen the background is subtracted, the absolute uncertainties add, since a difference is being taken. If 1860 counts are recorded with the absorber in two minutes and 52 counts for the background in two minutes, the corrected rate is (1860 − 52) ÷ 2 = 904 min⁻¹, with an uncertainty of (√1860 + √52) ÷ 2 = 25 min⁻¹, which is 2.8%. The percentage uncertainty becomes larger as the corrected count rate gets closer to the background."
+    },
+    {
+      "heading": "Finding the absorption coefficient",
+      "body": "Taking natural logarithms of C = C₀ exp(−μ x) gives\n\n**ln C = ln C₀ − μ x**\n\nso a graph of ln C (vertical) against x (horizontal) is a straight line with a gradient of −μ and an intercept ln C₀. Calculate ln C using the corrected rate, in the same unit for every point. The error bar on each ln C point is the fractional uncertainty in C, ΔC ÷ C, which is longer for the points at large thicknesses, where the count is small. Draw the line of best fit and a worst-acceptable line, and find the gradient with a large triangle. Then μ = −gradient, the half-value thickness is x½ = 0.693 ÷ μ, and the uncertainty in the gradient is the uncertainty in μ.\n\nFor example, if corrected count rates are 1300 min⁻¹ at x = 0 and 180 min⁻¹ at x = 3.0 cm, the gradient is (ln 180 − ln 1300) ÷ 3.0 = −0.659 cm⁻¹, so μ = 0.659 cm⁻¹ and x½ = 1.05 cm. The value of μ can then be used to find the thickness for a given reduction: to cut the count rate to 5% of the original, x = ln 20 ÷ μ = 4.5 cm.\n\nA straight line on the ln graph shows that the absorption is exponential. If the points curve, the cause may be scattered radiation reaching the tube, the geometry changing as the absorber is added, or the tube's dead time at high count rates."
+    },
+    {
+      "heading": "Errors, improvements and safety",
+      "body": "The main experimental problem is scattered radiation. Gamma photons scattered by the absorber into the tube are still counted, so the measured count rate falls less quickly than for a narrow, well-collimated beam, and μ is too small. Place the absorber close to the source, keep the tube small and a reasonable distance away, and surround the source with a lead collimator if possible. Keep the geometry constant, so the same distance from source to tube each time. Check that the absorber sheets are uniform, with no gaps or air layers between them. A GM tube cannot count two photons that arrive within a short dead time, so at very high count rates the measured count is too low.\n\nRadiation safety is the main concern. Radiation can damage cells, and the aim is to keep the dose as low as reasonably practicable using three controls. **Time:** keep the source out of its box for as short a time as possible. **Distance:** never touch the source; handle it with tongs or a handling tool by its handle, hold it at arm's length, never point it at anybody and use the greatest distance that gives enough counts, since the dose falls with the square of the distance. **Shielding:** return the source to its lead-lined container as soon as the readings are done and keep it in a locked store. Follow the school's rules, and record its use. Wash your hands after handling lead sheets because lead is toxic. The tube operates at a high voltage, so do not touch its connectors, and its thin window is fragile."
+    }
+  ],
+  "worked": [
+    {
+      "title": "The absorption coefficient and half-value thickness",
+      "problem": "The corrected count rate from a gamma source is 1300 min⁻¹ with no absorber and 180 min⁻¹ behind a 3.0 cm thickness of lead. Calculate the linear absorption coefficient and the half-value thickness.",
+      "steps": [
+        "C = C₀ exp(−μ x), so ln(C₀ ÷ C) = μ x",
+        "μ = ln(1300 ÷ 180) ÷ 3.0 = 1.977 ÷ 3.0",
+        "μ = 0.659 cm⁻¹",
+        "x½ = ln 2 ÷ μ = 0.693 ÷ 0.659 = 1.05 cm"
+      ],
+      "answer": "μ = 0.66 cm⁻¹ and x½ = 1.05 cm"
+    },
+    {
+      "title": "Correcting for background, with the uncertainty",
+      "problem": "With an absorber in place, a GM tube registers 1860 counts in 2.0 minutes. The background is 52 counts in 2.0 minutes. Calculate the corrected count rate and its percentage uncertainty, taking the uncertainty in a count N to be √N and adding the uncertainties of the two counts.",
+      "steps": [
+        "Corrected counts = 1860 − 52 = 1808, so the corrected rate = 1808 ÷ 2.0 = 904 min⁻¹",
+        "Uncertainty in the counts: √1860 + √52 = 43.1 + 7.2 = 50.3",
+        "Uncertainty in the rate = 50.3 ÷ 2.0 = 25.2 min⁻¹",
+        "Percentage uncertainty = 25.2 ÷ 904 × 100 = 2.8%"
+      ],
+      "answer": "904 ± 25 min⁻¹ (2.8%)"
+    }
+  ],
+  "mistakes": [
+    "Plotting the measured count rate, without removing background, against thickness. → Subtract the background rate from every reading first. Without it the ln graph curves at large thickness where the background is a large part of the reading.",
+    "Gamma radiation is stopped by a thick enough absorber, like beta radiation. → Gamma absorption is exponential, with no definite range. Each half-value thickness halves the intensity, but it never reaches exactly zero.",
+    "The gradient of the ln C against x graph is μ. → The gradient is −μ, since the line slopes downwards. μ is the magnitude of the gradient, and it has the units of inverse thickness.",
+    "A count of 400 has an uncertainty of 400. → The random uncertainty in a count N is √N. For N = 400 it is 20, which is 5%. To halve the percentage uncertainty, collect four times as many counts.",
+    "The half-value thickness is the thickness that absorbs half of the source's activity. → It is the thickness of absorber that reduces the intensity (or the corrected count rate) of the radiation passing through to half, and it is ln 2 ÷ μ."
+  ],
+  "glossary": [
+    {
+      "term": "background radiation",
+      "definition": "Ionising radiation always present in the environment, from cosmic rays, radon, rocks and other sources, which causes counts even without a source.",
+      "markScheme": "Mention radiation that is present without the source and name at least one source such as cosmic rays or rocks. Say that it is subtracted."
+    },
+    {
+      "term": "linear absorption coefficient (μ)",
+      "definition": "The constant in I = I₀ exp(−μ x): the fraction of the beam absorbed per unit thickness, with the unit cm⁻¹ or m⁻¹.",
+      "markScheme": "Give I = I₀ exp(−μ x) with μ defined and its unit as inverse length. Saying that it is \"how much absorbs\" without the equation is too vague."
+    },
+    {
+      "term": "half-value thickness",
+      "definition": "The thickness of absorber that reduces the intensity of the radiation passing through it to half its original value: x½ = ln 2 ÷ μ.",
+      "markScheme": "\"Reduces the intensity (or corrected count rate) to half\" for the given material, and quote 0.693 ÷ μ."
+    },
+    {
+      "term": "dead time",
+      "definition": "The short time after each count during which a GM tube cannot register another particle, so the measured count rate is too low at high rates.",
+      "markScheme": "Say that the tube cannot detect a second photon immediately after one, which makes the count too low at a high rate."
+    },
+    {
+      "term": "random uncertainty in a count",
+      "definition": "The uncertainty in a number of counts N from a random process, approximately √N, so the percentage uncertainty is 100 ÷ √N.",
+      "markScheme": "Give √N and say that more counts reduce the percentage uncertainty. Four times the counts halves it."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the absorption of gamma radiation by lead to find μ and the half-value thickness",
+    "steps": [
+      {
+        "do": "Set up a GM tube connected to a counter, and a clamp holding a sealed gamma source in a holder a fixed distance from the tube (for example 10 cm). Mark the position of the source and of the absorber holder on the bench. Switch on the counter and leave the source in its lead-lined box at least 1 m away.",
+        "why": "A fixed geometry keeps the number of photons reaching the tube the same, so the only change is the thickness of lead. Keeping the source away at the start allows the background to be measured."
+      },
+      {
+        "do": "Measure the background count over 10 minutes with the source in its box and far from the tube. Calculate the background rate in counts per minute.",
+        "why": "Background radiation is present in every reading. A long count gives a small percentage uncertainty in the background."
+      },
+      {
+        "do": "Measure the thickness of each lead sheet with a micrometer at several places. Put the source in its holder using tongs. With no lead present, count for 1 minute, and repeat this twice more.",
+        "why": "The count with no absorber gives C₀. Repeating shows the random variation, and a micrometer gives the thickness with a small percentage uncertainty."
+      },
+      {
+        "do": "Put lead sheets or blocks, stacked as needed, between the source and the tube to give at least six thicknesses from 0.5 cm to about 4 cm. At each thickness count for 1 minute, or for longer when the rate is low, so that each count is at least 1000 if possible. Record the counts and times.",
+        "why": "A wide range, about four half-value thicknesses, gives a reliable gradient, and more counts reduce the random uncertainty, which is 100 ÷ √N as a percentage."
+      },
+      {
+        "do": "Return the source to its box as soon as the last reading has been taken. Do not point the source at anyone, and never hold it with your hands.",
+        "why": "The dose is reduced by minimum time, maximum distance and shielding."
+      },
+      {
+        "do": "Calculate the count rate in counts per minute for each thickness, and subtract the background rate to give the corrected count rate C.",
+        "why": "The background adds equally to each reading and must be removed before the exponential law is tested."
+      },
+      {
+        "do": "Calculate ln C for each point and plot ln C (vertical) against thickness x (horizontal). Add error bars of ΔC ÷ C using √N for the uncertainty in each count and add the uncertainty in the background. Draw the line of best fit and a worst-acceptable line.",
+        "why": "C = C₀ exp(−μ x) means that the graph of ln C against x is a straight line. The error bars are longest at large thicknesses, where the counts are small."
+      },
+      {
+        "do": "Find the gradient with a large triangle. Calculate μ = −gradient, the half-value thickness x½ = 0.693 ÷ μ, and the percentage uncertainty in μ from the two lines.",
+        "why": "The gradient is −μ, and the half-value thickness is the thickness that halves the count rate."
+      },
+      {
+        "do": "Evaluate: check whether the line is straight (exponential absorption), compare x½ with a data-book value if you have one, and note sources of error: scattered radiation reaching the tube, changes in geometry, the tube's dead time at high rates, and variations in background.",
+        "why": "Scattered photons would make the measured transmission too high, and the results should be judged against the uncertainty."
+      },
+      {
+        "do": "Handle the lead sheets carefully, wash your hands after touching them, and do not touch the high-voltage connectors on the GM tube. Follow your school's radiation safety rules, and return the source to secure storage after the experiment.",
+        "why": "Lead is toxic and the tube operates at several hundred volts."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-a2-practical-gamma-absorption-01",
+      "type": "mcq",
+      "q": "Why must the background count rate be measured and subtracted in this experiment?",
+      "options": [
+        "The source emits some radiation in all directions, so some of it is never detected by the tube",
+        "The tube counts cosmic rays, rocks and the air even when the source is absent, which adds to every reading",
+        "The GM tube counts more slowly at high count rates, so a correction is needed for the dead time",
+        "The absorber itself becomes radioactive when it absorbs gamma rays and then emits its own radiation"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Background radiation is always present and adds to every count, so it must be measured with the source removed and subtracted. The slower counting at high rates is dead time, which is a different effect, and absorbers do not become radioactive from absorbing gamma rays."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-02",
+      "type": "mcq",
+      "q": "The count recorded in a 2 minute period is 400, with a percentage uncertainty from the randomness of the decay. For what counting time would the percentage uncertainty be half as large, assuming the same count rate?",
+      "options": [
+        "4 minutes",
+        "1 minute",
+        "8 minutes",
+        "16 minutes"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The uncertainty in N counts is √N, and the percentage uncertainty is 100 ÷ √N. To halve it, N must be four times larger, so the counting time must be four times as long: 8 minutes. Doubling the time only reduces the percentage uncertainty by a factor of 1.41."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-03",
+      "type": "mcq",
+      "q": "The corrected count rate C of gamma radiation falls with the thickness x of lead as C = C₀ exp(−μ x). Which graph is a straight line with a gradient of −μ?",
+      "options": [
+        "ln C against x",
+        "lg C against x",
+        "C against x",
+        "ln C against ln x"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Taking natural logarithms gives ln C = ln C₀ − μ x. A graph of lg C against x is straight too, but its gradient is −0.434 μ. C against x is a curve."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-04",
+      "type": "numeric",
+      "q": "A GM tube registers a count rate of 960 min⁻¹ with an absorber between the source and the tube. The background count rate is 25 min⁻¹. Calculate the corrected count rate.",
+      "answer": 935,
+      "unit": "min⁻¹",
+      "units": [
+        "per minute",
+        "counts per minute",
+        "counts/min"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Corrected count rate = measured count rate − background count rate",
+        "= 960 − 25",
+        "= 935 min⁻¹"
+      ],
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract the background from the measured rate."
+      ],
+      "why": "The background count is present in every reading, so the corrected rate is found by subtraction. The result is in counts per minute."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-05",
+      "type": "numeric",
+      "q": "The linear absorption coefficient of lead for a certain gamma source is 0.66 cm⁻¹. Calculate the half-value thickness of lead for this radiation in cm. (ln 2 = 0.693)",
+      "answer": 1.050223000848402,
+      "unit": "cm",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "I = I₀ exp(−μ x), so at x½ the intensity is half: ½ = exp(−μ x½)",
+        "x½ = ln 2 ÷ μ = 0.693 ÷ 0.66",
+        "x½ = 1.05 cm"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Put I = I₀ ÷ 2 into the absorption equation.",
+        "Take natural logarithms of both sides."
+      ],
+      "why": "Setting the intensity to half gives x½ = ln 2 ÷ μ. Using 1 ÷ μ gives the thickness that reduces the intensity to 1 ÷ e (37%), not to a half."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-06",
+      "type": "numeric",
+      "q": "A GM tube counts 2500 radioactive decays in a 5.0 minute period. Calculate the percentage uncertainty in this count, taking the random uncertainty in a count N to be √N.",
+      "answer": 2.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Uncertainty in the count = √2500 = 50",
+        "Percentage uncertainty = 50 ÷ 2500 × 100",
+        "Percentage uncertainty = 2.0%"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The uncertainty in a count N is √N.",
+        "Express it as a percentage of the count."
+      ],
+      "why": "The random uncertainty in N counts is √N, so the percentage uncertainty is 100 ÷ √N = 100 ÷ 50 = 2.0%. The 5.0 minutes is not needed, because the percentage uncertainty in the rate equals that in the count."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-07",
+      "type": "numeric",
+      "q": "The linear absorption coefficient for lead and a gamma source is 0.66 cm⁻¹. Calculate the fraction of the corrected count rate that is transmitted by a 3.5 cm thickness of lead.",
+      "answer": 0.09926125155964566,
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "C ÷ C₀ = exp(−μ x)",
+        "C ÷ C₀ = exp(−0.66 × 3.5) = exp(−2.31)",
+        "C ÷ C₀ = 0.0993"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use C ÷ C₀ = exp(−μ x).",
+        "μ x has no unit."
+      ],
+      "why": "About one tenth is transmitted. Check by half-value thicknesses: 3.5 cm is 3.3 half-value thicknesses (1.05 cm each), and 0.5 raised to the power 3.3 is about 0.1. Forgetting the minus sign in the exponent would give a number greater than 1."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-08",
+      "type": "numeric",
+      "q": "A student measures the count rate for a gamma source with no absorber and with a 4.0 cm thickness of lead. The readings are 1325 min⁻¹ and 118 min⁻¹. The background count rate is 25 min⁻¹. Calculate the linear absorption coefficient of lead for this radiation in cm⁻¹.",
+      "answer": 0.6593800125740931,
+      "unit": "cm⁻¹",
+      "units": [
+        "cm-1",
+        "per cm"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Corrected count rates: 1325 − 25 = 1300 min⁻¹ and 118 − 25 = 93 min⁻¹",
+        "ln C = ln C₀ − μ x, so μ = ln(C₀ ÷ C) ÷ x",
+        "μ = ln(1300 ÷ 93) ÷ 4.0 = 2.638 ÷ 4.0",
+        "μ = 0.659 cm⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Correct both readings for background first.",
+        "Use μ = ln(C₀ ÷ C) ÷ x."
+      ],
+      "why": "The background must be subtracted from both readings before the ratio is taken. Using the uncorrected readings gives ln(1325 ÷ 118) ÷ 4.0 = 0.60 cm⁻¹, which is about 8% too small."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-09",
+      "type": "short",
+      "q": "Describe how to measure the linear absorption coefficient of lead for gamma radiation using a GM tube, a counter and lead sheets of different thicknesses.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Measure the background count rate, with the source removed, over a long time (such as 10 minutes).",
+          "any": [
+            "background",
+            "source removed",
+            "no source",
+            "source absent",
+            "source far away",
+            "without the source"
+          ]
+        },
+        {
+          "text": "With the source and tube fixed in position, measure the count in a fixed time for at least six different thicknesses of lead between them (including none), using a micrometer for the thickness.",
+          "any": [
+            "at least six",
+            "six thicknesses",
+            "fixed time",
+            "micrometer",
+            "fixed position",
+            "same distance",
+            "constant distance",
+            "fixed distance"
+          ]
+        },
+        {
+          "text": "Subtract the background rate from each reading to find the corrected count rate.",
+          "any": [
+            "subtract",
+            "corrected",
+            "minus the background",
+            "correct for background"
+          ]
+        },
+        {
+          "text": "Plot ln(corrected count rate) against thickness; the gradient is −μ.",
+          "any": [
+            "ln c",
+            "ln(",
+            "ln of",
+            "−μ",
+            "-μ",
+            "natural log"
+          ]
+        }
+      ],
+      "model": "Measure the background count rate with the source removed for a long time. Fix the source and the GM tube a constant distance apart and place lead sheets of known thickness between them, measuring the count in a fixed time for at least six thicknesses including zero. Subtract the background rate from each reading to give the corrected count rate C. Plot ln C against thickness x. The line is straight with a gradient of −μ, so μ is the magnitude of the gradient.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "The four marks are for the background, the fixed geometry with several thicknesses, the correction, and the ln graph with the gradient. Plotting the count rate against thickness would give a curve with no direct value of μ."
+    },
+    {
+      "id": "phy-a2-practical-gamma-absorption-10",
+      "type": "short",
+      "q": "Explain three precautions that should be taken when using a sealed gamma source in this experiment.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Handle the source with tongs or a handling tool, never with the fingers, and keep it at arm's length and pointing away from people: the dose falls rapidly with distance.",
+          "any": [
+            "tongs",
+            "forceps",
+            "handling tool",
+            "arm's length",
+            "never touch",
+            "pointed away",
+            "pointing away",
+            "not point"
+          ]
+        },
+        {
+          "text": "Keep the source out of its container for the shortest time, so the exposure time (and the dose) is as short as possible.",
+          "any": [
+            "shortest possible time",
+            "shortest time",
+            "minimum time",
+            "as little time",
+            "least time",
+            "as short as possible",
+            "short period"
+          ]
+        },
+        {
+          "text": "Keep the source in its lead-lined box when not in use and store it securely (shielding reduces the dose), and wash hands after handling lead.",
+          "any": [
+            "lead-lined",
+            "lead lined",
+            "its box",
+            "shielding",
+            "locked",
+            "stored securely"
+          ]
+        }
+      ],
+      "model": "Hold the source with tongs or a handling tool, at arm's length and pointing away from people, because the dose falls with the square of the distance. Keep it out of its box for the shortest possible time so that the exposure is small. Return it to its lead-lined container, which shields the radiation, as soon as the readings are finished, and store it securely. Wash hands after handling the lead sheets.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "Credit is given for a precaution with its reason: distance, time or shielding. \"Be careful\" is not enough."
+    }
+  ]
+}

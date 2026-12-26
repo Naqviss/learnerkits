@@ -1,0 +1,358 @@
+{
+  "id": "phy-a2-magnetic-fields-forces",
+  "title": "Magnetic fields, flux density and force on a conductor",
+  "level": "a2",
+  "summary": "Describe magnetic fields of magnets and currents, define flux density through F = BIL sin θ, and calculate the forces on and between current-carrying conductors.",
+  "sections": [
+    {
+      "heading": "Magnetic fields and field lines",
+      "body": "A **magnetic field** is a region in which a magnet, a current-carrying conductor or a moving charge experiences a force. Magnetic fields are produced by magnets and by electric currents, which are moving charges.\n\nA field is drawn with **field lines**, which follow these rules:\n\n- The direction of a line at any point is the direction of the force on a free north pole placed there. Outside a magnet the lines run from north to south.\n- The closer together the lines are, the stronger the field.\n- Field lines form closed loops (inside a magnet they continue from south to north) and never cross.\n\nA bar magnet has lines that spread out from the north pole and curve round to the south pole, and the field is strongest near the poles. Between the flat poles of a horseshoe magnet or two opposite poles close together, the lines are parallel and equally spaced in the middle, so the field is uniform there.\n\nThe strength of the field at a point is the **magnetic flux density** B (often just called the magnetic field strength). It is a vector measured in tesla, and it is defined by the force it produces on a current-carrying wire, as set out below."
+    },
+    {
+      "heading": "Fields produced by currents",
+      "body": "A current-carrying wire is surrounded by a magnetic field. For a long straight wire the field lines are concentric circles centred on the wire. The direction follows the **right-hand grip rule**: point the right thumb along the conventional current and the fingers curl in the direction of the field. At a distance r from a long straight wire carrying a current I, the flux density in air is\n\n**B = μ₀I ÷ (2πr)**\n\nwhere μ₀ is the permeability of free space, 4π × 10⁻⁷ T m A⁻¹ (equivalently H m⁻¹). The field is proportional to the current and inversely proportional to the distance. Five amps in a wire gives 1.0 × 10⁻⁵ T at 10 cm, which is about a fifth of the Earth's field.\n\nFor a flat circular coil of N turns and radius r, the field at the centre is B = μ₀NI ÷ (2r), and it is perpendicular to the plane of the coil. For a **long solenoid** with n turns per metre, the field inside is uniform and parallel to the axis, with\n\n**B = μ₀nI**\n\nOutside the solenoid the field is weak, like that of a bar magnet. The direction inside is given by the grip rule applied to the current in the turns: curl the fingers of the right hand in the direction the current goes round, and the thumb points along the field. Putting an iron core inside the solenoid increases the flux density by a large factor. These equations are usually given in the data of an exam, but you need to know how B depends on each quantity."
+    },
+    {
+      "heading": "The force on a current-carrying conductor",
+      "body": "A conductor carrying a current in a magnetic field experiences a force, because the moving charges in it feel a force. The size of the force on a straight length L of wire carrying a current I in a uniform field B is\n\n**F = BIL sin θ**\n\nwhere θ is the angle between the direction of the current and the direction of the field. The force is greatest, F = BIL, when the wire is at right angles to the field, and it is zero when the wire is parallel to the field.\n\nThe direction of the force is at right angles to both the field and the current. **Fleming's left-hand rule** gives it: hold the thumb, first finger and second finger of the left hand at right angles. The **F**irst finger points along the **F**ield, the se**C**ond finger along the **C**onventional current, and the thu**M**b shows the direction of the **M**otion (the force).\n\nThe equation also defines the **tesla**. One tesla is the magnetic flux density that produces a force of 1 newton on a wire 1 metre long carrying a current of 1 ampere at right angles to the field: 1 T = 1 N A⁻¹ m⁻¹. Rearranged, B = F ÷ (IL) when the wire is perpendicular to the field.\n\nBy the same reasoning, a single charge q moving at speed v at an angle θ to a field feels a force F = Bqv sin θ. This is the force that makes a charged particle follow a curved path, and it is the basis of the electric motor, the loudspeaker and the moving-coil meter."
+    },
+    {
+      "heading": "The force between two parallel current-carrying wires",
+      "body": "Two long parallel wires carrying currents I₁ and I₂ a distance d apart exert forces on each other. The first wire creates a field B₁ = μ₀I₁ ÷ (2πd) at the position of the second wire, directed at right angles to it. The second wire, carrying a current I₂ in this field, feels a force on a length L of F = B₁I₂L. So the force per unit length is\n\n**F ÷ L = μ₀I₁I₂ ÷ (2πd)**\n\nThe direction depends on the directions of the currents. **Wires with currents in the same direction attract each other; wires with currents in opposite directions repel.** You can show this by finding the field of one wire at the position of the other and applying Fleming's left-hand rule. By Newton's third law the forces on the two wires are equal in size and opposite in direction, even if the currents are different.\n\nWith 1 A in each of two wires 1 m apart, the force per metre is 2 × 10⁻⁷ N m⁻¹. This tiny force was once used to define the ampere. The definition now rests on the value of the elementary charge, but the physics of the force is unchanged. Heavy currents in nearby busbars or the wires of an electromagnet can produce large forces, which engineers must allow for."
+    },
+    {
+      "heading": "The current balance",
+      "body": "A **current balance** measures the force on a current-carrying wire in a magnetic field and uses it to find B. In one form, a pair of magnets with a gap between flat pole pieces sits on a top-pan balance. A rigid horizontal wire of length L is clamped so that it passes through the gap at right angles to the field.\n\nWhen a current I flows in the wire, the wire experiences a force BIL, vertically up or down by Fleming's left-hand rule. By Newton's third law the magnets feel an equal and opposite force, so the reading on the balance changes. If the reading changes by a mass Δm, the force is Δm × g, so\n\nBIL = Δm g and **B = Δm g ÷ (IL)**\n\nThe experiment is improved by taking readings at several currents and plotting Δm against I. The graph should be a straight line through the origin with a gradient of BL ÷ g, so B = gradient × g ÷ L. Taking the gradient averages the readings, and the line shows a zero error or non-linearity.\n\nSources of error include a field that is not uniform (it weakens near the edges of the poles, so the effective length is uncertain), a wire that is not exactly perpendicular to the field, heating of the wire if the current is large, and the resolution of the balance. Take readings quickly and keep the current low to reduce heating."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Force on a wire at an angle to the field",
+      "problem": "A straight wire of length 0.12 m carries a current of 3.5 A. It is placed in a uniform magnetic field of flux density 0.080 T at an angle of 40° to the field. Calculate the force on the wire.",
+      "steps": [
+        "F = BIL sin θ",
+        "F = 0.080 × 3.5 × 0.12 × sin 40°",
+        "F = 0.0336 × 0.6428",
+        "F = 0.0216 N"
+      ],
+      "answer": "0.0216 N"
+    },
+    {
+      "title": "Field of a solenoid, then force on a wire",
+      "problem": "A long solenoid of length 0.40 m has 800 turns and carries a current of 2.5 A. Calculate the flux density at its centre. A straight wire of length 0.050 m carrying 4.0 A is placed inside the solenoid at right angles to its axis. Calculate the force on the wire. (μ₀ = 4π × 10⁻⁷ T m A⁻¹)",
+      "steps": [
+        "n = 800 ÷ 0.40 = 2000 turns per metre",
+        "B = μ₀nI = 4π × 10⁻⁷ × 2000 × 2.5 = 6.28 × 10⁻³ T",
+        "F = BIL = 6.28 × 10⁻³ × 4.0 × 0.050",
+        "F = 1.26 × 10⁻³ N"
+      ],
+      "answer": "B = 6.28 × 10⁻³ T; F = 1.26 × 10⁻³ N"
+    }
+  ],
+  "mistakes": [
+    "Using N or the length instead of turns per metre in B = μ₀nI. → n is the number of turns per metre, N ÷ length. 800 turns on a 0.40 m solenoid is n = 2000 m⁻¹, not 800 or 0.40.",
+    "Saying that a wire parallel to the field feels the largest force. → F = BIL sin θ. When the wire is parallel to the field θ = 0 and the force is zero. The force is greatest when the wire is at right angles to the field.",
+    "Using the right hand for Fleming's rule on the force. → The force on a current in a field uses the left hand. The right-hand grip rule is for finding the direction of the field produced by a current.",
+    "Saying that two wires with currents in the same direction repel. → Parallel currents attract and antiparallel currents repel. This is the reverse of two like electric charges, so check the direction with Fleming's left-hand rule.",
+    "Believing that the larger current in two parallel wires experiences the larger force. → The two forces are a Newton's third law pair and are equal in size. F ÷ L = μ₀I₁I₂ ÷ (2πd) is the same for both wires.",
+    "Using the wrong angle in F = BIL sin θ. → θ is the angle between the current and the field lines, not the angle between the wire and a pole face or the normal to the field. A wire at 30° to the field has sin θ = 0.50; a wire at 30° to the normal to the field is at 60° to the field."
+  ],
+  "glossary": [
+    {
+      "term": "magnetic field",
+      "definition": "A region in which a magnet, a current-carrying conductor or a moving charge experiences a force.",
+      "markScheme": "Say that a force is experienced (by a magnet, current or moving charge). \"The region around a magnet\" alone is not enough."
+    },
+    {
+      "term": "magnetic flux density",
+      "definition": "The force per unit current per unit length acting on a long straight conductor carrying current at right angles to the field, B = F ÷ (IL).",
+      "markScheme": "Give force per unit current per unit length for a conductor at right angles to the field. Include the perpendicular condition."
+    },
+    {
+      "term": "tesla",
+      "definition": "The magnetic flux density that produces a force of 1 N on a wire of length 1 m carrying a current of 1 A at right angles to the field.",
+      "markScheme": "Give all three values (1 N, 1 m, 1 A) and the right-angle condition. The unit is 1 N A⁻¹ m⁻¹."
+    },
+    {
+      "term": "Fleming's left-hand rule",
+      "definition": "The rule that gives the direction of the force on a current-carrying conductor in a field: first finger Field, second finger Current, thumb Motion (force).",
+      "markScheme": "Name the left hand and what each digit shows. Do not use it for the direction of the field produced by a current."
+    },
+    {
+      "term": "solenoid",
+      "definition": "A long coil of wire wound in a cylinder, which has a uniform magnetic field inside it when a current flows, B = μ₀nI.",
+      "markScheme": "Mention that the field inside is uniform and parallel to the axis, and the dependence on the current and the turns per unit length."
+    },
+    {
+      "term": "permeability of free space",
+      "definition": "The constant μ₀ = 4π × 10⁻⁷ H m⁻¹ (T m A⁻¹) that relates the flux density of currents to the currents in free space.",
+      "markScheme": "Give the symbol μ₀ and its value with a unit (T m A⁻¹ or H m⁻¹)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-magnetic-fields-forces-01",
+      "type": "mcq",
+      "q": "Which statement defines the tesla?",
+      "options": [
+        "The flux density that produces a force of 1 N on a charge of 1 C placed in the field",
+        "The flux density that produces a force of 1 N on a wire of length 1 m carrying a current of 1 A at right angles to the field",
+        "The flux density that produces a force of 1 N on a wire of length 1 m carrying a current of 1 A parallel to the field",
+        "The flux density that produces a force of 1 N per metre between two long parallel wires carrying 1 A"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "1 T = 1 N A⁻¹ m⁻¹: the flux density that gives a force of 1 N on 1 m of wire carrying 1 A at right angles to the field. A wire parallel to the field feels no force, and a charge that is simply placed in a magnetic field (not moving) feels no force from it, so the first option describes an electric field rather than a magnetic one. The fourth option describes the force between wires, not the unit."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-02",
+      "type": "mcq",
+      "q": "A straight horizontal wire carries a current towards the east. A uniform magnetic field points vertically downwards. In which direction is the force on the wire?",
+      "options": [
+        "Vertically upwards",
+        "South",
+        "Vertically downwards",
+        "North"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "The force must be at right angles to both the current and the field.",
+        "Use the left hand: first finger field, second finger current."
+      ],
+      "why": "Using Fleming's left-hand rule, the first finger points down (the field) and the second finger points east (the current), so the thumb points north. The force is perpendicular to both the current and the field, which rules out the vertical directions (the field direction) and the east–west line (the current direction)."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-03",
+      "type": "mcq",
+      "q": "Two long straight parallel wires carry equal currents I in the same direction, and the force per unit length between them is F. The current in each wire is doubled and the separation is doubled. What is the new force per unit length?",
+      "options": [
+        "8F",
+        "4F",
+        "2F",
+        "F"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Write F ÷ L in terms of I₁, I₂ and d.",
+        "Combine the three changes."
+      ],
+      "why": "The force per unit length is proportional to I₁I₂ ÷ d. Doubling both currents multiplies the numerator by 4, and doubling the separation divides by 2, so the force is 4 ÷ 2 = 2 times larger. 4F forgets the change in separation, and 8F multiplies by the separation instead of dividing."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-04",
+      "type": "numeric",
+      "q": "A straight wire 0.25 m long carries a current of 6.0 A at right angles to a uniform magnetic field of flux density 0.040 T. Calculate the force on the wire.",
+      "answer": 0.06,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = BIL (the wire is perpendicular to the field)",
+        "F = 0.040 × 6.0 × 0.25",
+        "F = 0.0600 N"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links force, flux density, current and length?"
+      ],
+      "why": "At right angles sin θ = 1, so F = BIL. Nothing needs converting."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-05",
+      "type": "numeric",
+      "q": "A wire of length 0.15 m carries a current of 2.0 A. It makes an angle of 30° with a uniform magnetic field and experiences a force of 0.020 N. Calculate the flux density of the field.",
+      "answer": 0.13333333333333336,
+      "unit": "T",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F = BIL sin θ, so B = F ÷ (IL sin θ)",
+        "B = 0.020 ÷ (2.0 × 0.15 × sin 30°)",
+        "B = 0.020 ÷ 0.15 = 0.133 T"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange F = BIL sin θ to make B the subject.",
+        "sin 30° = 0.50."
+      ],
+      "why": "Rearrange F = BIL sin θ for B and remember that θ is the angle between the wire and the field. Leaving out the sin 30° = 0.50 would give a value half as large."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-06",
+      "type": "numeric",
+      "q": "Two long straight parallel wires are 4.0 cm apart and carry currents of 15 A and 25 A in opposite directions. Calculate the force per unit length between them. (μ₀ = 4π × 10⁻⁷ T m A⁻¹)",
+      "answer": 0.0018749999999999997,
+      "unit": "N m⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "F ÷ L = μ₀I₁I₂ ÷ (2πd)",
+        "F ÷ L = (4π × 10⁻⁷ × 15 × 25) ÷ (2π × 0.040)",
+        "F ÷ L = 1.88 × 10⁻³ N m⁻¹ (repulsive, because the currents are in opposite directions)"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the separation to metres.",
+        "Use the equation for the force per unit length between parallel wires."
+      ],
+      "why": "The separation must be in metres. The force per metre is the same on each wire, even though their currents are different, and since the currents are in opposite directions the wires repel."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-07",
+      "type": "numeric",
+      "q": "A long solenoid of length 0.50 m has 1200 turns. Calculate the current needed to produce a flux density of 5.0 mT inside the solenoid. (μ₀ = 4π × 10⁻⁷ T m A⁻¹)",
+      "answer": 1.6578639905405765,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "n = 1200 ÷ 0.50 = 2400 turns per metre",
+        "B = μ₀nI, so I = B ÷ (μ₀n)",
+        "I = (5.0 × 10⁻³) ÷ (4π × 10⁻⁷ × 2400)",
+        "I = 1.66 A"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many turns per metre are there?",
+        "Rearrange B = μ₀nI for I."
+      ],
+      "why": "Calculate n, the number of turns per metre, before substituting. The flux density 5.0 mT must be converted to 5.0 × 10⁻³ T."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-08",
+      "type": "numeric",
+      "q": "In a current balance, a rigid straight wire of length 6.0 cm lies at right angles to a uniform field between the poles of a pair of magnets that rest on a top-pan balance. When the wire carries a current of 4.5 A, the reading on the balance changes by 0.38 g. Calculate the flux density of the field. (g = 9.81 m s⁻²)",
+      "answer": 0.013806666666666667,
+      "unit": "T",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Change in reading Δm = 0.38 g = 0.38 × 10⁻³ kg",
+        "Force on the magnets = force on the wire = Δm g = 0.38 × 10⁻³ × 9.81 = 3.73 × 10⁻³ N",
+        "F = BIL, so B = F ÷ (IL) = (3.73 × 10⁻³) ÷ (4.5 × 0.060)",
+        "B = 0.0138 T"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Turn the change in reading into a force.",
+        "The wire is at right angles to the field, so F = BIL.",
+        "Convert g to kg and cm to m."
+      ],
+      "why": "The change in the balance reading is a mass, so multiply by g to get the force, and convert grams to kilograms and centimetres to metres before substituting into B = F ÷ (IL)."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-09",
+      "type": "short",
+      "q": "Explain why two long parallel wires carrying currents in the same direction attract each other.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The current in the first wire produces a magnetic field at the position of the second wire (at right angles to it).",
+          "any": [
+            "magnetic field",
+            "field produced",
+            "field due to",
+            "field around"
+          ]
+        },
+        {
+          "text": "The second wire carries a current in this field, so it experiences a force, which by Fleming's left-hand rule is directed towards the first wire.",
+          "any": [
+            "force",
+            "left-hand",
+            "left hand",
+            "fleming",
+            "towards the first",
+            "towards wire"
+          ]
+        },
+        {
+          "text": "The same argument applies to the first wire in the field of the second, so the two forces are equal and opposite and the wires attract.",
+          "any": [
+            "newton's third",
+            "third law",
+            "equal and opposite",
+            "each wire",
+            "other wire",
+            "both wires"
+          ]
+        }
+      ],
+      "model": "The current in wire 1 produces a magnetic field that is at right angles to wire 2. Wire 2 carries a current in this field, so it feels a force, and Fleming's left-hand rule shows that for currents in the same direction the force is towards wire 1. The same applies to wire 1 in the field of wire 2, so the forces are equal and opposite and the wires attract.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Marks are for the field produced by one wire, the force on the other wire with its direction, and the equal and opposite pair. Saying only that \"like currents attract\" earns no marks."
+    },
+    {
+      "id": "phy-a2-magnetic-fields-forces-10",
+      "type": "short",
+      "q": "Describe how a current balance can be used to determine the magnetic flux density between the poles of a magnet.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A rigid wire of known length L is placed at right angles to the field between the poles, with the magnets resting on a top-pan balance. A current I is passed through the wire, and the change in the balance reading, Δm, is recorded.",
+          "any": [
+            "top-pan",
+            "balance",
+            "reading",
+            "mass",
+            "known length",
+            "right angles"
+          ]
+        },
+        {
+          "text": "The force on the wire is BIL, and it is equal and opposite to the force on the magnets, so BIL = Δm g.",
+          "any": [
+            "bil",
+            "b i l",
+            "δm g",
+            "δmg",
+            "force on the magnets",
+            "newton's third",
+            "equal and opposite"
+          ]
+        },
+        {
+          "text": "Take readings for several currents, plot Δm against I, and find the gradient, which equals BL ÷ g, so B = gradient × g ÷ L.",
+          "any": [
+            "several currents",
+            "different currents",
+            "gradient",
+            "graph",
+            "plot",
+            "vary the current"
+          ]
+        }
+      ],
+      "model": "Place a rigid wire of known length L at right angles to the field between the magnet poles, with the magnets on a top-pan balance. Pass a current I and record the change in balance reading Δm. The force on the wire is BIL, which is equal and opposite to the force on the magnets, so BIL = Δm g. Repeat for several currents and plot Δm against I; the gradient is BL ÷ g, so B = gradient × g ÷ L.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "The marks are for the set-up and measurement, the force equation linking the reading to BIL, and a graph of Δm against I whose gradient gives B."
+    }
+  ]
+}

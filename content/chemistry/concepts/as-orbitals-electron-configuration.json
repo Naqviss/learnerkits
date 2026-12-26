@@ -1,0 +1,388 @@
+{
+  "id": "as-orbitals-electron-configuration",
+  "title": "Orbitals and electron configuration",
+  "level": "as",
+  "summary": "Name the shells, subshells and orbitals, apply the Aufbau, Pauli and Hund rules, and write the configurations of atoms and ions up to krypton, including the exceptions chromium and copper.",
+  "sections": [
+    {
+      "heading": "Shells, subshells and orbitals",
+      "body": "Electrons in an atom are arranged in **shells** numbered by the principal quantum number n = 1, 2, 3, 4. Each shell is divided into **subshells** labelled s, p, d and f, and each subshell contains one or more **orbitals**. An orbital is a region of space around the nucleus in which there is a high probability of finding an electron, and it can hold a maximum of two electrons, which must have opposite spins.\n\n- n = 1: 1s\n- n = 2: 2s, 2p\n- n = 3: 3s, 3p, 3d\n- n = 4: 4s, 4p, 4d, 4f\n\nAn s subshell has 1 orbital (2 electrons), a p subshell has 3 orbitals (6 electrons), a d subshell has 5 orbitals (10 electrons) and an f subshell has 7 orbitals (14 electrons). The number of orbitals in shell n is n², so the maximum number of electrons in the shell is 2n²: 2, 8, 18, 32. Within one shell the energy rises in the order s < p < d, and orbitals of the same subshell have exactly the same energy: they are **degenerate**."
+    },
+    {
+      "heading": "The shapes of s and p orbitals",
+      "body": "An **s orbital** is spherical and centred on the nucleus. A 2s orbital is a larger sphere than a 1s orbital, and the electron in it has higher energy and is on average further out. A **p subshell** consists of three orbitals, each shaped like a dumbbell with two lobes on either side of the nucleus. The three p orbitals point along the x, y and z axes, at 90° to one another, and they have the same energy.\n\nThere are five d orbitals in each d subshell. Four have a four-lobed cloverleaf shape and one has a dumbbell with a ring around its middle, but at AS level you need to know only that there are five and that each holds two electrons.\n\nThe shapes matter later in bonding: the end-on overlap of orbitals gives sigma bonds, and the sideways overlap of two p orbitals gives a pi bond."
+    },
+    {
+      "heading": "Filling order and the three rules",
+      "body": "Electrons occupy the available orbitals in a way that gives the lowest total energy. Three rules decide how.\n\n- **Aufbau (building-up) principle:** orbitals are filled in order of increasing energy: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.\n- **Pauli exclusion principle:** an orbital holds at most two electrons, and they must have opposite spins. In an electron-in-box diagram this is shown as one arrow up and one arrow down.\n- **Hund's rule:** when there are several orbitals of the same energy (the three 2p orbitals, for instance), electrons occupy them singly, with parallel spins, before any orbital gets a second electron. Electrons repel one another, so spreading them out lowers the energy.\n\nThe order 3p, 4s, 3d is the one that catches students. For potassium and calcium the 4s subshell is lower in energy than 3d, so 4s fills first. From scandium onwards the 3d subshell fills, and once 3d electrons are present the 3d subshell lies below 4s in energy. That is why transition metals lose their 4s electrons first when they form ions."
+    },
+    {
+      "heading": "Writing configurations from hydrogen to krypton",
+      "body": "To write the configuration of an atom, add electrons one at a time following the filling order, and finish by checking that the total equals the atomic number. Write the subshells with the number of electrons as a superscript.\n\n- Carbon (6): 1s² 2s² 2p²\n- Oxygen (8): 1s² 2s² 2p⁴\n- Chlorine (17): 1s² 2s² 2p⁶ 3s² 3p⁵, shortened to [Ne] 3s² 3p⁵\n- Calcium (20): [Ar] 4s²\n- Iron (26): [Ar] 3d⁶ 4s²\n- Bromine (35): [Ar] 3d¹⁰ 4s² 4p⁵\n\nThe symbol in square brackets stands for the noble gas core, which saves writing the inner shells. Either 3d⁶ 4s² or 4s² 3d⁶ is accepted; many people write the subshells in shell order, which is the style used here.\n\nFor an electron-in-box diagram, draw one box per orbital and use arrows for electrons. Nitrogen, 2p³, has one arrow in each of three 2p boxes, all pointing the same way. Oxygen, 2p⁴, has the fourth electron pair up in the first 2p box and single arrows in the other two. This is Hund's rule in action, and it is also the reason for the dip in first ionisation energy between nitrogen and oxygen, covered in the ionisation energy lesson."
+    },
+    {
+      "heading": "Chromium and copper: the two exceptions up to Z = 36",
+      "body": "Following the filling order, chromium should be [Ar] 3d⁴ 4s² and copper [Ar] 3d⁹ 4s². In reality they are:\n\n- Chromium (24): [Ar] 3d⁵ 4s¹\n- Copper (29): [Ar] 3d¹⁰ 4s¹\n\nThe 3d and 4s subshells are very close in energy by this point. Moving one electron from 4s into 3d gives chromium five singly occupied 3d orbitals, a half-filled subshell, and gives copper a completely filled 3d subshell. These arrangements reduce the electron-electron repulsion and give a lower overall energy, which outweighs the small cost of promoting the electron. A good exam answer states that the energy gap between 4s and 3d is small, that the new arrangement is half-filled or full, and that the arrangement is more stable.\n\nChromium has six unpaired electrons, more than any other element in the first transition series. Manganese, [Ar] 3d⁵ 4s², has five."
+    },
+    {
+      "heading": "Configurations of ions, and the s, p and d blocks",
+      "body": "To write the configuration of a positive ion, write the atom's configuration first and then remove electrons from the highest-energy occupied subshell, which for the d-block means 4s first. To write a negative ion, add electrons to the next empty orbital.\n\n- Fe: [Ar] 3d⁶ 4s², so Fe²⁺ is [Ar] 3d⁶ and Fe³⁺ is [Ar] 3d⁵ (a half-filled subshell, one reason Fe³⁺ is fairly stable)\n- Cu: [Ar] 3d¹⁰ 4s¹, so Cu⁺ is [Ar] 3d¹⁰ and Cu²⁺ is [Ar] 3d⁹\n- Zn²⁺ is [Ar] 3d¹⁰; Sc³⁺ is [Ar]\n- Cl⁻ and S²⁻ are both [Ne] 3s² 3p⁶, the same as argon\n\nThe Periodic Table can be read as blocks. The s-block is Groups 1 and 2 (the outer electron is in an s orbital), the p-block is Groups 13 to 18 (the outer electron is in a p orbital) and the d-block runs from scandium to zinc, where the 3d subshell is filling. A **transition element** is a d-block element that forms at least one ion with a partially filled d subshell. Scandium (Sc³⁺ has no d electrons) and zinc (Zn²⁺ has a full 3d¹⁰ subshell) are in the d-block but are not transition elements."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Configuration of an atom and its ion",
+      "problem": "Write the full electron configuration of a manganese atom (Z = 25) and of a Mn²⁺ ion.",
+      "steps": [
+        "Fill in order: 1s² 2s² 2p⁶ 3s² 3p⁶ then 4s² then 3d⁵, which totals 2 + 2 + 6 + 2 + 6 + 2 + 5 = 25 electrons.",
+        "Mn: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s².",
+        "Mn²⁺ has lost two electrons, from 4s first: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵."
+      ],
+      "answer": "Mn: [Ar] 3d⁵ 4s²; Mn²⁺: [Ar] 3d⁵"
+    },
+    {
+      "title": "Electron-in-box diagram for oxygen",
+      "problem": "Describe the electron-in-box diagram for the 2s and 2p subshells of an oxygen atom (Z = 8).",
+      "steps": [
+        "Oxygen has 8 electrons: 1s² 2s² 2p⁴. The 1s and 2s boxes each hold one up arrow and one down arrow.",
+        "Three 2p boxes are drawn side by side. By Hund's rule the first three 2p electrons go into separate boxes with parallel spins.",
+        "The fourth 2p electron must pair up with one of them, so one 2p box has two arrows (up and down) and the other two boxes have one up arrow each."
+      ],
+      "answer": "2s: paired; 2p: one box paired and two boxes with single parallel arrows (2 unpaired electrons)"
+    },
+    {
+      "title": "Identifying an element from its configuration",
+      "problem": "An atom has the configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s². Identify the element and state how many unpaired electrons it has.",
+      "steps": [
+        "Total electrons = 2 + 2 + 6 + 2 + 6 + 7 + 2 = 27, so Z = 27: cobalt.",
+        "The 3d subshell has five orbitals. The first five electrons go in singly; the other two pair with two of them.",
+        "Unpaired electrons = 5 − 2 = 3 (the 4s² electrons are paired)."
+      ],
+      "answer": "Cobalt, with 3 unpaired electrons"
+    }
+  ],
+  "mistakes": [
+    "Writing Cr as [Ar] 3d⁴ 4s² and Cu as [Ar] 3d⁹ 4s². → These are the two exceptions up to krypton: Cr is [Ar] 3d⁵ 4s¹ and Cu is [Ar] 3d¹⁰ 4s¹, because half-filled and full 3d subshells give a lower energy.",
+    "Removing 3d electrons first when forming a transition metal ion. → The 4s electrons are lost first. Fe²⁺ is [Ar] 3d⁶, not [Ar] 3d⁴ 4s².",
+    "Confusing orbital and subshell capacities: saying a p orbital holds six electrons. → An orbital holds two electrons. A p subshell has three orbitals and holds six.",
+    "Pairing electrons in a 2p box before every 2p box has one electron. → Hund's rule: singly occupy degenerate orbitals first, all with the same spin.",
+    "Drawing two arrows pointing the same way in one box. → Two electrons in the same orbital must have opposite spins (Pauli exclusion principle).",
+    "Assuming all d-block elements are transition elements. → Scandium and zinc form only ions with an empty or full d subshell, so they are not transition elements."
+  ],
+  "glossary": [
+    {
+      "term": "orbital",
+      "definition": "A region of space around the nucleus that can hold a maximum of two electrons with opposite spins.",
+      "markScheme": "Say \"region of space where there is a high probability of finding an electron\" and \"holds up to two electrons\". An orbital is not a fixed orbit or path."
+    },
+    {
+      "term": "subshell",
+      "definition": "A group of orbitals of the same type within a shell, such as the 2p subshell, which has three orbitals.",
+      "markScheme": "Name the subshell and give its capacity: s holds 2, p holds 6, d holds 10 electrons."
+    },
+    {
+      "term": "Pauli exclusion principle",
+      "definition": "An orbital can hold a maximum of two electrons, and they must have opposite spins.",
+      "markScheme": "Both parts are needed: a maximum of two per orbital, and opposite spins."
+    },
+    {
+      "term": "Hund's rule",
+      "definition": "Electrons occupy orbitals of equal energy singly, with parallel spins, before any orbital is doubly occupied.",
+      "markScheme": "Say \"singly occupy degenerate orbitals before pairing\". Linking it to electron-electron repulsion supports the answer."
+    },
+    {
+      "term": "Aufbau principle",
+      "definition": "Electrons fill the available orbitals in order of increasing energy, starting with the lowest.",
+      "markScheme": "Say \"lowest energy orbitals are filled first\". Quote the order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p where it helps."
+    },
+    {
+      "term": "transition element",
+      "definition": "A d-block element that forms at least one ion with a partially filled d subshell.",
+      "markScheme": "The key phrase is \"forms at least one ion with a partially filled d subshell\". \"An element in the d-block\" is not enough, because scandium and zinc are d-block but not transition elements."
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-orbitals-electron-configuration-01",
+      "type": "mcq",
+      "q": "What is the maximum number of electrons that can occupy the 3d subshell?",
+      "options": [
+        "5",
+        "6",
+        "10",
+        "18"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A d subshell has 5 orbitals and each holds 2 electrons, so 5 × 2 = 10. Choosing 5 counts the orbitals instead of the electrons; 18 is the capacity of the whole third shell, not the 3d subshell alone."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-02",
+      "type": "mcq",
+      "q": "Which description of the 2p subshell is correct?",
+      "options": [
+        "One spherical orbital holding two electrons",
+        "Three dumbbell-shaped orbitals at 90° to one another, holding six electrons in total",
+        "Three spherical orbitals holding six electrons in total",
+        "Five dumbbell-shaped orbitals holding ten electrons in total"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A p subshell contains three dumbbell-shaped orbitals along the x, y and z axes, giving a capacity of six electrons. The spherical shape belongs to s orbitals, and five orbitals describes a d subshell."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-03",
+      "type": "mcq",
+      "q": "In which order are these subshells filled in a ground-state atom?",
+      "options": [
+        "3p, 3d, 4s",
+        "4s, 3p, 3d",
+        "3d, 3p, 4s",
+        "3p, 4s, 3d"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The 4s subshell is lower in energy than 3d at the point where they begin to fill, so the order is 3p, then 4s, then 3d. Filling by shell number alone gives 3d before 4s, which is the usual slip."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-04",
+      "type": "mcq",
+      "q": "Which ion has the electron configuration [Ar] 3d¹⁰?",
+      "options": [
+        "Cu⁺",
+        "Cu²⁺",
+        "Fe²⁺",
+        "Mn²⁺"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Copper is [Ar] 3d¹⁰ 4s¹, so removing the 4s electron gives Cu⁺ as [Ar] 3d¹⁰. Cu²⁺ loses a 3d electron as well and is 3d⁹; Fe²⁺ is 3d⁶ and Mn²⁺ is 3d⁵. Students who forget copper's exceptional configuration often pick Cu²⁺."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-05",
+      "type": "mcq",
+      "q": "A ground-state carbon atom has two electrons in its 2p subshell. How are they arranged?",
+      "options": [
+        "Both in the same 2p orbital with opposite spins",
+        "In two different 2p orbitals with opposite spins",
+        "In two different 2p orbitals with parallel spins",
+        "One in the 2s orbital and one in a 2p orbital"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Hund's rule says electrons occupy separate degenerate orbitals with parallel spins before pairing, so the two 2p electrons sit in different boxes with arrows pointing the same way. Pairing them in one box wastes energy through repulsion."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-06",
+      "type": "mcq",
+      "q": "Which ground-state atom has the greatest number of unpaired electrons?",
+      "options": [
+        "Manganese",
+        "Chromium",
+        "Iron",
+        "Copper"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "Chromium is [Ar] 3d⁵ 4s¹ with six unpaired electrons. Manganese, [Ar] 3d⁵ 4s², has five and iron, [Ar] 3d⁶ 4s², has four; copper has one. Giving chromium the regular 3d⁴ 4s² configuration leads to the wrong total of four."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-07",
+      "type": "short",
+      "q": "State Hund's rule and the Pauli exclusion principle.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Hund's rule: electrons occupy orbitals of the same energy singly, with parallel spins, before they pair up.",
+          "any": [
+            "singly",
+            "before pairing",
+            "before they pair",
+            "parallel",
+            "same spin",
+            "one each"
+          ]
+        },
+        {
+          "text": "Pauli exclusion principle: an orbital holds a maximum of two electrons, which must have opposite spins.",
+          "any": [
+            "maximum of two",
+            "max of two",
+            "two electrons",
+            "opposite spin",
+            "opposite direction"
+          ]
+        }
+      ],
+      "model": "Hund's rule: when orbitals have the same energy, electrons go into them one at a time with parallel spins before any orbital gets a second electron. Pauli exclusion principle: each orbital holds at most two electrons, and their spins must be opposite.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Both rules concern spin but say different things: Hund's rule is about how electrons are spread across degenerate orbitals, and Pauli is about the maximum of two per orbital with opposite spins."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-08",
+      "type": "short",
+      "q": "Chromium has the electron configuration [Ar] 3d⁵ 4s¹ rather than [Ar] 3d⁴ 4s². Explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The 4s and 3d subshells are very close in energy, so an electron can move from 4s into 3d.",
+          "any": [
+            "close in energy",
+            "similar energy",
+            "small energy",
+            "small gap",
+            "very close"
+          ]
+        },
+        {
+          "text": "The arrangement 3d⁵ 4s¹ has every orbital in the 3d and 4s subshells singly occupied (a half-filled 3d subshell).",
+          "any": [
+            "half-filled",
+            "half filled",
+            "half full",
+            "each of the five",
+            "singly occupied",
+            "one electron in each"
+          ]
+        },
+        {
+          "text": "This reduces the repulsion between electrons (the arrangement has lower energy and is more stable), which outweighs the energy needed to promote the electron.",
+          "any": [
+            "less repulsion",
+            "reduces repulsion",
+            "lower repulsion",
+            "more stable",
+            "lower energy",
+            "stability"
+          ]
+        }
+      ],
+      "model": "The 3d and 4s subshells are very close in energy, so one 4s electron moves into 3d. This gives a half-filled 3d subshell with one electron in each of the five orbitals, so there is less electron-electron repulsion and the atom is more stable overall, which outweighs the small energy needed to promote the electron.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Marks are given for: small energy gap, half-filled subshell, greater stability or less repulsion. \"Half-filled shells are just stable\" with no reference to repulsion or energy scores poorly."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-09",
+      "type": "short",
+      "q": "Write the full electron configuration of (a) a sulfur atom (Z = 16), (b) a sulfide ion, S²⁻, and (c) a zinc ion, Zn²⁺ (zinc Z = 30).",
+      "marks": 3,
+      "points": [
+        {
+          "text": "(a) S: 1s² 2s² 2p⁶ 3s² 3p⁴",
+          "any": [
+            "3p⁴"
+          ]
+        },
+        {
+          "text": "(b) S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶",
+          "any": [
+            "3p⁶"
+          ]
+        },
+        {
+          "text": "(c) Zn²⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰",
+          "any": [
+            "3d¹⁰"
+          ]
+        }
+      ],
+      "model": "(a) 1s² 2s² 2p⁶ 3s² 3p⁴. (b) The sulfide ion has gained two electrons: 1s² 2s² 2p⁶ 3s² 3p⁶. (c) Zinc is [Ar] 3d¹⁰ 4s² and loses both 4s electrons: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰.",
+      "command": "write",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Check the electron count against the charge: sulfur has 16 electrons, S²⁻ has 18, and Zn²⁺ has 30 − 2 = 28. In part (c) the electrons come out of 4s, not 3d."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-10",
+      "type": "short",
+      "q": "Explain why transition metals lose their 4s electrons before their 3d electrons when they form ions, even though 4s fills before 3d.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The 4s subshell is lower in energy than 3d in the neutral atom before the 3d subshell is occupied, so it fills first.",
+          "any": [
+            "4s is lower",
+            "4s lower",
+            "lower energy",
+            "4s fills first",
+            "lower in energy"
+          ]
+        },
+        {
+          "text": "Once the 3d orbitals are occupied they are lower in energy than 4s, so the 4s electrons are the highest in energy and are removed first.",
+          "any": [
+            "3d lower",
+            "3d is lower",
+            "3d are lower",
+            "4s higher",
+            "4s is higher",
+            "higher energy",
+            "highest energy"
+          ]
+        }
+      ],
+      "model": "In the atom the 4s subshell fills before 3d because it is lower in energy at that stage. When 3d orbitals contain electrons, the 3d subshell drops below 4s, so the 4s electrons are higher in energy and are the first to be removed.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The exam answer must contain the change in the relative energies of 4s and 3d. \"4s is the outer shell so it is lost first\" is a weak answer that earns only partial credit."
+    },
+    {
+      "id": "as-orbitals-electron-configuration-11",
+      "type": "short",
+      "q": "Scandium (Z = 21) and zinc (Z = 30) are d-block elements but are not transition elements. Use the electron configurations of their ions to explain why.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "A transition element forms at least one ion with a partially filled d subshell.",
+          "any": [
+            "partially filled",
+            "incomplete d",
+            "partially full",
+            "part-filled",
+            "not full"
+          ]
+        },
+        {
+          "text": "Sc³⁺ is [Ar]: it has no d electrons, so the 3d subshell is empty.",
+          "any": [
+            "no d electrons",
+            "empty",
+            "3d⁰",
+            "[ar]"
+          ]
+        },
+        {
+          "text": "Zn²⁺ is [Ar] 3d¹⁰: the 3d subshell is completely full.",
+          "any": [
+            "3d¹⁰",
+            "full",
+            "completely filled",
+            "complete"
+          ]
+        }
+      ],
+      "model": "A transition element must form at least one ion with a partially filled d subshell. Scandium forms only Sc³⁺, which is [Ar] and has no d electrons. Zinc forms only Zn²⁺, which is [Ar] 3d¹⁰ with the d subshell full. Neither has a partially filled d subshell, so neither is a transition element.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The definition is about the ions, not the atoms: zinc atoms do have a filled 3d subshell, and so do the ions. Quoting the atom's configuration instead of the ion's loses the second and third marks."
+    }
+  ]
+}

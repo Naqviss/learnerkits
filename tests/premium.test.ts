@@ -9,7 +9,7 @@ import worker from "@/worker/index";
 const userId = "3f1c2a9e-1b2c-4d5e-8f90-123456789abc";
 const supabase = { SUPABASE_URL: "https://project.supabase.co", SUPABASE_SECRET_KEY: "sb_secret_test" };
 const paddle = {
-  ...supabase, PADDLE_TEST_MODE: "true",
+  ...supabase, PADDLE_TEST_MODE: "true", PREMIUM_ENABLED: "true",
   PADDLE_SANDBOX_API_KEY: "pdl_sdbx_apikey_test", PADDLE_SANDBOX_CLIENT_TOKEN: "test_token", PADDLE_SANDBOX_PRICE_ID: "pri_monthly", PADDLE_SANDBOX_DISCOUNT_ID: "dsc_launch", PADDLE_SANDBOX_WEBHOOK_SECRET: "pdl_ntfset_secret",
   PADDLE_LIVE_API_KEY: "pdl_live_apikey_x", PADDLE_LIVE_CLIENT_TOKEN: "live_token", PADDLE_LIVE_PRICE_ID: "pri_live", PADDLE_LIVE_WEBHOOK_SECRET: "pdl_ntfset_live",
 };
@@ -63,8 +63,8 @@ describe("PADDLE_TEST_MODE switch", () => {
 
   it("tells the browser which environment and client token to use", async () => {
     const request = new Request("https://www.learnerkits.com/api/billing/config", { method: "POST" });
-    expect(await billingConfig(request, paddle).json()).toEqual({ mode: "sandbox", clientToken: "test_token", ready: true });
-    expect(await billingConfig(request, live).json()).toEqual({ mode: "live", clientToken: "live_token", ready: true });
+    expect(await billingConfig(request, paddle).json()).toEqual({ mode: "sandbox", clientToken: "test_token", ready: true, study: true });
+    expect(await billingConfig(request, live).json()).toEqual({ mode: "live", clientToken: "live_token", ready: true, study: true });
   });
 
   it("in live mode, rejects webhooks signed with the sandbox secret", async () => {

@@ -1,0 +1,350 @@
+{
+  "id": "phy-a2-internal-energy-first-law",
+  "title": "Internal energy and the first law of thermodynamics",
+  "level": "a2",
+  "summary": "Define internal energy, apply ΔU = q + w with the right signs, and calculate the work done by a gas for constant-pressure, constant-volume and constant-temperature changes.",
+  "sections": [
+    {
+      "heading": "What internal energy is",
+      "body": "Every substance has energy stored in the random motion and the arrangement of its molecules. The **internal energy** U of a system is the sum of the random distribution of kinetic and potential energies of its molecules. The kinetic part comes from the random motion of the molecules (translation, and in solids and liquids vibration). The potential part comes from the forces between the molecules, and it changes when their separation changes.\n\nTwo things are not part of the internal energy. A flying cricket ball has kinetic energy as a whole, and a book on a shelf has gravitational potential energy, but those are ordered energies of the object. The random energies of its molecules are separate, and a hot ball has more of these than a cold one.\n\nThe internal energy depends on two things. The temperature governs the mean kinetic energy of the molecules, so heating raises U. The state governs the potential energy: when a solid melts or a liquid boils, the molecules are pulled further apart against the attractive forces, so the potential energy rises. A kilogram of steam at 100 °C therefore has far more internal energy than a kilogram of water at 100 °C, although their temperatures and mean kinetic energies are equal."
+    },
+    {
+      "heading": "The internal energy of an ideal gas",
+      "body": "In an ideal gas there are no forces between molecules except during collisions, so there is no intermolecular potential energy to change. The internal energy is just the total random kinetic energy of the molecules. For a monatomic gas such as helium or neon, each atom has mean translational kinetic energy 3kT ÷ 2, so\n\n**U = N × 3kT ÷ 2 = 3nRT ÷ 2**\n\nand the change when the temperature changes is **ΔU = 3nRΔT ÷ 2**.\n\nThe important conclusion is that the internal energy of an ideal gas depends only on its temperature (and the amount of gas), not on the pressure or the volume. If the temperature does not change, ΔU is zero even when the pressure and volume change a lot. A gas with molecules of more than one atom also stores energy in rotation, so its U is larger (about 5nRT ÷ 2 for air at room temperature), but it still depends on temperature alone. The 3nRT ÷ 2 formula should only be used for a monatomic gas."
+    },
+    {
+      "heading": "Work done by an expanding gas",
+      "body": "A gas pushes on its container, so when it expands against a piston it does work on its surroundings, and when it is compressed the surroundings do work on it. Take a piston of area A held at a constant gas pressure p. The force on the piston is F = pA. If the piston moves a distance Δx, the work done by the gas is\n\nwork done by the gas = F × Δx = pA × Δx = p ΔV\n\nwhere ΔV = AΔx is the increase in volume. With p in pascals and V in cubic metres the work is in joules. The equation only applies when the pressure is constant during the change.\n\nOn a graph of pressure against volume (a **p–V diagram**), p ΔV is the area under the line between the initial and final volumes. This gives the work for changes in which the pressure varies as well: the work done by the gas is the area under the curve. When a gas expands, the work is done by the gas. When the volume decreases, the same area is the work done on the gas. In a complete cycle, the net work is the area enclosed by the loop."
+    },
+    {
+      "heading": "The first law of thermodynamics",
+      "body": "The first law is the conservation of energy applied to a system such as a gas. The change in internal energy equals the energy added by heating plus the work done on the system:\n\n**ΔU = q + w**\n\n- q is the thermal energy transferred to the gas. It is positive if energy flows into the gas, and negative if the gas loses energy to its surroundings.\n- w is the work done on the gas. It is positive when the gas is compressed and negative when the gas expands and does work.\n\nFor a gas at constant pressure p whose volume changes by ΔV, the work done on the gas is w = −p ΔV. Expansion makes ΔV positive and so w negative.\n\nSome textbooks write the law as ΔU = Q − W, where W is the work done by the gas. This is the same statement with the sign of the work reversed. Choose one convention and keep to it; the sign confusion between the two is the main source of lost marks. In this lesson q is heat to the gas and w is work on the gas."
+    },
+    {
+      "heading": "Isothermal, isobaric and isochoric changes",
+      "body": "Three special changes of an ideal gas are worth knowing.\n\n- **Isothermal** (constant temperature): the internal energy does not change, so ΔU = 0 and q = −w. If the gas expands, it does work, so exactly that amount of thermal energy must flow in from the surroundings. On a p–V diagram the line is a curve with p ∝ 1 ÷ V. A higher temperature gives a curve further from the axes.\n- **Isobaric** (constant pressure): the line on a p–V diagram is horizontal, and the work is p ΔV. Heating raises the temperature and the gas expands. Part of the thermal energy raises U and part leaves as work, so more energy is needed per kelvin than at constant volume.\n- **Isochoric** (constant volume): the line is vertical, nothing moves, so w = 0 and ΔU = q. All the thermal energy goes into internal energy.\n\nA fourth case happens when there is no time for heat to flow: a bicycle pump compresses air quickly, q is almost zero, and so ΔU = w. The work done on the air increases its internal energy and the air gets hotter."
+    },
+    {
+      "heading": "Putting the first law to work",
+      "body": "A reliable method is to write down what you know in the form ΔU, q, w with a sign for each. Decide whether energy goes into the gas or out of it and whether the gas is compressed or expanded, and then fill in the missing term.\n\nFor example, if a gas expands doing 200 J of work and absorbs 350 J of heat, then w = −200 J and q = +350 J, so ΔU = +150 J. The temperature rises. If a gas is compressed by 400 J of work while losing 250 J as heat, then ΔU = −250 + 400 = +150 J again, but this time the work did most of the job.\n\nWhen the gas is ideal and the temperature change is given, find ΔU from ΔU = 3nRΔT ÷ 2 first. Then use the first law to find the missing heat or work. Be careful to convert units for the pressure and volume before calculating p ΔV, and to give the answer in joules with its sign."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Expansion at constant pressure",
+      "problem": "A gas at a constant pressure of 2.0 × 10⁵ Pa expands from 1.5 × 10⁻³ m³ to 2.5 × 10⁻³ m³ and absorbs 350 J of thermal energy. Calculate the work done by the gas and the change in its internal energy.",
+      "steps": [
+        "ΔV = 2.5 × 10⁻³ − 1.5 × 10⁻³ = 1.0 × 10⁻³ m³",
+        "Work done by the gas = p ΔV = 2.0 × 10⁵ × 1.0 × 10⁻³ = 200 J, so w = −200 J",
+        "q = +350 J (thermal energy absorbed)",
+        "ΔU = q + w = 350 − 200 = +150 J"
+      ],
+      "answer": "Work done by the gas 200 J; ΔU = +150 J"
+    },
+    {
+      "title": "Heating a monatomic gas at constant volume",
+      "problem": "0.20 mol of a monatomic ideal gas is heated at constant volume from 300 K to 360 K. Calculate the change in internal energy and the thermal energy supplied. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "steps": [
+        "ΔT = 360 − 300 = 60 K",
+        "ΔU = 3nRΔT ÷ 2 = 1.5 × 0.20 × 8.31 × 60 = 150 J",
+        "The volume is constant, so w = 0",
+        "q = ΔU − w = 150 J"
+      ],
+      "answer": "ΔU = 150 J; q = 150 J"
+    }
+  ],
+  "mistakes": [
+    "Thinking that the internal energy of a gas is the kinetic energy of the whole gas moving with its container. → Internal energy is the random kinetic and potential energy of the molecules. A gas in a moving truck has the same internal energy as one at rest.",
+    "Saying the internal energy stays constant while a liquid boils because the temperature is constant. → The temperature is constant, so the mean kinetic energy is constant, but the potential energy rises as molecules are pulled apart. The internal energy increases.",
+    "Taking the work done on an expanding gas as positive in ΔU = q + w. → w is the work done on the gas. An expanding gas does work, so w = −p ΔV is negative. Always state which sign convention you are using.",
+    "Using p ΔV with the volume in dm³ or cm³, or the pressure in kPa. → Convert to pascals and cubic metres, so that the work is in joules. 1 cm³ = 10⁻⁶ m³ and 1 kPa = 10³ Pa.",
+    "Saying that no thermal energy flows in an isothermal expansion because the temperature does not change. → The temperature stays the same because thermal energy flows in. For an ideal gas the energy supplied by heating equals the work done by the gas, so ΔU = 0.",
+    "Using ΔU = 3nRΔT ÷ 2 for any gas. → That equation is for a monatomic ideal gas. A diatomic gas has extra rotational energy, so ΔU for the same ΔT is larger."
+  ],
+  "glossary": [
+    {
+      "term": "internal energy",
+      "definition": "The sum of the random distribution of kinetic and potential energies of the molecules of a system.",
+      "markScheme": "State \"kinetic and potential energies of molecules\" and use the word \"random\". \"The total energy of the gas\" is not enough as it could include the kinetic energy of the whole gas."
+    },
+    {
+      "term": "first law of thermodynamics",
+      "definition": "The increase in internal energy of a system equals the thermal energy transferred to it plus the work done on it: ΔU = q + w.",
+      "markScheme": "Give the equation with each symbol defined, including the sign of w. Saying only \"energy is conserved\" earns little."
+    },
+    {
+      "term": "isothermal change",
+      "definition": "A change that takes place at constant temperature.",
+      "markScheme": "State constant temperature. For an ideal gas, add that the internal energy is unchanged."
+    },
+    {
+      "term": "isobaric change",
+      "definition": "A change that takes place at constant pressure.",
+      "markScheme": "State constant pressure. The work done by the gas is p ΔV in such a change."
+    },
+    {
+      "term": "isochoric change",
+      "definition": "A change that takes place at constant volume, so that no work is done.",
+      "markScheme": "State constant volume and that w = 0, so all the thermal energy changes the internal energy."
+    },
+    {
+      "term": "p–V diagram",
+      "definition": "A graph of the pressure of a gas against its volume, in which the area under a line is the work done.",
+      "markScheme": "Say the area under the graph between the volumes gives work. Area enclosed by a loop gives the net work in a cycle."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-internal-energy-first-law-01",
+      "type": "mcq",
+      "q": "Which statement describes the internal energy of a gas?",
+      "options": [
+        "The kinetic energy that the gas has because its container is moving",
+        "The energy needed to raise the temperature of the gas by 1 K",
+        "The sum of the random kinetic and potential energies of its molecules",
+        "The work the gas does when it expands at constant pressure"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Internal energy is the sum of the random kinetic and potential energies of the molecules. The kinetic energy of a moving container is the ordered energy of a bulk object, not the random energy of the molecules. The energy needed to raise the temperature by 1 K is the heat capacity, and the work done in expanding at constant pressure is p ΔV; neither is the stored energy itself."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-02",
+      "type": "mcq",
+      "q": "An ideal gas expands slowly at constant temperature. Which statement is correct?",
+      "options": [
+        "The internal energy falls because the gas does work",
+        "The internal energy is unchanged and the thermal energy supplied equals the work done by the gas",
+        "No thermal energy is transferred because the temperature does not change",
+        "The internal energy rises because thermal energy is supplied"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "What does the internal energy of an ideal gas depend on?",
+        "Put ΔU = 0 into ΔU = q + w."
+      ],
+      "why": "The internal energy of an ideal gas depends only on its temperature, so ΔU = 0. Then ΔU = q + w gives q = −w: the energy flowing in by heating exactly matches the work done by the gas. The tempting wrong option is that nothing flows because T is constant; the temperature is constant because energy does flow in."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-03",
+      "type": "mcq",
+      "q": "A gas is compressed rapidly in a well-insulated cylinder. The first law is written ΔU = q + w, where w is the work done on the gas. Which statement is correct?",
+      "options": [
+        "q = 0, w is positive and ΔU is positive, so the temperature rises",
+        "q = 0, w is negative and ΔU is negative, so the temperature falls",
+        "q is positive, w is positive and ΔU is zero, so the temperature does not change",
+        "q = 0, w is positive but ΔU is zero because no thermal energy is transferred"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Is the work done on the gas or by it?",
+        "What does q = 0 leave in ΔU = q + w?"
+      ],
+      "why": "Insulation and speed mean q = 0. The compression does work on the gas, so w is positive and ΔU = w is positive: the internal energy and the temperature rise. A negative w would be work done by the gas. Zero heat transfer does not make ΔU zero, since work can change the internal energy as well."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-04",
+      "type": "numeric",
+      "q": "A gas at a constant pressure of 1.5 × 10⁵ Pa expands from 3.0 × 10⁻³ m³ to 5.0 × 10⁻³ m³. Calculate the work done by the gas.",
+      "answer": 300.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔV = 5.0 × 10⁻³ − 3.0 × 10⁻³ = 2.0 × 10⁻³ m³",
+        "Work done by the gas = p ΔV = 1.5 × 10⁵ × 2.0 × 10⁻³",
+        "Work done = 300 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation gives the work done at constant pressure?",
+        "Find ΔV first."
+      ],
+      "why": "At constant pressure the work done by the gas is p ΔV. The change in volume is the final volume minus the initial volume."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-05",
+      "type": "numeric",
+      "q": "A gas absorbs 450 J of thermal energy and expands at a constant pressure of 1.2 × 10⁵ Pa from 4.0 × 10⁻³ m³ to 6.5 × 10⁻³ m³. Calculate the increase in the internal energy of the gas.",
+      "answer": 150.00000000000006,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Work done by the gas = p ΔV = 1.2 × 10⁵ × (6.5 − 4.0) × 10⁻³ = 300 J",
+        "So w = −300 J and q = +450 J",
+        "ΔU = q + w = 450 − 300 = 150 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Work out the work done by the gas from p ΔV.",
+        "The work is done by the gas, so it takes energy away from the gas."
+      ],
+      "why": "The gas does 300 J of work, so only 150 J of the 450 J supplied is left to raise the internal energy. Adding the work instead of subtracting it gives 750 J, which is the usual sign error."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-06",
+      "type": "numeric",
+      "q": "0.50 mol of helium, treated as a monatomic ideal gas, is heated from 20 °C to 100 °C. Calculate the increase in its internal energy. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 498.6,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "ΔT = 100 − 20 = 80 K (a temperature change is the same in °C and K)",
+        "ΔU = 3nRΔT ÷ 2 = 1.5 × 0.50 × 8.31 × 80",
+        "ΔU = 499 J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Use the internal energy of a monatomic ideal gas.",
+        "Only the temperature change matters."
+      ],
+      "why": "For a monatomic ideal gas ΔU = 3nRΔT ÷ 2. A temperature difference is the same in kelvin as in °C, so there is no need to convert the two temperatures to kelvin."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-07",
+      "type": "numeric",
+      "q": "0.40 mol of a monatomic ideal gas in a thermally insulated cylinder is compressed rapidly, and 120 J of work is done on it. The initial temperature of the gas is 290 K. Calculate the final temperature. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "answer": 314.0673886883273,
+      "unit": "K",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Insulated, so q = 0 and ΔU = q + w = 0 + 120 = 120 J",
+        "ΔU = 3nRΔT ÷ 2, so ΔT = 2ΔU ÷ (3nR) = 120 ÷ (1.5 × 0.40 × 8.31)",
+        "ΔT = 24.1 K",
+        "Final temperature = 290 + 24.1 = 314 K"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "There is no heat flow, so what is ΔU equal to?",
+        "Use ΔU = 3nRΔT ÷ 2 to find ΔT.",
+        "Add ΔT to the initial temperature."
+      ],
+      "why": "Two ideas combine: the first law with q = 0 gives the rise in internal energy, and ΔU = 3nRΔT ÷ 2 turns this into a temperature rise of about 24 K. The final answer is the initial temperature plus ΔT."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-08",
+      "type": "numeric",
+      "q": "A gas at a constant pressure of 1.0 × 10⁵ Pa is compressed from 6.0 × 10⁻³ m³ to 2.0 × 10⁻³ m³ while it loses 250 J of thermal energy to its surroundings. Calculate the change in the internal energy of the gas, with its sign. Take the change as positive when the internal energy increases.",
+      "answer": 150.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Work done on the gas = p × (decrease in volume) = 1.0 × 10⁵ × 4.0 × 10⁻³ = +400 J, so w = +400 J",
+        "The gas loses energy by heating, so q = −250 J",
+        "ΔU = q + w = −250 + 400 = +150 J"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Is the work done on the gas positive or negative here?",
+        "The gas loses thermal energy, so q is negative."
+      ],
+      "why": "The compression does 400 J of work on the gas, which is positive, and the thermal energy lost is negative. The internal energy rises by 150 J. Giving −250 − 400 = −650 J shows that both signs are wrong."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-09",
+      "type": "short",
+      "q": "Water is boiling at 100 °C in an electric kettle that supplies thermal energy at a constant rate. Explain what happens to the internal energy of the water as it turns into steam, although its temperature does not change.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The internal energy increases, because energy is supplied to the water.",
+          "any": [
+            "increases",
+            "rises",
+            "goes up",
+            "more internal energy",
+            "gains"
+          ]
+        },
+        {
+          "text": "The potential energy of the molecules increases as they are pulled further apart against the attractive forces, while the mean kinetic energy stays the same.",
+          "any": [
+            "potential",
+            "pulled apart",
+            "further apart",
+            "separation",
+            "against the attraction",
+            "against attractive",
+            "break bonds",
+            "overcome"
+          ]
+        }
+      ],
+      "model": "The thermal energy supplied increases the internal energy. The temperature is constant, so the mean kinetic energy of the molecules does not change; instead the potential energy increases as the molecules are separated against the attractive forces between them.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Two ideas are needed: the internal energy rises, and the extra energy is potential, not kinetic. \"The temperature stays the same so the internal energy stays the same\" is the common slip."
+    },
+    {
+      "id": "phy-a2-internal-energy-first-law-10",
+      "type": "short",
+      "q": "A gas is taken around a cycle on a p–V diagram. It expands from V₁ to V₂ at a high constant pressure, and later it is compressed from V₂ back to V₁ at a lower constant pressure. Explain how the net work done by the gas can be found from a p–V diagram of the cycle and why this net work is positive.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The work done by the gas in expanding is the area under the expansion line (p ΔV).",
+          "any": [
+            "area under",
+            "p δv",
+            "pδv",
+            "p × change in volume",
+            "pressure × change in volume"
+          ]
+        },
+        {
+          "text": "The work done on the gas in the compression is the (smaller) area under the compression line, because the pressure is lower.",
+          "any": [
+            "compression",
+            "lower pressure",
+            "smaller area",
+            "less work"
+          ]
+        },
+        {
+          "text": "The net work is the area enclosed by the loop, and it is positive for the gas because more work is done by the gas than on it.",
+          "any": [
+            "enclosed",
+            "inside the loop",
+            "area of the loop",
+            "between the lines",
+            "more work is done by",
+            "difference"
+          ]
+        }
+      ],
+      "model": "The work done by the gas on expansion is the area under the high-pressure line, p ΔV. The work done on the gas during compression is the area under the lower-pressure line, which is smaller. The net work is the area enclosed by the loop. It is positive for the gas because the work it does on expanding is greater than the work done on it in compression.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "The marks are for the area under each stage, the comparison of the two areas, and the identification of the enclosed area as the net work."
+    }
+  ]
+}

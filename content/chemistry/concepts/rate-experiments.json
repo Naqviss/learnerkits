@@ -1,0 +1,422 @@
+{
+  "id": "rate-experiments",
+  "title": "Measuring and interpreting rates",
+  "level": "igcse",
+  "summary": "Choose a suitable method to follow a reaction, read volume-time graphs, compare curves, and calculate a mean rate or the rate at one moment from data.",
+  "sections": [
+    {
+      "heading": "What is measured and how rate is calculated",
+      "body": "To find a rate you need to measure something that changes as the reaction goes on, and you also need to measure the time. The quantity can be the volume of gas made, the loss in mass of the reaction mixture, the time for a solution to turn cloudy, or a change in colour.\n\n**Rate = amount of reactant used or product made ÷ time taken**\n\nThe units follow from the measurement: cm³/s if you measure volume, g/s for mass, or mol/s if the amount is in moles. When a reaction is timed to reach the same end point each time, such as the disappearance of a cross, the rate is proportional to 1 ÷ time, so a result that takes half as long is twice as fast.\n\nThe rate of a reaction is not constant. It is fastest at the start, when the reactant concentrations are highest, and slows down as the reactants are used up."
+    },
+    {
+      "heading": "Four common methods",
+      "body": "**Gas syringe.** The reaction flask is connected to a gas syringe, and the volume of gas is read at regular times. This is suitable for any reaction that makes a gas, such as magnesium with acid (hydrogen), marble with acid (carbon dioxide) or hydrogen peroxide with manganese(IV) oxide (oxygen). The apparatus must be airtight, and the bung must go in quickly so that no gas escapes before the timing starts. A syringe is better than collecting over water for carbon dioxide, which dissolves slightly in water.\n\n**Loss in mass.** The flask stands on a balance and the mass is read at regular times as gas escapes. A loose plug of cotton wool stops liquid spraying out with the gas. This works well for a heavy gas such as carbon dioxide, but badly for hydrogen, because its mass is so small that the balance hardly changes.\n\n**Disappearing cross.** Sodium thiosulfate reacts with hydrochloric acid to make a yellow precipitate of sulfur, so the mixture turns cloudy. The flask stands on a cross drawn on paper and you time how long it takes for the cross to disappear when viewed from above. It is simple but subjective, so the same person should judge each time.\n\n**Colour change.** If a reaction changes the colour of the mixture, the time for the colour to change, or a colorimeter reading, can be used. A colorimeter gives numbers and is more objective than judging by eye."
+    },
+    {
+      "heading": "Reading graphs of volume against time",
+      "body": "When the volume of gas is plotted against time, the curve has a characteristic shape.\n\n- At the start the curve is **steepest**, because the reactants are at their highest concentration and the reaction is fastest.\n- The curve then gets **less steep** as the reactants are used up and the rate falls.\n- Finally the curve goes **flat**. No more gas is made because one of the reactants, the limiting reactant, has been used up. The reaction has finished.\n\nThe **gradient** of the curve at any point is the rate at that moment: the steeper the line, the faster the reaction.\n\nTo compare two experiments on one set of axes, look at two features. A steeper curve means a faster reaction. The height at which the curve flattens shows how much product is made in total. Heating the mixture, adding a catalyst, using a powder or increasing the concentration of an excess reagent makes the curve steeper but leaves the final height unchanged. Using more of the limiting reactant raises the final height."
+    },
+    {
+      "heading": "Calculating a mean rate",
+      "body": "A **mean rate** is the average rate over a stated period:\n\n**mean rate = change in quantity ÷ time taken**\n\nFor the whole reaction, divide the final volume by the time taken to reach it. To find the mean rate over part of the reaction, read the quantity at the start and end of that period from the graph or table, subtract them, and divide by the difference in the times.\n\nFor example, if the volume is 28 cm³ at 20 s and 56 cm³ at 60 s, the mean rate for that period is (56 − 28) ÷ (60 − 20) = 28 ÷ 40 = 0.70 cm³/s.\n\nFor a mass-loss experiment the calculation is the same, with the loss in mass in grams. To express the rate in mol/s, convert the amount to moles first: moles of gas = mass ÷ Mr, or volume in cm³ ÷ 24 000 at room temperature and pressure. Always include the unit."
+    },
+    {
+      "heading": "The rate at one moment: the gradient of a tangent",
+      "body": "A mean rate hides the fact that the rate keeps changing. To find the rate at one particular time, draw a **tangent** to the curve at that point. This is a straight line that touches the curve there without crossing it. Choose two points far apart on the tangent, find the vertical change and the horizontal change, and divide:\n\n**rate at that moment = vertical change ÷ horizontal change**\n\nThe gradient of the tangent at the start of the reaction (time zero) is the **initial rate**. Because the curve is steepest at the start, the initial rate is the largest, and it is the best value to use when comparing how a change in conditions affects the rate. As the curve flattens, the tangent becomes shallower and the rate falls towards zero when the curve is horizontal.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "Making the experiment fair and choosing a method",
+      "body": "To test one factor, change only that one and keep everything else the same. This means using the same volume and concentration of acid, the same mass and form of solid, the same temperature (use a water bath) and the same apparatus. The factor you change is the independent variable, and the one you measure is the dependent variable. Repeat each experiment and calculate a mean, and ignore any anomalous result.\n\nTo choose a method, look at what the reaction produces. A gas that is not too light: use a gas syringe or a balance. A precipitate that makes the mixture cloudy: use the disappearing cross. A change of colour: time it or use a colorimeter. When there is no easy signal, samples can be taken at intervals and analysed.\n\nTiming should start the instant the reactants are mixed. Common errors are gas escaping before the bung is in place, a sticking syringe plunger, and judging the end point by eye. Timing 'until the reaction finishes' is unreliable because the rate falls gradually, so it is better to time a fixed amount of product."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Mean rates from a table of results",
+      "problem": "A student collects hydrogen from magnesium and excess dilute acid and records the volume: 0 s: 0 cm³; 20 s: 28 cm³; 40 s: 46 cm³; 60 s: 56 cm³; 80 s: 60 cm³; 100 s: 60 cm³. Calculate the mean rate for each 20 s interval and explain the trend.",
+      "steps": [
+        "0 to 20 s: (28 − 0) ÷ 20 = 1.4 cm³/s.",
+        "20 to 40 s: (46 − 28) ÷ 20 = 0.90 cm³/s.",
+        "40 to 60 s: (56 − 46) ÷ 20 = 0.50 cm³/s.",
+        "60 to 80 s: (60 − 56) ÷ 20 = 0.20 cm³/s.",
+        "80 to 100 s: (60 − 60) ÷ 20 = 0 cm³/s.",
+        "The rate falls because the acid and magnesium are used up. It reaches zero when the volume stops changing, so the reaction has finished."
+      ],
+      "answer": "1.4, 0.90, 0.50, 0.20 and 0 cm³/s: the rate falls steadily to zero"
+    },
+    {
+      "title": "Rate at one moment from a tangent",
+      "problem": "A tangent is drawn to a volume-time curve at 30 s. It passes through the points (10 s, 10 cm³) and (50 s, 42 cm³). Calculate the rate at 30 s.",
+      "steps": [
+        "Vertical change = 42 − 10 = 32 cm³.",
+        "Horizontal change = 50 − 10 = 40 s.",
+        "Gradient = 32 ÷ 40 = 0.80 cm³/s."
+      ],
+      "answer": "0.80 cm³/s"
+    },
+    {
+      "title": "Comparing two curves",
+      "problem": "Experiment 1 and experiment 2 both use 0.10 g of magnesium and excess acid. Curve 2 is steeper at the start than curve 1, but both flatten at 100 cm³. What can you conclude?",
+      "steps": [
+        "A steeper curve means a faster rate, so experiment 2 has the higher rate.",
+        "Both curves flatten at the same volume, so the same amount of product forms. The amount of limiting reactant (magnesium) is the same in both.",
+        "The change that explains this is one that affects rate but not the amount of magnesium: a higher temperature, a catalyst, or more concentrated acid (in excess)."
+      ],
+      "answer": "Experiment 2 is faster but makes the same total volume of hydrogen"
+    }
+  ],
+  "mistakes": [
+    "A steeper curve means more gas is made in the end. → Steepness shows the rate. The total amount of product is shown by the height at which the curve flattens, which depends on the limiting reactant.",
+    "The curve goes flat because the reaction is too slow to see. → It goes flat because one reactant has been used up, so no more product forms.",
+    "Calculating the mean rate by dividing the time by the volume. → The rate is the change in quantity divided by time, so volume ÷ time. A rate in cm³/s should get smaller when the reaction slows down.",
+    "Using the final volume, rather than the change in volume, when finding the rate for part of the reaction. → Use the difference between the values at the start and the end of the interval, and divide by the difference in the times.",
+    "Measuring mass loss for a reaction that releases hydrogen. → Hydrogen has such a low mass that the balance reading changes by almost nothing. Use a gas syringe instead.",
+    "In the disappearing cross method, the rate is the time taken. → Rate is proportional to 1 ÷ time. A short time means a high rate."
+  ],
+  "glossary": [
+    {
+      "term": "rate of reaction",
+      "definition": "The change in the amount of a reactant or product per unit time.",
+      "markScheme": "Say 'change in amount (or concentration) per unit time'. Give the unit, such as cm³/s or g/s."
+    },
+    {
+      "term": "mean rate",
+      "definition": "The average rate over a stated period, found by dividing the total change in quantity by the total time taken.",
+      "markScheme": "Show the subtraction of the starting and finishing values and the division by the time interval, with a unit."
+    },
+    {
+      "term": "gradient",
+      "definition": "The slope of a graph: the vertical change divided by the horizontal change. On a quantity-time graph it is the rate.",
+      "markScheme": "Say 'change in y divided by change in x'. For a curve, draw a tangent at the point and use two points on the tangent."
+    },
+    {
+      "term": "limiting reactant",
+      "definition": "The reactant that is completely used up first, so that the reaction stops and no more product forms.",
+      "markScheme": "Say that it is 'used up first' and that it 'determines the amount of product'. It is why a volume-time graph levels off."
+    },
+    {
+      "term": "control variable",
+      "definition": "A factor that is kept the same in every experiment so that only the factor being tested affects the result.",
+      "markScheme": "Name a specific control, such as the same volume and concentration of acid or the same temperature, and say why it must stay constant."
+    }
+  ],
+  "practical": {
+    "title": "Rate of reaction between magnesium and hydrochloric acid using a gas syringe",
+    "steps": [
+      {
+        "do": "Set up a conical flask connected by a delivery tube to a 100 cm³ gas syringe. Check the apparatus is airtight by pushing the plunger in a little and seeing whether it springs back.",
+        "why": "Any leak would let hydrogen escape, so the volume measured would be too small."
+      },
+      {
+        "do": "Measure 25 cm³ of 1.0 mol/dm³ hydrochloric acid into the flask. Weigh 0.05 g of magnesium ribbon.",
+        "why": "The acid is in excess (0.025 mol is far more than the 0.0042 mol needed), so the magnesium is the limiting reactant. 0.05 g of magnesium should give about 50 cm³ of hydrogen, which fits within the 100 cm³ syringe."
+      },
+      {
+        "do": "Add the magnesium to the acid, put the bung in immediately and start the stopwatch at the same moment.",
+        "why": "Timing must start as the reactants meet, and any delay in putting in the bung lets gas escape."
+      },
+      {
+        "do": "Read the volume of hydrogen in the syringe every 10 seconds, until it stops changing.",
+        "why": "Regular readings give enough points to draw a smooth curve, and a constant reading shows the reaction is finished."
+      },
+      {
+        "do": "Repeat with one change, for example 0.5 mol/dm³ acid, keeping the mass of magnesium, volume of acid and temperature the same. Plot both curves on the same axes.",
+        "why": "Only one variable is changed, so any difference between the curves is caused by it. The final volume is unchanged because the same mass of magnesium is the limiting reactant, but the curve is less steep because the acid is more dilute."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "rate-experiments-01",
+      "type": "mcq",
+      "q": "Which reaction is most suitable for following by measuring the loss in mass of the flask on a balance?",
+      "options": [
+        "Magnesium with dilute hydrochloric acid, producing hydrogen",
+        "Marble chips with dilute hydrochloric acid, producing carbon dioxide",
+        "Sodium hydroxide solution with dilute hydrochloric acid, in solution",
+        "Zinc with dilute sulfuric acid, producing hydrogen"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Carbon dioxide is a relatively heavy gas, so the loss in mass is large enough to measure. Hydrogen is so light that the balance would hardly change, and the neutralisation produces no gas at all."
+    },
+    {
+      "id": "rate-experiments-02",
+      "type": "mcq",
+      "q": "On a graph of volume of gas against time, the curve becomes horizontal. What does this show?",
+      "options": [
+        "The reaction has finished because one reactant has been used up",
+        "The reaction is at its fastest",
+        "The acid has become more concentrated",
+        "The catalyst has been used up"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A horizontal line means that the volume is no longer changing, so no more gas is being made. This is because the limiting reactant has been used up. The fastest rate is where the curve is steepest, which is at the start."
+    },
+    {
+      "id": "rate-experiments-03",
+      "type": "mcq",
+      "q": "Experiment A reacts 0.10 g of magnesium with an excess of dilute acid at 20 °C. Experiment B is identical except that the acid is at 40 °C. How does the volume-time curve for B compare with the curve for A?",
+      "options": [
+        "Steeper at the start and reaches a higher final volume",
+        "Less steep at the start and reaches the same final volume",
+        "Steeper at the start and reaches the same final volume",
+        "The same steepness and a lower final volume"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A higher temperature increases the rate, so the curve is steeper. The amount of magnesium has not changed, so the same total volume of hydrogen is made. A higher final volume would need more of the limiting reactant."
+    },
+    {
+      "id": "rate-experiments-04",
+      "type": "mcq",
+      "q": "In an experiment to measure the volume of gas given off, the gradient of the curve gets smaller as the reaction proceeds. What is the main reason?",
+      "options": [
+        "The temperature of the mixture keeps falling",
+        "The catalyst is slowly used up",
+        "The product coats the reactants and blocks them",
+        "The concentrations of the reactants fall, so collisions become less frequent"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "As the reactants are used up their concentration falls, so there are fewer collisions per second and the rate decreases. The other options can happen in special cases, but they are not the general explanation, and a catalyst is not used up."
+    },
+    {
+      "id": "rate-experiments-05",
+      "type": "numeric",
+      "q": "Marble chips react with excess dilute hydrochloric acid and 48 cm³ of carbon dioxide is collected in the first 60 seconds. Calculate the mean rate of reaction over this time, in cm³/s.",
+      "answer": 0.8,
+      "unit": "cm³/s",
+      "units": [
+        "cm3/s",
+        "cm3 s-1",
+        "cm³ s⁻¹",
+        "cm³ per s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Mean rate = volume ÷ time",
+        "Mean rate = 48 ÷ 60 = 0.80 cm³/s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rate = quantity ÷ time.",
+        "Divide the volume of gas by the time in seconds."
+      ],
+      "why": "The mean rate is the volume divided by the time, which gives 0.80 cm³/s. Dividing the time by the volume gives 1.25, which is the wrong way up and has the wrong unit."
+    },
+    {
+      "id": "rate-experiments-06",
+      "type": "numeric",
+      "q": "A student collects hydrogen from magnesium and dilute acid. The volumes of gas collected are: 0 s: 0 cm³; 20 s: 28 cm³; 40 s: 46 cm³; 60 s: 56 cm³; 80 s: 60 cm³; 100 s: 60 cm³. Calculate the mean rate of reaction between 20 s and 60 s, in cm³/s.",
+      "answer": 0.7,
+      "unit": "cm³/s",
+      "units": [
+        "cm3/s",
+        "cm3 s-1",
+        "cm³ s⁻¹",
+        "cm³ per s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Volume at 60 s = 56 cm³ and volume at 20 s = 28 cm³, so the change in volume = 28 cm³",
+        "Time interval = 60 − 20 = 40 s",
+        "Mean rate = 28 ÷ 40 = 0.70 cm³/s"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract the volume at 20 s from the volume at 60 s.",
+        "The time interval is 40 s, not 60 s."
+      ],
+      "why": "Using the volume at 60 s (56 cm³) without subtracting the volume at 20 s would include gas made before the interval began. Divide by 40 s, the length of the interval."
+    },
+    {
+      "id": "rate-experiments-07",
+      "type": "numeric",
+      "q": "A tangent is drawn to a volume-time curve at t = 30 s. The tangent passes through the points (10 s, 10 cm³) and (50 s, 42 cm³). Calculate the rate of reaction at 30 s, in cm³/s.",
+      "answer": 0.8,
+      "unit": "cm³/s",
+      "units": [
+        "cm3/s",
+        "cm3 s-1",
+        "cm³ s⁻¹",
+        "cm³ per s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Vertical change = 42 − 10 = 32 cm³",
+        "Horizontal change = 50 − 10 = 40 s",
+        "Gradient = 32 ÷ 40 = 0.80 cm³/s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "tier": "supplement",
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The rate is the gradient of the tangent.",
+        "Use the two points on the tangent to find the vertical and horizontal changes."
+      ],
+      "why": "The gradient of the tangent is the rate at that instant. The two points given are on the tangent, not on the curve, so the answer is 32 ÷ 40, not 42 ÷ 50."
+    },
+    {
+      "id": "rate-experiments-08",
+      "type": "numeric",
+      "q": "A flask containing calcium carbonate and excess hydrochloric acid loses 0.88 g in mass as carbon dioxide escapes during the first 100 s. Calculate the mean rate of formation of carbon dioxide in mol/s. Give your answer in standard form, for example 3.5e-5. (Ar: C = 12, O = 16)",
+      "answer": 0.0002,
+      "unit": "mol/s",
+      "units": [
+        "mol s⁻¹",
+        "mol per s",
+        "mol s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Mr of CO₂ = 12 + (2 × 16) = 44",
+        "Moles of CO₂ = 0.88 ÷ 44 = 0.020 mol",
+        "Mean rate = 0.020 ÷ 100 = 2.0 × 10⁻⁴ mol/s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The mass lost is the mass of carbon dioxide. Convert it to moles first.",
+        "Divide the moles by the time in seconds."
+      ],
+      "why": "A rate in mol/s needs the amount in moles, so convert the mass of CO₂ lost using Mr = 44. Dividing 0.88 g by 100 s gives a rate in g/s, which is not what was asked."
+    },
+    {
+      "id": "rate-experiments-09",
+      "type": "numeric",
+      "q": "In the disappearing cross experiment, the cross disappears after 80 s at 20 °C and after 20 s at 40 °C. How many times greater is the rate of reaction at 40 °C than at 20 °C? Use rate ∝ 1 ÷ time.",
+      "answer": 4,
+      "tolerance": 0.01,
+      "working": [
+        "Rate at 20 °C ∝ 1 ÷ 80",
+        "Rate at 40 °C ∝ 1 ÷ 20",
+        "Ratio = 80 ÷ 20 = 4, so the rate is 4 times greater at 40 °C"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "A shorter time means a faster rate.",
+        "Divide the longer time by the shorter time."
+      ],
+      "why": "The rate is proportional to 1 ÷ time. The shorter time at 40 °C means a higher rate, and the ratio is 80 ÷ 20 = 4."
+    },
+    {
+      "id": "rate-experiments-10",
+      "type": "short",
+      "q": "Describe how you would investigate the effect of temperature on the rate of reaction between sodium thiosulfate solution and dilute hydrochloric acid using the disappearing cross method.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Use the same volume and concentration of each solution every time (control variables), and warm the sodium thiosulfate to a measured temperature, for example in a water bath.",
+          "any": [
+            "same volume",
+            "same concentration",
+            "control",
+            "water bath",
+            "measure the temperature",
+            "thermometer"
+          ]
+        },
+        {
+          "text": "Place the flask on a cross drawn on paper, add the acid and start the stopwatch immediately.",
+          "any": [
+            "cross",
+            "start the stopwatch",
+            "start the timer",
+            "start the clock",
+            "add the acid"
+          ]
+        },
+        {
+          "text": "Look down from above and stop the clock when the cross can no longer be seen.",
+          "any": [
+            "no longer be seen",
+            "disappear",
+            "cannot be seen",
+            "can't see",
+            "no longer visible",
+            "stop the"
+          ]
+        },
+        {
+          "text": "Repeat at several different temperatures; a shorter time shows a faster rate (rate ∝ 1 ÷ time).",
+          "any": [
+            "repeat",
+            "different temperatures",
+            "several temperatures",
+            "shorter time",
+            "1 ÷ time",
+            "1/time",
+            "faster"
+          ]
+        }
+      ],
+      "model": "Measure the same volume and concentration of sodium thiosulfate solution into a flask each time and warm it to a measured temperature in a water bath. Stand the flask on a cross on paper, add the same volume of acid and start the stopwatch. Look down from above and stop the stopwatch when the cross can no longer be seen. Repeat at several temperatures; the shorter the time, the faster the rate.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "A full answer states what is kept constant, how the temperature is set and measured, how the end point is judged and how the results are compared. The most commonly missed mark is the control of other variables."
+    },
+    {
+      "id": "rate-experiments-11",
+      "type": "short",
+      "q": "A student follows the reaction of marble chips with hydrochloric acid by measuring the mass of the flask on a balance. A loose plug of cotton wool is placed in the neck of the flask. Explain why a plug is used and why it is loose.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The plug stops acid spray (liquid droplets) escaping with the gas, which would give a loss in mass that is too large.",
+          "any": [
+            "spray",
+            "splash",
+            "droplets",
+            "liquid escaping",
+            "acid escaping",
+            "stops liquid"
+          ]
+        },
+        {
+          "text": "It is loose so that the carbon dioxide gas can escape (and pressure does not build up); the loss in mass is what is being measured.",
+          "any": [
+            "gas can escape",
+            "gas escape",
+            "carbon dioxide can escape",
+            "pressure",
+            "escape",
+            "let the gas out"
+          ]
+        }
+      ],
+      "model": "The cotton wool stops drops of acid spraying out with the gas, which would make the mass loss appear too large. It must be loose so that carbon dioxide can escape, since the fall in mass is what is measured, and so that pressure does not build up in the flask.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Both parts are needed. A tight plug would trap the gas so the mass would not fall, and no plug would let liquid escape and so give a false reading."
+    }
+  ]
+}

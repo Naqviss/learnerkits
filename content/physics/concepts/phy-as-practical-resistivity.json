@@ -1,0 +1,411 @@
+{
+  "id": "phy-as-practical-resistivity",
+  "title": "Core practical: resistivity of a wire",
+  "level": "as",
+  "summary": "Measure the resistance of a wire for a range of lengths, find its cross-sectional area with a micrometer, and use the gradient of a graph of R against L to find the resistivity, allowing for heating and contact resistance.",
+  "sections": [
+    {
+      "heading": "Resistance and resistivity",
+      "body": "The resistance of a component is the p.d. across it divided by the current through it, R = V ÷ I, in ohms (Ω). For a uniform wire the resistance depends on the material and on the shape. A longer wire has more resistance, because the charge carriers make more collisions with the lattice on the way through. A thicker wire has less, because there are more carriers moving side by side.\n\nThese effects combine in the equation\n\n**R = ρ L ÷ A**\n\nwhere L is the length, A is the cross-sectional area and ρ (rho) is the **resistivity** of the material. Rearranged, ρ = R A ÷ L. The unit of resistivity is the ohm metre, Ω m. Beware: it is not Ω m⁻¹, and it is not the same as the unit of resistance. Resistivity is a property of the material at a given temperature, independent of the size of the sample: copper is about 1.7 × 10⁻⁸ Ω m, constantan about 4.9 × 10⁻⁷ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.\n\nConstantan wire is often used in this experiment because its resistivity changes very little with temperature, so small amounts of heating matter less than they would for copper."
+    },
+    {
+      "heading": "The circuit and the method",
+      "body": "A wire of known material, with a diameter of about 0.3 mm, is stretched straight along a metre rule and taped at the ends. A low-voltage supply (such as one or two cells) is connected in series with an ammeter and the wire. A voltmeter is connected across the part of the wire that is being tested, between two crocodile clips whose separation is the length L. One clip stays fixed at the zero of the rule and the other is moved to a series of lengths, for example 0.100 m up to 1.000 m in steps of 0.100 m.\n\nAt each length the ammeter and voltmeter readings are recorded and R = V ÷ I is calculated. The independent variable is the length L, the dependent variable is the resistance R, and the controls are the wire (material and diameter), the temperature and the supply. The diameter d is measured with a micrometer after the electrical readings, at several places and at right angles at each, and the area is A = π d² ÷ 4.\n\nA digital multimeter on an ohm range can be used in place of the voltmeter and ammeter. It is quicker, but the resistance is small, so contact resistance and any zero error in the meter affect the results more."
+    },
+    {
+      "heading": "The graph, the gradient and the contact resistance",
+      "body": "Because R = (ρ ÷ A) L, a graph of R (vertical axis) against L (horizontal axis) is a straight line through the origin with gradient ρ ÷ A. Then\n\n**ρ = gradient × A**\n\nThe gradient has units of Ω m⁻¹, and multiplying by A in m² gives Ω m. Use at least six lengths so the line is well defined, and draw a best-fit line, using a large triangle for the gradient.\n\nIn practice the line often has a small positive intercept on the R axis. The crocodile clips, the leads and the contacts all add a contact resistance in series with the wire. It is the same for every length, so it adds a constant to every R, and the line is moved upward without any change in its slope. That is why a graph is better than a single measurement: the gradient is not affected by a constant extra resistance, while R ÷ L from a single reading would be. Do not force the line through the origin. Let the best-fit line find its own intercept."
+    },
+    {
+      "heading": "Heating, uncertainties and evaluation",
+      "body": "A current in a wire heats it. The resistivity of a metal rises with temperature, so a warm wire gives a larger R than a cool one and the readings no longer depend on length alone. Keep the current small, use a low supply voltage, and switch off between readings. Constantan's small temperature coefficient helps. If the wire feels warm, the current is too large.\n\nThe percentage uncertainty in ρ is the percentage uncertainty in the gradient plus twice that in d, because A ∝ d². For d = 0.30 mm read to 0.01 mm the diameter gives 3.3 %, which doubles to 6.7 %, so the micrometer measurement is usually the largest uncertainty. Average several readings of d, check the zero error and measure at right angles.\n\nOther errors are the clip not making good contact (clean the wire), a kink in the wire which changes the length and the cross-section, parallax when reading the length on the rule (view from directly above), and zero errors on the meters. Draw a worst-fit line for the uncertainty in the gradient. Compare ρ with the data-book value: if it differs by more than the uncertainty, look for a systematic error, such as an incorrectly read diameter.\n\nSafety: the wire can become hot enough to burn skin, so keep the current low and do not touch it. Disconnect the supply when making changes."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resistivity from the gradient of a graph",
+      "problem": "A graph of R against L for a wire of diameter 0.315 mm is a straight line with a gradient of 6.4 Ω m⁻¹. Calculate the resistivity of the wire.",
+      "steps": [
+        "A = π d² ÷ 4 = π × (0.315 × 10⁻³ m)² ÷ 4 = 7.79 × 10⁻⁸ m²",
+        "ρ = gradient × A",
+        "ρ = 6.4 Ω m⁻¹ × 7.79 × 10⁻⁸ m² = 5.0 × 10⁻⁷ Ω m"
+      ],
+      "answer": "5.0 × 10⁻⁷ Ω m (close to the value for constantan)"
+    },
+    {
+      "title": "Resistivity from one pair of readings",
+      "problem": "A length of 0.800 m of a wire of diameter 0.38 mm carries a current of 0.250 A when the p.d. across it is 1.94 V. Calculate the resistivity of the material.",
+      "steps": [
+        "R = V ÷ I = 1.94 V ÷ 0.250 A = 7.76 Ω",
+        "A = π × (0.38 × 10⁻³ m)² ÷ 4 = 1.13 × 10⁻⁷ m²",
+        "ρ = R A ÷ L",
+        "ρ = 7.76 Ω × 1.13 × 10⁻⁷ m² ÷ 0.800 m = 1.1 × 10⁻⁶ Ω m"
+      ],
+      "answer": "1.1 × 10⁻⁶ Ω m (about the value for nichrome)"
+    }
+  ],
+  "mistakes": [
+    "Giving the gradient of R against L as the resistivity. → The gradient is ρ ÷ A. Multiply it by the cross-sectional area (in m²) to get ρ.",
+    "Using the diameter as the radius in A = π r², or leaving d in mm. → A = π d² ÷ 4 with d in metres. 0.30 mm is 0.30 × 10⁻³ m, so A is of order 10⁻⁷ m².",
+    "Writing the unit of resistivity as Ω or Ω m⁻¹. → Resistivity is in ohm metres, Ω m. From ρ = R A ÷ L the unit is Ω × m² ÷ m = Ω m.",
+    "Forcing the best-fit line through the origin. → Contact resistance gives a positive intercept on the R axis. The gradient is unaffected only if the line is allowed to find its own intercept.",
+    "Leaving the circuit on between readings. → The wire warms, its resistivity rises and R no longer depends on L alone. Keep the current small and switch off between readings.",
+    "Measuring the length of the wire to the ends of the rule instead of between the clips. → L is the length of wire between the points where the voltmeter is connected."
+  ],
+  "glossary": [
+    {
+      "term": "resistivity",
+      "definition": "A property of a material, ρ = R A ÷ L, equal to the resistance of a sample of unit length and unit cross-sectional area; its unit is the ohm metre.",
+      "markScheme": "Give ρ = R A ÷ L with the symbols explained and the unit Ω m. \"The resistance of the wire\" is the resistance, not the resistivity, and loses the mark."
+    },
+    {
+      "term": "resistance",
+      "definition": "The ratio of the potential difference across a component to the current through it, R = V ÷ I.",
+      "markScheme": "Say p.d. ÷ current. \"Opposition to current\" alone is too vague unless the ratio is stated."
+    },
+    {
+      "term": "ohmic conductor",
+      "definition": "A conductor whose current is directly proportional to the p.d. across it at constant temperature, so that its resistance is constant.",
+      "markScheme": "Say I ∝ V (or R constant) and add \"at constant temperature\"; without the temperature condition the mark is lost."
+    },
+    {
+      "term": "contact resistance",
+      "definition": "Extra resistance at the joints between a wire and clips or leads, added in series with the resistance of the wire.",
+      "markScheme": "Credit extra resistance at a connection. Mention that it adds a constant to every reading and shifts the graph without changing the gradient."
+    },
+    {
+      "term": "zero error",
+      "definition": "A reading from an instrument when the true value is zero; it shifts every reading by the same amount.",
+      "markScheme": "Say a non-zero reading when the quantity measured is zero. It is a systematic error, which repeating does not remove."
+    }
+  ],
+  "practical": {
+    "title": "Measuring the resistivity of a metal wire",
+    "steps": [
+      {
+        "do": "Stretch about 1 m of constantan wire straight along a metre rule and tape it at both ends. Connect a low-voltage supply, an ammeter and the wire in series, with a voltmeter connected across the length of wire being tested through two crocodile clips.",
+        "why": "A straight wire along a rule gives a well-defined length. The voltmeter across just the test length measures the p.d. across the wire between the clips."
+      },
+      {
+        "do": "Check the zero readings of the ammeter and the voltmeter before connecting the supply.",
+        "why": "A zero error adds the same amount to every reading and shifts the graph, so it must be found and corrected."
+      },
+      {
+        "do": "Fix one clip at the zero of the rule and place the other at L = 0.100 m. Switch on, read the voltmeter and ammeter, then switch off at once.",
+        "why": "Switching off between readings stops the wire from heating, which would increase its resistivity and change R."
+      },
+      {
+        "do": "Repeat for L = 0.200 m, 0.300 m and so on up to 1.000 m, reading V and I at each. Choose a supply voltage that gives a current below about 0.3 A.",
+        "why": "At least six lengths give a clear straight line. A small current keeps the heating small. Clip pressure and cleanliness should be the same each time."
+      },
+      {
+        "do": "Calculate R = V ÷ I for each length. Repeat the whole set once more if time allows, and use the mean R for each length.",
+        "why": "A repeat shows anomalous points and reduces random error in the readings."
+      },
+      {
+        "do": "Measure the diameter of the wire with a micrometer at five places along its length, rotating the wire by 90° at each, after checking the zero error. Take the mean and calculate A = π d² ÷ 4.",
+        "why": "The wire is not exactly uniform or circular. A depends on d², so this is the largest source of uncertainty in ρ."
+      },
+      {
+        "do": "Plot R on the vertical axis against L (in m) on the horizontal axis, and draw a best-fit straight line. Do not force the line through the origin.",
+        "why": "R = (ρ ÷ A) L, so the gradient is ρ ÷ A. A positive intercept on the R axis shows contact resistance, which does not change the gradient."
+      },
+      {
+        "do": "Find the gradient with a large triangle and calculate ρ = gradient × A. Draw a worst-fit line to find the uncertainty in the gradient and add twice the percentage uncertainty in d.",
+        "why": "A result needs an uncertainty so that it can be compared with the data-book value of the resistivity."
+      },
+      {
+        "do": "Compare ρ with the data-book value. Do not touch the wire while the current flows, and disconnect the supply at the end.",
+        "why": "A warm wire can burn, and an agreement within the uncertainty is the check that the method works."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-practical-resistivity-01",
+      "type": "mcq",
+      "q": "What is the SI unit of resistivity?",
+      "options": [
+        "Ω m⁻¹",
+        "Ω m",
+        "Ω",
+        "Ω m²"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "From ρ = R A ÷ L the unit is Ω × m² ÷ m = Ω m. The unit Ω is that of resistance, and Ω m⁻¹ comes from dividing by the length instead of multiplying."
+    },
+    {
+      "id": "phy-as-practical-resistivity-02",
+      "type": "mcq",
+      "q": "In an experiment a graph of the resistance R of a uniform wire against its length L is a straight line through the origin. The wire has resistivity ρ and cross-sectional area A. What does the gradient of the graph equal?",
+      "options": [
+        "ρ × A",
+        "A ÷ ρ",
+        "ρ ÷ A",
+        "ρ"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "R = ρ L ÷ A has the form y = m x with m = ρ ÷ A. Choosing ρ on its own forgets the cross-sectional area. To find ρ the gradient must be multiplied by A."
+    },
+    {
+      "id": "phy-as-practical-resistivity-03",
+      "type": "mcq",
+      "q": "In an experiment on the resistivity of a wire, what is the main reason for keeping the current small and switching off the circuit between readings?",
+      "options": [
+        "To stop the wire from stretching permanently, which would change its diameter",
+        "To stop the ammeter from changing the current in the circuit",
+        "To stop the voltmeter from drawing too much current from the wire",
+        "To stop the wire from heating, which would change its resistivity and so its resistance during the experiment"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A current heats the wire, and for a metal the resistivity increases with temperature, so R would not be a function of the length alone. The other statements do not describe real effects at the small currents used: the wire does not stretch, and neither meter changes the current enough to matter."
+    },
+    {
+      "id": "phy-as-practical-resistivity-04",
+      "type": "mcq",
+      "q": "A student's graph of R against L is a straight line with a positive intercept of 0.8 Ω on the R axis, caused by contact resistance at the clips. How does this affect the value of ρ found from the gradient?",
+      "options": [
+        "It does not affect ρ, because the contact resistance adds a constant to every R and leaves the gradient unchanged",
+        "It makes ρ too large, because every resistance reading is too large",
+        "It makes ρ too small, because the line does not start at the origin",
+        "It makes it impossible to find ρ, because the line does not pass through the origin"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "A constant extra resistance shifts the line upward without changing the slope. This is why a graph of R against L is used rather than one value of R ÷ L. Forcing the line through the origin would, in contrast, change the gradient."
+    },
+    {
+      "id": "phy-as-practical-resistivity-05",
+      "type": "numeric",
+      "q": "The potential difference across a length of wire is 2.46 V when the current in it is 0.300 A. Calculate the resistance of the wire.",
+      "answer": 8.200000000000001,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "R = V ÷ I",
+        "R = 2.46 V ÷ 0.300 A",
+        "R = 8.20 Ω"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Which equation links p.d., current and resistance?"
+      ],
+      "why": "Resistance is the p.d. divided by the current. Check that the current is in amperes, not milliamperes."
+    },
+    {
+      "id": "phy-as-practical-resistivity-06",
+      "type": "numeric",
+      "q": "A wire of length 0.750 m and diameter 0.25 mm has a resistance of 7.5 Ω. Calculate the resistivity of the material. Give your answer in standard form, for example 2.8 × 10⁻⁸ or 2.8e-8.",
+      "answer": 4.908738521234051e-07,
+      "unit": "Ω m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "A = π d² ÷ 4 = π × (0.25 × 10⁻³ m)² ÷ 4 = 4.91 × 10⁻⁸ m²",
+        "ρ = R A ÷ L",
+        "ρ = 7.5 × 4.91 × 10⁻⁸ ÷ 0.750 = 4.9 × 10⁻⁷ Ω m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the cross-sectional area in m² from the diameter.",
+        "Rearrange R = ρ L ÷ A to make ρ the subject."
+      ],
+      "why": "Convert the diameter to metres and then find the area. Using the diameter in place of the radius in π r² would give an area four times too large."
+    },
+    {
+      "id": "phy-as-practical-resistivity-07",
+      "type": "numeric",
+      "q": "A resistance wire of resistivity 4.9 × 10⁻⁷ Ω m has a diameter of 0.40 mm. What length of this wire has a resistance of 10.0 Ω?",
+      "answer": 2.564565431501872,
+      "unit": "m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "A = π × (0.40 × 10⁻³ m)² ÷ 4 = 1.26 × 10⁻⁷ m²",
+        "R = ρ L ÷ A, so L = R A ÷ ρ",
+        "L = 10.0 × 1.26 × 10⁻⁷ ÷ 4.9 × 10⁻⁷ = 2.56 m"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the cross-sectional area first.",
+        "L = R A ÷ ρ."
+      ],
+      "why": "Rearrange R = ρ L ÷ A for L. A wire of 0.40 mm diameter and this resistivity has a resistance of only about 3.9 Ω per metre, so over 2 m is needed."
+    },
+    {
+      "id": "phy-as-practical-resistivity-08",
+      "type": "numeric",
+      "q": "In a resistivity experiment the best-fit line of R against L passes through the points (20.0 cm, 3.1 Ω) and (80.0 cm, 8.9 Ω). The wire has a diameter of 0.28 mm. Calculate the resistivity of the wire. Give your answer in standard form, for example 7.4 × 10⁻⁷ or 7.4e-7.",
+      "answer": 5.952270881001461e-07,
+      "unit": "Ω m",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Convert lengths to metres: 0.200 m and 0.800 m",
+        "Gradient = (8.9 − 3.1) Ω ÷ (0.800 − 0.200) m = 9.667 Ω m⁻¹",
+        "A = π × (0.28 × 10⁻³ m)² ÷ 4 = 6.158 × 10⁻⁸ m²",
+        "ρ = gradient × A = 9.667 × 6.158 × 10⁻⁸ = 5.95 × 10⁻⁷ Ω m"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Convert the lengths to metres.",
+        "Gradient = change in R ÷ change in L.",
+        "ρ = gradient × A, with A from the diameter in metres."
+      ],
+      "why": "The gradient must be found in Ω per metre, so the lengths are converted from centimetres. The intercept (1.2 Ω) is contact resistance and has no effect on the gradient. The resistivity is then the gradient times the area."
+    },
+    {
+      "id": "phy-as-practical-resistivity-09",
+      "type": "numeric",
+      "q": "The gradient of a graph of R against L has a percentage uncertainty of 4.0 %. The diameter of the wire is 0.28 mm ± 0.01 mm. The resistivity is calculated from ρ = gradient × π d² ÷ 4. Calculate the percentage uncertainty in the resistivity.",
+      "answer": 11.142857142857142,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Percentage uncertainty in d = 0.01 ÷ 0.28 × 100 = 3.57 %",
+        "A ∝ d², so the percentage uncertainty in A = 2 × 3.57 % = 7.14 %",
+        "Percentage uncertainty in ρ = 4.0 % + 7.14 % = 11.1 %"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "calculate",
+      "hints": [
+        "Find the percentage uncertainty in d.",
+        "Double it because A depends on d².",
+        "Add the percentage uncertainty in the gradient."
+      ],
+      "why": "The percentages add for a product, and the diameter is squared so it counts twice. The diameter is the main contributor, which is why it is measured so carefully."
+    },
+    {
+      "id": "phy-as-practical-resistivity-10",
+      "type": "short",
+      "q": "Describe how to measure the diameter of a wire with a micrometer so that the uncertainty in the area is as small as possible.",
+      "points": [
+        {
+          "text": "Close the jaws and read the zero error before measuring; correct every reading for it.",
+          "any": [
+            "zero error",
+            "zero reading",
+            "close the jaws",
+            "jaws closed",
+            "zero"
+          ]
+        },
+        {
+          "text": "Measure at several different places along the wire.",
+          "any": [
+            "several places",
+            "different places",
+            "along the wire",
+            "different positions",
+            "various places",
+            "five places",
+            "ten places",
+            "many places"
+          ]
+        },
+        {
+          "text": "At each place measure at right angles (rotate the wire by 90°) and take the mean of all the readings.",
+          "any": [
+            "right angles",
+            "perpendicular",
+            "rotate",
+            "90",
+            "mean",
+            "average"
+          ]
+        }
+      ],
+      "model": "Close the jaws and note any zero error, then correct all readings. Measure the diameter at several places along the wire, rotating the wire through 90° at each place, and take the mean of all the readings.",
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "practical",
+      "command": "describe",
+      "why": "Three ideas earn the marks: the zero error check, several positions, and perpendicular directions with a mean. The diameter matters most because it is squared in the area."
+    },
+    {
+      "id": "phy-as-practical-resistivity-11",
+      "type": "short",
+      "q": "A graph of R against L for a wire has a positive intercept on the R axis. Explain what causes the intercept, and why it does not affect the value of the resistivity found from the gradient.",
+      "points": [
+        {
+          "text": "Contact resistance at the clips, connections and leads is in series with the wire.",
+          "any": [
+            "contact resistance",
+            "clips",
+            "leads",
+            "connections",
+            "resistance of the contacts",
+            "resistance of the wires",
+            "in series"
+          ]
+        },
+        {
+          "text": "It adds the same constant resistance to every reading of R, whatever the length, so the whole line is shifted up by that amount and its gradient is unchanged.",
+          "any": [
+            "constant resistance",
+            "constant amount",
+            "same amount",
+            "every reading",
+            "all readings",
+            "each reading",
+            "every length",
+            "shifted",
+            "moved up",
+            "parallel",
+            "gradient is unchanged",
+            "gradient is not",
+            "same gradient",
+            "same slope",
+            "does not change the gradient",
+            "gradient unaffected"
+          ]
+        },
+        {
+          "text": "ρ = gradient × A uses only the gradient, so the resistivity is unaffected.",
+          "any": [
+            "only the gradient",
+            "ρ is unaffected",
+            "resistivity is unaffected",
+            "resistivity is not affected",
+            "not affected",
+            "unaffected",
+            "gradient gives"
+          ]
+        }
+      ],
+      "model": "The clips, leads and contacts have a contact resistance in series with the wire. It adds the same constant resistance to every reading of R, so the line is shifted upward and has a positive intercept, but its gradient is unchanged. Since ρ = gradient × A uses only the gradient, the resistivity is not affected.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "practical",
+      "command": "explain",
+      "why": "The idea is that the extra resistance is constant, so it moves the line without tilting it. Students often say the intercept makes the results inaccurate, which misses the point of using a gradient."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "id": "phy-as-pd-power-energy",
+  "title": "Potential difference, electrical energy and power",
+  "level": "as",
+  "summary": "Define potential difference and e.m.f., use E = QV, P = VI, P = I²R and P = V² ÷ R, and calculate energy, efficiency and cost in kilowatt-hours.",
+  "sections": [
+    {
+      "heading": "Potential difference and the volt",
+      "body": "When charge moves through a component, energy is transferred from the electrical store to other forms: thermal energy in a resistor, light and heat in a lamp, kinetic energy in a motor. The **potential difference (p.d.)** between two points is the energy transferred per unit charge as charge moves from one point to the other:\n\n**V = W ÷ Q**\n\nwhere W is the electrical energy converted to other forms and Q is the charge that passes. This also defines the unit. The **volt (V)** is the p.d. between two points when 1 joule of energy is transferred for each coulomb of charge that passes, so **1 V = 1 J C⁻¹**.\n\nA charge that travels through a p.d. gains or loses energy equal to the charge multiplied by the p.d. For a single electron crossing a p.d. of 1 V, that is 1.60 × 10⁻¹⁹ C × 1 V = 1.60 × 10⁻¹⁹ J. This amount of energy is called the **electronvolt**, and it is a convenient unit for the energies of electrons and other particles. An electron accelerated from rest through 500 V gains 500 eV of kinetic energy."
+    },
+    {
+      "heading": "Electromotive force compared with p.d.",
+      "body": "The **electromotive force (e.m.f.)** of a source is the energy transferred to the charge in the source per unit charge as the charge is driven round a complete circuit: E = W ÷ Q. Here the energy is converted from chemical (or another form) into electrical energy. The name is unfortunate, because e.m.f. is not a force, and it is measured in volts.\n\nThe two quantities use the same equation and the same unit, but they describe opposite energy changes:\n\n- **e.m.f.**: energy supplied to each coulomb by the source (other form → electrical)\n- **p.d.**: energy taken from each coulomb by a component (electrical → other form)\n\nA 1.5 V cell gives 1.5 J to every coulomb that passes through it. A lamp that has a p.d. of 1.5 V across it converts 1.5 J of electrical energy to light and heat for every coulomb that goes through. In a complete circuit, the energy supplied by the source is equal to the energy transferred in all the components, as you will see in more detail with Kirchhoff's second law. In a definition, write \"potential difference\" or \"p.d.\"; \"voltage\" is the everyday word and is best avoided there."
+    },
+    {
+      "heading": "Energy and power in electrical circuits",
+      "body": "Combine V = W ÷ Q with Q = I t. The electrical energy transferred is\n\n**E = Q V = V I t**\n\nand the rate of transfer, the power, is\n\n**P = E ÷ t = V I**\n\nPower is measured in watts, 1 W = 1 J s⁻¹. If the component is an ohmic resistor, you can substitute V = I R or I = V ÷ R to get two more forms:\n\n**P = I² R**  and  **P = V² ÷ R**\n\nWhich form should you use? Pick the one that contains the quantity that is the same for the components you are comparing.\n\n- Components in **series** carry the **same current**, so P = I² R: the larger resistance dissipates more power. In series, a 6.0 Ω resistor dissipates twice as much power as a 3.0 Ω resistor.\n- Components in **parallel** have the **same p.d.**, so P = V² ÷ R: the smaller resistance dissipates more power. In parallel, a 3.0 Ω resistor dissipates twice as much power as a 6.0 Ω resistor.\n\nThe squares matter. For a fixed resistance, doubling the p.d. doubles the current, so the power rises four times. Halving the current in a resistor cuts the power to a quarter. For a filament lamp the resistance changes with temperature, so you can still use P = V I, but P = V² ÷ R only with the resistance at the working temperature, found from R = V ÷ I."
+    },
+    {
+      "heading": "The kilowatt-hour and the cost of electricity",
+      "body": "Household electricity is sold in kilowatt-hours. A **kilowatt-hour (kW h)** is the energy transferred by a device of power 1 kW operating for 1 hour. It is a unit of energy, not of power, so \"kilowatts per hour\" is wrong.\n\n**energy in kW h = power in kW × time in hours**\n\n**cost = energy in kW h × price per kW h**\n\nTo convert to joules, 1 kW h = 1000 W × 3600 s = **3.6 × 10⁶ J**. Use kW and hours together for cost problems and you never need joules. Use W and seconds together for physics problems and you do not need kW h. Mixing the two systems, such as kW with seconds, is the usual source of errors.\n\nA real-world picture: a 2.0 kW kettle running for 3 minutes uses 2.0 × (3 ÷ 60) = 0.10 kW h, a few pence worth, even though it feels like a lot of power. A 100 W lamp left on for 10 hours uses 1.0 kW h, ten times the energy of the kettle's quick boil. Energy depends on how long a device runs as well as how powerful it is."
+    },
+    {
+      "heading": "Efficiency and heating losses",
+      "body": "No device turns all its input energy into the form you want. The **efficiency** of a device compares the useful output with the total input:\n\n**efficiency = useful output energy ÷ total input energy**\n\nThe same fraction holds for powers, since time cancels: efficiency = useful output power ÷ total input power. Multiply by 100 to give a percentage. Efficiency can never exceed 1 (100 %), and a result larger than that means you have inverted the ratio.\n\nFor an electrical heater, nearly all the input becomes thermal energy, so its efficiency is close to 100 % when heating is the purpose. For a filament lamp most of the energy is thermal and only a small fraction is light, so as a lamp it is inefficient. A motor lifting a load has useful output equal to the gain in gravitational potential energy, mgh, and the rest is thermal energy in the windings and friction.\n\nHeating in the cables is one reason power companies transmit electricity at very high voltage. For a given power P = V I delivered, raising V by a factor of 10 lowers the current by a factor of 10. The power wasted as heat in the cables is I² R, so it falls by a factor of 100."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Power, current and energy for a lamp",
+      "problem": "A car lamp is rated 12 V, 36 W. Calculate (a) the current in the lamp, (b) its resistance when working normally, and (c) the energy it transfers in 5.0 minutes.",
+      "steps": [
+        "I = P ÷ V = 36 ÷ 12 = 3.0 A",
+        "R = V ÷ I = 12 ÷ 3.0 = 4.0 Ω (or R = V² ÷ P = 144 ÷ 36 = 4.0 Ω)",
+        "t = 5.0 × 60 = 300 s",
+        "E = P t = 36 × 300 = 10800 J (check: Q = I t = 900 C and E = Q V = 900 × 12 = 10800 J)"
+      ],
+      "answer": "I = 3.0 A, R = 4.0 Ω, E = 1.1 × 10⁴ J (10 800 J)"
+    },
+    {
+      "title": "Cost and energy in joules",
+      "problem": "An electric kettle is rated 2.3 kW. It is used for a total of 12 minutes each day. Electricity costs 28 pence per kW h. Calculate the energy used in 30 days in kW h and in joules, and the cost.",
+      "steps": [
+        "Time per day = 12 ÷ 60 = 0.20 h, so time in 30 days = 6.0 h",
+        "Energy = power × time = 2.3 kW × 6.0 h = 13.8 kW h",
+        "Energy in joules = 13.8 × 3.6 × 10⁶ = 4.97 × 10⁷ J",
+        "Cost = 13.8 × 28 = 386.4 pence, which is about £3.86"
+      ],
+      "answer": "13.8 kW h = 5.0 × 10⁷ J, costing about £3.86"
+    }
+  ],
+  "mistakes": [
+    "p.d. and e.m.f. are the same thing, both are the energy given to charge. → Both are energy per unit charge and both use the volt, but e.m.f. is the energy given to each coulomb by the source, and p.d. is the energy taken from each coulomb in a component.",
+    "Halving the voltage across a resistor halves the power. → P = V² ÷ R, so power depends on the square of the p.d. Half the voltage gives a quarter of the power.",
+    "A kilowatt-hour is a unit of power, or \"kilowatts per hour\". → A kilowatt-hour is a unit of energy: power in kW multiplied by time in hours. 1 kW h = 3.6 × 10⁶ J.",
+    "Putting the time in minutes into E = V I t, or the power in watts into a cost calculation with hours. → For joules use seconds and watts. For kW h use kilowatts and hours. Convert before you multiply.",
+    "Using P = V² ÷ R to say that the larger resistor in series gets less power. → Check what is the same. In series the current is the same, so P = I² R and the larger resistor dissipates more. In parallel the p.d. is the same and the smaller resistor dissipates more."
+  ],
+  "glossary": [
+    {
+      "term": "potential difference",
+      "definition": "The energy transferred from electrical energy to other forms per unit charge as charge passes between two points: V = W ÷ Q.",
+      "markScheme": "State \"energy transferred (converted) per unit charge\" and make clear it is electrical energy changed into other forms. \"The energy used\" or \"the force pushing charge\" loses the mark."
+    },
+    {
+      "term": "volt",
+      "definition": "The p.d. between two points when one joule of energy is transferred for each coulomb of charge passing between them (1 V = 1 J C⁻¹).",
+      "markScheme": "Say \"one joule per coulomb\". \"One joule of energy\" without \"per coulomb\" loses the mark."
+    },
+    {
+      "term": "electromotive force (e.m.f.)",
+      "definition": "The energy transferred to the charge by a source per unit charge, as the charge is driven round a complete circuit.",
+      "markScheme": "Say the source transfers chemical (or other) energy to electrical energy per unit charge. Describing e.m.f. as a force, or as \"the voltage when current flows\", loses the mark."
+    },
+    {
+      "term": "power",
+      "definition": "The rate of transfer of energy, P = E ÷ t, measured in watts (1 W = 1 J s⁻¹).",
+      "markScheme": "Say \"rate of energy transfer\" (or energy per second). \"Energy\" alone is not power."
+    },
+    {
+      "term": "kilowatt-hour",
+      "definition": "The energy transferred by a device of power 1 kW operating for 1 hour; 1 kW h = 3.6 × 10⁶ J.",
+      "markScheme": "Say it is a unit of energy and give the working: power in kW × time in hours. \"Kilowatts per hour\" loses the mark."
+    },
+    {
+      "term": "efficiency",
+      "definition": "The ratio of useful output energy (or power) to total input energy (or power).",
+      "markScheme": "Give it as useful ÷ total. A ratio of total ÷ useful, or a value above 100 %, is wrong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-pd-power-energy-01",
+      "type": "mcq",
+      "q": "Which of these is equivalent to one volt?",
+      "options": [
+        "1 J C⁻¹",
+        "1 J s⁻¹",
+        "1 C J⁻¹",
+        "1 A s"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The volt is one joule of energy per coulomb of charge, V = W ÷ Q. 1 J s⁻¹ is the watt, 1 C J⁻¹ inverts the ratio, and 1 A s is a coulomb."
+    },
+    {
+      "id": "phy-as-pd-power-energy-02",
+      "type": "mcq",
+      "q": "The p.d. across a fixed resistor is doubled. By what factor does the power dissipated in the resistor change?",
+      "options": [
+        "It is twice as great.",
+        "It is one half as great.",
+        "It is four times as great.",
+        "It is one quarter as great."
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Doubling V doubles I for an ohmic resistor, and P = V I (or V² ÷ R) increases by 2 × 2 = 4. Choosing \"twice\" treats power as proportional to p.d., forgetting that the current also doubles."
+    },
+    {
+      "id": "phy-as-pd-power-energy-03",
+      "type": "mcq",
+      "q": "A 3.0 Ω resistor and a 6.0 Ω resistor are connected in parallel across an ideal 12 V supply. Which statement is correct?",
+      "options": [
+        "The two resistors dissipate the same power because they have the same p.d.",
+        "The 6.0 Ω resistor dissipates twice the power of the 3.0 Ω resistor.",
+        "The 3.0 Ω resistor dissipates four times the power of the 6.0 Ω resistor.",
+        "The 3.0 Ω resistor dissipates twice the power of the 6.0 Ω resistor."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "In parallel the p.d. is the same, so P = V² ÷ R: 144 ÷ 3.0 = 48 W and 144 ÷ 6.0 = 24 W. The tempting answer that the 6.0 Ω resistor dissipates more applies the series rule that more resistance means more power, which only works when the current is the same."
+    },
+    {
+      "id": "phy-as-pd-power-energy-04",
+      "type": "mcq",
+      "q": "An electric heater of power 500 W is switched on for 3.0 hours. How much energy does it transfer?",
+      "options": [
+        "1.5 × 10³ J",
+        "5.4 × 10⁶ J",
+        "9.0 × 10⁴ J",
+        "1.5 × 10⁶ J"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "E = P t = 500 W × (3.0 × 3600 s) = 5.4 × 10⁶ J, which is 1.5 kW h. Choosing 1.5 × 10³ J multiplies 500 W by 3.0 with no conversion of hours to seconds, and 9.0 × 10⁴ J uses minutes."
+    },
+    {
+      "id": "phy-as-pd-power-energy-05",
+      "type": "numeric",
+      "q": "A charge of 45 C passes through a lamp that has a p.d. of 12 V across it. Calculate the energy transferred by the lamp.",
+      "answer": 540,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "V = W ÷ Q, so W = Q V",
+        "W = 45 × 12 = 540 J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Rearrange V = W ÷ Q to make W the subject."
+      ],
+      "why": "p.d. is energy per unit charge, so the energy is the charge multiplied by the p.d.: 45 C × 12 J C⁻¹ = 540 J."
+    },
+    {
+      "id": "phy-as-pd-power-energy-06",
+      "type": "numeric",
+      "q": "An electric kettle has a heating element of resistance 46 Ω connected to a 230 V supply. Calculate the energy transferred to the element in 3.0 minutes. Give your answer in kJ.",
+      "answer": 207.0,
+      "unit": "kJ",
+      "units": [
+        "kJ"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "P = V² ÷ R = 230² ÷ 46 = 1150 W",
+        "t = 3.0 × 60 = 180 s",
+        "E = P t = 1150 × 180 = 207000 J",
+        "E = 207 kJ"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the power first. Which form of the power equation uses V and R?",
+        "Time must be in seconds when the power is in watts.",
+        "Divide your answer in joules by 1000 to get kilojoules."
+      ],
+      "why": "The resistance and p.d. are known, so use P = V² ÷ R = 1150 W. Multiply by the time in seconds to get 207 000 J, which is 207 kJ. Using 3.0 minutes directly gives an answer 60 times too small."
+    },
+    {
+      "id": "phy-as-pd-power-energy-07",
+      "type": "numeric",
+      "q": "An electric shower is rated 8.5 kW. It is used for 12 minutes each day. Electricity costs 15 cents per kW h. Calculate the cost of running the shower for 30 days, in cents.",
+      "answer": 765.0,
+      "unit": "cents",
+      "units": [
+        "cent",
+        "c"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Time per day = 12 ÷ 60 = 0.20 h, so in 30 days t = 6.0 h",
+        "Energy = 8.5 kW × 6.0 h = 51.0 kW h",
+        "Cost = 51.0 × 15 = 765 cents"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Energy in kW h is power in kW multiplied by time in hours.",
+        "Work out the total time in hours for the 30 days first."
+      ],
+      "why": "Keep kW and hours together so no conversion to joules is needed: 8.5 kW × 6.0 h = 51 kW h, and 51 × 15 cents = 765 cents."
+    },
+    {
+      "id": "phy-as-pd-power-energy-08",
+      "type": "numeric",
+      "q": "An electric motor is connected to a 24 V supply and draws a steady current of 2.5 A. It raises a load of mass 6.0 kg through a height of 4.0 m at a steady speed in 12 s. Calculate the efficiency of the motor as a percentage. (g = 9.81 m s⁻²)",
+      "answer": 32.7,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "Input power = V I = 24 × 2.5 = 60 W",
+        "Useful output power = m g h ÷ t = (6.0 × 9.81 × 4.0) ÷ 12 = 19.62 W",
+        "Efficiency = 19.62 ÷ 60 × 100 = 32.7 %"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Useful output is the gain in gravitational potential energy per second.",
+        "Input power is the electrical power V I.",
+        "Efficiency is useful output divided by total input."
+      ],
+      "why": "The useful output is the rate of gaining gravitational potential energy, 19.6 W, out of an electrical input of 60 W, giving about 33 %. The rest is dissipated as thermal energy in the motor and by friction."
+    },
+    {
+      "id": "phy-as-pd-power-energy-09",
+      "type": "short",
+      "q": "State the difference between the e.m.f. of a cell and the p.d. across a resistor connected to the cell.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "e.m.f. is the energy transferred to the charge by the source (chemical to electrical) per unit charge.",
+          "any": [
+            "chemical",
+            "source",
+            "cell supplies",
+            "to electrical",
+            "electrical energy gained",
+            "given to",
+            "gains energy",
+            "supplied"
+          ]
+        },
+        {
+          "text": "p.d. is the energy transferred from the charge to other forms (electrical to thermal, etc.) per unit charge in the component.",
+          "any": [
+            "from electrical",
+            "to thermal",
+            "to heat",
+            "other forms",
+            "transferred from",
+            "converted from",
+            "transferred to thermal",
+            "electrical to"
+          ]
+        }
+      ],
+      "model": "The e.m.f. is the energy per unit charge that the cell transfers to the charge, chemical to electrical. The p.d. across the resistor is the energy per unit charge transferred from electrical energy to other forms, such as thermal energy, in the resistor.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Both are \"energy per unit charge\", so the marks are for the direction of the energy change: into the charge for e.m.f., out of the charge for p.d."
+    },
+    {
+      "id": "phy-as-pd-power-energy-10",
+      "type": "short",
+      "q": "Define the kilowatt-hour and show that it is equal to 3.6 × 10⁶ J.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One kilowatt-hour is the energy transferred by a device of power 1 kW in a time of 1 hour.",
+          "any": [
+            "1 kw",
+            "one kilowatt",
+            "1 hour",
+            "one hour",
+            "1 h",
+            "power of 1000",
+            "1000 w"
+          ]
+        },
+        {
+          "text": "1 kW h = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+          "any": [
+            "1000",
+            "3600",
+            "3.6 × 10",
+            "3.6e6",
+            "3.6 x 10"
+          ]
+        }
+      ],
+      "model": "One kilowatt-hour is the energy transferred by a 1 kW device in 1 hour. E = P t = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+      "command": "define",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The unit is energy, so the definition needs power and time. The conversion needs both 1000 W and 3600 s."
+    },
+    {
+      "id": "phy-as-pd-power-energy-11",
+      "type": "short",
+      "q": "Electrical energy is transmitted from power stations at very high voltage. Explain how this reduces the energy wasted in the cables.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "For a given power delivered, P = V I, so a higher voltage means a smaller current.",
+          "any": [
+            "p = vi",
+            "p = v i",
+            "p = iv",
+            "smaller current",
+            "lower current",
+            "less current",
+            "current is lower",
+            "current falls",
+            "current decreases",
+            "current is smaller"
+          ]
+        },
+        {
+          "text": "The power wasted as heat in the cables is I² R.",
+          "any": [
+            "i²r",
+            "i² r",
+            "i2r",
+            "i squared",
+            "heating",
+            "thermal",
+            "heat"
+          ]
+        },
+        {
+          "text": "So a small reduction in current gives a much bigger reduction in power loss, because the loss depends on the current squared (ten times the voltage gives one hundredth of the loss).",
+          "any": [
+            "squared",
+            "square",
+            "i²",
+            "100",
+            "hundred",
+            "proportional to i"
+          ]
+        }
+      ],
+      "model": "For the same power P = V I, a high voltage means a small current. The power wasted as heat in the cables is I² R, which depends on the square of the current, so a ten times higher voltage means a ten times smaller current and a hundred times smaller power loss.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three links: P = V I, loss = I² R, and the square. Many answers say \"less resistance\" or \"higher voltage means less energy lost\" without the current."
+    }
+  ]
+}

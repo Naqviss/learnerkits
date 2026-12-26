@@ -1,0 +1,396 @@
+{
+  "id": "phy-fluid-pressure-buoyancy",
+  "title": "Pressure in fluids, atmosphere and buoyancy",
+  "level": "igcse",
+  "summary": "Explain atmospheric pressure and why liquid pressure rises with depth, use p = ρ × g × h with barometers and manometers, and use upthrust and density to decide whether an object floats or sinks.",
+  "sections": [
+    {
+      "heading": "Atmospheric pressure",
+      "body": "The Earth is surrounded by a layer of air, the atmosphere. Air has mass, so the air above you has weight, and it presses on everything beneath it. The pressure that the air exerts is called **atmospheric pressure**. At sea level it is about 1.0 × 10⁵ Pa (100 kPa; the standard value is 101 kPa). We do not feel this because the fluids in our bodies push outwards with the same pressure, and because the air presses on us equally from every side.\n\nIn terms of particles, the pressure is caused by air molecules colliding with surfaces. Each collision exerts a tiny force, and there are so many collisions that they add up to a steady pressure.\n\nAtmospheric pressure **decreases as you go higher**. There is less air above you, so its weight is smaller. The air is also less dense, because the lower air is squashed by the air above it. At the summit of Mount Everest, the pressure is only about a third of its value at sea level, which is why climbers often need extra oxygen. Near sea level the pressure falls by very roughly 1 kPa for every 100 m of climb, but the rate decreases at greater height, because the air gets thinner."
+    },
+    {
+      "heading": "Barometers and manometers",
+      "body": "A **barometer** measures atmospheric pressure. In a mercury barometer a long glass tube, closed at one end and filled with mercury, is turned upside down in a dish of mercury. The mercury falls a little and then stays at a height of about 760 mm above the level in the dish, leaving a vacuum at the top. The pressure of the atmosphere on the mercury in the dish supports the column, so the atmospheric pressure equals the pressure at the base of the column: p = ρ × g × h. That is why atmospheric pressure is sometimes quoted in millimetres of mercury. With g = 10 N kg⁻¹ and a density of 13 600 kg m⁻³, a 760 mm column gives about 1.03 × 10⁵ Pa; the standard value of 1.01 × 10⁵ Pa comes from using g = 9.81 N kg⁻¹. A barometer would need a column of water about 10 m high, which is why mercury, which is 13.6 times denser, is used.\n\nA **manometer** measures the pressure of a gas supply relative to the atmosphere. It is a U-shaped tube containing a liquid such as water. One end is connected to the gas and the other is open to the air. If the gas pressure is greater than atmospheric pressure, the liquid is pushed down on the gas side and rises on the open side. The difference in level h gives the **excess pressure**, ρ × g × h. The gas pressure is then\n\n**gas pressure = atmospheric pressure + ρ × g × h**\n\nIf the liquid is higher on the gas side, the gas pressure is below atmospheric, and you subtract."
+    },
+    {
+      "heading": "Pressure in a liquid",
+      "body": "The pressure in a liquid is caused by the weight of the liquid above. At the bottom of a tank, there is more liquid above than near the top, so the pressure **increases with depth**. We can work out the pressure at a depth h. Imagine a column of liquid of cross-sectional area A. Its volume is A × h, its mass is ρ × A × h and its weight is ρ × A × h × g. Dividing by the area gives the pressure:\n\n**p = ρ × g × h**\n\nwhere ρ is the density of the liquid in kg m⁻³ (1000 for water), g is the gravitational field strength (10 N kg⁻¹ here) and h is the **depth** in metres. Check that the units work: kg m⁻³ × N kg⁻¹ × m = N m⁻² = Pa.\n\nFour things follow from this equation.\n\n- The pressure depends only on depth, density and g. A wide lake and a narrow tube of water of the same depth have the same pressure at the bottom. The shape of the container does not matter.\n- At any one depth, the pressure is the same in all directions, and is the same at all points at that level.\n- Doubling the depth doubles the pressure due to the liquid, and a denser liquid gives a higher pressure at the same depth.\n- This is the pressure due to the liquid alone. A point under water also has the atmosphere pressing down on the surface, so the **total pressure** is p = atmospheric pressure + ρ × g × h.\n\nThis is why a dam wall is thicker at the base, why submarines need strong hulls and why a diver's ears feel the pressure when diving deeper."
+    },
+    {
+      "heading": "Upthrust",
+      "body": "If you push a ball under water, you feel it pushing back up on your hand. Any object in a fluid (a liquid or a gas) feels an upward force called **upthrust**. The cause is the increase of pressure with depth. The pressure on the bottom of a submerged object is greater than the pressure on its top, because the bottom is deeper. The upward force on the bottom face is therefore bigger than the downward force on the top face, and the resultant of these forces is an upward force, the upthrust.\n\n**Archimedes' principle** gives its size: the upthrust on an object equals the weight of the fluid that the object displaces. For an object that is fully under water, the volume of water displaced is the volume of the object V, so\n\n**upthrust = ρ(fluid) × g × V**\n\nwhere ρ(fluid) is the density of the fluid, not of the object. A cubic metre of anything fully under water feels an upthrust of 1000 × 10 × 1 = 10 000 N. Note that upthrust depends on the volume of fluid pushed aside, and not on the mass of the object."
+    },
+    {
+      "heading": "Floating and sinking",
+      "body": "An object in a fluid has two forces acting vertically: its weight downwards and the upthrust upwards.\n\n- If the **upthrust is less than the weight**, the resultant force is downwards and the object sinks.\n- If the **upthrust is greater than the weight** (when fully submerged), the resultant is upwards. The object rises to the surface.\n- If the **upthrust equals the weight**, the forces are balanced and the object floats, or hangs in the fluid.\n\nFor a fully submerged object the weight is ρ(object) × V × g and the upthrust is ρ(fluid) × V × g, so the comparison reduces to a comparison of densities. An object **floats if its average density is less than the density of the fluid**, and sinks if it is greater. Wood and ice float on water, and steel sinks.\n\nA floating object sinks until the weight of fluid it displaces equals its own weight. A block with density 625 kg m⁻³ floats in water with 62.5 % of its volume under the surface. In a less dense liquid, more of it is submerged, and in a denser liquid, less. This is why a ship rides lower in a river than in the sea.\n\nA steel ship floats although steel is denser than water. The hull is a hollow shape full of air, so the **average density** of the whole ship is less than that of water. It displaces a lot of water, and the weight of that water equals the weight of the ship. If a hole lets water in, the average density increases and it sinks."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Pressure on a diver",
+      "problem": "A diver is 12 m below the surface of the sea. The density of sea water is 1030 kg m⁻³ and atmospheric pressure is 1.0 × 10⁵ Pa. Calculate the pressure due to the water and the total pressure on the diver. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Pressure due to the water = ρ × g × h = 1030 × 10 × 12",
+        "Pressure due to the water = 123 600 Pa",
+        "Total pressure = atmospheric pressure + pressure due to the water = 100 000 + 123 600",
+        "Total pressure = 223 600 Pa, which is about 2.2 × 10⁵ Pa"
+      ],
+      "answer": "123 600 Pa due to the water; about 2.2 × 10⁵ Pa in total"
+    },
+    {
+      "title": "Will it float?",
+      "problem": "A block has a mass of 0.50 kg and a volume of 8.0 × 10⁻⁴ m³. Decide whether it floats in water (density 1000 kg m⁻³) and calculate the volume that is under the surface. (g = 10 N kg⁻¹)",
+      "steps": [
+        "Density of the block = mass ÷ volume = 0.50 ÷ (8.0 × 10⁻⁴) = 625 kg m⁻³",
+        "625 kg m⁻³ is less than 1000 kg m⁻³, so the block floats",
+        "Weight of the block = 0.50 × 10 = 5.0 N, so the upthrust must be 5.0 N",
+        "Upthrust = ρ × g × V(displaced), so V = 5.0 ÷ (1000 × 10) = 5.0 × 10⁻⁴ m³",
+        "Fraction submerged = (5.0 × 10⁻⁴) ÷ (8.0 × 10⁻⁴) = 0.625, which is 62.5 %"
+      ],
+      "answer": "It floats, with 5.0 × 10⁻⁴ m³ (62.5 %) of its volume under the water"
+    }
+  ],
+  "mistakes": [
+    "The pressure at the bottom of a wide lake is greater than at the bottom of a narrow tube of the same depth. → Liquid pressure depends on depth, density and g only. The shape or width of the container does not change it.",
+    "Using the length of the container, or the height from the bottom, as h in ρ × g × h. → h is the vertical depth below the surface of the liquid, to the point where you want the pressure.",
+    "Forgetting the atmosphere. → ρ × g × h is the pressure due to the liquid alone. At a point under the surface of a lake open to the air, the total pressure is atmospheric pressure + ρ × g × h.",
+    "Heavy objects sink and light objects float. → What matters is density. A huge steel ship floats, and a tiny steel pin sinks. An object floats if its average density is less than that of the fluid.",
+    "The upthrust depends on the weight or density of the object. → For an object in a fluid, upthrust = ρ(fluid) × g × V(displaced), the weight of fluid pushed aside. It does not depend on what the object is made of.",
+    "A floating object has no upthrust, or the upthrust is greater than the weight. → When an object floats at rest, the upthrust is exactly equal to its weight."
+  ],
+  "glossary": [
+    {
+      "term": "atmospheric pressure",
+      "definition": "The pressure caused by the weight of the air above a point (and the collisions of air molecules); about 1.0 × 10⁵ Pa at sea level.",
+      "markScheme": "Mention the weight of the air above or collisions of air molecules, and say that it decreases with height."
+    },
+    {
+      "term": "upthrust",
+      "definition": "The upward force that a fluid exerts on an object in it, caused by the pressure at the bottom of the object being greater than at the top.",
+      "markScheme": "Say that it is an upward force from the fluid, caused by the increase of pressure with depth. It is not \"gravity upwards\"."
+    },
+    {
+      "term": "Archimedes' principle",
+      "definition": "The upthrust on an object in a fluid is equal to the weight of the fluid that the object displaces.",
+      "markScheme": "Say \"weight of fluid displaced\". \"Weight of the object\" is wrong unless the object is floating."
+    },
+    {
+      "term": "manometer",
+      "definition": "A U-shaped tube containing a liquid, used to measure the difference between a gas pressure and atmospheric pressure from the difference in the liquid levels.",
+      "markScheme": "Say that the difference in levels shows a pressure difference between the gas and the atmosphere."
+    },
+    {
+      "term": "barometer",
+      "definition": "An instrument for measuring atmospheric pressure, for example from the height of a column of mercury.",
+      "markScheme": "Say that it measures atmospheric pressure. A mercury barometer's column is about 760 mm high at sea level."
+    },
+    {
+      "term": "density",
+      "definition": "The mass of a substance per unit volume, ρ = m ÷ V, in kg m⁻³.",
+      "markScheme": "Give mass ÷ volume with the unit kg m⁻³. \"How heavy it is\" is not a definition."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-fluid-pressure-buoyancy-01",
+      "type": "mcq",
+      "q": "Why does atmospheric pressure decrease as you climb a mountain?",
+      "options": [
+        "There is less air above you, so the weight of air pressing down is smaller",
+        "The force of gravity on the air becomes zero at height",
+        "The air becomes denser higher up, so it presses less",
+        "The air at the top is colder, so its particles are much heavier"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Pressure from the atmosphere comes from the weight of the air above. Higher up, there is less air above and what is there is thinner. Gravity does not become zero: it hardly changes over a mountain's height. The air gets less dense, not denser."
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-02",
+      "type": "mcq",
+      "q": "Two open tanks contain water to the same depth. One tank is very wide and the other is narrow. How does the pressure at the bottom of the wide tank compare with that at the bottom of the narrow tank?",
+      "options": [
+        "It is greater, because there is more water",
+        "It is smaller, because the water is spread out",
+        "It is the same",
+        "It is greater, because the water weighs more per square metre"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a liquid, p = ρ × g × h depends only on the depth, the density and g. The wide tank holds more water in total, but each square metre of the base has the same height of water above it, so the pressure is the same."
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-03",
+      "type": "mcq",
+      "q": "A block of density 800 kg m⁻³ floats in water (density 1000 kg m⁻³) and in oil (density 900 kg m⁻³). Which statement is correct?",
+      "options": [
+        "A larger fraction of the block is under the surface in the water, because the water is denser",
+        "A larger fraction of the block is under the surface in the oil, because the oil is less dense",
+        "The same fraction is under the surface in both, because the weight of the block is the same",
+        "The block floats higher in the oil, because the oil is less dense"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The fraction under the surface is ρ(block) ÷ ρ(fluid): 800 ÷ 1000 = 80 % in water and 800 ÷ 900 = 89 % in the oil. The upthrust must equal the same weight in both, so the less dense oil has to be displaced in a larger volume. The weight is the same, but the upthrust per unit of volume is different."
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-04",
+      "type": "numeric",
+      "q": "A swimming pool is 3.0 m deep and contains water of density 1000 kg m⁻³. Calculate the pressure due to the water at the bottom of the pool. (g = 10 N kg⁻¹)",
+      "answer": 30000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p = ρ × g × h",
+        "p = 1000 × 10 × 3.0",
+        "p = 30 000 Pa"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Use p = ρ g h with the depth 3.0 m. This is the pressure due to the water alone, and does not include the atmosphere.",
+      "hints": [
+        "Which equation links pressure in a liquid with depth and density?"
+      ]
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-05",
+      "type": "numeric",
+      "q": "A diver in a fresh-water lake is at a depth of 15 m. The density of the water is 1000 kg m⁻³ and atmospheric pressure is 1.0 × 10⁵ Pa. Calculate the total pressure on the diver in Pa. Give your answer in standard form, for example 3.2e5 or 3.2 × 10⁵. (g = 10 N kg⁻¹)",
+      "answer": 250000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Pressure due to the water = ρ × g × h = 1000 × 10 × 15 = 150 000 Pa",
+        "Total pressure = atmospheric + water = 100 000 + 150 000",
+        "Total pressure = 250 000 Pa = 2.5 × 10⁵ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The total pressure includes the atmosphere pressing on the surface of the water. The water on its own gives 1.5 × 10⁵ Pa, which is only part of the total.",
+      "hints": [
+        "Calculate the pressure due to the water first.",
+        "Add the atmospheric pressure."
+      ]
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-06",
+      "type": "numeric",
+      "q": "A mercury barometer has a column of mercury 0.745 m high. The density of mercury is 13 600 kg m⁻³. Calculate the atmospheric pressure in Pa. Give your answer in standard form, for example 2.3e5 or 2.3 × 10⁵. (g = 10 N kg⁻¹)",
+      "answer": 101320.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The pressure at the base of the column equals atmospheric pressure",
+        "p = ρ × g × h = 13 600 × 10 × 0.745",
+        "p = 101 320 Pa, which is about 1.01 × 10⁵ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The atmosphere supports the mercury column, so atmospheric pressure equals ρ g h for the mercury. The result is close to the standard value of 1.01 × 10⁵ Pa.",
+      "hints": [
+        "What is the pressure at the base of the mercury column equal to?",
+        "Use p = ρ × g × h with the density of mercury."
+      ]
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-07",
+      "type": "numeric",
+      "q": "A U-tube manometer containing water (density 1000 kg m⁻³) is connected to a gas supply. The water level on the open side is 0.20 m higher than on the gas side. Atmospheric pressure is 1.00 × 10⁵ Pa. Calculate the pressure of the gas in Pa. Give your answer in standard form, for example 2.3e5 or 2.3 × 10⁵. (g = 10 N kg⁻¹)",
+      "answer": 102000.0,
+      "unit": "Pa",
+      "units": [
+        "N m⁻²"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "The gas pressure is higher than atmospheric, because the liquid is pushed higher on the open side",
+        "Excess pressure = ρ × g × h = 1000 × 10 × 0.20 = 2000 Pa",
+        "Gas pressure = 100 000 + 2000 = 102 000 Pa = 1.02 × 10⁵ Pa"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "The higher liquid level on the open side shows that the gas pressure is greater than the atmosphere, by ρ g h. If the higher level had been on the gas side, the 2000 Pa would have been subtracted.",
+      "hints": [
+        "Is the gas pressure bigger or smaller than atmospheric pressure?",
+        "Excess pressure = ρ × g × h."
+      ]
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-08",
+      "type": "numeric",
+      "q": "A solid object of mass 2.4 kg and volume 3.0 × 10⁻³ m³ is held completely under water (density 1000 kg m⁻³) and then released. Calculate the size of the resultant force on it at the instant of release. (g = 10 N kg⁻¹)",
+      "answer": 6.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Weight = m × g = 2.4 × 10 = 24 N downwards",
+        "Upthrust = ρ × g × V = 1000 × 10 × 3.0 × 10⁻³ = 30 N upwards",
+        "Resultant = 30 − 24 = 6.0 N upwards, so the object rises to the surface"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "why": "Compare the upthrust, which depends on the volume of water displaced, with the weight. The upthrust of 30 N is bigger than 24 N, so the object rises. Its density is 800 kg m⁻³, less than water.",
+      "hints": [
+        "Calculate the weight of the object.",
+        "Calculate the upthrust from the volume of water displaced.",
+        "Subtract the smaller force from the larger one."
+      ]
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-09",
+      "type": "short",
+      "q": "Explain why the pressure on a diver increases as the diver goes deeper into the sea.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "At a greater depth there is a greater height (more) of water above the diver, with a greater weight.",
+          "any": [
+            "more water",
+            "weight of water",
+            "greater depth",
+            "height of water",
+            "water above",
+            "weight of the water",
+            "column of water",
+            "more weight"
+          ]
+        },
+        {
+          "text": "Pressure = ρ × g × h, so pressure is proportional to depth.",
+          "any": [
+            "ρgh",
+            "rho g h",
+            "ρ × g × h",
+            "proportional",
+            "depth",
+            "p = ρ",
+            "density × g × height",
+            "density x g x height"
+          ]
+        }
+      ],
+      "model": "At greater depth there is more water above the diver, and so a greater weight of water pressing down on each square metre. In symbols p = ρ × g × h, so the pressure increases in proportion to the depth.",
+      "command": "explain",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two marks: the weight of the water above increases, and the link p = ρ × g × h. Saying only that \"water is heavy\" is not enough."
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-10",
+      "type": "short",
+      "q": "Explain why a steel ship floats on water, but a steel nail sinks.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The ship has a hollow hull full of air, so its average density is less than the density of water, but the solid steel nail is denser than water.",
+          "any": [
+            "average density",
+            "less dense",
+            "hollow",
+            "air",
+            "density of the steel nail",
+            "nail is denser",
+            "denser than water",
+            "more dense than water",
+            "overall density"
+          ]
+        },
+        {
+          "text": "The ship displaces a weight of water equal to its own weight, so the upthrust equals its weight; the nail cannot displace enough water to balance its weight.",
+          "any": [
+            "upthrust",
+            "displaces",
+            "displaced",
+            "weight of water",
+            "weight of the ship",
+            "equal to its weight",
+            "equals its weight"
+          ]
+        }
+      ],
+      "model": "The hull of the ship encloses a large volume of air, so its average density is less than the density of water. The ship sinks until it displaces a weight of water equal to its own weight, so the upthrust balances its weight and it floats. A solid steel nail is denser than water. The upthrust, even when it is fully under water, is smaller than the weight, so it sinks.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "The key idea is average density, together with the upthrust balancing the weight. Saying that \"steel is lighter in a big shape\" does not earn the marks."
+    },
+    {
+      "id": "phy-fluid-pressure-buoyancy-11",
+      "type": "short",
+      "q": "Explain why a fully submerged object experiences an upward force from the water.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The pressure in a liquid increases with depth.",
+          "any": [
+            "increases with depth",
+            "greater depth",
+            "deeper",
+            "pressure is greater at the bottom",
+            "more pressure at the bottom",
+            "higher pressure at the bottom",
+            "pressure increases"
+          ]
+        },
+        {
+          "text": "So the pressure on the bottom of the object is greater than the pressure on the top, giving a bigger upward force on the bottom face than the downward force on the top face.",
+          "any": [
+            "bottom",
+            "greater pressure",
+            "bigger force",
+            "larger force",
+            "greater force",
+            "bigger upward force",
+            "force on the bottom"
+          ]
+        },
+        {
+          "text": "The resultant of these forces is upwards: this is the upthrust.",
+          "any": [
+            "resultant",
+            "net force",
+            "upthrust",
+            "overall force",
+            "difference in force",
+            "difference between the forces"
+          ]
+        }
+      ],
+      "model": "The pressure in the water increases with depth, so the pressure on the bottom of the object is greater than the pressure on its top. The upward force on the bottom face is therefore greater than the downward force on the top face. The resultant of these two forces is upwards, and this is the upthrust.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Three marks: pressure increases with depth, the force on the bottom face is greater, and the resultant is upwards. Writing that \"water pushes things up\" does not explain it."
+    }
+  ]
+}

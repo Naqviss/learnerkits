@@ -1,0 +1,405 @@
+{
+  "id": "phy-earth-moon-orbits",
+  "title": "Earth, Moon and the Sun",
+  "level": "igcse",
+  "summary": "Explain day and night, the seasons, the phases of the Moon and eclipses, and calculate orbital speed and light travel times using v = 2πr ÷ T and distance = speed × time.",
+  "sections": [
+    {
+      "heading": "Day and night: the Earth spins",
+      "body": "The Earth **rotates** about an imaginary line through the North and South poles, called its axis. It makes one complete turn in about 24 hours. At any moment half of the Earth faces the Sun and is in daylight, and the other half faces away and is in darkness. As the Earth turns, a place moves from the dark side into the light, which we call sunrise, and out of it again at sunset.\n\nThe Earth spins from west to east. This is why the Sun appears to move across the sky from east to west, and why it rises in the east and sets in the west. Day and night are caused by the spin of the Earth about its axis, not by the Earth's movement around the Sun and not by the Sun moving around the Earth."
+    },
+    {
+      "heading": "The seasons: tilt, not distance",
+      "body": "The Earth also **orbits** the Sun, taking about 365¼ days to go once round. This time is one year, and an extra day is added every fourth year to make up the quarter. The path is a slightly squashed circle with an average radius of 1.5 × 10¹¹ m.\n\nThe Earth's axis is tilted at about 23.5° to the line at right angles to its orbit, and as the Earth moves round the Sun the axis always points in the same direction in space, towards the Pole Star. This causes the seasons.\n\n- When the Northern Hemisphere is tilted towards the Sun it has summer. The Sun climbs higher in the sky, so the sunlight arrives more steeply and the same energy is spread over a smaller area of ground. Days are longer, so there is more time for the ground to warm up.\n- Six months later, the Northern Hemisphere is tilted away from the Sun. The Sun is lower, the light is spread over a larger area and the days are shorter. This is winter.\n- The Southern Hemisphere has the opposite season at the same time.\n\nThe seasons are not caused by changes in the distance from the Sun. The Earth is actually closest to the Sun in early January, in the middle of the Northern Hemisphere winter, when the distance is about 3 % smaller than in July."
+    },
+    {
+      "heading": "Orbits, speed and time",
+      "body": "An object that moves in a circle at constant speed travels a distance equal to the circumference, 2πr, in one orbital period T. The orbital speed is therefore:\n\n**v = 2πr ÷ T**\n\nHere v is the orbital speed in m s⁻¹, r is the radius of the orbit in metres and T is the orbital period in seconds. The common slip is to leave r in kilometres or T in days. Always change to metres and seconds before substituting.\n\nFor the Earth, r = 1.5 × 10¹¹ m and T = 365 days = 365 × 24 × 3600 = 3.15 × 10⁷ s. Then v = 2π × 1.5 × 10¹¹ ÷ 3.15 × 10⁷ ≈ 3.0 × 10⁴ m s⁻¹, or about 30 km every second. We do not feel this speed because everything around us is moving with the Earth.\n\nThe equation can be rearranged to find the period, T = 2πr ÷ v, or the radius, r = vT ÷ 2π. For the Moon, which orbits the Earth at an average distance of 3.84 × 10⁸ m, the period is about 27.3 days, and the speed works out to about 1.0 km s⁻¹.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "The Moon and its phases",
+      "body": "The Moon is a natural satellite of the Earth. It orbits the Earth once in about 27.3 days and is kept in orbit by the gravitational pull of the Earth. It does not give out its own light. We see it because it reflects sunlight, and at any time the half of the Moon facing the Sun is lit, while the other half is dark.\n\nThe Moon's **phases** are the changing shapes of the lit part that we can see from the Earth. As the Moon travels round its orbit, the angle between the Sun, Moon and Earth changes, so we see different amounts of the lit half.\n\n- New Moon: the Moon is between the Earth and the Sun, and the lit side faces away from us, so we cannot see it.\n- The visible lit part grows through crescent and half-lit (first quarter) to gibbous, almost full.\n- Full Moon: the Earth is roughly between the Sun and the Moon and we see the whole lit half.\n- The lit part then shrinks through gibbous and last quarter back to a crescent and a new Moon.\n\nThe whole cycle of phases takes about 29.5 days, a little longer than the 27.3 days that the Moon takes to orbit, because the Earth has also moved on round the Sun in that time. The Moon always keeps the same face towards the Earth, so we never see the far side, although the far side is lit by the Sun just as often as the near side."
+    },
+    {
+      "heading": "Eclipses",
+      "body": "An eclipse occurs when the Sun, Earth and Moon line up so that one body's shadow falls on another.\n\n- In a **solar eclipse** the Moon passes between the Sun and the Earth, and the Moon's shadow falls on part of the Earth. It happens at New Moon. In the narrow region of the darkest shadow, the Sun is completely hidden (a total eclipse). Around it, in the lighter shadow, only part of the Sun is hidden (a partial eclipse). The Sun must never be looked at directly, even during an eclipse.\n- In a **lunar eclipse** the Earth is between the Sun and the Moon and the Earth's shadow falls on the Moon. It happens at Full Moon. Anyone on the night side of the Earth can see it.\n\nEclipses do not happen every month because the Moon's orbit is tilted by about 5° to the plane of the Earth's orbit. At most New and Full Moons the Moon passes above or below the line from the Sun to the Earth, and the shadow misses."
+    },
+    {
+      "heading": "Light travel time and the apparent motion of stars",
+      "body": "Light travels very fast but not instantly, so we see the Sun and the Moon as they were a short while ago. The time follows from time = distance ÷ speed. Light from the Sun, 1.5 × 10¹¹ m away, takes 1.5 × 10¹¹ ÷ 3.0 × 10⁸ = 500 s, about 8 minutes 20 seconds, to reach us. Light from the Moon takes about 1.3 s.\n\nStars appear to move across the night sky from east to west, for the same reason that the Sun does: the Earth is spinning from west to east. A long-exposure photograph shows them as curved trails around the Pole Star, which hardly moves because it is almost directly above the North Pole. The stars stay in the same patterns relative to each other because they are extremely far away.\n\nThe stars we see at midnight also change through the year. As the Earth orbits the Sun, the night side faces a different part of the sky, so some constellations are seen in winter and others in summer. Planets are different: they move slowly against the background of stars, which is why the Greek word for them means wanderers."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Orbital speed of the Earth",
+      "problem": "The Earth orbits the Sun at an average radius of 1.5 × 10¹¹ m in a time of 365 days. Calculate its orbital speed.",
+      "steps": [
+        "T = 365 × 24 × 3600 = 3.1536 × 10⁷ s",
+        "v = 2πr ÷ T = 2π × 1.5 × 10¹¹ ÷ 3.1536 × 10⁷",
+        "v = 2.99 × 10⁴ m s⁻¹"
+      ],
+      "answer": "2.99 × 10⁴ m s⁻¹ (about 30 km s⁻¹)"
+    },
+    {
+      "title": "Light travel time",
+      "problem": "The Sun is 1.5 × 10¹¹ m from the Earth. The speed of light is 3.0 × 10⁸ m s⁻¹. How long does light take to reach the Earth?",
+      "steps": [
+        "time = distance ÷ speed",
+        "time = 1.5 × 10¹¹ ÷ 3.0 × 10⁸",
+        "time = 500 s",
+        "In minutes: 500 ÷ 60 = 8.3 minutes"
+      ],
+      "answer": "500 s, which is about 8.3 minutes"
+    }
+  ],
+  "mistakes": [
+    "The seasons happen because the Earth is closer to the Sun in summer. → The Earth is closest to the Sun in early January. Seasons are caused by the tilt of the Earth's axis, which changes how high the Sun is in the sky and how long the days are.",
+    "Day and night happen because the Earth goes round the Sun. → One orbit takes a year. Day and night come from the Earth spinning on its axis once every 24 hours.",
+    "The phases of the Moon are caused by the Earth's shadow falling on it. → The Earth's shadow causes a lunar eclipse. Phases are due to how much of the Moon's lit half we can see as it orbits.",
+    "Using the radius in kilometres or the period in days in v = 2πr ÷ T. → Change to metres and seconds first. The answer comes out in m s⁻¹ only if r is in m and T is in s.",
+    "The Moon has a permanently dark side. → The far side gets sunlight as often as the near side. We cannot see it from the Earth because the Moon always keeps the same face towards us.",
+    "There should be a solar and a lunar eclipse every month. → The Moon's orbit is tilted by about 5° to the Earth's orbit, so most months the Moon's shadow misses the Earth and the Earth's shadow misses the Moon."
+  ],
+  "glossary": [
+    {
+      "term": "axis of rotation",
+      "definition": "The imaginary line through the North and South poles about which the Earth spins once every 24 hours.",
+      "markScheme": "Say \"line through the poles\" and relate it to the spin. Saying that the Earth moves round its axis in a year is wrong."
+    },
+    {
+      "term": "orbital period",
+      "definition": "The time taken for a body to complete one full orbit (about 365¼ days for the Earth round the Sun and 27.3 days for the Moon round the Earth).",
+      "markScheme": "Say the time for one complete orbit. In v = 2πr ÷ T it must be in seconds."
+    },
+    {
+      "term": "phase of the Moon",
+      "definition": "The shape of the lit part of the Moon that is seen from the Earth, which changes through the month as the Moon orbits.",
+      "markScheme": "Link phases to the changing view of the lit half. \"The Earth's shadow on the Moon\" is a lunar eclipse, not a phase."
+    },
+    {
+      "term": "solar eclipse",
+      "definition": "An event in which the Moon passes between the Sun and the Earth, so that its shadow falls on part of the Earth.",
+      "markScheme": "The Moon is between the Sun and Earth. Putting the Earth between them describes a lunar eclipse."
+    },
+    {
+      "term": "lunar eclipse",
+      "definition": "An event in which the Earth passes between the Sun and the Moon, so that the Earth's shadow falls on the Moon.",
+      "markScheme": "The Earth is between the Sun and Moon (Full Moon). Do not say the Moon blocks the Sun."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-earth-moon-orbits-01",
+      "type": "mcq",
+      "q": "What causes day and night on the Earth?",
+      "options": [
+        "the orbit of the Earth around the Sun",
+        "the rotation of the Earth about its axis",
+        "the tilt of the Earth's axis",
+        "the orbit of the Moon around the Earth"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Day and night come from the spin of the Earth once every 24 hours, so a place is carried into and out of sunlight. The orbit round the Sun takes a year, and the tilt of the axis causes seasons."
+    },
+    {
+      "id": "phy-earth-moon-orbits-02",
+      "type": "mcq",
+      "q": "In the United Kingdom, why is it warmer in June than in December?",
+      "options": [
+        "the Northern Hemisphere is tilted towards the Sun, so the Sun is higher and the days are longer",
+        "the Earth is closer to the Sun in June",
+        "the Earth spins faster in June",
+        "the Moon reflects more sunlight onto the Earth in June"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The tilt of the axis points the Northern Hemisphere towards the Sun in June, giving more concentrated sunlight and longer days. The distance to the Sun is actually smallest in January, so choosing \"closer in June\" is the usual misconception."
+    },
+    {
+      "id": "phy-earth-moon-orbits-03",
+      "type": "mcq",
+      "q": "During a lunar eclipse, which arrangement of bodies is correct?",
+      "options": [
+        "Sun, Moon, Earth in a line, with the Moon in the middle",
+        "Earth, Sun, Moon in a line, with the Sun in the middle",
+        "Sun, Earth, Moon in a line, with the Earth in the middle",
+        "Sun, Earth, Moon at right angles to each other"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "In a lunar eclipse the Earth's shadow falls on the Moon, so the Earth must be between the Sun and the Moon. The arrangement with the Moon in the middle gives a solar eclipse."
+    },
+    {
+      "id": "phy-earth-moon-orbits-04",
+      "type": "numeric",
+      "q": "The Moon is 3.84 × 10⁸ m from the Earth. The speed of light is 3.0 × 10⁸ m s⁻¹. Calculate the time taken for light to travel from the Moon to the Earth.",
+      "answer": 1.28,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "time = distance ÷ speed",
+        "time = 3.84 × 10⁸ ÷ 3.0 × 10⁸",
+        "time = 1.28 s"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links time, distance and speed?",
+        "Divide the distance by the speed of light."
+      ],
+      "why": "Light takes 3.84 × 10⁸ ÷ 3.0 × 10⁸ = 1.28 s, about 1.3 s, to cross from the Moon to the Earth. Multiplying the distance by the speed gives an enormous number, which means the equation was turned the wrong way."
+    },
+    {
+      "id": "phy-earth-moon-orbits-05",
+      "type": "numeric",
+      "q": "The Earth orbits the Sun at an average radius of 1.5 × 10¹¹ m. One orbit takes 365 days. Calculate the average orbital speed of the Earth in m s⁻¹.",
+      "answer": 29885.7748629166,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T = 365 × 24 × 3600 = 3.1536 × 10⁷ s",
+        "v = 2πr ÷ T = 2π × 1.5 × 10¹¹ ÷ 3.1536 × 10⁷",
+        "v = 2.99 × 10⁴ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many seconds are there in 365 days?",
+        "The distance travelled in one orbit is the circumference, 2πr."
+      ],
+      "why": "Change the period to seconds and use v = 2πr ÷ T to give 2.99 × 10⁴ m s⁻¹, or about 30 km each second. Leaving the period in days gives a speed that is 86 400 times too large.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-earth-moon-orbits-06",
+      "type": "numeric",
+      "q": "The Moon orbits the Earth at an average radius of 3.84 × 10⁸ m and takes 27.3 days to complete one orbit. Calculate the orbital speed of the Moon in m s⁻¹.",
+      "answer": 1022.9035909124276,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "T = 27.3 × 24 × 3600 = 2.359 × 10⁶ s",
+        "v = 2πr ÷ T = 2π × 3.84 × 10⁸ ÷ 2.359 × 10⁶",
+        "v = 1.02 × 10³ m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert the period to seconds.",
+        "Use v = 2πr ÷ T."
+      ],
+      "why": "The Moon travels 2π × 3.84 × 10⁸ m in 2.359 × 10⁶ s, which is about 1020 m s⁻¹, or 1.0 km s⁻¹. Forgetting to convert days into seconds gives about 8.8 × 10⁷, which is clearly not sensible.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-earth-moon-orbits-07",
+      "type": "numeric",
+      "q": "Jupiter orbits the Sun at an average radius of 7.8 × 10¹¹ m with an orbital speed of 1.3 × 10⁴ m s⁻¹. Calculate the time for one orbit in years. (1 year = 3.16 × 10⁷ s)",
+      "answer": 11.930098684518201,
+      "unit": "years",
+      "units": [
+        "year",
+        "yr",
+        "y"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Rearrange v = 2πr ÷ T to give T = 2πr ÷ v",
+        "T = 2π × 7.8 × 10¹¹ ÷ 1.3 × 10⁴ = 3.77 × 10⁸ s",
+        "T = 3.77 × 10⁸ ÷ 3.16 × 10⁷ = 11.9 years"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Make T the subject of the equation.",
+        "Convert seconds to years at the end."
+      ],
+      "why": "Rearrange for T = 2πr ÷ v to find 3.77 × 10⁸ s and divide by the number of seconds in a year to get about 11.9 years. The true value for Jupiter is just under 12 years. Using v = 2πr ÷ T without rearranging gives a nonsense answer.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-earth-moon-orbits-08",
+      "type": "numeric",
+      "q": "A radio signal is sent from the Earth to a spacecraft that is 2.25 × 10¹¹ m away and is reflected straight back. Radio waves travel at 3.0 × 10⁸ m s⁻¹. Calculate the time between sending the signal and receiving the reflection, in minutes.",
+      "answer": 25.0,
+      "unit": "minutes",
+      "units": [
+        "minute",
+        "min",
+        "mins"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Total distance = 2 × 2.25 × 10¹¹ = 4.5 × 10¹¹ m",
+        "time = distance ÷ speed = 4.5 × 10¹¹ ÷ 3.0 × 10⁸ = 1500 s",
+        "time = 1500 ÷ 60 = 25 minutes"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the signal travel altogether?",
+        "Divide by the speed, then change seconds into minutes."
+      ],
+      "why": "The signal travels there and back, so the distance is doubled: 4.5 × 10¹¹ m takes 1500 s, which is 25 minutes. Using only the one-way distance gives 12.5 minutes, and leaving the answer in seconds is the other usual slip."
+    },
+    {
+      "id": "phy-earth-moon-orbits-09",
+      "type": "short",
+      "q": "Explain why it is warmer in the United Kingdom in summer than in winter.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The Earth's axis is tilted, and in summer the Northern Hemisphere is tilted towards the Sun.",
+          "any": [
+            "tilt",
+            "tilted",
+            "axis"
+          ]
+        },
+        {
+          "text": "The Sun is higher in the sky, so the same energy is spread over a smaller area of ground (more concentrated).",
+          "any": [
+            "higher in the sky",
+            "higher",
+            "smaller area",
+            "concentrated",
+            "more energy per",
+            "more intense",
+            "steeper"
+          ]
+        },
+        {
+          "text": "The days are longer, so the ground receives sunlight for more hours.",
+          "any": [
+            "longer days",
+            "days are longer",
+            "more hours",
+            "longer day",
+            "daylight"
+          ]
+        }
+      ],
+      "model": "The Earth's axis is tilted. In summer the Northern Hemisphere is tilted towards the Sun, so the Sun is higher in the sky and the same energy is spread over a smaller area of ground. The days are also longer, so the ground is warmed for more hours.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Name the tilt, then give the two effects: a higher Sun with more concentrated energy, and longer days. An answer that says \"the Earth is closer to the Sun\" gets no marks."
+    },
+    {
+      "id": "phy-earth-moon-orbits-10",
+      "type": "short",
+      "q": "Explain why the Moon shows different phases during a month.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The Moon does not produce light but reflects sunlight, and half of it is always lit by the Sun.",
+          "any": [
+            "reflect",
+            "half",
+            "sunlight",
+            "lit by the sun",
+            "does not produce"
+          ]
+        },
+        {
+          "text": "The Moon orbits the Earth, so the position of the Moon relative to the Sun and Earth changes.",
+          "any": [
+            "orbit",
+            "moves round",
+            "goes round",
+            "position"
+          ]
+        },
+        {
+          "text": "We therefore see different amounts of the lit half from the Earth, and the cycle takes about a month (29.5 days).",
+          "any": [
+            "different amounts",
+            "different parts",
+            "different proportion",
+            "29",
+            "28 days",
+            "27",
+            "lit half"
+          ]
+        }
+      ],
+      "model": "The Moon reflects sunlight, and the half facing the Sun is always lit. As the Moon orbits the Earth, the angle between the Sun, the Moon and the Earth changes, so we see different amounts of the lit half. The pattern repeats about every 29.5 days.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Phases are about viewing angle, not shadow. The Earth's shadow causes a lunar eclipse, which is a rare event.",
+      "hints": [
+        "Where does the light from the Moon come from?",
+        "What changes as the Moon orbits the Earth?"
+      ]
+    },
+    {
+      "id": "phy-earth-moon-orbits-11",
+      "type": "short",
+      "q": "Explain why a solar eclipse does not happen every month, even though the Moon passes between the Sun and the Earth every month.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The Moon's orbit is tilted (at about 5°) relative to the plane of the Earth's orbit around the Sun.",
+          "any": [
+            "tilt",
+            "tilted",
+            "5°",
+            "inclined",
+            "angle",
+            "not in the same plane",
+            "different plane"
+          ]
+        },
+        {
+          "text": "Most months the Moon passes above or below the line joining the Sun and Earth, so its shadow misses the Earth.",
+          "any": [
+            "above or below",
+            "misses",
+            "above and below",
+            "not in line",
+            "not lined up",
+            "not aligned",
+            "not exactly"
+          ]
+        }
+      ],
+      "model": "The Moon's orbit is tilted by about 5° to the plane of the Earth's orbit. Most months the Moon passes above or below the line from the Sun to the Earth, so its shadow misses the Earth and there is no eclipse.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Mention the tilt of the Moon's orbit and the consequence that the three bodies are not exactly in line. The Moon's small size is not the reason."
+    }
+  ]
+}

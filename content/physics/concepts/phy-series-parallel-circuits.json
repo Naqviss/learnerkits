@@ -1,0 +1,487 @@
+{
+  "id": "phy-series-parallel-circuits",
+  "title": "Series and parallel circuits",
+  "level": "igcse",
+  "summary": "Apply the current, p.d. and resistance rules to series and parallel circuits, and solve circuits that mix both.",
+  "sections": [
+    {
+      "heading": "Series circuits: one path for the charge",
+      "body": "In a **series** circuit the components are connected one after another in a single loop, so the charge has only one path to follow. Three rules follow from that.\n\n- **Current**: the current is the same at every point in the loop. Current is not used up as it goes round, because charge cannot disappear, so the same amount of charge passes every point each second. An ammeter placed before the lamp or after it gives the same reading.\n- **Potential difference**: the p.d. of the supply is shared between the components, so the p.d.s across the components add up to the supply p.d.: V = V₁ + V₂. Each coulomb of charge gains energy from the supply and hands it on in stages. A component with a larger resistance takes a larger share of the p.d.\n- **Resistance**: the total resistance is the sum of the separate resistances, R = R₁ + R₂ (+ R₃ and so on). The charge has to get through each component in turn, so the total is always bigger than any one resistor.\n\nAdding another lamp in series raises the total resistance, so the current from the supply falls (you met I = V ÷ R when you studied resistance) and every lamp is dimmer. If one component breaks, the loop is broken and everything in the loop stops."
+    },
+    {
+      "heading": "Parallel circuits: branches that share the current",
+      "body": "In a **parallel** circuit the components are on separate branches that join the same two points, so the charge has more than one path to take.\n\n- **Potential difference**: every branch is connected across the same two points, so each branch has the same p.d. as the supply. A lamp on one branch has the full supply p.d. however many other branches there are.\n- **Current**: the current from the supply splits at a junction, and the branch currents add up to the total: I = I₁ + I₂. The branches rejoin at the next junction and the same total current returns to the supply, because charge is neither created nor destroyed. The branch with the smaller resistance carries the larger current.\n- **Resistance**: each extra branch gives the charge another path, so the total resistance goes down. The combined resistance of resistors in parallel is always less than the smallest of them. The supply now drives more current, so the current drawn from it rises.\n\nIf one branch breaks, the others carry on exactly as before. A real battery has a little resistance of its own, so its p.d. dips slightly when it supplies a large current; at this level we treat the supply p.d. as constant."
+    },
+    {
+      "heading": "Combined resistance in parallel",
+      "body": "For resistors in parallel the rule is **1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂** (and + 1 ÷ R₃ for a third). It comes from adding the branch currents. Each branch current is V ÷ R₁ or V ÷ R₂, and the total current is V ÷ R, so dividing every term by V gives the rule.\n\nTwo checks save marks. Two identical resistors in parallel give half the resistance of one, because the supply drives twice the current. And the answer must always be smaller than the smallest resistor. For exactly two resistors there is a shortcut, \"product over sum\": R = (R₁ × R₂) ÷ (R₁ + R₂). It does not work directly for three or more. After adding the fractions you must invert the result: if 1 ÷ R = 0.25 then R = 4, not 0.25.",
+      "tier": "supplement"
+    },
+    {
+      "heading": "A method for solving circuit problems",
+      "body": "Copy the circuit and write every known value on it. Then work in order.\n\n- Find the total resistance. In series, add. For a parallel group, combine its branches first.\n- Find the total current from the supply with I = V ÷ R.\n- Work round the circuit. In series the current is the same everywhere, so V = I × R gives each p.d. In parallel the p.d. is the same on every branch, so I = V ÷ R gives each branch current.\n- Check: the p.d.s in series add up to the supply p.d., and the branch currents add up to the total current.\n\nA mixed circuit is solved by replacing each parallel group with its single combined resistance, treating the whole as a series circuit, and going back into the group at the end to find the branch currents. Carry units through every line, and keep the unrounded numbers on your calculator until the final answer."
+    },
+    {
+      "heading": "Why homes are wired in parallel",
+      "body": "Every appliance in a house is connected in parallel across the mains supply. Each one then gets the full mains p.d. it was designed for, whatever else is switched on. Each can be switched on and off on its own, and a failure in one, such as a blown lamp, does not stop the others. If appliances were in series, every extra one would reduce the current and make all of them weaker, and one failure would switch everything off.\n\nSeries connections still have a job: a switch or a fuse is placed in series with the appliance it controls or protects, so that the whole current to that appliance has to pass through it."
+    },
+    {
+      "heading": "Checking the rules with meters",
+      "body": "A standard practical uses ammeters and voltmeters to test the rules above on real components. The readings should agree with the predictions within the errors of the equipment, which means small differences are normal. Meters have limited resolution, resistors have a manufacturing tolerance (often 5 %), and a resistor that warms up changes its resistance.\n\nTo judge the agreement, work out the percentage difference: (difference ÷ predicted value) × 100. A difference of a few per cent is within experimental error. A difference of 20 % suggests a mistake such as a meter in the wrong place or a loose connection. To reduce random error, repeat the readings at several supply p.d.s and compare the pattern each time. The full method is set out in the practical walkthrough."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Resistors in series",
+      "problem": "A 4.0 Ω resistor and an 8.0 Ω resistor are connected in series with a 12 V supply. Calculate the current and the p.d. across each resistor.",
+      "steps": [
+        "Total resistance R = R₁ + R₂ = 4.0 + 8.0 = 12 Ω",
+        "Current I = V ÷ R = 12 ÷ 12 = 1.0 A (the same in both resistors)",
+        "p.d. across the 4.0 Ω resistor: V₁ = I × R₁ = 1.0 × 4.0 = 4.0 V",
+        "p.d. across the 8.0 Ω resistor: V₂ = I × R₂ = 1.0 × 8.0 = 8.0 V",
+        "Check: 4.0 V + 8.0 V = 12 V, the supply p.d."
+      ],
+      "answer": "I = 1.0 A; V₁ = 4.0 V; V₂ = 8.0 V"
+    },
+    {
+      "title": "Resistors in parallel",
+      "problem": "A 6.0 Ω resistor and a 12 Ω resistor are connected in parallel across a 12 V supply. Calculate the current in each branch, the total current and the combined resistance.",
+      "steps": [
+        "Each branch has the supply p.d., 12 V",
+        "I₁ = V ÷ R₁ = 12 ÷ 6.0 = 2.0 A",
+        "I₂ = V ÷ R₂ = 12 ÷ 12 = 1.0 A",
+        "Total current I = I₁ + I₂ = 2.0 + 1.0 = 3.0 A",
+        "Combined resistance R = V ÷ I = 12 ÷ 3.0 = 4.0 Ω, which is less than 6.0 Ω as it must be",
+        "Check with the formula: 1 ÷ R = 1 ÷ 6.0 + 1 ÷ 12 = 3 ÷ 12, so R = 4.0 Ω"
+      ],
+      "answer": "I₁ = 2.0 A; I₂ = 1.0 A; I = 3.0 A; R = 4.0 Ω"
+    },
+    {
+      "title": "A mixed circuit",
+      "problem": "A 5.0 Ω resistor is in series with two 6.0 Ω resistors that are connected in parallel with each other. The supply is 16 V. Calculate the p.d. across the 5.0 Ω resistor and the current in each 6.0 Ω resistor.",
+      "steps": [
+        "The two 6.0 Ω resistors in parallel give R = 6.0 ÷ 2 = 3.0 Ω",
+        "Total resistance = 5.0 + 3.0 = 8.0 Ω",
+        "Total current I = 16 ÷ 8.0 = 2.0 A, and this flows through the 5.0 Ω resistor",
+        "p.d. across the 5.0 Ω resistor = 2.0 × 5.0 = 10 V",
+        "p.d. across the parallel pair = 16 − 10 = 6.0 V",
+        "Current in each 6.0 Ω resistor = 6.0 ÷ 6.0 = 1.0 A (they share the 2.0 A equally)"
+      ],
+      "answer": "10 V across the 5.0 Ω resistor; 1.0 A in each 6.0 Ω resistor"
+    }
+  ],
+  "mistakes": [
+    "Current is used up as it passes through a lamp, so less current leaves it than enters. → The current is the same all the way round a series loop. The lamp transfers energy, not charge: each coulomb arrives with more energy and leaves with less.",
+    "In a series circuit the p.d. is always shared equally. → The p.d. is shared in proportion to the resistances. It is equal only when the resistors are identical.",
+    "Adding another resistor in parallel increases the total resistance. → It gives the charge an extra path, so the total resistance falls and the supply gives more current.",
+    "In a parallel circuit the current is the same in every branch. → It is the p.d. that is the same. The branch currents are equal only when the branch resistances are equal; the smaller resistance carries more current.",
+    "Adding the fractions 1 ÷ R₁ + 1 ÷ R₂ gives the answer R. → That sum gives 1 ÷ R. Invert it at the end, and check that R is smaller than the smallest resistor.",
+    "Two lamps in parallel each get half of the supply p.d. → Each branch is connected straight across the supply, so each gets the full supply p.d. It is the current that is shared between the branches."
+  ],
+  "glossary": [
+    {
+      "term": "series circuit",
+      "definition": "A circuit in which the components are connected one after another in a single loop, so the same current passes through each.",
+      "markScheme": "Say there is only one path for the current. \"One after the other\" alone is accepted, but saying the current splits is wrong."
+    },
+    {
+      "term": "parallel circuit",
+      "definition": "A circuit in which the components are on separate branches connected across the same two points, so the current has more than one path.",
+      "markScheme": "Say the components are on separate branches across the same points. Say the p.d. is the same across each branch."
+    },
+    {
+      "term": "potential difference (p.d.)",
+      "definition": "The energy transferred per unit charge between two points in a circuit, measured in volts.",
+      "markScheme": "Say energy per unit charge (or energy transferred per coulomb). \"The voltage used up\" or \"the force pushing the current\" loses the mark."
+    },
+    {
+      "term": "combined resistance",
+      "definition": "The single resistance that would draw the same current from the supply as the whole group of resistors.",
+      "markScheme": "Say the total resistance of the group. For a parallel group, say it is smaller than the smallest resistor."
+    },
+    {
+      "term": "junction",
+      "definition": "A point in a circuit where three or more wires meet, so the current divides or combines.",
+      "markScheme": "Say that the current entering equals the current leaving."
+    }
+  ],
+  "practical": {
+    "title": "Investigating series and parallel circuits",
+    "steps": [
+      {
+        "do": "Connect a low-voltage d.c. supply (about 4 V), a 10 Ω resistor and a 22 Ω resistor in series, with an ammeter in the loop. Move the ammeter to three different positions in the loop and record the current each time.",
+        "why": "If the current is the same at every position, it shows that current is not used up in a series circuit."
+      },
+      {
+        "do": "With the ammeter in place, use a voltmeter to measure the p.d. across the 10 Ω resistor, across the 22 Ω resistor, and across the supply. Record all three values to the resolution of the meter.",
+        "why": "The p.d.s across the resistors should add up to the p.d. of the supply, because the energy given to each coulomb is shared out."
+      },
+      {
+        "do": "Calculate R = V ÷ I for each resistor, and for the two together using the supply p.d. Compare the combined value with R₁ + R₂ and work out the percentage difference.",
+        "why": "This tests the rule for resistors in series, and the percentage difference tells you whether the agreement is within experimental error."
+      },
+      {
+        "do": "Rebuild the circuit with the two resistors in parallel across the same supply. Measure the p.d. across each resistor and across the supply.",
+        "why": "The p.d. should be the same across each branch and equal to the supply p.d."
+      },
+      {
+        "do": "Place an ammeter in series with each branch in turn, then in the lead from the supply, and record the three currents.",
+        "why": "The current in the lead should equal the sum of the branch currents, which shows that charge is shared at the junction and not lost."
+      },
+      {
+        "do": "Calculate the total resistance from the supply p.d. divided by the supply current, and compare it with the value from 1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂.",
+        "why": "This tests the parallel resistance rule, and the result should be smaller than the smaller resistor."
+      },
+      {
+        "do": "Repeat both circuits at two other supply p.d.s, for example 2 V and 6 V, and keep the resistors the same. Switch the supply off between readings.",
+        "why": "Repeating at different p.d.s shows that the rules hold in general. Switching off stops the resistors warming up, because a warm resistor changes its resistance (a source of error)."
+      },
+      {
+        "do": "Check the zero error of each meter before starting, choose the lowest meter range that does not overload, and keep the currents small. Take care with hot components.",
+        "why": "A zero error shifts every reading, a range that is too large reduces the resolution, and a large current can overheat the resistors and the supply (safety)."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-series-parallel-circuits-01",
+      "type": "mcq",
+      "q": "Two identical lamps are connected in series to a battery. A third identical lamp is then added in series. What happens to the brightness of the first two lamps?",
+      "options": [
+        "They become brighter",
+        "They become dimmer",
+        "They stay the same brightness",
+        "One becomes brighter and the other becomes dimmer"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The total resistance increases, so the current from the battery falls. With a smaller current, each lamp is dimmer. Thinking that the brightness stays the same comes from treating the lamps as if they were in parallel."
+    },
+    {
+      "id": "phy-series-parallel-circuits-02",
+      "type": "mcq",
+      "q": "Two identical lamps are connected in parallel to a battery. A third identical lamp is added in parallel with them. What happens to the first two lamps and to the current from the battery?",
+      "options": [
+        "The first two lamps stay equally bright and the current from the battery increases",
+        "The first two lamps become dimmer because the current is shared among more lamps",
+        "The first two lamps stay equally bright and the current from the battery stays the same",
+        "The first two lamps become brighter and the current from the battery increases"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Each branch has the full battery p.d., so the first two lamps carry the same current as before and keep their brightness. The new branch draws extra current, so the current from the battery rises. The tempting wrong idea is that the current is shared among more lamps."
+    },
+    {
+      "id": "phy-series-parallel-circuits-03",
+      "type": "mcq",
+      "q": "What is the combined resistance of a 10 Ω resistor and a 40 Ω resistor connected in parallel?",
+      "options": [
+        "25 Ω",
+        "8.0 Ω",
+        "50 Ω",
+        "0.125 Ω"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "R = (10 × 40) ÷ (10 + 40) = 400 ÷ 50 = 8.0 Ω. The value 50 Ω is the series answer, and 0.125 comes from adding 1 ÷ 10 and 1 ÷ 40 and forgetting to invert the result.",
+      "tier": "supplement"
+    },
+    {
+      "id": "phy-series-parallel-circuits-04",
+      "type": "numeric",
+      "q": "Two resistors of 15 Ω and 25 Ω are connected in series to a 20 V supply. Calculate the current in the circuit.",
+      "answer": 0.5,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "R = R₁ + R₂ = 15 + 25 = 40 Ω",
+        "I = V ÷ R = 20 ÷ 40",
+        "I = 0.50 A"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Add the resistances first, because the resistors are in series.",
+        "Then use I = V ÷ R."
+      ],
+      "why": "In series the resistances add to 40 Ω, so the current is 0.50 A. It is the same in both resistors. Using only one of the resistances would give a wrong, larger current."
+    },
+    {
+      "id": "phy-series-parallel-circuits-05",
+      "type": "numeric",
+      "q": "A 9.0 V supply is connected across a 1.0 kΩ resistor and a 2.0 kΩ resistor in series. Calculate the p.d. across the 2.0 kΩ resistor.",
+      "answer": 6.0,
+      "unit": "V",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Total resistance = 1000 + 2000 = 3000 Ω",
+        "I = V ÷ R = 9.0 ÷ 3000 = 0.0030 A",
+        "V = I × R = 0.0030 × 2000 = 6.0 V"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Change the resistances to Ω before using V = I × R.",
+        "Find the current from the total resistance, then use it with the 2.0 kΩ resistor."
+      ],
+      "why": "Convert kΩ to Ω first. The current is 3.0 mA, and the larger resistor takes two thirds of the supply p.d., which is 6.0 V. The other 3.0 V is across the 1.0 kΩ resistor."
+    },
+    {
+      "id": "phy-series-parallel-circuits-06",
+      "type": "numeric",
+      "q": "A 12 V supply is connected across a 30 Ω resistor and a 60 Ω resistor in parallel. Calculate the total current drawn from the supply.",
+      "answer": 0.6,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Each resistor has the full 12 V across it",
+        "I₁ = 12 ÷ 30 = 0.40 A and I₂ = 12 ÷ 60 = 0.20 A",
+        "Total current = 0.40 + 0.20 = 0.60 A"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "What is the p.d. across each resistor in a parallel circuit?",
+        "Find each branch current, then add them."
+      ],
+      "tier": "supplement",
+      "why": "Each branch has the supply p.d., so each branch current follows from I = V ÷ R. The currents add at the junction to 0.60 A. Dividing 12 by the series total of 90 Ω would give the wrong answer."
+    },
+    {
+      "id": "phy-series-parallel-circuits-07",
+      "type": "numeric",
+      "q": "A 9.0 V supply is connected to two lamps in series. The p.d. across the first lamp is 3.6 V and the current in the circuit is 300 mA. Calculate the resistance of the second lamp.",
+      "answer": 18.0,
+      "unit": "Ω",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "p.d. across the second lamp = 9.0 − 3.6 = 5.4 V",
+        "Current = 300 mA = 0.300 A (the same in both lamps)",
+        "R = V ÷ I = 5.4 ÷ 0.300 = 18 Ω"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The p.d.s across the lamps add up to the supply p.d.",
+        "Convert 300 mA to A before dividing."
+      ],
+      "why": "In series the p.d.s add up to the supply p.d., so the second lamp has 5.4 V across it. The current is the same, 0.300 A once converted from mA, so R = 18 Ω."
+    },
+    {
+      "id": "phy-series-parallel-circuits-08",
+      "type": "numeric",
+      "q": "An 8.0 Ω resistor is connected in series with a parallel pair made of a 6.0 Ω resistor and a 12 Ω resistor. The supply is 18 V. Calculate the current in the 12 Ω resistor.",
+      "answer": 0.5,
+      "unit": "A",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Parallel pair: R = (6.0 × 12) ÷ (6.0 + 12) = 4.0 Ω",
+        "Total resistance = 8.0 + 4.0 = 12 Ω, so the total current = 18 ÷ 12 = 1.5 A",
+        "p.d. across the parallel pair = 1.5 × 4.0 = 6.0 V",
+        "Current in the 12 Ω resistor = 6.0 ÷ 12 = 0.50 A"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Replace the parallel pair by one resistor to find the total current.",
+        "Use the total current to find the p.d. across the parallel pair, then use that p.d. for the 12 Ω resistor."
+      ],
+      "tier": "supplement",
+      "why": "Combine the parallel pair into 4.0 Ω, find the total current of 1.5 A and then the p.d. across the pair, 6.0 V. That p.d. is across the 12 Ω resistor, giving 0.50 A. The other 1.0 A goes through the 6.0 Ω resistor."
+    },
+    {
+      "id": "phy-series-parallel-circuits-09",
+      "type": "short",
+      "q": "State two advantages of wiring the lamps in a house in parallel rather than in series.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "One valid advantage, for example: each lamp has the full supply p.d. (so it is at full brightness); each lamp can be switched on and off independently; or the other lamps keep working if one fails.",
+          "any": [
+            "full p.d",
+            "full voltage",
+            "same p.d",
+            "same voltage",
+            "full brightness",
+            "brighter",
+            "230 v",
+            "full mains",
+            "independent",
+            "separately",
+            "on its own",
+            "others keep",
+            "others still",
+            "others continue",
+            "others stay",
+            "one fails",
+            "one breaks",
+            "does not affect"
+          ]
+        },
+        {
+          "text": "A second, different valid advantage from that list.",
+          "any": [
+            "full p.d",
+            "full voltage",
+            "same p.d",
+            "same voltage",
+            "full brightness",
+            "brighter",
+            "230 v",
+            "full mains",
+            "independent",
+            "separately",
+            "on its own",
+            "others keep",
+            "others still",
+            "others continue",
+            "others stay",
+            "one fails",
+            "one breaks",
+            "does not affect"
+          ]
+        }
+      ],
+      "model": "In parallel each lamp gets the full supply p.d., so it is at full brightness whatever else is switched on. Each lamp can be switched on and off on its own, and if one lamp fails the rest still work.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Two distinct advantages are needed: full p.d. for each lamp, independent switching, and the others still working when one fails all count separately. Saying only 'it is safer' or 'it is better' does not earn a mark.",
+      "hints": [
+        "Think about brightness and about what happens when one lamp breaks."
+      ]
+    },
+    {
+      "id": "phy-series-parallel-circuits-10",
+      "type": "short",
+      "q": "A lamp is connected to a cell. A second identical lamp is then added in series with the first. Explain what happens to the brightness of the first lamp.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The total resistance of the circuit increases.",
+          "any": [
+            "resistance increase",
+            "resistance goes up",
+            "more resistance",
+            "resistance doubles",
+            "greater resistance",
+            "higher resistance",
+            "resistance rises",
+            "total resistance"
+          ]
+        },
+        {
+          "text": "So the current from the cell decreases.",
+          "any": [
+            "current decrease",
+            "current falls",
+            "current goes down",
+            "less current",
+            "smaller current",
+            "lower current",
+            "current is smaller",
+            "current reduces"
+          ]
+        },
+        {
+          "text": "The p.d. across the first lamp falls (it shares the supply p.d.), so it is dimmer.",
+          "any": [
+            "p.d. across",
+            "shares",
+            "shared",
+            "half",
+            "dimmer",
+            "less bright"
+          ]
+        }
+      ],
+      "model": "Adding a second lamp in series increases the total resistance. The current from the cell therefore decreases. The first lamp now carries less current and has only a share of the cell p.d., so it is dimmer.",
+      "command": "explain",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Link cause to effect: more resistance, so less current, so a dimmer lamp. Saying 'the current is shared' is a slip that belongs to parallel circuits.",
+      "hints": [
+        "What happens to the total resistance when another lamp is added in series?",
+        "Use I = V ÷ R to decide what happens to the current."
+      ]
+    },
+    {
+      "id": "phy-series-parallel-circuits-11",
+      "type": "short",
+      "q": "Describe how a student could use meters to show that the currents in the branches of a parallel circuit add up to the current from the supply.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Connect two resistors (or lamps) in parallel across a d.c. supply.",
+          "any": [
+            "parallel",
+            "two resistors",
+            "two lamps",
+            "branches"
+          ]
+        },
+        {
+          "text": "Place ammeters in series with each branch and in the lead from the supply.",
+          "any": [
+            "series",
+            "ammeter",
+            "in line"
+          ]
+        },
+        {
+          "text": "Record the three currents and show that the supply current equals the sum of the branch currents.",
+          "any": [
+            "sum",
+            "add",
+            "total",
+            "equal",
+            "same as"
+          ]
+        },
+        {
+          "text": "Repeat with a different supply p.d. or different resistors to check the result and allow for errors.",
+          "any": [
+            "repeat",
+            "different p.d",
+            "different voltage",
+            "different resistor",
+            "again",
+            "more readings",
+            "average"
+          ]
+        }
+      ],
+      "model": "Connect two resistors in parallel across a d.c. supply. Put an ammeter in series with each branch and one in the lead from the supply. Read all three currents and show that the supply current equals the sum of the two branch currents. Repeat with a different supply p.d. or different resistors to check the pattern.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "tier": "supplement",
+      "why": "A good answer gives the set-up, the meter positions, the comparison and a repeat. A frequent slip is to put the ammeters across the resistors instead of in series.",
+      "hints": [
+        "Which way must an ammeter be connected?",
+        "Where do you need to measure a current to check a junction rule?"
+      ]
+    }
+  ]
+}

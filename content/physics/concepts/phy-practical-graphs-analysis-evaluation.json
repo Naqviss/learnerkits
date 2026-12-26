@@ -1,0 +1,410 @@
+{
+  "id": "phy-practical-graphs-analysis-evaluation",
+  "title": "Practical skills: graphs, analysis and evaluation",
+  "level": "igcse",
+  "summary": "Plot and read graphs with sensible scales, draw lines of best fit, find gradients and intercepts, calculate percentage differences and evaluate and plan investigations.",
+  "sections": [
+    {
+      "heading": "Plotting a graph that can be read",
+      "body": "A graph turns a table of results into a picture of how two quantities are related. Marks for a graph are earned by following a few firm habits:\n\n- Put the **independent variable** (the one you changed) on the horizontal axis and the **dependent variable** (the one you measured) on the vertical axis.\n- Label each axis with the quantity and its unit, written as in a table heading, for example **force / N** or **time / s**.\n- Choose a **scale** so that the points fill more than half of the grid in both directions. Use simple steps: 1, 2, 5 or 10 units to a large square (or multiples of ten of these). Avoid 3, 7 or 9, which make plotting and reading slow and error-prone. The scale need not start at zero unless you need to read an intercept or check whether the line passes through the origin.\n- Plot each point with a small, neat cross or a dot with a ring round it, using a sharp pencil, to within half a small square. A big blob hides the position.\n\nCheck the scale before you plot. If your data go from 0 to 47 and the axis has 10 large squares, one large square for 5 units fits neatly; one for 10 units leaves half the grid empty."
+    },
+    {
+      "heading": "Drawing the line of best fit",
+      "body": "Do not join the points dot to dot. Real measurements scatter because of random error, so you draw a **line of best fit** that shows the trend. For a straight-line trend, use a ruler and place it so that there are about as many points above the line as below it and the points are spread evenly along it. For a curve, draw one smooth curve, with no kinks, in the same way. The line does not have to pass through the first or last point, or through the origin, unless the points suggest that it does.\n\nWhen one point is far from the line, treat it as an **anomalous point**: circle it, say it is anomalous and do not let it pull the line towards it. If you can, repeat that measurement. If the repeat agrees with the trend, the original was a slip.\n\nThe scatter of points about the line is a visual guide to uncertainty. A tight band of points suggests small random errors; a wide scatter says that your readings were poorly controlled or that the instrument's resolution was coarse."
+    },
+    {
+      "heading": "Gradient and intercept",
+      "body": "If the line of best fit is straight, it has the equation **y = m x + c**, where m is the **gradient** and c is the **y-intercept**. The gradient is\n\n**gradient = change in y ÷ change in x = Δy ÷ Δx**\n\nTo find it, draw a large right-angled triangle against the line, with its corners **on the line** (not necessarily on data points) and at least half the length of the line apart, because a long baseline reduces the effect of small reading errors. Read the two coordinates, work out Δy and Δx and divide. Always include the unit of the gradient, which is the unit of y divided by the unit of x: for a graph of distance in metres against time in seconds the gradient is in m s⁻¹.\n\nThe gradient has a physical meaning. On a distance–time graph it is speed; on a force–extension graph it is the spring constant; on a graph of p.d. against current it is the resistance. The intercept is the value of y when x = 0, for example the starting temperature in a heating experiment.\n\nIf the line is straight and passes through the origin, y is **directly proportional** to x, and y ÷ x is the same everywhere. A straight line that does not pass through the origin shows a **linear** relationship but not proportionality."
+    },
+    {
+      "heading": "Making a curve straight and drawing a conclusion",
+      "body": "Some relationships give curves. If y is inversely proportional to x, a graph of y against x is a falling curve, but a graph of y against **1 ÷ x** is a straight line through the origin. For a trolley whose acceleration depends on its mass, plotting acceleration against 1 ÷ mass tests for inverse proportionality. If y = k x², a graph of y against x² is a straight line through the origin with gradient k. Choosing what to plot so that the result is a straight line is one of the most useful skills in practical physics.\n\nA conclusion must be tied to the data. Say what the graph shows in terms of the quantities, with a number where you can: \"The graph of extension against force is a straight line through the origin up to 6 N, so extension is directly proportional to force in that range. The gradient is 0.020 m N⁻¹.\" A conclusion should not go beyond the range of your readings, and it should not claim more than the data show."
+    },
+    {
+      "heading": "Calculating results and comparing them with accepted values",
+      "body": "When your result is to be compared with a known value, work out the **percentage difference**:\n\n**percentage difference = (difference between the values ÷ accepted value) × 100 %**\n\nSome sources divide by the mean of the two values instead, so use the formula the question gives you and state your own if none is given. A small percentage difference does not prove the experiment was perfect, and a large one does not prove it was wrong. To judge the match you compare the difference with the likely uncertainty: if the difference is bigger than the errors you can explain, something in the method has gone wrong.\n\nGive calculated results to the same number of significant figures as your data, or one more, and with the unit."
+    },
+    {
+      "heading": "Evaluating and planning an investigation",
+      "body": "To evaluate, name the **sources of error**, say whether they are random (scatter) or systematic (a shift in every reading) and suggest a **specific improvement**. Vague advice such as \"be more careful\" or \"use better equipment\" earns nothing. Examples that earn marks are: use light gates instead of a hand-held stopwatch, which removes reaction time; time 20 swings and divide, so the timing error is a smaller fraction; use a larger range of values or more readings so the trend is clearer; use a data logger; repeat and average; reduce draughts or heat loss with lagging or a lid.\n\nWhen **planning**, a good answer states the independent and dependent variables and the control variables, with how each is kept constant; the equipment and how each quantity is measured, with its resolution; a range of at least five values of the independent variable, and repeats; what will be calculated or plotted; and one safety precaution. Keep the method short and in order, so that someone else could follow it."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Gradient of a straight-line graph",
+      "problem": "The line of best fit for distance against time for a toy car passes through the points (1.0 s, 1.6 m) and (5.0 s, 8.4 m). Calculate its gradient and say what it represents.",
+      "steps": [
+        "Change in distance Δy = 8.4 − 1.6 = 6.8 m",
+        "Change in time Δx = 5.0 − 1.0 = 4.0 s",
+        "gradient = Δy ÷ Δx = 6.8 ÷ 4.0 = 1.7 m s⁻¹",
+        "On a distance–time graph the gradient is the speed, so the car moves at 1.7 m s⁻¹."
+      ],
+      "answer": "gradient = 1.7 m s⁻¹ (the speed of the car)"
+    },
+    {
+      "title": "Percentage difference from an accepted value",
+      "problem": "A student finds the speed of sound in air to be 322 m s⁻¹. The accepted value used in this course is 330 m s⁻¹. Calculate the percentage difference.",
+      "steps": [
+        "Difference = 330 − 322 = 8 m s⁻¹",
+        "percentage difference = (difference ÷ accepted value) × 100 %",
+        "percentage difference = (8 ÷ 330) × 100 % = 2.4 %",
+        "This is small enough to be explained by reaction time in the timing, so the result agrees with the accepted value within the likely experimental error."
+      ],
+      "answer": "percentage difference = 2.4 %"
+    }
+  ],
+  "mistakes": [
+    "Join the points dot to dot. → A line of best fit shows the trend, with about equal numbers of points on each side. Dot-to-dot lines treat every random error as real.",
+    "Find the gradient using the first two rows of the table. → Use two points on the line of best fit that are far apart. Data points may lie off the line, and a short baseline magnifies reading errors.",
+    "A straight line means that y is directly proportional to x. → Direct proportion needs a straight line that also passes through the origin. A straight line with an intercept is only linear.",
+    "The gradient has no unit. → The gradient has the unit of y divided by the unit of x, such as m s⁻¹ or N m⁻¹, and the unit is part of the answer.",
+    "\"Repeat more times\" is an improvement for every problem. → Repeating reduces random error only. A systematic error such as a zero error or heat loss needs a different fix, such as correcting the zero or adding lagging."
+  ],
+  "glossary": [
+    {
+      "term": "independent variable",
+      "definition": "The quantity that the experimenter changes, plotted on the horizontal axis.",
+      "markScheme": "Say it is the quantity you change (choose). It is not the one you measure."
+    },
+    {
+      "term": "line of best fit",
+      "definition": "A straight line or smooth curve drawn through a set of plotted points so that the points are spread evenly on either side, showing the trend.",
+      "markScheme": "Mention the trend and the balance of points on either side. Joining dots or forcing the line through every point loses the mark."
+    },
+    {
+      "term": "gradient",
+      "definition": "The change in the quantity on the vertical axis divided by the change in the quantity on the horizontal axis.",
+      "markScheme": "Write Δy ÷ Δx using points on the line far apart. The unit is the unit of y divided by the unit of x."
+    },
+    {
+      "term": "directly proportional",
+      "definition": "Two quantities are directly proportional if one doubles when the other doubles, so a graph of one against the other is a straight line through the origin.",
+      "markScheme": "A straight line alone is not enough. Say \"through the origin\" or \"doubles when the other doubles\"."
+    },
+    {
+      "term": "anomalous result",
+      "definition": "A reading that does not fit the pattern of the other results.",
+      "markScheme": "Say that it is far from the trend or from the repeats. \"A wrong reading\" is not enough without that comparison."
+    },
+    {
+      "term": "percentage difference",
+      "definition": "The difference between a measured and an accepted value, as a percentage of the accepted value.",
+      "markScheme": "Show (difference ÷ accepted value) × 100 %. Dividing by the measured value instead is not what the usual definition says."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-01",
+      "type": "mcq",
+      "q": "The values to be plotted on the vertical axis range from 0 to 47. The axis is 10 large squares long. Which scale is the most suitable?",
+      "options": [
+        "1 large square represents 3 units",
+        "1 large square represents 5 units",
+        "1 large square represents 10 units",
+        "1 large square represents 4.7 units"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "5 units per large square puts the largest value at about 9.4 squares, filling the axis, and the steps are easy to read. 10 units per square uses only half the axis, 3 would not fit (47 ÷ 3 is more than 15 squares) and 4.7 is awkward to plot."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-02",
+      "type": "mcq",
+      "q": "Which description of a line of best fit for points that scatter about a straight trend is correct?",
+      "options": [
+        "A line joining each point to the next with a ruler",
+        "A straight line with about as many points above it as below it, which may ignore an anomalous point",
+        "A line through the first and last points only",
+        "A line through as many points as possible, even if the rest are all on one side"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The line shows the trend and balances the scatter. Dot-to-dot lines treat random errors as real, and a line through the first and last points may leave many points on one side. Anomalous points are ignored when the line is positioned."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-03",
+      "type": "mcq",
+      "q": "A student draws a straight line of best fit and wants to find its gradient. Which method gives the most reliable value?",
+      "options": [
+        "Use the first two data points in the table",
+        "Use the first and last data points even if they are off the line",
+        "Use a small triangle near the origin so the numbers are simple",
+        "Use a large triangle whose corners lie on the line, a long way apart"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "A long baseline on the line itself reduces the effect of a reading error of half a small square. Points that lie off the line do not represent the trend, and a small triangle gives a large percentage error in Δy and Δx."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-04",
+      "type": "mcq",
+      "q": "A student thinks that the acceleration a of a trolley is inversely proportional to its mass m. Which graph would give a straight line through the origin if this is true?",
+      "options": [
+        "a against m",
+        "a against 1 ÷ m",
+        "a against m²",
+        "m against 1 ÷ a²"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "If a is proportional to 1 ÷ m, then plotting a against 1 ÷ m gives a straight line through the origin. A graph of a against m is a falling curve, and a against m² is also a curve. Inverse proportion is often wrongly tested by plotting y against x."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-05",
+      "type": "numeric",
+      "q": "The line of best fit on a graph of distance (in m, vertical axis) against time (in s, horizontal axis) passes through the points (1.0 s, 2.4 m) and (6.0 s, 14.4 m). Calculate the gradient of the line.",
+      "answer": 2.4,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s"
+      ],
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "Δy = 14.4 − 2.4 = 12.0 m",
+        "Δx = 6.0 − 1.0 = 5.0 s",
+        "gradient = Δy ÷ Δx = 12.0 ÷ 5.0 = 2.4 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Subtract the coordinates to find the change in distance and the change in time.",
+        "Divide the change in distance by the change in time."
+      ],
+      "why": "Gradient = Δy ÷ Δx. The unit is metres divided by seconds, m s⁻¹, so the gradient is the speed."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-06",
+      "type": "numeric",
+      "q": "A student measures the density of aluminium as 2.55 g cm⁻³. The accepted value is 2.70 g cm⁻³. Calculate the percentage difference, using percentage difference = (difference ÷ accepted value) × 100 %.",
+      "answer": 5.55555555556,
+      "unit": "%",
+      "tolerance": 0.02,
+      "sf": 2,
+      "working": [
+        "difference = 2.70 − 2.55 = 0.15 g cm⁻³",
+        "percentage difference = (0.15 ÷ 2.70) × 100",
+        "percentage difference = 5.6 %"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the difference between the two values first.",
+        "Divide by the accepted value, then multiply by 100."
+      ],
+      "why": "Divide the difference by the accepted value, not by the measured value. 0.15 ÷ 2.70 is 0.0556, which is 5.6 %."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-07",
+      "type": "numeric",
+      "q": "A straight-line graph of temperature θ (in °C) against time t (in min) has a gradient of 3.5 °C min⁻¹ and a vertical intercept of 22 °C. Use the equation of the line to calculate the temperature after 6.0 min.",
+      "answer": 43.0,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "sf": 2,
+      "working": [
+        "The equation is θ = (gradient × t) + intercept",
+        "θ = (3.5 × 6.0) + 22",
+        "θ = 21 + 22 = 43 °C"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Write the equation y = m x + c in terms of θ and t.",
+        "Multiply the gradient by the time, then add the intercept."
+      ],
+      "why": "A straight line obeys y = m x + c. The intercept is the starting temperature, 22 °C, and the temperature rises by 3.5 °C every minute, so after 6.0 min it has risen by 21 °C."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-08",
+      "type": "numeric",
+      "q": "A graph of acceleration a (in m s⁻²) against resultant force F (in N) for a trolley is a straight line through the origin. A point on the line is (1.20 N, 2.00 m s⁻²). The gradient of this graph is 1 ÷ mass. Calculate the mass of the trolley.",
+      "answer": 0.6,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "gradient = Δy ÷ Δx = 2.00 ÷ 1.20 = 1.667 m s⁻² N⁻¹ (1.667 kg⁻¹)",
+        "gradient = 1 ÷ mass, so mass = 1 ÷ gradient",
+        "mass = 1 ÷ 1.667 = 0.600 kg"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "For a line through the origin, the gradient is y ÷ x for any point on the line.",
+        "The gradient equals 1 ÷ mass, so mass = 1 ÷ gradient."
+      ],
+      "why": "Because the line passes through the origin, the gradient is the y-value divided by the x-value of any point on it. The mass is the reciprocal of this gradient, which is the same as F ÷ a = 1.20 ÷ 2.00 = 0.600 kg."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-09",
+      "type": "short",
+      "q": "A student plots current (vertical axis) against potential difference (horizontal axis) for a resistor and obtains a straight line of best fit through the origin. State what this shows about current and p.d., and describe how the resistance of the resistor is found from the graph.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "The current is directly proportional to the potential difference.",
+          "any": [
+            "directly proportional",
+            "is proportional",
+            "are proportional",
+            "in proportion",
+            "∝",
+            "doubles"
+          ]
+        },
+        {
+          "text": "Resistance is found from 1 ÷ gradient (or from p.d. ÷ current at a point on the line).",
+          "any": [
+            "1 ÷ gradient",
+            "1/gradient",
+            "reciprocal of the gradient",
+            "1 divided by the gradient",
+            "v ÷ i",
+            "v/i",
+            "p.d. ÷ current",
+            "pd divided by current",
+            "voltage divided by current"
+          ]
+        }
+      ],
+      "model": "The straight line through the origin shows that current is directly proportional to p.d. The gradient of a current–p.d. graph is I ÷ V, which is 1 ÷ R, so the resistance is 1 ÷ gradient (or V ÷ I using any point on the line).",
+      "command": "state",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Remember which axis is which. With current on the vertical axis the gradient is the reciprocal of resistance. A common slip is to say that the gradient is the resistance."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-10",
+      "type": "short",
+      "q": "A student times a ball rolling down a ramp for a distance of 1.0 m using a hand-held stopwatch. The times are about 1.1 s. Suggest one source of error in this method and two ways to improve the investigation.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Source of error: human reaction time in starting and stopping the stopwatch (about 0.2 s), which is a large fraction of 1.1 s.",
+          "any": [
+            "reaction time",
+            "starting and stopping",
+            "human error in timing",
+            "reaction"
+          ]
+        },
+        {
+          "text": "Improvement that removes or reduces the timing error, such as using light gates or a data logger, or videoing the ball.",
+          "any": [
+            "light gate",
+            "data logger",
+            "datalogger",
+            "video",
+            "electronic timer",
+            "sensor"
+          ]
+        },
+        {
+          "text": "A second, different improvement, such as repeating the timings and taking a mean, or using a longer distance so the time is larger.",
+          "any": [
+            "repeat",
+            "mean",
+            "average",
+            "longer distance",
+            "longer ramp",
+            "more readings"
+          ]
+        }
+      ],
+      "model": "Reaction time when starting and stopping the stopwatch is a large fraction of a 1.1 s time. Light gates connected to a timer would remove it. Repeating each run several times and taking the mean would also reduce the effect of random errors in timing.",
+      "command": "suggest",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Say what the error is, then give a specific change that removes it. \"Be more careful\" or \"use a better stopwatch\" does not earn a mark; \"light gates\" and \"repeat and take a mean\" do."
+    },
+    {
+      "id": "phy-practical-graphs-analysis-evaluation-11",
+      "type": "short",
+      "q": "A student wants to show that the extension of a spring is directly proportional to the load hung on it. Plan the investigation. State the independent and dependent variables, one control variable, how many readings to take, and how the results should be used to test for proportionality.",
+      "marks": 4,
+      "points": [
+        {
+          "text": "Independent variable: the load (or mass) hung on the spring; dependent variable: the extension of the spring.",
+          "any": [
+            "independent variable is the load",
+            "independent variable is the mass",
+            "independent variable is the weight",
+            "independent variable is the force",
+            "independent variable is load",
+            "independent variable is mass",
+            "independent is the load",
+            "independent is the mass",
+            "varying the load",
+            "varying the mass",
+            "changing the load",
+            "changing the mass",
+            "vary the load",
+            "vary the mass"
+          ]
+        },
+        {
+          "text": "A control variable, such as using the same spring throughout, not exceeding the elastic limit, or the same ruler and zero position.",
+          "any": [
+            "same spring",
+            "elastic limit",
+            "same ruler",
+            "same zero",
+            "same starting length",
+            "not exceed",
+            "do not exceed",
+            "natural length",
+            "same temperature"
+          ]
+        },
+        {
+          "text": "At least five different loads, with the readings repeated or the load removed and replaced.",
+          "any": [
+            "five",
+            "at least 5",
+            "several loads",
+            "repeat",
+            "six",
+            "seven",
+            "eight",
+            "different loads"
+          ]
+        },
+        {
+          "text": "Plot extension against load. A straight line of best fit through the origin shows direct proportionality.",
+          "any": [
+            "straight line",
+            "through the origin",
+            "origin",
+            "gradient",
+            "extension against load",
+            "extension vs load",
+            "extension on the vertical",
+            "extension on the y"
+          ]
+        }
+      ],
+      "model": "The independent variable is the load on the spring and the dependent variable is its extension. Use the same spring and do not go beyond the elastic limit. Take at least five different loads, measuring the length with a ruler each time and subtracting the natural length. Plot extension against load; if the line of best fit is straight and passes through the origin, the extension is directly proportional to the load.",
+      "command": "plan",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "Planning marks are given for the variables, the control, the number and range of readings, and how the data will be analysed. The graph must be named: which quantity goes on which axis, and what the shape means."
+    }
+  ]
+}

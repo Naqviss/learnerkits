@@ -1,0 +1,351 @@
+{
+  "id": "phy-a2-circular-motion-kinematics",
+  "title": "Circular motion: kinematics",
+  "level": "a2",
+  "summary": "Measure angles in radians, relate angular speed to period, frequency and linear speed, and explain why velocity changes in uniform circular motion although the speed is constant.",
+  "sections": [
+    {
+      "heading": "Radians: the natural unit of angle",
+      "body": "At IGCSE and AS you measured angles in degrees. For circular motion a more useful unit is the **radian**. One radian is the angle subtended at the centre of a circle by an arc whose length equals the radius. So for an arc of length s on a circle of radius r, the angle at the centre is\n\n**θ = s ÷ r**\n\nwith θ in radians. A full circle has an arc length of 2π r, so a complete turn is 2π rad = 360°. This gives 180° = π rad, and 1 rad = 360° ÷ 2π ≈ 57.3°. To convert degrees to radians multiply by π ÷ 180, and to convert back multiply by 180 ÷ π. Useful values are 90° = π ÷ 2, 60° = π ÷ 3, 45° = π ÷ 4 and 30° = π ÷ 6.\n\nThe radian has no unit in the strict sense, because it is a length divided by a length, but we write rad to show that the angle is in radians. Always check that your calculator is in the right mode before using sin, cos or tan. The equations of circular motion, such as s = r θ and v = r ω, work only when the angle is in radians."
+    },
+    {
+      "heading": "Angular displacement and angular speed",
+      "body": "When an object moves round a circle, the angle through which the line from the centre to the object has turned is its **angular displacement**, Δθ. The **angular speed** ω (omega) is the rate at which this angle changes:\n\n**ω = Δθ ÷ Δt**\n\nIts unit is the radian per second, rad s⁻¹. For uniform circular motion ω is constant. One full revolution is Δθ = 2π and takes one period T, so\n\n**ω = 2π ÷ T = 2π f**\n\nwhere f = 1 ÷ T is the frequency, in hertz (revolutions per second). A turntable that goes round once every 2.0 s has ω = 2π ÷ 2.0 = 3.1 rad s⁻¹.\n\nRevolutions per minute are common in everyday life. To convert, multiply by 2π and divide by 60: 1 rpm = 2π ÷ 60 = 0.105 rad s⁻¹. A fan turning at 1200 rpm has f = 20 Hz and ω = 2π × 20 = 126 rad s⁻¹. Do not mix up ω (in rad s⁻¹) with f (in Hz): they differ by the factor 2π."
+    },
+    {
+      "heading": "Linear speed and angular speed",
+      "body": "An object moving round a circle of radius r through an angle Δθ travels an arc length Δs = r Δθ. Dividing by the time Δt gives its linear speed v = Δs ÷ Δt = r × (Δθ ÷ Δt), so\n\n**v = r ω**\n\nThis speed is along the tangent to the circle. Every point on a rotating rigid object, such as a turntable or a wheel, has the same angular speed ω, but points further from the axis have greater linear speed. A point 0.20 m from the centre of a turntable moves twice as fast as a point 0.10 m from it.\n\nThe Earth gives a good example. It turns once in about 24 hours, so ω = 2π ÷ 86 400 s = 7.3 × 10⁻⁵ rad s⁻¹. A person on the equator, at r = 6.37 × 10⁶ m, moves at v = rω ≈ 463 m s⁻¹. At 52° north the circle they move on is smaller, with radius r = R cos 52°, so the speed is smaller, about 285 m s⁻¹, although the angular speed is the same. At the poles the speed is zero."
+    },
+    {
+      "heading": "Constant speed but changing velocity",
+      "body": "In uniform circular motion the speed is constant, but the velocity is not. Velocity is a vector, with magnitude and direction. The velocity of an object moving in a circle is always along the tangent, so its direction changes continuously as the object moves round. Because acceleration is the rate of change of velocity, the object is accelerating all the time, even though its speed never changes. That acceleration is directed towards the centre of the circle. It is explained in the next topic, along with the force that causes it.\n\nThe graphs of uniform circular motion follow from these ideas. Angular displacement θ plotted against time is a straight line through the origin with gradient ω. Angular speed ω against time is a horizontal line. Linear speed against time is also a horizontal line. If a circle of radius r is centred on the origin, the horizontal position x = r cos ωt and the vertical position y = r sin ωt are each sinusoidal curves of period T, a quarter of a cycle out of step with each other. The components of the velocity are also sinusoidal, with amplitude rω.\n\nThis link between circular motion and sine curves is why simple harmonic motion can be described using a rotating arrow."
+    },
+    {
+      "heading": "Calculating with circular motion",
+      "body": "A reliable approach is to list what is given, then convert everything into SI units and radians before substituting. If the question gives a speed in km h⁻¹, convert it to m s⁻¹. If it gives revolutions per minute, convert to rad s⁻¹. If it gives a diameter, halve it to get r.\n\nTo link time with revolutions, remember that the period is the time for one revolution. If a wheel makes 30 revolutions in 12 s, then f = 30 ÷ 12 = 2.5 Hz and T = 0.40 s. To find the number of revolutions in a given time, multiply f by the time.\n\nCheck the answer for sense. The linear speed of the rim of a wheel should match the speed of the vehicle if there is no slipping. The speed of a point near the axis should be very small. And an angular speed in rad s⁻¹ is about six times the frequency in Hz."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Angular speed of a wheel",
+      "problem": "A car travels at 25 m s⁻¹ on wheels of radius 0.30 m, without slipping. Calculate the angular speed of a wheel, its frequency and the number of revolutions per minute.",
+      "steps": [
+        "The rim of the wheel moves at the speed of the car, so v = r ω",
+        "ω = v ÷ r = 25 m s⁻¹ ÷ 0.30 m = 83.3 rad s⁻¹",
+        "f = ω ÷ 2π = 83.3 ÷ (2π) = 13.3 Hz",
+        "Revolutions per minute = 13.26 × 60 = 796 rpm"
+      ],
+      "answer": "ω = 83.3 rad s⁻¹, f = 13.3 Hz, 796 rpm"
+    },
+    {
+      "title": "A rotating disc",
+      "problem": "A hard-disk platter of radius 4.5 cm turns at 7200 revolutions per minute. Calculate the angular speed, the speed of a point on its rim, and the angle it turns through in 1.0 ms, in degrees.",
+      "steps": [
+        "ω = 7200 × 2π ÷ 60 = 754 rad s⁻¹",
+        "v = r ω = 0.045 m × 754 rad s⁻¹ = 33.9 m s⁻¹",
+        "Δθ = ω Δt = 754 rad s⁻¹ × 1.0 × 10⁻³ s = 0.754 rad",
+        "In degrees: 0.754 × 180 ÷ π = 43.2°"
+      ],
+      "answer": "ω = 754 rad s⁻¹, v = 33.9 m s⁻¹, Δθ = 43.2°"
+    }
+  ],
+  "mistakes": [
+    "Using degrees in s = r θ or v = r ω. → These equations need θ in radians. Convert first (multiply degrees by π ÷ 180), or the answer will be wrong by a factor of 57.3.",
+    "Confusing frequency and angular speed, for example using ω = f. → ω = 2π f. A frequency of 3.0 Hz means ω = 19 rad s⁻¹, not 3.0 rad s⁻¹.",
+    "Using the diameter as r in v = r ω. → r is the distance from the axis to the object. Halve the diameter.",
+    "Saying an object in uniform circular motion has no acceleration because its speed is constant. → Velocity is a vector and its direction changes, so there is an acceleration, towards the centre.",
+    "Forgetting that the period is the time for one revolution when given several revolutions. → If 30 revolutions take 12 s, T = 12 ÷ 30 = 0.40 s, not 12 s.",
+    "Thinking that all points on a turntable have the same linear speed. → They have the same angular speed ω. Linear speed v = r ω is larger further from the axis."
+  ],
+  "glossary": [
+    {
+      "term": "radian",
+      "definition": "The angle subtended at the centre of a circle by an arc equal in length to the radius.",
+      "markScheme": "Say the angle at the centre subtended by an arc equal to the radius. \"An angle measured in rad\" or \"π ÷ 180 degrees\" does not define it."
+    },
+    {
+      "term": "angular speed",
+      "definition": "The rate of change of angular displacement, ω = Δθ ÷ Δt, measured in rad s⁻¹.",
+      "markScheme": "Say angle (in radians) turned per unit time. Give the unit rad s⁻¹."
+    },
+    {
+      "term": "period",
+      "definition": "The time taken for one complete revolution (or one complete cycle).",
+      "markScheme": "Say time for one revolution (or cycle). \"The time taken\" without \"one revolution\" is incomplete."
+    },
+    {
+      "term": "frequency",
+      "definition": "The number of complete revolutions (or cycles) per unit time; f = 1 ÷ T, measured in hertz.",
+      "markScheme": "Say revolutions or cycles per second, with the unit Hz. f = 1 ÷ T earns the mark if the symbols are defined."
+    },
+    {
+      "term": "uniform circular motion",
+      "definition": "Motion round a circle at constant speed, in which the velocity changes continuously because its direction changes.",
+      "markScheme": "Say constant speed in a circle, and that velocity changes because its direction changes. Calling the velocity constant loses the mark."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-a2-circular-motion-kinematics-01",
+      "type": "mcq",
+      "q": "What is 90° expressed in radians?",
+      "options": [
+        "π",
+        "π ÷ 4",
+        "2π",
+        "π ÷ 2"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "A full circle of 360° is 2π rad, so 90° is a quarter of that, π ÷ 2. The value π is 180°, and π ÷ 4 is 45°."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-02",
+      "type": "mcq",
+      "q": "Two points on a turntable that rotates at a constant rate are 0.10 m and 0.20 m from the centre. Which statement about them is correct?",
+      "options": [
+        "They have the same angular speed, and the outer point has twice the linear speed",
+        "They have the same linear speed, and the outer point has twice the angular speed",
+        "The outer point has twice the angular speed and twice the linear speed",
+        "They have the same angular speed and the same linear speed"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Both points turn through the same angle in the same time, so ω is the same. Linear speed is v = r ω, so the point at twice the radius has twice the speed. The tempting error is to think that the further point must turn faster."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-03",
+      "type": "mcq",
+      "q": "A body moves in a circle at constant speed. Which statement is correct?",
+      "options": [
+        "Its velocity is constant because its speed is constant",
+        "It is not accelerating because the speed does not change",
+        "Its velocity changes because its direction changes, so it is accelerating",
+        "Its acceleration is along the tangent in the direction of motion"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "Velocity is a vector. The direction of the velocity changes all the time, so the velocity changes and the body accelerates. The acceleration is towards the centre of the circle, not along the direction of motion, which would change the speed."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-04",
+      "type": "mcq",
+      "q": "A wheel turns at 3.0 revolutions per second. What is its angular speed?",
+      "options": [
+        "9.4 rad s⁻¹",
+        "19 rad s⁻¹",
+        "3.0 rad s⁻¹",
+        "1100 rad s⁻¹"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "ω = 2π f = 2π × 3.0 = 18.8 rad s⁻¹, about 19 rad s⁻¹. The value 9.4 comes from using π f, forgetting that there are 2π radians in a revolution. The value 3.0 uses ω = f, and 1100 is the angular speed multiplied by 60, a revolutions-per-minute slip."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-05",
+      "type": "numeric",
+      "q": "Convert an angle of 135° into radians.",
+      "answer": 2.356194490192345,
+      "unit": "rad",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "radians = degrees × π ÷ 180",
+        "= 135 × π ÷ 180",
+        "= 2.356 rad"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How many radians are there in 180°?",
+        "Multiply the angle in degrees by π ÷ 180."
+      ],
+      "why": "Multiply by π ÷ 180. 135° is three quarters of π, 3π ÷ 4 = 2.36 rad."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-06",
+      "type": "numeric",
+      "q": "A fan rotates at 1200 revolutions per minute. Calculate its angular speed in rad s⁻¹.",
+      "answer": 125.66370614359172,
+      "unit": "rad s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "f = 1200 ÷ 60 = 20 Hz",
+        "ω = 2π f = 2π × 20",
+        "ω = 126 rad s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Convert revolutions per minute to revolutions per second.",
+        "ω = 2π f."
+      ],
+      "why": "First convert to revolutions per second, then multiply by 2π. Forgetting the factor of 60 gives an answer 60 times too large."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-07",
+      "type": "numeric",
+      "q": "A child sits on a roundabout, 2.5 m from the axis, which makes one revolution every 4.0 s. Calculate the child's speed.",
+      "answer": 3.9269908169872414,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "T = 4.0 s, so ω = 2π ÷ T = 2π ÷ 4.0 = 1.57 rad s⁻¹",
+        "v = r ω = 2.5 m × 1.57 rad s⁻¹",
+        "v = 3.93 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find ω from the period.",
+        "v = r ω."
+      ],
+      "why": "Use ω = 2π ÷ T and v = r ω. An equivalent route is to use the circumference 2π r = 15.7 m divided by the period 4.0 s."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-08",
+      "type": "numeric",
+      "q": "The Earth, of radius 6.37 × 10⁶ m, makes one rotation in 24.0 hours. Calculate the speed due to the Earth's rotation of a person at latitude 52° north. Give your answer in m s⁻¹.",
+      "answer": 285.19869694539693,
+      "unit": "m s⁻¹",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Angular speed ω = 2π ÷ (24.0 × 3600 s) = 7.27 × 10⁻⁵ rad s⁻¹",
+        "Radius of the circle at latitude 52° = R cos 52° = 3.92 × 10⁶ m",
+        "v = r ω = 3.92 × 10⁶ × 7.27 × 10⁻⁵ = 285 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The person's circle has a smaller radius than the Earth's.",
+        "That radius is R cos(latitude).",
+        "v = r ω, with ω = 2π ÷ T."
+      ],
+      "why": "The person moves in a circle whose radius is R cos 52°, not R, because the circle is parallel to the equator. At the equator the speed would be about 463 m s⁻¹, but at this latitude it is lower, though ω is the same."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-09",
+      "type": "numeric",
+      "q": "A particle moves round a circle of radius 0.40 m at a constant speed of 6.0 m s⁻¹. Calculate the time it takes to complete 5 revolutions.",
+      "answer": 2.0943951023931953,
+      "unit": "s",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Circumference = 2π r = 2π × 0.40 m = 2.51 m",
+        "Period T = circumference ÷ speed = 2.51 ÷ 6.0 = 0.419 s",
+        "Time for 5 revolutions = 5 × 0.419 = 2.09 s"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How far does the particle travel in one revolution?",
+        "Find the period, then multiply by 5."
+      ],
+      "why": "The period is the circumference divided by the speed. Five revolutions take five periods. Using the speed with the radius directly, 0.40 ÷ 6.0, would not give the time for a whole revolution."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-10",
+      "type": "short",
+      "q": "Explain why a body moving in a circle at constant speed is accelerating.",
+      "points": [
+        {
+          "text": "Velocity is a vector, with both magnitude and direction.",
+          "any": [
+            "vector",
+            "direction",
+            "magnitude"
+          ]
+        },
+        {
+          "text": "The direction of the velocity changes continuously, so the velocity changes, which means there is an acceleration (rate of change of velocity).",
+          "any": [
+            "direction changes",
+            "changes direction",
+            "changing direction",
+            "velocity changes",
+            "rate of change of velocity",
+            "direction is changing",
+            "keeps changing"
+          ]
+        }
+      ],
+      "model": "Velocity is a vector, so it has direction as well as size. In circular motion the direction of the velocity changes all the time, so the velocity changes. Acceleration is the rate of change of velocity, so the body is accelerating, even though the speed is constant.",
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "explain",
+      "why": "The link is between velocity as a vector and acceleration as its rate of change. Saying only that the speed is constant misses the point."
+    },
+    {
+      "id": "phy-a2-circular-motion-kinematics-11",
+      "type": "short",
+      "q": "Define the radian and use your definition to show that the length of an arc of a circle of radius r that subtends an angle θ at the centre is s = r θ.",
+      "points": [
+        {
+          "text": "One radian is the angle subtended at the centre of a circle by an arc equal in length to the radius.",
+          "any": [
+            "subtended",
+            "arc equal",
+            "arc whose length",
+            "arc of length",
+            "equal to the radius",
+            "length of the radius",
+            "same length as the radius",
+            "equals the radius"
+          ]
+        },
+        {
+          "text": "So the angle in radians is the arc length divided by the radius, θ = s ÷ r.",
+          "any": [
+            "s ÷ r",
+            "s/r",
+            "divided by the radius",
+            "arc length ÷ radius",
+            "arc length divided by",
+            "ratio"
+          ]
+        },
+        {
+          "text": "Rearranging, s = r θ, with θ in radians.",
+          "any": [
+            "multiply",
+            "rearrang",
+            "times r",
+            "× r",
+            "make s the subject",
+            "θ in radians",
+            "in radians"
+          ]
+        }
+      ],
+      "model": "One radian is the angle at the centre of a circle subtended by an arc whose length equals the radius. So the angle in radians is the ratio of the arc length to the radius, θ = s ÷ r. Rearranging gives s = r θ, with θ in radians.",
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "define",
+      "why": "A definition in terms of the arc equal to the radius earns the first mark. The other marks are for the ratio and the rearrangement."
+    }
+  ]
+}

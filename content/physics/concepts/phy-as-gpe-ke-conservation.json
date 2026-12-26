@@ -1,0 +1,449 @@
+{
+  "id": "phy-as-gpe-ke-conservation",
+  "title": "Kinetic energy, gravitational potential energy and conservation",
+  "level": "as",
+  "summary": "Use Ek = ½mv² and ΔEp = mgΔh to solve problems on falling, sliding and swinging objects, apply conservation of mechanical energy, and account for energy dissipated by resistive forces.",
+  "sections": [
+    {
+      "heading": "Kinetic energy and the work–energy link",
+      "body": "Kinetic energy (Ek) is the energy an object has because it is moving. To see where the equation comes from, take an object of mass m that starts from rest, and let a constant resultant force F act on it over a distance s. The work done is W = Fs. By Newton's second law F = ma, so W = mas. The equation v² = u² + 2as with u = 0 gives as = ½v², so the work done is ½mv². This work has been transferred to the object as kinetic energy:\n\n**Ek = ½ m v²**\n\nMore generally, the work done by the resultant force on an object is equal to the change in its kinetic energy. Kinetic energy is a scalar and can never be negative. The dependence on v² has important consequences. Doubling the speed multiplies the kinetic energy by four and tripling it multiplies it by nine. A car at 30 m s⁻¹ has nine times the kinetic energy that it has at 10 m s⁻¹, so with the same braking force it needs nine times the distance to stop, since the braking work Fs must equal ½mv². The unit of kinetic energy is the joule."
+    },
+    {
+      "heading": "Gravitational potential energy near the surface",
+      "body": "An object has **gravitational potential energy** because of its position in a gravitational field. Near the Earth's surface, where g can be taken as constant, lifting an object of mass m through a vertical height Δh at constant speed needs a force equal to the weight mg. The work done by the lifting force is mgΔh, and this is stored as gravitational potential energy:\n\n**ΔEp = m g Δh**\n\nOnly changes of potential energy matter. You are free to choose the zero of potential energy at the ground, the table top or the bottom of a swing, and the answers to a problem do not depend on that choice. What counts is the vertical height difference, not the distance travelled along the path. Raising a box through 2.0 m directly or by pushing it up a long ramp to the same height gives the same increase in potential energy. The equation is valid only while g is constant, which means for heights that are small compared with the radius of the Earth, 6400 km. For a satellite or a rocket going far from the Earth, a different equation is needed."
+    },
+    {
+      "heading": "Conservation of mechanical energy",
+      "body": "The sum of the kinetic and potential energies of an object is its mechanical energy. When the only force doing work is gravity, and there is no friction or drag, the mechanical energy is constant. A falling object loses potential energy and gains an equal amount of kinetic energy. For an object released from rest and falling through a height h:\n\n**m g h = ½ m v²**, so **v = √(2gh)**\n\nThe mass cancels, which is why every object has the same speed after a given fall in the absence of air resistance. The same method works for an object that slides down a smooth slope or a roller-coaster track. The normal contact force from a smooth track is at right angles to the motion and so does no work. The speed at any point therefore depends only on the vertical drop from the start, not on the shape or length of the path.\n\nThe procedure is always the same: choose a zero of height, write down the total mechanical energy at the start and at the end, and equate them: ½mu² + mgh₁ = ½mv² + mgh₂. This is often simpler than using forces and F = ma, because the energy method needs no knowledge of the shape of the track or the forces along it, and because energy is a scalar, so directions do not matter."
+    },
+    {
+      "heading": "Pendulums and projectiles",
+      "body": "A pendulum bob of mass m on a string of length L, pulled aside until the string makes an angle θ with the vertical, is raised through a height h = L − L cos θ = L(1 − cos θ) above its lowest point. The tension in the string is at right angles to the motion, so it does no work, and the mechanical energy is constant. Released from rest, the bob reaches the lowest point with ½mv² = mgL(1 − cos θ), so v = √(2gL(1 − cos θ)). The kinetic energy is greatest at the bottom and zero at the two ends of the swing, where all the energy is potential. The mass cancels, so a heavier bob swings at the same speed.\n\nThe energy method also gives the speed of a projectile at any height, whatever the launch angle. With no air resistance, v² = u² − 2gΔh. Three stones thrown from a cliff top at the same speed, one upwards, one horizontally and one downwards, all reach the sea at the same speed, although they arrive at different times and places. At the top of a projectile's path the kinetic energy is not zero, because the horizontal velocity u cos θ remains. Energy conservation gives ½mu² = ½m(u cos θ)² + mgH, so H = u² sin²θ ÷ 2g, which agrees with the result from the equations of motion."
+    },
+    {
+      "heading": "Energy loss and dissipation",
+      "body": "When friction or drag acts, mechanical energy is not conserved, although total energy always is. The work done against the resistive forces transfers energy to the thermal energy of the object and its surroundings:\n\ninitial (Ek + Ep) = final (Ek + Ep) + energy dissipated\n\nIf the resistive force F is constant over a distance d, the energy dissipated is Fd. This lets you work out the average resistive force from measured heights and speeds. A ball dropped from 2.0 m that rebounds to 1.5 m has lost a quarter of its mechanical energy in the bounce, since the heights are in the ratio 3 : 4 and mgh is proportional to the height.\n\nTerminal velocity is a good example. A skydiver of mass 80 kg falling at a steady 55 m s⁻¹ has a constant kinetic energy, but her potential energy is falling steadily. The energy lost is transferred as thermal energy to the air at a rate mgv = 80 × 9.81 × 55 = 43 kW. The energy has not been destroyed. It has been dissipated, spread through the air, and cannot be recovered to lift her back up. This is what is meant by saying that energy is dissipated: it is still there, but in a form that is no longer useful."
+    },
+    {
+      "heading": "Choosing the energy method and testing it",
+      "body": "Use energy when a question gives heights and speeds and asks for another speed, height or the energy lost. Use Newton's second law when it asks for a force at an instant or a time. Check the answer: the final speed with friction must be less than the frictionless speed, and a result that needs energy to appear from nowhere is wrong. Remember that the height in mgh is vertical, so for a slope use the length of the slope times sin θ.\n\nTo test conservation of energy in the laboratory, release a trolley from rest at a measured height on a ramp and use a light gate and an interrupt card at the bottom to measure the speed. Compare the loss of potential energy, mgΔh, with the kinetic energy gained, ½mv². The kinetic energy is usually a few per cent smaller, because friction and the rotation of the wheels also take some energy. A solid ball that rolls down a slope also has rotational kinetic energy, so its translational speed at the bottom is less than √(2gh). For this reason, a block that slides on a smooth surface is a closer match to the simple model."
+    }
+  ],
+  "worked": [
+    {
+      "title": "A skier sliding down a slope, with and without friction",
+      "problem": "A skier of mass 60 kg starts from rest at the top of a slope, 25 m higher than the bottom. (a) Calculate her speed at the bottom if friction and air resistance are ignored. (b) In practice her speed at the bottom is 18 m s⁻¹. Calculate the energy dissipated (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "(a) Loss of potential energy = mgh = 60 × 9.81 × 25 = 14 715 J",
+        "With no losses, this becomes kinetic energy: ½mv² = 14 715",
+        "v = √(2gh) = √(2 × 9.81 × 25) = √490.5 = 22.1 m s⁻¹",
+        "(b) Actual kinetic energy at the bottom = ½ × 60 × 18² = 9720 J",
+        "Energy dissipated = 14 715 − 9720 = 4995 J (about 5.0 kJ)",
+        "This is about 34 % of the potential energy lost, transferred to thermal energy by friction and air resistance."
+      ],
+      "answer": "(a) 22.1 m s⁻¹; (b) 5.0 × 10³ J dissipated"
+    },
+    {
+      "title": "The speed of a pendulum bob",
+      "problem": "A pendulum bob of mass 0.40 kg hangs on a string of length 1.5 m. It is pulled aside until the string makes 50° with the vertical, and released from rest. Calculate its speed as it passes through the lowest point (g = 9.81 N kg⁻¹).",
+      "steps": [
+        "Height above the lowest point: h = L(1 − cos θ) = 1.5 × (1 − cos 50°)",
+        "h = 1.5 × (1 − 0.6428) = 0.536 m",
+        "Energy conservation: ½mv² = mgh, so v = √(2gh)",
+        "v = √(2 × 9.81 × 0.536) = √10.51",
+        "v = 3.24 m s⁻¹",
+        "The mass of the bob is not needed, because it cancels."
+      ],
+      "answer": "3.24 m s⁻¹"
+    }
+  ],
+  "mistakes": [
+    "Thinking that kinetic energy is proportional to speed. → Ek = ½mv², so kinetic energy is proportional to v². Doubling the speed quadruples the kinetic energy.",
+    "Using the distance along a slope as the height in mgh. → Only the vertical height changes the gravitational potential energy. For a slope of length L at angle θ, the height is L sin θ.",
+    "Believing that a heavier object reaches a greater speed after falling the same height in the absence of air resistance. → The mass cancels in mgh = ½mv², so v = √(2gh) for any mass.",
+    "Saying that mechanical energy is conserved when there is friction. → The total energy is always conserved, but mechanical energy (kinetic plus potential) decreases because some of it is transferred to thermal energy.",
+    "Saying that a projectile has zero kinetic energy at the top of its path. → Only the vertical component of its velocity is zero there. The horizontal component remains, so the kinetic energy at the top is ½m(u cos θ)².",
+    "Saying that the tension in a pendulum string does work on the bob. → The tension is always at right angles to the motion of the bob, so it does no work. Only gravity changes the bob's mechanical energy."
+  ],
+  "glossary": [
+    {
+      "term": "kinetic energy",
+      "definition": "The energy an object has because of its motion, Ek = ½mv², equal to the work done on it to bring it up to speed from rest.",
+      "markScheme": "Say 'energy due to motion' and give ½mv². The unit is the joule, and kinetic energy is a scalar."
+    },
+    {
+      "term": "gravitational potential energy",
+      "definition": "The energy an object has because of its position in a gravitational field; near the Earth's surface the change is ΔEp = mgΔh.",
+      "markScheme": "Say 'energy due to position in a gravitational field' and that the height is the vertical height. 'Energy due to height' is accepted for a basic answer."
+    },
+    {
+      "term": "mechanical energy",
+      "definition": "The sum of the kinetic energy and the potential energy of an object or system.",
+      "markScheme": "Say 'kinetic plus potential energy'. It is conserved only when there are no resistive forces."
+    },
+    {
+      "term": "dissipation of energy",
+      "definition": "The spreading out of energy into the thermal energy of the surroundings, so that it can no longer be usefully recovered.",
+      "markScheme": "Say that the energy is transferred as thermal energy to the surroundings and is not destroyed. 'The energy is lost' without saying where it goes loses the mark."
+    },
+    {
+      "term": "principle of conservation of energy",
+      "definition": "Energy cannot be created or destroyed, only transferred from one form to another, so the total energy of an isolated system is constant.",
+      "markScheme": "Say that energy is neither created nor destroyed, and that it is transferred (converted) between forms. Mechanical energy alone is not always conserved."
+    }
+  ],
+  "practical": {
+    "title": "Comparing gravitational potential energy lost with kinetic energy gained",
+    "steps": [
+      {
+        "do": "Set up a ramp with a trolley, a light gate near the bottom connected to a data logger, and a card of known length fixed to the trolley so that it breaks the beam. Measure the length of the card with a ruler and the mass of the trolley (with card) on a balance.",
+        "why": "The speed is found from the card length divided by the time for which the beam is blocked, which avoids human reaction time. The trolley must be weighed with the card because the card moves with it."
+      },
+      {
+        "do": "Mark a starting position on the ramp. Measure the vertical height h of the trolley's starting position above the position of the gate, using a ruler held vertically, not the length of the ramp.",
+        "why": "The loss of gravitational potential energy depends on the vertical height only. Measuring along the slope would overestimate it."
+      },
+      {
+        "do": "Release the trolley from rest at the mark, without pushing it, and record the time for which the card blocks the light beam. Repeat three times and take a mean.",
+        "why": "Releasing from rest means the initial kinetic energy is zero, and repeating shows the scatter of the readings. A push would add energy and make the comparison meaningless."
+      },
+      {
+        "do": "Calculate the speed v = card length ÷ time and the kinetic energy ½mv². Calculate the loss in potential energy mgh for the same run, with g = 9.81 m s⁻².",
+        "why": "These are the two quantities that conservation of energy says should be equal when there is no friction."
+      },
+      {
+        "do": "Repeat the runs with at least five different starting heights, and plot a graph of ½mv² against mgh. Draw the line of best fit through the points.",
+        "why": "A graph tests the relationship over a range. If energy were completely conserved, the graph would be a straight line through the origin with a gradient of 1."
+      },
+      {
+        "do": "Find the gradient and compare it with 1. Calculate the percentage of the potential energy lost that was dissipated, which is (1 − gradient) × 100.",
+        "why": "A gradient slightly below 1 shows that some energy is transferred to thermal energy by friction and by the rotation of the wheels, and the size of the difference measures how much."
+      },
+      {
+        "do": "Evaluate the method. Identify the main uncertainty, such as the percentage uncertainty in the time or in the card length, and suggest improvements, such as a longer card for a more accurate time or a reduction in friction by lubricating the axles.",
+        "why": "The uncertainty in the measurements has to be compared with the difference from 1 to decide whether the energy 'loss' is real or is just a measurement error."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy-as-gpe-ke-conservation-01",
+      "type": "mcq",
+      "q": "The speed of a moving car doubles. What happens to its kinetic energy?",
+      "options": [
+        "It increases by a factor of four.",
+        "It doubles.",
+        "It increases by a factor of √2.",
+        "It increases by a factor of eight."
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "Kinetic energy is ½mv², so it is proportional to the square of the speed. Doubling the speed multiplies the kinetic energy by 2² = 4. The answer 'it doubles' treats Ek as proportional to v, and eight comes from cubing the speed."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-02",
+      "type": "mcq",
+      "q": "Three stones are thrown from the top of a cliff, each with the same initial speed. One is thrown upwards, one horizontally and one downwards. Ignoring air resistance, which statement is correct about their speeds when they reach the sea at the foot of the cliff?",
+      "options": [
+        "The stone thrown downwards is the fastest.",
+        "The stone thrown upwards is the slowest.",
+        "The stone thrown horizontally is the fastest.",
+        "All three have the same speed."
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "hints": [
+        "Compare the kinetic energy at the start and the potential energy change for each stone."
+      ],
+      "why": "Each stone starts with the same kinetic energy and loses the same gravitational potential energy to reach the sea, so all three arrive with the same kinetic energy and the same speed. The tempting answer is that the stone thrown downwards is fastest; it does arrive first, but speed depends on energy, not on arrival time."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-03",
+      "type": "mcq",
+      "q": "A car at speed v can be stopped by a constant braking force over a distance s. Over what distance can the same car be stopped by the same braking force if its initial speed is 3v?",
+      "options": [
+        "3s",
+        "6s",
+        "9s",
+        "27s"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "hints": [
+        "Equate the work done by the braking force to the kinetic energy.",
+        "How does the kinetic energy change when the speed is trebled?"
+      ],
+      "why": "The work done by the braking force, Fs, must equal the kinetic energy, ½mv². With 3v the kinetic energy is nine times larger, so the distance must be nine times larger. The answer 3s treats the distance as proportional to speed, and 27s cubes the speed."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-04",
+      "type": "numeric",
+      "q": "A car of mass 1200 kg is travelling at 15 m s⁻¹. Calculate its kinetic energy. Give your answer in joules.",
+      "answer": 135000.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Ek = ½ m v²",
+        "Ek = ½ × 1200 × 15²",
+        "Ek = 600 × 225 = 1.35 × 10⁵ J"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation gives the kinetic energy from mass and speed?",
+        "Square the speed before multiplying."
+      ],
+      "why": "Square the speed first, then multiply by half the mass. The square is the usual trap: calculating ½ × 1200 × 15 × 2 gives only 18 000 J."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-05",
+      "type": "numeric",
+      "q": "A hiker of mass 72 kg climbs from a point 420 m above sea level to a summit at 1130 m above sea level. Calculate the increase in the hiker's gravitational potential energy. Take g = 9.81 N kg⁻¹.",
+      "answer": 501487.2,
+      "unit": "J",
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Change in height = 1130 − 420 = 710 m",
+        "ΔEp = m g Δh = 72 × 9.81 × 710",
+        "ΔEp = 5.01 × 10⁵ J"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the vertical height gained first.",
+        "Use ΔEp = mgΔh."
+      ],
+      "why": "The change in potential energy depends on the change in height, 710 m, not on the heights above sea level or on the distance walked. Using 1130 m alone gives 7.98 × 10⁵ J, which is too large."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-06",
+      "type": "numeric",
+      "q": "A ball is dropped from rest from a height of 7.5 m above the ground. Calculate its speed just before it hits the ground. Take g = 9.81 N kg⁻¹ and ignore air resistance.",
+      "answer": 12.13053997,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Loss of potential energy = gain in kinetic energy: m g h = ½ m v²",
+        "v = √(2gh) = √(2 × 9.81 × 7.5)",
+        "v = √147.15 = 12.1 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Equate the loss of potential energy to the gain in kinetic energy.",
+        "The mass of the ball cancels."
+      ],
+      "why": "The mass cancels, so none is needed. Forgetting the factor 2 under the square root gives 8.6 m s⁻¹, and forgetting the root gives 147 m s⁻¹, which is far too fast for a drop of 7.5 m."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-07",
+      "type": "numeric",
+      "q": "A sledge of mass 25 kg slides from rest down a slope that is 20 m long and has a vertical drop of 8.0 m. It reaches the bottom at 9.0 m s⁻¹. Calculate the average resistive force acting on the sledge along the slope. Take g = 9.81 N kg⁻¹.",
+      "answer": 47.475,
+      "unit": "N",
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "Loss of potential energy = 25 × 9.81 × 8.0 = 1962 J",
+        "Gain in kinetic energy = ½ × 25 × 9.0² = 1012.5 J",
+        "Energy dissipated = 1962 − 1012.5 = 949.5 J = F × 20",
+        "F = 949.5 ÷ 20 = 47.5 N"
+      ],
+      "marks": 4,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the potential energy lost and the kinetic energy gained.",
+        "The difference is the work done against the resistive force.",
+        "Work done = force × distance along the slope."
+      ],
+      "why": "The energy dissipated by the resistive force is the difference between the potential energy lost and the kinetic energy gained. Dividing by the length of the slope (20 m), not the height, gives the average force. Using 8.0 m for the distance would give 119 N."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-08",
+      "type": "numeric",
+      "q": "A pendulum bob of mass 0.30 kg hangs on a string of length 0.90 m. The bob is pulled aside until the string makes an angle of 60° with the vertical and is then released from rest. Calculate the speed of the bob at the lowest point of its swing. Take g = 9.81 N kg⁻¹.",
+      "answer": 2.971363323,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "Height gained at the start: h = L(1 − cos 60°) = 0.90 × (1 − 0.50) = 0.45 m",
+        "Energy conservation: ½mv² = mgh, so v = √(2gh)",
+        "v = √(2 × 9.81 × 0.45) = √8.829",
+        "v = 2.97 m s⁻¹"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "How high is the bob above its lowest point at the start?",
+        "The mass cancels from the energy equation."
+      ],
+      "why": "The height is L(1 − cos θ), not L cos θ and not L. The mass cancels. Using the full length 0.90 m as the height would give 4.20 m s⁻¹, which is correct only for a release with the string horizontal."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-09",
+      "type": "short",
+      "q": "A ball is dropped and falls to the ground. Ignoring air resistance, state the energy transfers during the fall, and say what happens to the total mechanical energy.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Gravitational potential energy is transferred to kinetic energy as the ball falls.",
+          "any": [
+            "potential",
+            "gravitational",
+            "kinetic",
+            "converted",
+            "transferred",
+            "gpe"
+          ]
+        },
+        {
+          "text": "The total mechanical energy (kinetic + potential) stays constant.",
+          "any": [
+            "constant",
+            "stays the same",
+            "remains the same",
+            "conserved",
+            "does not change",
+            "unchanged",
+            "same"
+          ]
+        }
+      ],
+      "model": "The gravitational potential energy of the ball decreases and its kinetic energy increases by the same amount. The total mechanical energy, the sum of the two, stays constant when there is no air resistance.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "Both parts are needed: the direction of the transfer (potential to kinetic) and the conservation of the total. If air resistance is present, some energy would also go to thermal energy."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-10",
+      "type": "short",
+      "q": "A skydiver falls at a constant terminal velocity. Describe the energy changes that occur as she falls.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Her gravitational potential energy decreases as she falls.",
+          "any": [
+            "potential energy decreases",
+            "loses potential energy",
+            "gpe decreases",
+            "gravitational potential energy decreases",
+            "potential energy is lost",
+            "loses gravitational",
+            "potential energy falls",
+            "potential energy goes down",
+            "potential energy reduces",
+            "gpe is lost",
+            "gpe falls"
+          ]
+        },
+        {
+          "text": "Her kinetic energy stays constant, because her speed is constant.",
+          "any": [
+            "kinetic energy stays",
+            "kinetic energy is constant",
+            "kinetic energy does not change",
+            "constant kinetic",
+            "same kinetic",
+            "no change in kinetic",
+            "kinetic energy remains"
+          ]
+        },
+        {
+          "text": "The lost potential energy is transferred, by the work done against drag, to thermal energy of the air and the skydiver.",
+          "any": [
+            "thermal",
+            "heat",
+            "work done against",
+            "dissipated",
+            "against drag",
+            "air resistance",
+            "surroundings",
+            "internal energy"
+          ]
+        }
+      ],
+      "model": "As the skydiver falls, her gravitational potential energy decreases. Her speed is constant, so her kinetic energy does not change. The lost potential energy is transferred by the work done against air resistance to thermal energy in the air and her body, so it is dissipated.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "structured",
+      "why": "Three marks are for the three energy changes: potential decreasing, kinetic constant, and the dissipation as thermal energy. Students who say that the potential energy 'turns into kinetic energy' have forgotten that her speed is constant."
+    },
+    {
+      "id": "phy-as-gpe-ke-conservation-11",
+      "type": "short",
+      "q": "Describe how you could use a trolley, a ramp and a light gate to test whether energy is conserved as the trolley runs down the ramp.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Measure the mass of the trolley and the vertical height through which it falls from its starting position to the light gate.",
+          "any": [
+            "mass",
+            "balance",
+            "height",
+            "vertical height",
+            "ruler",
+            "metre rule"
+          ]
+        },
+        {
+          "text": "Release the trolley from rest and use the light gate and a card of known length on the trolley to find the speed at the bottom (v = card length ÷ time).",
+          "any": [
+            "card",
+            "length ÷ time",
+            "length divided by time",
+            "speed at the bottom",
+            "interrupt",
+            "v = "
+          ]
+        },
+        {
+          "text": "Compare the loss of potential energy mgh with the gain in kinetic energy ½mv², and repeat to check that they agree (kinetic energy slightly smaller because of friction).",
+          "any": [
+            "compare",
+            "mgh",
+            "½mv²",
+            "½mv2",
+            "kinetic energy gained",
+            "repeat",
+            "agree",
+            "friction"
+          ]
+        }
+      ],
+      "model": "Find the mass of the trolley with a balance and measure the vertical height through which it falls. Release it from rest and use a light gate with a card of known length on the trolley to measure the speed at the bottom, v = card length ÷ time. Calculate mgh and ½mv², and compare them. Repeat for different heights. The kinetic energy is slightly smaller than the loss of potential energy because some energy is dissipated by friction.",
+      "command": "describe",
+      "difficulty": 3,
+      "paper": "practical",
+      "why": "A complete answer says what to measure, how the speed is found, and how the two energies are compared, with a comment about friction. Measuring the length of the ramp instead of the vertical height is a common slip."
+    }
+  ]
+}

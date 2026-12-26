@@ -1,0 +1,398 @@
+{
+  "id": "phy-as-progressive-waves",
+  "title": "Progressive waves",
+  "level": "as",
+  "summary": "Read wave graphs, use wavelength, period, frequency and phase difference, apply v = f λ, and relate intensity to power, area and amplitude including the inverse-square law.",
+  "sections": [
+    {
+      "heading": "Waves transfer energy, not matter",
+      "body": "A progressive (travelling) wave carries energy from a source to other places. The medium itself, whether a rope, the air or a water surface, is not carried along. Each particle simply oscillates about its own equilibrium position and passes the disturbance on to its neighbour. Light and other electromagnetic waves are the same: the electric and magnetic fields oscillate where they are while the pattern travels.\n\nTwo graphs describe a wave, and they look alike but tell you different things. A **displacement–distance graph** is a snapshot of every point along the wave at one instant. The repeat length on this graph is the **wavelength**, for example crest to crest. A **displacement–time graph** follows one point as time passes. The repeat length on this graph is the **period**, for example the time from one crest to the next. Both graphs give the amplitude. Always read the axis label before reading a repeat: metres means wavelength and seconds means period."
+    },
+    {
+      "heading": "Wave terms and the wave equation",
+      "body": "You met these terms at IGCSE; at AS you must use them precisely.\n\n- **Amplitude**: the maximum displacement from the equilibrium position.\n- **Wavelength λ**: the distance between two successive points on the wave that are in phase, such as adjacent crests.\n- **Period T**: the time for one complete oscillation of any point on the wave.\n- **Frequency f**: the number of complete oscillations per second, in hertz (Hz), with f = 1 ÷ T.\n- **Wave speed v**: the speed at which the wave pattern, and so the energy, travels.\n\nIn one period the pattern moves forward by one wavelength, so v = λ ÷ T. Replacing 1 ÷ T by f gives **v = f λ**. The source fixes the frequency. The medium fixes the speed. So when a wave enters a different medium the frequency stays the same and the wavelength changes in proportion to the speed. A note of 440 Hz in air, where sound travels at about 330 m s⁻¹, has λ = 330 ÷ 440 = 0.75 m."
+    },
+    {
+      "heading": "Phase and phase difference",
+      "body": "Two points on a wave are **in phase** when they are at the same stage of their oscillation, for example both at a crest, or both at the equilibrium position moving upwards. They are in **antiphase** when they are at opposite stages, such as a crest and a trough. **Phase difference** measures how far apart in the cycle they are, as an angle: one complete cycle is 360° or 2π rad.\n\nFor two points a distance d apart along a wave of wavelength λ,\n\n**phase difference = 2π × d ÷ λ** (in radians), or 360° × d ÷ λ (in degrees)\n\nFor one point observed at two times Δt apart, the phase difference is 2π × Δt ÷ T. Points a whole number of wavelengths apart are in phase. Points an odd number of half-wavelengths apart are in antiphase, with a phase difference of π rad (180°). Points a quarter of a wavelength apart differ by π ÷ 2 rad (90°). The same idea works for two separate waves of equal frequency: the phase difference is the fraction of a cycle by which one wave is ahead of the other. A phase difference of 2π is the same as none at all."
+    },
+    {
+      "heading": "Intensity and the inverse-square law",
+      "body": "The **intensity** of a wave is the power passing through unit area at right angles to the direction of travel:\n\n**I = P ÷ A**, measured in W m⁻²\n\nThe energy carried by a wave depends on the square of its amplitude, so **intensity is proportional to amplitude²**. Doubling the amplitude makes the intensity four times larger.\n\nA point source that radiates equally in all directions spreads its power P over a sphere. At distance r the area of that sphere is 4π r², so\n\n**I = P ÷ (4π r²)**\n\nand I ∝ 1 ÷ r². This is the **inverse-square law**: doubling the distance cuts the intensity to a quarter. Because intensity is proportional to amplitude², the amplitude of the wave from a point source is proportional to 1 ÷ r. The law holds only when the source is small, radiates uniformly and none of the energy is absorbed or reflected on the way. A bare lamp in a dark field follows it closely: a page held twice as far from the lamp receives one quarter of the light."
+    },
+    {
+      "heading": "Using an oscilloscope",
+      "body": "An oscilloscope displays p.d. against time. Two settings let you read numbers from the screen: the **time base**, in s div⁻¹ or ms div⁻¹, controls the horizontal scale, and the **Y-gain**, in V div⁻¹, controls the vertical scale.\n\n- **Period**: count the divisions taken by one cycle and multiply by the time-base setting, T = divisions × time base. Then f = 1 ÷ T. Measuring across several cycles and dividing reduces the reading error.\n- **Peak-to-peak p.d.**: count the divisions from the top of the trace to the bottom and multiply by the Y-gain. The amplitude (the peak p.d.) is half of this.\n\nWith a microphone connected to the input, the trace shows how the p.d. produced by a sound varies with time, so the frequency of the sound can be found. Remember that the screen is a graph against time at the input. It is not a picture of the wave in space, and the time-base setting is not the speed of the wave."
+    }
+  ],
+  "worked": [
+    {
+      "title": "Reading an oscilloscope trace",
+      "problem": "The time base of an oscilloscope is set to 0.50 ms div⁻¹ and the Y-gain to 0.20 V div⁻¹. Four complete cycles of a sine wave cover 8.0 horizontal divisions, and the trace is 5.0 divisions high from its lowest to its highest point. Find the frequency and the amplitude of the signal.",
+      "steps": [
+        "One cycle = 8.0 ÷ 4 = 2.0 divisions",
+        "T = 2.0 × 0.50 ms = 1.0 ms = 1.0 × 10⁻³ s",
+        "f = 1 ÷ T = 1 ÷ (1.0 × 10⁻³) = 1000 Hz",
+        "Peak-to-peak p.d. = 5.0 × 0.20 V = 1.0 V",
+        "Amplitude = 1.0 ÷ 2 = 0.50 V"
+      ],
+      "answer": "f = 1000 Hz (1.0 kHz) and amplitude 0.50 V"
+    },
+    {
+      "title": "Inverse-square law",
+      "problem": "A small lamp radiates 40 W of light uniformly in all directions. Calculate the intensity at a distance of 2.0 m, and then at 6.0 m using a ratio.",
+      "steps": [
+        "A = 4π r² = 4π × 2.0² = 50.3 m²",
+        "I = P ÷ A = 40 ÷ 50.3 = 0.80 W m⁻²",
+        "6.0 m is 3 times as far, so the intensity is 1 ÷ 3² = 1 ÷ 9 of the value at 2.0 m",
+        "I = 0.796 ÷ 9 = 0.088 W m⁻²"
+      ],
+      "answer": "0.80 W m⁻² at 2.0 m and 0.088 W m⁻² at 6.0 m"
+    }
+  ],
+  "mistakes": [
+    "Reading the wavelength from a displacement–time graph, or the period from a displacement–distance graph. → Check the axis label. Metres gives a wavelength and seconds gives a period. The two graphs have the same shape and different meanings.",
+    "Thinking the particles of the medium travel along with the wave. → Each particle oscillates about a fixed position. Only the energy (and the pattern) moves. A cork on water bobs up and down as the waves pass.",
+    "Quoting a phase difference of 90° for points half a wavelength apart. → Half a wavelength is half a cycle, so the phase difference is 180° or π rad. A quarter of a wavelength corresponds to 90° or π ÷ 2 rad.",
+    "Saying that doubling the distance from a point source halves the intensity. → Intensity follows the inverse-square law, so it falls to one quarter. The area of the sphere over which the power spreads grows as r².",
+    "Taking intensity to be proportional to amplitude. → Intensity is proportional to amplitude². Doubling the amplitude gives four times the intensity.",
+    "Reporting the peak-to-peak height on an oscilloscope as the amplitude. → The amplitude is measured from the centre line to a peak, so it is half the peak-to-peak height."
+  ],
+  "glossary": [
+    {
+      "term": "progressive wave",
+      "definition": "A wave that transfers energy from one place to another through the oscillation of particles or fields, without carrying the medium with it.",
+      "markScheme": "Say that the wave transfers energy and that the particles oscillate about fixed positions. \"The medium moves along\" loses the mark."
+    },
+    {
+      "term": "wavelength",
+      "definition": "The distance between two successive points on a wave that are in phase, for example crest to crest.",
+      "markScheme": "Credit \"distance between adjacent points in phase\" or crest to crest. \"The length of a wave\" is too vague."
+    },
+    {
+      "term": "period",
+      "definition": "The time taken for one complete oscillation of any point on the wave, equal to 1 ÷ f.",
+      "markScheme": "Say \"one complete oscillation\" (or one complete wave passing a point) and give the unit s."
+    },
+    {
+      "term": "phase difference",
+      "definition": "The fraction of a cycle, written as an angle in degrees or radians, by which one oscillation is ahead of or behind another.",
+      "markScheme": "Credit a fraction of a cycle or an angle (360° or 2π rad per cycle). Saying only \"they are out of step\" is not enough."
+    },
+    {
+      "term": "intensity",
+      "definition": "The power per unit area at right angles to the direction in which a wave travels, in W m⁻².",
+      "markScheme": "Give \"power per unit area\" and the words \"at right angles\" (perpendicular). \"Energy per unit area\" without time loses the mark."
+    },
+    {
+      "term": "time base",
+      "definition": "The oscilloscope setting that gives the time represented by one horizontal division, in s div⁻¹ or ms div⁻¹.",
+      "markScheme": "Say that it sets the time per horizontal division. It is not the period of the signal and not the wave speed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy-as-progressive-waves-01",
+      "type": "mcq",
+      "q": "A wave passes from one medium into another in which it travels more slowly. Which quantity does not change?",
+      "options": [
+        "The wavelength",
+        "The frequency",
+        "The speed",
+        "The wave speed divided by the frequency"
+      ],
+      "answer": 1,
+      "marks": 1,
+      "difficulty": 1,
+      "paper": "mcq",
+      "why": "The frequency is set by the source and stays the same at a boundary. Since v = f λ, a lower speed with the same frequency gives a shorter wavelength. The wave speed divided by the frequency is the wavelength, so it changes with the speed."
+    },
+    {
+      "id": "phy-as-progressive-waves-02",
+      "type": "mcq",
+      "q": "A progressive wave has a wavelength of 1.2 m. What is the phase difference between two points on the wave that are 0.30 m apart along its direction of travel?",
+      "options": [
+        "π ÷ 4 rad",
+        "π rad",
+        "π ÷ 2 rad",
+        "2π rad"
+      ],
+      "answer": 2,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "0.30 m is a quarter of the wavelength, so the phase difference is a quarter of a cycle: 2π × 0.25 = π ÷ 2 rad (90°). Choosing π would mean half a wavelength, and π ÷ 4 halves the answer again by mistake."
+    },
+    {
+      "id": "phy-as-progressive-waves-03",
+      "type": "mcq",
+      "q": "The intensity of light from a small lamp is I at a distance of 3.0 m. None of the light is absorbed. What is the intensity at 9.0 m from the lamp?",
+      "options": [
+        "I ÷ 3",
+        "I ÷ 6",
+        "I ÷ 27",
+        "I ÷ 9"
+      ],
+      "answer": 3,
+      "marks": 1,
+      "difficulty": 2,
+      "paper": "mcq",
+      "why": "The distance is three times larger, and the intensity follows the inverse-square law, so it falls by 3² = 9. Dividing by 3 forgets to square the factor, and I ÷ 27 cubes it."
+    },
+    {
+      "id": "phy-as-progressive-waves-04",
+      "type": "mcq",
+      "q": "A small source radiates a wave uniformly in all directions. At a distance r the amplitude of the wave is A. What is the amplitude at a distance 2r? Assume there is no absorption.",
+      "options": [
+        "A ÷ 2",
+        "A ÷ 4",
+        "A ÷ √2",
+        "A"
+      ],
+      "answer": 0,
+      "marks": 1,
+      "difficulty": 3,
+      "paper": "mcq",
+      "why": "The intensity at 2r is one quarter of the intensity at r. Intensity is proportional to amplitude², so the amplitude is halved. A ÷ 4 applies the inverse-square law directly to the amplitude, which is the most tempting wrong option."
+    },
+    {
+      "id": "phy-as-progressive-waves-05",
+      "type": "numeric",
+      "q": "A note of frequency 440 Hz has a wavelength of 0.75 m in air. Calculate the speed of the sound.",
+      "answer": 330.0,
+      "unit": "m s⁻¹",
+      "units": [
+        "m/s",
+        "m s-1"
+      ],
+      "tolerance": 0.01,
+      "sf": 3,
+      "working": [
+        "v = f λ",
+        "v = 440 × 0.75",
+        "v = 330 m s⁻¹"
+      ],
+      "marks": 2,
+      "difficulty": 1,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Which equation links speed, frequency and wavelength?"
+      ],
+      "why": "Use v = f λ with the frequency in hertz and the wavelength in metres. The speed comes out at 330 m s⁻¹."
+    },
+    {
+      "id": "phy-as-progressive-waves-06",
+      "type": "numeric",
+      "q": "An oscilloscope time base is set to 2.0 ms div⁻¹. One complete cycle of a signal covers 3.0 divisions on the screen. Calculate the frequency of the signal.",
+      "answer": 166.66666666666666,
+      "unit": "Hz",
+      "tolerance": 0.025,
+      "sf": 3,
+      "working": [
+        "T = 3.0 × 2.0 ms = 6.0 ms = 6.0 × 10⁻³ s",
+        "f = 1 ÷ T = 1 ÷ (6.0 × 10⁻³)",
+        "f = 167 Hz"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "Find the period first: divisions × time base.",
+        "Convert ms to s before taking 1 ÷ T."
+      ],
+      "why": "Multiply the divisions by the time-base setting to get the period, then take the reciprocal. Forgetting to convert milliseconds to seconds would give an answer a thousand times too small."
+    },
+    {
+      "id": "phy-as-progressive-waves-07",
+      "type": "numeric",
+      "q": "A small lamp emits 12 W of light uniformly in all directions. Calculate the intensity of the light at a distance of 1.5 m from the lamp.",
+      "answer": 0.4244131815783876,
+      "unit": "W m⁻²",
+      "units": [
+        "W/m²",
+        "W m-2"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "A = 4π r² = 4π × 1.5² = 28.3 m²",
+        "I = P ÷ A = 12 ÷ 28.3",
+        "I = 0.42 W m⁻²"
+      ],
+      "marks": 2,
+      "difficulty": 2,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "The light spreads over the surface of a sphere.",
+        "The area of a sphere is 4π r²."
+      ],
+      "why": "The power spreads over a sphere of radius 1.5 m. Using the area of a circle, π r², would give an answer four times too large."
+    },
+    {
+      "id": "phy-as-progressive-waves-08",
+      "type": "numeric",
+      "q": "A sound wave of frequency 850 Hz travels at 340 m s⁻¹. Calculate the phase difference, in radians, between two points 0.15 m apart along the direction of travel.",
+      "answer": 2.356194490192345,
+      "unit": "rad",
+      "units": [
+        "radians"
+      ],
+      "tolerance": 0.02,
+      "sf": 3,
+      "working": [
+        "λ = v ÷ f = 340 ÷ 850 = 0.40 m",
+        "phase difference = 2π × d ÷ λ = 2π × 0.15 ÷ 0.40",
+        "phase difference = 2.36 rad (3π ÷ 4)"
+      ],
+      "marks": 3,
+      "difficulty": 3,
+      "paper": "structured",
+      "command": "calculate",
+      "hints": [
+        "You need the wavelength before you can find a phase difference.",
+        "The points are 0.375 of a wavelength apart. One wavelength is 2π rad."
+      ],
+      "why": "Find the wavelength first, then express the separation as a fraction of it (0.15 ÷ 0.40 = 0.375 of a cycle) and multiply by 2π. In degrees this is 135°."
+    },
+    {
+      "id": "phy-as-progressive-waves-09",
+      "type": "short",
+      "q": "Describe how a microphone and an oscilloscope can be used to find the frequency of the sound from a tuning fork.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "Connect the microphone to the oscilloscope input so that the sound produces a trace of p.d. against time.",
+          "any": [
+            "connect the microphone",
+            "connect it to the oscilloscope",
+            "connected to the oscilloscope",
+            "microphone is connected",
+            "input",
+            "trace"
+          ]
+        },
+        {
+          "text": "Read the number of horizontal divisions for one complete cycle (or for several cycles, divided by the number of cycles) and multiply by the time-base setting to get the period.",
+          "any": [
+            "divisions",
+            "time base",
+            "time-base",
+            "timebase",
+            "period",
+            "multiply"
+          ]
+        },
+        {
+          "text": "Calculate the frequency as f = 1 ÷ T.",
+          "any": [
+            "1 ÷ t",
+            "1/t",
+            "reciprocal",
+            "f = 1",
+            "1 over",
+            "1 divided by"
+          ]
+        }
+      ],
+      "model": "Connect the microphone to the oscilloscope and sound the tuning fork near it to get a steady trace. Count the divisions occupied by one complete cycle, or several cycles divided by their number, and multiply by the time-base setting to find the period T. Then the frequency is f = 1 ÷ T.",
+      "command": "describe",
+      "difficulty": 2,
+      "paper": "practical",
+      "why": "Marks are for the set-up, for converting divisions to a period using the time base, and for taking the reciprocal. Measuring several cycles is a good way to reduce the reading uncertainty."
+    },
+    {
+      "id": "phy-as-progressive-waves-10",
+      "type": "short",
+      "q": "A point source emits light uniformly in all directions and none of it is absorbed. Explain why the intensity at a distance 2r is one quarter of the intensity at a distance r.",
+      "marks": 3,
+      "points": [
+        {
+          "text": "The power from the source spreads over the surface of a sphere; its area is 4π r², proportional to r².",
+          "any": [
+            "sphere",
+            "4π",
+            "4pi",
+            "area",
+            "r²",
+            "r squared",
+            "spreads"
+          ]
+        },
+        {
+          "text": "Intensity is power per unit area, I = P ÷ A, so I is proportional to 1 ÷ r² (the inverse-square law).",
+          "any": [
+            "power per unit area",
+            "p ÷ a",
+            "p/a",
+            "inverse square",
+            "inverse-square",
+            "1 ÷ r²",
+            "1/r²",
+            "proportional to 1"
+          ]
+        },
+        {
+          "text": "None of the light is absorbed, so the same power passes through the sphere of radius 2r as through the sphere of radius r; that sphere has four times the area, so the intensity is one quarter.",
+          "any": [
+            "same power",
+            "power is unchanged",
+            "power is the same",
+            "power stays the same",
+            "not absorbed",
+            "no absorption",
+            "no energy is absorbed",
+            "none is absorbed",
+            "four times the area",
+            "4 times the area"
+          ]
+        }
+      ],
+      "model": "The power of the source spreads out over a sphere of area 4π r². Since intensity is power divided by area, it is proportional to 1 ÷ r². At a distance 2r the sphere has four times the area and the same power passes through it, so the intensity is one quarter.",
+      "command": "explain",
+      "difficulty": 3,
+      "paper": "structured",
+      "why": "A full answer links the area of the sphere to r², the definition of intensity as power per unit area, and the factor of four. The no-absorption condition is what keeps the power the same at both distances."
+    },
+    {
+      "id": "phy-as-progressive-waves-11",
+      "type": "short",
+      "q": "State what is meant by (i) the amplitude and (ii) the wavelength of a progressive wave.",
+      "marks": 2,
+      "points": [
+        {
+          "text": "Amplitude: the maximum displacement of a point on the wave from its equilibrium position.",
+          "any": [
+            "maximum displacement",
+            "greatest displacement",
+            "largest displacement",
+            "max displacement",
+            "equilibrium",
+            "peak displacement",
+            "furthest"
+          ]
+        },
+        {
+          "text": "Wavelength: the distance between two successive points on the wave that are in phase (for example crest to crest).",
+          "any": [
+            "successive points",
+            "adjacent points",
+            "in phase",
+            "crest to crest",
+            "peak to peak",
+            "consecutive",
+            "trough to trough",
+            "same point"
+          ]
+        }
+      ],
+      "model": "(i) The amplitude is the maximum displacement of a point on the wave from its equilibrium position. (ii) The wavelength is the distance between two successive points on the wave that are in phase, such as adjacent crests.",
+      "command": "state",
+      "difficulty": 1,
+      "paper": "structured",
+      "why": "The amplitude is measured from the equilibrium position, not from peak to peak. The wavelength needs successive points in the same state, so \"the length of one wave\" is too vague."
+    }
+  ]
+}
