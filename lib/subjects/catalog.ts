@@ -7,7 +7,11 @@ export type SubjectSlug = (typeof subjectSlugs)[number];
 
 // Keep hidden subjects in the catalog so their work can resume without data loss.
 // Remove a slug from this set when it is ready to be published again.
-export const hiddenSubjectSlugs: ReadonlySet<SubjectSlug> = new Set(["biology"]);
+// Subjects in local testing show on `npm run dev` only; production builds keep them hidden.
+// Nothing is in local testing now. Biology was, until its page content was written (December 2026).
+const localTestingSubjects: readonly SubjectSlug[] = [];
+const showLocalTesting = process.env.NODE_ENV === "development";
+export const hiddenSubjectSlugs: ReadonlySet<SubjectSlug> = new Set<SubjectSlug>(showLocalTesting ? [] : localTestingSubjects);
 export const visibleSubjectSlugs = subjectSlugs.filter((slug) => !hiddenSubjectSlugs.has(slug));
 // Published for visitors and linked internally, but kept out of Google: the subject page and its
 // simulation pages carry a googlebot noindex and stay out of the sitemap and llms.txt (Bing may list
@@ -178,6 +182,7 @@ const fullSubjectsCatalog: Record<SubjectSlug, SubjectDefinition> = {
       { slug: "dna-replication", title: "DNA Replication Challenge", concepts: "Base pairing · helicase · polymerase · semiconservative replication", difficulty: "Intermediate", duration: "8–12 min", kind: "3D game", outcome: "Build complementary DNA strands while following the direction and rules of replication.", seoTarget: "DNA replication game", opportunity: "Very High", visualMode: "game" },
       { slug: "protein-synthesis", title: "Protein Synthesis Game", concepts: "Transcription · translation · codons · amino acids", difficulty: "Intermediate", duration: "8–15 min", kind: "Educational game", outcome: "Translate genetic information from DNA to mRNA to an amino-acid sequence.", seoTarget: "protein synthesis game", opportunity: "Very High", featured: true, visualMode: "game" },
       { slug: "human-heart-3d", title: "Human Heart 3D Simulator", concepts: "Chambers · valves · pulmonary flow · systemic flow", difficulty: "Intermediate", duration: "7–12 min", kind: "3D simulation", outcome: "Trace blood through the heart, lungs, and body while relating valves to one-way flow.", seoTarget: "heart blood flow simulator 3D", opportunity: "High", visualMode: "3d" },
+      { slug: "human-body-3d", title: "Human Body 3D Explorer", concepts: "Anatomy · organs · body systems", difficulty: "Beginner", duration: "8–12 min", kind: "3D simulation", outcome: "Explore the skeleton and major organs, then identify each structure by its function.", seoTarget: "interactive human body 3D anatomy", opportunity: "High", visualMode: "3d" },
       { slug: "natural-selection", title: "Natural Selection Simulator", concepts: "Variation · selection pressure · fitness · allele frequency", difficulty: "Intermediate", duration: "8–15 min", kind: "Simulation", outcome: "Observe how environmental selection changes trait frequencies over generations.", seoTarget: "natural selection simulator", opportunity: "Very High", visualMode: "simulation" },
       { slug: "food-web-builder", title: "Food Web Builder", concepts: "Producers · consumers · trophic levels · energy flow", difficulty: "Beginner", duration: "7–12 min", kind: "Ecosystem game", outcome: "Build a stable food web and predict how removing a species affects the network.", seoTarget: "food web builder game", opportunity: "High", visualMode: "game" },
       { slug: "photosynthesis-lab", title: "Photosynthesis Lab", concepts: "Light · carbon dioxide · temperature · glucose production", difficulty: "Intermediate", duration: "7–12 min", kind: "Simulation", outcome: "Investigate limiting factors that control photosynthesis rate.", seoTarget: "photosynthesis simulator", opportunity: "Very High", visualMode: "simulation" },

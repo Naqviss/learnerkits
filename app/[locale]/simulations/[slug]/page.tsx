@@ -14,7 +14,7 @@ import { LabNotebook } from "@/components/app/LabNotebook";
 import { studentGuides } from "@/lib/simulations/practical/student-guides";
 import type { InvestigationSlug } from "@/lib/simulations/practical/investigations";
 import { MoleculeBuilder } from "@/components/subjects/chemistry/builder/MoleculeBuilder";
-import { GeometryLab } from "@/components/subjects/chemistry/GeometryLab";
+import { GeometryPage } from "@/components/molecules/GeometryPage";
 
 const interactiveMathSlugSet = new Set<string>(interactiveMathSlugs);
 const PracticalLab = dynamic(() => import("@/components/simulation/practical/PracticalLab"));
@@ -56,7 +56,7 @@ export default async function SimulationPage({ params }: { params: Promise<{ loc
   // The two Molecule Kit labs bring their own app bar (Undo, Redo, options), so they skip the frame.
   if ((moleculeKitSimSlugs as readonly string[]).includes(slug)) return <main className="labScreen subject-chemistry">
     <RememberOpened slug={slug} />
-    {slug === "molecule-builder-3d" ? <MoleculeBuilder locale={locale} /> : <GeometryLab locale={locale} />}
+    {slug === "molecule-builder-3d" ? <MoleculeBuilder locale={locale} /> : <GeometryPage />}
     <LabNotebook sim={sim} />
   </main>;
   const safeLocale = locale as Locale;

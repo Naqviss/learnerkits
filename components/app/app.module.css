@@ -7,7 +7,7 @@
 
 .homeHead, .screenHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-width: 0; }
 .homeHead h1 { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.7rem; letter-spacing: -.04em; min-width: 0; }
-.homeHead img { border-radius: 24%; flex: none; }
+.homeHead h1 img { border-radius: 24%; flex: none; }
 .screenHead h1 { margin: 0; font-size: 1.65rem; letter-spacing: -.04em; }
 .tagline { margin: -6px 0 0; color: var(--muted); font-size: .9rem; }
 
@@ -73,7 +73,7 @@
 .note { color: var(--muted); font-size: .85rem; }
 
 /* Simulation frame. */
-.frame { display: grid; align-content: start; grid-template-rows: auto auto auto; min-height: calc(100svh - 76px - env(safe-area-inset-top, 0px)); }
+.frame { display: grid; align-content: start; grid-template-rows: auto auto auto; min-height: calc(100svh - 76px - var(--ad-h, 0px) - env(safe-area-inset-top, 0px)); }
 .frameBar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-bottom: 1px solid var(--line); background: var(--surface); }
 .frameBar h1 { flex: 1; display: grid; margin: 0; min-width: 0; font-size: 1rem; line-height: 1.2; letter-spacing: -.01em; }
 .frameBar h1 small { color: var(--muted); font-size: .7rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; }
@@ -148,7 +148,7 @@
 /* Home fits one screen: compact blocks, no favourites row (it has its own tab). */
 .home { gap: 10px; }
 .homeHead h1 { font-size: 1.45rem; }
-.homeHead img { width: 38px; height: 38px; }
+.homeHead h1 img { width: 38px; height: 38px; }
 .tagline { margin: -4px 0 0; font-size: .82rem; }
 .search { min-height: 46px; }
 .search input { height: 44px; }

@@ -17,8 +17,8 @@
 .back{margin-bottom:8px}
 .header{margin-bottom:16px}
 .header h1{font-size:clamp(1.8rem,3vw,2.6rem);margin:6px 0 8px}
-/* Public simulations emphasize open exploration; classroom and progress UI stays hidden. */
-.notebook,.mission,.checkButton,.feedback,.saveWarning{display:none}
+/* The app has its own lab notebook under each simulation, so this one stays hidden. */
+.notebook{display:none}
 .header{justify-content:flex-start}
 /* Same content width as the rest of the site so the lab lines up with the nav and the guide below. */
 .page{max-width:none;width:min(1200px,calc(100% - 40px));padding:14px 0 8px}

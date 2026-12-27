@@ -114,7 +114,7 @@ const topics: Topic[] = [
     "You do not need an account, and nothing is sent to us unless you sign in. Your favourites, recent simulations, settings and any molecule you build stay on this device.",
     "Sign in with Google on Home (the card under the title) to save your mission answers and measurement trials to your account. It is the same account as the LearnerKits website, so what you save on desktop appears here and the other way round. Signing out removes the notebook from this phone but keeps it in your account.",
     "Uninstalling the app, or clearing its storage in Android settings, deletes them. Export a molecule from the Builder first if you want to keep it.",
-    "Read the full privacy policy from the ⓘ About button on Home.",
+    "Read the full privacy policy from More › About in the bottom bar.",
   ] },
 ];
 

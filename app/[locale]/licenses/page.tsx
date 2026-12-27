@@ -49,7 +49,7 @@ export default async function LicencesPage({ params }: { params: Promise<{ local
   const licences = shipped.map(({ name, use }) => ({ ...licenceFor(name), use }));
   return (
     <main className={`appScreen ${styles.page}`}>
-      <Link className={styles.back} href={`/${locale}/molecule-kit`}><BuilderIcon name="back" />Home</Link>
+      <Link className={styles.back} href={`/${locale}`}><BuilderIcon name="back" />Home</Link>
       <header>
         <h1>Open-source licences</h1>
       </header>
@@ -61,6 +61,11 @@ export default async function LicencesPage({ params }: { params: Promise<{ local
           <details><summary>Show licence</summary><pre>{l.text}</pre></details>
         </section>
       ))}
+      <section className={styles.licence}>
+        <h3>Fluent Emoji</h3>
+        <small>Streak and subject icons · MIT</small>
+        <details><summary>Show licence</summary><pre>{readFileSync(path.join(process.cwd(), "public/emoji/LICENSE.txt"), "utf8").trim()}</pre></details>
+      </section>
       <section className={styles.licence}>
         <h3>AndroidX libraries</h3>
         <small>Android app shell · Apache License 2.0</small>

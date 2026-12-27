@@ -83,7 +83,7 @@ export function ChemistryCourseClient({locale,subject,simulation}:{locale:string
  function update(key:string,value:number){setPlaying(false);setValues(old=>({...old,[key]:value,...(key==="family"?{step:0}:lab.slug==="chemical-equilibrium"&&key!=="elapsed"?{elapsed:0}:{})}));}
  const readings=courseReadings(lab.slug,v);
  return <div className={`${base.page} ${styles.page}`}>
-  <header className={base.header}><div><Link className={base.back} href={`/${locale}/subjects/chemistry`}>← {subject.eyebrow}</Link><div className={base.eyebrow}>{lab.topic.toUpperCase()} · INTERACTIVE LAB</div><h2>{simulation.title}</h2><p>{simulation.outcome}</p></div></header>
+  <header className={base.header}><div><Link className={base.back} href={`/${locale}/simulations`}>← {subject.eyebrow}</Link><div className={base.eyebrow}>{lab.topic.toUpperCase()} · INTERACTIVE LAB</div><h2>{simulation.title}</h2><p>{simulation.outcome}</p></div></header>
   <div className={base.workspace}>
    <section className={base.scenePanel} aria-label={simulation.title}>
     <div className={base.sceneTop}><span><i/>{lab.topic}</span><span className={styles.modelBadge}>LIVE MODEL</span></div>

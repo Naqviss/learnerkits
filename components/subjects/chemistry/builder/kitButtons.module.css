@@ -1,0 +1,7 @@
+/* Button styles for the learning panels (library, challenges, reactions). */
+.primary, .secondary, .danger { min-height: 36px; padding: 6px 14px; border-radius: 10px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.primary { border: 0; background: var(--accent, #445fd6); color: #fff; }
+.primary:disabled { opacity: .5; cursor: not-allowed; }
+.secondary { border: 1px solid var(--line, #dde5e1); background: var(--surface-2, #f7f9f8); color: var(--text, inherit); }
+.danger { border: 1px solid color-mix(in srgb, var(--danger, #c0392b) 40%, var(--line, #dde5e1)); background: color-mix(in srgb, var(--danger, #c0392b) 8%, var(--surface, #fff)); color: var(--danger, #c0392b); }
+.muted { margin: 0; color: var(--muted, #667); font-size: .875rem; }

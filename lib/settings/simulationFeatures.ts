@@ -1,3 +1,2 @@
-// Public simulations currently focus on open exploration and searchable science content.
-// Keep classroom roles, missions, and progress tools out of the visitor experience.
-export const SIMULATION_LEARNING_TOOLS_ENABLED = false;
+// The app shows missions, answer checks and progress in each lab. Progress stays on the device.
+export const SIMULATION_LEARNING_TOOLS_ENABLED = true;

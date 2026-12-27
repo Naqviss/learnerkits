@@ -7,6 +7,7 @@ import { Capacitor } from "@capacitor/core";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { AppIcon, type AppIconName } from "@/components/app/AppIcon";
+import { MoreTab } from "@/components/app/MoreTab";
 
 export function AppNavigation({ locale }: { locale: string }) {
   const pathname = usePathname().replace(/\/$/, "");
@@ -29,8 +30,8 @@ export function AppNavigation({ locale }: { locale: string }) {
   const tabs: { href: string; label: string; icon: AppIconName; match: (path: string) => boolean }[] = [
     { href: `/${locale}`, label: "Home", icon: "home", match: (path) => path === `/${locale}` || path === "" },
     { href: `/${locale}/simulations`, label: "Library", icon: "library", match: (path) => path.startsWith(`/${locale}/simulations`) || path.startsWith(`/${locale}/periodic-table`) },
+    { href: `/${locale}/streak`, label: "Streak", icon: "flame", match: (path) => path.startsWith(`/${locale}/streak`) },
     { href: `/${locale}/favourites`, label: "Favourites", icon: "heart", match: (path) => path.startsWith(`/${locale}/favourites`) },
-    { href: `/${locale}/help`, label: "Help", icon: "help", match: (path) => path.startsWith(`/${locale}/help`) },
   ];
 
   return (
@@ -42,6 +43,7 @@ export function AppNavigation({ locale }: { locale: string }) {
             <span>{label}</span>
           </Link>
         ))}
+        <MoreTab locale={locale} current={["help", "privacy", "licenses"].some((page) => pathname.startsWith(`/${locale}/${page}`))} />
       </nav>
     </header>
   );

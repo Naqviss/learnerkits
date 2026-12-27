@@ -175,9 +175,9 @@ function anglePairs(directions: THREE.Vector3[], m: typeof molecules[number]) {
     .map(({ target, found }) => ({ pair: found, text: target === 180 ? "180°" : label(target) }));
 }
 
-export function MolecularScene({ molecule = 0, attachments, matter, structure, temperature = 25, paused, resetKey, onElementSelect }: { onElementSelect?: (symbol: string) => void; molecule?: number; attachments?: Attachment[]; matter?: boolean; structure?: SolidStructure; temperature?: number; paused: boolean; resetKey: number }) {
+export function MolecularScene({ molecule = 0, attachments, matter, structure, temperature = 25, paused, resetKey, onElementSelect, rotateByDefault = false }: { rotateByDefault?: boolean; onElementSelect?: (symbol: string) => void; molecule?: number; attachments?: Attachment[]; matter?: boolean; structure?: SolidStructure; temperature?: number; paused: boolean; resetKey: number }) {
   const host = useRef<HTMLDivElement>(null);
-  const [autoRotate, setAutoRotate] = useState(false);
+  const [autoRotate, setAutoRotate] = useState(rotateByDefault);
   const [showLonePairs, setShowLonePairs] = useState(true);
   const [showLabels, setShowLabels] = useState(true);
   const [showAngles, setShowAngles] = useState(true);

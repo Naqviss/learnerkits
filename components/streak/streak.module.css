@@ -1,0 +1,54 @@
+.screen{display:grid;gap:14px}
+.head{display:flex;align-items:center;justify-content:space-between}
+.head h1{margin:0}
+.head button{border:0;background:none;color:var(--accent);font:inherit;font-weight:600;padding:10px}
+.card{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--surface);margin-block:6px}
+.card h2{margin:0;font-size:1.15rem}
+.muted{margin:0;color:var(--muted);font-size:.85rem}
+.picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.pick{display:flex;align-items:center;gap:10px;padding:12px;border:2px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);font:inherit;font-weight:600;text-align:start}
+.pick[aria-pressed="true"]{border-color:var(--subject);background:var(--subject-soft);color:var(--subject-ink)}
+.primary{padding:14px;border:0;border-radius:14px;background:var(--accent);color:#fff;font:inherit;font-weight:700}
+.primary:disabled{opacity:.5}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.tabs button{display:flex;align-items:center;gap:6px;flex:none;padding:10px 12px;border:2px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-weight:600}
+.tabs button[aria-pressed="true"]{border-color:var(--subject);background:var(--subject-soft);color:var(--subject-ink)}
+.flame{display:grid;justify-items:center;gap:2px}
+.flame strong{font-size:2.6rem;line-height:1}
+.week{display:flex;justify-content:space-between;margin:0;padding:0;list-style:none}
+.week li{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--line);font-size:.75rem;font-weight:700}
+.week .dayDone{background:#f97316;border-color:#f97316;color:#fff}
+.note{margin:0;text-align:center;font-weight:600}
+.repair{display:grid;gap:8px;padding:12px;border-radius:14px;background:var(--surface-2)}
+.repair p{margin:0}
+.repair button{padding:12px;border:2px solid #f97316;border-radius:12px;background:var(--surface);color:var(--text);font:inherit;font-weight:700}
+.reminder{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.reminder span{display:grid}
+.reminder small{color:var(--muted)}
+.reminder input[type="checkbox"]{width:24px;height:24px}
+.board{margin:0;padding:0;list-style:none}
+.board li{display:grid;grid-template-columns:32px 1fr auto;gap:8px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line)}
+.board em{font-style:normal;color:var(--muted);font-size:.8rem}
+.board .me{background:var(--surface-2);border-radius:10px}
+.bare{display:grid;gap:12px}
+.faceButton{position:relative;display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--text);font:inherit}
+.face{display:block}
+.badge{display:flex;align-items:center;gap:1px;position:absolute;right:-6px;bottom:-4px;padding:1px 5px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:.7rem;font-weight:800;white-space:nowrap}
+.moodHero{display:grid;justify-items:center;gap:4px;text-align:center}
+.moodHero span{display:flex;align-items:flex-end;gap:4px}
+.moodHero strong{font-size:1.25rem}
+.moodHero p{margin:0;color:var(--muted)}
+.row{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--subject-soft);color:var(--subject-ink);text-decoration:none}
+.row > span{display:grid}
+.row b{display:flex;align-items:center;gap:4px;font-size:1.15rem}
+.done{border-color:#22c55e}
+.missed{border-color:#ef4444}
+@media (prefers-reduced-motion: no-preference){
+  :global(html:not([data-motion="reduce"])) .waiting .face{animation:wiggle 2.4s ease-in-out infinite}
+  :global(html:not([data-motion="reduce"])) .done .face{animation:hop 2.4s ease-in-out infinite}
+  :global(html:not([data-motion="reduce"])) .missed .face{animation:sob 1.8s ease-in-out infinite}
+  :global(html:not([data-motion="reduce"])) .new .face{animation:hop 2.4s ease-in-out infinite}
+}
+@keyframes wiggle{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(-14deg)}80%{transform:rotate(14deg)}}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}75%{transform:translateY(-5px) scale(1.1)}}
+@keyframes sob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px) scale(.95)}}

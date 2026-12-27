@@ -20,7 +20,7 @@ export function MathLabShell({ locale, title, outcome, tag, question, status, me
   const [peek, setPeek] = useState(false);
   const done = checks.filter((c) => c.done).length, open = done === checks.length || peek;
   return <div className={`${styles.page} ${math.page} ${lab.page}`}>
-    <header className={styles.header}><div><Link className={styles.back} href={`/${locale}/subjects/mathematics`}>← Mathematics</Link><div className={styles.eyebrow}>MATHEMATICS / INTERACTIVE LAB</div><h2>{title}</h2><p>{outcome}</p></div></header>
+    <header className={styles.header}><div><Link className={styles.back} href={`/${locale}/simulations`}>← Mathematics</Link><div className={styles.eyebrow}>MATHEMATICS / INTERACTIVE LAB</div><h2>{title}</h2><p>{outcome}</p></div></header>
     <div className={math.ribbon}><strong>∑ {tag}</strong><span>Predict. Drag. Explain what changed.</span><b>{done} / {checks.length} CHECKS</b></div>
     <div className={styles.workspace}>
       <section className={styles.scenePanel}>

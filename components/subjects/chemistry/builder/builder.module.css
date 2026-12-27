@@ -59,8 +59,12 @@
 .status { margin: 0; min-height: 1.3em; padding-inline: 4px; color: var(--muted); font-size: .8125rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* Tabs and panel */
-.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 4px; border-radius: 999px; background: var(--surface-2); }
-.tabs button { min-height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: .8125rem; font-weight: 750; }
+.tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 4px; border-radius: 22px; background: var(--surface-2); }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { display: grid; justify-items: center; align-content: center; gap: 2px; padding: 6px 2px; min-height: 56px; border: 0; border-radius: 18px; background: transparent; color: var(--muted); font-size: .75rem; font-weight: 750; }
+.tabs button .icon { width: 24px; height: 26px; }
+.tabs button span { display: inline-flex; align-items: center; gap: 4px; }
+.tabs button i { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--accent); color: #fff; font-size: .68rem; font-style: normal; }
 .tabs button[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgb(17 32 98 / 12%); }
 .panel { display: grid; gap: 10px; padding: 12px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
 
@@ -188,3 +192,36 @@
 .guide p b { color: var(--text); }
 .guide button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border-radius: 14px; font-weight: 700; }
 .guide p { font-size: .84rem; line-height: 1.45; }
+
+/* Library groups and the mission strip */
+.libraryGroup { display: grid; gap: 6px; }
+.mission { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: 18px; background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.mission[data-done='true'] { border-color: color-mix(in srgb, var(--success) 50%, var(--line)); background: color-mix(in srgb, var(--success) 9%, var(--surface)); }
+.mission > span:first-child { display: grid; min-width: 0; }
+.mission small { color: var(--accent); font-size: .7rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.mission b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.missionCount { font-weight: 800; font-variant-numeric: tabular-nums; }
+.mission .secondary { min-height: 38px; padding: 0 12px; }
+
+/* Atoms tab: every atom in one list; the selected atom opens its editor in place. */
+.atomsBar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.atomsBar strong { font-size: .95rem; }
+.atomsBar .secondary { flex: 0 0 auto; }
+.atomList { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.atomList li[data-open='true'] { border: 1px solid var(--accent); border-radius: 18px; background: color-mix(in srgb, var(--accent) 5%, var(--surface)); overflow: hidden; }
+.atomList li[data-open='true'] > .atomRow { border: 0; background: transparent; }
+.atomRow small[data-state='needs'], .atomRow small[data-state='over'] { color: var(--danger); font-weight: 700; }
+.atomRow small[data-state='complete'] { color: var(--success); font-weight: 700; }
+.atomEditor { display: grid; gap: 10px; padding: 4px 12px 14px; }
+.compareBox { padding: 0 10px 12px; }
+.atomList .atomRow { width: 100%; }
+
+/* Wide screens (web): stage and tools on the left, tabbed panels on the right. Phones keep the single column. */
+.colMain, .colSide { display: contents; }
+@media (min-width: 1000px) {
+  .page { grid-template-columns: minmax(0, 1.25fr) minmax(380px, 1fr); align-items: start; gap: 14px 22px; padding: 8px 0 18px; }
+  .appBar { grid-column: 1 / -1; }
+  .colMain { display: grid; gap: 10px; grid-column: 1; position: sticky; top: 12px; }
+  .colMain .viewport { height: clamp(420px, 62svh, 660px); }
+  .colSide { display: grid; gap: 10px; grid-column: 2; min-width: 0; }
+}

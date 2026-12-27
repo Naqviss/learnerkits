@@ -1,6 +1,7 @@
 "use client";
 
 import { SIMULATION_LEARNING_TOOLS_ENABLED } from "@/lib/settings/simulationFeatures";
+import { onEachFrame } from "@/lib/simulations/frameLoop";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { SimulationCard, SubjectDefinition } from "@/lib/subjects/catalog";
@@ -14,12 +15,12 @@ import { LegacyEnhancements } from "./course/LegacyEnhancements";
 import { NomenclaturePractice } from "./NomenclaturePractice";
 import { BenchScene, Chart } from "./BenchScene";
 import { MolecularScene, type Attachment } from "./MolecularScene";
+import { GeometryPage } from "@/components/molecules/GeometryPage";
 import { MoleculeBuilder } from "./builder/MoleculeBuilder";
 import { MoleculePicker } from "./MoleculePicker";
 import { BalanceEquationPicker } from "./BalanceEquationPicker";
 import { bondLengthShort } from "@/lib/simulations/chemistry/bondLengths";
 import { getMoleculeReference } from "@/lib/seo/molecules";
-import { LabNotebook } from "./LabNotebook";
 import { describeConditions } from "@/lib/simulations/chemistry/learning";
 import { PeriodicTableExplorer } from "./PeriodicTableExplorer";
 import styles from "./chemistry.module.css";
@@ -36,6 +37,7 @@ export function ChemistryActivitiesClient(props: ChemistryProps) {
     return <NomenclaturePractice key={slug} organic={slug === "iupac-organic-nomenclature"}/>;
   }
   if (props.simulation.slug === "molecule-builder-3d") return <MoleculeBuilder locale={props.locale}/>;
+  if (props.simulation.slug === "molecular-geometry-3d") return <GeometryPage/>;
   if (props.simulation.slug === "periodic-table-hunt") return <PeriodicTableExplorer locale={props.locale} subject={props.subject} simulation={props.simulation}/>;
   return getCourseLab(props.simulation.slug) ? <ChemistryCourseClient key={props.simulation.slug} {...props}/> : <LegacyChemistryActivitiesClient key={props.simulation.slug} {...props}/>;
 }
@@ -52,8 +54,7 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
   const [added,setAdded] = useState(0);
   const [dispensed,setDispensed] = useState<number[]>([0]);
   const [indicator,setIndicator] = useState(0);
-  const [teacher,setTeacher] = useState(false);
-  const [showPrediction,setShowPrediction] = useState(false);
+  
   const [reacted,setReacted] = useState(false);
   const [attachments,setAttachments] = useState<Attachment[]>([]);
   const [coefficients,setCoefficients] = useState(()=>Array(reactions[0].formula.length).fill(1));
@@ -80,13 +81,13 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
   },[slug,kitLabel]);
   useEffect(()=>{
     let last=performance.now();
-    const timer=window.setInterval(()=>{
+    const stop=onEachFrame(()=>{
       const now=performance.now(), dt=Math.min(.1,(now-last)/1000); last=now;
       if(document.hidden||animation.current.paused) return;
       if(slug==="reaction-rate-lab") { if(animation.current.running) setTime(t=>Math.min(20,t+dt)); }
       else if(!reduced&&(slug==="gas-law-lab"||slug==="chemical-bonding")) setTime(t=>t+dt);
-    },50);
-    return()=>clearInterval(timer);
+    });
+    return stop;
   },[slug,reduced]);
   useEffect(()=>{if(slug==="reaction-rate-lab"&&time>=20) setRunning(false);},[time,slug]);
 
@@ -147,7 +148,7 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
   const currentDone=completed.includes(slug);
   const metrics: [string,string][] = slug==="gas-law-lab"?[["Pressure",`${format(values.moles*8.314*values.temperature/values.volume,1)} kPa`],["Volume",`${format(values.volume,1)} L`],["Temperature",`${values.temperature} K`]]
     :slug==="reaction-rate-lab"?[["Conversion",`${format((1-Math.exp(-rateConstant(values)*time))*100,1)}%`],["Rate constant",`${format(rateConstant(values),3)} s⁻¹`],["Half-life",`${format(Math.LN2/rateConstant(values),1)} s`]]
-    :molecular?selectedStructure?[["Structure",selectedStructure.name],["Type",selectedStructure.family],["Formula",selectedStructure.formula],["Bond / spacing",selectedStructure.distances.join(" · ")]]:[["Molecule",`${molecule.formula} (${moleculeName(molecule.formula)})`],[builder?"Attached atoms":"Shape",builder?`${attachments.length} / ${molecule.count}`:teacher||quizHidden||shapeOptions[values.answer]===molecule.shape?molecule.shape:"? Identify it"],[builder?"Bond-order sum":"Bond angle",builder?String(attachments.reduce((s,a)=>s+a.order,0)):`${molecule.angle}°`],...(builder?[]:[["Bond length",bondLengthShort(molecule.formula)??"—"] as [string,string]])]
+    :molecular?selectedStructure?[["Structure",selectedStructure.name],["Type",selectedStructure.family],["Formula",selectedStructure.formula],["Bond / spacing",selectedStructure.distances.join(" · ")]]:[["Molecule",`${molecule.formula} (${moleculeName(molecule.formula)})`],[builder?"Attached atoms":"Shape",builder?`${attachments.length} / ${molecule.count}`:quizHidden||shapeOptions[values.answer]===molecule.shape?molecule.shape:"? Identify it"],[builder?"Bond-order sum":"Bond angle",builder?String(attachments.reduce((s,a)=>s+a.order,0)):`${molecule.angle}°`],...(builder?[]:[["Bond length",bondLengthShort(molecule.formula)??"—"] as [string,string]])]
     :slug==="chemical-bonding"?[["Pair",["NaCl","H₂","HCl"][values.pair]],["Electron behavior",["Transfer","Equal sharing","Unequal sharing"][values.pair]],["Bond character",["Ionic","Nonpolar covalent","Polar covalent"][values.pair]]]
     :titration?[["pH",format(titrationPH(added,slug==="titration-simulator"?.12:.1))],["Base added",`${format(added)} mL`],["Base amount",`${format(added*.1,3)} mmol`]]
     :slug==="acid-base-ph"?[["pH",format(solutionPH(values))],["Concentration",`${(10**values.logC).toExponential(2)} M`],["[H⁺]",`${(10**-solutionPH(values)).toExponential(2)} M`]]
@@ -158,9 +159,7 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
     :[["Selected",selected?elementSymbols[selected-1]:"—"],["Atomic number",selected?String(selected):"—"],["Clues solved",`${steps.length}/3`]];
 
   return <div className={`${styles.page} ${styles.learningLab}`}>
-    <header className={styles.header}><div><Link className={styles.back} href={fromKit?`/${locale}/molecule-kit`:`/${locale}/subjects/chemistry`}>← {fromKit?kitLabel:subject.eyebrow}</Link><div className={styles.eyebrow}>INTERACTIVE LABORATORY / {String(index+1).padStart(2,"0")}</div><h2>{simulation.title}</h2><p>{simulation.outcome}</p></div>{SIMULATION_LEARNING_TOOLS_ENABLED&&<div className={styles.notebook}><span>YOUR LAB NOTEBOOK</span><strong>{completed.length}<small> / {activities.length}</small></strong><span>missions completed on this device</span></div>}</header>
-    {SIMULATION_LEARNING_TOOLS_ENABLED&&<div className={styles.labToolbar}><div><span className={styles.liveDot}/> VIRTUAL CHEMISTRY LAB <span className={styles.toolbarDivider}>/</span> Explore with evidence</div><div className={styles.viewSwitch} role="group" aria-label="Learning view"><button aria-pressed={!teacher} onClick={()=>setTeacher(false)}>Student</button><button aria-pressed={teacher} onClick={()=>setTeacher(true)}>Teacher</button></div></div>}
-    {teacher&&<p className={styles.teacherNotice}>Teacher view shows discussion prompts and expected evidence below the notebook. Switch to Student before presenting a challenge.</p>}
+    <header className={styles.header}><div><Link className={styles.back} href={fromKit?`/${locale}`:`/${locale}/simulations`}>← {fromKit?kitLabel:subject.eyebrow}</Link><div className={styles.eyebrow}>INTERACTIVE LABORATORY / {String(index+1).padStart(2,"0")}</div><h2>{simulation.title}</h2><p>{simulation.outcome}</p></div>{SIMULATION_LEARNING_TOOLS_ENABLED&&<div className={styles.notebook}><span>YOUR LAB NOTEBOOK</span><strong>{completed.length}<small> / {activities.length}</small></strong><span>missions completed on this device</span></div>}</header>
     <div className={styles.workspace}>
       <section className={styles.scenePanel} aria-label={simulation.title}>
         <div className={styles.sceneTop}><span><i/> {activity.instrument}</span><button onClick={()=>setPaused(p=>!p)} aria-pressed={paused}>{paused?"▶ Resume":"Ⅱ Pause"}</button></div>
@@ -173,7 +172,7 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
         </div>
         <div className={`${styles.metrics} ${metrics.length===4?styles.metricsFour:""}`}>{metrics.map(([label,value])=><div key={label}><span>{tr(label)}</span><strong>{value}</strong></div>)}</div>
         {slug==="reaction-rate-lab"&&<div className={styles.chartPanel}><h3>Reaction progress <span>A → B</span></h3><Chart points={Array.from({length:81},(_,i)=>[i/4,values.concentration*Math.exp(-rateConstant(values)*i/4)])} secondary={Array.from({length:81},(_,i)=>[i/4,values.concentration*(1-Math.exp(-rateConstant(values)*i/4))])} xMax={20} yMax={values.concentration} xLabel="Time (s)" yLabel="Concentration (mol/L)" marker={[time,values.concentration*Math.exp(-rateConstant(values)*time)]}/><p>Blue: reactant A · Amber: product B · Curves predict the selected conditions.</p></div>}
-        {titration&&<div className={styles.chartPanel}><h3>Your titration curve <span>RECORDED PROBE READINGS</span></h3><Chart points={dispensed.map(volume=>[volume,titrationPH(volume,acid)])} samples secondary={teacher&&showPrediction?Array.from({length:1001},(_,i)=>[i*.05,titrationPH(i*.05,acid)]):undefined} xMax={50} yMax={14} xLabel="NaOH added (mL)" yLabel="pH" marker={[added,titrationPH(added,acid)]}/><p>Dots are readings after each addition; connecting lines guide the eye. Smaller additions resolve the steep pH jump.</p>{teacher&&<button className={styles.chartToggle} aria-pressed={showPrediction} onClick={()=>setShowPrediction(v=>!v)}>{showPrediction?"Hide":"Show"} predicted curve</button>}<div className={styles.reactionStrip}><strong>H₃O⁺ + OH⁻ → 2 H₂O</strong><span>Total solution: {inventory.totalVolume.toFixed(2)} mL · 25 °C</span><span>Na⁺ and Cl⁻ remain dissolved as spectator ions.</span>{(teacher||slug==="neutralization-station")&&<span>Reacted: {inventory.reactedMmol.toFixed(3)} mmol · Excess acid: {inventory.excessAcidMmol.toFixed(3)} mmol · Excess base: {inventory.excessBaseMmol.toFixed(3)} mmol</span>}</div></div>}
+        {titration&&<div className={styles.chartPanel}><h3>Your titration curve <span>RECORDED PROBE READINGS</span></h3><Chart points={dispensed.map(volume=>[volume,titrationPH(volume,acid)])} samples  xMax={50} yMax={14} xLabel="NaOH added (mL)" yLabel="pH" marker={[added,titrationPH(added,acid)]}/><p>Dots are readings after each addition; connecting lines guide the eye. Smaller additions resolve the steep pH jump.</p><div className={styles.reactionStrip}><strong>H₃O⁺ + OH⁻ → 2 H₂O</strong><span>Total solution: {inventory.totalVolume.toFixed(2)} mL · 25 °C</span><span>Na⁺ and Cl⁻ remain dissolved as spectator ions.</span>{slug==="neutralization-station"&&<span>Reacted: {inventory.reactedMmol.toFixed(3)} mmol · Excess acid: {inventory.excessAcidMmol.toFixed(3)} mmol · Excess base: {inventory.excessBaseMmol.toFixed(3)} mmol</span>}</div></div>}
         {slug==="solubility-curve"&&<div className={styles.chartPanel}><h3>Solubility curve <span>ILLUSTRATIVE SALT</span></h3><Chart points={[[0,20],[100,100]]} secondary={[[0,values.solute*100/values.water],[100,values.solute*100/values.water]]} marker={[values.temperature,20+.8*values.temperature]} xMax={100} yMax={Math.max(120,values.solute*100/values.water)} xLabel="Temperature (°C)" yLabel="g per 100 g water"/><p>Blue: solubility capacity · Amber: total added solute. Above capacity, crystals remain.</p></div>}
         {molecular&&<div className={styles.legend}>{selectedStructure?selectedStructure.elements.map(el=><span key={el}>● {el} · {elementColorNames[el]??(el==="Cu"?"copper":"atom")}</span>):[...new Set([molecule.center,molecule.outer])].map(el=><span key={el}>● {el} · {elementColorNames[el]??"white"}</span>)}{!builder&&!selectedStructure&&<span>◌ Purple · lone pairs</span>}</div>}
       </section>
@@ -192,6 +191,5 @@ function LegacyChemistryActivitiesClient({ locale, subject, simulation, kitLabel
       </aside>
     </div>
     <LegacyEnhancements slug={slug} values={values} time={time} reacted={reacted} locale={locale}/>
-    {SIMULATION_LEARNING_TOOLS_ENABLED&&<LabNotebook key={slug} slug={slug} title={simulation.title} teacher={teacher} readings={metrics} conditions={[describeConditions(activity,values), titration?`NaOH added: ${added.toFixed(2)} mL · ${indicators[indicator]} · 25 °C`:slug==="reaction-rate-lab"?`Elapsed: ${time.toFixed(2)} s`:slug==="limiting-reagent"?(reacted?"After reaction":"Before reaction"):slug==="balance-equation"?`Coefficients: ${coefficients.slice(0,reaction.formula.length).join(":")}`:""].filter(Boolean).join(" · ")}/>}
   </div>;
 }

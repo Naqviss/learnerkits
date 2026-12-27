@@ -1,0 +1,91 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.dashboard > header h1 { font-size: 1.65rem; }
+.dashboard .summary { margin-top: -14px; }
+.dashboard :is(button, input, a):focus-visible { outline: 3px solid #899bf3; outline-offset: 3px; }
+.lab {
+  overflow: hidden;
+  isolation: isolate;
+  position: relative;
+  color: #faf9f5;
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 82% 12%, var(--lab-glow), transparent 63%), #15202c;
+  border: 1px solid #364455;
+  box-shadow: 0 14px 40px -23px #09162890;
+}
+.slide { display: grid; grid-template-columns: 1fr 1fr; align-items: center; height: 390px; }
+.diagram { width: 100%; height: 100%; }
+.carouselNav { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 3px clamp(8px, 3vw, 30px); border-top: 1px solid #ffffff29; background: #0a122244; }
+.carouselNav button { min-height: 42px; border: 0; color: #e9edf5; background: transparent; cursor: pointer; font: inherit; }
+.carouselNav > button { min-width: 54px; font-size: .85rem; }
+.dots, .arrows { display: flex; }
+.dots { gap: 3px; }
+.dots button { display: grid; place-items: center; width: clamp(24px, 4vw, 40px); padding: 0; position: relative; color: #b0bdc9; }
+.dots button[aria-pressed=true] { color: #fce2af; }
+.dots button[aria-pressed=true]::after { content: ""; position: absolute; bottom: 3px; width: 16px; border-bottom: 2px solid currentColor; }
+.arrows button { width: 32px; font-size: 1.65rem; }
+.carouselNav button:focus-visible { outline-offset: -3px; }
+@media (prefers-reduced-motion: no-preference) {
+  :global(html:not([data-motion="reduce"])) .slide { animation: showLab .3s ease-out; }
+}
+@keyframes showLab { from { opacity: .6; transform: translateX(6px); } to { opacity: 1; transform: none; } }
+.copy { padding: clamp(24px, 4vw, 46px); }
+.kicker, .console label, .readout span { font: 600 .72rem/1.4 ui-monospace, monospace; }
+.kicker { display: inline-flex; align-items: center; gap: 8px; color: #d7dcf4; letter-spacing: .09em; text-transform: uppercase; }
+.copy h2 { margin: 16px 0 12px; color: #fffaf0; font: normal clamp(3rem, 6.3vw, 5rem)/.94 Georgia, serif; letter-spacing: -.055em; }
+.copy p { max-width: 36ch; margin: 0 0 22px; color: #d2d9e8; font-size: .97rem; line-height: 1.55; }
+.copy .launch { display: inline-flex; align-items: center; gap: 16px; min-height: 44px; padding: 0 18px; border-radius: 10px; background: #f0e5be; color: #202537; font-weight: 750; }
+.instrument { min-width: 0; margin: 22px 24px 22px 0; overflow: hidden; border-radius: 15px; border: 1px solid #a5b9cf40; background: #14212d; box-shadow: 0 14px 32px #080d153f; }
+.sky { position: relative; isolation: isolate; display: grid; place-items: center; height: clamp(185px, 23vw, 238px); background: radial-gradient(ellipse at 50% 45%, #344753, #192732 80%); }
+.sky::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .32; background-image: linear-gradient(#8ca1ae25 1px,transparent 1px), linear-gradient(90deg,#8ca1ae25 1px,transparent 1px); background-size: 24px 24px; }
+.lunarSky { background: radial-gradient(ellipse at 58% 35%, #243442, #0e1721 75%); }
+.lunarSky::before { opacity: .72; background-image: radial-gradient(1px 1px at 15px 19px,#cbd6e2 76%,transparent), radial-gradient(1px 1px at 24px 13px,#94a6bb 60%,transparent); background-size: 79px 67px, 139px 91px; }
+.moon { width: min(52%, 195px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: url('/images/practical/moon.webp') center / cover; box-shadow: 0 0 20px #abbac511; }
+.moon canvas { display: block; width: 100%; height: 100%; }
+.console { padding: 12px 17px 8px; border-top: 1px solid #a2b6c83f; background: #101c28; }
+.options { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 3px; }
+.options button { padding: 6px 12px; min-height: 34px; font: inherit; font-size: .8rem; border: 1px solid #657381; border-radius: 6px; background: transparent; color: #d5dfe6; cursor: pointer; }
+.options button[aria-pressed=true] { color: #14202c; background: #e9dcb9; border-color: #e9dcb9; }
+.swing { transform-origin: 120px 24px; }
+.noInnerMotion .swing { animation: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  :global(html:not([data-motion="reduce"])) .swing { animation-name: pendulumSwing; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+}
+@keyframes pendulumSwing { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+.readout, .console label { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.readout { flex-wrap: wrap; }
+.readout span { color: #e7d5a1; }
+.console label { margin-top: 9px; color: #c6cee2; }
+.console input { display: block; width: 100%; height: 26px; margin: 0; accent-color: #eddda8; cursor: pointer; }
+.subjects { display: grid; gap: 10px; }
+.subjects { grid-template-columns: repeat(auto-fit,minmax(min(190px,100%),1fr)); }
+.subjectCard { display: flex; gap: 12px; align-items: center; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--text); }
+.subjectArt { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 14px; background: var(--subject-soft); }
+.subjectCard span { display: grid; gap: 2px; }
+.subjectCard small { color: var(--muted); }
+.dashboard .subjectCard:hover { border-color: var(--subject,var(--accent)); }
+@media (min-width: 720px) {
+  .dashboard { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .dashboard > * { grid-column: 1/-1; }
+  .dashboard > header, .dashboard .summary { grid-column: 1; }
+  .dashboard .lookup { grid-column: 2; grid-row: 1/3; align-self: center; position: relative; }
+  .dashboard .lookup ul { position: absolute; inset: calc(100% + 5px) 0 auto; z-index: 5; }
+}
+@media (max-width: 620px) {
+  .slide { grid-template-columns: minmax(0,1fr); height: 500px; align-content: start; }
+  .copy { padding: 23px 22px 0; }
+  .copy h2 br { display: none; }
+  .copy h2 { font-size: clamp(2.55rem,10vw,3.4rem); }
+  .copy p { margin-bottom: 14px; }
+  .instrument { margin: 12px 16px 12px; }
+  .sky { height: 140px; }
+  .moon { width: 116px; }
+  .dots { gap: 0; }
+  .subjects { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .subjectCard { gap: 7px; padding: 10px; font-size: .85rem; }
+  .subjectArt { width: 42px; height: 42px; border-radius: 12px; }
+  .subjectArt img { width: 32px; height: 32px; }
+}

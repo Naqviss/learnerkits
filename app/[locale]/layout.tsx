@@ -2,6 +2,9 @@ import "../globals.css";
 import "../app-shell.css";
 import { LaunchSplash } from "@/components/app/LaunchSplash";
 import { NotebookSync } from "@/components/app/NotebookSync";
+import { AdBanner } from "@/components/app/AdBanner";
+import { AdBreaks } from "@/components/app/AdBreaks";
+import { StreakReminders } from "@/components/streak/StreakReminders";
 import { AppNavigation } from "@/components/AppNavigation";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
@@ -46,6 +49,9 @@ export default async function LocaleLayout({ children, params }: { children: Rea
       <body>
         <LaunchSplash />
         <NotebookSync />
+        <StreakReminders />
+        <AdBreaks />
+        <AdBanner />
         <AppNavigation locale={locale} />
         {children}
       </body>
