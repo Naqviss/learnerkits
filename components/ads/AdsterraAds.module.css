@@ -1,0 +1,11 @@
+.block, .rail > div { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.block { margin: 28px auto; max-width: 100%; overflow: hidden; }
+.block small, .rail small { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.slot { display: grid; place-items: center; }
+.slot iframe { display: block; border: 0; }
+.placeholder { display: grid; place-items: center; width: 100%; height: 100%; border: 1px dashed var(--line); border-radius: 8px; font-size: 0.75rem; color: var(--muted); }
+.rail { position: absolute; top: 0; bottom: 0; width: 160px; }
+.rail > div { position: sticky; top: 96px; }
+.left { left: calc(50% - 600px - 176px); }
+.right { right: calc(50% - 600px - 176px); }
+@media print { .block, .rail { display: none; } }

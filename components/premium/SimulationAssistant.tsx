@@ -66,8 +66,12 @@ function ActiveSimulationAssistant({ locale, simulation }: { locale: string; sim
   };
 
   return <>
-    <button type="button" className="tutorFab" onClick={toggle} aria-expanded={premium === "premium" ? open : undefined} aria-controls={premium === "premium" ? "ai-tutor-panel" : undefined}>
-      <span aria-hidden="true">✦</span>{copy.tutor.button}{premium === "free" && <small>{copy.badge}</small>}
+    <button type="button" className="tutorFab" title={copy.tutor.button} onClick={toggle} aria-expanded={premium === "premium" ? open : undefined} aria-controls={premium === "premium" ? "ai-tutor-panel" : undefined}>
+      <svg className="tutorIcon" aria-hidden="true" width="22" height="22" viewBox="0 0 32 32" fill="currentColor">
+        <path fillRule="evenodd" d="M12 6h5a10 10 0 0 0 10 10v1a10 10 0 0 1-10 10h-5l-6 3a1 1 0 0 1-1.4-1.2l1.2-4A10 10 0 0 1 2 17v-1A10 10 0 0 1 12 6Zm-3 9.5v3a1.5 1.5 0 0 0 3 0v-3a1.5 1.5 0 0 0-3 0Zm8 0v3a1.5 1.5 0 0 0 3 0v-3a1.5 1.5 0 0 0-3 0Z"/>
+        <path d="M25 1c1 4.5 1.5 5 6 6-4.5 1-5 1.5-6 6-1-4.5-1.5-5-6-6 4.5-1 5-1.5 6-6Z"/>
+      </svg>
+      {copy.tutor.button}{premium === "free" && <small>{copy.badge}</small>}
     </button>
     {open && premium === "premium" && <section id="ai-tutor-panel" className="tutorPanel" aria-label={copy.tutor.title} data-clarity-mask="true">
       <header><strong>{copy.tutor.title}</strong><button type="button" onClick={() => setOpen(false)} aria-label={copy.tutor.close}>×</button></header>

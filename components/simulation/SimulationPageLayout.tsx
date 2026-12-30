@@ -10,6 +10,7 @@ import { InvestigationWorksheet } from "./practical/InvestigationWorksheet";
 
 const dateFormat = new Intl.DateTimeFormat("en", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 import { SimulationShare } from "./SimulationShare";
+import { AdsterraLeaderboard, AdsterraRails, AdsterraRectangle } from "@/components/ads/AdsterraAds";
 import { SimulationSectionNav } from "./SimulationSectionNav";
 
 export function SimulationPageLayout({
@@ -50,6 +51,10 @@ export function SimulationPageLayout({
         <div className="simulationEmbedCredit"><a href="https://www.learnerkits.com/" target="_blank" rel="noopener noreferrer"><img src="/learnerkits-mark.svg" width="22" height="22" alt="" />learnerkits.com</a></div>
         <div className="simulationEngine">{children}</div>
       </section>
+      {/* Ads sit below the lab, never over its controls. */}
+      <AdsterraLeaderboard/>
+      <div style={{ position: "relative" }}>
+      <AdsterraRails/>
       {/* Answer-first block: the page's main question and a self-contained answer that search
           engines and AI assistants can quote. English pages only; other languages keep the summary. */}
       <section className="container simulationIntroduction" aria-labelledby="simulation-introduction-title">
@@ -59,6 +64,7 @@ export function SimulationPageLayout({
         </div>
         <p>{content ? content.answer : `${simulation.outcome} Change the available controls, observe the model’s visual and numerical evidence, and compare what changes when you test a new setup.`}</p>
       </section>
+      <AdsterraRectangle/>
       <div id="guide" className="simulationGuideAnchor">
         <SimulationGuide locale={locale} subject={subject} simulation={simulation} protectedSections={
           <div className="protectedSimulationGrid">
@@ -72,6 +78,7 @@ export function SimulationPageLayout({
         }/>
         {student && <InvestigationWorksheet slug={simulation.slug as InvestigationSlug}/>}
         {supplementaryGuide}
+      </div>
       </div>
     </article>
   </main>;
